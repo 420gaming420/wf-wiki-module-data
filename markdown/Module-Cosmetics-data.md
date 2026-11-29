@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data"
-wiki_timestamp: "2026-11-27T16:43:37Z"
+wiki_timestamp: "2026-11-29T08:16:57Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -2052,7 +2052,7 @@ CosmeticsData["Zhuge Prime"] = CosmeticsData["Zhuge"]
 CosmeticsData["Zephyr Prime"] = CosmeticsData["Zephyr"]
 
 -- Filling in the User of Cosmetic based on Entry (aka creating reverse indexes based on Cosmetic type)
--- e.g. creating CosmeticData["Skin"]["Users"] = [ { "Ash", "Warframe" }, { "Braton", "Weapons" } ]
+-- e.g. creating CosmeticData["Skin"]["Users"] = [ { Name = "Ash", Type = "Warframe" }, { Name = "Braton", Type = "Weapon" } ]
 for user, entry in pairs(CosmeticsData.Users) do
 	for _, part in pairs(entry.Equipments) do
 		for _, name in ipairs(part) do
@@ -2062,7 +2062,7 @@ for user, entry in pairs(CosmeticsData.Users) do
 				local userData = {
 					Type = entry.Type, -- Type used for Tooltips. e.g. { "Ash", "Warframe" }
 					Name = user,
-					Variants =  entry.Variants and entry.Variants[1] and entry.Variants or nil
+					Variants = (type(entry.Variants) == 'table' and entry.Variants[1]) and entry.Variants or nil
 				}
 				cosmetic.Users[#cosmetic.Users + 1] = userData
 			end

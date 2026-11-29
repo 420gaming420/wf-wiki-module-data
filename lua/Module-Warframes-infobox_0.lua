@@ -113,7 +113,7 @@ buildInfobox = function(frame)
 		:done()
 		
 		:group():header('%s', 'general-information')
-			:row('Sex', '%s', warframe.Sex and (warframe.Sex .. '[[Category:' .. sexCategory .. ']]'), 'sex')
+			:row('Sex', '%s', warframe.Sex and (warframe.Sex .. '[[Category:' .. sexCategory .. ']]'), 'gender')
 			:row('Mastery', '[[Mastery Rank|%s]]', warframe.Mastery or '0', 'mastery-rank-requirement')
 			:row('MaxRank', '%s', warframe.MaxRank, 'max-rank')
 			:row('Health', '[[Health|%s]]', warframe.Health and warframe.Health..' ('..(warframe.HealthRank30 or warframe.Health+100)..' at Rank 30)', 'health')

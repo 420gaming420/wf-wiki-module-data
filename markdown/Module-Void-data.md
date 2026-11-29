@@ -1,7 +1,7 @@
 ---
 title: "Module:Void/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Void/data"
-wiki_timestamp: "2026-11-27T12:22:23Z"
+wiki_timestamp: "2026-11-28T15:03:54Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -16,7 +16,7 @@ Note that no drop chances are stored here since all relics of the same refinemen
 
 Also the place to update if a Prime part's [![](/images/thumb/OrokinDucats.png/32px-OrokinDucats.png?23930)](/w/Orokin_Ducats "Orokin Ducats") [Orokin Ducats](/w/Orokin_Ducats "Orokin Ducats") trade-in value is an anomaly for their rarity. See [#Prime Item Ducat Sell Price](#Prime_Item_Ducat_Sell_Price).
 
-:   *Last updated: Fri, 27 Nov 2026 12:22:23 +0000 (UTC) by [User:Sk9c00](/w/User:Sk9c00?action=edit&redlink=1 "User:Sk9c00 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Void/data?diff=0))*
+:   *Last updated: Sat, 28 Nov 2026 15:03:54 +0000 (UTC) by [User:Blacknt](/w/User:Blacknt?action=edit&redlink=1 "User:Blacknt (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Void/data?diff=0))*
 
 ## Contents
 
@@ -14306,7 +14306,7 @@ RelicData = {
 			},
 			{
 				Item = "Sevagoth Prime",
-				Part = "Chassis",
+				Part = "Chassis Blueprint",
 				Rarity = "Rare",
 			},
 		},

@@ -1,7 +1,7 @@
 ---
 title: "Module:Warframes/infobox"
 wiki_url: "https://wiki.warframe.com/w/Module/Warframes/infobox"
-wiki_timestamp: "2026-09-25T05:24:28Z"
+wiki_timestamp: "2026-11-29T06:25:58Z"
 ---
 
 *Documentation for this module may be created at [Module:Warframes/infobox/doc](/w/Module:Warframes/infobox/doc?action=edit&redlink=1 "Module:Warframes/infobox/doc (page does not exist)")*
@@ -123,7 +123,7 @@ buildInfobox = function(frame)
 		:done()
 		
 		:group():header('%s', 'general-information')
-			:row('Sex', '%s', warframe.Sex and (warframe.Sex .. '[[Category:' .. sexCategory .. ']]'), 'sex')
+			:row('Sex', '%s', warframe.Sex and (warframe.Sex .. '[[Category:' .. sexCategory .. ']]'), 'gender')
 			:row('Mastery', '[[Mastery Rank|%s]]', warframe.Mastery or '0', 'mastery-rank-requirement')
 			:row('MaxRank', '%s', warframe.MaxRank, 'max-rank')
 			:row('Health', '[[Health|%s]]', warframe.Health and warframe.Health..' ('..(warframe.HealthRank30 or warframe.Health+100)..' at Rank 30)', 'health')

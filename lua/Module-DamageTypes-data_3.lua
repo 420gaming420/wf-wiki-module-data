@@ -226,7 +226,7 @@ local DamageTypes = {
 			Name = "Tenno Shield",
 			Type = "Shield" 
 		},
-		--- Depreciated health/armor types as of U36; keeping to preserve links and template calls on wiki
+		--- Deprecated health/armor types as of U36; keeping to preserve links and template calls on wiki
 		["Alloy Armor"] = {
 			Bypass = { "Cinematic", "True" },
 			Color = "90, 5%",

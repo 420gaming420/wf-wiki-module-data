@@ -14006,7 +14006,7 @@ RelicData = {
 			},
 			{
 				Item = "Sevagoth Prime",
-				Part = "Chassis",
+				Part = "Chassis Blueprint",
 				Rarity = "Rare",
 			},
 		},

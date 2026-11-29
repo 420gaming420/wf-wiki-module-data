@@ -1,7 +1,7 @@
 ---
 title: "Module:DamageTypes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DamageTypes/data"
-wiki_timestamp: "2026-11-13T17:59:41Z"
+wiki_timestamp: "2026-11-29T05:02:44Z"
 ---
 
 ## Contents
@@ -627,7 +627,7 @@ local DamageTypes = {
 			Name = "Tenno Shield",
 			Type = "Shield" 
 		},
-		--- Depreciated health/armor types as of U36; keeping to preserve links and template calls on wiki
+		--- Deprecated health/armor types as of U36; keeping to preserve links and template calls on wiki
 		["Alloy Armor"] = {
 			Bypass = { "Cinematic", "True" },
 			Color = "90, 5%",
