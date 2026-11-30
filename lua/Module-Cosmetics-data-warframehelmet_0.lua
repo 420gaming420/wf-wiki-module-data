@@ -5201,6 +5201,16 @@ return {
         Name = "Styanax Helmet",
         Type = "Helmet"
     },
+    ["Styanax Huzarr Helmet"] = {
+        CodexSecret = false,
+        Description = "A helmet for the Styanax Warframe, designed by Lubox & _afterBRNR.",
+        ExcludeFromCodex = false,
+        Image = "StyanaxHuzarrHelmet.png",
+        InternalName = "/Lotus/Upgrades/Skins/Hoplite/SWStyanaxHuzarrHelmet",
+        Link = "Styanax Huzarr Helmet",
+        Name = "Styanax Huzarr Helmet",
+        Type = "Helmet"
+    },
 	["Styanax Prime Bare Helmet"] = {
         CodexSecret = false,
         Description = "Styanax Prime's helmet, stripped down and ready to enter the melee.",
@@ -5219,6 +5229,16 @@ return {
         InternalName = "/Lotus/Upgrades/Skins/Hoplite/StyanaxPrimeHelmet",
         Link = "Styanax Prime Helmet",
         Name = "Styanax Prime Helmet",
+        Type = "Helmet"
+    },
+    ["Styanax Raevuz Helmet"] = {
+        CodexSecret = false,
+        Description = "A unique helmet for the Styanax Warframe, designed by malaya & Xtygian.",
+        ExcludeFromCodex = false,
+        Image = "StyanaxRaevuzHelmet.png",
+        InternalName = "/Lotus/Upgrades/Skins/Hoplite/SWRaevuzStyanaxHelmet",
+        Link = "Styanax Raevuz Helmet",
+        Name = "Styanax Raevuz Helmet",
         Type = "Helmet"
     },
     ["Styanax Synmora Helmet"] = {

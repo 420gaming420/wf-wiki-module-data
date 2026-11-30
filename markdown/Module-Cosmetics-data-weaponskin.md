@@ -1,10 +1,29 @@
 ---
 title: "Module:Cosmetics/data/weaponskin"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/weaponskin"
-wiki_timestamp: "2026-11-23T14:22:55Z"
+wiki_timestamp: "2026-11-29T22:39:03Z"
 ---
 
-*Documentation for this module may be created at [Module:Cosmetics/data/weaponskin/doc](/w/Module:Cosmetics/data/weaponskin/doc?action=edit&redlink=1 "Module:Cosmetics/data/weaponskin/doc (page does not exist)")*
+## Weapon Skin Schema
+
+[[edit](/w/Module:Cosmetics/data/weaponskin/doc?action=edit&section=T-1 "Edit Section using Source Editor:
+Weapon Skin Schema")]
+
+```lua
+    ["Skin Name"] = {
+        CodexSecret = false,
+        Description = "Description",
+        ExcludeFromCodex = false,
+        Image = "ImageNameSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Skin",
+        Link = "Wiki Link",
+        ItemCompatibility = "Item Name",
+        Name = "Skin Name",
+        Type = "Weapon Skin"
+    },
+```
+
+---
 
 ```lua
 return {
@@ -2116,7 +2135,7 @@ return {
         CodexSecret = false,
         Description = "Evoke the might of a giant.",
         ExcludeFromCodex = false,
-        Image = "GafornSwordandShieldSkin.png",
+        Image = "GafornSwordAndShieldSkin.png",
         InternalName = "/Lotus/Upgrades/Skins/Duviri/DuviriSwordTowerShieldSkin",
         Link = "Gaforn Sword and Shield Skin",
         ItemCompatibility = "Sword and Shield",
@@ -4153,6 +4172,54 @@ return {
         Name = "Ninurta Claw Skin",
         Type = "Weapon Skin"
     },
+    ["Niveus Dark Dagger Skin"] = {
+	    CodexSecret = false,
+	    Description = "The frozen elegance of this skin for the Dark Split-Sword belies its irradiated nature.",
+	    ExcludeFromCodex = false,
+	    Image = "NiveusDarkDaggerSkin.png",
+	    InternalName = "/Lotus/Upgrades/Skins/Weapons/Swords/DarkDaggerDuelistSkin",
+	    Introduced = "44",
+	    Link = "Niveus Dark Dagger Skin",
+	    ItemCompatibility = "Dark Dagger",
+	    Name = "Niveus Dark Dagger Skin",
+	    Type = "Weapon Skin"
+	},
+	["Niveus Dark Split-Sword Skin"] = {
+	    CodexSecret = false,
+	    Description = "The frozen elegance of this skin for the Dark Split-Sword belies its irradiated nature.",
+	    ExcludeFromCodex = false,
+	    Image = "NiveusDarkSplit-SwordSkin.png",
+	    InternalName = "/Lotus/Upgrades/Skins/Weapons/Swords/DarkSplitSwordDuelistSkin",
+	    Introduced = "44",
+	    Link = "Niveus Dark Split-Sword Skin",
+	    ItemCompatibility = "Dark Split-Sword",
+	    Name = "Niveus Dark Split-Sword Skin",
+	    Type = "Weapon Skin"
+	},
+    ["Niveus Dark Sword Skin"] = {
+	    CodexSecret = false,
+	    Description = "This skin for the Dark Sword lends a glacial hue to its irradiated metal.",
+	    ExcludeFromCodex = false,
+	    Image = "NiveusDarkSwordSkin.png",
+	    InternalName = "/Lotus/Upgrades/Skins/Weapons/Swords/DarkSwordDuelistSkin",
+	    Introduced = "44",
+	    Link = "Niveus Dark Sword Skin",
+	    ItemCompatibility = "Dark Sword",
+	    Name = "Niveus Dark Sword Skin",
+	    Type = "Weapon Skin"
+	},
+    ["Niveus Nepheri Skin"] = {
+	    CodexSecret = false,
+	    Description = "The dual fang-blades of the Archon Amar, now frozen solid with chilling wrath.",
+	    ExcludeFromCodex = false,
+	    Image = "NiveusNepheriSkin.png",
+	    InternalName = "/Lotus/Upgrades/Skins/Weapons/Daggers/ArchonDaggerDuelistSkin",
+	    Introduced = "44",
+	    Link = "Niveus Nepheri Skin",
+	    ItemCompatibility = "Nepheri",
+	    Name = "Niveus Nepheri Skin",
+	    Type = "Weapon Skin"
+	},
 	["Noctua Lophos"] = {
 	    CodexSecret = false,
 	    Description = "The dark feathers of Dante Tytonis's Exalted Tome lift arcane secrets to the skies.",
@@ -5682,7 +5749,7 @@ return {
         CodexSecret = false,
         Description = "Celebrate Dog Days all year round with this refreshing Rifle Skin. WARNING: Not a toy.",
         ExcludeFromCodex = false,
-        Image = "SoaktronRifleSkin.png",
+        Image = "Soaktron.png",
         InternalName = "/Lotus/Upgrades/Skins/Weapons/Rifle/SoaktronRifleSkin",
         Link = "Soaktron Rifle Skin",
         ItemCompatibility = "Rifle",

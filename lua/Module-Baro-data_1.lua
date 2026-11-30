@@ -10578,7 +10578,7 @@ return {
 			},
 			CreditCost = 250000,
 			DucatCost = 350,
-			Image = "ElixisOdonataSkin.png",
+			Image = "OdonataElixisSkin.png",
 			Link = "Odonata Elixis Skin",
 			Name = "Odonata Elixis Skin",
 			OfferingDates = {

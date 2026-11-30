@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/warframeskin"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/warframeskin"
-wiki_timestamp: "2026-11-27T14:11:35Z"
+wiki_timestamp: "2026-11-29T13:34:27Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/warframeskin/doc](/w/Module:Cosmetics/data/warframeskin/doc?action=edit&redlink=1 "Module:Cosmetics/data/warframeskin/doc (page does not exist)")*
@@ -140,15 +140,15 @@ return {
 		Name = "Ash Tsukuyomi Skin",
 		Type = "Skin"
 	},
-	["Atlas Blade of the Lotus Skin"] = {
+	["Atlas Blade Of The Lotus Skin"] = {
 		CodexSecret = false,
 		Description = "A unique skin for the Atlas Warframe, designed by BeastBuster.",
 		ExcludeFromCodex = false,
 		Image = "AtlasBladeoftheLotusSkin.png",
 		InternalName = "/Lotus/Upgrades/Skins/Brawler/SWAtlasBotLSkin",
 		Introduced = "30.2",
-		Link = "Atlas Blade of the Lotus Skin",
-		Name = "Atlas Blade of the Lotus Skin",
+		Link = "Atlas Blade Of The Lotus Skin",
+		Name = "Atlas Blade Of The Lotus Skin",
 		Type = "Skin"
 	},
 	["Atlas Graxx Skin"] = {
@@ -206,15 +206,15 @@ return {
 		Name = "Atlas Skin",
 		Type = "Skin"
 	},
-	["Banshee Blade of the Lotus Skin"] = {
+	["Banshee Blade Of The Lotus Skin"] = {
 		CodexSecret = false,
 		Description = "A unique skin for the Banshee Warframe, designed by BeastBuster.",
 		ExcludeFromCodex = false,
 		Image = "BansheeBladeoftheLotusSkin.png",
 		InternalName = "/Lotus/Upgrades/Skins/Decree/SWBansheeBotLSkin",
 		Introduced = "23.1",
-		Link = "Banshee Blade of the Lotus Skin",
-		Name = "Banshee Blade of the Lotus Skin",
+		Link = "Banshee Blade Of The Lotus Skin",
+		Name = "Banshee Blade Of The Lotus Skin",
 		Type = "Skin"
 	},
 	["Banshee Immortal Skin"] = {
@@ -305,15 +305,15 @@ return {
 		Name = "Baruuk Bedouin Skin",
 		Type = "Skin"
 	},
-	["Baruuk Blade of the Lotus Skin"] = {
+	["Baruuk Blade Of The Lotus Skin"] = {
 		CodexSecret = false,
 		Description = "A unique skin for the Baruuk Warframe, designed by BeastBuster.",
 		ExcludeFromCodex = false,
 		Image = "BaruukBladeoftheLotusSkin.png",
 		InternalName = "/Lotus/Upgrades/Skins/Pacifist/SWBaruukBotLSkin",
 		Introduced = "30.2",
-		Link = "Baruuk Blade of the Lotus Skin",
-		Name = "Baruuk Blade of the Lotus Skin",
+		Link = "Baruuk Blade Of The Lotus Skin",
+		Name = "Baruuk Blade Of The Lotus Skin",
 		Type = "Skin"
 	},
 	["Baruuk Doan Skin"] = {
@@ -898,15 +898,15 @@ return {
 		Name = "Excalibur Apex Skin",
 		Type = "Skin"
 	},
-	["Excalibur Blade of the Lotus Skin"] = {
+	["Excalibur Blade Of The Lotus Skin"] = {
 		CodexSecret = false,
 		Description = "A unique skin for the Excalibur Warframe, designed by BeastBuster.",
 		ExcludeFromCodex = false,
 		Image = "ExcaliburBladeoftheLotusSkin.png",
 		InternalName = "/Lotus/Upgrades/Skins/Excalibur/SWExcaliburBotLSkin",
 		Introduced = "29.3.1",
-		Link = "Excalibur Blade of the Lotus Skin",
-		Name = "Excalibur Blade of the Lotus Skin",
+		Link = "Excalibur Blade Of The Lotus Skin",
+		Name = "Excalibur Blade Of The Lotus Skin",
 		Type = "Skin"
 	},
 	["Excalibur Caduto Skin"] = {
@@ -3419,14 +3419,14 @@ return {
 		Name = "Nyx Technopsyche Skin",
 		Type = "Skin"
 	},
-	["Oberon Blade of the Lotus Skin"] = {
+	["Oberon Blade Of The Lotus Skin"] = {
 		CodexSecret = false,
 		Description = "A unique skin for the Oberon Warframe, designed by BeastBuster.",
 		ExcludeFromCodex = false,
 		Image = "OberonBladeoftheLotusSkin.png",
 		InternalName = "/Lotus/Upgrades/Skins/Paladin/SWOberonBotLSkin",
-		Link = "Oberon Blade of the Lotus Skin",
-		Name = "Oberon Blade of the Lotus Skin",
+		Link = "Oberon Blade Of The Lotus Skin",
+		Name = "Oberon Blade Of The Lotus Skin",
 		Type = "Skin"
 	},
 	["Oberon Feyarch Skin"] = {
@@ -3750,14 +3750,14 @@ return {
 		Name = "Revenant Wight Skin",
 		Type = "Skin"
 	},
-	["Rhino Blade of the Lotus Skin"] = {
+	["Rhino Blade Of The Lotus Skin"] = {
 		CodexSecret = false,
 		Description = "A unique skin for the Rhino Warframe, designed by BeastBuster.",
 		ExcludeFromCodex = false,
 		Image = "RhinoBladeoftheLotusSkin.png",
 		InternalName = "/Lotus/Upgrades/Skins/Rhino/SWRhinoBotLSkin",
-		Link = "Rhino Blade of the Lotus Skin",
-		Name = "Rhino Blade of the Lotus Skin",
+		Link = "Rhino Blade Of The Lotus Skin",
+		Name = "Rhino Blade Of The Lotus Skin",
 		Type = "Skin"
 	},
 	["Rhino Bronze Skin"] = {
@@ -3952,14 +3952,14 @@ return {
 		Name = "Saryn Amalgama Skin",
 		Type = "Skin"
 	},
-	["Saryn Blade of the Lotus Skin"] = {
+	["Saryn Blade Of The Lotus Skin"] = {
 		CodexSecret = false,
 		Description = "A unique skin for the Saryn Warframe, designed by BeastBuster.",
 		ExcludeFromCodex = false,
 		Image = "SarynBladeoftheLotusSkin.png",
 		InternalName = "/Lotus/Upgrades/Skins/Saryn/SWBotLSkin",
-		Link = "Saryn Blade of the Lotus Skin",
-		Name = "Saryn Blade of the Lotus Skin",
+		Link = "Saryn Blade Of The Lotus Skin",
+		Name = "Saryn Blade Of The Lotus Skin",
 		Type = "Skin"
 	},
 	["Saryn Graxx Skin"] = {
@@ -4333,14 +4333,14 @@ return {
 		Name = "Titania Unseelie Skin",
 		Type = "Skin"
 	},
-	["Trinity Blade of the Lotus Skin"] = {
+	["Trinity Blade Of The Lotus Skin"] = {
 		CodexSecret = false,
 		Description = "A unique skin for the Trinity Warframe, designed by BeastBuster.",
 		ExcludeFromCodex = false,
 		Image = "TrinityBladeoftheLotusSkin.png",
 		InternalName = "/Lotus/Upgrades/Skins/Trinity/SWTrinityBotLSkin",
-		Link = "Trinity Blade of the Lotus Skin",
-		Name = "Trinity Blade of the Lotus Skin",
+		Link = "Trinity Blade Of The Lotus Skin",
+		Name = "Trinity Blade Of The Lotus Skin",
 		Type = "Skin"
 	},
 	["Trinity Immortal Skin"] = {
@@ -5125,14 +5125,14 @@ return {
 		Name = "Yareli Skin",
 		Type = "Skin"
 	},
-	["Zephyr Blade of the Lotus Skin"] = {
+	["Zephyr Blade Of The Lotus Skin"] = {
 		CodexSecret = false,
 		Description = "A unique skin for the Zephyr Warframe, designed by BeastBuster.",
 		ExcludeFromCodex = false,
 		Image = "ZephyrBladeoftheLotusSkin.png",
 		InternalName = "/Lotus/Upgrades/Skins/Tengu/SWZephyrBotLSkin",
-		Link = "Zephyr Blade of the Lotus Skin",
-		Name = "Zephyr Blade of the Lotus Skin",
+		Link = "Zephyr Blade Of The Lotus Skin",
+		Name = "Zephyr Blade Of The Lotus Skin",
 		Type = "Skin"
 	},
 	["Zephyr Conquera Skin"] = {

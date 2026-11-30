@@ -315,6 +315,8 @@ for user, entry in pairs(CosmeticsData.Users) do
 	for _, part in pairs(entry.Equipments) do
 		for _, name in ipairs(part) do
 			local cosmetic = CosmeticsData.Cosmetics[name]
+			-- Retry lookup with every word capitalized (fixes lowercase conjunctions like "of" or "the")
+			if not cosmetic then cosmetic = CosmeticsData.Cosmetics[name:gsub('%f[%w%p](%l)', function(l) return l:upper() end)] end
 			if cosmetic then
 				cosmetic.Users = cosmetic.Users or {}
 				local userData = {

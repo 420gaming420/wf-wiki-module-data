@@ -2174,6 +2174,7 @@ return {
 			Type = "Warframe"
 		},
 		["Kullervo Prime"] = {
+			_IgnoreEntry = true,
 			Abilities = { "Wrathful Advance", "Recompense", "Collective Curse", "Storm of Ukko" },
 			--Armor = 550,
 			--ArmorRank30 = 650,

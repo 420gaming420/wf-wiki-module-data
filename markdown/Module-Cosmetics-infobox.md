@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/infobox"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/infobox"
-wiki_timestamp: "2026-10-17T19:32:18Z"
+wiki_timestamp: "2026-11-29T14:16:29Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/infobox/doc](/w/Module:Cosmetics/infobox/doc?action=edit&redlink=1 "Module:Cosmetics/infobox/doc (page does not exist)")*
@@ -24,6 +24,7 @@ wiki_timestamp: "2026-10-17T19:32:18Z"
 --	@require	[[Module:Version]]
 --	@release	stable
 
+local Args = require('Module:Arguments');
 local CosmeticData = require([[Module:Cosmetics/data]])
 local TextIcons = require([[Module:TextIcons]])
 local Tooltips = require ([[Module:Tooltips]])
@@ -38,7 +39,7 @@ end
 
 return {
 buildInfobox = function(frame)
-	local args = frame.args;
+	local args = Args.getArgs(frame);
 	local name = mw.text.decode(args['Name'])
 	local cosmeticData = CosmeticData.Cosmetics[name]
 	if cosmeticData == nil then
@@ -48,40 +49,41 @@ buildInfobox = function(frame)
 	local description = TextIcons.getIcon(cosmeticData.Description,{class='icon'})
 	
 	-- Assemble applies to data.
-	local appliesTo = ""
-	for equipName, data in pairs(CosmeticData.Users) do
-		local skins = data.Equipments and data.Equipments.Skin -- To validate if skin even have equipment or not
-	
-		if skins then
-			for _, skinName in pairs(skins) do
-				if skinName == name then 
-					if appliesTo ~= "" then 
-						appliesTo = appliesTo..'  
-'
-					end
-					
-					if data.Type == "Weapons" then
-						appliesTo = appliesTo..Tooltips.full(equipName, data.Type)
-					elseif data.Type == "Weapon Class" then
-						appliesTo = appliesTo..'[['..equipName..']]'
-					end
-					
-					if data.Variants then
-						for _, variantEquipName in pairs (data.Variants) do
-							if data.Type == "Weapons" then
-								appliesTo = appliesTo..'  
-'..Tooltips.full(variantEquipName, data.Type)
-							elseif data.Type == "Weapon Class" then
-								appliesTo = appliesTo..'  
-'..'[['..variantEquipName..']]'
-							end
-						end
-					end
-					
-					break 
-				end 
+	local appliesTo
+	if cosmeticData.Users then
+		local users = {}
+		for _, data in ipairs(cosmeticData.Users) do
+			local user
+			local userType = data.Type
+			userType = (userType == 'Archwing' or userType == 'Necramech') and 'Warframe' or userType
+			
+			if userType == 'Warframe' or userType == 'Weapon' or userType == 'Companion' then
+				user = Tooltips.full(data.Name, userType .. 's')
+			else
+				user = '[[' .. data.Name .. ']]'
 			end
+			
+			if data.Variants then
+				local variants = {}
+				for i, variantEquipName in ipairs (data.Variants) do
+					local variant = variantEquipName:gsub('[-%s]*' .. data.Name:gsub('([%(%)%-])','%%%1') .. '[-%s]*', '')
+					if userType == 'Warframe' or userType == 'Weapon' or userType == 'Companion' then
+						variants[i] = Tooltips.full({ variantEquipName, userType .. 's', r=variant })
+					else
+						variants[i] = '[[' .. variantEquipName .. '|' .. variant .. ']]'
+					end
+				end
+				user = user .. ' (' .. table.concat(variants, ', ') .. ')'
+			end
+			table.insert(users, user)
 		end
+		table.sort(users, function(a, b)
+			local aLink, bLink = (a:sub(1, 2) == '[['), (b:sub(1, 2) == '[[')
+			if aLink ~= bLink then return aLink end
+			return a < b
+		end)
+		appliesTo = table.concat(users, '  
+')
 	end
 	
 	-- Assemble tennogen data.
@@ -124,10 +126,11 @@ buildInfobox = function(frame)
 		:done()
 
 		:group():header('%s', 'general-information')
-			:srow('AppliesTo', 'Applies To', 'applies_to', appliesTo)
 			:row('Type', '%s', cosmeticData.Type..'[[Category:'..cosmeticData.Type..'s]]', 'type')
-			:row('SellPrice', '%s', '[[File:Credits64.png|x20px|link=Credits]] '..(cosmeticData.SellPrice and cosmeticData.SellPrice or 'Cannot Sell'), 'sell-price')
+			:srow(nil, 'Applies To', 'applies_to', args.Usage or appliesTo)
+			:srow(nil, 'Includes', 'includes', args.Includes)
 			:row('Introduced', '%s', cosmeticData.Introduced and Version._getVersionLink(cosmeticData.Introduced)..Version._getVersionCategory(cosmeticData.Introduced), 'introduced')
+			:row('SellPrice', '%s', '[[File:Credits64.png|x20px|link=Credits]] '..(cosmeticData.SellPrice and cosmeticData.SellPrice or 'Cannot Sell'), 'sell-price')
 		:done()
 		
 	if (showTennoGenInformation) then

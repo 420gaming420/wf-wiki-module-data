@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-28T09:57:47.903Z"
+    "converted_at": "2026-11-30T11:17:17.879Z"
   },
   "_comments": "\t\t-- Please edit the entry below with the correct info once we know more about --\n\t\t\t-- AuraPolarity = \"Naramon\",\n\t\t\t-- ExilusPolarity = \"Naramon\",\n\t\t\t--Introduced = \"45.0\",\n\t\t\t-- Subsumed = \"Balefire\",\n\t\t\t-- Tactical = \"Balefire\",\n\t\t\t--Armor = 550,\n\t\t\t--ArmorRank30 = 650,\n\t\t\t--AuraPolarity = \"Naramon\",\n\t\t\t--Energy = 175,\n\t\t\t--Health = 1005,\n\t\t\t--HealthRank30 = 1205,\n\t\t\t--InitialEnergy = 150,\n\t\t\t--Polarities = { \"Madurai\", \"Madurai\" },\n\t\t\t--Sprint = 1.1,\n\t\t    -- Subsumed = \"Jade Stars\",\n\t\t    -- Tactical = \"Light's Sanctuary\",",
   "Archwings": {
@@ -705,15 +705,16 @@
         }
       ],
       "InternalName": "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
-      "Progenitor": "Heat",
+      "_IgnoreEntry": true,
       "SquadPortrait": "KullervoPrimeLargePortrait.png",
-      "Link": "Kullervo/Prime",
       "Type": "Warframe",
-      "SellPrice": 25000,
+      "Link": "Kullervo/Prime",
+      "Mastery": 0,
       "Shield": 0,
       "Portrait": "KullervoPrime_Thumb.png",
+      "SellPrice": 25000,
       "Subsumed": "Wrathful Advance",
-      "Mastery": 0,
+      "Progenitor": "Heat",
       "Abilities": [
         "Wrathful Advance",
         "Recompense",

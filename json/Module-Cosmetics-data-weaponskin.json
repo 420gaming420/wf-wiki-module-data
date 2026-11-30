@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-24T12:10:30.578Z"
+    "converted_at": "2026-11-30T11:17:12.610Z"
   },
   "_comments": "",
   "Protokol 95 Pistol Skin": {
@@ -25,7 +25,7 @@
     "Link": "Gaforn Sword and Shield Skin",
     "ItemCompatibility": "Sword and Shield",
     "ExcludeFromCodex": false,
-    "Image": "GafornSwordandShieldSkin.png",
+    "Image": "GafornSwordAndShieldSkin.png",
     "Name": "Gaforn Sword and Shield Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Duviri/DuviriSwordTowerShieldSkin",
     "CodexSecret": false
@@ -3451,15 +3451,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/PvP/Melee/PvPAckBrunt",
     "CodexSecret": false
   },
-  "Tiandi Nikana Skin": {
+  "Niveus Dark Split-Sword Skin": {
     "Type": "Weapon Skin",
-    "Description": "Wukong Qitian’s signature Nikana skin, for use with a single blade.",
-    "Link": "Tiandi Nikana Skin",
-    "ItemCompatibility": "Nikana",
+    "Description": "The frozen elegance of this skin for the Dark Split-Sword belies its irradiated nature.",
+    "Link": "Niveus Dark Split-Sword Skin",
+    "ItemCompatibility": "Dark Split-Sword",
     "ExcludeFromCodex": false,
-    "Image": "TiandiNikanaSkin.png",
-    "Name": "Tiandi Nikana Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Deluxe/WukongDeluxeBKatanaSkin",
+    "Image": "NiveusDarkSplit-SwordSkin.png",
+    "Name": "Niveus Dark Split-Sword Skin",
+    "Introduced": "44",
+    "InternalName": "/Lotus/Upgrades/Skins/Weapons/Swords/DarkSplitSwordDuelistSkin",
     "CodexSecret": false
   },
   "Meer Arrow Skin": {
@@ -3871,6 +3872,18 @@
     "InternalName": "/Lotus/Upgrades/Skins/Sony/ObsidianAttica",
     "CodexSecret": false
   },
+  "Zundi Pistol Skin": {
+    "Type": "Weapon Skin",
+    "Description": "As no Zundi weapons survive from the Old War this formidable pistol skin was created to honor them. Stout, distinctive and intimidating it is a reminder of times past.",
+    "Link": "Zundi Pistol Skin",
+    "ItemCompatibility": "Pistol",
+    "ExcludeFromCodex": false,
+    "Image": "ZundiPistolSkin.png",
+    "Name": "Zundi Pistol Skin",
+    "Introduced": "27",
+    "InternalName": "/Lotus/Upgrades/Skins/Weapons/Pistols/TnSubmachinegunPistolSkin",
+    "CodexSecret": false
+  },
   "Spectra Shock-Camo Skin": {
     "Type": "Weapon Skin",
     "Description": "The Shock-Camo skin for the Spectra.",
@@ -3881,6 +3894,18 @@
     "Name": "Spectra Shock-Camo Skin",
     "Introduced": "13",
     "InternalName": "/Lotus/Upgrades/Skins/Dazzle/SpectraDazzleCamo",
+    "CodexSecret": false
+  },
+  "Zastra Dual Dagger Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Artistry meets lethality with this elegant dual dagger skin.",
+    "Link": "Zastra Dual Dagger Skin",
+    "ItemCompatibility": "Dual Daggers",
+    "ExcludeFromCodex": false,
+    "Image": "ZastraDualDaggerSkin.png",
+    "Name": "Zastra Dual Dagger Skin",
+    "Introduced": "23.10",
+    "InternalName": "/Lotus/Upgrades/Skins/Weapons/DualDaggers/TnMilitaryDualDaggerSkin",
     "CodexSecret": false
   },
   "Ceramica Tonfa Skin": {
@@ -3905,52 +3930,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/ElixisLatronPistol",
     "CodexSecret": false
   },
-  "Zundi Pistol Skin": {
+  "Soma Forest-Camo Skin": {
     "Type": "Weapon Skin",
-    "Description": "As no Zundi weapons survive from the Old War this formidable pistol skin was created to honor them. Stout, distinctive and intimidating it is a reminder of times past.",
-    "Link": "Zundi Pistol Skin",
-    "ItemCompatibility": "Pistol",
+    "Description": "Forest camouflage skin for the Soma.",
+    "Link": "Soma Forest-Camo Skin",
+    "ItemCompatibility": "Soma",
     "ExcludeFromCodex": false,
-    "Image": "ZundiPistolSkin.png",
-    "Name": "Zundi Pistol Skin",
-    "Introduced": "27",
-    "InternalName": "/Lotus/Upgrades/Skins/Weapons/Pistols/TnSubmachinegunPistolSkin",
-    "CodexSecret": false
-  },
-  "Karak Desert-Camo Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Desert camouflage skin for the Karak.",
-    "Link": "Karak Desert-Camo Skin",
-    "ItemCompatibility": "Karak",
-    "ExcludeFromCodex": false,
-    "Image": "KarakDesert-CamoSkin.png",
-    "Name": "Karak Desert-Camo Skin",
-    "Introduced": "24.3",
-    "InternalName": "/Lotus/Upgrades/Skins/Camo/DesertKarakSkin",
-    "CodexSecret": false
-  },
-  "Zastra Dual Dagger Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Artistry meets lethality with this elegant dual dagger skin.",
-    "Link": "Zastra Dual Dagger Skin",
-    "ItemCompatibility": "Dual Daggers",
-    "ExcludeFromCodex": false,
-    "Image": "ZastraDualDaggerSkin.png",
-    "Name": "Zastra Dual Dagger Skin",
-    "Introduced": "23.10",
-    "InternalName": "/Lotus/Upgrades/Skins/Weapons/DualDaggers/TnMilitaryDualDaggerSkin",
-    "CodexSecret": false
-  },
-  "Sonicor Elixis Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Gild the Sonicor with this intricate bronze skin.",
-    "Link": "Sonicor Elixis Skin",
-    "ItemCompatibility": "Sonicor",
-    "ExcludeFromCodex": false,
-    "Image": "SonicorElixisSkin.png",
-    "Name": "Sonicor Elixis Skin",
-    "Introduced": "22.11.2",
-    "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/ElixisSonicor",
+    "Image": "SomaForest-CamoSkin.png",
+    "Name": "Soma Forest-Camo Skin",
+    "Introduced": "11.5",
+    "InternalName": "/Lotus/Upgrades/Skins/GrineerForest/GrineerForestSoma",
     "CodexSecret": false
   },
   "Whip Wuush Skin": {
@@ -3977,15 +3966,28 @@
     "InternalName": "/Lotus/Upgrades/Skins/Camo/VulkarCamo",
     "CodexSecret": false
   },
-  "Okina Obsidian Skin": {
+  "Karak Desert-Camo Skin": {
     "Type": "Weapon Skin",
-    "Description": "A next-generation look for the Okina melee weapon.",
-    "Link": "Okina Obsidian Skin",
-    "ItemCompatibility": "Okina",
+    "Description": "Desert camouflage skin for the Karak.",
+    "Link": "Karak Desert-Camo Skin",
+    "ItemCompatibility": "Karak",
     "ExcludeFromCodex": false,
-    "Image": "OkinaObsidianSkin.png",
-    "Name": "Okina Obsidian Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Sony/PS5OkinaSkin",
+    "Image": "KarakDesert-CamoSkin.png",
+    "Name": "Karak Desert-Camo Skin",
+    "Introduced": "24.3",
+    "InternalName": "/Lotus/Upgrades/Skins/Camo/DesertKarakSkin",
+    "CodexSecret": false
+  },
+  "Ogris Nightwatch Skin": {
+    "Type": "Weapon Skin",
+    "Description": "This camouflage pattern was employed by one of the most lethally efficient Grineer corps.",
+    "Link": "Ogris Nightwatch Skin",
+    "ItemCompatibility": "Ogris",
+    "ExcludeFromCodex": false,
+    "Image": "OgrisNightwatchSkin.png",
+    "Name": "Ogris Nightwatch Skin",
+    "Introduced": "17.1",
+    "InternalName": "/Lotus/Upgrades/Skins/GrineerUrban/OgrisGrineerUrbanCamo",
     "CodexSecret": false
   },
   "Viper Obsidian Skin": {
@@ -4011,26 +4013,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Camo/ViperCamo",
     "CodexSecret": false
   },
-  "Verta Warfan Skin": {
+  "Sirocco Amp Skin": {
     "Type": "Weapon Skin",
-    "Description": "With a snap and a flutter this segmented work of art ribbons the hapless. The signature warfan skin of Garuda.",
-    "Link": "Verta Warfan Skin",
-    "ItemCompatibility": "Warfan",
-    "ExcludeFromCodex": false,
-    "Image": "VertaWarfanSkin.png",
-    "Name": "Verta Warfan Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Garuda/GarudaDeluxeWarfanSkin",
-    "CodexSecret": false
-  },
-  "Skiajati Solstice Skin": {
-    "Type": "Weapon Skin",
-    "Description": "A festive skin for the Skiajati.",
-    "Link": "Skiajati Solstice Skin",
-    "ItemCompatibility": "Skiajati",
-    "ExcludeFromCodex": false,
-    "Image": "SkiajatiSolsticeSkin.png",
-    "Name": "Skiajati Solstice Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/WinterSolstice/SolsticeSkiajatiSkin",
+    "Description": "Give the Operator Amp the rugged look of the Drifter's Sirocco pistol.",
+    "Link": "Sirocco Amp Skin",
+    "ItemCompatibility": "Amp",
+    "ExcludeFromCodex": true,
+    "Image": "Sirocco.png",
+    "Name": "Sirocco Amp Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Amp/DrifterAmpSkin",
     "CodexSecret": false
   },
   "Verv Rubico Skin": {
@@ -4044,15 +4035,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Promo/Twitch/TwitchRubicoSkin",
     "CodexSecret": false
   },
-  "Tiberon Obsidian Skin": {
+  "Sonicor Festive Skin": {
     "Type": "Weapon Skin",
-    "Description": "A next-generation look for the Tiberon Rifle.",
-    "Link": "Tiberon Obsidian Skin",
-    "ItemCompatibility": "Tiberon",
-    "ExcludeFromCodex": true,
-    "Image": "TiberonObsidianSkin.png",
-    "Name": "Tiberon Obsidian Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Sony/PS5TiberonSkin",
+    "Description": "A festive skin for the Sonicor.",
+    "Link": "Sonicor Festive Skin",
+    "ItemCompatibility": "Sonicor",
+    "ExcludeFromCodex": false,
+    "Image": "SonicorFestiveSkin.png",
+    "Name": "Sonicor Festive Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Festivities/XmasSonicor",
     "CodexSecret": false
   },
   "Veratria Blade and Whip Skin": {
@@ -4066,6 +4057,17 @@
     "InternalName": "/Lotus/Upgrades/Skins/Khora/KhoraDeluxeWhipBladeSkin",
     "CodexSecret": false
   },
+  "Verta Warfan Skin": {
+    "Type": "Weapon Skin",
+    "Description": "With a snap and a flutter this segmented work of art ribbons the hapless. The signature warfan skin of Garuda.",
+    "Link": "Verta Warfan Skin",
+    "ItemCompatibility": "Warfan",
+    "ExcludeFromCodex": false,
+    "Image": "VertaWarfanSkin.png",
+    "Name": "Verta Warfan Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Garuda/GarudaDeluxeWarfanSkin",
+    "CodexSecret": false
+  },
   "Vectis Silferer Skin": {
     "Type": "Weapon Skin",
     "Description": "A prize-winning skin for the Vectis, designed by Rekkou.",
@@ -4075,17 +4077,6 @@
     "Image": "VectisSilfererSkin.png",
     "Name": "Vectis Silferer Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Contests/LongGuns/VectisSilferer",
-    "CodexSecret": false
-  },
-  "Glaive Boomie Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Bring a little bit of Ventkid style to any Glaive with this jury-rigged skin. Chek chek?",
-    "Link": "Glaive Boomie Skin",
-    "ItemCompatibility": "Glaive (Weapon Type)",
-    "ExcludeFromCodex": false,
-    "Image": "GlaiveBoomieSkin.png",
-    "Name": "Glaive Boomie Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/SolarisUnited/SUVentkidsBoomerang",
     "CodexSecret": false
   },
   "Vectis Sharpshooter Skin": {
@@ -4099,27 +4090,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Contests/LongGuns/VectisSharpshooter",
     "CodexSecret": false
   },
-  "Shedu Day of the Dead Skin": {
+  "Scindo Manticore Skin": {
     "Type": "Weapon Skin",
-    "Description": "This festively painted skin for the Shedu transcends its morbid origins.",
-    "Link": "Shedu Day of the Dead Skin",
-    "ItemCompatibility": "Shedu",
+    "Description": "A Heavy Axe variation that grants additional damage but with a decrease in swing speed.",
+    "Link": "Scindo Manticore Skin",
+    "ItemCompatibility": "Scindo",
     "ExcludeFromCodex": false,
-    "Image": "SheduDayoftheDeadSkin.png",
-    "Name": "Shedu Day of the Dead Skin",
-    "Introduced": "40.0",
-    "InternalName": "/Lotus/Upgrades/Skins/Halloween/DOTD2025SheduSkin",
-    "CodexSecret": false
-  },
-  "Tatsu Solstice Skin": {
-    "Type": "Weapon Skin",
-    "Description": "A festive skin for the Tatsu.",
-    "Link": "Tatsu Solstice Skin",
-    "ItemCompatibility": "Tatsu",
-    "ExcludeFromCodex": false,
-    "Image": "TatsuSolsticeSkin.png",
-    "Name": "Tatsu Solstice Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/WinterSolstice/SolsticeTatsuSkin",
+    "Image": "ScindoManticoreSkin.png",
+    "Name": "Scindo Manticore Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/HeavyAxe/GrnAxe",
     "CodexSecret": false
   },
   "Vaenn Heavy Blade Skin": {
@@ -4133,17 +4112,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoTwoHandedSwordSkin",
     "CodexSecret": false
   },
-  "Dual Swords Nari & Vali Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Turn any Dual Swords weapon into a stylish sword and dagger combo with this skin.",
-    "Link": "Dual Swords Nari & Vali Skin",
-    "ItemCompatibility": "Dual Swords",
-    "ExcludeFromCodex": false,
-    "Image": "DualSwordsNari&ValiSkin.png",
-    "Name": "Dual Swords Nari & Vali Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Deluxe/LokiDeluxeDualKamas",
-    "CodexSecret": false
-  },
   "Vacis Amp Skin": {
     "Type": "Weapon Skin",
     "Description": "A custom Operator Amp skin extensively modified by House Entrati.",
@@ -4153,6 +4121,17 @@
     "Image": "VacisAmpSkin.png",
     "Name": "Vacis Amp Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Operator/Amp/EntratiAmpSkin",
+    "CodexSecret": false
+  },
+  "Glaive Boomie Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Bring a little bit of Ventkid style to any Glaive with this jury-rigged skin. Chek chek?",
+    "Link": "Glaive Boomie Skin",
+    "ItemCompatibility": "Glaive (Weapon Type)",
+    "ExcludeFromCodex": false,
+    "Image": "GlaiveBoomieSkin.png",
+    "Name": "Glaive Boomie Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/SolarisUnited/SUVentkidsBoomerang",
     "CodexSecret": false
   },
   "Two-Handed Nikana Ksara Skin": {
@@ -4166,17 +4145,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/TwoHandKatana/SWKsaraTwoHandedKatanaSkin",
     "CodexSecret": false
   },
-  "Heavy Blade Mithra Skin": {
-    "Type": "Weapon Skin",
-    "Description": "A unique heavy blade skin, designed by lukinu_u.",
-    "Link": "Heavy Blade Mithra Skin",
-    "ItemCompatibility": "Heavy Blade",
-    "ExcludeFromCodex": false,
-    "Image": "HeavyBladeMithraSkin.png",
-    "Name": "Heavy Blade Mithra Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/GreatSwords/SWMithraGreatswordSkin",
-    "CodexSecret": false
-  },
   "Two-Handed Nikana Dogma Skin": {
     "Type": "Weapon Skin",
     "Description": "A unique two-handed nikana skin, designed by Felix Leonhart.",
@@ -4186,6 +4154,17 @@
     "Image": "Two-HandedNikanaDogmaSkin.png",
     "Name": "Two-Handed Nikana Dogma Skin",
     "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/TwoHandKatana/SWDogma",
+    "CodexSecret": false
+  },
+  "Tatsu Solstice Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A festive skin for the Tatsu.",
+    "Link": "Tatsu Solstice Skin",
+    "ItemCompatibility": "Tatsu",
+    "ExcludeFromCodex": false,
+    "Image": "TatsuSolsticeSkin.png",
+    "Name": "Tatsu Solstice Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/WinterSolstice/SolsticeTatsuSkin",
     "CodexSecret": false
   },
   "Dark Split-Sword Day of the Dead Skin": {
@@ -4200,6 +4179,17 @@
     "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenDarkSplitSword",
     "CodexSecret": false
   },
+  "Dual Swords Nari & Vali Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Turn any Dual Swords weapon into a stylish sword and dagger combo with this skin.",
+    "Link": "Dual Swords Nari & Vali Skin",
+    "ItemCompatibility": "Dual Swords",
+    "ExcludeFromCodex": false,
+    "Image": "DualSwordsNari&ValiSkin.png",
+    "Name": "Dual Swords Nari & Vali Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Deluxe/LokiDeluxeDualKamas",
+    "CodexSecret": false
+  },
   "Nikana Day of the Dead Skin": {
     "Type": "Weapon Skin",
     "Description": "A morbidly festive skin for the Nikana.",
@@ -4212,50 +4202,27 @@
     "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenNikana",
     "CodexSecret": false
   },
-  "Boltor Day of the Dead Skin": {
+  "Niveus Dark Sword Skin": {
     "Type": "Weapon Skin",
-    "Description": "A morbidly festive skin for the Boltor.",
-    "Link": "Boltor Day of the Dead Skin",
-    "ItemCompatibility": "Boltor",
+    "Description": "This skin for the Dark Sword lends a glacial hue to its irradiated metal.",
+    "Link": "Niveus Dark Sword Skin",
+    "ItemCompatibility": "Dark Sword",
     "ExcludeFromCodex": false,
-    "Image": "BoltorDayOfTheDeadSkin.png",
-    "Name": "Boltor Day of the Dead Skin",
-    "Introduced": "17.9",
-    "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenBoltor",
+    "Image": "NiveusDarkSwordSkin.png",
+    "Name": "Niveus Dark Sword Skin",
+    "Introduced": "44",
+    "InternalName": "/Lotus/Upgrades/Skins/Weapons/Swords/DarkSwordDuelistSkin",
     "CodexSecret": false
   },
-  "Scindo Kuberus Skin": {
+  "Heavy Blade Mithra Skin": {
     "Type": "Weapon Skin",
-    "Description": "A prize-winning skin for the Scindo, designed by ZeroJackdaw.",
-    "Link": "Scindo Kuberus Skin",
-    "ItemCompatibility": "Scindo",
+    "Description": "A unique heavy blade skin, designed by lukinu_u.",
+    "Link": "Heavy Blade Mithra Skin",
+    "ItemCompatibility": "Heavy Blade",
     "ExcludeFromCodex": false,
-    "Image": "ScindoKuberusSkin.png",
-    "Name": "Scindo Kuberus Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Contests/Melee/ScindoKuberus",
-    "CodexSecret": false
-  },
-  "Nusku Dual Pistol Skin": {
-    "Type": "Weapon Skin",
-    "Description": "The signature pistol skin of Ember Vermillion.",
-    "Link": "Nusku Dual Pistol Skin",
-    "ItemCompatibility": "Dual Pistols",
-    "ExcludeFromCodex": false,
-    "Image": "NuskuDualPistolSkin.png",
-    "Name": "Nusku Dual Pistol Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Ember/EmberDeluxeDualPistolSkin",
-    "CodexSecret": false
-  },
-  "Soma Day of the Dead Skin II": {
-    "Type": "Weapon Skin",
-    "Description": "Celebrate the departed with this festive skin for the Soma.",
-    "Link": "Soma Day of the Dead Skin II",
-    "ItemCompatibility": "Soma",
-    "ExcludeFromCodex": false,
-    "Image": "SomaDayOfTheDeadSkinII.png",
-    "Name": "Soma Day of the Dead Skin II",
-    "Introduced": "37.0",
-    "InternalName": "/Lotus/Upgrades/Skins/Halloween/Halloween2024DOTDSomaSkin",
+    "Image": "HeavyBladeMithraSkin.png",
+    "Name": "Heavy Blade Mithra Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/GreatSwords/SWMithraGreatswordSkin",
     "CodexSecret": false
   },
   "Twin Grakatas Day of the Dead Skin": {
@@ -4292,15 +4259,51 @@
     "InternalName": "/Lotus/Upgrades/Skins/Promo/Microsoft/JadeTonkor",
     "CodexSecret": false
   },
-  "Opticor Conclave Skin": {
+  "Boltor Day of the Dead Skin": {
     "Type": "Weapon Skin",
-    "Description": "Bow to the Conclave with this weapon skin.",
-    "Link": "Opticor Conclave Skin",
-    "ItemCompatibility": "Opticor",
+    "Description": "A morbidly festive skin for the Boltor.",
+    "Link": "Boltor Day of the Dead Skin",
+    "ItemCompatibility": "Boltor",
     "ExcludeFromCodex": false,
-    "Image": "OpticorConclaveSkin.png",
-    "Name": "Opticor Conclave Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/PvP/LongGuns/PvPOpticor",
+    "Image": "BoltorDayOfTheDeadSkin.png",
+    "Name": "Boltor Day of the Dead Skin",
+    "Introduced": "17.9",
+    "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenBoltor",
+    "CodexSecret": false
+  },
+  "Scindo Kuberus Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A prize-winning skin for the Scindo, designed by ZeroJackdaw.",
+    "Link": "Scindo Kuberus Skin",
+    "ItemCompatibility": "Scindo",
+    "ExcludeFromCodex": false,
+    "Image": "ScindoKuberusSkin.png",
+    "Name": "Scindo Kuberus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Contests/Melee/ScindoKuberus",
+    "CodexSecret": false
+  },
+  "Volatile Ogris Skin": {
+    "Type": "Weapon Skin",
+    "Description": "The first generation Ogris was infamous for detonating its operators. A spectacle Vay Hek was most fond of watching. Fortunately, this skin has had safety protocols enabled.",
+    "Link": "Volatile Ogris Skin",
+    "ItemCompatibility": "Ogris",
+    "ExcludeFromCodex": false,
+    "Image": "VolatileOgrisSkin.png",
+    "Name": "Volatile Ogris Skin",
+    "Introduced": "38.5.1.1",
+    "InternalName": "/Lotus/Upgrades/Skins/Events/OgrisOldSchool",
+    "CodexSecret": false
+  },
+  "Soma Day of the Dead Skin II": {
+    "Type": "Weapon Skin",
+    "Description": "Celebrate the departed with this festive skin for the Soma.",
+    "Link": "Soma Day of the Dead Skin II",
+    "ItemCompatibility": "Soma",
+    "ExcludeFromCodex": false,
+    "Image": "SomaDayOfTheDeadSkinII.png",
+    "Name": "Soma Day of the Dead Skin II",
+    "Introduced": "37.0",
+    "InternalName": "/Lotus/Upgrades/Skins/Halloween/Halloween2024DOTDSomaSkin",
     "CodexSecret": false
   },
   "Dali Ballistica Skin": {
@@ -4334,6 +4337,51 @@
     "Image": "TonfaYamexSkin.png",
     "Name": "Tonfa Yamex Skin",
     "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Tonfa/SWYamexTonfaSkin",
+    "CodexSecret": false
+  },
+  "Kronen Conclave Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Bow to the Conclave with this weapon skin.",
+    "Link": "Kronen Conclave Skin",
+    "ItemCompatibility": "Kronen",
+    "ExcludeFromCodex": false,
+    "Image": "KronenConclaveSkin.png",
+    "Name": "Kronen Conclave Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/PvP/Melee/PvPKronen",
+    "CodexSecret": false
+  },
+  "Tipedo Conclave Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Bow to the Conclave with this weapon skin.",
+    "Link": "Tipedo Conclave Skin",
+    "ItemCompatibility": "Tipedo",
+    "ExcludeFromCodex": false,
+    "Image": "TipedoConclaveSkin.png",
+    "Name": "Tipedo Conclave Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/PvP/Melee/PvPTipedo",
+    "CodexSecret": false
+  },
+  "Tigris Tekelu Skin": {
+    "Type": "Weapon Skin",
+    "Description": "An ornate skin forged by the Tekelu School of weaponsmiths.",
+    "Link": "Tigris Tekelu Skin",
+    "ItemCompatibility": "Tigris",
+    "ExcludeFromCodex": false,
+    "Image": "TigrisTekeluSkin.png",
+    "Name": "Tigris Tekelu Skin",
+    "Introduced": "SotR 1.0",
+    "InternalName": "/Lotus/Upgrades/Skins/Ornate/OrnateTigris",
+    "CodexSecret": false
+  },
+  "Tigris Prominence Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Draw attention with the bold geometric patterns in this exclusive Tigris skin.",
+    "Link": "Tigris Prominence Skin",
+    "ItemCompatibility": "Tigris",
+    "ExcludeFromCodex": false,
+    "Image": "TigrisProminenceSkin.png",
+    "Name": "Tigris Prominence Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Promo/Twitch/TigrisTwitchSkin",
     "CodexSecret": false
   },
   "Tarock Thrown Weapon Skin": {
@@ -4392,51 +4440,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Promo/Twitch/OgrisTwitchSkin",
     "CodexSecret": false
   },
-  "Kronen Conclave Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Bow to the Conclave with this weapon skin.",
-    "Link": "Kronen Conclave Skin",
-    "ItemCompatibility": "Kronen",
-    "ExcludeFromCodex": false,
-    "Image": "KronenConclaveSkin.png",
-    "Name": "Kronen Conclave Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/PvP/Melee/PvPKronen",
-    "CodexSecret": false
-  },
-  "Tipedo Conclave Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Bow to the Conclave with this weapon skin.",
-    "Link": "Tipedo Conclave Skin",
-    "ItemCompatibility": "Tipedo",
-    "ExcludeFromCodex": false,
-    "Image": "TipedoConclaveSkin.png",
-    "Name": "Tipedo Conclave Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/PvP/Melee/PvPTipedo",
-    "CodexSecret": false
-  },
-  "Tigris Tekelu Skin": {
-    "Type": "Weapon Skin",
-    "Description": "An ornate skin forged by the Tekelu School of weaponsmiths.",
-    "Link": "Tigris Tekelu Skin",
-    "ItemCompatibility": "Tigris",
-    "ExcludeFromCodex": false,
-    "Image": "TigrisTekeluSkin.png",
-    "Name": "Tigris Tekelu Skin",
-    "Introduced": "SotR 1.0",
-    "InternalName": "/Lotus/Upgrades/Skins/Ornate/OrnateTigris",
-    "CodexSecret": false
-  },
-  "Tigris Prominence Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Draw attention with the bold geometric patterns in this exclusive Tigris skin.",
-    "Link": "Tigris Prominence Skin",
-    "ItemCompatibility": "Tigris",
-    "ExcludeFromCodex": false,
-    "Image": "TigrisProminenceSkin.png",
-    "Name": "Tigris Prominence Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Promo/Twitch/TigrisTwitchSkin",
-    "CodexSecret": false
-  },
   "Tigris Onyx Skin": {
     "Type": "Weapon Skin",
     "Description": "An elite skin for the Tigris.",
@@ -4458,6 +4461,51 @@
     "Name": "Tigris Elixis Skin",
     "Introduced": "24.1.2.1",
     "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/ElixisTigris",
+    "CodexSecret": false
+  },
+  "Tiberon Obsidian Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A next-generation look for the Tiberon Rifle.",
+    "Link": "Tiberon Obsidian Skin",
+    "ItemCompatibility": "Tiberon",
+    "ExcludeFromCodex": true,
+    "Image": "TiberonObsidianSkin.png",
+    "Name": "Tiberon Obsidian Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Sony/PS5TiberonSkin",
+    "CodexSecret": false
+  },
+  "Tiberon Elixis Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Gild the Tiberon with this intricate bronze skin.",
+    "Link": "Tiberon Elixis Skin",
+    "ItemCompatibility": "Tiberon",
+    "ExcludeFromCodex": false,
+    "Image": "TiberonElixisSkin.png",
+    "Name": "Tiberon Elixis Skin",
+    "Introduced": "28.2.0",
+    "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/ElixisTiberon",
+    "CodexSecret": false
+  },
+  "Tiandi Nikana Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Wukong Qitian’s signature Nikana skin, for use with a single blade.",
+    "Link": "Tiandi Nikana Skin",
+    "ItemCompatibility": "Nikana",
+    "ExcludeFromCodex": false,
+    "Image": "TiandiNikanaSkin.png",
+    "Name": "Tiandi Nikana Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Deluxe/WukongDeluxeBKatanaSkin",
+    "CodexSecret": false
+  },
+  "Oscira Rifle Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A bold red Rifle skin with extra panache.",
+    "Link": "Oscira Rifle Skin",
+    "ItemCompatibility": "Rifle",
+    "ExcludeFromCodex": false,
+    "Image": "OsciraRifleSkin.png",
+    "Name": "Oscira Rifle Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/NewPlayerXP/NewPlayerXPBratonSkin",
     "CodexSecret": false
   },
   "Verv Redeemer Skin": {
@@ -4482,49 +4530,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/NewPlayerXP/NewPlayerXPParisSkin",
     "CodexSecret": false
   },
-  "Tiberon Elixis Skin": {
+  "Silicai Fist Skin": {
     "Type": "Weapon Skin",
-    "Description": "Gild the Tiberon with this intricate bronze skin.",
-    "Link": "Tiberon Elixis Skin",
-    "ItemCompatibility": "Tiberon",
+    "Description": "A unique fists skin, designed by Captain Tagada and blazingcobalt",
+    "Link": "Silicai Fist Skin",
+    "ItemCompatibility": "Fist",
     "ExcludeFromCodex": false,
-    "Image": "TiberonElixisSkin.png",
-    "Name": "Tiberon Elixis Skin",
-    "Introduced": "28.2.0",
-    "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/ElixisTiberon",
-    "CodexSecret": false
-  },
-  "Paracyst Zebra Skin": {
-    "Type": "Weapon Skin",
-    "Description": "A unique skin for the Paracyst.",
-    "Link": "Paracyst Zebra Skin",
-    "ItemCompatibility": "Paracyst",
-    "ExcludeFromCodex": false,
-    "Image": "ParacystZebraSkin.png",
-    "Name": "Paracyst Zebra Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Events/InfQuantaInfestedAladV",
-    "CodexSecret": false
-  },
-  "Spira Obsidian Skin": {
-    "Type": "Weapon Skin",
-    "Description": "A next-generation skin for the Spira.",
-    "Link": "Spira Obsidian Skin",
-    "ItemCompatibility": "Spira",
-    "ExcludeFromCodex": false,
-    "Image": "SpiraObsidianSkin.png",
-    "Name": "Spira Obsidian Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Sony/ObsidianSpira",
-    "CodexSecret": false
-  },
-  "Sirocco Amp Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Give the Operator Amp the rugged look of the Drifter's Sirocco pistol.",
-    "Link": "Sirocco Amp Skin",
-    "ItemCompatibility": "Amp",
-    "ExcludeFromCodex": true,
-    "Image": "Sirocco.png",
-    "Name": "Sirocco Amp Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Amp/DrifterAmpSkin",
+    "Image": "SilicaiFistSkin.png",
+    "Name": "Silicai Fist Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Fists/SWSilicaiFistsSkin",
     "CodexSecret": false
   },
   "Daikyu Ormolu Skin": {
@@ -4539,17 +4553,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/BrassAndGold/BrassAndGoldDaikyu",
     "CodexSecret": false
   },
-  "Ninurta Claw Skin": {
-    "Type": "Weapon Skin",
-    "Description": "A unique claws skin, designed by Apollo Phoenix",
-    "Link": "Ninurta Claw Skin",
-    "ItemCompatibility": "Claws",
-    "ExcludeFromCodex": false,
-    "Image": "NinurtaClawSkin.png",
-    "Name": "Ninurta Claw Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Claws/SWNinurtaClawsSkin",
-    "CodexSecret": false
-  },
   "Sybaris Conclave Skin": {
     "Type": "Weapon Skin",
     "Description": "Bow to the Conclave with this weapon skin.",
@@ -4559,18 +4562,6 @@
     "Image": "SybarisConclaveSkin.png",
     "Name": "Sybaris Conclave Skin",
     "InternalName": "/Lotus/Upgrades/Skins/PvP/LongGuns/PvPSybaris",
-    "CodexSecret": false
-  },
-  "Basmu Day of the Dead Skin": {
-    "Type": "Weapon Skin",
-    "Description": "A morbidly festive skin for the Basmu.",
-    "Link": "Basmu Day of the Dead Skin",
-    "ItemCompatibility": "Basmu",
-    "ExcludeFromCodex": false,
-    "Image": "BasmuDayOfTheDeadSkin.png",
-    "Name": "Basmu Day of the Dead Skin",
-    "Introduced": "29.2.4",
-    "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenBasmu",
     "CodexSecret": false
   },
   "Strun Conclave Skin": {
@@ -4595,6 +4586,17 @@
     "InternalName": "/Lotus/Upgrades/Skins/Weapons/Staff/TrinityDeluxeBo",
     "CodexSecret": false
   },
+  "Ninurta Claw Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A unique claws skin, designed by Apollo Phoenix",
+    "Link": "Ninurta Claw Skin",
+    "ItemCompatibility": "Claws",
+    "ExcludeFromCodex": false,
+    "Image": "NinurtaClawSkin.png",
+    "Name": "Ninurta Claw Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Claws/SWNinurtaClawsSkin",
+    "CodexSecret": false
+  },
   "Marelok Desert-Camo Skin": {
     "Type": "Weapon Skin",
     "Description": "Desert camouflage skin for the Marelok.",
@@ -4607,15 +4609,27 @@
     "InternalName": "/Lotus/Upgrades/Skins/Camo/DesertMarelokSkin",
     "CodexSecret": false
   },
-  "Tau Dax Staff Skin": {
+  "Basmu Day of the Dead Skin": {
     "Type": "Weapon Skin",
-    "Description": "A staff skin that replicates the weapon carried by Dax Capsarii into battle as a symbol of hope for victory.",
-    "Link": "Tau Dax Staff Skin",
-    "ItemCompatibility": "Staff",
+    "Description": "A morbidly festive skin for the Basmu.",
+    "Link": "Basmu Day of the Dead Skin",
+    "ItemCompatibility": "Basmu",
     "ExcludeFromCodex": false,
-    "Image": "TauDaxStaffSkin.png",
-    "Name": "Tau Dax Staff Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Dax/DaxMageStaffSkin",
+    "Image": "BasmuDayOfTheDeadSkin.png",
+    "Name": "Basmu Day of the Dead Skin",
+    "Introduced": "29.2.4",
+    "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenBasmu",
+    "CodexSecret": false
+  },
+  "Spira Obsidian Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A next-generation skin for the Spira.",
+    "Link": "Spira Obsidian Skin",
+    "ItemCompatibility": "Spira",
+    "ExcludeFromCodex": false,
+    "Image": "SpiraObsidianSkin.png",
+    "Name": "Spira Obsidian Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Sony/ObsidianSpira",
     "CodexSecret": false
   },
   "Spira Day of the Dead Skin": {
@@ -4641,6 +4655,41 @@
     "InternalName": "/Lotus/Upgrades/Skins/Promo/Seasonal/CandyCaneEtherReaperSkin",
     "CodexSecret": false
   },
+  "Tau Dax Staff Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A staff skin that replicates the weapon carried by Dax Capsarii into battle as a symbol of hope for victory.",
+    "Link": "Tau Dax Staff Skin",
+    "ItemCompatibility": "Staff",
+    "ExcludeFromCodex": false,
+    "Image": "TauDaxStaffSkin.png",
+    "Name": "Tau Dax Staff Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Dax/DaxMageStaffSkin",
+    "CodexSecret": false
+  },
+  "Sonicor Elixis Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Gild the Sonicor with this intricate bronze skin.",
+    "Link": "Sonicor Elixis Skin",
+    "ItemCompatibility": "Sonicor",
+    "ExcludeFromCodex": false,
+    "Image": "SonicorElixisSkin.png",
+    "Name": "Sonicor Elixis Skin",
+    "Introduced": "22.11.2",
+    "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/ElixisSonicor",
+    "CodexSecret": false
+  },
+  "Sonicor Day of the Dead Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A morbidly festive skin for the Sonicor.",
+    "Link": "Sonicor Day of the Dead Skin",
+    "ItemCompatibility": "Sonicor",
+    "ExcludeFromCodex": false,
+    "Image": "SonicorDayOfTheDeadSkin.png",
+    "Name": "Sonicor Day of the Dead Skin",
+    "Introduced": "RN",
+    "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenSonicor",
+    "CodexSecret": false
+  },
   "Corinth Obsidian Skin": {
     "Type": "Weapon Skin",
     "Description": "A next-generation look for the Corinth.",
@@ -4652,15 +4701,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Sony/ObsidianCorinth",
     "CodexSecret": false
   },
-  "Sonicor Festive Skin": {
+  "Sonicor Cliona Skin": {
     "Type": "Weapon Skin",
-    "Description": "A festive skin for the Sonicor.",
-    "Link": "Sonicor Festive Skin",
+    "Description": "Banshee Soprana's signature weapon.",
+    "Link": "Sonicor Cliona Skin",
     "ItemCompatibility": "Sonicor",
     "ExcludeFromCodex": false,
-    "Image": "SonicorFestiveSkin.png",
-    "Name": "Sonicor Festive Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Festivities/XmasSonicor",
+    "Image": "SonicorClionaSkin.png",
+    "Name": "Sonicor Cliona Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Deluxe/BansheeDeluxeSonicor",
     "CodexSecret": false
   },
   "Xoris Elixis Skin": {
@@ -4695,41 +4744,6 @@
     "Image": "NidoblastKompressaSkin.png",
     "Name": "Nidoblast Kompressa Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Yareli/KompressaDeluxeSkin",
-    "CodexSecret": false
-  },
-  "Sonicor Day of the Dead Skin": {
-    "Type": "Weapon Skin",
-    "Description": "A morbidly festive skin for the Sonicor.",
-    "Link": "Sonicor Day of the Dead Skin",
-    "ItemCompatibility": "Sonicor",
-    "ExcludeFromCodex": false,
-    "Image": "SonicorDayOfTheDeadSkin.png",
-    "Name": "Sonicor Day of the Dead Skin",
-    "Introduced": "RN",
-    "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenSonicor",
-    "CodexSecret": false
-  },
-  "Sonicor Cliona Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Banshee Soprana's signature weapon.",
-    "Link": "Sonicor Cliona Skin",
-    "ItemCompatibility": "Sonicor",
-    "ExcludeFromCodex": false,
-    "Image": "SonicorClionaSkin.png",
-    "Name": "Sonicor Cliona Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Deluxe/BansheeDeluxeSonicor",
-    "CodexSecret": false
-  },
-  "Soma Forest-Camo Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Forest camouflage skin for the Soma.",
-    "Link": "Soma Forest-Camo Skin",
-    "ItemCompatibility": "Soma",
-    "ExcludeFromCodex": false,
-    "Image": "SomaForest-CamoSkin.png",
-    "Name": "Soma Forest-Camo Skin",
-    "Introduced": "11.5",
-    "InternalName": "/Lotus/Upgrades/Skins/GrineerForest/GrineerForestSoma",
     "CodexSecret": false
   },
   "Soma Day of the Dead Skin": {
@@ -4767,17 +4781,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Camo/SobekCamo",
     "CodexSecret": false
   },
-  "Nefertym Rapier Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Unsheath your sword like a lotus in bloom.",
-    "Link": "Nefertym Rapier Skin",
-    "ItemCompatibility": "Rapier",
-    "ExcludeFromCodex": false,
-    "Image": "NefertymRapierSkin.png",
-    "Name": "Nefertym Rapier Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Weapons/Rapier/TnLotusRapierSkin",
-    "CodexSecret": false
-  },
   "Sobek Day of the Dead Skin": {
     "Type": "Weapon Skin",
     "Description": "A morbidly festive skin for the Sobek.",
@@ -4796,7 +4799,7 @@
     "Link": "Soaktron Rifle Skin",
     "ItemCompatibility": "Rifle",
     "ExcludeFromCodex": false,
-    "Image": "SoaktronRifleSkin.png",
+    "Image": "Soaktron.png",
     "Name": "Soaktron Rifle Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Weapons/Rifle/SoaktronRifleSkin",
     "CodexSecret": false
@@ -4810,6 +4813,50 @@
     "Image": "ImpaktorFistSkin.png",
     "Name": "Impaktor Fist Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Berserker/SWImpaktorFistsSkin",
+    "CodexSecret": false
+  },
+  "Nefertym Rapier Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Unsheath your sword like a lotus in bloom.",
+    "Link": "Nefertym Rapier Skin",
+    "ItemCompatibility": "Rapier",
+    "ExcludeFromCodex": false,
+    "Image": "NefertymRapierSkin.png",
+    "Name": "Nefertym Rapier Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Weapons/Rapier/TnLotusRapierSkin",
+    "CodexSecret": false
+  },
+  "Skiajati Solstice Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A festive skin for the Skiajati.",
+    "Link": "Skiajati Solstice Skin",
+    "ItemCompatibility": "Skiajati",
+    "ExcludeFromCodex": false,
+    "Image": "SkiajatiSolsticeSkin.png",
+    "Name": "Skiajati Solstice Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/WinterSolstice/SolsticeSkiajatiSkin",
+    "CodexSecret": false
+  },
+  "Skana Obsidian Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A next-generation skin for the Skana.",
+    "Link": "Skana Obsidian Skin",
+    "ItemCompatibility": "Skana",
+    "ExcludeFromCodex": false,
+    "Image": "SkanaObsidianSkin.png",
+    "Name": "Skana Obsidian Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Sony/PS4Skana",
+    "CodexSecret": false
+  },
+  "Skana Infested Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A skin for the Skana sword, designed by Dencio Aggression.",
+    "Link": "Skana Infested Skin",
+    "ItemCompatibility": "Skana",
+    "ExcludeFromCodex": false,
+    "Image": "SkanaInfestedSkin.png",
+    "Name": "Skana Infested Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Swords/SkanaInfestedSkin",
     "CodexSecret": false
   },
   "Nukor Daybreak Skin": {
@@ -4835,15 +4882,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/PvP/Pistols/PvPViper",
     "CodexSecret": false
   },
-  "Skana Obsidian Skin": {
+  "Silva & Aegis Eskhatos Skin": {
     "Type": "Weapon Skin",
-    "Description": "A next-generation skin for the Skana.",
-    "Link": "Skana Obsidian Skin",
-    "ItemCompatibility": "Skana",
+    "Description": "The flames emanating from this skin for the Silva & Aegis waver uncertainly, as though they might wish to be elsewhere.",
+    "Link": "Silva & Aegis Eskhatos Skin",
+    "ItemCompatibility": "Silva & Aegis",
     "ExcludeFromCodex": false,
-    "Image": "SkanaObsidianSkin.png",
-    "Name": "Skana Obsidian Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Sony/PS4Skana",
+    "Image": "Silva&AegisEskhatosSkin.png",
+    "Name": "Silva & Aegis Eskhatos Skin",
+    "Introduced": "40.0.5",
+    "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/EvilBaroSilvaAndAegis",
     "CodexSecret": false
   },
   "Hek Desert-Camo Skin": {
@@ -4858,15 +4906,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Camo/DesertHekSkin",
     "CodexSecret": false
   },
-  "Skana Infested Skin": {
+  "Nikana Gemini Ymir-Form Sheath": {
     "Type": "Weapon Skin",
-    "Description": "A skin for the Skana sword, designed by Dencio Aggression.",
-    "Link": "Skana Infested Skin",
-    "ItemCompatibility": "Skana",
-    "ExcludeFromCodex": false,
-    "Image": "SkanaInfestedSkin.png",
-    "Name": "Skana Infested Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Swords/SkanaInfestedSkin",
+    "Description": "The Nikana will cause the energy within the Gemini Sheath to flow like the current of river.",
+    "Link": "Nikana Gemini Ymir-Form Sheath",
+    "ItemCompatibility": "Nikana",
+    "ExcludeFromCodex": true,
+    "Image": "NikanaGeminiYmir-FormSheath.png",
+    "Name": "Nikana Gemini Ymir-Form Sheath",
+    "InternalName": "/Lotus/Upgrades/Skins/KatanaSheaths/KatanaSheathLightning",
     "CodexSecret": false
   },
   "Boar Phosphor Skin": {
@@ -4914,16 +4962,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/Dax/DaxLeverRifleSkin",
     "CodexSecret": false
   },
-  "Silva & Aegis Eskhatos Skin": {
+  "Shedu Day of the Dead Skin": {
     "Type": "Weapon Skin",
-    "Description": "The flames emanating from this skin for the Silva & Aegis waver uncertainly, as though they might wish to be elsewhere.",
-    "Link": "Silva & Aegis Eskhatos Skin",
-    "ItemCompatibility": "Silva & Aegis",
+    "Description": "This festively painted skin for the Shedu transcends its morbid origins.",
+    "Link": "Shedu Day of the Dead Skin",
+    "ItemCompatibility": "Shedu",
     "ExcludeFromCodex": false,
-    "Image": "Silva&AegisEskhatosSkin.png",
-    "Name": "Silva & Aegis Eskhatos Skin",
-    "Introduced": "40.0.5",
-    "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/EvilBaroSilvaAndAegis",
+    "Image": "SheduDayoftheDeadSkin.png",
+    "Name": "Shedu Day of the Dead Skin",
+    "Introduced": "40.0",
+    "InternalName": "/Lotus/Upgrades/Skins/Halloween/DOTD2025SheduSkin",
     "CodexSecret": false
   },
   "Arcata Riv Skin": {
@@ -4949,26 +4997,26 @@
     "InternalName": "/Lotus/Upgrades/Skins/GrineerForest/GrineerForestDualZoren",
     "CodexSecret": false
   },
-  "Nikana Gemini Ymir-Form Sheath": {
+  "Shadow Claws Prime": {
     "Type": "Weapon Skin",
-    "Description": "The Nikana will cause the energy within the Gemini Sheath to flow like the current of river.",
-    "Link": "Nikana Gemini Ymir-Form Sheath",
-    "ItemCompatibility": "Nikana",
+    "Description": "The claws of the shadowy helmsman have cast many foolish foes into the cold below.",
+    "Link": "Shadow Claws Prime",
+    "ItemCompatibility": "Shadow Claws Prime",
     "ExcludeFromCodex": true,
-    "Image": "NikanaGeminiYmir-FormSheath.png",
-    "Name": "Nikana Gemini Ymir-Form Sheath",
-    "InternalName": "/Lotus/Upgrades/Skins/KatanaSheaths/KatanaSheathLightning",
+    "Image": "ShadowClawsPrime.png",
+    "Name": "Shadow Claws Prime",
+    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothPrimeShadowClawsSkin",
     "CodexSecret": false
   },
-  "Silicai Fist Skin": {
+  "Serro Obsidian Skin": {
     "Type": "Weapon Skin",
-    "Description": "A unique fists skin, designed by Captain Tagada and blazingcobalt",
-    "Link": "Silicai Fist Skin",
-    "ItemCompatibility": "Fist",
+    "Description": "A next-generation skin for the Serro.",
+    "Link": "Serro Obsidian Skin",
+    "ItemCompatibility": "Serro",
     "ExcludeFromCodex": false,
-    "Image": "SilicaiFistSkin.png",
-    "Name": "Silicai Fist Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Fists/SWSilicaiFistsSkin",
+    "Image": "SerroObsidianSkin.png",
+    "Name": "Serro Obsidian Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Sony/ObsidianSerro",
     "CodexSecret": false
   },
   "Vasto Tekelu Skin": {
@@ -4995,50 +5043,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Starry/StarryKunai",
     "CodexSecret": false
   },
-  "Shadow Claws Prime": {
-    "Type": "Weapon Skin",
-    "Description": "The claws of the shadowy helmsman have cast many foolish foes into the cold below.",
-    "Link": "Shadow Claws Prime",
-    "ItemCompatibility": "Shadow Claws Prime",
-    "ExcludeFromCodex": true,
-    "Image": "ShadowClawsPrime.png",
-    "Name": "Shadow Claws Prime",
-    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothPrimeShadowClawsSkin",
-    "CodexSecret": false
-  },
-  "Acceltra Caduceus Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Acceltra Caduceus turns up the heat of battle.",
-    "Link": "Acceltra Caduceus Skin",
-    "ItemCompatibility": "Acceltra",
-    "ExcludeFromCodex": false,
-    "Image": "AcceltraCaduceusSkin.png",
-    "Name": "Acceltra Caduceus Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Runner/DeluxeAcceltraSkin",
-    "CodexSecret": false
-  },
-  "Serro Obsidian Skin": {
-    "Type": "Weapon Skin",
-    "Description": "A next-generation skin for the Serro.",
-    "Link": "Serro Obsidian Skin",
-    "ItemCompatibility": "Serro",
-    "ExcludeFromCodex": false,
-    "Image": "SerroObsidianSkin.png",
-    "Name": "Serro Obsidian Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Sony/ObsidianSerro",
-    "CodexSecret": false
-  },
-  "Scindo Manticore Skin": {
-    "Type": "Weapon Skin",
-    "Description": "A Heavy Axe variation that grants additional damage but with a decrease in swing speed.",
-    "Link": "Scindo Manticore Skin",
-    "ItemCompatibility": "Scindo",
-    "ExcludeFromCodex": false,
-    "Image": "ScindoManticoreSkin.png",
-    "Name": "Scindo Manticore Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/HeavyAxe/GrnAxe",
-    "CodexSecret": false
-  },
   "Scindo Day of the Dead Skin": {
     "Type": "Weapon Skin",
     "Description": "A morbidly festive skin for the Scindo.",
@@ -5051,15 +5055,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenScindo",
     "CodexSecret": false
   },
-  "Rapier Ferita Skin": {
+  "Acceltra Caduceus Skin": {
     "Type": "Weapon Skin",
-    "Description": "A unique rapier skin, designed by Hitsu San and Reil.",
-    "Link": "Rapier Ferita Skin",
-    "ItemCompatibility": "Rapier",
+    "Description": "Acceltra Caduceus turns up the heat of battle.",
+    "Link": "Acceltra Caduceus Skin",
+    "ItemCompatibility": "Acceltra",
     "ExcludeFromCodex": false,
-    "Image": "RapierFeritaSkin.png",
-    "Name": "Rapier Ferita Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Rapier/SWFeritaRapierSkin",
+    "Image": "AcceltraCaduceusSkin.png",
+    "Name": "Acceltra Caduceus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Runner/DeluxeAcceltraSkin",
     "CodexSecret": false
   },
   "Scindo Dagger-Axe Skin": {
@@ -5095,6 +5099,17 @@
     "InternalName": "/Lotus/Upgrades/Skins/Glass/GaraDeluxeSword",
     "CodexSecret": false
   },
+  "Rapier Ferita Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A unique rapier skin, designed by Hitsu San and Reil.",
+    "Link": "Rapier Ferita Skin",
+    "ItemCompatibility": "Rapier",
+    "ExcludeFromCodex": false,
+    "Image": "RapierFeritaSkin.png",
+    "Name": "Rapier Ferita Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Rapier/SWFeritaRapierSkin",
+    "CodexSecret": false
+  },
   "Renuntio Speargun Skin": {
     "Type": "Weapon Skin",
     "Description": "Renounce heresy with this signature speargun skin for Harrow Reliquary.",
@@ -5128,15 +5143,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Weapons/Staff/TnRibbonStaffSkin",
     "CodexSecret": false
   },
-  "Nusku Pistol Skin": {
+  "Dual Skana Conclave Skin": {
     "Type": "Weapon Skin",
-    "Description": "The signature pistol skin of Ember Vermillion.",
-    "Link": "Nusku Pistol Skin",
-    "ItemCompatibility": "Pistol",
-    "ExcludeFromCodex": true,
-    "Image": "NuskuPistolSkin.png",
-    "Name": "Nusku Pistol Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Ember/EmberDeluxePistolSkin",
+    "Description": "Bow to the Conclave with this weapon skin.",
+    "Link": "Dual Skana Conclave Skin",
+    "ItemCompatibility": "Dual Skana",
+    "ExcludeFromCodex": false,
+    "Image": "DualSkanaConclaveSkin.png",
+    "Name": "Dual Skana Conclave Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/PvP/Melee/PvPDualSkana",
     "CodexSecret": false
   },
   "Ravurex Gunblade Skin": {
@@ -5297,18 +5312,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Polearms/SWJotunheimPolearmSkin",
     "CodexSecret": false
   },
-  "Epitaph Raya Skin": {
-    "Type": "Weapon Skin",
-    "Description": "This skin for Sevagoth’s signature pistol balances light and darkness, beauty and death.",
-    "Link": "Epitaph Raya Skin",
-    "ItemCompatibility": "Epitaph",
-    "ExcludeFromCodex": false,
-    "Image": "EpitaphRayaSkin.png",
-    "Name": "Epitaph Raya Skin",
-    "Introduced": "38.6",
-    "InternalName": "/Lotus/Upgrades/Skins/Nightwave/CosmosEpitaphSkin",
-    "CodexSecret": false
-  },
   "Polearm Aphria Skin": {
     "Type": "Weapon Skin",
     "Description": "A unique polearm skin, designed by Arsenal.",
@@ -5320,16 +5323,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Polearms/SWAphriaPolearmSkin",
     "CodexSecret": false
   },
-  "Opticor Day of the Dead Skin": {
+  "Grakata Desert-Camo Skin": {
     "Type": "Weapon Skin",
-    "Description": "A morbidly festive skin for the Opticor.",
-    "Link": "Opticor Day of the Dead Skin",
-    "ItemCompatibility": "Opticor",
+    "Description": "Desert camouflage skin for the Grakata.",
+    "Link": "Grakata Desert-Camo Skin",
+    "ItemCompatibility": "Grakata",
     "ExcludeFromCodex": false,
-    "Image": "OpticorDayOfTheDeadSkin.png",
-    "Name": "Opticor Day of the Dead Skin",
-    "Introduced": "17.9",
-    "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenOpticor",
+    "Image": "GrakataDesert-CamoSkin.png",
+    "Name": "Grakata Desert-Camo Skin",
+    "Introduced": "9.5",
+    "InternalName": "/Lotus/Upgrades/Skins/Camo/GrakataCamo",
     "CodexSecret": false
   },
   "Perla Pistol Skin": {
@@ -5343,15 +5346,27 @@
     "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxePistolSkin",
     "CodexSecret": false
   },
-  "Oscira Longsword Skin": {
+  "Epitaph Raya Skin": {
     "Type": "Weapon Skin",
-    "Description": "Stand out from the pack with this black and red Longsword skin.",
-    "Link": "Oscira Longsword Skin",
-    "ItemCompatibility": "Sword",
+    "Description": "This skin for Sevagoth’s signature pistol balances light and darkness, beauty and death.",
+    "Link": "Epitaph Raya Skin",
+    "ItemCompatibility": "Epitaph",
     "ExcludeFromCodex": false,
-    "Image": "OsciraLongswordSkin.png",
-    "Name": "Oscira Longsword Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/NewPlayerXP/NewPlayerXPSkanaSkin",
+    "Image": "EpitaphRayaSkin.png",
+    "Name": "Epitaph Raya Skin",
+    "Introduced": "38.6",
+    "InternalName": "/Lotus/Upgrades/Skins/Nightwave/CosmosEpitaphSkin",
+    "CodexSecret": false
+  },
+  "Orthos Magesty Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A skin for the Orthos polearm, designed by prosetisen.",
+    "Link": "Orthos Magesty Skin",
+    "ItemCompatibility": "Orthos",
+    "ExcludeFromCodex": false,
+    "Image": "OrthosMagestySkin.png",
+    "Name": "Orthos Magesty Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Polearms/OrthosMagestySkin",
     "CodexSecret": false
   },
   "Pennant Obsidian Skin": {
@@ -5365,6 +5380,39 @@
     "InternalName": "/Lotus/Upgrades/Skins/Sony/ObsidianPennant",
     "CodexSecret": false
   },
+  "Paris Solstice Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A festive skin for the Paris.",
+    "Link": "Paris Solstice Skin",
+    "ItemCompatibility": "Paris",
+    "ExcludeFromCodex": false,
+    "Image": "ParisSolsticeSkin.png",
+    "Name": "Paris Solstice Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Promo/Seasonal/TennobaumParis",
+    "CodexSecret": false
+  },
+  "Hek Obsidian Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A next-generation skin for the Hek.",
+    "Link": "Hek Obsidian Skin",
+    "ItemCompatibility": "Hek",
+    "ExcludeFromCodex": false,
+    "Image": "HekObsidianSkin.png",
+    "Name": "Hek Obsidian Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Sony/ObsidianHek",
+    "CodexSecret": false
+  },
+  "Paracyst Zebra Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A unique skin for the Paracyst.",
+    "Link": "Paracyst Zebra Skin",
+    "ItemCompatibility": "Paracyst",
+    "ExcludeFromCodex": false,
+    "Image": "ParacystZebraSkin.png",
+    "Name": "Paracyst Zebra Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Events/InfQuantaInfestedAladV",
+    "CodexSecret": false
+  },
   "Ivara Skathi Artemis Bow Skin": {
     "Type": "Weapon Skin",
     "Description": "Ivara Skathi's signature bow.",
@@ -5376,15 +5424,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Deluxe/IvaraDeluxeBowSkin",
     "CodexSecret": false
   },
-  "Paris Solstice Skin": {
+  "Galatine Claymire Skin": {
     "Type": "Weapon Skin",
-    "Description": "A festive skin for the Paris.",
-    "Link": "Paris Solstice Skin",
-    "ItemCompatibility": "Paris",
+    "Description": "A skin for the Galatine greatsword, designed by novadragon01.",
+    "Link": "Galatine Claymire Skin",
+    "ItemCompatibility": "Galatine",
     "ExcludeFromCodex": false,
-    "Image": "ParisSolsticeSkin.png",
-    "Name": "Paris Solstice Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Promo/Seasonal/TennobaumParis",
+    "Image": "GalatineClaymireSkin.png",
+    "Name": "Galatine Claymire Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Swords/GalatineClaymireSkin",
     "CodexSecret": false
   },
   "Lecta Shock-Camo Skin": {
@@ -5399,15 +5447,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/Dazzle/LectaDazzleCamo",
     "CodexSecret": false
   },
-  "Hek Obsidian Skin": {
+  "Paracesis Elixis Skin": {
     "Type": "Weapon Skin",
-    "Description": "A next-generation skin for the Hek.",
-    "Link": "Hek Obsidian Skin",
-    "ItemCompatibility": "Hek",
+    "Description": "Gild the Paracesis with this intricate bronze skin.",
+    "Link": "Paracesis Elixis Skin",
+    "ItemCompatibility": "Paracesis",
     "ExcludeFromCodex": false,
-    "Image": "HekObsidianSkin.png",
-    "Name": "Hek Obsidian Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Sony/ObsidianHek",
+    "Image": "ParacesisElixisSkin.png",
+    "Name": "Paracesis Elixis Skin",
+    "Introduced": "26.0.8.1",
+    "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/ElixisBallasSword",
     "CodexSecret": false
   },
   "Tempera Amp Skin": {
@@ -5421,27 +5470,26 @@
     "InternalName": "/Lotus/Upgrades/Skins/Operator/Amp/InkSiroccoAmpSkin",
     "CodexSecret": false
   },
-  "Galatine Claymire Skin": {
+  "Oscira Longsword Skin": {
     "Type": "Weapon Skin",
-    "Description": "A skin for the Galatine greatsword, designed by novadragon01.",
-    "Link": "Galatine Claymire Skin",
-    "ItemCompatibility": "Galatine",
+    "Description": "Stand out from the pack with this black and red Longsword skin.",
+    "Link": "Oscira Longsword Skin",
+    "ItemCompatibility": "Sword",
     "ExcludeFromCodex": false,
-    "Image": "GalatineClaymireSkin.png",
-    "Name": "Galatine Claymire Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Swords/GalatineClaymireSkin",
+    "Image": "OsciraLongswordSkin.png",
+    "Name": "Oscira Longsword Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/NewPlayerXP/NewPlayerXPSkanaSkin",
     "CodexSecret": false
   },
-  "Paracesis Elixis Skin": {
+  "Orvius Dax Skin": {
     "Type": "Weapon Skin",
-    "Description": "Gild the Paracesis with this intricate bronze skin.",
-    "Link": "Paracesis Elixis Skin",
-    "ItemCompatibility": "Paracesis",
+    "Description": "This imposing glaive was once the trusted battle tool of a mighty Dax.",
+    "Link": "Orvius Dax Skin",
+    "ItemCompatibility": "Orvius",
     "ExcludeFromCodex": false,
-    "Image": "ParacesisElixisSkin.png",
-    "Name": "Paracesis Elixis Skin",
-    "Introduced": "26.0.8.1",
-    "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/ElixisBallasSword",
+    "Image": "OrviusDaxSkin.png",
+    "Name": "Orvius Dax Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Umbra/UmbraDaxGlaive",
     "CodexSecret": false
   },
   "Latron Solstice Skin": {
@@ -5455,16 +5503,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/WinterSolstice/WinterSolsticeLatron",
     "CodexSecret": false
   },
-  "Oscira Rifle Skin": {
+  "Orthos Phased Skin": {
     "Type": "Weapon Skin",
-    "Description": "A bold red Rifle skin with extra panache.",
-    "Link": "Oscira Rifle Skin",
-    "ItemCompatibility": "Rifle",
+    "Description": "The Void's corrupting energy has scarred this Orthos, leaving it permanently out of phase with conventional space.",
+    "Link": "Orthos Phased Skin",
+    "ItemCompatibility": "Orthos",
     "ExcludeFromCodex": false,
-    "Image": "OsciraRifleSkin.png",
-    "Name": "Oscira Rifle Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/NewPlayerXP/NewPlayerXPBratonSkin",
-    "CodexSecret": false
+    "Image": "OrthosPhasedSkin.png",
+    "Name": "Orthos Phased Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Events/BlackoutOrthos",
+    "CodexSecret": true
   },
   "Penta Verv Skin": {
     "Type": "Weapon Skin",
@@ -5477,15 +5525,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/Promo/Twitch/TwitchPentaSkin",
     "CodexSecret": false
   },
-  "Orvius Dax Skin": {
+  "Orthos Lunaeus Skin": {
     "Type": "Weapon Skin",
-    "Description": "This imposing glaive was once the trusted battle tool of a mighty Dax.",
-    "Link": "Orvius Dax Skin",
-    "ItemCompatibility": "Orvius",
+    "Description": "Keep the flames of tradition burning with this exquisite festival skin for the Orthos.",
+    "Link": "Orthos Lunaeus Skin",
+    "ItemCompatibility": "Orthos",
     "ExcludeFromCodex": false,
-    "Image": "OrviusDaxSkin.png",
-    "Name": "Orvius Dax Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Umbra/UmbraDaxGlaive",
+    "Image": "OrthosLunaeusSkin.png",
+    "Name": "Orthos Lunaeus Skin",
+    "Introduced": "29.0",
+    "InternalName": "/Lotus/Upgrades/Skins/LunarNewYear/Lunar2020OrthosSkin",
     "CodexSecret": false
   },
   "Latron Jade Skin": {
@@ -5509,51 +5558,6 @@
     "Name": "Ogris Rocket Launcher Skin",
     "Introduced": "29.5.7",
     "InternalName": "/Lotus/Upgrades/Skins/Weapons/UnrealTournament/OgrisRocketLauncherSkin",
-    "CodexSecret": false
-  },
-  "Orthos Phased Skin": {
-    "Type": "Weapon Skin",
-    "Description": "The Void's corrupting energy has scarred this Orthos, leaving it permanently out of phase with conventional space.",
-    "Link": "Orthos Phased Skin",
-    "ItemCompatibility": "Orthos",
-    "ExcludeFromCodex": false,
-    "Image": "OrthosPhasedSkin.png",
-    "Name": "Orthos Phased Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Events/BlackoutOrthos",
-    "CodexSecret": true
-  },
-  "Orthos Magesty Skin": {
-    "Type": "Weapon Skin",
-    "Description": "A skin for the Orthos polearm, designed by prosetisen.",
-    "Link": "Orthos Magesty Skin",
-    "ItemCompatibility": "Orthos",
-    "ExcludeFromCodex": false,
-    "Image": "OrthosMagestySkin.png",
-    "Name": "Orthos Magesty Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/Polearms/OrthosMagestySkin",
-    "CodexSecret": false
-  },
-  "Orthos Lunaeus Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Keep the flames of tradition burning with this exquisite festival skin for the Orthos.",
-    "Link": "Orthos Lunaeus Skin",
-    "ItemCompatibility": "Orthos",
-    "ExcludeFromCodex": false,
-    "Image": "OrthosLunaeusSkin.png",
-    "Name": "Orthos Lunaeus Skin",
-    "Introduced": "29.0",
-    "InternalName": "/Lotus/Upgrades/Skins/LunarNewYear/Lunar2020OrthosSkin",
-    "CodexSecret": false
-  },
-  "Daecret Tonkor Skin": {
-    "Type": "Weapon Skin",
-    "Description": "Guardians of the highest order merit a dignified look.",
-    "Link": "Daecret Tonkor Skin",
-    "ItemCompatibility": "Tonkor",
-    "ExcludeFromCodex": false,
-    "Image": "DaecretTonkorSkin.png",
-    "Name": "Daecret Tonkor Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Deluxe/ProteaDeluxeSkinTonkor",
     "CodexSecret": false
   },
   "Orthos Day of the Dead Skin": {
@@ -5590,6 +5594,51 @@
     "Name": "Opticor Elixis Skin",
     "Introduced": "22.20.2",
     "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/ElixisOpticor",
+    "CodexSecret": false
+  },
+  "Daecret Tonkor Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Guardians of the highest order merit a dignified look.",
+    "Link": "Daecret Tonkor Skin",
+    "ItemCompatibility": "Tonkor",
+    "ExcludeFromCodex": false,
+    "Image": "DaecretTonkorSkin.png",
+    "Name": "Daecret Tonkor Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Deluxe/ProteaDeluxeSkinTonkor",
+    "CodexSecret": false
+  },
+  "Opticor Day of the Dead Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A morbidly festive skin for the Opticor.",
+    "Link": "Opticor Day of the Dead Skin",
+    "ItemCompatibility": "Opticor",
+    "ExcludeFromCodex": false,
+    "Image": "OpticorDayOfTheDeadSkin.png",
+    "Name": "Opticor Day of the Dead Skin",
+    "Introduced": "17.9",
+    "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenOpticor",
+    "CodexSecret": false
+  },
+  "Opticor Conclave Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Bow to the Conclave with this weapon skin.",
+    "Link": "Opticor Conclave Skin",
+    "ItemCompatibility": "Opticor",
+    "ExcludeFromCodex": false,
+    "Image": "OpticorConclaveSkin.png",
+    "Name": "Opticor Conclave Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/PvP/LongGuns/PvPOpticor",
+    "CodexSecret": false
+  },
+  "Okina Obsidian Skin": {
+    "Type": "Weapon Skin",
+    "Description": "A next-generation look for the Okina melee weapon.",
+    "Link": "Okina Obsidian Skin",
+    "ItemCompatibility": "Okina",
+    "ExcludeFromCodex": false,
+    "Image": "OkinaObsidianSkin.png",
+    "Name": "Okina Obsidian Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Sony/PS5OkinaSkin",
     "CodexSecret": false
   },
   "Hate Day of the Dead Skin": {
@@ -5663,40 +5712,38 @@
     "InternalName": "/Lotus/Upgrades/Skins/Halloween/HalloweenImperator",
     "CodexSecret": false
   },
-  "Grakata Desert-Camo Skin": {
+  "Obex Shock-Camo Skin": {
     "Type": "Weapon Skin",
-    "Description": "Desert camouflage skin for the Grakata.",
-    "Link": "Grakata Desert-Camo Skin",
-    "ItemCompatibility": "Grakata",
+    "Description": "The Shock-Camo skin for the Obex.",
+    "Link": "Obex Shock-Camo Skin",
+    "ItemCompatibility": "Obex",
     "ExcludeFromCodex": false,
-    "Image": "GrakataDesert-CamoSkin.png",
-    "Name": "Grakata Desert-Camo Skin",
-    "Introduced": "9.5",
-    "InternalName": "/Lotus/Upgrades/Skins/Camo/GrakataCamo",
+    "Image": "ObexShock-CamoSkin.png",
+    "Name": "Obex Shock-Camo Skin",
+    "Introduced": "13",
+    "InternalName": "/Lotus/Upgrades/Skins/Dazzle/ObexDazzleCamo",
     "CodexSecret": false
   },
-  "Volatile Ogris Skin": {
+  "Nusku Pistol Skin": {
     "Type": "Weapon Skin",
-    "Description": "The first generation Ogris was infamous for detonating its operators. A spectacle Vay Hek was most fond of watching. Fortunately, this skin has had safety protocols enabled.",
-    "Link": "Volatile Ogris Skin",
-    "ItemCompatibility": "Ogris",
-    "ExcludeFromCodex": false,
-    "Image": "VolatileOgrisSkin.png",
-    "Name": "Volatile Ogris Skin",
-    "Introduced": "38.5.1.1",
-    "InternalName": "/Lotus/Upgrades/Skins/Events/OgrisOldSchool",
+    "Description": "The signature pistol skin of Ember Vermillion.",
+    "Link": "Nusku Pistol Skin",
+    "ItemCompatibility": "Pistol",
+    "ExcludeFromCodex": true,
+    "Image": "NuskuPistolSkin.png",
+    "Name": "Nusku Pistol Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Ember/EmberDeluxePistolSkin",
     "CodexSecret": false
   },
-  "Ogris Nightwatch Skin": {
+  "Nusku Dual Pistol Skin": {
     "Type": "Weapon Skin",
-    "Description": "This camouflage pattern was employed by one of the most lethally efficient Grineer corps.",
-    "Link": "Ogris Nightwatch Skin",
-    "ItemCompatibility": "Ogris",
+    "Description": "The signature pistol skin of Ember Vermillion.",
+    "Link": "Nusku Dual Pistol Skin",
+    "ItemCompatibility": "Dual Pistols",
     "ExcludeFromCodex": false,
-    "Image": "OgrisNightwatchSkin.png",
-    "Name": "Ogris Nightwatch Skin",
-    "Introduced": "17.1",
-    "InternalName": "/Lotus/Upgrades/Skins/GrineerUrban/OgrisGrineerUrbanCamo",
+    "Image": "NuskuDualPistolSkin.png",
+    "Name": "Nusku Dual Pistol Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Ember/EmberDeluxeDualPistolSkin",
     "CodexSecret": false
   },
   "Akmagnus Tekelu Skin": {
@@ -5711,16 +5758,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/Ornate/TekeluAkmagnusSkin",
     "CodexSecret": false
   },
-  "Obex Shock-Camo Skin": {
+  "Noctua Lophos": {
     "Type": "Weapon Skin",
-    "Description": "The Shock-Camo skin for the Obex.",
-    "Link": "Obex Shock-Camo Skin",
-    "ItemCompatibility": "Obex",
+    "Description": "The dark feathers of Dante Tytonis's Exalted Tome lift arcane secrets to the skies.",
+    "Link": "Noctua Lophos",
+    "ItemCompatibility": "Noctua",
     "ExcludeFromCodex": false,
-    "Image": "ObexShock-CamoSkin.png",
-    "Name": "Obex Shock-Camo Skin",
-    "Introduced": "13",
-    "InternalName": "/Lotus/Upgrades/Skins/Dazzle/ObexDazzleCamo",
+    "Image": "NoctuaLophosSkin.png",
+    "Name": "Noctua Lophos",
+    "Introduced": "43",
+    "InternalName": "/Lotus/Upgrades/Skins/Weapons/Grimoire/PagemasterDeluxeGrimoireSkin",
     "CodexSecret": false
   },
   "Ankyros Phased Skin": {
@@ -5757,27 +5804,27 @@
     "InternalName": "/Lotus/Upgrades/Skins/GrineerAssaultRifle/NintendoGrineerAssaultRifleSkin",
     "CodexSecret": false
   },
-  "Noctua Lophos": {
+  "Heavy Blade Dogma Skin": {
     "Type": "Weapon Skin",
-    "Description": "The dark feathers of Dante Tytonis's Exalted Tome lift arcane secrets to the skies.",
-    "Link": "Noctua Lophos",
-    "ItemCompatibility": "Noctua",
+    "Description": "A unique heavy blade skin, designed by Felix Leonhart.",
+    "Link": "Heavy Blade Dogma Skin",
+    "ItemCompatibility": "Heavy Blade",
     "ExcludeFromCodex": false,
-    "Image": "NoctuaLophosSkin.png",
-    "Name": "Noctua Lophos",
-    "Introduced": "43",
-    "InternalName": "/Lotus/Upgrades/Skins/Weapons/Grimoire/PagemasterDeluxeGrimoireSkin",
+    "Image": "HeavyBladeDogmaSkin.png",
+    "Name": "Heavy Blade Dogma Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/GreatSwords/SWDogmaHeavyBladeSkin",
     "CodexSecret": false
   },
-  "Dual Skana Conclave Skin": {
+  "Niveus Nepheri Skin": {
     "Type": "Weapon Skin",
-    "Description": "Bow to the Conclave with this weapon skin.",
-    "Link": "Dual Skana Conclave Skin",
-    "ItemCompatibility": "Dual Skana",
+    "Description": "The dual fang-blades of the Archon Amar, now frozen solid with chilling wrath.",
+    "Link": "Niveus Nepheri Skin",
+    "ItemCompatibility": "Nepheri",
     "ExcludeFromCodex": false,
-    "Image": "DualSkanaConclaveSkin.png",
-    "Name": "Dual Skana Conclave Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/PvP/Melee/PvPDualSkana",
+    "Image": "NiveusNepheriSkin.png",
+    "Name": "Niveus Nepheri Skin",
+    "Introduced": "44",
+    "InternalName": "/Lotus/Upgrades/Skins/Weapons/Daggers/ArchonDaggerDuelistSkin",
     "CodexSecret": false
   },
   "Nikana Tekelu Skin": {
@@ -6453,15 +6500,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/PvP/LongGuns/PvPKarak",
     "CodexSecret": false
   },
-  "Heavy Blade Dogma Skin": {
+  "Niveus Dark Dagger Skin": {
     "Type": "Weapon Skin",
-    "Description": "A unique heavy blade skin, designed by Felix Leonhart.",
-    "Link": "Heavy Blade Dogma Skin",
-    "ItemCompatibility": "Heavy Blade",
+    "Description": "The frozen elegance of this skin for the Dark Split-Sword belies its irradiated nature.",
+    "Link": "Niveus Dark Dagger Skin",
+    "ItemCompatibility": "Dark Dagger",
     "ExcludeFromCodex": false,
-    "Image": "HeavyBladeDogmaSkin.png",
-    "Name": "Heavy Blade Dogma Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/SteamWorkshop/Melee/GreatSwords/SWDogmaHeavyBladeSkin",
+    "Image": "NiveusDarkDaggerSkin.png",
+    "Name": "Niveus Dark Dagger Skin",
+    "Introduced": "44",
+    "InternalName": "/Lotus/Upgrades/Skins/Weapons/Swords/DarkDaggerDuelistSkin",
     "CodexSecret": false
   },
   "Heavy Blade Arashi Skin": {

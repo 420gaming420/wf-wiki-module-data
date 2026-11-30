@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics"
-wiki_timestamp: "2026-11-24T03:11:23Z"
+wiki_timestamp: "2026-11-29T21:41:48Z"
 ---
 
 **Cosmetics** stores all cosmetic skin items in [WARFRAME](/w/WARFRAME "WARFRAME").
@@ -83,6 +83,7 @@ local Cosmetics = require('Module:Cosmetics')
 * [Cosmetics/data/warframehelmet](/w/Module:Cosmetics/data/warframehelmet "Module:Cosmetics/data/warframehelmet")
 * [Cosmetics/data/warframeskin](/w/Module:Cosmetics/data/warframeskin "Module:Cosmetics/data/warframeskin")
 * [Cosmetics/data/weaponskin](/w/Module:Cosmetics/data/weaponskin "Module:Cosmetics/data/weaponskin")
+* [Cosmetics/data/weaponskin/doc](/w/Module:Cosmetics/data/weaponskin/doc "Module:Cosmetics/data/weaponskin/doc")
 * [Cosmetics/doc](/w/Module:Cosmetics/doc "Module:Cosmetics/doc")
 * [Cosmetics/infobox](/w/Module:Cosmetics/infobox "Module:Cosmetics/infobox")
 * [Cosmetics/userdata](/w/Module:Cosmetics/userdata "Module:Cosmetics/userdata")
@@ -123,9 +124,9 @@ local Cosmetics = require('Module:Cosmetics')
 --	@author		[[User:Cephalon Scientia|Cephalon Scientia]]
 --	@image		
 --	@require	[[Module:Cosmetics/data]]
---	@require	[[Module:Warframe/data]]
---	@require	[[Module:Weapon/data]]
---	@require	[[Module:Companion/data]]
+--	@require	[[Module:Warframes/data]]
+--	@require	[[Module:Weapons/data]]
+--	@require	[[Module:Companions/data]]
 --	@require	[[Module:Delay]]
 --	@release	beta
 --	
@@ -140,14 +141,16 @@ local CompanionData = Delay.require([[Module:Companions/data]])
 local CosmeticData = Delay.require([[Module:Cosmetics/data]])
 
 function p.buildSkinGallery(frame)
-    local itemName = frame.args["name"] or ""
-    local itemType = CosmeticData["Users"][itemName] and CosmeticData["Users"][itemName]["Type"] or nil
+    local itemName = frame.args["name"] and mw.text.decode(frame.args["name"]) or ""
+	local itemObject = WarframeData[itemName] or WeaponData[itemName] or CompanionData[itemName] or nil
+	local itemType = itemObject and (itemObject["Class"] or itemObject["Type"]) or nil	-- Class is used in Weapon data; Type is used in rest
+	if itemType == 'Glaive' or itemType == 'Nikana' or itemType == 'Machete' then itemType = itemType .. ' (Weapon Type)' end
     local skins = CosmeticData["Users"][itemName] and 
     		CosmeticData["Users"][itemName]["Equipments"]["Skin"] or {};
 	
 	-- Adding shared skins compatible with the weapon's class
-	if itemType == "Weapon" then
-		local weaponClass = WeaponData[itemName]["Class"]
+	if itemObject and itemObject["Class"] then
+		local weaponClass = itemType
 		local classSkins = CosmeticData["Users"][weaponClass] and 
 				CosmeticData["Users"][weaponClass]["Equipments"]["Skin"] or {}
 		-- table merge
@@ -165,14 +168,12 @@ function p.buildSkinGallery(frame)
     table.insert(result, "")
     for _, skinName in ipairs(skins) do
     	local skinObject = CosmeticData["Cosmetics"][skinName]
-        local line = galleryLineTemplate:format( 
-        	skinObject.Image, skinObject.Link, skinObject.Name, skinObject.Link, skinObject.Name)
+        local line = skinObject and galleryLineTemplate:format( 
+        	skinObject.Image, skinObject.Link, skinObject.Name, skinObject.Link, skinObject.Name) or
+        	("UnidentifiedItem.png|[[%s]] does not exist in [[Module:Cosmetics/data]]"):format(skinName)
         table.insert(result, line)
     end
     table.insert(result, "")
-	
-	local itemObject = WarframeData[itemName] or WeaponData[itemName] or CompanionData[itemName] or nil
-	local itemType = itemObject and (itemObject["Class"] or itemObject["Type"]) or nil	-- Class is used in Weapon data; Type is used in rest
 	
 	if (itemType and skins[itemType] ~= nil) then
 		table.insert(result, itemType.."-compatible skins")

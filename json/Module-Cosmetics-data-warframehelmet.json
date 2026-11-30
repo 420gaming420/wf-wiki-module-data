@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-28T09:57:34.680Z"
+    "converted_at": "2026-11-30T11:17:07.335Z"
   },
   "_comments": "",
   "Hildryn Sigrun Helmet": {
@@ -3413,16 +3413,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Qorvex Raxpart Helmet": {
-    "Type": "Helmet",
-    "Image": "QorvexRaxpartHelmet.png",
-    "Description": "Resist the siege.",
-    "Link": "Qorvex Raxpart Helmet",
-    "Name": "Qorvex Raxpart Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/ConcreteFrame/ConcreteFrameAltHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Zephyr Helmet": {
     "Type": "Helmet",
     "Image": "ZephyrHelmet.png",
@@ -3443,6 +3433,16 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Qorvex Raxpart Helmet": {
+    "Type": "Helmet",
+    "Image": "QorvexRaxpartHelmet.png",
+    "Description": "Resist the siege.",
+    "Link": "Qorvex Raxpart Helmet",
+    "Name": "Qorvex Raxpart Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/ConcreteFrame/ConcreteFrameAltHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Sevagoth Ezriel Helmet": {
     "Type": "Helmet",
     "Image": "SevagothEzrielHelmet.png",
@@ -3450,6 +3450,26 @@
     "Link": "Sevagoth Ezriel Helmet",
     "Name": "Sevagoth Ezriel Helmet",
     "InternalName": "/Lotus/Upgrades/Skins/Wraith/SWSevagothEzrielHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Volt Prime Helmet": {
+    "Type": "Helmet",
+    "Image": "VoltPrimeHelmet.png",
+    "Description": "The standard issue helmet for the Volt Prime Warframe.",
+    "Link": "Volt Prime Helmet",
+    "Name": "Volt Prime Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltPrimeHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Zephyr Cierzo Helmet": {
+    "Type": "Helmet",
+    "Image": "ZephyrCierzoHelmet.png",
+    "Description": "A uniquely-styled alternate helmet for Zephyr.",
+    "Link": "Zephyr Cierzo Helmet",
+    "Name": "Zephyr Cierzo Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Tengu/TenguAltHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3503,26 +3523,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Volt Voidshell Helmet": {
-    "Type": "Helmet",
-    "Image": "VoltVoidshellHelmet.png",
-    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Volt Voidshell Helmet",
-    "Name": "Volt Voidshell Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltChameleonAHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Zephyr Cierzo Helmet": {
-    "Type": "Helmet",
-    "Image": "ZephyrCierzoHelmet.png",
-    "Description": "A uniquely-styled alternate helmet for Zephyr.",
-    "Link": "Zephyr Cierzo Helmet",
-    "Name": "Zephyr Cierzo Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Tengu/TenguAltHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Oberon Obsidian Markhor Helmet": {
     "Type": "Helmet",
     "Image": "OberonObsidianMarkhorHelmet.png",
@@ -3573,6 +3573,26 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Wukong Voidshell Helmet": {
+    "Type": "Helmet",
+    "Image": "WukongVoidshellHelmet.png",
+    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "Link": "Wukong Voidshell Helmet",
+    "Name": "Wukong Voidshell Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/MonkeyKingChamelionHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Wukong Piercing Eye Helmet": {
+    "Type": "Helmet",
+    "Image": "WukongPiercingEyeHelmet.png",
+    "Description": "A helmet for the Wukong Warframe, designed by Mz-3.",
+    "Link": "Wukong Piercing Eye Helmet",
+    "Name": "Wukong Piercing Eye Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/SWPiercingEyeHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Wukong Auman Helmet": {
     "Type": "Helmet",
     "Image": "WukongAumanHelmet.png",
@@ -3593,13 +3613,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Wukong Voidshell Helmet": {
+  "Wukong Macak Helmet": {
     "Type": "Helmet",
-    "Image": "WukongVoidshellHelmet.png",
-    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Wukong Voidshell Helmet",
-    "Name": "Wukong Voidshell Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/MonkeyKingChamelionHelmet",
+    "Image": "WukongMacakHelmet.png",
+    "Description": "An alternative helmet for the Wukong Warframe.",
+    "Link": "Wukong Macak Helmet",
+    "Name": "Wukong Macak Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/MonkeyKingAltHelmetB",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3624,23 +3644,23 @@
     "InternalName": "/Lotus/Upgrades/Skins/Frost/FrostHelmetAltB",
     "CodexSecret": false
   },
-  "Wukong Piercing Eye Helmet": {
+  "Wukong Helmet": {
     "Type": "Helmet",
-    "Image": "WukongPiercingEyeHelmet.png",
-    "Description": "A helmet for the Wukong Warframe, designed by Mz-3.",
-    "Link": "Wukong Piercing Eye Helmet",
-    "Name": "Wukong Piercing Eye Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/SWPiercingEyeHelmet",
+    "Image": "WukongHelmet.png",
+    "Description": "The standard issue helmet for the Wukong Warframe.",
+    "Link": "Wukong Helmet",
+    "Name": "Wukong Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/MonkeyKingHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Wukong Macak Helmet": {
+  "Nidus Myxini Helmet": {
     "Type": "Helmet",
-    "Image": "WukongMacakHelmet.png",
-    "Description": "An alternative helmet for the Wukong Warframe.",
-    "Link": "Wukong Macak Helmet",
-    "Name": "Wukong Macak Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/MonkeyKingAltHelmetB",
+    "Image": "NidusMyxiniHelmet.png",
+    "Description": "Evolution’s nightmare. Open wide with this alternate helm for Nidus.",
+    "Link": "Nidus Myxini Helmet",
+    "Name": "Nidus Myxini Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Infestation/NidusAltHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3651,46 +3671,6 @@
     "Link": "Nezha Empyrean Helmet",
     "Name": "Nezha Empyrean Helmet",
     "InternalName": "/Lotus/Upgrades/Skins/Nezha/NezhaDeluxeHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Mesa Presidio Helmet": {
-    "Type": "Helmet",
-    "Image": "MesaPresidioHelmet.png",
-    "Description": "Mesa Presidio's signature helmet.",
-    "Link": "Mesa Presidio Helmet",
-    "Name": "Mesa Presidio Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Wisp Dex Helmet": {
-    "Type": "Helmet",
-    "Image": "WispDexHelmet.png",
-    "Description": "Open the gate to Tenno history with this commemorative helmet for Wisp.",
-    "Link": "Wisp Dex Helmet",
-    "Name": "Wisp Dex Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Wisp/DexWispHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Gauss Prime Helmet": {
-    "Type": "Helmet",
-    "Image": "GaussPrimeHelmet.png",
-    "Description": "The standard issue helmet for the Gauss Prime Warframe.",
-    "Link": "Gauss Prime Helmet",
-    "Name": "Gauss Prime Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Runner/GaussPrimeHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Frost Prime Helmet": {
-    "Type": "Helmet",
-    "Image": "FrostPrimeHelmet.png",
-    "Description": "The standard issue helmet for the Frost Prime Warframe.",
-    "Link": "Frost Prime Helmet",
-    "Name": "Frost Prime Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Frost/FrostPrimeHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3714,13 +3694,53 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Volt Amp Helmet": {
+  "Gauss Prime Helmet": {
     "Type": "Helmet",
-    "Image": "VoltAmpHelmet.png",
-    "Description": "A helmet designed to match the Volt Amp Skin, designed by Faven_PS.",
-    "Link": "Volt Amp Helmet",
-    "Name": "Volt Amp Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWROneVoltHelmet",
+    "Image": "GaussPrimeHelmet.png",
+    "Description": "The standard issue helmet for the Gauss Prime Warframe.",
+    "Link": "Gauss Prime Helmet",
+    "Name": "Gauss Prime Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Runner/GaussPrimeHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Frost Prime Helmet": {
+    "Type": "Helmet",
+    "Image": "FrostPrimeHelmet.png",
+    "Description": "The standard issue helmet for the Frost Prime Warframe.",
+    "Link": "Frost Prime Helmet",
+    "Name": "Frost Prime Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Frost/FrostPrimeHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Vauban Phased Helmet": {
+    "Type": "Helmet",
+    "Image": "VaubanPhasedHelmet.png",
+    "Description": "The Void's corrupting energy has scarred this Warframe helmet, leaving it permanently out of phase with conventional space.",
+    "Link": "Vauban Phased Helmet",
+    "Name": "Vauban Phased Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Trapper/VaubanVoidSkinHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Wisp Dex Helmet": {
+    "Type": "Helmet",
+    "Image": "WispDexHelmet.png",
+    "Description": "Open the gate to Tenno history with this commemorative helmet for Wisp.",
+    "Link": "Wisp Dex Helmet",
+    "Name": "Wisp Dex Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Wisp/DexWispHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Wisp Damas Helmet": {
+    "Type": "Helmet",
+    "Image": "WispDamasHelmet.png",
+    "Description": "A helmet for the Wisp Warframe, designed by FrellingHazmot.",
+    "Link": "Wisp Damas Helmet",
+    "Name": "Wisp Damas Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Wisp/SWDamasHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3764,13 +3784,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Wisp Damas Helmet": {
+  "Vauban Helmet": {
     "Type": "Helmet",
-    "Image": "WispDamasHelmet.png",
-    "Description": "A helmet for the Wisp Warframe, designed by FrellingHazmot.",
-    "Link": "Wisp Damas Helmet",
-    "Name": "Wisp Damas Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Wisp/SWDamasHelmet",
+    "Image": "VaubanHelmet.png",
+    "Description": "The standard issue helmet for the Vauban Warframe.",
+    "Link": "Vauban Helmet",
+    "Name": "Vauban Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Trapper/TrapperDefaultHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3784,33 +3804,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nidus Myxini Helmet": {
+  "Volt Voidshell Helmet": {
     "Type": "Helmet",
-    "Image": "NidusMyxiniHelmet.png",
-    "Description": "Evolution’s nightmare. Open wide with this alternate helm for Nidus.",
-    "Link": "Nidus Myxini Helmet",
-    "Name": "Nidus Myxini Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Infestation/NidusAltHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Ivara Zirastra Helmet": {
-    "Type": "Helmet",
-    "Image": "IvaraZirastraHelmet.png",
-    "Description": "An alternate helmet for Ivara.",
-    "Link": "Ivara Zirastra Helmet",
-    "Name": "Ivara Zirastra Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Ranger/RangerAlt02Helmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Zephyr Graxx Helmet": {
-    "Type": "Helmet",
-    "Image": "ZephyrGraxxHelmet.png",
-    "Description": "A helmet for the Zephyr Warframe, designed by Faven.",
-    "Link": "Zephyr Graxx Helmet",
-    "Name": "Zephyr Graxx Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Tengu/SWZephyrGraxxHelmet",
+    "Image": "VoltVoidshellHelmet.png",
+    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "Link": "Volt Voidshell Helmet",
+    "Name": "Volt Voidshell Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltChameleonAHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3824,13 +3824,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Volt Prime Helmet": {
+  "Zephyr Graxx Helmet": {
     "Type": "Helmet",
-    "Image": "VoltPrimeHelmet.png",
-    "Description": "The standard issue helmet for the Volt Prime Warframe.",
-    "Link": "Volt Prime Helmet",
-    "Name": "Volt Prime Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltPrimeHelmet",
+    "Image": "ZephyrGraxxHelmet.png",
+    "Description": "A helmet for the Zephyr Warframe, designed by Faven.",
+    "Link": "Zephyr Graxx Helmet",
+    "Name": "Zephyr Graxx Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Tengu/SWZephyrGraxxHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3864,6 +3864,26 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Volt Arrester Helmet": {
+    "Type": "Helmet",
+    "Image": "VoltArresterHelmet.png",
+    "Description": "A helmet for the Volt Warframe, designed by Rekkou.",
+    "Link": "Volt Arrester Helmet",
+    "Name": "Volt Arrester Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWArresterVoltHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Volt Amp Helmet": {
+    "Type": "Helmet",
+    "Image": "VoltAmpHelmet.png",
+    "Description": "A helmet designed to match the Volt Amp Skin, designed by Faven_PS.",
+    "Link": "Volt Amp Helmet",
+    "Name": "Volt Amp Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWROneVoltHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Nyx Helmet": {
     "Type": "Helmet",
     "Image": "NyxHelmet.png",
@@ -3894,13 +3914,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Volt Arrester Helmet": {
+  "Ivara Zirastra Helmet": {
     "Type": "Helmet",
-    "Image": "VoltArresterHelmet.png",
-    "Description": "A helmet for the Volt Warframe, designed by Rekkou.",
-    "Link": "Volt Arrester Helmet",
-    "Name": "Volt Arrester Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWArresterVoltHelmet",
+    "Image": "IvaraZirastraHelmet.png",
+    "Description": "An alternate helmet for Ivara.",
+    "Link": "Ivara Zirastra Helmet",
+    "Name": "Ivara Zirastra Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Ranger/RangerAlt02Helmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4055,26 +4075,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Vauban Phased Helmet": {
-    "Type": "Helmet",
-    "Image": "VaubanPhasedHelmet.png",
-    "Description": "The Void's corrupting energy has scarred this Warframe helmet, leaving it permanently out of phase with conventional space.",
-    "Link": "Vauban Phased Helmet",
-    "Name": "Vauban Phased Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Trapper/VaubanVoidSkinHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Vauban Helmet": {
-    "Type": "Helmet",
-    "Image": "VaubanHelmet.png",
-    "Description": "The standard issue helmet for the Vauban Warframe.",
-    "Link": "Vauban Helmet",
-    "Name": "Vauban Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Trapper/TrapperDefaultHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Vauban Gambit Helmet": {
     "Type": "Helmet",
     "Image": "VaubanGambitHelmet.png",
@@ -4082,16 +4082,6 @@
     "Link": "Vauban Gambit Helmet",
     "Name": "Vauban Gambit Helmet",
     "InternalName": "/Lotus/Upgrades/Skins/Trapper/TrapperHelmetAltBStatless",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Banshee Helmet": {
-    "Type": "Helmet",
-    "Image": "BansheeHelmet.png",
-    "Description": "The standard issue helmet for the Banshee Warframe.",
-    "Link": "Banshee Helmet",
-    "Name": "Banshee Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Decree/DecreeHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4115,6 +4105,16 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Banshee Helmet": {
+    "Type": "Helmet",
+    "Image": "BansheeHelmet.png",
+    "Description": "The standard issue helmet for the Banshee Warframe.",
+    "Link": "Banshee Helmet",
+    "Name": "Banshee Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Decree/DecreeHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Valkyr Kara Helmet": {
     "Type": "Helmet",
     "Image": "ValkyrKaraHelmet.png",
@@ -4122,16 +4122,6 @@
     "Link": "Valkyr Kara Helmet",
     "Name": "Valkyr Kara Helmet",
     "InternalName": "/Lotus/Upgrades/Skins/Berserker/ValkyrAltBHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Gara Adora Helmet": {
-    "Type": "Helmet",
-    "Image": "GaraAdoraHelmet.png",
-    "Description": "A helmet for the Gara Warframe, designed by That1Cactus and blazingcobalt.",
-    "Link": "Gara Adora Helmet",
-    "Name": "Gara Adora Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Glass/SWGaraAdoraHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4155,13 +4145,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Khora Laveau Helmet": {
+  "Gara Adora Helmet": {
     "Type": "Helmet",
-    "Image": "KhoraLaveauHelmet.png",
-    "Description": "A helmet for the Khora Warframe, designed by Volkovyi and led2012.",
-    "Link": "Khora Laveau Helmet",
-    "Name": "Khora Laveau Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Khora/SWLaveauHelmet",
+    "Image": "GaraAdoraHelmet.png",
+    "Description": "A helmet for the Gara Warframe, designed by That1Cactus and blazingcobalt.",
+    "Link": "Gara Adora Helmet",
+    "Name": "Gara Adora Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Glass/SWGaraAdoraHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4185,15 +4175,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Arcane Reverb Helmet": {
+  "Khora Laveau Helmet": {
     "Type": "Helmet",
-    "Description": "This helmet is worn by Banshee, and grants Max Energy Boost, with a reduction to Health.",
-    "Link": "Arcane Reverb Helmet",
+    "Image": "KhoraLaveauHelmet.png",
+    "Description": "A helmet for the Khora Warframe, designed by Volkovyi and led2012.",
+    "Link": "Khora Laveau Helmet",
+    "Name": "Khora Laveau Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Khora/SWLaveauHelmet",
     "ExcludeFromCodex": false,
-    "Image": "ArcaneReverbHelmet.png",
-    "Name": "Arcane Reverb Helmet",
-    "Tradable": true,
-    "InternalName": "/Lotus/Upgrades/Skins/Decree/DecreeAltHelmet",
     "CodexSecret": false
   },
   "Valkyr Bastet Helmet": {
@@ -4214,6 +4203,17 @@
     "Name": "Uriel Asmodion Helmet",
     "InternalName": "/Lotus/Upgrades/Skins/DemonFrame/DemonFrameAltHelmet",
     "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Arcane Reverb Helmet": {
+    "Type": "Helmet",
+    "Description": "This helmet is worn by Banshee, and grants Max Energy Boost, with a reduction to Health.",
+    "Link": "Arcane Reverb Helmet",
+    "ExcludeFromCodex": false,
+    "Image": "ArcaneReverbHelmet.png",
+    "Name": "Arcane Reverb Helmet",
+    "Tradable": true,
+    "InternalName": "/Lotus/Upgrades/Skins/Decree/DecreeAltHelmet",
     "CodexSecret": false
   },
   "Trinity Strega Helmet": {
@@ -4266,6 +4266,26 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Mag Knaita Helmet": {
+    "Type": "Helmet",
+    "Image": "MagKnaitaHelmet.png",
+    "Description": "A helmet designed to match the Mag Knaita Skin, designed by prosetisen.",
+    "Link": "Mag Knaita Helmet",
+    "Name": "Mag Knaita Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Mag/SWROneMagHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Trinity Blade Of The Lotus Helmet": {
+    "Type": "Helmet",
+    "Image": "TrinityBladeOfTheLotusHelmet.png",
+    "Description": "A helmet for the Trinity Warframe, designed by BeastBuster.",
+    "Link": "Trinity Blade Of The Lotus Helmet",
+    "Name": "Trinity Blade Of The Lotus Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Trinity/SWTrinityBotLHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Octavia Giocoso Helmet": {
     "Type": "Helmet",
     "Image": "OctaviaGiocosoHelmet.png",
@@ -4286,13 +4306,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Mag Knaita Helmet": {
+  "Trinity Aura Helmet": {
     "Type": "Helmet",
-    "Image": "MagKnaitaHelmet.png",
-    "Description": "A helmet designed to match the Mag Knaita Skin, designed by prosetisen.",
-    "Link": "Mag Knaita Helmet",
-    "Name": "Mag Knaita Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Mag/SWROneMagHelmet",
+    "Image": "TrinityAuraHelmet.png",
+    "Description": "Aura Helmet for the Trinity Warframe.",
+    "Link": "Trinity Aura Helmet",
+    "Name": "Trinity Aura Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Trinity/TrinityHelmetAltStatless",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4326,13 +4346,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Trinity Blade Of The Lotus Helmet": {
+  "Trinity Ancyra Helmet": {
     "Type": "Helmet",
-    "Image": "TrinityBladeOfTheLotusHelmet.png",
-    "Description": "A helmet for the Trinity Warframe, designed by BeastBuster.",
-    "Link": "Trinity Blade Of The Lotus Helmet",
-    "Name": "Trinity Blade Of The Lotus Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Trinity/SWTrinityBotLHelmet",
+    "Image": "TrinityAncyraHelmet.png",
+    "Description": "A helmet for the Trinity Warframe, designed by Arsenal.",
+    "Link": "Trinity Ancyra Helmet",
+    "Name": "Trinity Ancyra Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Trinity/SWAncyraHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4346,13 +4366,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Nokko/NokkoHelmet",
     "CodexSecret": false
   },
-  "Trinity Aura Helmet": {
+  "Titania Viraji Helmet": {
     "Type": "Helmet",
-    "Image": "TrinityAuraHelmet.png",
-    "Description": "Aura Helmet for the Trinity Warframe.",
-    "Link": "Trinity Aura Helmet",
-    "Name": "Trinity Aura Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Trinity/TrinityHelmetAltStatless",
+    "Image": "TitaniaVirajiHelmet.png",
+    "Description": "A helmet for the Titania Warframe, designed by malaya and blazingcobalt.",
+    "Link": "Titania Viraji Helmet",
+    "Name": "Titania Viraji Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Fairy/SWVirajiHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4373,26 +4393,6 @@
     "Link": "Nova Asuri Helmet",
     "Name": "Nova Asuri Helmet",
     "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/NovaDeluxeHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Trinity Ancyra Helmet": {
-    "Type": "Helmet",
-    "Image": "TrinityAncyraHelmet.png",
-    "Description": "A helmet for the Trinity Warframe, designed by Arsenal.",
-    "Link": "Trinity Ancyra Helmet",
-    "Name": "Trinity Ancyra Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Trinity/SWAncyraHelmet",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Titania Viraji Helmet": {
-    "Type": "Helmet",
-    "Image": "TitaniaVirajiHelmet.png",
-    "Description": "A helmet for the Titania Warframe, designed by malaya and blazingcobalt.",
-    "Link": "Titania Viraji Helmet",
-    "Name": "Titania Viraji Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Fairy/SWVirajiHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4426,16 +4426,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Rhino Thrak Helmet": {
-    "Type": "Helmet",
-    "Image": "RhinoThrakHelmet.png",
-    "Description": "Thrak Helmet for the Rhino Warframe.",
-    "Link": "Rhino Thrak Helmet",
-    "Name": "Rhino Thrak Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Rhino/RhinoHelmetAltStatless",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Titania Empress Helmet": {
     "Type": "Helmet",
     "Image": "TitaniaEmpressHelmet.png",
@@ -4456,6 +4446,16 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Rhino Thrak Helmet": {
+    "Type": "Helmet",
+    "Image": "RhinoThrakHelmet.png",
+    "Description": "Thrak Helmet for the Rhino Warframe.",
+    "Link": "Rhino Thrak Helmet",
+    "Name": "Rhino Thrak Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Rhino/RhinoHelmetAltStatless",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Styanax Agogean Helmet": {
     "Type": "Helmet",
     "Image": "StyanaxAgogeanHelmet.png",
@@ -4463,6 +4463,26 @@
     "Link": "Styanax Agogean Helmet",
     "Name": "Styanax Agogean Helmet",
     "InternalName": "/Lotus/Upgrades/Skins/Hoplite/HopliteAltCHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Styanax Raevuz Helmet": {
+    "Type": "Helmet",
+    "Image": "StyanaxRaevuzHelmet.png",
+    "Description": "A unique helmet for the Styanax Warframe, designed by malaya & Xtygian.",
+    "Link": "Styanax Raevuz Helmet",
+    "Name": "Styanax Raevuz Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Hoplite/SWRaevuzStyanaxHelmet",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Styanax Prime Helmet": {
+    "Type": "Helmet",
+    "Image": "StyanaxPrimeHelmet.png",
+    "Description": "The standard issue helmet for the Styanax Prime Warframe.",
+    "Link": "Styanax Prime Helmet",
+    "Name": "Styanax Prime Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Hoplite/StyanaxPrimeHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4476,13 +4496,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Styanax Prime Helmet": {
+  "Styanax Prime Bare Helmet": {
     "Type": "Helmet",
-    "Image": "StyanaxPrimeHelmet.png",
-    "Description": "The standard issue helmet for the Styanax Prime Warframe.",
-    "Link": "Styanax Prime Helmet",
-    "Name": "Styanax Prime Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Hoplite/StyanaxPrimeHelmet",
+    "Image": "StyanaxPrimeBareHelmet.png",
+    "Description": "Styanax Prime's helmet, stripped down and ready to enter the melee.",
+    "Link": "Styanax Prime Bare Helmet",
+    "Name": "Styanax Prime Bare Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Hoplite/StyanaxPrimeHelmetNoCloth",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4506,13 +4526,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Styanax Prime Bare Helmet": {
+  "Mesa Presidio Helmet": {
     "Type": "Helmet",
-    "Image": "StyanaxPrimeBareHelmet.png",
-    "Description": "Styanax Prime's helmet, stripped down and ready to enter the melee.",
-    "Link": "Styanax Prime Bare Helmet",
-    "Name": "Styanax Prime Bare Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Hoplite/StyanaxPrimeHelmetNoCloth",
+    "Image": "MesaPresidioHelmet.png",
+    "Description": "Mesa Presidio's signature helmet.",
+    "Link": "Mesa Presidio Helmet",
+    "Name": "Mesa Presidio Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -5747,13 +5767,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Wukong Helmet": {
+  "Styanax Huzarr Helmet": {
     "Type": "Helmet",
-    "Image": "WukongHelmet.png",
-    "Description": "The standard issue helmet for the Wukong Warframe.",
-    "Link": "Wukong Helmet",
-    "Name": "Wukong Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/MonkeyKingHelmet",
+    "Image": "StyanaxHuzarrHelmet.png",
+    "Description": "A helmet for the Styanax Warframe, designed by Lubox & _afterBRNR.",
+    "Link": "Styanax Huzarr Helmet",
+    "Name": "Styanax Huzarr Helmet",
+    "InternalName": "/Lotus/Upgrades/Skins/Hoplite/SWStyanaxHuzarrHelmet",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
