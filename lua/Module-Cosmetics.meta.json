@@ -1,13 +1,13 @@
 {
   "page": "Module:Cosmetics",
-  "wiki_timestamp": "2026-11-29T21:41:48Z",
-  "extracted_at": "2026-11-30T11:16:52.002439+00:00",
+  "wiki_timestamp": "2026-11-30T23:41:23Z",
+  "extracted_at": "2026-12-01T18:52:46.028082+00:00",
   "lua_files": [
     "Module-Cosmetics_0.lua",
     "Module-Cosmetics_1.lua"
   ],
   "lua_block_count": 2,
-  "file_size": 4330,
+  "file_size": 4203,
   "comment_count": 15,
   "status": "success"
 }

@@ -30,15 +30,12 @@ function p.buildSkinGallery(frame)
     local skins = CosmeticData["Users"][itemName] and 
     		CosmeticData["Users"][itemName]["Equipments"]["Skin"] or {};
 	
-	-- Adding shared skins compatible with the weapon's class
-	if itemObject and itemObject["Class"] then
-		local weaponClass = itemType
-		local classSkins = CosmeticData["Users"][weaponClass] and 
-				CosmeticData["Users"][weaponClass]["Equipments"]["Skin"] or {}
-		-- table merge
-		for _, skinName in ipairs(classSkins) do
-		    table.insert(skins, skinName)
-		end
+	-- Adding shared skins
+	local classSkins = CosmeticData["Users"][itemType] and 
+			CosmeticData["Users"][itemType]["Equipments"]["Skin"] or {}
+	-- table merge
+	for _, skinName in ipairs(classSkins) do
+	    table.insert(skins, skinName)
 	end
 	
     if next(skins) == nil then

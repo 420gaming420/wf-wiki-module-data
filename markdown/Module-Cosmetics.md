@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics"
-wiki_timestamp: "2026-11-29T21:41:48Z"
+wiki_timestamp: "2026-11-30T23:41:23Z"
 ---
 
 **Cosmetics** stores all cosmetic skin items in [WARFRAME](/w/WARFRAME "WARFRAME").
@@ -148,15 +148,12 @@ function p.buildSkinGallery(frame)
     local skins = CosmeticData["Users"][itemName] and 
     		CosmeticData["Users"][itemName]["Equipments"]["Skin"] or {};
 	
-	-- Adding shared skins compatible with the weapon's class
-	if itemObject and itemObject["Class"] then
-		local weaponClass = itemType
-		local classSkins = CosmeticData["Users"][weaponClass] and 
-				CosmeticData["Users"][weaponClass]["Equipments"]["Skin"] or {}
-		-- table merge
-		for _, skinName in ipairs(classSkins) do
-		    table.insert(skins, skinName)
-		end
+	-- Adding shared skins
+	local classSkins = CosmeticData["Users"][itemType] and 
+			CosmeticData["Users"][itemType]["Equipments"]["Skin"] or {}
+	-- table merge
+	for _, skinName in ipairs(classSkins) do
+	    table.insert(skins, skinName)
 	end
 	
     if next(skins) == nil then

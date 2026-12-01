@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/userdata"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/userdata"
-wiki_timestamp: "2026-11-29T19:28:07Z"
+wiki_timestamp: "2026-11-30T18:36:06Z"
 ---
 
 **Users** collection maps items to the cosmetics they can equip in the respective cosmetic slot.
@@ -1998,7 +1998,6 @@ return {
 				"Dual Daggers Standard Holster",
 			},
 			Skin = {
-				"Teng Dual Dagger Skin",
 				"Zastra Dual Dagger Skin",
 			},
 		},
@@ -2038,7 +2037,6 @@ return {
 	["Dual Pistols"] = {
 		Equipments = {
 			Skin = {
-				"Nusku Dual Pistol Skin",
 				"Perla Dual Pistol Skin",
 				"Zundi Dual Pistol Skin",
 			},
@@ -2063,7 +2061,6 @@ return {
 			},
 			Skin = {
 				"Dual Swords Cyskis Skin",
-				"Dual Swords Frysta Skin",
 				"Dual Sword Lemnas Skin",
 				"Dual Swords Lunaeus Skin",
 				"Dual Swords Nari & Vali Skin",
@@ -2684,7 +2681,7 @@ return {
 	Galatine = {
 		Equipments = {
 			Skin = {
-				"GALATINE BRONZE SKIN",
+				"Galatine Bronze Skin",
 				"Galatine Claymire Skin",
 				"Galatine Day of the Dead Skin",
 				"Galatine Magesty Skin",
@@ -4220,12 +4217,8 @@ return {
 	Machete = {
 		Equipments = {
 			Skin = {
-				"Kludgekil Machete Skin",
 				"Lunaeus Machete Skin",
-				"Machete Kuther Skin",
 				"Machete Nightwatch Skin",
-				"Machete Syachid Skin",
-				"Machete Udjyat's Serpent Skin",
 			},
 		},
 		Variants = {
@@ -4233,6 +4226,22 @@ return {
 			"Prisma Machete",
 		},
 		Type = "Weapon",
+	},
+	["Machete (Weapon Type)"] = {
+		Equipments = {
+			Holster = {
+				"Sword Left Hip Holster",
+				"Sword Right Hip Holster",
+				"Sword Standard Holster",
+			},
+			Skin = {
+				"Kludgekil Machete Skin",
+				"Machete Kuther Skin",
+				"Machete Syachid Skin",
+				"Machete Udjyat's Serpent Skin",
+			},
+		},
+		Type = "Weapon Class",
 	},
 	Mag = {
 		Equipments = {
@@ -6386,7 +6395,7 @@ return {
 				"Eklypsa Staff Skin",
 				"Lemnas Staff Skin",
 				"Oscira Staff Skin",
-				"SINGLE STAFF SKIN",
+				"Single Staff Skin",
 				"Staves Volu Skin",
 				"Tau Dax Staff Skin",
 			},

@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/weaponskin"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/weaponskin"
-wiki_timestamp: "2026-11-29T22:39:03Z"
+wiki_timestamp: "2026-11-30T18:53:53Z"
 ---
 
 ## Weapon Skin Schema
@@ -2142,15 +2142,15 @@ return {
         Name = "Gaforn Sword and Shield Skin",
         Type = "Weapon Skin"
     },
-    ["GALATINE BRONZE SKIN"] = {
+    ["Galatine Bronze Skin"] = {
         CodexSecret = false,
         Description = "This Galatine has been been laced with filaments of burnished bronze.",
         ExcludeFromCodex = true,
-        Image = "GALATINEBRONZESKIN.png",
+        Image = "GalatineBronzeSkin.png",
         InternalName = "/Lotus/Upgrades/Skins/Promo/ChangYou/CYRubedoGalatineCamo",
-        Link = "GALATINE BRONZE SKIN",
+        Link = "Galatine Bronze Skin",
         ItemCompatibility = "Galatine",
-        Name = "GALATINE BRONZE SKIN",
+        Name = "Galatine Bronze Skin",
         Type = "Weapon Skin"
     },
     ["Galatine Claymire Skin"] = {
@@ -2233,16 +2233,16 @@ return {
         Type = "Weapon Skin"
     },
 	["Gallistrix Warfan Skin"] = {
-	    CodexSecret = false,
-	    Description = "Death soars swiftly closer with Dante Tytonis' signature feathered warfan skin.",
-	    ExcludeFromCodex = false,
-	    Image = "GallistrixWarfanSkin.png",
-	    InternalName = "/Lotus/Upgrades/Skins/Pagemaster/PagemasterDeluxeWarfanSkin",
-	    Introduced = "43",
-	    Link = "Gallistrix Warfan Skin",
-	    ItemCompatibility = "Warfan",
-	    Name = "Gallistrix Warfan Skin",
-	    Type = "Weapon Skin"
+        CodexSecret = false,
+        Description = "Death soars swiftly closer with Dante Tytonis' signature feathered warfan skin.",
+        ExcludeFromCodex = false,
+        Image = "GallistrixWarfanSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Pagemaster/PagemasterDeluxeWarfanSkin",
+        Introduced = "43",
+        Link = "Gallistrix Warfan Skin",
+        ItemCompatibility = "Warfan",
+        Name = "Gallistrix Warfan Skin",
+        Type = "Weapon Skin"
 	},
     ["Gammacor Day of the Dead Skin"] = {
         CodexSecret = false,
@@ -4173,64 +4173,64 @@ return {
         Type = "Weapon Skin"
     },
     ["Niveus Dark Dagger Skin"] = {
-	    CodexSecret = false,
-	    Description = "The frozen elegance of this skin for the Dark Split-Sword belies its irradiated nature.",
-	    ExcludeFromCodex = false,
-	    Image = "NiveusDarkDaggerSkin.png",
-	    InternalName = "/Lotus/Upgrades/Skins/Weapons/Swords/DarkDaggerDuelistSkin",
-	    Introduced = "44",
-	    Link = "Niveus Dark Dagger Skin",
-	    ItemCompatibility = "Dark Dagger",
-	    Name = "Niveus Dark Dagger Skin",
-	    Type = "Weapon Skin"
+        CodexSecret = false,
+        Description = "The frozen elegance of this skin for the Dark Split-Sword belies its irradiated nature.",
+        ExcludeFromCodex = false,
+        Image = "NiveusDarkDaggerSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Weapons/Swords/DarkDaggerDuelistSkin",
+        Introduced = "44",
+        Link = "Niveus Dark Dagger Skin",
+        ItemCompatibility = "Dark Dagger",
+        Name = "Niveus Dark Dagger Skin",
+        Type = "Weapon Skin"
 	},
 	["Niveus Dark Split-Sword Skin"] = {
-	    CodexSecret = false,
-	    Description = "The frozen elegance of this skin for the Dark Split-Sword belies its irradiated nature.",
-	    ExcludeFromCodex = false,
-	    Image = "NiveusDarkSplit-SwordSkin.png",
-	    InternalName = "/Lotus/Upgrades/Skins/Weapons/Swords/DarkSplitSwordDuelistSkin",
-	    Introduced = "44",
-	    Link = "Niveus Dark Split-Sword Skin",
-	    ItemCompatibility = "Dark Split-Sword",
-	    Name = "Niveus Dark Split-Sword Skin",
-	    Type = "Weapon Skin"
+        CodexSecret = false,
+        Description = "The frozen elegance of this skin for the Dark Split-Sword belies its irradiated nature.",
+        ExcludeFromCodex = false,
+        Image = "NiveusDarkSplit-SwordSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Weapons/Swords/DarkSplitSwordDuelistSkin",
+        Introduced = "44",
+        Link = "Niveus Dark Split-Sword Skin",
+        ItemCompatibility = "Dark Split-Sword",
+        Name = "Niveus Dark Split-Sword Skin",
+        Type = "Weapon Skin"
 	},
     ["Niveus Dark Sword Skin"] = {
-	    CodexSecret = false,
-	    Description = "This skin for the Dark Sword lends a glacial hue to its irradiated metal.",
-	    ExcludeFromCodex = false,
-	    Image = "NiveusDarkSwordSkin.png",
-	    InternalName = "/Lotus/Upgrades/Skins/Weapons/Swords/DarkSwordDuelistSkin",
-	    Introduced = "44",
-	    Link = "Niveus Dark Sword Skin",
-	    ItemCompatibility = "Dark Sword",
-	    Name = "Niveus Dark Sword Skin",
-	    Type = "Weapon Skin"
+        CodexSecret = false,
+        Description = "This skin for the Dark Sword lends a glacial hue to its irradiated metal.",
+        ExcludeFromCodex = false,
+        Image = "NiveusDarkSwordSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Weapons/Swords/DarkSwordDuelistSkin",
+        Introduced = "44",
+        Link = "Niveus Dark Sword Skin",
+        ItemCompatibility = "Dark Sword",
+        Name = "Niveus Dark Sword Skin",
+        Type = "Weapon Skin"
 	},
     ["Niveus Nepheri Skin"] = {
-	    CodexSecret = false,
-	    Description = "The dual fang-blades of the Archon Amar, now frozen solid with chilling wrath.",
-	    ExcludeFromCodex = false,
-	    Image = "NiveusNepheriSkin.png",
-	    InternalName = "/Lotus/Upgrades/Skins/Weapons/Daggers/ArchonDaggerDuelistSkin",
-	    Introduced = "44",
-	    Link = "Niveus Nepheri Skin",
-	    ItemCompatibility = "Nepheri",
-	    Name = "Niveus Nepheri Skin",
-	    Type = "Weapon Skin"
+        CodexSecret = false,
+        Description = "The dual fang-blades of the Archon Amar, now frozen solid with chilling wrath.",
+        ExcludeFromCodex = false,
+        Image = "NiveusNepheriSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Weapons/Daggers/ArchonDaggerDuelistSkin",
+        Introduced = "44",
+        Link = "Niveus Nepheri Skin",
+        ItemCompatibility = "Nepheri",
+        Name = "Niveus Nepheri Skin",
+        Type = "Weapon Skin"
 	},
 	["Noctua Lophos"] = {
-	    CodexSecret = false,
-	    Description = "The dark feathers of Dante Tytonis's Exalted Tome lift arcane secrets to the skies.",
-	    ExcludeFromCodex = false,
-	    Image = "NoctuaLophosSkin.png",
-	    InternalName = "/Lotus/Upgrades/Skins/Weapons/Grimoire/PagemasterDeluxeGrimoireSkin",
-	    Introduced = "43",
-	    Link = "Noctua Lophos",
-	    ItemCompatibility = "Noctua",
-	    Name = "Noctua Lophos",
-	    Type = "Weapon Skin"
+        CodexSecret = false,
+        Description = "The dark feathers of Dante Tytonis's Exalted Tome lift arcane secrets to the skies.",
+        ExcludeFromCodex = false,
+        Image = "NoctuaLophosSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Weapons/Grimoire/PagemasterDeluxeGrimoireSkin",
+        Introduced = "43",
+        Link = "Noctua Lophos",
+        ItemCompatibility = "Noctua",
+        Name = "Noctua Lophos",
+        Type = "Weapon Skin"
 	},
     ["Nukor Day of the Dead Skin"] = {
         CodexSecret = false,
@@ -5373,7 +5373,7 @@ return {
         CodexSecret = false,
         Description = "The RixtyMOL Aklato skin.",
         ExcludeFromCodex = false,
-        Image = "RixtyMOLAklato.png",
+        Image = "AklatoRixtyMOLSkin.png",
         InternalName = "/Lotus/Upgrades/Skins/Promo/RixtyMOL/RixtyMOLAklatoSkin",
         Link = "RixtyMOL Aklato",
         ItemCompatibility = "Aklato",
@@ -5619,15 +5619,15 @@ return {
         Name = "Simulor Day of the Dead Skin",
         Type = "Weapon Skin"
     },
-    ["SINGLE STAFF SKIN"] = {
+    ["Single Staff Skin"] = {
         CodexSecret = false,
         Description = "A lone Tenno once used this staff fight back a horde of Infested.",
         ExcludeFromCodex = true,
-        Image = "SINGLESTAFFSKIN.png",
+        Image = "Cadus.png",
         InternalName = "/Lotus/Upgrades/Skins/Promo/ChangYou/CYSingleStaffSkin",
-        Link = "SINGLE STAFF SKIN",
+        Link = "Single Staff Skin",
         ItemCompatibility = "Staff",
-        Name = "SINGLE STAFF SKIN",
+        Name = "Single Staff Skin",
         Type = "Weapon Skin"
     },
     ["Sirocco Amp Skin"] = {
