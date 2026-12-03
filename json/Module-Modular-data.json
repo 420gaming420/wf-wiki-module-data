@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-08-30T18:59:07.844Z"
+    "converted_at": "2026-12-03T00:04:06.797Z"
   },
   "_comments": "-- TODO: Find out base stats of each kitgun/zaw type and change all chamber and grips to be stat multipliers instead of hard coding resultant stats\n-- * Update, according to Hotfix 28.0.5 patch notes, grips damage reduction is expressed as a vector rather than a scalar multiplier so\n--\tit may turn out that we have to \"hard code\" values\n-- TODO: Add a function to autogenerate table entries named after Kitgun/Zaw combinations (e.g. [\"Catchmoon-Gibber-Arcroid\"])\n--\tthat use the same schema as seen in M:Weapons/data. Idea is to somehow create valid M:Weapon/data entries for comparison tables.",
   "Zaw": {
@@ -805,18 +805,18 @@
       "Gaze": {
         "CritChance": 0.25,
         "Range": {
-          "Haymaker": 22,
-          "Gibber": 41,
-          "Lovetap": 25,
+          "Haymaker": 21,
+          "Gibber": 40,
+          "Lovetap": 24,
           "Ulnaris": 30,
-          "Ramble": 38
+          "Ramble": 37
         },
         "FireRate": {
-          "Haymaker": 12,
-          "Gibber": 12,
-          "Lovetap": 12,
-          "Ulnaris": 12,
-          "Ramble": 12
+          "Haymaker": 21,
+          "Gibber": 40,
+          "Lovetap": 24,
+          "Ulnaris": 30,
+          "Ramble": 37
         },
         "Multishot": 1,
         "MaxSpread": 0,
@@ -1169,10 +1169,10 @@
         },
         "FireRate": {
           "Haymaker": 12,
-          "Gibber": 12,
-          "Lovetap": 12,
-          "Ulnaris": 12,
-          "Ramble": 12
+          "Gibber": 31,
+          "Lovetap": 15,
+          "Ulnaris": 21,
+          "Ramble": 28
         },
         "Multishot": 5,
         "MaxSpread": 37,
@@ -1439,11 +1439,11 @@
           "Tremor": 16
         },
         "FireRate": {
-          "Shrewd": 12,
-          "Palmaris": 12,
-          "Brash": 12,
-          "Steadyslam": 12,
-          "Tremor": 12
+          "Shrewd": 26,
+          "Palmaris": 28,
+          "Brash": 30,
+          "Steadyslam": 20,
+          "Tremor": 16
         },
         "Multishot": 1,
         "MaxSpread": 0,
@@ -1790,11 +1790,11 @@
           "Tremor": 16
         },
         "FireRate": {
-          "Shrewd": 12,
-          "Palmaris": 12,
-          "Brash": 12,
-          "Steadyslam": 12,
-          "Tremor": 12
+          "Shrewd": 26,
+          "Palmaris": 28,
+          "Brash": 30,
+          "Steadyslam": 20,
+          "Tremor": 16
         },
         "Multishot": 1,
         "MaxSpread": 1.5,

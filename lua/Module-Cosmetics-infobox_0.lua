@@ -44,19 +44,21 @@ buildInfobox = function(frame)
 		local users = {}
 		for _, data in ipairs(cosmeticData.Users) do
 			local user
+			local userName = data.Name
 			local userType = data.Type
+			userName = (userName == 'Armor') and 'Armor (Cosmetic)' or userName
 			userType = (userType == 'Archwing' or userType == 'Necramech') and 'Warframe' or userType
 			
 			if userType == 'Warframe' or userType == 'Weapon' or userType == 'Companion' then
-				user = Tooltips.full(data.Name, userType .. 's')
+				user = Tooltips.full(userName, userType .. 's')
 			else
-				user = '[[' .. data.Name .. ']]'
+				user = '[[' .. userName .. ']]'
 			end
 			
 			if data.Variants then
 				local variants = {}
 				for i, variantEquipName in ipairs (data.Variants) do
-					local variant = variantEquipName:gsub('[-%s]*' .. data.Name:gsub('([%(%)%-])','%%%1') .. '[-%s]*', '')
+					local variant = variantEquipName:gsub('[-%s]*' .. userName:gsub('([%(%)%-])','%%%1') .. '[-%s]*', '')
 					if userType == 'Warframe' or userType == 'Weapon' or userType == 'Companion' then
 						variants[i] = Tooltips.full({ variantEquipName, userType .. 's', r=variant })
 					else

@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-10-23T07:11:43.173Z"
+    "converted_at": "2026-12-03T00:04:09.434Z"
   },
   "_comments": "",
   "Dakra Prime": {
@@ -15907,7 +15907,7 @@
       "Naramon"
     ],
     "StancePolarity": "Naramon",
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/Warfan/TnBrokenFrameWarfan/TnBrokenFramePrimeWarfanWeapon",
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/Warfan/PrimeQuassus/PrimeQuassusWeapon",
     "Slot": "Melee",
     "SlideAttack": 260,
     "WindUp": 0.5,
@@ -24420,7 +24420,7 @@
       "Naramon"
     ],
     "StancePolarity": "Naramon",
-    "InternalName": "/Lotus/Weapons/Grineer/Melee/GrnGhoulSaw/GrnKuvaGhoulSawPlayer",
+    "InternalName": "/Lotus/Weapons/Grineer/KuvaLich/Melee/Ghoulsaw/KuvaGhoulSaw",
     "Slot": "Melee",
     "SlideAttack": 422,
     "WindUp": 1,

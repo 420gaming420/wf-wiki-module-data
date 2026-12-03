@@ -1,7 +1,7 @@
 ---
 title: "Module:DamageTypes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DamageTypes/data"
-wiki_timestamp: "2026-11-29T05:02:44Z"
+wiki_timestamp: "2026-12-02T03:42:36Z"
 ---
 
 ## Contents
@@ -824,11 +824,24 @@ local DamageTypes = {
 			CSSBorderColorClass = "var(--dt-default-border-color)",
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
-			Icon = "UnidentifiedItem.png",
+			Icon = "DrifterIntrinsicCombat(xWhite).png",
 			InternalName = "PT_COUNTERED",
 			Link = "Countered",
 			Name = "Countered",
 			Status = { "(Duviri) Opens enemy up to a counter-finisher" }
+		},
+		Bind = {
+			Color = "#5d5d5d",
+			CSSBackgroundColorClass = "var(--dt-default-background-color)",
+			CSSBorderColorClass = "var(--dt-default-border-color)",
+			CSSTextColorClass = "var(--dt-default-text-color)",
+			DarkModeColor = "#d5d5d5",
+			GlyphImage = "BindGlyph.png",
+			Icon = "DmgBindSmall64.png",
+			InternalName = "PT_",
+			Link = "Damage/Bind Damage",
+			Name = "Bind",
+			Status = { "Killed enemies pull in other enemies within 5 meters" }
 		},
 		Blind = {
 			Color = "#5d5d5d",
@@ -1007,6 +1020,18 @@ local DamageTypes = {
 			Name = "Gas Cloud",
 			Status = { "Gas Cloud that deals DoT as Gas damage" },
 		},
+		Glue = {
+			Color = "#5d5d5d",
+			CSSBackgroundColorClass = "var(--dt-default-background-color)",
+			CSSBorderColorClass = "var(--dt-default-border-color)",
+			CSSTextColorClass = "var(--dt-default-text-color)",
+			DarkModeColor = "#d5d5d5",
+			Icon = "WebbedEmbraceIcon(xWhite).png",
+			InternalName = "",
+			Link = "Scyto Raknoid",
+			Name = "Glue",
+			Status = { "Slows the enemy" }
+		},
 		Ignite = {
 			Color = "#994d00",
 			ColorBackground = "#dfd0c3",
@@ -1092,6 +1117,19 @@ local DamageTypes = {
 			Name = "Lifted",
 			Status = { "Immobilized in mid-air" }
 		},
+		Marrow = {
+			Color = "#5d5d5d",
+			CSSBackgroundColorClass = "var(--dt-default-background-color)",
+			CSSBorderColorClass = "var(--dt-default-border-color)",
+			CSSTextColorClass = "var(--dt-default-text-color)",
+			DarkModeColor = "#d5d5d5",
+			GlyphImage = "MarrowGlyph.png",
+			Icon = "DmgMarrowSmall64.png",
+			InternalName = "PT_",
+			Link = "Damage/Marrow Damage",
+			Name = "Marrow",
+			Status = { "Damage dealt to the player is redirected to the afflicted enemy" }
+		},
 		Microwave = {
 			Color = "#5d5d5d",
 			CSSBackgroundColorClass = "var(--dt-default-background-color)",
@@ -1104,18 +1142,18 @@ local DamageTypes = {
 			Name = "Microwave",
 			Status = { "Enlarged body parts" }
 		},
-		-- Unclear what this actually does, as Parry uses PT_STUNNED and Duviri parries use PT_COUNTERED
+		-- May not simply be blocking, still needs further testing.
 		Parried = {
 			Color = "#5d5d5d",
 			CSSBackgroundColorClass = "var(--dt-default-background-color)",
 			CSSBorderColorClass = "var(--dt-default-border-color)",
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
-			Icon = "UnidentifiedItem.png",
+			Icon = "DrifterIntrinsicEndurance(xWhite).png",
 			InternalName = "PT_PARRIED",
-			Link = "Parry",
+			Link = "Melee#Blocking",
 			Name = "Parried",
-			Status = { "Unknown effect" }
+			Status = { "Negates damage when blocking" }
 		},
 		["PT_VOID"] = {
 			Color = "#ff0000",
@@ -1140,6 +1178,19 @@ local DamageTypes = {
 			Link = "Ragdoll",
 			Name = "Ragdoll",
 			Status = { "Ragdolls the enemy" }
+		},
+		Rend = {
+			Color = "#5d5d5d",
+			CSSBackgroundColorClass = "var(--dt-default-background-color)",
+			CSSBorderColorClass = "var(--dt-default-border-color)",
+			CSSTextColorClass = "var(--dt-default-text-color)",
+			DarkModeColor = "#d5d5d5",
+			GlyphImage = "RendGlyph.png",
+			Icon = "DmgRendSmall64.png",
+			InternalName = "PT_",
+			Link = "Damage/Rend Damage",
+			Name = "Rend",
+			Status = { "Increased odds of health orb and energy orb pickups" }
 		},
 		Scramble = {
 			Color = "#610fb3",
@@ -1199,7 +1250,6 @@ local DamageTypes = {
 			Name = "Sleep",
 			Status = { "Puts enemy to sleep, preserving their alert state and opening them to finishers" }
 		},
-		-- Unsure if PT_GLUE is associated with "Slow"
 		Slow = {
 			Color = "#5d5d5d",
 			CSSBackgroundColorClass = "var(--dt-default-background-color)",
@@ -1207,7 +1257,7 @@ local DamageTypes = {
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
 			Icon = "WebbedEmbraceIcon(xWhite).png",
-			InternalName = "PT_GLUE",
+			InternalName = "",
 			Link = "Slow",
 			Name = "Slow",
 			Status = { "Slows the enemy" }
@@ -1363,6 +1413,23 @@ local DamageTypes = {
 		} 
 	},
 	Types = {
+		Bind = {
+			Color = "#5d5d5d",
+			CSSBackgroundColorClass = "var(--dt-default-background-color)",
+			CSSBorderColorClass = "var(--dt-default-border-color)",
+			CSSTextColorClass = "var(--dt-default-text-color)",
+			DarkModeColor = "#d5d5d5",
+			GlyphImage = "BindGlyph.png",
+			Icon = "DmgBindSmall64.png",
+			InternalName = "DT_",
+			Link = "Damage/Bind Damage",
+			Name = "Bind",
+			--Negatives = { "", "" },
+			--Positives = { "", "", "" },
+			ProcInternalName = "PT_",
+			Status = { "Killed enemies pull in other enemies within 5 meters" },
+			Types = { "Impact", "Tau" } 
+		},
 		Blast = {
 			Color = "#b32a00",
 			ColorBackground = "#dfcac3",
@@ -1552,6 +1619,23 @@ local DamageTypes = {
 			Status = { "Additional Shield and Overguard Damage", "Electricity DoT on Shield/Overguard break" },
 			Types = { "Cold", "Electricity" } 
 		},
+		Marrow = {
+			Color = "#5d5d5d",
+			CSSBackgroundColorClass = "var(--dt-default-background-color)",
+			CSSBorderColorClass = "var(--dt-default-border-color)",
+			CSSTextColorClass = "var(--dt-default-text-color)",
+			DarkModeColor = "#d5d5d5",
+			GlyphImage = "MarrowGlyph.png",
+			Icon = "DmgMarrowSmall64.png",
+			InternalName = "DT_",
+			Link = "Damage/Marrow Damage",
+			Name = "Marrow",
+			--Negatives = { "", "" },
+			--Positives = { "", "", "" },
+			ProcInternalName = "PT_",
+			Status = { "Damage dealt to the player is redirected to the afflicted enemy" },
+			Types = { "Puncture", "Tau" } 
+		},
 		Puncture = {
 			Color = "#5c5247",
 			ColorBackground = "#d8d1ca",
@@ -1589,6 +1673,23 @@ local DamageTypes = {
 			Status = { "Friendly Fire" },
 			StatusNotes = { 1 },
 			Types = { "Heat", "Electricity" } 
+		},
+		Rend = {
+			Color = "#5d5d5d",
+			CSSBackgroundColorClass = "var(--dt-default-background-color)",
+			CSSBorderColorClass = "var(--dt-default-border-color)",
+			CSSTextColorClass = "var(--dt-default-text-color)",
+			DarkModeColor = "#d5d5d5",
+			GlyphImage = "RendGlyph.png",
+			Icon = "DmgRendSmall64.png",
+			InternalName = "DT_",
+			Link = "Damage/Rend Damage",
+			Name = "Rend",
+			--Negatives = { "", "" },
+			--Positives = { "", "", "" },
+			ProcInternalName = "PT_",
+			Status = { "Increased odds of health orb and energy orb pickups" },
+			Types = { "Slash", "Tau" } 
 		},
 		["Shield Drain"] = {
 			Color = "#5d5d5d",

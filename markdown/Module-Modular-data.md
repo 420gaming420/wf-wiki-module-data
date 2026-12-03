@@ -1,7 +1,7 @@
 ---
 title: "Module:Modular/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Modular/data"
-wiki_timestamp: "2026-06-22T05:27:50Z"
+wiki_timestamp: "2026-12-02T02:00:56Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [Modular Weapons](/w/Modular_Weapon "Modular Weapon") and items.
@@ -74,7 +74,7 @@ return {
 					Ulnaris = { Puncture = 7, Radiation = 11 } 
 				},
 				Disposition = 0.9,
-				FireRate = { Gibber = 12, Haymaker = 12, Lovetap = 12, Ramble = 12, Ulnaris = 12 },
+				FireRate = { Gibber = 40, Haymaker = 21, Lovetap = 24, Ramble = 37, Ulnaris = 30 },
 				IsSilent = false,
 				Magazine = {
 					GigaHighest = 113,
@@ -91,7 +91,7 @@ return {
 				Multishot = 1,
 				Name = "Gaze",
 				PunchThrough = 1,
-				Range = { Gibber = 41, Haymaker = 22, Lovetap = 25, Ramble = 38, Ulnaris = 30 },
+				Range = { Gibber = 40, Haymaker = 21, Lovetap = 24, Ramble = 37, Ulnaris = 30 },
 				StatusChance = 0.25,
 				Trigger = "Held",
 				ShotType = "Hit-Scan" 
@@ -224,7 +224,7 @@ return {
 					Ulnaris = { Impact = 2, Puncture = 4, Slash = 5, Toxin = 5 } 
 				},
 				Disposition = 1,
-				FireRate = { Gibber = 12, Haymaker = 12, Lovetap = 12, Ramble = 12, Ulnaris = 12 },
+				FireRate = { Gibber = 31, Haymaker = 12, Lovetap = 15, Ramble = 28, Ulnaris = 21 },
 				IsSilent = false,
 				Magazine = {
 					GigaHighest = 113,
@@ -476,7 +476,7 @@ return {
 					Tremor = { Radiation = 37 } 
 				},
 				Disposition = 1,
-				FireRate = { Brash = 12, Palmaris = 12, Shrewd = 12, Steadyslam = 12, Tremor = 12 },
+				FireRate = { Brash = 30, Palmaris = 28, Shrewd = 26, Steadyslam = 20, Tremor = 16 },
 				IsSilent = false,
 				Magazine = {
 					GigaHighest = 113,
@@ -626,7 +626,7 @@ return {
 					Tremor = { Impact = 6.5, Puncture = 7.5, Slash = 11.5, Toxin = 13.5 } 
 				},
 				Disposition = 0.9,
-				FireRate = { Brash = 12, Palmaris = 12, Shrewd = 12, Steadyslam = 12, Tremor = 12 },
+				FireRate = { Brash = 30, Palmaris = 28, Shrewd = 26, Steadyslam = 20, Tremor = 16 },
 				IsSilent = false,
 				Magazine = {
 					GigaHighest = 113,

@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics"
-wiki_timestamp: "2026-11-30T23:41:23Z"
+wiki_timestamp: "2026-12-02T11:50:09Z"
 ---
 
 **Cosmetics** stores all cosmetic skin items in [WARFRAME](/w/WARFRAME "WARFRAME").
@@ -140,16 +140,35 @@ local WeaponData = Delay.require([[Module:Weapons/data]])
 local CompanionData = Delay.require([[Module:Companions/data]])
 local CosmeticData = Delay.require([[Module:Cosmetics/data]])
 
+local function getWarframeData(itemName)
+    for _, data in pairs(WarframeData) do
+        local val = data[itemName]
+        if val then
+            return val
+        end
+    end
+end
+
 function p.buildSkinGallery(frame)
     local itemName = frame.args["name"] and mw.text.decode(frame.args["name"]) or ""
-	local itemObject = WarframeData[itemName] or WeaponData[itemName] or CompanionData[itemName] or nil
+	local userType = CosmeticData["Users"][itemName] and CosmeticData["Users"][itemName]["Type"] or nil
+
+	local itemObject
+	if userType == "Weapon" then
+		itemObject = WeaponData[itemName]
+	elseif userType == "Companion" then
+		itemObject = CompanionData["Companions"][itemName]
+	elseif userType ~= "Weapon Class" then
+		itemObject = getWarframeData(itemName) or WeaponData[itemName] or CompanionData["Companions"][itemName]
+	end
+
 	local itemType = itemObject and (itemObject["Class"] or itemObject["Type"]) or nil	-- Class is used in Weapon data; Type is used in rest
-	if itemType == 'Glaive' or itemType == 'Nikana' or itemType == 'Machete' then itemType = itemType .. ' (Weapon Type)' end
+	if itemType == "Glaive" or itemType == "Machete" or itemType == "Nikana" then itemType = itemType .. ' (Weapon Type)' end
     local skins = CosmeticData["Users"][itemName] and 
     		CosmeticData["Users"][itemName]["Equipments"]["Skin"] or {};
 	
 	-- Adding shared skins
-	local classSkins = CosmeticData["Users"][itemType] and 
+	local classSkins = itemName ~= itemType and CosmeticData["Users"][itemType] and 
 			CosmeticData["Users"][itemType]["Equipments"]["Skin"] or {}
 	-- table merge
 	for _, skinName in ipairs(classSkins) do
