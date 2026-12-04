@@ -1,13 +1,13 @@
 {
   "page": "Module:TennoGen/data",
-  "wiki_timestamp": "2026-10-02T22:36:48Z",
-  "extracted_at": "2026-10-03T07:47:20.639099+00:00",
+  "wiki_timestamp": "2026-12-03T19:49:43Z",
+  "extracted_at": "2026-12-04T02:57:51.544505+00:00",
   "lua_files": [
     "Module-TennoGen-data_0.lua",
     "Module-TennoGen-data_1.lua"
   ],
   "lua_block_count": 2,
-  "file_size": 170842,
+  "file_size": 170645,
   "comment_count": 0,
   "status": "success"
 }

@@ -3449,6 +3449,7 @@ return {
 				{ "Vistapa Prime Syandana", "Cosmetic", { ["Regal Aya"] = 2 } },
 				{ "Spektaka Prime Syandana", "Cosmetic", { ["Regal Aya"] = 2 } },
 				{ "Static Reactor Prime Sigil", "Cosmetic", { ["Regal Aya"] = 1 } },
+				{ "Octavia Iridos Skin", "Cosmetic", { ["Regal Aya"] = 1 } },
 				{ "Liset Spektaka Skin", "Cosmetic", 10 },
 				{ "Apis Syandana", "Cosmetic", 10 },
 				{ "Necraloid Bundle", "Cosmetic", 10 },

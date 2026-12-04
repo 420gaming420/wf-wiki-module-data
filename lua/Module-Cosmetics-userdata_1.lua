@@ -355,6 +355,7 @@ return {
 	["Arca Plasmor"] = {
 		Equipments = {
 			Skin = {
+				"Arcosolium Arca Plasmor Skin",
 				"Arca Plasmor Solstice Skin",
 			},
 		},
@@ -1945,7 +1946,6 @@ return {
 		Equipments = {
 			Skin = {
 				"Perla Dual Pistol Skin",
-				"Zundi Dual Pistol Skin",
 			},
 		},
 		Type = "Weapon Class",

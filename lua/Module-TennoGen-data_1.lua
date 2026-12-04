@@ -524,7 +524,7 @@ return {
 	["Dagger Crubbak Skin"] = {
 		Artists = { "Lubox", "Scharkie" },
 		ConsolePrice = "N/A",
-		Image = "SWRFourteenCrubbakDaggerSkin.png",
+		Image = "DaggerCrubbakSkin.png",
 		Link = "Dagger Crubbak Skin",
 		Name = "Dagger Crubbak Skin",
 		PcPrice = "$5.99",
@@ -899,12 +899,12 @@ return {
 		Description = "A unique fist skin, designed by Travelling Merchant.",
 		Type = "Weapon Skin"
     },
-    ["Fists Silicai Skin"] = {
+    ["Fist Silicai Skin"] = {
     	Artists = { "Captain Tagda","blazingcobalt" },
 		ConsolePrice = "105",
 		Image = "SilicaiFistSkin.png",
-		Link = "Fists Silicai Skin",
-		Name = "Fists Silicai Skin",
+		Link = "Fist Silicai Skin",
+		Name = "Fist Silicai Skin",
 		PcPrice = "$5.99",
 		Round = "TennoGen Fates",
 		Introduced = "37",
@@ -1071,7 +1071,7 @@ return {
 	["Galatine Claymire Skin"] = {
 		Artists = { "novadragon01" },
 		ConsolePrice = "N/A",
-		Image = "SWRPolyClaymireGalatine.png",
+		Image = "GalatineClaymireSkin.png",
 		Link = "Galatine Claymire Skin",
 		Name = "Galatine Claymire Skin",
 		PcPrice = "$5.99",
@@ -1084,7 +1084,7 @@ return {
 	["Galatine Magesty Skin"] = {
 		Artists = { "prosetisen" },
 		ConsolePrice = "105",
-		Image = "SWRElevenMagestyGalatine.png",
+		Image = "GalatineMagestySkin.png",
 		Link = "Galatine Magesty Skin",
 		Name = "Galatine Magesty Skin",
 		PcPrice = "$5.99",
@@ -1305,7 +1305,7 @@ return {
 	["Hammer Ogun Skin"] = {
 		Artists = { "Stenchfury" },
 		ConsolePrice = "105",
-		Image = "SWRThirteenHammerOgun.png",
+		Image = "HammerOgunSkin.png",
 		Link = "Hammer Ogun Skin",
 		Name = "Hammer Ogun Skin",
 		PcPrice = "$5.99",
@@ -1395,7 +1395,7 @@ return {
 	["Heavy Blade Dogma Skin"] = {
 		Artists = { "Felix Leonhart" },
 		ConsolePrice = "105",
-		Image = "SWHeavyBladeDogmaSkin.png",
+		Image = "HeavyBladeDogmaSkin.png",
 		Link = "Heavy Blade Dogma Skin",
 		Name = "Heavy Blade Dogma Skin",
 		PcPrice = "$5.99",
@@ -1421,7 +1421,7 @@ return {
 	["Heavy Blade Ion Skin"] = {
 		Artists = { "Yatus", "IgnusDei" },
 		ConsolePrice = "105",
-		Image = "SWRFourteenIonGreatswordSkin.png",
+		Image = "HeavyBladeIonSkin.png",
 		Link = "Heavy Blade Ion Skin",
 		Name = "Heavy Blade Ion Skin",
 		PcPrice = "$5.99",
@@ -1434,7 +1434,7 @@ return {
 	["Heavy Blade Karv'r Skin"] = {
 		Artists = { "Faven", "Scharkie" },
 		ConsolePrice = "105",
-		Image = "SWRFourteenKarvrGreatswordSkin.png",
+		Image = "HeavyBladeKarv'rSkin.png",
 		Link = "Heavy Blade Karv'r Skin",
 		Name = "Heavy Blade Karv'r Skin",
 		PcPrice = "$5.99",
@@ -1447,7 +1447,7 @@ return {
 	["Heavy Blade Kilzorath Skin"] = {
 		Artists = { "Arsenal" },
 		ConsolePrice = "105",
-		Image = "SWRElevenKilzorathHeavyBlade.png",
+		Image = "HeavyBladeKilzorathSkin.png",
 		Link = "Heavy Blade Kilzorath Skin",
 		Name = "Heavy Blade Kilzorath Skin",
 		PcPrice = "$5.99",
@@ -1473,7 +1473,7 @@ return {
 	["Heavy Blade Mithra Skin"] = {
 		Artists = { "lukinu_u" },
 		ConsolePrice = "105",
-		Image = "SWRElevenMithraHeavyBlade.png",
+		Image = "HeavyBladeMithraSkin.png",
 		Link = "Heavy Blade Mithra Skin",
 		Name = "Heavy Blade Mithra Skin",
 		PcPrice = "$5.99",
@@ -1486,7 +1486,7 @@ return {
 	["Heavy Blade Mizar Skin"] = {
 		Artists = { "Girtan" },
 		ConsolePrice = "105",
-		Image = "SWR18HeavyBladeMizarSkin.png",
+		Image = "HeavyBladeMizarSkin.png",
 		Link = "Heavy Blade Mizar Skin",
 		Name = "Heavy Blade Mizar Skin",
 		PcPrice = "$5.99",
@@ -1499,7 +1499,7 @@ return {
 	["Heavy Blade Obanakk Skin"] = {
 		Artists = { "VoidPunch" },
 		ConsolePrice = "105",
-		Image = "SWHeavyBladeObanakkSkin.png",
+		Image = "HeavyBladeObanakkSkin.png",
 		Link = "Heavy Blade Obanakk Skin",
 		Name = "Heavy Blade Obanakk Skin",
 		PcPrice = "$5.99",
@@ -1512,7 +1512,7 @@ return {
 	["Heavy Blade Suprema Skin"] = {
 		Artists = { "Hitsu San", "Reil" },
 		ConsolePrice = "105",
-		Image = "SWR18HeavyBladeSupremaSkin.png",
+		Image = "HeavyBladeSupremaSkin.png",
 		Link = "Heavy Blade Suprema Skin",
 		Name = "Heavy Blade Suprema Skin",
 		PcPrice = "$5.99",
@@ -1525,7 +1525,7 @@ return {
 	["Heavy Blade Tengoken Skin"] = {
 		Artists = { "BeastBuster" },
 		ConsolePrice = "105",
-		Image = "SWRElevenTengokenHeavyBlade.png",
+		Image = "HeavyBladeTengokenSkin.png",
 		Link = "Heavy Blade Tengoken Skin",
 		Name = "Heavy Blade Tengoken Skin",
 		PcPrice = "$5.99",
@@ -1774,7 +1774,7 @@ return {
 	["Jat Kittag Noxious Hammer Skin"] = {
 		Artists = { "Clyptic" },
 		ConsolePrice = "N/A",
-		Image = "SWRPolyNoxiousJatKittag.png",
+		Image = "JatKittagNoxiousHammerSkin.png",
 		Link = "Jat Kittag Noxious Hammer Skin",
 		Name = "Jat Kittag Noxious Hammer Skin",
 		PcPrice = "$5.99",
@@ -1880,7 +1880,7 @@ return {
 	["Kronen Arit Skin"] = {
 		Artists = { "Arsenal" },
 		ConsolePrice = "N/A",
-		Image = "SWRTwoKronenArit.png",
+		Image = "KronenAritSkin.png",
 		Link = "Kronen Arit Skin",
 		Name = "Kronen Arit Skin",
 		PcPrice = "$5.99",
@@ -2252,7 +2252,7 @@ return {
 	["Longsword Arit Skin"] = {
 		Artists = { "Arsenal" },
 		ConsolePrice = "105",
-		Image = "SWREightSkanaArit.png",
+		Image = "LongswordAritSkin.png",
 		Link = "Longsword Arit Skin",
 		Name = "Longsword Arit Skin",
 		PcPrice = "$5.99",
@@ -2265,7 +2265,7 @@ return {
 	["Longsword Dero Skin"] = {
 		Artists = { "lukinu_u" },
 		ConsolePrice = "105",
-		Image = "SWRElevenDeroSword.png",
+		Image = "LongswordDeroSkin.png",
 		Link = "Longsword Dero Skin",
 		Name = "Longsword Dero Skin",
 		PcPrice = "$5.99",
@@ -2278,7 +2278,7 @@ return {
 	["Longsword Eisen Skin"] = {
 		Artists = { "Rekkou" },
 		ConsolePrice = "105",
-		Image = "SWRThirteenLongswordEisen.png",
+		Image = "LongswordEisenSkin.png",
 		Link = "Longsword Eisen Skin",
 		Name = "Longsword Eisen Skin",
 		PcPrice = "$5.99",
@@ -2304,7 +2304,7 @@ return {
 	["Longsword Insidia Skin"] = {
 		Artists = { "Hitsu San", "Reil" },
 		ConsolePrice = "105",
-		Image = "SWLongswordInsidiaSkin.png",
+		Image = "LongswordInsidiaSkin.png",
 		Link = "Longsword Insidia Skin",
 		Name = "Longsword Insidia Skin",
 		PcPrice = "$5.99",
@@ -2330,7 +2330,7 @@ return {
 	["Longsword Tengushen Skin"] = {
 		Artists = { "BeastBuster" },
 		ConsolePrice = "105",
-		Image = "SWRFourteenTengushenSwordSkin.png",
+		Image = "LongswordTengushenSkin.png",
 		Link = "Longsword Tengushen Skin",
 		Name = "Longsword Tengushen Skin",
 		PcPrice = "$5.99",
@@ -2343,7 +2343,7 @@ return {
 	["Machete Kuther Skin"] = {
 		Artists = { "lukinu_u", "HEILAH" },
 		ConsolePrice = "105",
-		Image = "SWKutherMacheteSkin.png",
+		Image = "MacheteKutherSkin.png",
 		Link = "Machete Kuther Skin",
 		Name = "Machete Kuther Skin",
 		PcPrice = "$5.99",
@@ -2356,7 +2356,7 @@ return {
 	["Machete Udjyat's Serpent Skin"] = {
 		Artists = { "Vulbjorn" },
 		ConsolePrice = "105",
-		Image = "SWMacheteUdjyat'sSerpentSkin.png",
+		Image = "MacheteUdjyat'sSerpentSkin.png",
 		Link = "Machete Udjyat's Serpent Skin",
 		Name = "Machete Udjyat's Serpent Skin",
 		PcPrice = "$5.99",
@@ -2885,7 +2885,7 @@ return {
 	["Nikana Khatuun Skin"] = {
 		Artists = { "VoidPunch" },
 		ConsolePrice = "105",
-		Image = "SWNikanaKhatuunSkin.png",
+		Image = "NikanaKhatuunSkin.png",
 		Link = "Nikana Khatuun Skin",
 		Name = "Nikana Khatuun Skin",
 		PcPrice = "$5.99",
@@ -2924,7 +2924,7 @@ return {
 	["Nikana Mithra Skin"] = {
 		Artists = { "lukinu_u" },
 		ConsolePrice = "105",
-		Image = "SWNikanaMithraSkin.png",
+		Image = "NikanaMithraSkin.png",
 		Link = "Nikana Mithra Skin",
 		Name = "Nikana Mithra Skin",
 		PcPrice = "$5.99",
@@ -2937,7 +2937,7 @@ return {
 	["Nikana Shinigami Skin"] = {
 		Artists = { "Hitsu San", "Reil" },
 		ConsolePrice = "105",
-		Image = "SWNikanaShinigamiSkin.png",
+		Image = "NikanaShinigamiSkin.png",
 		Link = "Nikana Shinigami Skin",
 		Name = "Nikana Shinigami Skin",
 		PcPrice = "$5.99",
@@ -2950,7 +2950,7 @@ return {
 	["Nikana Undercutter Skin"] = {
 		Artists = { "Felix Leonhart" },
 		ConsolePrice = "105",
-		Image = "SWR19NikanaUndercutterSkin.png",
+		Image = "NikanaUndercutterSkin.png",
 		Link = "Undercutter Nikana Skin",
 		Name = "Undercutter Nikana Skin",
 		PcPrice = "$5.99",
@@ -2963,7 +2963,7 @@ return {
 	["Nikana Ungulata Skin"] = {
 		Artists = { "Vulbjorn" },
 		ConsolePrice = "105",
-		Image = "SWUngulataSkin.png",
+		Image = "NikanaUngulataSkin.png",
 		Link = "Nikana Ungulata Skin",
 		Name = "Nikana Ungulata Skin",
 		PcPrice = "$5.99",
@@ -3405,7 +3405,7 @@ return {
 	["Opticor Mithra Skin"] = {
 		Artists = { "lukinu_u" },
 		ConsolePrice = "50",
-		Image = "SWMithraOpticorSkin.png",
+		Image = "OpticorMithraSkin.png",
 		Link = "Opticor Mithra Skin",
 		Name = "Opticor Mithra Skin",
 		PcPrice = "$5.99",
@@ -3430,7 +3430,7 @@ return {
 	["Orthos Magesty Skin"] = {
 		Artists = { "prosetisen" },
 		ConsolePrice = "105",
-		Image = "SWRFiveMagestyOrthos.png",
+		Image = "OrthosMagestySkin.png",
 		Link = "Orthos Magesty Skin",
 		Name = "Orthos Magesty Skin",
 		PcPrice = "$5.99",
@@ -3499,7 +3499,7 @@ return {
 	["Polearm Aphria Skin"] = {
 		Artists = { "Arsenal" },
 		ConsolePrice = "105",
-		Image = "SWRThirteenPolearmAphria.png",
+		Image = "PolearmAphriaSkin.png",
 		Link = "Polearm Aphria Skin",
 		Name = "Polearm Aphria Skin",
 		PcPrice = "$5.99",
@@ -3512,7 +3512,7 @@ return {
 	["Polearm Diva Skin"] = {
 		Artists = { "lukinu_u" },
 		ConsolePrice = "105",
-		Image = "SWRElevenDivaPolearm.png",
+		Image = "PolearmDivaSkin.png",
 		Link = "Polearm Diva Skin",
 		Name = "Polearm Diva Skin",
 		PcPrice = "$5.99",
@@ -3538,7 +3538,7 @@ return {
 	["Polearm Ion Skin"] = {
 		Artists = { "Yatus", "HugoPolo" },
 		ConsolePrice = "105",
-		Image = "SWR18PolearmIonSkin.png",
+		Image = "PolearmIonSkin.png",
 		Link = "Polearm Ion Skin",
 		Name = "Polearm Ion Skin",
 		PcPrice = "$5.99",
@@ -3551,7 +3551,7 @@ return {
 	["Polearm Jotunheim Skin"] = {
 		Artists = { "Mz-3" },
 		ConsolePrice = "105",
-		Image = "SWR18PolearmJotunheimSkin.png",
+		Image = "PolearmJotunheimSkin.png",
 		Link = "Polearm Jotunheim Skin",
 		Name = "Polearm Jotunheim Skin",
 		PcPrice = "$5.99",
@@ -3564,7 +3564,7 @@ return {
 	["Polearm Lahnss Skin"] = {
 		Artists = { "Faven" },
 		ConsolePrice = "105",
-		Image = "SWPolearmLahnssSkin.png",
+		Image = "PolearmLahnssSkin.png",
 		Link = "Polearm Lahnss Skin",
 		Name = "Polearm Lahnss Skin",
 		PcPrice = "$5.99",
@@ -3577,7 +3577,7 @@ return {
 	["Polearm Lympharis Skin"] = {
 		Artists = { "lukinu_u" },
 		ConsolePrice = "105",
-		Image = "SWRTwelveLympharisPolearm.png",
+		Image = "PolearmLympharisSkin.png",
 		Link = "Polearm Lympharis Skin",
 		Name = "Polearm Lympharis Skin",
 		PcPrice = "$5.99",
@@ -3590,7 +3590,7 @@ return {
 	["Polearm Osiris Skin"] = {
 		Artists = { "Lubox" },
 		ConsolePrice = "105",
-		Image = "SWPolearmOsirisSkin.png",
+		Image = "PolearmOsirisSkin.png",
 		Link = "Polearm Osiris Skin",
 		Name = "Polearm Osiris Skin",
 		PcPrice = "$5.99",
@@ -3603,7 +3603,7 @@ return {
 	["Polearm Phorcys Skin"] = {
 		Artists = { "Stenchfury" },
 		ConsolePrice = "105",
-		Image = "SWRElevenPhorcysPolearm.png",
+		Image = "PolearmPhorcysSkin.png",
 		Link = "Polearm Phorcys Skin",
 		Name = "Polearm Phorcys Skin",
 		PcPrice = "$5.99",
@@ -3616,7 +3616,7 @@ return {
 	["Polearm Skopos Skin"] = {
 		Artists = { "Girtan" },
 		ConsolePrice = "105",
-		Image = "SWSkoposPolearmSkin.png",
+		Image = "PolearmSkoposSkin.png",
 		Link = "Polearm Skopos Skin",
 		Name = "Polearm Skopos Skin",
 		PcPrice = "$5.99",
@@ -3629,7 +3629,7 @@ return {
 	["Polearm Ulcerated Skin"] = {
 		Artists = { "Vulbjorn" },
 		ConsolePrice = "105",
-		Image = "SWPolearmUlceratedSkin.png",
+		Image = "PolearmUlceratedSkin.png",
 		Link = "Polearm Ulcerated Skin",
 		Name = "Polearm Ulcerated Skin",
 		PcPrice = "$5.99",
@@ -3708,7 +3708,7 @@ return {
 	["Rapier Ferita Skin"] = {
 		Artists = { "Hitsu San", "Reil" },
 		ConsolePrice = "105",
-		Image = "SWRFourteenFeritaRapierSkin.png",
+		Image = "RapierFeritaSkin.png",
 		Link = "Rapier Ferita Skin",
 		Name = "Rapier Ferita Skin",
 		PcPrice = "$5.99",
@@ -3718,12 +3718,12 @@ return {
 		Description = "A unique Rapier skin, designed by Hitsu San and Reil.",
 		Type = "Weapon Skin"
 	},
-	["Rapier Ni'Duhl Skin"] = {
+	["Rapier Ni'duhl Skin"] = {
 		Artists = { "Faven" },
 		ConsolePrice = "N/A",
-		Image = "SWRFourteenNiDuhlRapierSkin.png",
-		Link = "Rapier Ni'Duhl Skin",
-		Name = "Rapier Ni'Duhl Skin",
+		Image = "RapierNi'duhlSkin.png",
+		Link = "Rapier Ni'duhl Skin",
+		Name = "Rapier Ni'duhl Skin",
 		PcPrice = "$5.99",
 		Round = "14",
 		Introduced = "24.1",
@@ -4084,7 +4084,7 @@ return {
 	["Skana Infested Skin"] = {
 		Artists = { "Dencio Aggression" },
 		ConsolePrice = "N/A",
-		Image = "SWRPolyInfestedSkana.png",
+		Image = "SkanaInfestedSkin.png",
 		Link = "Skana Infested Skin",
 		Name = "Skana Infested Skin",
 		PcPrice = "$5.99",
@@ -4111,7 +4111,7 @@ return {
 	["Staff Eklypsa Skin"] = {
 		Artists = { "lukinu_u" },
 		ConsolePrice = "N/A",
-		Image = "SWEklypsaStaffSkin.png",
+		Image = "EklypsaStaffSkin.png",
 		Link = "Staff Eklypsa Skin",
 		Name = "Staff Eklypsa Skin",
 		PcPrice = "$5.99",
@@ -4162,7 +4162,7 @@ return {
 	["Sybaris Overload Skin"] = {
 		Artists = { "Reisen.Udonge" },
 		ConsolePrice = "50",
-		Image = "SWSybarisOverload.png",
+		Image = "SybarisOverloadSkin.png",
 		Link = "Sybaris Overload Skin",
 		Name = "Sybaris Overload Skin",
 		PcPrice = "$5.99",
@@ -4227,7 +4227,7 @@ return {
 	["Tonfa Ba'geth Skin"] = {
 		Artists = { "Faven", "Scharkie" },
 		ConsolePrice = "105",
-		Image = "SWRElevenBa'GethTonfa.png",
+		Image = "TonfaBa'gethSkin.png",
 		Link = "Tonfa Ba'geth Skin",
 		Name = "Tonfa Ba'geth Skin",
 		PcPrice = "$5.99",
@@ -4240,7 +4240,7 @@ return {
 	["Tonfa Hades Skin"] = {
 		Artists = { "malaya", "Scharkie", "Jadie" },
 		ConsolePrice = "105",
-		Image = "SWRFourteenHadesTonfaSkin.png",
+		Image = "TonfaHadesSkin.png",
 		Link = "Tonfa Hades Skin",
 		Name = "Tonfa Hades Skin",
 		PcPrice = "$5.99",
@@ -4253,7 +4253,7 @@ return {
 	["Tonfa Yamex Skin"] = {
 		Artists = { "kakarrot2812" },
 		ConsolePrice = "105",
-		Image = "SWYamexTonfaSkin.png",
+		Image = "TonfaYamexSkin.png",
 		Link = "Tonfa Yamex Skin",
 		Name = "Tonfa Yamex Skin",
 		PcPrice = "$5.99",
@@ -4357,7 +4357,7 @@ return {
 	["Two-Handed Nikana Ksara Skin"] = {
 		Artists = { "kakarrot2812" },
 		ConsolePrice = "105",
-		Image = "SWKsaraTwo-HandedNikanaSkin.png",
+		Image = "Two-HandedNikanaKsaraSkin.png",
 		Link = "Two-Handed Nikana Ksara Skin",
 		Name = "Two-Handed Nikana Ksara Skin",
 		PcPrice = "$5.99",
@@ -4708,7 +4708,7 @@ return {
 	["Whip Wuush Skin"] = {
 		Artists = { "Faven" },
 		ConsolePrice = "105",
-		Image = "SWWhipWuushSkin.png",
+		Image = "WhipWuushSkin.png",
 		Link = "Whip Wuush Skin",
 		Name = "Whip Wuush Skin",
 		PcPrice = "$5.99",

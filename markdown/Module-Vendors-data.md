@@ -1,12 +1,12 @@
 ---
 title: "Module:Vendors/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Vendors/data"
-wiki_timestamp: "2026-11-28T18:22:21Z"
+wiki_timestamp: "2026-12-03T10:16:27Z"
 ---
 
 Database of NPC vendor offerings. Items sold through the [Market](/w/Market "Market") not included.
 
-:   *Last updated: Sat, 28 Nov 2026 18:22:21 +0000 (UTC) by [User:Nelsei](/w/User:Nelsei "User:Nelsei") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
+:   *Last updated: Thu, 03 Dec 2026 10:16:27 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
 
 ## General Offerings Schema
 
@@ -3512,6 +3512,7 @@ return {
 				{ "Vistapa Prime Syandana", "Cosmetic", { ["Regal Aya"] = 2 } },
 				{ "Spektaka Prime Syandana", "Cosmetic", { ["Regal Aya"] = 2 } },
 				{ "Static Reactor Prime Sigil", "Cosmetic", { ["Regal Aya"] = 1 } },
+				{ "Octavia Iridos Skin", "Cosmetic", { ["Regal Aya"] = 1 } },
 				{ "Liset Spektaka Skin", "Cosmetic", 10 },
 				{ "Apis Syandana", "Cosmetic", 10 },
 				{ "Necraloid Bundle", "Cosmetic", 10 },

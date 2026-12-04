@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/userdata"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/userdata"
-wiki_timestamp: "2026-11-30T18:36:06Z"
+wiki_timestamp: "2026-12-03T19:23:12Z"
 ---
 
 **Users** collection maps items to the cosmetics they can equip in the respective cosmetic slot.
@@ -448,6 +448,7 @@ return {
 	["Arca Plasmor"] = {
 		Equipments = {
 			Skin = {
+				"Arcosolium Arca Plasmor Skin",
 				"Arca Plasmor Solstice Skin",
 			},
 		},
@@ -2038,7 +2039,6 @@ return {
 		Equipments = {
 			Skin = {
 				"Perla Dual Pistol Skin",
-				"Zundi Dual Pistol Skin",
 			},
 		},
 		Type = "Weapon Class",
