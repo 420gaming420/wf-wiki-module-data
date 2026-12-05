@@ -1,12 +1,12 @@
 ---
 title: "Module:Baro/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Baro/data"
-wiki_timestamp: "2026-11-29T14:12:32Z"
+wiki_timestamp: "2026-12-04T16:19:24Z"
 ---
 
 Database contents initially seeded based on wikitables in [Baro\_Ki'Teer/Trades](/w/Baro_Ki%27Teer/Trades "Baro Ki'Teer/Trades") and [Baro\_Ki'Teer/ConsoleTrades](/w/Baro_Ki%27Teer/ConsoleTrades "Baro Ki'Teer/ConsoleTrades"). For full history see, [User:Anexera](/w/User:Anexera "User:Anexera")'s [Google Sheets](https://docs.google.com/spreadsheets/d/1cdT7M2qbOhZ01AQT2RaH8_6VL1yww4BHkTRtLzqZ7_g/edit#gid=632835097). See [Module:Baro/data/visits](/w/Module:Baro/data/visits "Module:Baro/data/visits") for Baro's historical visits.
 
-:   *Last updated: Sun, 29 Nov 2026 14:12:32 +0000 (UTC) by [User:Anexera](/w/User:Anexera "User:Anexera") ([change log](https://wiki.warframe.com/w/Module:Baro/data?diff=0))*
+:   *Last updated: Fri, 04 Dec 2026 16:19:24 +0000 (UTC) by [User:Sparrows413](/w/User:Sparrows413 "User:Sparrows413") ([change log](https://wiki.warframe.com/w/Module:Baro/data?diff=0))*
 
 ## Contents
 
@@ -3422,7 +3422,7 @@ return {
 			CreditCost = 220000,
 			DucatCost = 220,
 			Image = "Eminence.png",
-			Link = "Color Picker Extension#Eminence",
+			Link = "Color Palettes#Eminence",
 			Name = "Eminence",
 			OfferingDates = {
 				"2022-12-02",
@@ -5946,7 +5946,7 @@ return {
 			CreditCost = 300000,
 			DucatCost = 150,
 			Image = "Ki'Teer.png",
-			Link = "Color Picker Extension#Ki'Teer",
+			Link = "Color Palettes#Ki'Teer",
 			Name = "Ki'Teer",
 			OfferingDates = {
 				"2022-09-09",
@@ -19893,7 +19893,7 @@ return {
 			CreditCost = 250000,
 			DucatCost = 200,
 			Image = "VoidTrader.png",
-			Link = "Color Picker Extension#Void Trader",
+			Link = "Color Palettes#Void Trader",
 			Name = "Void Trader",
 			OfferingDates = {
 				"2023-03-24",

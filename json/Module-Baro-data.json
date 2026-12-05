@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-30T11:17:00.994Z"
+    "converted_at": "2026-12-05T10:22:38.136Z"
   },
   "_comments": "-- Notes:\n--\t* Console offerings are typically 3 visits (6 weeks) behind PC offerings; this note will be useful in validating this data\n--\t* On TennoCon, all previous offerings are made available; these dates are not noted and these visits are irregular in length (over 48 hours)\n--\t\t* See https://wiki.warframe.com/wiki/TennoCon for historical documentation\n--\t* Baro's first appearance was on 2014-12-12; from here one can calculate the Fridays in which Baro visits occur\n--\t* Baro skips 2019-07-13 appearance due to TennoCon 2019; this visit was moved to 2019-07-19 as per https://forums.warframe.com/topic/1109278-all-platforms-baro-kiteer-regular-schedule-resumes-july-19/",
   "ExtraItems": {
@@ -3785,7 +3785,7 @@
       "Type": "Color Palette",
       "CreditCost": 250000,
       "Name": "Void Trader",
-      "Link": "Color Picker Extension#Void Trader",
+      "Link": "Color Palettes#Void Trader",
       "DucatCost": 200,
       "TennoConOfferingDates": [
         "2023-08-26",
@@ -5512,7 +5512,7 @@
     },
     "Eminence": {
       "CreditCost": 220000,
-      "Link": "Color Picker Extension#Eminence",
+      "Link": "Color Palettes#Eminence",
       "DucatCost": 220,
       "ConsoleOfferingDates": [
         "2018-09-21",
@@ -19432,7 +19432,7 @@
     },
     "Ki'Teer": {
       "CreditCost": 300000,
-      "Link": "Color Picker Extension#Ki'Teer",
+      "Link": "Color Palettes#Ki'Teer",
       "DucatCost": 150,
       "ConsoleOfferingDates": [
         "2017-03-24",

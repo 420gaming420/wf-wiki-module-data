@@ -229,6 +229,13 @@ ForcedProcs = { {}, function(s, procs)
 	return table.concat(result, ', ')
 end
 },
+ForcedProcsPlainText = { {}, function(s, procs)
+	if procs[1] == nil then
+		return 'No forced procs'
+	end
+	return table.concat(procs, '; ')	-- Delimited with semicolon for compatibility with CSV
+end
+},
 Radius = { 0, '%.1f m' },
 StatusChance = { 0, percent },
 Disposition = {
