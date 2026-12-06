@@ -1,7 +1,7 @@
 ---
 title: "Module:Color/okhsl"
 wiki_url: "https://wiki.warframe.com/w/Module/Color/okhsl"
-wiki_timestamp: "2026-12-04T04:34:00Z"
+wiki_timestamp: "2026-12-06T04:46:39Z"
 ---
 
 *Documentation for this module may be created at [Module:Color/okhsl/doc](/w/Module:Color/okhsl/doc?action=edit&redlink=1 "Module:Color/okhsl/doc (page does not exist)")*
@@ -9,7 +9,7 @@ wiki_timestamp: "2026-12-04T04:34:00Z"
 ```lua
 ---	Hex code to Okhsl converter for use on [[Color Palettes]], [[Template:ColorPickerOkhsl]], and [[Template:ColorPickerOkhslHorizontal]]
 --	Requires no dependencies
---	Ported to Lua using GPT-6 Luna from https://gist.github.com/facelessuser/f1d8563aa3a636c47a95a95371d1eb3c
+--	Ported to Scribunto Lua using GPT-6 Luna from https://gist.github.com/facelessuser/f1d8563aa3a636c47a95a95371d1eb3c
 --	Further reading on Okhsl: https://bottosson.github.io/posts/colorpicker/
 --	
 --	Licenses
@@ -244,19 +244,24 @@ local function getChromaValues(L, aDir, bDir)
 	return c0, cMid, cMax
 end
 
----	Convert a 3- or 6-digit hexadecimal sRGB color to formatted OKHSL values.
+---	Convert a 3-, 4-, 6-, or 8-digit hexadecimal sRGB color to formatted OKHSL values.
+--	For 8-digit hex values, we will ignore the transparency and drop the last 2 digits.
 --	@param hex string Hex color, optionally prefixed with `#`.
 --	@return string|nil result Formatted hue, saturation, and lightness, or nil if invalid.
-local function convertHex(hex)
+function p._convertHex(hex)
 	hex = tostring(hex or ""):gsub("^%s+", ""):gsub("%s+$", "")
 	hex = hex:gsub("^#", "")
 
-	if #hex == 3 then
+	if #hex == 3 or #hex == 4 then
+		-- Expand #RGB or #RGBA; ignore alpha in #RGBA.
 		hex = hex:sub(1, 1):rep(2)
 			.. hex:sub(2, 2):rep(2)
 			.. hex:sub(3, 3):rep(2)
+	elseif #hex == 8 then
+		-- Keep RRGGBB; ignore the final AA transparency byte.
+		hex = hex:sub(1, 6)
 	end
-
+	
 	if not hex:match("^%x%x%x%x%x%x$") then
 		return nil
 	end
@@ -302,7 +307,7 @@ end
 --	@return string result Formatted OKHSL values, or an error span for invalid input.
 function p.convert(frame)
 	local hex = frame.args[1] or frame.args.hex or ""
-	return convertHex(hex) or error("Invalid hex color")
+	return p._convertHex(hex) or error("Invalid hex color")
 end
 
 return p

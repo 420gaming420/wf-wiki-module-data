@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/userdata"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/userdata"
-wiki_timestamp: "2026-12-03T19:23:12Z"
+wiki_timestamp: "2026-12-06T02:16:23Z"
 ---
 
 **Users** collection maps items to the cosmetics they can equip in the respective cosmetic slot.
@@ -3733,6 +3733,7 @@ return {
 	Kompressa = {
 		Equipments = {
 			Skin = {
+				"Kompressa Daybreak Skin",
 				"Nidoblast Kompressa Skin",
 			},
 		},
@@ -4294,6 +4295,17 @@ return {
 			"Mag Prime",
 		},
 		Type = "Warframe",
+	},
+	Magistar = {
+		Equipments = {
+			Skin = {
+				"Magistar Daybreak Skin",
+			},
+		},
+		Variants = {
+			"Sancti Magistar",
+		},
+		Type = "Weapon",
 	},
 	Magnus = {
 		Equipments = {

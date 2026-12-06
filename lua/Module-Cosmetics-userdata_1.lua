@@ -3640,6 +3640,7 @@ return {
 	Kompressa = {
 		Equipments = {
 			Skin = {
+				"Kompressa Daybreak Skin",
 				"Nidoblast Kompressa Skin",
 			},
 		},
@@ -4201,6 +4202,17 @@ return {
 			"Mag Prime",
 		},
 		Type = "Warframe",
+	},
+	Magistar = {
+		Equipments = {
+			Skin = {
+				"Magistar Daybreak Skin",
+			},
+		},
+		Variants = {
+			"Sancti Magistar",
+		},
+		Type = "Weapon",
 	},
 	Magnus = {
 		Equipments = {

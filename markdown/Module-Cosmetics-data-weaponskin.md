@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/weaponskin"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/weaponskin"
-wiki_timestamp: "2026-11-30T18:53:53Z"
+wiki_timestamp: "2026-12-06T01:43:29Z"
 ---
 
 ## Weapon Skin Schema
@@ -1007,6 +1007,17 @@ return {
         Link = "Broken War Solstice Skin",
         ItemCompatibility = "Broken War",
         Name = "Broken War Solstice Skin",
+        Type = "Weapon Skin"
+    },
+    ["Bubonico Daybreak Skin"] = {
+        CodexSecret = false,
+        Description = "This skin for the Bubonico graces the Infestation with the light of day.",
+        ExcludeFromCodex = false,
+        Image = "BubonicoDaybreakSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Daybreak/DaybreakBubonicoSkin",
+        Link = "Bubonico Daybreak Skin",
+        ItemCompatibility = "Bubonico",
+        Name = "Bubonico Daybreak Skin",
         Type = "Weapon Skin"
     },
     ["Burston Raya Skin"] = {
@@ -3271,6 +3282,17 @@ return {
         Name = "Kohm Harkonar Skin",
         Type = "Weapon Skin"
     },
+    ["Kompressa Daybreak Skin"] = {
+        CodexSecret = false,
+        Description = "This skin for the Kompressa captures the first light of dawn across the ocean.",
+        ExcludeFromCodex = false,
+        Image = "KompressaDaybreakSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Yareli/KompressaDaybreakSkin",
+        Link = "Kompressa Daybreak Skin",
+        ItemCompatibility = "Kompressa",
+        Name = "Kompressa Daybreak Skin",
+        Type = "Weapon Skin"
+    },
     ["Kraken Conclave Skin"] = {
         CodexSecret = false,
         Description = "Bow to the Conclave with this weapon skin.",
@@ -3721,6 +3743,17 @@ return {
         Link = "Machete Udjyat's Serpent Skin",
         ItemCompatibility = "Machete",
         Name = "Machete Udjyat's Serpent Skin",
+        Type = "Weapon Skin"
+    },
+    ["Magistar Daybreak Skin"] = {
+        CodexSecret = false,
+        Description = "Visit brilliant wrath upon enemies with this skin for the Magistar.",
+        ExcludeFromCodex = false,
+        Image = "MagistarDaybreakSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Daybreak/DaybreakMagistarSkin",
+        Link = "Magistar Daybreak Skin",
+        ItemCompatibility = "Magistar",
+        Name = "Magistar Daybreak Skin",
         Type = "Weapon Skin"
     },
     ["Magnus Dakila Skin"] = {

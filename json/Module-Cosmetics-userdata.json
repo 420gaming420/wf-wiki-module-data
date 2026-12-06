@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-04T02:57:59.158Z"
+    "converted_at": "2026-12-06T10:02:42.234Z"
   },
   "_comments": "\t\t\t\t--\"Sirocco Amp Skin\",\n\t\t\t\t--\"Tempera Amp Skin\",\n\t\t\t\t--\"Vacis Amp Skin\",",
   "Heavy Scythe": {
@@ -232,6 +232,17 @@
       "Caliban Prime"
     ],
     "Type": "Warframe"
+  },
+  "Magistar": {
+    "Equipments": {
+      "Skin": [
+        "Magistar Daybreak Skin"
+      ]
+    },
+    "Variants": [
+      "Sancti Magistar"
+    ],
+    "Type": "Weapon"
   },
   "Ballistica": {
     "Equipments": {
@@ -6382,6 +6393,7 @@
   "Kompressa": {
     "Equipments": {
       "Skin": [
+        "Kompressa Daybreak Skin",
         "Nidoblast Kompressa Skin"
       ]
     },
