@@ -1,12 +1,12 @@
 ---
 title: "Module:Vendors/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Vendors/data"
-wiki_timestamp: "2026-12-03T10:16:27Z"
+wiki_timestamp: "2026-12-07T02:19:30Z"
 ---
 
 Database of NPC vendor offerings. Items sold through the [Market](/w/Market "Market") not included.
 
-:   *Last updated: Thu, 03 Dec 2026 10:16:27 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
+:   *Last updated: Mon, 07 Dec 2026 02:19:30 +0000 (UTC) by [User:Haloskull](/w/User:Haloskull?action=edit&redlink=1 "User:Haloskull (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
 
 ## General Offerings Schema
 
@@ -1016,7 +1016,7 @@ return {
 				{ "Tropical Roller Floof", "Decoration", 350 },
 				{ "Dog Days Sigil", "Sigil", 420 },
 				{ "Dog Days Scene", "Captura", 700 },
-				{ "Soaktron Rifle Skin", "Cosmetic", 490 } 
+				{ "Soaktron Rifle Skin", "Cosmetic", 340 } 
 			},
 			Type = "Event" 
 		},

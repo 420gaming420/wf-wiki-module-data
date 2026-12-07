@@ -953,7 +953,7 @@ return {
 				{ "Tropical Roller Floof", "Decoration", 350 },
 				{ "Dog Days Sigil", "Sigil", 420 },
 				{ "Dog Days Scene", "Captura", 700 },
-				{ "Soaktron Rifle Skin", "Cosmetic", 490 } 
+				{ "Soaktron Rifle Skin", "Cosmetic", 340 } 
 			},
 			Type = "Event" 
 		},

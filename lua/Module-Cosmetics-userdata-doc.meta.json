@@ -1,12 +1,12 @@
 {
   "page": "Module:Cosmetics/userdata/doc",
-  "wiki_timestamp": "2026-11-24T02:17:27Z",
-  "extracted_at": "2026-11-24T12:10:18.249571+00:00",
+  "wiki_timestamp": "2026-12-07T00:44:52Z",
+  "extracted_at": "2026-12-07T11:10:39.512968+00:00",
   "lua_files": [
     "Module-Cosmetics-userdata-doc_0.lua"
   ],
   "lua_block_count": 1,
-  "file_size": 509,
+  "file_size": 539,
   "comment_count": 0,
   "status": "success"
 }

@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-29T09:59:48.830Z"
+    "converted_at": "2026-12-07T11:10:57.149Z"
   },
   "_comments": "--- takes multiple tables and returns a combined one, used to merge GenericIns with specific ability ins\n-- this contains mappings for what we couldn't pull from preexisting modules\n\t-- Amesha\n\t-- Ash\n\t-- Atlas\n\t-- Banshee\n\t-- Baruuk\n\t-- Bonewidow\n\t-- Caliban\n\t-- Chroma\n\t-- Citrine\n\t-- Cyte-09\n\t-- Dagath\n\t-- Dante\n\t-- Elytron\n\t-- Ember\n\t-- Equinox\n\t-- Excalibur\n\t-- Excalibur Umbra\n\t-- Follie\n\t-- Frost\n\t-- Gara\n\t-- Garuda\n\t-- Gauss\n\t-- Grendel\n\t-- Gyre\n\t-- Harrow\n\t-- Hildryn\n\t-- Hydroid\n\t-- Inaros\n\t-- Itzal\n\t-- Ivara\n\t-- Jade\n\t\t\t-- Epsilon represents the 1 frame delay\n\t-- Khora\n\t-- Koumei\n\t-- Kullervo\n\t-- Lavos\n\t-- Limbo\n\t-- Loki\n\t-- Mag\n\t-- Mesa\n\t-- Mirage\n\t-- Narin\n\t-- Nekros\n\t-- Nezha\n\t-- Nidus\n\t-- Nokko\n\t-- Nova\n\t-- Nyx\n\t-- Oberon\n\t-- Octavia\n\t-- Odonata\n\t-- Oraxia\n\t-- Protea\n\t-- Qorvex\n\t-- Revenant\n\t-- Rhino\n\t-- Saryn\n\t-- Sevagoth\n\t-- Sevagoth's Shadow\n\t-- Sirius & Orion\n\t-- Stalker\n\t-- Styanax\n\t-- Temple\n\t-- Titania\n\t-- Trinity\n\t-- Uriel\n\t-- Valkyr\n\t-- Vauban\n\t-- Voidrig\n\t-- Volt\n\t-- Voruna\n\t-- Wisp\n\t-- Wukong\n\t-- Xaku\n\t-- Yareli\n\t-- Zephyr\n\t-- Helminth\n\t-- Railjack",
   "Glory on High": {
@@ -11832,7 +11832,7 @@
       [
         "Direct {{#invoke:Tooltip|full|Slash|DamageTypes}} damage:",
         {
-          "expr": "STR 5000 %of 1 2 ULFRUNS_DESCENT_KILLS * + * 2 1 ULFRUNS_DESCENT_STATUS if *"
+          "expr": "STR 5000 %of dupe ULFRUNS_DESCENT_KILLS 2 * 9 min * + 2 1 ULFRUNS_DESCENT_STATUS if *"
         }
       ],
       [

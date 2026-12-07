@@ -29,4 +29,5 @@
 				},
 			},
 			Type = "Weapon/Warframe/Attachment/Vehicle/Companion",
+			ExcludeWeaponTypeSkins = 1
 		},

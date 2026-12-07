@@ -1,12 +1,14 @@
 ---
 title: "Module:Cosmetics/userdata"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/userdata"
-wiki_timestamp: "2026-12-06T02:16:23Z"
+wiki_timestamp: "2026-12-06T22:25:12Z"
 ---
 
 **Users** collection maps items to the cosmetics they can equip in the respective cosmetic slot.
 
 Cosmetic items in this collection should have a corresponding entry on a [Module:Cosmetics/data](/w/Module:Cosmetics/data "Module:Cosmetics/data") subpage.
+
+*For weapons:* If the weapon cannot use generic skins for its weapon type (e.g. rifle, shotgun, or pistol skins), add the parameter "ExcludeWeaponTypeSkins = 1". (Omit this parameter if it *can* use skins of its weapon type.)
 
 ## Users Data Schema
 
@@ -45,6 +47,7 @@ Users Data Schema")]
 				},
 			},
 			Type = "Weapon/Warframe/Attachment/Vehicle/Companion",
+			ExcludeWeaponTypeSkins = 1
 		},
 ```
 
@@ -107,6 +110,7 @@ return {
 			"Acceltra Prime",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	["Ack & Brunt"] = {
 		Equipments = {
@@ -228,6 +232,7 @@ return {
 			"Alternox Prime",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Ambassador = {
 		Equipments = {
@@ -263,6 +268,7 @@ return {
 			},
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Angstrum = {
 		Equipments = {
@@ -275,6 +281,7 @@ return {
 			"Prisma Angstrum",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	["Animation Set"] = {
 		Equipments = {
@@ -1028,6 +1035,7 @@ return {
 			},
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Atterax = {
 		Equipments = {
@@ -1153,6 +1161,7 @@ return {
 			},
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Baza = {
 		Equipments = {
@@ -1299,7 +1308,8 @@ return {
 		Variants = {
 			"Coda Bubonico",
 		},
-		Type = "Weapon"
+		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Burston = {
 		Equipments = {
@@ -1520,6 +1530,7 @@ return {
 			"Tenet Cycron",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	["Cyte-09"] = {
 		Equipments = {
@@ -2388,6 +2399,7 @@ return {
 			"Epitaph Prime",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Equinox = {
 		Equipments = {
@@ -2558,6 +2570,7 @@ return {
 			"Tenet Flux Rifle",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Follie = {
 		Equipments = {
@@ -2656,6 +2669,7 @@ return {
 			"Fulmin Prime",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Furax = {
 		Equipments = {
@@ -2707,8 +2721,10 @@ return {
 		},
 		Variants = {
 			"Tenet Glaxion",
+			"Glaxion Vandal",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Gammacor = {
 		Equipments = {
@@ -2721,6 +2737,7 @@ return {
 			"Synoid Gammacor",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Gara = {
 		Equipments = {
@@ -2845,20 +2862,6 @@ return {
 		},
 		Variants = {
 			"Glaive Prime",
-		},
-		Type = "Weapon",
-	},
-	Glaxion = {
-		Equipments = {
-			Skin = {
-				"Glaxion Day of the Dead Skin",
-				"Glaxion Festive Skin",
-				"Glaxion Polar Skin",
-			},
-		},
-		Variants = {
-			"Glaxion Vandal",
-			"Tenet Glaxion"
 		},
 		Type = "Weapon",
 	},
@@ -3285,6 +3288,7 @@ return {
 			"Ignis Wraith",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Imperator = {
 		Equipments = {
@@ -3741,6 +3745,7 @@ return {
 			"Kompressa Prime",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Koumei = {
 		Equipments = {
@@ -4575,6 +4580,7 @@ return {
 			},
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Nezha = {
 		Equipments = {
@@ -4757,6 +4763,7 @@ return {
 			"Kuva Nukor",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Nunchaku = {
 		Equipments = {
@@ -4931,6 +4938,7 @@ return {
 			"Kuva Ogris",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Okina = {
 		Equipments = {
@@ -5410,6 +5418,7 @@ return {
 			"Opticor Vandal",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Oraxia = {
 		Equipments = {
@@ -5558,6 +5567,7 @@ return {
 			"Carmine Penta"
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Pistol = {
 		Equipments = {
@@ -5699,6 +5709,7 @@ return {
 			"Tenet Quanta",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Quartakk = {
 		Equipments = {
@@ -6179,6 +6190,7 @@ return {
 			},
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Shotgun = {
 		Equipments = {
@@ -6255,6 +6267,7 @@ return {
 			"Synoid Simulor",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Skana = {
 		Equipments = {
@@ -6348,6 +6361,7 @@ return {
 			},
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Sparring = {
 		Equipments = {
@@ -6382,6 +6396,7 @@ return {
 			"Spectra Vandal",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Spira = {
 		Equipments = {
@@ -6421,6 +6436,7 @@ return {
 			},
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Stradavar = {
 		Equipments = {
@@ -6433,6 +6449,7 @@ return {
 			"Stradavar Prime",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Strun = {
 		Equipments = {
@@ -7102,6 +7119,7 @@ return {
 			"Kuva Tonkor",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Trinity = {
 		Equipments = {
@@ -7771,6 +7789,7 @@ return {
 			"Kuva Zarr",
 		},
 		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Zephyr = {
 		Equipments = {

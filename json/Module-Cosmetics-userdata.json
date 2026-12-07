@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-06T10:02:42.234Z"
+    "converted_at": "2026-12-07T11:10:54.506Z"
   },
   "_comments": "\t\t\t\t--\"Sirocco Amp Skin\",\n\t\t\t\t--\"Tempera Amp Skin\",\n\t\t\t\t--\"Vacis Amp Skin\",",
   "Heavy Scythe": {
@@ -78,13 +78,14 @@
     "Type": "Weapon"
   },
   "Amprex": {
-    "Type": "Weapon",
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Amprex Day of the Dead Skin",
         "Amprex Telos Skin"
       ]
-    }
+    },
+    "Type": "Weapon"
   },
   "Mantis": {
     "Type": "Landing Craft",
@@ -129,12 +130,13 @@
     "Type": "Weapon"
   },
   "Basmu": {
-    "Type": "Weapon",
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Basmu Day of the Dead Skin"
       ]
-    }
+    },
+    "Type": "Weapon"
   },
   "Tome": {
     "Type": "Weapon Class",
@@ -312,12 +314,13 @@
     "Type": "Weapon"
   },
   "Nepheri": {
-    "Type": "Weapon",
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Niveus Nepheri Skin"
       ]
-    }
+    },
+    "Type": "Weapon"
   },
   "Octavia": {
     "Equipments": {
@@ -363,6 +366,7 @@
     }
   },
   "Gammacor": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Gammacor Day of the Dead Skin",
@@ -816,6 +820,7 @@
     "Type": "Weapon"
   },
   "Alternox": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Thrambulus Alternox Skin"
@@ -1200,6 +1205,7 @@
     }
   },
   "Quanta": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Quanta Aufeis Skin",
@@ -1213,6 +1219,7 @@
     "Type": "Weapon"
   },
   "Angstrum": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Angstrum Conclave Skin",
@@ -1526,6 +1533,7 @@
     }
   },
   "Penta": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Penta Shock-Camo Skin",
@@ -1715,6 +1723,7 @@
     "Type": "Warframe"
   },
   "Tonkor": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Daecret Tonkor Skin",
@@ -1913,7 +1922,7 @@
     }
   },
   "Sonicor": {
-    "Type": "Weapon",
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Sonicor Cliona Skin",
@@ -1922,7 +1931,8 @@
         "Sonicor Festive Skin",
         "Sonicor Obsidian Skin"
       ]
-    }
+    },
+    "Type": "Weapon"
   },
   "Revenant": {
     "Equipments": {
@@ -2138,6 +2148,7 @@
     }
   },
   "Fulmin": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Fulmin Solstice Skin",
@@ -2150,6 +2161,7 @@
     "Type": "Weapon"
   },
   "Opticor": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Opticor Conclave Skin",
@@ -2206,16 +2218,18 @@
     "Type": "Warframe"
   },
   "Glaxion": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Glaxion Day of the Dead Skin",
         "Glaxion Festive Skin",
-        "Glaxion Polar Skin"
+        "Glaxion Polar Skin",
+        "Niveus Glaxion Skin"
       ]
     },
     "Variants": [
-      "Glaxion Vandal",
-      "Tenet Glaxion"
+      "Tenet Glaxion",
+      "Glaxion Vandal"
     ],
     "Type": "Weapon"
   },
@@ -2245,6 +2259,7 @@
     "Type": "Weapon"
   },
   "Spectra": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Spectra Shock-Camo Skin"
@@ -2334,6 +2349,7 @@
     }
   },
   "Acceltra": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Acceltra Caduceus Skin",
@@ -2378,6 +2394,7 @@
     "Type": "Weapon"
   },
   "Epitaph": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Cirriped Epitaph Skin",
@@ -2401,6 +2418,7 @@
     "Type": "Weapon"
   },
   "Stradavar": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Stradavar Day of the Dead Skin",
@@ -2424,6 +2442,7 @@
     "Type": "Weapon"
   },
   "Ignis": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Clavatus Ignis Skin",
@@ -2440,6 +2459,7 @@
     "Type": "Weapon"
   },
   "Zarr": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Clavatus Zarr Skin",
@@ -2508,12 +2528,13 @@
     "Type": "Warframe"
   },
   "Shedu": {
-    "Type": "Weapon",
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Shedu Day of the Dead Skin"
       ]
-    }
+    },
+    "Type": "Weapon"
   },
   "Bolto": {
     "Type": "Weapon",
@@ -2560,6 +2581,7 @@
     "Type": "Weapon"
   },
   "Simulor": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Simulor Day of the Dead Skin"
@@ -2904,14 +2926,15 @@
     "Type": "Warframe"
   },
   "Atomos": {
-    "Type": "Weapon",
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Atomos Solstice Skin",
         "Atomos Telos Skin",
         "Atomos Day of the Dead Skin"
       ]
-    }
+    },
+    "Type": "Weapon"
   },
   "Atomicycle": {
     "Type": "Vehicle",
@@ -4180,6 +4203,7 @@
     "Type": "Weapon"
   },
   "Ogris": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Ogris Iridos Skin",
@@ -4814,12 +4838,13 @@
     }
   },
   "Stahlta": {
-    "Type": "Weapon",
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Stahlta Shock Rifle Skin"
       ]
-    }
+    },
+    "Type": "Weapon"
   },
   "Equinox": {
     "Equipments": {
@@ -5904,6 +5929,7 @@
     }
   },
   "Nukor": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Nukor Day of the Dead Skin",
@@ -6391,6 +6417,7 @@
     "Type": "Warframe"
   },
   "Kompressa": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Kompressa Daybreak Skin",
@@ -6741,6 +6768,7 @@
     "Type": "Weapon"
   },
   "Bubonico": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Bubonico Daybreak Skin"
@@ -6797,6 +6825,7 @@
     "Type": "Weapon"
   },
   "Flux Rifle": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Flux Rifle Shock-Camo Skin"
@@ -7661,6 +7690,7 @@
     }
   },
   "Cycron": {
+    "ExcludeWeaponTypeSkins": 1,
     "Equipments": {
       "Skin": [
         "Cycron Day of the Dead Skin",

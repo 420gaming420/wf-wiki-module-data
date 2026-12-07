@@ -4063,7 +4063,7 @@ local Data = {
 			{name='ULFRUNS_ENDURANCE', cont=Tooltips.full("Ulfrun's Endurance", 'Mods')..'?', type='checkbox'}
 		},
 		outs={
-			{'Direct '..Tooltips.full('Slash', 'DamageTypes')..' damage:', {expr='STR 5000 %of 1 2 ULFRUNS_DESCENT_KILLS * + * 2 1 ULFRUNS_DESCENT_STATUS if *'}},
+			{'Direct '..Tooltips.full('Slash', 'DamageTypes')..' damage:', {expr='STR 5000 %of dupe ULFRUNS_DESCENT_KILLS 2 * 9 min * + 2 1 ULFRUNS_DESCENT_STATUS if *'}},
 			{'Radial '..Tooltips.full('Slash', 'DamageTypes')..' damage:', {expr='STR 1000 %of 2 1 ULFRUNS_DESCENT_STATUS if *', suff='/s'}},
 			{'Critical Chance:', {expr='20 5 ULFRUNS_DESCENT_KILLS * + 42.5 min', suff='%', fmt='2dec'}},
 			{'Critical Damage:', {expr='1.5 0.1 ULFRUNS_DESCENT_KILLS * + 1.95 min', fmt='2dec'}},

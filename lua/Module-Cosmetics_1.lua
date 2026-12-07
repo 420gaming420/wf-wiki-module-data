@@ -45,7 +45,9 @@ function p.buildSkinGallery(frame)
 	end
 
 	local itemType = itemObject and (itemObject["Class"] or itemObject["Type"]) or nil	-- Class is used in Weapon data; Type is used in rest
+	local ExcludeWeaponTypeSkins = CosmeticData["Users"][itemName] and CosmeticData["Users"][itemName]["ExcludeWeaponTypeSkins"] or nil
 	if itemType == "Glaive" or itemType == "Machete" or itemType == "Nikana" then itemType = itemType .. ' (Weapon Type)' end
+	if ExcludeWeaponTypeSkins then itemType = nil end
     local skins = CosmeticData["Users"][itemName] and 
     		CosmeticData["Users"][itemName]["Equipments"]["Skin"] or {};
 	

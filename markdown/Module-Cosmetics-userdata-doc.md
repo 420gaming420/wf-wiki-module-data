@@ -1,12 +1,14 @@
 ---
 title: "Module:Cosmetics/userdata/doc"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/userdata/doc"
-wiki_timestamp: "2026-11-24T02:17:27Z"
+wiki_timestamp: "2026-12-07T00:44:52Z"
 ---
 
 **Users** collection maps items to the cosmetics they can equip in the respective cosmetic slot.
 
 Cosmetic items in this collection should have a corresponding entry on a [Module:Cosmetics/data](/w/Module:Cosmetics/data "Module:Cosmetics/data") subpage.
+
+*For weapons:* If the weapon cannot use generic skins for its weapon type (e.g. rifle, shotgun, or pistol skins), add the parameter "ExcludeWeaponTypeSkins = 1". (Omit this parameter if it *can* use skins of its weapon type.)
 
 ## Users Data Schema
 
@@ -45,6 +47,7 @@ Users Data Schema")]
 				},
 			},
 			Type = "Weapon/Warframe/Attachment/Vehicle/Companion",
+			ExcludeWeaponTypeSkins = 1
 		},
 ```
 

@@ -137,7 +137,8 @@ for user, entry in pairs(CosmeticsData.Users) do
 				local userData = {
 					Type = entry.Type, -- Type used for Tooltips. e.g. { "Ash", "Warframe" }
 					Name = user,
-					Variants = (type(entry.Variants) == 'table' and entry.Variants[1]) and entry.Variants or nil
+					Variants = (type(entry.Variants) == 'table' and entry.Variants[1]) and entry.Variants or nil,
+					ExcludeWeaponTypeSkins = entry.ExcludeWeaponTypeSkins or nil -- For weapons that cannot use generic rifle/shotgun/pistol etc. skins
 				}
 				cosmetic.Users[#cosmetic.Users + 1] = userData
 			end

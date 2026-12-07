@@ -4214,6 +4214,18 @@ return {
         Name = "Niveus Dark Sword Skin",
         Type = "Weapon Skin"
 	},
+    ["Niveus Glaxion Skin"] = {
+        CodexSecret = false,
+        Description = "The glacial cold of the Glaxion freeze ray is now reflected on its exterior.",
+        ExcludeFromCodex = false,
+        Image = "NiveusGlaxionSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Weapons/LongGuns/CrpFreezeRayDuelistSkin",
+        Introduced = "44",
+        Link = "Niveus Glaxion Skin",
+        ItemCompatibility = "Glaxion",
+        Name = "Niveus Glaxion Skin",
+        Type = "Weapon Skin"
+	},
     ["Niveus Nepheri Skin"] = {
         CodexSecret = false,
         Description = "The dual fang-blades of the Archon Amar, now frozen solid with chilling wrath.",
@@ -4224,6 +4236,42 @@ return {
         Link = "Niveus Nepheri Skin",
         ItemCompatibility = "Nepheri",
         Name = "Niveus Nepheri Skin",
+        Type = "Weapon Skin"
+	},
+    ["Niveus Orvius Skin"] = {
+        CodexSecret = false,
+        Description = "The icy glint of this Orvius skin stops enemies in their tracks.",
+        ExcludeFromCodex = false,
+        Image = "NiveusOrviusSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Weapons/Glaives/TeshinGlaiveDuelistSkin",
+        Introduced = "44",
+        Link = "Niveus Orvius Skin",
+        ItemCompatibility = "Orvius",
+        Name = "Niveus Orvius Skin",
+        Type = "Weapon Skin"
+	},
+    ["Niveus Paracesis Skin"] = {
+        CodexSecret = false,
+        Description = "The Sentient slayer, veiled in glittering ice.",
+        ExcludeFromCodex = false,
+        Image = "NiveusParacesisSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Weapons/GreatSword/BallasSwordDuelistSkin",
+        Introduced = "44",
+        Link = "Niveus Paracesis Skin",
+        ItemCompatibility = "Paracesis",
+        Name = "Niveus Paracesis Skin",
+        Type = "Weapon Skin"
+	},
+    ["Niveus Quellor Skin"] = {
+        CodexSecret = false,
+        Description = "The Quellor's reliable cryo-blasts wrapped in a new frigid package.",
+        ExcludeFromCodex = false,
+        Image = "NiveusQuellorSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Weapons/LongGuns/RailjackRifleDuelistSkin",
+        Introduced = "44",
+        Link = "Niveus Quellor Skin",
+        ItemCompatibility = "Quellor",
+        Name = "Niveus Quellor Skin",
         Type = "Weapon Skin"
 	},
 	["Noctua Lophos"] = {
