@@ -1,13 +1,13 @@
 
 -- Search "-- (Letter)" to jump to the start of sections
 -- TODO: Check images for Creator Glyphs B through Z, some are uploaded with W* in name
---- Run through Types; 662 are "Uncategorized", update "Creator" to "Creator Promo" where needed
---- Add MarketPrice and PromoCode keys
+--- Run through Types; 649 are "Uncategorized"
+--- Add MarketPrice and remaining PromoCode keys
 return {
 	["-Chroma- Prime Partner Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "-Chroma-PrimePartnerGlyph.png",
+		Image = "Chroma-PrimeGlyphW21.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageChromaPrimePartner",
 		Name = "-Chroma- Prime Partner Glyph",
 		Type = "Creator"
@@ -43,23 +43,26 @@ return {
 		Image = "4MORI4NGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImage4MORI4N",
 		Name = "4MORI4N Glyph",
-		Type = "Creator"
+		PromoCode = "4MORI4N",
+		Type = "Creator Promo"
 	},
 	["6ixgatsu Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "6ixgatsuGlyph.png",
+		Image = "6ixGatsuGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSixixgatsu",
 		Name = "6ixgatsu Glyph",
-		Type = "Creator"
+		PromoCode = "6ixGatsu",
+		Type = "Creator Promo"
 	},
 	["7heClown Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "7heClownGlyph.png",
+		Image = "Im7heClownGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIm7heClown",
 		Name = "7heClown Glyph",
-		Type = "Creator"
+		PromoCode = "Im7heClown",
+		Type = "Creator Promo"
 	},
 	-- A
 	["A H R Glyph"] = {
@@ -116,15 +119,17 @@ return {
 		Image = "AdmiralBahrooGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAdmiralBahroo",
 		Name = "Admiral Bahroo Glyph",
-		Type = "Creator"
+		PromoCode = "AdmiralBahroo",
+		Type = "Creator Promo"
 	},
 	["AeonKnight86 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "AeonKnight86GlyphW7.png",
+		Image = "AeonKnightGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAeonKnight",
 		Name = "AeonKnight86 Glyph",
-		Type = "Creator"
+		PromoCode = "AeonKnight86",
+		Type = "Creator Promo"
 	},
 	["AesopYOLIAN Glyph"] = {
 		CodexSecret = true,
@@ -137,10 +142,11 @@ return {
 	["Aggp Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "AggpGlyph.png",
+		Image = "AGGPGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorAGGP",
 		Name = "Aggp Glyph",
-		Type = "Uncategorized"
+		PromoCode = "AGayGuyPlays",
+		Type = "Creator Promo"
 	},
 	["Ajingom Glyph"] = {
 		CodexSecret = true,
@@ -156,7 +162,8 @@ return {
 		Image = "Akari_ayatakaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAkariayataka",
 		Name = "Akari_ayataka Glyph",
-		Type = "Creator"
+		PromoCode = "Akari",
+		Type = "Creator Promo"
 	},
 	["Alad V Glyph"] = {
 		CodexSecret = true,
@@ -181,7 +188,8 @@ return {
 		Image = "AlainLoveGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAlainLove",
 		Name = "AlainLove Glyph",
-		Type = "Creator"
+		PromoCode = "AlainLove",
+		Type = "Creator Promo"
 	},
 	["Albrecht Hat Community Glyph"] = {
 		CodexSecret = true,
@@ -206,7 +214,8 @@ return {
 		Image = "AlexanderDarioGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAlexanderDario",
 		Name = "AlexanderDario Glyph",
-		Type = "Creator"
+		PromoCode = "AlexanderDario",
+		Type = "Creator Promo"
 	},
 	["AlexandraLive Glyph"] = {
 		CodexSecret = true,
@@ -270,7 +279,8 @@ return {
 		Image = "AnaviIvyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAnaviIvy",
 		Name = "Anavi_Ivy Glyph",
-		Type = "Creator"
+		PromoCode = "AnaviIvy",
+		Type = "Creator Promo"
 	},
 	["Angry Unicorn Glyph"] = {
 		CodexSecret = false,
@@ -278,7 +288,8 @@ return {
 		Image = "AngryUnicornGlyphW27.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAngryUnicorn",
 		Name = "Angry Unicorn Glyph",
-		Type = "Creator"
+		PromoCode = "AngryUnicorn",
+		Type = "Creator Promo"
 	},
 	["AngryIceberg Glyph"] = {
 		CodexSecret = true,
@@ -291,10 +302,11 @@ return {
 	["AnJetCat Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "AnJetCatGlyphW17.png",
+		Image = "AnJetCatGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAnJetCat",
 		Name = "AnJetCat Glyph",
-		Type = "Creator"
+		PromoCode = "AnJetCat",
+		Type = "Creator Promo"
 	},
 	["Anna Ki Glyph"] = {
 		CodexSecret = true,
@@ -310,7 +322,8 @@ return {
 		Image = "AnnoyingKillahGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAnnoyingKillah",
 		Name = "Annoying Killah Glyph",
-		Type = "Creator"
+		PromoCode = "AnnoyingKillah",
+		Type = "Creator Promo"
 	},
 	["Aoi Accolade Glyph"] = {
 		CodexSecret = true,
@@ -367,7 +380,8 @@ return {
 		Image = "ArgonSixGlyphW13.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageArgonSix",
 		Name = "ArgonSix Glyph",
-		Type = "Creator"
+		PromoCode = "ArgonSix",
+		Type = "Creator Promo"
 	},
 	["Arthur Accolade Glyph"] = {
 		CodexSecret = true,
@@ -519,7 +533,8 @@ return {
 		Image = "AshisogiTennoGlyphW21.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAshisogiTenno",
 		Name = "Ashisogi Tenno Glyph",
-		Type = "Creator"
+		PromoCode = "AshisogiTenno",
+		Type = "Creator Promo"
 	},
 	["Ashwat Glyph"] = {
 		CodexSecret = true,
@@ -536,7 +551,8 @@ return {
 		Image = "AsuraTenshiGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTenshi",
 		Name = "AsuraTenshi Glyph",
-		Type = "Creator"
+		PromoCode = "AsuraTenshi",
+		Type = "Creator Promo"
 	},
 	["Atlas Accolade Glyph"] = {
 		CodexSecret = false,
@@ -646,15 +662,16 @@ return {
 	["AuntieTan Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "AuntieTanGlyph.png",
+		Image = "FromThe70sGlyphNew.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFromThe70s",
 		Name = "AuntieTan Glyph",
-		Type = "Creator"
+		PromoCode = "AuntieTan",
+		Type = "Creator Promo"
 	},
 	["Aurorastarr Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "AurorastarrGlyph.png",
+		Image = "AuroraStarrGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAuroraStarr",
 		Name = "Aurorastarr Glyph",
 		Type = "Creator"
@@ -673,7 +690,8 @@ return {
 		Image = "AvelnaGlyphW24.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAvelna",
 		Name = "Avelna Glyph",
-		Type = "Creator"
+		PromoCode = "Avelna",
+		Type = "Creator Promo"
 	},
 	["Aywi Glyph"] = {
 		CodexSecret = true,
@@ -689,7 +707,8 @@ return {
 		Image = "AznitrousGlyphW27.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAznitrous",
 		Name = "Aznitrous Glyph",
-		Type = "Creator"
+		PromoCode = "Aznitrous",
+		Type = "Creator Promo"
 	},
 	["Azrael112 Glyph"] = {
 		CodexSecret = true,
@@ -903,7 +922,7 @@ return {
 	["Bast 50 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Bast50Glyph.png",
+		Image = "Bast50GlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBast",
 		Name = "Bast 50 Glyph",
 		Type = "Creator"
@@ -935,15 +954,16 @@ return {
 	["BigJimID Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "BigJimIDGlyph.png",
+		Image = "BigJimIDGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBigJimID",
 		Name = "BigJimID Glyph",
-		Type = "Creator"
+		PromoCode = "BigJimID",
+		Type = "Creator Promo"
 	},
 	["BikeMan Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "BikeManGlyph.png",
+		Image = "BikemanGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBikeman",
 		Name = "BikeMan Glyph",
 		Type = "Creator"
@@ -976,10 +996,11 @@ return {
 	["BlackOni Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "BlackOniGlyph.png",
+		Image = "BlackOniGlyphW13.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBlackOni",
 		Name = "BlackOni Glyph",
-		Type = "Creator"
+		PromoCode = "BlackOni",
+		Type = "Creator Promo"
 	},
 	["BlazingCobalt Glyph"] = {
 		CodexSecret = true,
@@ -988,7 +1009,8 @@ return {
 		Image = "BlazingCobaltGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBlazingCobalt",
 		Name = "BlazingCobalt Glyph",
-		Type = "Creator"
+		PromoCode = "BlazingCobalt",
+		Type = "Creator Promo"
 	},
 	["Blink Glyph"] = {
 		CodexSecret = true,
@@ -1010,18 +1032,20 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "BlueBerryCatGlyph.png",
+		Image = "BlueberryCatGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBlueberryCat",
 		Name = "BlueBerryCat Glyph",
-		Type = "Creator"
+		PromoCode = "BlueberryCat",
+		Type = "Creator Promo"
 	},
 	["BLUTE Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "BLUTEGlyph.png",
+		Image = "BLUTE.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBLUTE",
 		Name = "BLUTE Glyph",
-		Type = "Creator"
+		PromoCode = "BruteBrown",
+		Type = "Creator Promo"
 	},
 	["Bluyayogamer Glyph"] = {
 		CodexSecret = true,
@@ -1035,10 +1059,11 @@ return {
 	["Bocchan_VT Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Bocchan_VTGlyph.png",
+		Image = "Bocchan_vtGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBocchanVT",
 		Name = "Bocchan_VT Glyph",
-		Type = "Creator"
+		PromoCode = "xBocchanVTx",
+		Type = "Creator Promo"
 	},
 	["Bombastine Community Glyph"] = {
 		CodexSecret = false,
@@ -1092,7 +1117,7 @@ return {
 	["BriannaKane Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "BriannaKaneGlyph.png",
+		Image = "BriannaKaneGlyphW25.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBriannaKane",
 		Name = "BriannaKane Glyph",
 		Type = "Creator"
@@ -1100,10 +1125,11 @@ return {
 	["Bricky Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "BrickyGlyph.png",
+		Image = "BrickyGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBricky",
 		Name = "Bricky Glyph",
-		Type = "Creator"
+		PromoCode = "Bricky",
+		Type = "Creator Promo"
 	},
 	["BrickyOrchid8 Glyph"] = {
 		CodexSecret = true,
@@ -1119,15 +1145,17 @@ return {
 		Image = "BrighanGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBrighan",
 		Name = "Brighan Glyph",
-		Type = "Creator"
+		PromoCode = "Brighan",
+		Type = "Creator Promo"
 	},
 	["Brozime Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "BrozimeGlyph.png",
+		Image = "BrozimeGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBrozime",
 		Name = "Brozime Glyph",
-		Type = "Creator"
+		PromoCode = "Brozime",
+		Type = "Creator Promo"
 	},
 	["Buddies in Gaming Glyph"] = {
 		CodexSecret = true,
@@ -1140,18 +1168,20 @@ return {
 	["Buff00n Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Buff00nGlyph.png",
+		Image = "Buff00nGlyphW14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBuff00n",
 		Name = "Buff00n Glyph",
-		Type = "Creator"
+		PromoCode = "BUFF00N",
+		Type = "Creator Promo"
 	},
 	["Bugbreach Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "BugbreachGlyph.png",
+		Image = "Bugbreach.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBugbreach",
 		Name = "Bugbreach Glyph",
-		Type = "Creator"
+		PromoCode = "Bugbreach",
+		Type = "Creator Promo"
 	},
 	["Buried Debts Glyph"] = {
 		CodexSecret = false,
@@ -1164,10 +1194,11 @@ return {
 	["Burnbxx Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "BurnbxxGlyph.png",
+		Image = "BurnBxxGlyphW14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBurnBxx",
 		Name = "Burnbxx Glyph",
-		Type = "Creator"
+		PromoCode = "BurnBxx",
+		Type = "Creator Promo"
 	},
 	["Butterfly Varna Glyph"] = {
 		CodexSecret = true,
@@ -1180,10 +1211,11 @@ return {
 	["Bwana Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "BwanaGlyph.png",
+		Image = "BwanaGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBwana",
 		Name = "Bwana Glyph",
-		Type = "Creator"
+		PromoCode = "Bwana",
+		Type = "Creator Promo"
 	},
 	-- C
 	["CalamityDeath Glyph"] = {
@@ -1193,7 +1225,8 @@ return {
 		Image = "CalamityDeathGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCalamityDeath",
 		Name = "CalamityDeath Glyph",
-		Type = "Creator"
+		PromoCode = "CalamityDeath",
+		Type = "Creator Promo"
 	},
 	["Calavera Glyph I"] = {
 		CodexSecret = true,
@@ -1234,7 +1267,8 @@ return {
 		Image = "CaleyEmeraldGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCaleyEmerald",
 		Name = "CaleyEmerald Glyph",
-		Type = "Creator"
+		PromoCode = "CaleyEmerald",
+		Type = "Creator Promo"
 	},
 	["Caliban Accolade Glyph"] = {
 		CodexSecret = true,
@@ -1329,7 +1363,7 @@ return {
 	["Canal Tenno Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "CanalTennoGlyph.png",
+		Image = "CanalTennoGlyphW11.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCanalTenno",
 		Name = "Canal Tenno Glyph",
 		Type = "Creator"
@@ -1340,7 +1374,8 @@ return {
 		Image = "CanOfCraigGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCanOfCraig",
 		Name = "CanOfCraig Glyph",
-		Type = "Creator"
+		PromoCode = "CanOfCraig",
+		Type = "Creator Promo"
 	},
 	["Capstan in Action Glyph"] = {
 		CodexSecret = false,
@@ -1361,7 +1396,7 @@ return {
 	["CaptainTutu Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "CaptainTutuGlyph.png",
+		Image = "CaptainTutuGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCaptainTutu",
 		Name = "CaptainTutu Glyph",
 		Type = "Creator"
@@ -1369,7 +1404,7 @@ return {
 	["CaptWalker_1 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "CaptWalker_1Glyph.png",
+		Image = "CaptWalker_1GlyphW12.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCaptWalker",
 		Name = "CaptWalker_1 Glyph",
 		Type = "Creator"
@@ -1380,7 +1415,8 @@ return {
 		Image = "CarcharaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCarchara",
 		Name = "Carchara Glyph",
-		Type = "Creator"
+		PromoCode = "Carchara",
+		Type = "Creator Promo"
 	},
 	["Caroling Octavia Glyph"] = {
 		CodexSecret = true,
@@ -1397,7 +1433,8 @@ return {
 		Image = "CasardisGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCasardis",
 		Name = "Casardis Glyph",
-		Type = "Creator"
+		PromoCode = "Casardis",
+		Type = "Creator Promo"
 	},
 	["CASTiELiX Glyph"] = {
 		CodexSecret = true,
@@ -1450,10 +1487,11 @@ return {
 	["Cephalon Squared Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "CephalonSquaredGlyph.png",
+		Image = "CephalonSquaredGlyphW26.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCephalonSquared",
 		Name = "Cephalon Squared Glyph",
-		Type = "Creator"
+		PromoCode = "CephalonSquared",
+		Type = "Creator Promo"
 	},
 	["Cephalon Suda Glyph"] = {
 		CodexSecret = true,
@@ -1466,7 +1504,7 @@ return {
 	["Ceratia Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "CeratiaGlyph.png",
+		Image = "CeratiaGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCeratia",
 		Name = "Ceratia Glyph",
 		Type = "Creator"
@@ -1483,18 +1521,20 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "ChacytayGlyph.png",
+		Image = "ChacyTayGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageChacytay",
 		Name = "Chacytay Glyph",
-		Type = "Creator"
+		PromoCode = "ChacyTay",
+		Type = "Creator Promo"
 	},
 	["Char Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "CharGlyph.png",
+		Image = "CharGlyphW18.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageChar",
 		Name = "Char Glyph",
-		Type = "Creator"
+		PromoCode = "Char",
+		Type = "Creator Promo"
 	},
 	["Chassis Glyph"] = {
 		CodexSecret = true,
@@ -1537,7 +1577,8 @@ return {
 		Image = "ChelestraGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageChelestra",
 		Name = "Chelestra Glyph",
-		Type = "Creator"
+		PromoCode = "Chelestra",
+		Type = "Creator Promo"
 	},
 	["Cherry Tree Glyph"] = {
 		CodexSecret = false,
@@ -1713,20 +1754,22 @@ return {
 		Image = "CodomaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCodoma",
 		Name = "Codoma Glyph",
-		Type = "Creator"
+		PromoCode = "Codoma",
+		Type = "Creator Promo"
 	},
 	["CohhCarnage Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "CohhCarnageGlyph.png",
+		Image = "CohhCarnageGlyphW15.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCohhCarnage",
 		Name = "CohhCarnage Glyph",
-		Type = "Creator"
+		PromoCode = "CohhCarnage",
+		Type = "Creator Promo"
 	},
 	["Cohony Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "CohonyGlyph.png",
+		Image = "CohonyGlyphW21.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCohony",
 		Name = "Cohony Glyph",
 		Type = "Creator"
@@ -1735,10 +1778,11 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "ColdScarGlyph.png",
+		Image = "ColdscarGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageColdScar",
 		Name = "ColdScar Glyph",
-		Type = "Creator"
+		PromoCode = "ColdScar",
+		Type = "Creator Promo"
 	},
 	["ColdTiger Glyph"] = {
 		CodexSecret = true,
@@ -1747,7 +1791,8 @@ return {
 		Image = "ColdTigerGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageColdTiger",
 		Name = "ColdTiger Glyph",
-		Type = "Creator"
+		PromoCode = "ColdTiger",
+		Type = "Creator Promo"
 	},
 	["Commander Nach Glyph"] = {
 		CodexSecret = true,
@@ -2398,7 +2443,8 @@ return {
 		Image = "ConfusedWarframeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageConfusedWarframe",
 		Name = "ConfusedWarframe Glyph",
-		Type = "Creator"
+		PromoCode = "ConfusedWarframe",
+		Type = "Creator Promo"
 	},
 	["Conquera Glyph"] = {
 		CodexSecret = true,
@@ -2631,7 +2677,8 @@ return {
 		Image = "CopyKavatGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCopyKavat",
 		Name = "CopyKavat Glyph",
-		Type = "Creator"
+		PromoCode = "CopyKavat",
+		Type = "Creator Promo"
 	},
 	["Corpus Glyph"] = {
 		CodexSecret = true,
@@ -2648,7 +2695,8 @@ return {
 		Image = "Cpt_KimGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCptKim",
 		Name = "Cpt_Kim Glyph",
-		Type = "Creator"
+		PromoCode = "Cpt_Kim",
+		Type = "Creator Promo"
 	},
 	["Creepy Clem Glyph"] = {
 		CodexSecret = true,
@@ -2661,7 +2709,7 @@ return {
 	["Crestbear Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "CrestbearGlyph.png",
+		Image = "CrestbearW8.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCrestbear",
 		Name = "Crestbear Glyph",
 		Type = "Creator"
@@ -2699,12 +2747,13 @@ return {
 		Image = "CrowdiGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCrowdi",
 		Name = "Crowdi Glyph",
-		Type = "Creator"
+		PromoCode = "Crowdi",
+		Type = "Creator Promo"
 	},
 	["Crusader Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "CrusaderGlyph.png",
+		Image = "CrusaderGlyphW11.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCrusader",
 		Name = "Crusader Glyph",
 		Type = "Creator"
@@ -2715,7 +2764,8 @@ return {
 		Image = "CyanfacadeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCyanfacade",
 		Name = "Cyanfacade Glyph",
-		Type = "Creator"
+		PromoCode = "Cyanfacade",
+		Type = "Creator Promo"
 	},
 	["Cynocles Glyph"] = {
 		CodexSecret = true,
@@ -2769,7 +2819,7 @@ return {
 	["DadeFuye Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DadeFuyeGlyph.png",
+		Image = "DadefuyeGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDadefuye",
 		Name = "DadeFuye Glyph",
 		Type = "Creator"
@@ -2834,18 +2884,20 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "DaiDaiKiriGlyph.png",
+		Image = "DaidikiriGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDaiDaiKiri",
 		Name = "DaiDaiKiri Glyph",
-		Type = "Creator"
+		PromoCode = "DAIDAIKIRI",
+		Type = "Creator Promo"
 	},
 	["Danielthedemon Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DanielthedemonGlyph.png",
+		Image = "DanieltheDemonGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorDanieltheDemon",
 		Name = "Danielthedemon Glyph",
-		Type = "Uncategorized"
+		PromoCode = "DanieltheDemon",
+		Type = "Creator Promo"
 	},
 	["Danily Glyph"] = {
 		CodexSecret = true,
@@ -2854,15 +2906,17 @@ return {
 		Image = "DanilyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDanily",
 		Name = "Danily Glyph",
-		Type = "Creator"
+		PromoCode = "Danily",
+		Type = "Creator Promo"
 	},
 	["Danker Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DankerGlyph.png",
+		Image = "D4NK3RGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageD4NK3R",
 		Name = "Danker Glyph",
-		Type = "Creator"
+		PromoCode = "D4NK3R",
+		Type = "Creator Promo"
 	},
 	["Dante Cantist Glyph - Bright"] = {
 		CodexSecret = true,
@@ -2915,7 +2969,7 @@ return {
 	["DappaDanMan Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DappaDanManGlyph.png",
+		Image = "DappaDanManGlyphW6.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDappaDanMan",
 		Name = "DappaDanMan Glyph",
 		Type = "Creator"
@@ -2931,7 +2985,7 @@ return {
 	["DarkFreack Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DarkFreackGlyph.png",
+		Image = "DarkfreackW8.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDarkfreack",
 		Name = "DarkFreack Glyph",
 		Type = "Creator"
@@ -2950,7 +3004,8 @@ return {
 		Image = "DasterCreationsGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDasterCreations",
 		Name = "DasterCreations Glyph",
-		Type = "Creator"
+		PromoCode = "DasterCreations",
+		Type = "Creator Promo"
 	},
 	["DatLoon Glyph"] = {
 		CodexSecret = true,
@@ -2959,7 +3014,8 @@ return {
 		Image = "DatLoonGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDatLoon",
 		Name = "DatLoon Glyph",
-		Type = "Creator"
+		PromoCode = "DatLoon",
+		Type = "Creator Promo"
 	},
 	["Daughter Naberus Glyph"] = {
 		CodexSecret = false,
@@ -2989,10 +3045,11 @@ return {
 	["DayJoBo Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DayJoBoGlyph.png",
+		Image = "DayJoBoGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDayJoBo",
 		Name = "DayJoBo Glyph",
-		Type = "Creator"
+		PromoCode = "DayJoBo",
+		Type = "Creator Promo"
 	},
 	["deathma666ot Glyph"] = {
 		CodexSecret = true,
@@ -3009,7 +3066,8 @@ return {
 		Image = "DebbySheenGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDebbysheen",
 		Name = "DebbySheen Glyph",
-		Type = "Creator"
+		PromoCode = "DebbySheen",
+		Type = "Creator Promo"
 	},
 	["Deca Heirloom Glyph"] = {
 		CodexSecret = true,
@@ -3022,18 +3080,20 @@ return {
 	["DeejayKnight Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DeejayKnightGlyph.png",
+		Image = "DeejayKnightGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDeejayKnight",
 		Name = "DeejayKnight Glyph",
-		Type = "Creator"
+		PromoCode = "DeejayKnight",
+		Type = "Creator Promo"
 	},
 	["DeepBlueBeard Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DeepBlueBeardGlyph.png",
+		Image = "DeepBlueBeardGlyphW15.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDeepBlueBeard",
 		Name = "DeepBlueBeard Glyph",
-		Type = "Creator"
+		PromoCode = "DeepBlueBeard",
+		Type = "Creator Promo"
 	},
 	["Delicate Pobber Glyph"] = {
 		CodexSecret = true,
@@ -3047,7 +3107,7 @@ return {
 	["Den Tw Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DenTwGlyph.png",
+		Image = "DentwGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDentw",
 		Name = "Den Tw Glyph",
 		Type = "Creator"
@@ -3056,7 +3116,7 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "depthsGlyph.png",
+		Image = "DepthsGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagedepths",
 		Name = "depths Glyph",
 		Type = "Creator"
@@ -3148,7 +3208,8 @@ return {
 		Image = "DestrohidoGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDestrohido",
 		Name = "Destrohido Glyph",
-		Type = "Creator"
+		PromoCode = "Destrohido",
+		Type = "Creator Promo"
 	},
 	["Dethgloop Glyph"] = {
 		CodexSecret = false,
@@ -3161,10 +3222,11 @@ return {
 	["DeuceTheGamer Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DeuceTheGamerGlyph.png",
+		Image = "DeuceTheGamerGlyphW16.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDeuceTheGamer",
 		Name = "DeuceTheGamer Glyph",
-		Type = "Creator"
+		PromoCode = "DeuceTheGamer",
+		Type = "Creator Promo"
 	},
 	["DEUS Glyph"] = {
 		CodexSecret = true,
@@ -3188,15 +3250,17 @@ return {
 		Image = "DillyFrameGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDillyFrame",
 		Name = "DillyFrame Glyph",
-		Type = "Creator"
+		PromoCode = "DillyFrame",
+		Type = "Creator Promo"
 	},
 	["DimitriV2 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DimitriV2Glyph.png",
+		Image = "DimitriV2GlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDimitriVTwo",
 		Name = "DimitriV2 Glyph",
-		Type = "Creator"
+		PromoCode = "DimitriV2",
+		Type = "Creator Promo"
 	},
 	["Disfusional Glyph"] = {
 		CodexSecret = true,
@@ -3205,7 +3269,8 @@ return {
 		Image = "DisfusionalGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDisfusional",
 		Name = "Disfusional Glyph",
-		Type = "Creator"
+		PromoCode = "Disfusional",
+		Type = "Creator Promo"
 	},
 	["Distant Observer Glyph"] = {
 		CodexSecret = true,
@@ -3226,26 +3291,29 @@ return {
 	["DJTechLive Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DJTechLiveGlyph.png",
+		Image = "DJTechliveGlyphW8.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDJTechlive",
 		Name = "DJTechLive Glyph",
-		Type = "Creator"
+		PromoCode = "DjTechLive",
+		Type = "Creator Promo"
 	},
 	["Dkdiamantes Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DkdiamantesGlyph.png",
+		Image = "DKDiamantesGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorDKDiamantes",
 		Name = "Dkdiamantes Glyph",
-		Type = "Uncategorized"
+		PromoCode = "DKDiamantes",
+		Type = "Creator Promo"
 	},
 	["DNexus Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DNexusGlyph.png",
+		Image = "DNexusGlyphW19.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDNexus",
 		Name = "DNexus Glyph",
-		Type = "Creator"
+		PromoCode = "DNexus",
+		Type = "Creator Promo"
 	},
 	["Dog Days Glyph"] = {
 		CodexSecret = true,
@@ -3397,15 +3465,16 @@ return {
 	["Dyana.Csmythe Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Dyana.CsmytheGlyph.png",
+		Image = "DyanaCsmytheGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDyanaCsmythe",
 		Name = "Dyana.Csmythe Glyph",
-		Type = "Creator"
+		PromoCode = "Dyana",
+		Type = "Creator Promo"
 	},
 	["DyllonKG Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "DyllonKGGlyph.png",
+		Image = "GooperativesGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGooperatives",
 		Name = "DyllonKG Glyph",
 		Type = "Creator"
@@ -3416,7 +3485,8 @@ return {
 		Image = "DynoesGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDynoes",
 		Name = "Dynoes Glyph",
-		Type = "Creator"
+		PromoCode = "Dynoes",
+		Type = "Creator Promo"
 	},
 	-- E
 	["Ebbtides Legendary Glyph"] = {
@@ -3431,26 +3501,29 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "EdrickGlyph.png",
+		Image = "EdRickGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEdrick",
 		Name = "Edrick Glyph",
-		Type = "Creator"
+		PromoCode = "EdRick",
+		Type = "Creator Promo"
 	},
 	["Eduiy16 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Eduiy16Glyph.png",
+		Image = "Eduiy16GlyphNew.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEduiy",
 		Name = "Eduiy16 Glyph",
-		Type = "Creator"
+		PromoCode = "Eduiy16",
+		Type = "Creator Promo"
 	},
 	["EGirlTenno Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "EGirlTennoGlyph.png",
+		Image = "EGirlTenno.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEGirlTenno",
 		Name = "EGirlTenno Glyph",
-		Type = "Creator"
+		PromoCode = "EGirlTenno",
+		Type = "Creator Promo"
 	},
 	["El Grineer Exiliado Glyph"] = {
 		CodexSecret = true,
@@ -3459,12 +3532,13 @@ return {
 		Image = "ElGrineerExiliadoGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageElGrineerExiliado",
 		Name = "El Grineer Exiliado Glyph",
-		Type = "Creator"
+		PromoCode = "ElGrineerExiliado",
+		Type = "Creator Promo"
 	},
 	["El Tio Prod Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ElTioProdGlyph.png",
+		Image = "ElTioProdGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageElTioProd",
 		Name = "El Tio Prod Glyph",
 		Type = "Creator"
@@ -3492,12 +3566,13 @@ return {
 		Image = "EliceGameplayGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEliceGameplay",
 		Name = "EliceGameplay Glyph",
-		Type = "Creator"
+		PromoCode = "EliceGameplay",
+		Type = "Creator Promo"
 	},
 	["EligibleMonster Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "EligibleMonsterGlyph.png",
+		Image = "EligibleMonsterGlyphW18.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEligibleMonster",
 		Name = "EligibleMonster Glyph",
 		Type = "Creator"
@@ -3509,7 +3584,8 @@ return {
 		Image = "ElnoraEleoGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageElNoraEleo",
 		Name = "ElnoraEleo Glyph",
-		Type = "Creator"
+		PromoCode = "Elnoraeleo",
+		Type = "Creator Promo"
 	},
 	["Ember Accolade Glyph"] = {
 		CodexSecret = true,
@@ -3626,10 +3702,11 @@ return {
 	["Emovj Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "EmovjGlyph.png",
+		Image = "EmovjGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEmovj",
 		Name = "Emovj Glyph",
-		Type = "Creator"
+		PromoCode = "Emovj",
+		Type = "Creator Promo"
 	},
 	["EmpyreanCap Glyph"] = {
 		CodexSecret = true,
@@ -3638,15 +3715,17 @@ return {
 		Image = "EmpyreanCapGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEmpyreanCap",
 		Name = "EmpyreanCap Glyph",
-		Type = "Creator"
+		PromoCode = "EmpyreanCap",
+		Type = "Creator Promo"
 	},
 	["Endotti_ Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Endotti_Glyph.png",
+		Image = "EndottiGlyphW14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEndotti",
 		Name = "Endotti_ Glyph",
-		Type = "Creator"
+		PromoCode = "Endotti_",
+		Type = "Creator Promo"
 	},
 	["Endquar Glyph"] = {
 		CodexSecret = true,
@@ -3865,7 +3944,8 @@ return {
 		Image = "EterionGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEterion",
 		Name = "Eterion Glyph",
-		Type = "Creator"
+		PromoCode = "Eterion",
+		Type = "Creator Promo"
 	},
 	["EveCaptura Glyph"] = {
 		CodexSecret = true,
@@ -4145,10 +4225,11 @@ return {
 	["Extra Credits Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ExtraCreditsGlyph.png",
+		Image = "ExtraCreditsGlyphW21.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageExtraCredits",
 		Name = "Extra Credits Glyph",
-		Type = "Creator"
+		PromoCode = "ExtraCredits",
+		Type = "Creator Promo"
 	},
 	-- F
 	["Faceless Beanie Glyph"] = {
@@ -4158,7 +4239,8 @@ return {
 		Image = "FacelessBeanieGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFacelessBeanie",
 		Name = "Faceless Beanie Glyph",
-		Type = "Creator"
+		PromoCode = "FacelessBeanie",
+		Type = "Creator Promo"
 	},
 	["Factions Recall Glyph"] = {
 		CodexSecret = true,
@@ -4176,7 +4258,8 @@ return {
 		Image = "FashionFrameIsEndgameGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFashionFrameIsEndgame",
 		Name = "Fashion Frame Is Endgame Glyph",
-		Type = "Creator"
+		PromoCode = "FashionFrameIsEndGame",
+		Type = "Creator Promo"
 	},
 	["Fass Glyph"] = {
 		CodexSecret = false,
@@ -4191,15 +4274,16 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "FatedsChroniclesGlyph.png",
+		Image = "Fated2PerishGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFated2Perish",
 		Name = "FatedsChronicles Glyph",
-		Type = "Creator"
+		PromoCode = "FatedsChronicles",
+		Type = "Creator Promo"
 	},
 	["Fateful Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "FatefulGlyph.png",
+		Image = "FatefulYTGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFatefulYT",
 		Name = "Fateful Glyph",
 		Type = "Creator"
@@ -4216,7 +4300,7 @@ return {
 	["FattShane Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "FattShaneGlyph.png",
+		Image = "FattShaneGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFattShane",
 		Name = "FattShane Glyph",
 		Type = "Creator"
@@ -4233,10 +4317,11 @@ return {
 	["FeelLikeAPlayer Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "FeelLikeAPlayerGlyph.png",
+		Image = "FeelLikeAPlayerGlyphW25.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFeelLikeAPlayer",
 		Name = "FeelLikeAPlayer Glyph",
-		Type = "Creator"
+		PromoCode = "FeelLikeAPlayer",
+		Type = "Creator Promo"
 	},
 	["FerreusDemon Glyph"] = {
 		CodexSecret = true,
@@ -4244,7 +4329,8 @@ return {
 		Image = "FerreusDemonGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFerreusDemon",
 		Name = "FerreusDemon Glyph",
-		Type = "Creator"
+		PromoCode = "FerreusDemon",
+		Type = "Creator Promo"
 	},
 	["Festive Floof Glyph"] = {
 		CodexSecret = true,
@@ -4270,7 +4356,8 @@ return {
 		Image = "FinlaenaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFinlaena",
 		Name = "Finlaena Glyph",
-		Type = "Creator"
+		PromoCode = "Finlaena",
+		Type = "Creator Promo"
 	},
 	["Flad Box Glyph"] = {
 		CodexSecret = true,
@@ -4303,7 +4390,8 @@ return {
 		Image = "FloofyDwagonGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFloofyDwagon",
 		Name = "Floofy Dwagon Glyph",
-		Type = "Creator"
+		PromoCode = "FloofyDwagon",
+		Type = "Creator Promo"
 	},
 	["Fluffy Miracle Glyph"] = {
 		CodexSecret = true,
@@ -4390,10 +4478,11 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "FR4G-TPGlyph.png",
+		Image = "InfernoTheFireLordGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFR4GTP",
 		Name = "FR4G-TP Glyph",
-		Type = "Creator"
+		PromoCode = "FR4G-TP",
+		Type = "Creator Promo"
 	},
 	["Francois878 Glyph"] = {
 		CodexSecret = true,
@@ -4417,7 +4506,8 @@ return {
 		Image = "FreddyCapsGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFreddyCaps",
 		Name = "FreddyCaps Glyph",
-		Type = "Creator"
+		PromoCode = "FreddyCaps",
+		Type = "Creator Promo"
 	},
 	["Frost Aurora Glyph - Bright"] = {
 		CodexSecret = true,
@@ -4523,15 +4613,17 @@ return {
 		Image = "FrostyNovaPrimeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFrostyNovaPrime",
 		Name = "FrostyNovaPrime Glyph",
-		Type = "Creator"
+		PromoCode = "FrostyNovaPrime",
+		Type = "Creator Promo"
 	},
 	["FrozenBawz Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "FrozenBawzGlyph.png",
+		Image = "FrozenbawzGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFrozenbawz",
 		Name = "FrozenBawz Glyph",
-		Type = "Creator"
+		PromoCode = "Frozenballz",
+		Type = "Creator Promo"
 	},
 	["Fuji Glyph"] = {
 		CodexSecret = true,
@@ -4553,10 +4645,11 @@ return {
 	["Gara Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "GaraGlyph.png",
+		Image = "GaraGlyphW3.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGara",
 		Name = "Gara Glyph",
-		Type = "Creator"
+		PromoCode = "Gara",
+		Type = "Creator Promo"
 	},
 	["Gara Glyph - Bright"] = {
 		CodexSecret = true,
@@ -4839,7 +4932,8 @@ return {
 		Image = "GingyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGingy",
 		Name = "Gingy Glyph",
-		Type = "Creator"
+		PromoCode = "Gingy",
+		Type = "Creator Promo"
 	},
 	["Gir8Tacos Glyph"] = {
 		CodexSecret = true,
@@ -4861,10 +4955,11 @@ return {
 	["Glam Shatterskull Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "GlamShatterskullGlyph.png",
+		Image = "GlamShatterskullGlyphW15.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGlamShatterskull",
 		Name = "Glam Shatterskull Glyph",
-		Type = "Creator"
+		PromoCode = "GlamShatterskull",
+		Type = "Creator Promo"
 	},
 	["GlitchyGirl Glyph"] = {
 		CodexSecret = true,
@@ -4894,10 +4989,11 @@ return {
 	["Goku707 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Goku707Glyph.png",
+		Image = "Goku70sevenGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGoku",
 		Name = "Goku707 Glyph",
-		Type = "Creator"
+		PromoCode = "Amprov",
+		Type = "Creator Promo"
 	},
 	["Golden Parvos Glyph"] = {
 		CodexSecret = true,
@@ -5049,10 +5145,11 @@ return {
 	["Grind Hard Squad Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "GrindHardSquadGlyph.png",
+		Image = "GrindHardSquadGlyphW15.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGrindHardSquad",
 		Name = "Grind Hard Squad Glyph",
-		Type = "Creator"
+		PromoCode = "GrindHardSquad",
+		Type = "Creator Promo"
 	},
 	["Grineer Ballista Glyph"] = {
 		CodexSecret = true,
@@ -5198,7 +5295,8 @@ return {
 		Image = "H3dsh0tGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorH3dsh0t",
 		Name = "H3dsh0t Glyph",
-		Type = "Uncategorized"
+		PromoCode = "H3dsh0t",
+		Type = "Creator Promo"
 	},
 	["HappinessDark Glyph"] = {
 		CodexSecret = true,
@@ -5207,7 +5305,8 @@ return {
 		Image = "HappinessDarkGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHappinessDark",
 		Name = "HappinessDark Glyph",
-		Type = "Creator"
+		PromoCode = "HappinessDark",
+		Type = "Creator Promo"
 	},
 	["Harrow Conjuring Glyph"] = {
 		CodexSecret = false,
@@ -5391,10 +5490,11 @@ return {
 	["Hjemdg Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "HjemdgGlyph.png",
+		Image = "HjemdgGlyphGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHjemdgGlyph",
 		Name = "Hjemdg Glyph",
-		Type = "Creator"
+		PromoCode = "Hjemdg",
+		Type = "Creator Promo"
 	},
 	["Hoku Props Glyph"] = {
 		CodexSecret = true,
@@ -5407,18 +5507,20 @@ return {
 	["Homi Invocado Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "HomiInvocadoGlyph.png",
+		Image = "HomiInvocadoGlyphW8.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHomiInvocado",
 		Name = "Homi Invocado Glyph",
-		Type = "Creator"
+		PromoCode = "Homiinvocado",
+		Type = "Creator Promo"
 	},
 	["Hots'Hom Stories Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Hots'HomStoriesGlyph.png",
+		Image = "HotsHomStoriesGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHotsHomStories",
 		Name = "Hots'Hom Stories Glyph",
-		Type = "Creator"
+		PromoCode = "HotsHomStories",
+		Type = "Creator Promo"
 	},
 	["Hunter.47 Glyph"] = {
 		CodexSecret = false,
@@ -5515,7 +5617,8 @@ return {
 		Image = "HydroxateGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHydroxate",
 		Name = "Hydroxate Glyph",
-		Type = "Creator"
+		PromoCode = "Hydroxate",
+		Type = "Creator Promo"
 	},
 	["HynkardSector Glyph"] = {
 		CodexSecret = true,
@@ -5529,10 +5632,11 @@ return {
 	["iFlynn Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "iFlynnGlyph.png",
+		Image = "IflynnGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorIflynn",
 		Name = "iFlynn Glyph",
-		Type = "Uncategorized"
+		PromoCode = "iFlynn",
+		Type = "Creator Promo"
 	},
 	["Ikedo Glyph"] = {
 		CodexSecret = true,
@@ -5541,7 +5645,8 @@ return {
 		Image = "IkedoGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIkedo",
 		Name = "Ikedo Glyph",
-		Type = "Creator"
+		PromoCode = "Ikedo",
+		Type = "Creator Promo"
 	},
 	["In Mah Belly Glyph"] = {
 		CodexSecret = true,
@@ -5643,10 +5748,11 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "InfernoTheFirelordGlyph.png",
+		Image = "InfernoTheFireLordGlyph1.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageInfernoTheFirelord",
 		Name = "InfernoTheFirelord Glyph",
-		Type = "Creator"
+		PromoCode = "InfernoTheFireLord",
+		Type = "Creator Promo"
 	},
 	["Infestation Glyph"] = {
 		CodexSecret = true,
@@ -5676,10 +5782,11 @@ return {
 	["InfoDiversao Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "InfoDiversaoGlyph.png",
+		Image = "InfodiversaoGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageInfodiversao",
 		Name = "InfoDiversao Glyph",
-		Type = "Creator"
+		PromoCode = "Infodiversao",
+		Type = "Creator Promo"
 	},
 	["InfraredMike Glyph"] = {
 		CodexSecret = true,
@@ -5735,7 +5842,8 @@ return {
 		Image = "ItsJustToeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageToxickToe",
 		Name = "ItsJustToe Glyph",
-		Type = "Creator"
+		PromoCode = "ItsJustToe",
+		Type = "Creator Promo"
 	},
 	["Ivara Glyph - Bright"] = {
 		CodexSecret = true,
@@ -5836,10 +5944,11 @@ return {
 	["Iwoply Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "IwoplyGlyph.png",
+		Image = "IwoplyGlyphW16.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIwoply",
 		Name = "Iwoply Glyph",
-		Type = "Creator"
+		PromoCode = "Iwoply",
+		Type = "Creator Promo"
 	},
 	["Ixchel Balam Glyph"] = {
 		CodexSecret = true,
@@ -5947,7 +6056,8 @@ return {
 		Image = "JamieVoiceOverGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJamieVoiceOver",
 		Name = "JamieVoiceOver Glyph",
-		Type = "Creator"
+		PromoCode = "JamieVoiceOver",
+		Type = "Creator Promo"
 	},
 	["Jandoncom Glyph"] = {
 		CodexSecret = true,
@@ -5969,10 +6079,11 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "JessiThrowerGlyph.png",
+		Image = "JessiThrowerGlyph.jpg",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJessiThrower",
 		Name = "JessiThrower Glyph",
-		Type = "Creator"
+		PromoCode = "JessiThrower",
+		Type = "Creator Promo"
 	},
 	["Jiachen Glyph"] = {
 		CodexSecret = false,
@@ -6009,10 +6120,11 @@ return {
 	["JoeyZero Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "JoeyZeroGlyph.png",
+		Image = "JoeyZeroGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJoeyZero",
 		Name = "JoeyZero Glyph",
-		Type = "Creator"
+		PromoCode = "JoeyZero",
+		Type = "Creator Promo"
 	},
 	["Jolly Grendel Glyph"] = {
 		CodexSecret = true,
@@ -6029,7 +6141,8 @@ return {
 		Image = "JorialeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJoriale",
 		Name = "Joriale Glyph",
-		Type = "Creator"
+		PromoCode = "Joriale",
+		Type = "Creator Promo"
 	},
 	["Juno Glyph"] = {
 		CodexSecret = true,
@@ -6045,7 +6158,8 @@ return {
 		Image = "JustHaileyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJustHailey",
 		Name = "JustHailey Glyph",
-		Type = "Creator"
+		PromoCode = "JustHailey",
+		Type = "Creator Promo"
 	},
 	["JustOldPrime Glyph"] = {
 		CodexSecret = true,
@@ -6076,10 +6190,11 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "K1llerBarbieGlyph.png",
+		Image = "K1llerBarbieGlyph.jpg",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKillerBarbie",
 		Name = "K1llerBarbie Glyph",
-		Type = "Creator"
+		PromoCode = "K1llerBarbie",
+		Type = "Creator Promo"
 	},
 	["Kahl-175 Community Glyph"] = {
 		CodexSecret = true,
@@ -6100,10 +6215,11 @@ return {
 	["kakitaros Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "kakitarosGlyph.png",
+		Image = "Kakitaros.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKakitaros",
 		Name = "kakitaros Glyph",
-		Type = "Creator"
+		PromoCode = "Kakitaros",
+		Type = "Creator Promo"
 	},
 	["Kalon75 Glyph"] = {
 		CodexSecret = true,
@@ -6157,10 +6273,11 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "KengineerGlyph.png",
+		Image = "TheKengineerGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKengineer",
 		Name = "Kengineer Glyph",
-		Type = "Creator"
+		PromoCode = "TheKengineer",
+		Type = "Creator Promo"
 	},
 	["KenshinWF Glyph"] = {
 		CodexSecret = true,
@@ -6169,7 +6286,8 @@ return {
 		Image = "KenshinWFGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKenshinWF",
 		Name = "KenshinWF Glyph",
-		Type = "Creator"
+		PromoCode = "KenshinWF",
+		Type = "Creator Promo"
 	},
 	["Khora Accolade Glyph"] = {
 		CodexSecret = false,
@@ -6271,10 +6389,11 @@ return {
 	["KingGothalion Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "KingGothalionGlyph.png",
+		Image = "KingGothalionGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKingGothalion",
 		Name = "KingGothalion Glyph",
-		Type = "Creator"
+		PromoCode = "KingGothalion",
+		Type = "Creator Promo"
 	},
 	["KingKongDonk Glyph"] = {
 		CodexSecret = true,
@@ -6299,7 +6418,8 @@ return {
 		Image = "KirarahimeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKirarahime",
 		Name = "Kirarahime Glyph",
-		Type = "Creator"
+		PromoCode = "Kirarahime",
+		Type = "Creator Promo"
 	},
 	["Kirdy Glyph"] = {
 		CodexSecret = true,
@@ -6312,10 +6432,11 @@ return {
 	["Kiwad Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "KiwadGlyph.png",
+		Image = "KiwadGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKiwad",
 		Name = "Kiwad Glyph",
-		Type = "Creator"
+		PromoCode = "Kiwad",
+		Type = "Creator Promo"
 	},
 	["Korean Community Discord Glyph"] = {
 		CodexSecret = false,
@@ -6376,10 +6497,11 @@ return {
 	["Kr1ptonPlayer Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Kr1ptonPlayerGlyph.png",
+		Image = "Kry1ptonPlayerGlyphNew.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKr1ptonPlayer",
 		Name = "Kr1ptonPlayer Glyph",
-		Type = "Creator"
+		PromoCode = "Kr1ptonPlayer",
+		Type = "Creator Promo"
 	},
 	["KrashOmnis Glyph"] = {
 		CodexSecret = true,
@@ -6396,7 +6518,8 @@ return {
 		Image = "KretduyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKretduy",
 		Name = "Kretduy Glyph",
-		Type = "Creator"
+		PromoCode = "Kretduy",
+		Type = "Creator Promo"
 	},
 	["Kubrow Enamel Glyph"] = {
 		CodexSecret = true,
@@ -6519,7 +6642,8 @@ return {
 		Image = "L1fewaterGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLifewater",
 		Name = "L1fewater Glyph",
-		Type = "Creator"
+		PromoCode = "L1feWater",
+		Type = "Creator Promo"
 	},
 	["Labor of Love Glyph"] = {
 		CodexSecret = true,
@@ -6535,7 +6659,8 @@ return {
 		Image = "LadyNovitaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLadyNovita",
 		Name = "LadyNovita Glyph",
-		Type = "Creator"
+		PromoCode = "LadyNovita",
+		Type = "Creator Promo"
 	},
 	["LadyTheLaddy Glyph"] = {
 		CodexSecret = true,
@@ -6544,7 +6669,8 @@ return {
 		Image = "LadyTheLaddyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLadyTheLaddy",
 		Name = "LadyTheLaddy Glyph",
-		Type = "Creator"
+		PromoCode = "LadyTheLaddy",
+		Type = "Creator Promo"
 	},
 	["Last Laugh Ki'Teer Glyph"] = {
 		CodexSecret = false,
@@ -6629,7 +6755,7 @@ return {
 	["Le Double Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "LeDoubleGlyph.png",
+		Image = "LeDoubleGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLeDouble",
 		Name = "Le Double Glyph",
 		Type = "Creator"
@@ -6637,7 +6763,7 @@ return {
 	["Leamxp Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "LeamxpGlyph.png",
+		Image = "LeamxpGlyphW26.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLeamxp",
 		Name = "Leamxp Glyph",
 		Type = "Creator"
@@ -6685,7 +6811,7 @@ return {
 	["Legendary LocoCrazy_ Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "LegendaryLocoCrazy_Glyph.png",
+		Image = "LocoCrazy_W14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageGlyphLocoCrazy",
 		Name = "Legendary LocoCrazy_ Glyph",
 		Type = "Uncategorized"
@@ -6713,12 +6839,13 @@ return {
 		Image = "LeoDoodlingGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLeoDoodling",
 		Name = "Leo Doodling Glyph",
-		Type = "Creator"
+		PromoCode = "LeoDoodling",
+		Type = "Creator Promo"
 	},
 	["LeonelGM Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "LeonelGMGlyph.png",
+		Image = "LeonelGMGlyphW8.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLeonelGM",
 		Name = "LeonelGM Glyph",
 		Type = "Creator"
@@ -6742,10 +6869,11 @@ return {
 	["LeyzarGamingViews Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "LeyzarGamingViewsGlyph.png",
+		Image = "LeyzarViewGamingGlyphW14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLeyzarViewGaming",
 		Name = "LeyzarGamingViews Glyph",
-		Type = "Creator"
+		PromoCode = "LeyzarGamingViews",
+		Type = "Creator Promo"
 	},
 	["LifeOfRio Glyph"] = {
 		CodexSecret = true,
@@ -6761,7 +6889,8 @@ return {
 		Image = "Light_mickeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLightmicke",
 		Name = "Light_micke Glyph",
-		Type = "Creator"
+		PromoCode = "LightMicke",
+		Type = "Creator Promo"
 	},
 	["Lightning Cosplay Glyph"] = {
 		CodexSecret = true,
@@ -6774,10 +6903,11 @@ return {
 	["LIL Lexi Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "LILLexiGlyph.png",
+		Image = "LilLexiGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLilLexi",
 		Name = "LIL Lexi Glyph",
-		Type = "Creator"
+		PromoCode = "LilLexi",
+		Type = "Creator Promo"
 	},
 	["Lillian Killian Glyph"] = {
 		CodexSecret = true,
@@ -6878,7 +7008,7 @@ return {
 	["LittleNavi Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "LittleNaviGlyph.png",
+		Image = "LittleNaviGlyphW8.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLittleNavi",
 		Name = "LittleNavi Glyph",
 		Type = "Creator"
@@ -6886,7 +7016,7 @@ return {
 	["Lluull Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "LluullGlyph.png",
+		Image = "LluulLGlyphW11.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLluull",
 		Name = "Lluull Glyph",
 		Type = "Creator"
@@ -6903,15 +7033,16 @@ return {
 	["Lok King Macho Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "LokKingMachoGlyph.png",
+		Image = "LokKingMachoGlyphW11.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLokKingMacho",
 		Name = "Lok King Macho Glyph",
-		Type = "Creator"
+		PromoCode = "Macho",
+		Type = "Creator Promo"
 	},
 	["Lokenplays Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "LokenplaysGlyph.png",
+		Image = "LokenPlaysGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorLokenPlays",
 		Name = "Lokenplays Glyph",
 		Type = "Uncategorized"
@@ -7047,7 +7178,7 @@ return {
 	["LordSaliak Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "LordSaliakGlyph.png",
+		Image = "LordSaliakGlyphW25.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLordSaliak",
 		Name = "LordSaliak Glyph",
 		Type = "Creator"
@@ -7055,7 +7186,7 @@ return {
 	["LordSchaby21 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "LordSchaby21Glyph.png",
+		Image = "LordschabyGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLordschaby",
 		Name = "LordSchaby21 Glyph",
 		Type = "Creator"
@@ -7124,15 +7255,17 @@ return {
 		Image = "LucianPlaysAllDayGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLucianPlaysAllDay",
 		Name = "LucianPlaysAllDay Glyph",
-		Type = "Creator"
+		PromoCode = "LucianPlaysAllDay",
+		Type = "Creator Promo"
 	},
 	["LuckyGoblin Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "LuckyGoblinGlyph.png",
+		Image = "LuckyGoblin.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLuckyGoblin",
 		Name = "LuckyGoblin Glyph",
-		Type = "Creator"
+		PromoCode = "LuckyGoblin",
+		Type = "Creator Promo"
 	},
 	["Lunskee Glyph"] = {
 		CodexSecret = true,
@@ -7153,10 +7286,11 @@ return {
 	["Lynxaria Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "LynxariaGlyph.png",
+		Image = "LynxariaGlyphW12.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLynxaria",
 		Name = "Lynxaria Glyph",
-		Type = "Creator"
+		PromoCode = "LynxAria",
+		Type = "Creator Promo"
 	},
 	["Lyon Allard Mistletoe Community Glyph"] = {
 		CodexSecret = true,
@@ -7170,7 +7304,7 @@ return {
 	["M C I K Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MCIKGlyph.png",
+		Image = "MCIKGlyphW3.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMCIK",
 		Name = "M C I K Glyph",
 		Type = "Creator"
@@ -7186,18 +7320,20 @@ return {
 	["Mactics Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MacticsGlyph.png",
+		Image = "Mactics.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMactics",
 		Name = "Mactics Glyph",
-		Type = "Creator"
+		PromoCode = "Mactics",
+		Type = "Creator Promo"
 	},
 	["MadFury Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MadFuryGlyph.png",
+		Image = "DobraTVGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHypercaptai",
 		Name = "MadFury Glyph",
-		Type = "Creator"
+		PromoCode = "MadFury",
+		Type = "Creator Promo"
 	},
 	["Mag Coil Glyph - Bright"] = {
 		CodexSecret = true,
@@ -7306,10 +7442,11 @@ return {
 	["MakariMorph Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MakariMorphGlyph.png",
+		Image = "MakarimorphGlyphW6.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMakarimorph",
 		Name = "MakariMorph Glyph",
-		Type = "Creator"
+		PromoCode = "Makarimorph",
+		Type = "Creator Promo"
 	},
 	["Make-A-Wish Eli Glyph"] = {
 		CodexSecret = false,
@@ -7331,10 +7468,11 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "MaomixGlyph.png",
+		Image = "MaoMixGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMaomix",
 		Name = "Maomix Glyph",
-		Type = "Creator"
+		PromoCode = "MaoMix",
+		Type = "Creator Promo"
 	},
 	["MarcoMeatball Glyph"] = {
 		CodexSecret = true,
@@ -7342,7 +7480,8 @@ return {
 		Image = "MarcoMeatballGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMarcoMeatball",
 		Name = "MarcoMeatball Glyph",
-		Type = "Creator"
+		PromoCode = "MarcoMeatball",
+		Type = "Creator Promo"
 	},
 	["Marie Leroux Mistletoe Community Glyph"] = {
 		CodexSecret = true,
@@ -7363,27 +7502,30 @@ return {
 	["MC Monkeys Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MCMonkeysGlyph.png",
+		Image = "MCMonkeysGlyphW11.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMCMonkeys",
 		Name = "MC Monkeys Glyph",
-		Type = "Creator"
+		PromoCode = "MCMonkeys",
+		Type = "Creator Promo"
 	},
 	["MCGamerCZ Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MCGamerCZGlyph.png",
+		Image = "MCGamerCZGlyphW8.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMCGamerCZ",
 		Name = "MCGamerCZ Glyph",
-		Type = "Creator"
+		PromoCode = "MCGamerCZ",
+		Type = "Creator Promo"
 	},
 	["Mecore Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "MecoreGlyph.png",
+		Image = "MeCoreGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMeCore",
 		Name = "Mecore Glyph",
-		Type = "Creator"
+		PromoCode = "MeCore",
+		Type = "Creator Promo"
 	},
 	["MedusaCaptures Glyph"] = {
 		CodexSecret = true,
@@ -7392,12 +7534,13 @@ return {
 		Image = "MedusaCapturesGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMedusaCaptures",
 		Name = "MedusaCaptures Glyph",
-		Type = "Creator"
+		PromoCode = "MedusaCaptures",
+		Type = "Creator Promo"
 	},
 	["Meme Sage Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MemeSageGlyph.png",
+		Image = "MemeSageGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMemeSage",
 		Name = "Meme Sage Glyph",
 		Type = "Creator"
@@ -7539,12 +7682,13 @@ return {
 		Image = "MHBlackyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMHBlacky",
 		Name = "MHBlacky Glyph",
-		Type = "Creator"
+		PromoCode = "MHBlacky",
+		Type = "Creator Promo"
 	},
 	["Miabyte Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MiabyteGlyph.png",
+		Image = "SuperxinvaderGlyphW15.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSuperxinvader",
 		Name = "Miabyte Glyph",
 		Type = "Creator"
@@ -7552,18 +7696,20 @@ return {
 	["Michel Postma Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MichelPostmaGlyph.png",
+		Image = "MichelPostmaGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTheNextLevel",
 		Name = "Michel Postma Glyph",
-		Type = "Creator"
+		PromoCode = "MichelPostma",
+		Type = "Creator Promo"
 	},
 	["MikeTheBard Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MikeTheBardGlyph.png",
+		Image = "MikeTheBardGlyphW8.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTVSBOH",
 		Name = "MikeTheBard Glyph",
-		Type = "Creator"
+		PromoCode = "MikeTheBard",
+		Type = "Creator Promo"
 	},
 	["Minerva Pixel Glyph"] = {
 		CodexSecret = true,
@@ -7676,7 +7822,8 @@ return {
 		Image = "MischkaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMischka",
 		Name = "Mischka Glyph",
-		Type = "Creator"
+		PromoCode = "Mischka",
+		Type = "Creator Promo"
 	},
 	["MissFwuffy Glyph"] = {
 		CodexSecret = false,
@@ -7685,16 +7832,18 @@ return {
 		Image = "MissFwuffyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMissFwuffy",
 		Name = "MissFwuffy Glyph",
-		Type = "Creator"
+		PromoCode = "MissFwuffy",
+		Type = "Creator Promo"
 	},
 	["MisterGamer Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "MisterGamerGlyph.png",
+		Image = "TennoForeverGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTennoForever",
 		Name = "MisterGamer Glyph",
-		Type = "Creator"
+		PromoCode = "MisterGamer",
+		Type = "Creator Promo"
 	},
 	["MjikThize Glyph"] = {
 		CodexSecret = true,
@@ -7703,12 +7852,13 @@ return {
 		Image = "MjikThizeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMjikThize",
 		Name = "MjikThize Glyph",
-		Type = "Creator"
+		PromoCode = "MjikThize",
+		Type = "Creator Promo"
 	},
 	["MK3Gaming Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MK3GamingGlyph.png",
+		Image = "MK3GamingGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMK3Gaming",
 		Name = "MK3Gaming Glyph",
 		Type = "Creator"
@@ -7735,7 +7885,8 @@ return {
 		Image = "MogamuGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorMogamu",
 		Name = "Mogamu Glyph",
-		Type = "Uncategorized"
+		PromoCode = "Mogamu",
+		Type = "Creator Promo"
 	},
 	["Monotone Ember Glyph"] = {
 		CodexSecret = true,
@@ -7796,7 +7947,7 @@ return {
 	["Mooha Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MoohaGlyph.png",
+		Image = "MoohaGlyphW18.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMooha",
 		Name = "Mooha Glyph",
 		Type = "Creator"
@@ -7869,7 +8020,7 @@ return {
 	["Mozetas Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MozetasGlyph.png",
+		Image = "MozetasGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMozetas",
 		Name = "Mozetas Glyph",
 		Type = "Creator"
@@ -7877,7 +8028,7 @@ return {
 	["MrMorgenstern Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MrMorgensternGlyph.png",
+		Image = "MrMorgensternW10.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMrMorgenstern",
 		Name = "MrMorgenstern Glyph",
 		Type = "Creator"
@@ -7886,26 +8037,29 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "MrRoadBlock_Glyph.png",
+		Image = "MrRoadBlockGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMrRoadBlock",
 		Name = "MrRoadBlock_ Glyph",
-		Type = "Creator"
+		PromoCode = "MrRoadBlock",
+		Type = "Creator Promo"
 	},
 	["MrSteelWar Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MrSteelWarGlyph.png",
+		Image = "MrSteelWarGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMrSteelWar",
 		Name = "MrSteelWar Glyph",
-		Type = "Creator"
+		PromoCode = "MrSteelWar",
+		Type = "Creator Promo"
 	},
 	["MrWarframeGuy Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "MrWarframeGuyGlyph.png",
+		Image = "MrWarframeGuyGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMrWarframeGuy",
 		Name = "MrWarframeGuy Glyph",
-		Type = "Creator"
+		PromoCode = "MrWarframeGuy",
+		Type = "Creator Promo"
 	},
 	["Mummified Loid Glyph"] = {
 		CodexSecret = false,
@@ -7929,7 +8083,8 @@ return {
 		Image = "MuSingTianGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMuSingTian",
 		Name = "MuSingTian Glyph",
-		Type = "Creator"
+		PromoCode = "MuSingTian",
+		Type = "Creator Promo"
 	},
 	["Mylah Glyph"] = {
 		CodexSecret = true,
@@ -7951,10 +8106,11 @@ return {
 	["N00blshowtek Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "N00blshowtekGlyph.png",
+		Image = "N00blShowtekGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorN00blShowtek",
 		Name = "N00blshowtek Glyph",
-		Type = "Uncategorized"
+		PromoCode = "N00blShowtek",
+		Type = "Creator Promo"
 	},
 	["Narin Baridegi Glyph - Bright"] = {
 		CodexSecret = true,
@@ -8008,7 +8164,7 @@ return {
 	["Neavo_0 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Neavo_0Glyph.png",
+		Image = "NeavoGlyphW12.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageNeavo",
 		Name = "Neavo_0 Glyph",
 		Type = "Creator"
@@ -8050,7 +8206,7 @@ return {
 	["Nekrokrim Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "NekrokrimGlyph.png",
+		Image = "NekrokrimGlyphW11.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageNekrokrim",
 		Name = "Nekrokrim Glyph",
 		Type = "Creator"
@@ -8162,7 +8318,7 @@ return {
 	["NeoNess007 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "NeoNess007Glyph.png",
+		Image = "NeoNessGlyphW5.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageNeoNess",
 		Name = "NeoNess007 Glyph",
 		Type = "Creator"
@@ -8391,7 +8547,8 @@ return {
 		Image = "Nononom12Glyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageNononom",
 		Name = "Nononom12 Glyph",
-		Type = "Creator"
+		PromoCode = "Nomnom",
+		Type = "Creator Promo"
 	},
 	["Nora Night Catrina Glyph"] = {
 		CodexSecret = true,
@@ -8420,10 +8577,11 @@ return {
 	["NoSympathyy Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "NoSympathyyGlyph.png",
+		Image = "NoSympathyyGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageNoSympathyy",
 		Name = "NoSympathyy Glyph",
-		Type = "Creator"
+		PromoCode = "NoSympathyy",
+		Type = "Creator Promo"
 	},
 	["Nova Asuri Glyph"] = {
 		CodexSecret = true,
@@ -8533,15 +8691,16 @@ return {
 	["np161 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "np161Glyph.png",
+		Image = "Np161Glyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagenponesixtyone",
 		Name = "np161 Glyph",
-		Type = "Creator"
+		PromoCode = "Np161",
+		Type = "Creator Promo"
 	},
 	["NRDabears Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "NRDabearsGlyph.png",
+		Image = "NRDabearsGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageNRDabears",
 		Name = "NRDabears Glyph",
 		Type = "Creator"
@@ -8655,7 +8814,7 @@ return {
 	["Nyxx Tv Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "NyxxTvGlyph.png",
+		Image = "NyxxtvGlyphW8.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageNyxxtv",
 		Name = "Nyxx Tv Glyph",
 		Type = "Creator"
@@ -8836,12 +8995,13 @@ return {
 		Image = "OddieOwlGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOddieowl",
 		Name = "OddieOwl Glyph",
-		Type = "Creator"
+		PromoCode = "OddieOwl",
+		Type = "Creator Promo"
 	},
 	["Old Gamer 7 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "OldGamer7Glyph.png",
+		Image = "OldGamer7GlyphW13.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOldGamer",
 		Name = "Old Gamer 7 Glyph",
 		Type = "Creator"
@@ -8849,15 +9009,16 @@ return {
 	["OldDirtyDaz Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "OldDirtyDazGlyph.png",
+		Image = "OldDirtyDazGlyphW13.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOldDirtyDaz",
 		Name = "OldDirtyDaz Glyph",
-		Type = "Creator"
+		PromoCode = "BrotherDaz",
+		Type = "Creator Promo"
 	},
 	["OmniVoice Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "OmniVoiceGlyph.png",
+		Image = "OmniVoiceGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOmniVoice",
 		Name = "OmniVoice Glyph",
 		Type = "Creator"
@@ -8869,7 +9030,8 @@ return {
 		Image = "OOSIJGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOOSIJ",
 		Name = "OOSIJ Glyph",
-		Type = "Creator"
+		PromoCode = "OOSIJ",
+		Type = "Creator Promo"
 	},
 	["Oraxia Chelicera Glyph - Bright"] = {
 		CodexSecret = true,
@@ -8922,7 +9084,7 @@ return {
 	["OriginalGamers Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "OriginalGamersGlyph.png",
+		Image = "OriginalGamersGlyphW16.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOriginalGamers",
 		Name = "OriginalGamers Glyph",
 		Type = "Creator"
@@ -8930,10 +9092,11 @@ return {
 	["Originalwickedfun Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "OriginalwickedfunGlyph.png",
+		Image = "OriginalWickedfunGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorOriginalWickedfun",
 		Name = "Originalwickedfun Glyph",
-		Type = "Uncategorized"
+		PromoCode = "OriginalWickedfun",
+		Type = "Creator Promo"
 	},
 	["Orokin Glyph"] = {
 		CodexSecret = true,
@@ -8946,10 +9109,11 @@ return {
 	["Orpheus Deluxe Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "OrpheusDeluxeGlyph.png",
+		Image = "OrpheusDeluxeGlyphW27.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOrpheusDeluxe",
 		Name = "Orpheus Deluxe Glyph",
-		Type = "Creator"
+		PromoCode = "OrpheusDeluxe",
+		Type = "Creator Promo"
 	},
 	["Osprey Glyph"] = {
 		CodexSecret = true,
@@ -8974,7 +9138,8 @@ return {
 		Image = "OzkuGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOzku",
 		Name = "Ozku Glyph",
-		Type = "Creator"
+		PromoCode = "Ozku",
+		Type = "Creator Promo"
 	},
 	-- P
 	["Pammy Jammy Glyph"] = {
@@ -8984,16 +9149,18 @@ return {
 		Image = "PammyJammyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePammyJammy",
 		Name = "Pammy Jammy Glyph",
-		Type = "Creator"
+		PromoCode = "PammyJammy",
+		Type = "Creator Promo"
 	},
 	["Pandaahhhhh Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "PandaahhhhhGlyph.png",
+		Image = "PandaahhGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePandaahhhhh",
 		Name = "Pandaahhhhh Glyph",
-		Type = "Creator"
+		PromoCode = "Pandaahh",
+		Type = "Creator Promo"
 	},
 	["PapaTLion Glyph"] = {
 		CodexSecret = true,
@@ -9002,7 +9169,8 @@ return {
 		Image = "PapaTLionGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePapaTLion",
 		Name = "PapaTLion Glyph",
-		Type = "Creator"
+		PromoCode = "PapaTLion",
+		Type = "Creator Promo"
 	},
 	["Party CD Glyph"] = {
 		CodexSecret = true,
@@ -9039,10 +9207,11 @@ return {
 	["Pherp Lancer Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "PherpLancerGlyph.png",
+		Image = "PherpLancer.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePherpLancer",
 		Name = "Pherp Lancer Glyph",
-		Type = "Creator"
+		PromoCode = "PherpLancer",
+		Type = "Creator Promo"
 	},
 	["PhongFu Glyph"] = {
 		CodexSecret = true,
@@ -9096,7 +9265,7 @@ return {
 	["PixelReboot Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "PixelRebootGlyph.png",
+		Image = "PixelRebootGlyphW18.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePixelReboot",
 		Name = "PixelReboot Glyph",
 		Type = "Creator"
@@ -9108,7 +9277,8 @@ return {
 		Image = "PlagueDirectorGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePlagueDirector",
 		Name = "PlagueDirector Glyph",
-		Type = "Creator"
+		PromoCode = "PlagueDirector",
+		Type = "Creator Promo"
 	},
 	["Plexi Cosplay Glyph"] = {
 		CodexSecret = true,
@@ -9116,20 +9286,22 @@ return {
 		Image = "PlexiCosplayGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePlexiCosplay",
 		Name = "Plexi Cosplay Glyph",
-		Type = "Creator"
+		PromoCode = "PlexiCosplay",
+		Type = "Creator Promo"
 	},
 	["PokketNinja Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "PokketNinjaGlyph.png",
+		Image = "PokketNinjaGlyphW12.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePokketNinja",
 		Name = "PokketNinja Glyph",
-		Type = "Creator"
+		PromoCode = "PokketNinja",
+		Type = "Creator Promo"
 	},
 	["Porongo Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "PorongoGlyph.png",
+		Image = "PorongoGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePorongo",
 		Name = "Porongo Glyph",
 		Type = "Creator"
@@ -9137,7 +9309,7 @@ return {
 	["Porphi Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "PorphiGlyph.png",
+		Image = "PorphiGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePorphi",
 		Name = "Porphi Glyph",
 		Type = "Creator"
@@ -9145,10 +9317,11 @@ return {
 	["Postitv Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "PostitvGlyph.png",
+		Image = "PostiTVGlyphW19.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePostiTV",
 		Name = "Postitv Glyph",
-		Type = "Creator"
+		PromoCode = "PostiTV",
+		Type = "Creator Promo"
 	},
 	["Potato Glyph"] = {
 		CodexSecret = true,
@@ -9161,7 +9334,7 @@ return {
 	["PrettyPoison105 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "PrettyPoison105Glyph.png",
+		Image = "PrettyPoisonGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePrettyPoison",
 		Name = "PrettyPoison105 Glyph",
 		Type = "Creator"
@@ -9218,10 +9391,11 @@ return {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "Primed_AverageGlyph.png",
+		Image = "PrimedAverageGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePrimedAverage",
 		Name = "Primed_Average Glyph",
-		Type = "Creator"
+		PromoCode = "PrimedAverage",
+		Type = "Creator Promo"
 	},
 	["Prisma Kavat Glyph"] = {
 		CodexSecret = true,
@@ -9258,10 +9432,11 @@ return {
 	["ProfessorBroman Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ProfessorBromanGlyph.png",
+		Image = "ProfessorBromanGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageProfessorBroman",
 		Name = "ProfessorBroman Glyph",
-		Type = "Creator"
+		PromoCode = "ProfessorBroman",
+		Type = "Creator Promo"
 	},
 	["Protea Accolade Glyph"] = {
 		CodexSecret = true,
@@ -9377,7 +9552,7 @@ return {
 	["Punch_l1ne Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "Punch_l1neGlyph.png",
+		Image = "PunchL1neGlyphW25.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePunchL1ne",
 		Name = "Punch_l1ne Glyph",
 		Type = "Creator"
@@ -9389,7 +9564,8 @@ return {
 		Image = "PurkinjeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePurkinje",
 		Name = "Purkinje Glyph",
-		Type = "Creator"
+		PromoCode = "Purkinje",
+		Type = "Creator Promo"
 	},
 	["PurpleFlurp Glyph"] = {
 		CodexSecret = false,
@@ -9398,7 +9574,8 @@ return {
 		Image = "PurpleFlurpGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePurpleFlurp",
 		Name = "PurpleFlurp Glyph",
-		Type = "Creator"
+		PromoCode = "PurpleFlurp",
+		Type = "Creator Promo"
 	},
 	["Pyrah Glyph"] = {
 		CodexSecret = true,
@@ -9407,15 +9584,17 @@ return {
 		Image = "PyrahGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePyrah",
 		Name = "Pyrah Glyph",
-		Type = "Creator"
+		PromoCode = "Pyrah",
+		Type = "Creator Promo"
 	},
 	["PyrrhicSerenity Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "PyrrhicSerenityGlyph.png",
+		Image = "PyrrhicserenityGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePyrrhicSerenity",
 		Name = "PyrrhicSerenity Glyph",
-		Type = "Creator"
+		PromoCode = "PyrrhicSerenity",
+		Type = "Creator Promo"
 	},
 	-- Q
 	["Qorvex Basilica Glyph"] = {
@@ -9469,10 +9648,11 @@ return {
 	["QueenMisrule Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "QueenMisruleGlyph.png",
+		Image = "QueenMisruleGlyphW25.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageQueenMisrule",
 		Name = "QueenMisrule Glyph",
-		Type = "Creator"
+		PromoCode = "QueenMisrule",
+		Type = "Creator Promo"
 	},
 	["Quincy Accolade Glyph"] = {
 		CodexSecret = true,
@@ -9493,15 +9673,16 @@ return {
 	["Quiteshallow Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "QuiteshallowGlyph.png",
+		Image = "QuiteShallowGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorQuiteShallow",
 		Name = "Quiteshallow Glyph",
-		Type = "Uncategorized"
+		PromoCode = "QuiteShallow",
+		Type = "Creator Promo"
 	},
 	["Qynchou Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "QynchouGlyph.png",
+		Image = "QynchouGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageQynchou",
 		Name = "Qynchou Glyph",
 		Type = "Creator"
@@ -9510,7 +9691,7 @@ return {
 	["Rageypoo Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "RageypooGlyph.png",
+		Image = "RageyPooGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRagey",
 		Name = "Rageypoo Glyph",
 		Type = "Creator"
@@ -9522,15 +9703,17 @@ return {
 		Image = "RagingTerrorGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRagingTerror",
 		Name = "RagingTerror Glyph",
-		Type = "Creator"
+		PromoCode = "RagingTerror",
+		Type = "Creator Promo"
 	},
 	["Rahetalius Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "RahetaliusGlyph.png",
+		Image = "RahetaliusGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRahetalius",
 		Name = "Rahetalius Glyph",
-		Type = "Creator"
+		PromoCode = "Rahetalius",
+		Type = "Creator Promo"
 	},
 	["Rahny Glyph"] = {
 		CodexSecret = true,
@@ -9539,7 +9722,8 @@ return {
 		Image = "RahnyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRahny",
 		Name = "Rahny Glyph",
-		Type = "Creator"
+		PromoCode = "Rahny",
+		Type = "Creator Promo"
 	},
 	["Railjack In Action Glyph"] = {
 		CodexSecret = true,
@@ -9557,12 +9741,13 @@ return {
 		Image = "RainbowWafflesGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRainbowWaffles",
 		Name = "RainbowWaffles Glyph",
-		Type = "Creator"
+		PromoCode = "RainbowWaffles",
+		Type = "Creator Promo"
 	},
 	["Random Surge Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "RandomSurgeGlyph.png",
+		Image = "RandomSurgeGlyphW12.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRandomSurge",
 		Name = "Random Surge Glyph",
 		Type = "Creator"
@@ -9570,7 +9755,7 @@ return {
 	["RavenN Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "RavenNGlyph.png",
+		Image = "RaVeNZGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRavenZ",
 		Name = "RavenN Glyph",
 		Type = "Creator"
@@ -9594,7 +9779,7 @@ return {
 	["ReclaimJoey Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ReclaimJoeyGlyph.png",
+		Image = "ReclaimJoeyGlyphW17.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageReclaimJoey",
 		Name = "ReclaimJoey Glyph",
 		Type = "Creator"
@@ -9618,7 +9803,7 @@ return {
 	["Redx Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "RedxGlyph.png",
+		Image = "RedXW15.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRedX",
 		Name = "Redx Glyph",
 		Type = "Creator"
@@ -9647,12 +9832,13 @@ return {
 		Image = "RelentlessZenGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRelentlessZen",
 		Name = "Relentless Zen Glyph",
-		Type = "Creator"
+		PromoCode = "RelentlessZen",
+		Type = "Creator Promo"
 	},
 	["Relli5000 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Relli5000Glyph.png",
+		Image = "Relli5000W7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRelli",
 		Name = "Relli5000 Glyph",
 		Type = "Creator"
@@ -9733,7 +9919,7 @@ return {
 	["Revengal21 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Revengal21Glyph.png",
+		Image = "RevengalGlyphW21.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRevengal",
 		Name = "Revengal21 Glyph",
 		Type = "Creator"
@@ -9741,10 +9927,11 @@ return {
 	["ReyGanso Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ReyGansoGlyph.png",
+		Image = "ReyGansoGlyphW18.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageReyGanso",
 		Name = "ReyGanso Glyph",
-		Type = "Creator"
+		PromoCode = "ReyGanso",
+		Type = "Creator Promo"
 	},
 	["Rhino Deathwatch Glyph"] = {
 		CodexSecret = true,
@@ -9880,7 +10067,8 @@ return {
 		Image = "RieslingGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRiesling",
 		Name = "Riesling Glyph",
-		Type = "Creator"
+		PromoCode = "Riesling",
+		Type = "Creator Promo"
 	},
 	["RIKENZ Glyph"] = {
 		CodexSecret = true,
@@ -9893,10 +10081,11 @@ return {
 	["Rippz0r Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Rippz0rGlyph.png",
+		Image = "Rippz0rGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRippz0r",
 		Name = "Rippz0r Glyph",
-		Type = "Creator"
+		PromoCode = "Rippz0r",
+		Type = "Creator Promo"
 	},
 	["Ris Glyph"] = {
 		CodexSecret = false,
@@ -9914,7 +10103,8 @@ return {
 		Image = "RitensGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRitens",
 		Name = "Ritens Glyph",
-		Type = "Creator"
+		PromoCode = "Ritens",
+		Type = "Creator Promo"
 	},
 	["RLCGaming Glyph"] = {
 		CodexSecret = true,
@@ -9922,7 +10112,8 @@ return {
 		Image = "RLCGamingGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRLCGaming",
 		Name = "RLCGaming Glyph",
-		Type = "Creator"
+		PromoCode = "JustRLC",
+		Type = "Creator Promo"
 	},
 	["Roathe Mistletoe Community Glyph"] = {
 		CodexSecret = true,
@@ -9935,10 +10126,11 @@ return {
 	["RoboMythos Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "RoboMythosGlyph.png",
+		Image = "RoboMythos.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRoboMythos",
 		Name = "RoboMythos Glyph",
-		Type = "Creator"
+		PromoCode = "RoboMythos",
+		Type = "Creator Promo"
 	},
 	["Rotting Naberus Glyph"] = {
 		CodexSecret = true,
@@ -9963,7 +10155,8 @@ return {
 		Image = "RoyalPratGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRoyalPrat",
 		Name = "RoyalPrat Glyph",
-		Type = "Creator"
+		PromoCode = "RoyalPrat",
+		Type = "Creator Promo"
 	},
 	["Rundas Glyph"] = {
 		CodexSecret = true,
@@ -9980,13 +10173,14 @@ return {
 		Image = "RustyFinGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRustyFin",
 		Name = "RustyFin Glyph",
-		Type = "Creator"
+		PromoCode = "RustyFin",
+		Type = "Creator Promo"
 	},
 	-- S
 	["S0lstep Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "S0lstepGlyph.png",
+		Image = "S0lstepGlyphW6.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageS0lstep",
 		Name = "S0lstep Glyph",
 		Type = "Creator"
@@ -9994,7 +10188,7 @@ return {
 	["SabaiGuy Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SabaiGuyGlyph.png",
+		Image = "SabaiGuyGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSabaiGuy",
 		Name = "SabaiGuy Glyph",
 		Type = "Creator"
@@ -10002,7 +10196,7 @@ return {
 	["Sabuuchi Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SabuuchiGlyph.png",
+		Image = "SabuuchiGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSabuuchi",
 		Name = "Sabuuchi Glyph",
 		Type = "Creator"
@@ -10035,18 +10229,20 @@ return {
 	["Sapmatic Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SapmaticGlyph.png",
+		Image = "SapmaticGlyphW16.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSapmatic",
 		Name = "Sapmatic Glyph",
-		Type = "Creator"
+		PromoCode = "Sapmatic",
+		Type = "Creator Promo"
 	},
 	["Sarah Tsang Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SarahTsangGlyph.png",
+		Image = "SarahTsangGlyphW21.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSarahTsang",
 		Name = "Sarah Tsang Glyph",
-		Type = "Creator"
+		PromoCode = "SarahTsang",
+		Type = "Creator Promo"
 	},
 	["Sargas Ruk Glyph"] = {
 		CodexSecret = true,
@@ -10147,7 +10343,7 @@ return {
 	["Saturn Six Bar Discord Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "SaturnSixBarDiscordGlyph.png",
+		Image = "SaturnSixBarDiscordGlyphW26.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSaturnSixBarDiscord",
 		Name = "Saturn Six Bar Discord Glyph",
 		Type = "Creator"
@@ -10175,7 +10371,8 @@ return {
 		Image = "ScallionGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageScallion",
 		Name = "Scallion Glyph",
-		Type = "Creator"
+		PromoCode = "Scallion",
+		Type = "Creator Promo"
 	},
 	["Scarab Varna Glyph"] = {
 		CodexSecret = true,
@@ -10273,12 +10470,13 @@ return {
 		Image = "ScarletMoonGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageScarletMoon",
 		Name = "ScarletMoon Glyph",
-		Type = "Creator"
+		PromoCode = "ScarletMoon",
+		Type = "Creator Promo"
 	},
 	["ScrubbPupp Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ScrubbPuppGlyph.png",
+		Image = "AlthaniGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAlthani",
 		Name = "ScrubbPupp Glyph",
 		Type = "Creator"
@@ -10286,7 +10484,7 @@ return {
 	["Sealsdie Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SealsdieGlyph.png",
+		Image = "SealsdieGlyphW15.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSealsdie",
 		Name = "Sealsdie Glyph",
 		Type = "Creator"
@@ -10297,7 +10495,8 @@ return {
 		Image = "SearynGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSearyn",
 		Name = "Searyn Glyph",
-		Type = "Creator"
+		PromoCode = "Searyn",
+		Type = "Creator Promo"
 	},
 	["Secriot_McFly Glyph"] = {
 		CodexSecret = true,
@@ -10310,7 +10509,7 @@ return {
 	["Seleste Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SelesteGlyph.png",
+		Image = "SelesteGlyphW17.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSeleste",
 		Name = "Seleste Glyph",
 		Type = "Creator"
@@ -10334,7 +10533,7 @@ return {
 	["Serafim_PT Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Serafim_PTGlyph.png",
+		Image = "SerafimPTGlyphW14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSerafimPT",
 		Name = "Serafim_PT Glyph",
 		Type = "Creator"
@@ -10342,15 +10541,16 @@ return {
 	["SerdarSari Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SerdarSariGlyph.png",
+		Image = "BBSChainWardenGlyphW6.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBBSChainWarden",
 		Name = "SerdarSari Glyph",
-		Type = "Creator"
+		PromoCode = "SerdarSari",
+		Type = "Creator Promo"
 	},
 	["SerganIkari Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SerganIkariGlyph.png",
+		Image = "SerganIkariGlyphW16.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSerganlkari",
 		Name = "SerganIkari Glyph",
 		Type = "Creator"
@@ -10435,7 +10635,7 @@ return {
 	["ShadowFoxx086 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ShadowFoxx086Glyph.png",
+		Image = "ShadowFoxx086GlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShadowFoxx",
 		Name = "ShadowFoxx086 Glyph",
 		Type = "Creator"
@@ -10451,7 +10651,7 @@ return {
 	["Shanksy Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ShanksyGlyph.png",
+		Image = "ShanksyGlyphW16.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShanksy",
 		Name = "Shanksy Glyph",
 		Type = "Creator"
@@ -10463,7 +10663,8 @@ return {
 		Image = "SharlazardGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSharlazard",
 		Name = "Sharlazard Glyph",
-		Type = "Creator"
+		PromoCode = "Sharlazard",
+		Type = "Creator Promo"
 	},
 	["Shenpai Glyph"] = {
 		CodexSecret = true,
@@ -10471,16 +10672,18 @@ return {
 		Image = "ShenpaiGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShenpai",
 		Name = "Shenpai Glyph",
-		Type = "Creator"
+		PromoCode = "Shenpai",
+		Type = "Creator Promo"
 	},
 	["ShenZhao Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "ShenZhaoGlyph.png",
+		Image = "ShenzhaoGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShenzhao",
 		Name = "ShenZhao Glyph",
-		Type = "Creator"
+		PromoCode = "ShenZhao",
+		Type = "Creator Promo"
 	},
 	["SherpaRage Glyph"] = {
 		CodexSecret = true,
@@ -10488,7 +10691,8 @@ return {
 		Image = "SherpaRageGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSherpaRage",
 		Name = "SherpaRage Glyph",
-		Type = "Creator"
+		PromoCode = "Sherpa",
+		Type = "Creator Promo"
 	},
 	["ShinobiFufu Glyph"] = {
 		CodexSecret = true,
@@ -10501,26 +10705,29 @@ return {
 	["ShiroKosha Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ShiroKoshaGlyph.png",
+		Image = "ShiroKosha.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShiroKosha",
 		Name = "ShiroKosha Glyph",
-		Type = "Creator"
+		PromoCode = "ShiroKosha",
+		Type = "Creator Promo"
 	},
 	["Shul Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ShulGlyph.png",
+		Image = "ShulGamingGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShulGaming",
 		Name = "Shul Glyph",
-		Type = "Creator"
+		PromoCode = "Shul",
+		Type = "Creator Promo"
 	},
 	["Shy_AnaBanana Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Shy_AnaBananaGlyph.png",
+		Image = "ShyAnaBananaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShyAnaBanana",
 		Name = "Shy_AnaBanana Glyph",
-		Type = "Creator"
+		PromoCode = "Shy_AnaBanana",
+		Type = "Creator Promo"
 	},
 	["SiejoUmbra Glyph"] = {
 		CodexSecret = true,
@@ -10529,15 +10736,17 @@ return {
 		Image = "SiejoUmbraGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSiejoUmbra",
 		Name = "SiejoUmbra Glyph",
-		Type = "Creator"
+		PromoCode = "SiejoUmbra",
+		Type = "Creator Promo"
 	},
 	["SilentMashiko Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SilentMashikoGlyph.png",
+		Image = "SilentMashikoGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSilentMashiko",
 		Name = "SilentMashiko Glyph",
-		Type = "Creator"
+		PromoCode = "SilentMashiko",
+		Type = "Creator Promo"
 	},
 	["Sillfix Glyph"] = {
 		CodexSecret = true,
@@ -10546,12 +10755,13 @@ return {
 		Image = "SillfixGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSillfix",
 		Name = "Sillfix Glyph",
-		Type = "Creator"
+		PromoCode = "SillFix",
+		Type = "Creator Promo"
 	},
 	["SilverShadowFR Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SilverShadowFRGlyph.png",
+		Image = "SilverShadowGlyphW5.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWarframeFR",
 		Name = "SilverShadowFR Glyph",
 		Type = "Creator"
@@ -10562,7 +10772,8 @@ return {
 		Image = "SilvervaleGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSilvervale",
 		Name = "Silvervale Glyph",
-		Type = "Creator"
+		PromoCode = "Silvervale",
+		Type = "Creator Promo"
 	},
 	["Singing Lotus Community Glyph"] = {
 		CodexSecret = true,
@@ -10599,15 +10810,16 @@ return {
 	["Skillup Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SkillupGlyph.png",
+		Image = "SkillUpGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSkillUp",
 		Name = "Skillup Glyph",
-		Type = "Creator"
+		PromoCode = "SkillUp",
+		Type = "Creator Promo"
 	},
 	["SlapstickLogic Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SlapstickLogicGlyph.png",
+		Image = "SlapsticklogicGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSlapsticklogic",
 		Name = "SlapstickLogic Glyph",
 		Type = "Creator"
@@ -10623,7 +10835,7 @@ return {
 	["Slivarito Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SlivaritoGlyph.png",
+		Image = "SlivaritoGlyphW14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSlivarito",
 		Name = "Slivarito Glyph",
 		Type = "Creator"
@@ -10631,7 +10843,7 @@ return {
 	["Slycker Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SlyckerGlyph.png",
+		Image = "SlyckerGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSlycker",
 		Name = "Slycker Glyph",
 		Type = "Creator"
@@ -10650,28 +10862,31 @@ return {
 		Image = "SmettboniaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSmettbonia",
 		Name = "Smettbonia Glyph",
-		Type = "Creator"
+		PromoCode = "Smettbonia",
+		Type = "Creator Promo"
 	},
 	["Smoodie Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SmoodieGlyph.png",
+		Image = "SmoodieGlyphW16.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSmoodie",
 		Name = "Smoodie Glyph",
-		Type = "Creator"
+		PromoCode = "Smoodie",
+		Type = "Creator Promo"
 	},
 	["Sn0wRC Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Sn0wRCGlyph.png",
+		Image = "Sn0wRCGlyphW22.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSn0wRC",
 		Name = "Sn0wRC Glyph",
-		Type = "Creator"
+		PromoCode = "Sn0wRC",
+		Type = "Creator Promo"
 	},
 	["sNeewer4 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "sNeewer4Glyph.png",
+		Image = "VgwfrGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVGWFR",
 		Name = "sNeewer4 Glyph",
 		Type = "Creator"
@@ -10682,7 +10897,8 @@ return {
 		Image = "SnootyDeathGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSnootyDeath",
 		Name = "SnootyDeath Glyph",
-		Type = "Creator"
+		PromoCode = "SnootyDeath",
+		Type = "Creator Promo"
 	},
 	["Snowlit Glyph"] = {
 		CodexSecret = true,
@@ -10752,7 +10968,7 @@ return {
 	["Sp00nerism Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Sp00nerismGlyph.png",
+		Image = "Sp00nerismGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSp00nerism",
 		Name = "Sp00nerism Glyph",
 		Type = "Creator"
@@ -10760,7 +10976,7 @@ return {
 	["SpaceBeastX Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SpaceBeastXGlyph.png",
+		Image = "SpacebeastxGlyphW8.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSpacebeastx",
 		Name = "SpaceBeastX Glyph",
 		Type = "Creator"
@@ -10772,7 +10988,8 @@ return {
 		Image = "SpaceWaifuGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSpaceWaifu",
 		Name = "SpaceWaifu Glyph",
-		Type = "Creator"
+		PromoCode = "SpaceWaifu",
+		Type = "Creator Promo"
 	},
 	["Spandy Glyph"] = {
 		CodexSecret = true,
@@ -10781,7 +10998,8 @@ return {
 		Image = "SpandyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSpandy",
 		Name = "Spandy Glyph",
-		Type = "Creator"
+		PromoCode = "Spandy",
+		Type = "Creator Promo"
 	},
 	["SpecialEffect Glyph"] = {
 		CodexSecret = true,
@@ -10802,7 +11020,7 @@ return {
 	["SpiritualJedi Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "SpiritualJediGlyph.png",
+		Image = "SpiritualJediGlyphW14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSpiritualJedi",
 		Name = "SpiritualJedi Glyph",
 		Type = "Creator"
@@ -10826,7 +11044,7 @@ return {
 	["StallordD Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "StallordDGlyph.png",
+		Image = "StallordDGlyphW15.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStallordD",
 		Name = "StallordD Glyph",
 		Type = "Creator"
@@ -11034,7 +11252,7 @@ return {
 	["Stormcrown Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "StormcrownGlyph.png",
+		Image = "StormcrownGlyphW17.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStormcrown",
 		Name = "Stormcrown Glyph",
 		Type = "Creator"
@@ -11046,12 +11264,13 @@ return {
 		Image = "Str8opticroyalGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStr8opticroyal",
 		Name = "Str8opticroyal Glyph",
-		Type = "Creator"
+		PromoCode = "Str8opticroyal",
+		Type = "Creator Promo"
 	},
 	["StreamingDownUnder Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "StreamingDownUnderGlyph.png",
+		Image = "StreamingDownUnderGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStreamingDownUnder",
 		Name = "StreamingDownUnder Glyph",
 		Type = "Creator"
@@ -11059,15 +11278,16 @@ return {
 	["Strippin Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "StrippinGlyph.png",
+		Image = "StrippinGlyphW13.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStrippin",
 		Name = "Strippin Glyph",
-		Type = "Creator"
+		PromoCode = "Strippin",
+		Type = "Creator Promo"
 	},
 	["StrongArmy Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "StrongArmyGlyph.png",
+		Image = "StrongArmyGlyphW18.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStrongArmy",
 		Name = "StrongArmy Glyph",
 		Type = "Creator"
@@ -11079,7 +11299,8 @@ return {
 		Image = "StudioCyenGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStudioCyen",
 		Name = "StudioCyen Glyph",
-		Type = "Creator"
+		PromoCode = "StudioCyen",
+		Type = "Creator Promo"
 	},
 	["Styanax Agogean Glyph - Bright"] = {
 		CodexSecret = true,
@@ -11181,7 +11402,7 @@ return {
 	["SummerYuko Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "SummerYukoGlyph.png",
+		Image = "SummerYukoGlyphW24.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSummerYuko",
 		Name = "SummerYuko Glyph",
 		Type = "Creator"
@@ -11189,7 +11410,7 @@ return {
 	["Summit1G Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Summit1GGlyph.png",
+		Image = "Summit1GGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSummit1G",
 		Name = "Summit1G Glyph",
 		Type = "Creator"
@@ -11222,10 +11443,11 @@ return {
 	["Tacticalpotato Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TacticalpotatoGlyph.png",
+		Image = "TacticalPotatoGlyphNew.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorTacticalPotato",
 		Name = "Tacticalpotato Glyph",
-		Type = "Uncategorized"
+		PromoCode = "TacticalPotato",
+		Type = "Creator Promo"
 	},
 	["Tagfer Sketch Glyph"] = {
 		CodexSecret = false,
@@ -11242,7 +11464,8 @@ return {
 		Image = "TanchanGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorTanchan",
 		Name = "Tanchan Glyph",
-		Type = "Uncategorized"
+		PromoCode = "Tanchan",
+		Type = "Creator Promo"
 	},
 	["Tau Bloom Glyph"] = {
 		CodexSecret = true,
@@ -11255,7 +11478,7 @@ return {
 	["Tavier Corsair Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TavierCorsairGlyph.png",
+		Image = "TavierCorsairGlyphW11.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTavierCorsair",
 		Name = "Tavier Corsair Glyph",
 		Type = "Creator"
@@ -11267,12 +11490,13 @@ return {
 		Image = "TBGKaruGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTBGKaru",
 		Name = "TBG Karu Glyph",
-		Type = "Creator"
+		PromoCode = "TBGKaru",
+		Type = "Creator Promo"
 	},
 	["TCN Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TCNGlyph.png",
+		Image = "TCNGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTCN",
 		Name = "TCN Glyph",
 		Type = "Creator"
@@ -11280,10 +11504,11 @@ return {
 	["Teawrex Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TeawrexGlyph.png",
+		Image = "TeawrexGlyphW14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTeawrex",
 		Name = "Teawrex Glyph",
-		Type = "Creator"
+		PromoCode = "Teawrex",
+		Type = "Creator Promo"
 	},
 	["Techrot Glyph"] = {
 		CodexSecret = true,
@@ -11344,7 +11569,7 @@ return {
 	["Tenno Defton Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TennoDeftonGlyph.png",
+		Image = "TdeftonGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTdefton",
 		Name = "Tenno Defton Glyph",
 		Type = "Creator"
@@ -11352,7 +11577,7 @@ return {
 	["Tenno Help Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "TennoHelpGlyph.png",
+		Image = "TennoHelpGlyphW27.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTennoHelp",
 		Name = "Tenno Help Glyph",
 		Type = "Creator"
@@ -11376,10 +11601,11 @@ return {
 	["TennoBen Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TennoBenGlyph.png",
+		Image = "TennoBen.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTennoBen",
 		Name = "TennoBen Glyph",
-		Type = "Creator"
+		PromoCode = "TennoBen",
+		Type = "Creator Promo"
 	},
 	["TennoCon 2017 Glyph"] = {
 		CodexSecret = false,
@@ -11821,7 +12047,7 @@ return {
 	["TheDorTip Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TheDorTipGlyph.png",
+		Image = "TheDorTipGlyphW10.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTheDorTip",
 		Name = "TheDorTip Glyph",
 		Type = "Creator"
@@ -11833,12 +12059,13 @@ return {
 		Image = "TheGamioGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTheGamio",
 		Name = "TheGamio Glyph",
-		Type = "Creator"
+		PromoCode = "TheGamio",
+		Type = "Creator Promo"
 	},
 	["TheLadyEgo Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TheLadyEgoGlyph.png",
+		Image = "TheLadyEgoGlyphW18.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTheLadyEgo",
 		Name = "TheLadyEgo Glyph",
 		Type = "Creator"
@@ -11846,15 +12073,16 @@ return {
 	["ThePandaN8 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ThePandaN8Glyph.png",
+		Image = "Thepanda8Glyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageThePandaNEight",
 		Name = "ThePandaN8 Glyph",
-		Type = "Creator"
+		PromoCode = "Thepanda8",
+		Type = "Creator Promo"
 	},
 	["TheReaperHunter Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TheReaperHunterGlyph.png",
+		Image = "TheReaperHunterGlyphW15.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTheReaperHunter",
 		Name = "TheReaperHunter Glyph",
 		Type = "Creator"
@@ -11886,26 +12114,29 @@ return {
 	["TinBears Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TinBearsGlyph.png",
+		Image = "TinBearsGlyphW22.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTinBears",
 		Name = "TinBears Glyph",
-		Type = "Creator"
+		PromoCode = "TinBears",
+		Type = "Creator Promo"
 	},
 	["TioMario Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TioMarioGlyph.png",
+		Image = "TioMarioGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTioMario",
 		Name = "TioMario Glyph",
-		Type = "Creator"
+		PromoCode = "TioMario",
+		Type = "Creator Promo"
 	},
 	["TioRamon Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TioRamonGlyph.png",
+		Image = "TioRamonGlyphW18.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTioRamon",
 		Name = "TioRamon Glyph",
-		Type = "Creator"
+		PromoCode = "TioRamon",
+		Type = "Creator Promo"
 	},
 	["Titania Aurai Glyph - Bright"] = {
 		CodexSecret = true,
@@ -11975,7 +12206,7 @@ return {
 	["Toasted TV Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ToastedTVGlyph.png",
+		Image = "ToastedTVGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageToastedTV",
 		Name = "Toasted TV Glyph",
 		Type = "Creator"
@@ -11983,7 +12214,7 @@ return {
 	["Top Hat & Monocle Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "TopHat&MonocleGlyph.png",
+		Image = "TophatMonocleGlyphW25.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSzczebrzeszyniarz",
 		Name = "Top Hat & Monocle Glyph",
 		Type = "Creator"
@@ -11991,7 +12222,7 @@ return {
 	["Torkie Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TorkieGlyph.png",
+		Image = "TorkieGlyphW18.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTorkie",
 		Name = "Torkie Glyph",
 		Type = "Creator"
@@ -12002,12 +12233,13 @@ return {
 		Image = "TotalN3wbGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDayTotalN3wb",
 		Name = "TotalN3wb Glyph",
-		Type = "Creator"
+		PromoCode = "TotalN3wb",
+		Type = "Creator Promo"
 	},
 	["Toyou Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ToyouGlyph.png",
+		Image = "ToYouGlyphW5.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageToYou",
 		Name = "Toyou Glyph",
 		Type = "Creator"
@@ -12015,7 +12247,7 @@ return {
 	["TrainsyTV Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TrainsyTVGlyph.png",
+		Image = "TrainsyTvGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTrainsyTv",
 		Name = "TrainsyTV Glyph",
 		Type = "Creator"
@@ -12035,15 +12267,17 @@ return {
 		Image = "TrashFrameGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTrashFrame",
 		Name = "Trash Frame Glyph",
-		Type = "Creator"
+		PromoCode = "TrashFrame",
+		Type = "Creator Promo"
 	},
 	["Triburos Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "TriburosGlyph.png",
+		Image = "TriburosGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTriburos",
 		Name = "Triburos Glyph",
-		Type = "Creator"
+		PromoCode = "Triburos",
+		Type = "Creator Promo"
 	},
 	["Trick Or Ballas Glyph"] = {
 		CodexSecret = true,
@@ -12144,7 +12378,7 @@ return {
 	["Trys_mj Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "Trys_mjGlyph.png",
+		Image = "TrysmjGlyphW22.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTrysmj",
 		Name = "Trys_mj Glyph",
 		Type = "Creator"
@@ -12152,15 +12386,16 @@ return {
 	["Twila Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "TwilaGlyph.png",
+		Image = "TwilaGlyphW26.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTwila",
 		Name = "Twila Glyph",
-		Type = "Creator"
+		PromoCode = "Twila",
+		Type = "Creator Promo"
 	},
 	["TyFighter559 Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "TyFighter559Glyph.png",
+		Image = "TyFighterGlyphW15.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTyFighter",
 		Name = "TyFighter559 Glyph",
 		Type = "Creator"
@@ -12193,7 +12428,7 @@ return {
 	["Uncle Cat Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "UncleCatGlyph.png",
+		Image = "UncleCatGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageUncleCat",
 		Name = "Uncle Cat Glyph",
 		Type = "Creator"
@@ -12210,10 +12445,11 @@ return {
 	["UnrealYuki Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "UnrealYukiGlyph.png",
+		Image = "UnrealYukiGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageUnrealYuki",
 		Name = "UnrealYuki Glyph",
-		Type = "Creator"
+		PromoCode = "UnrealYuki",
+		Type = "Creator Promo"
 	},
 	["UpsideDownSmore Glyph"] = {
 		CodexSecret = true,
@@ -12221,7 +12457,8 @@ return {
 		Image = "UpsideDownSmoreGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageUpsideDownSmore",
 		Name = "UpsideDownSmore Glyph",
-		Type = "Creator"
+		PromoCode = "UpsideDownSmore",
+		Type = "Creator Promo"
 	},
 	["UreiFen Glyph"] = {
 		CodexSecret = false,
@@ -12230,7 +12467,8 @@ return {
 		Image = "UreiFenGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageUreiFen",
 		Name = "UreiFen Glyph",
-		Type = "Creator"
+		PromoCode = "UreiFen",
+		Type = "Creator Promo"
 	},
 	["Uriel Asmodion Glyph - Bright"] = {
 		CodexSecret = true,
@@ -12374,15 +12612,16 @@ return {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "VamppyGlyph.png",
+		Image = "VamppireGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVamppire",
 		Name = "Vamppy Glyph",
-		Type = "Creator"
+		PromoCode = "Vamppire",
+		Type = "Creator Promo"
 	},
 	["Vanthesque Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "VanthesqueGlyph.png",
+		Image = "VanthesqueGlyphW24.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVanthesque",
 		Name = "Vanthesque Glyph",
 		Type = "Creator"
@@ -12402,7 +12641,8 @@ return {
 		Image = "VarlinatorGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVarlinator",
 		Name = "Varlinator Glyph",
-		Type = "Creator"
+		PromoCode = "Varlinator",
+		Type = "Creator Promo"
 	},
 	["Vash Cowaii Glyph"] = {
 		CodexSecret = false,
@@ -12411,7 +12651,8 @@ return {
 		Image = "VashCowaiiGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVashCowaii",
 		Name = "Vash Cowaii Glyph",
-		Type = "Creator"
+		PromoCode = "VashCowaii",
+		Type = "Creator Promo"
 	},
 	["Vashka Glyph"] = {
 		CodexSecret = true,
@@ -12621,7 +12862,8 @@ return {
 		Image = "VernocGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVernoc",
 		Name = "Vernoc Glyph",
-		Type = "Creator"
+		PromoCode = "Vernoc",
+		Type = "Creator Promo"
 	},
 	["Veroz73 Glyph"] = {
 		CodexSecret = true,
@@ -12651,24 +12893,26 @@ return {
 	["ViceroyCyndr Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ViceroyCyndrGlyph.png",
+		Image = "ViceroyCyndr.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageViceroyCyndr",
 		Name = "ViceroyCyndr Glyph",
-		Type = "Creator"
+		PromoCode = "ViceroyCyndr",
+		Type = "Creator Promo"
 	},
 	["VikHayes Partner Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "VikHayesPartnerGlyph.png",
+		Image = "VikHayesGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCleoNaturin",
 		Name = "VikHayes Partner Glyph",
-		Type = "Creator"
+		PromoCode = "VikHayes",
+		Type = "Creator Promo"
 	},
 	["Vladislava Lynx Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "VladislavaLynxGlyph.png",
+		Image = "VladislavaLynxGlyphW9.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVladislavaLynx",
 		Name = "Vladislava Lynx Glyph",
 		Type = "Creator"
@@ -12676,7 +12920,7 @@ return {
 	["Vnorberto Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "VnorbertoGlyph.png",
+		Image = "VnorbertoGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVnorberto",
 		Name = "Vnorberto Glyph",
 		Type = "Creator"
@@ -12711,10 +12955,11 @@ return {
 	["VoidFissureBR Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "VoidFissureBRGlyph.png",
+		Image = "VoidFissureBRGlyphW14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVoidFissureBR",
 		Name = "VoidFissureBR Glyph",
-		Type = "Creator"
+		PromoCode = "VoidFissureBR",
+		Type = "Creator Promo"
 	},
 	["Voidrig In Action Glyph"] = {
 		CodexSecret = true,
@@ -12732,12 +12977,13 @@ return {
 		Image = "VoliGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVoli",
 		Name = "Voli Glyph",
-		Type = "Creator"
+		PromoCode = "Voli",
+		Type = "Creator Promo"
 	},
 	["Volkeris Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "VolkerisGlyph.png",
+		Image = "VolkerisGlyphW11.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVolkeris",
 		Name = "Volkeris Glyph",
 		Type = "Creator"
@@ -12841,10 +13087,11 @@ return {
 	["VoltTheHero Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "VoltTheHeroGlyph.png",
+		Image = "VoltTheHeroGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVoltTheHero",
 		Name = "VoltTheHero Glyph",
-		Type = "Creator"
+		PromoCode = "VoltTheHero",
+		Type = "Creator Promo"
 	},
 	["Vome Glyph"] = {
 		CodexSecret = false,
@@ -12884,7 +13131,7 @@ return {
 	["VorticoSeline75 Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "VorticoSeline75Glyph.png",
+		Image = "VorticoselineGlyphW20.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVorticoseline",
 		Name = "VorticoSeline75 Glyph",
 		Type = "Creator"
@@ -12964,27 +13211,30 @@ return {
 	["VVhite Angel Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "VVhiteAngelGlyph.png",
+		Image = "VVhite AngelGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorVVhiteAngel",
 		Name = "VVhite Angel Glyph",
-		Type = "Uncategorized"
+		PromoCode = "VVhiteAngel",
+		Type = "Creator Promo"
 	},
 	-- W
 	["WalterDV Glyph"] = {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
-		Image = "WalterDVGlyph.png",
+		Image = "WalterDVGlyphW27.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWalterDV",
 		Name = "WalterDV Glyph",
-		Type = "Creator"
+		PromoCode = "WalterDV",
+		Type = "Creator Promo"
 	},
 	["Wanderbots Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "WanderbotsGlyph.png",
+		Image = "WanderbotsGlyphW14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWanderbots",
 		Name = "Wanderbots Glyph",
-		Type = "Creator"
+		PromoCode = "Wanderbots",
+		Type = "Creator Promo"
 	},
 	["Warframe Community Discord Glyph"] = {
 		CodexSecret = true,
@@ -13005,10 +13255,11 @@ return {
 	["Warframe Madness Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "WarframeMadnessGlyph.png",
+		Image = "WarframeMadnessNewGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWarframeMadness",
 		Name = "Warframe Madness Glyph",
-		Type = "Creator"
+		PromoCode = "VAMP6X6X6X",
+		Type = "Creator Promo"
 	},
 	["Warframe Mobile Glyph"] = {
 		CodexSecret = true,
@@ -13088,18 +13339,20 @@ return {
 	["WD_Tortoise Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "WD_TortoiseGlyph.png",
+		Image = "Wd_tortoiseGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWDTortoise",
 		Name = "WD_Tortoise Glyph",
-		Type = "Creator"
+		PromoCode = "Tortoise",
+		Type = "Creator Promo"
 	},
 	["WealWest Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "WealWestGlyph.png",
+		Image = "WealwestGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWealWest",
 		Name = "WealWest Glyph",
-		Type = "Creator"
+		PromoCode = "WealWest",
+		Type = "Creator Promo"
 	},
 	["Werefested Glyph"] = {
 		CodexSecret = true,
@@ -13112,7 +13365,7 @@ return {
 	["Whiskey Cat Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "WhiskeyCatGlyph.png",
+		Image = "WhiskeyCatGlyphW11.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWhiskeyCat",
 		Name = "Whiskey Cat Glyph",
 		Type = "Creator"
@@ -13124,7 +13377,8 @@ return {
 		Image = "WidescreenJohnGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWidescreenJohn",
 		Name = "WidescreenJohn Glyph",
-		Type = "Creator"
+		PromoCode = "WideScreenJohn",
+		Type = "Creator Promo"
 	},
 	["Winter Glyph I"] = {
 		CodexSecret = true,
@@ -13346,7 +13600,7 @@ return {
 	["Wobbzie Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "WobbzieGlyph.png",
+		Image = "WobbzieGlyphW4.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWobbzie",
 		Name = "Wobbzie Glyph",
 		Type = "Creator"
@@ -13373,7 +13627,8 @@ return {
 		Image = "WoxliGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWoxli",
 		Name = "Woxli Glyph",
-		Type = "Creator"
+		PromoCode = "Woxli",
+		Type = "Creator Promo"
 	},
 	["Wukong Dasheng Glyph - Bright"] = {
 		CodexSecret = true,
@@ -13477,7 +13732,7 @@ return {
 	["X3lp Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "X3lpGlyph.png",
+		Image = "X3lpGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageX3lp",
 		Name = "X3lp Glyph",
 		Type = "Creator"
@@ -13577,7 +13832,7 @@ return {
 	["XandyPants Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "XandyPantsGlyph.png",
+		Image = "XandyPantsGlyphW6.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageXandyPants",
 		Name = "XandyPants Glyph",
 		Type = "Creator"
@@ -13597,20 +13852,22 @@ return {
 		Image = "XenogelionGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorXenogelion",
 		Name = "Xenogelion Glyph",
-		Type = "Uncategorized"
+		PromoCode = "Xenogelion",
+		Type = "Creator Promo"
 	},
 	["XiaoGuang Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "XiaoGuangGlyph.png",
+		Image = "XiaoGuang.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageXiaoGuang",
 		Name = "XiaoGuang Glyph",
-		Type = "Creator"
+		PromoCode = "XiaoGuang",
+		Type = "Creator Promo"
 	},
 	["Xiarose Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "XiaroseGlyph.png",
+		Image = "XiaRoseGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageXiaRose",
 		Name = "Xiarose Glyph",
 		Type = "Creator"
@@ -13618,7 +13875,7 @@ return {
 	["xOGxSkeezy Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "xOGxSkeezyGlyph.png",
+		Image = "XOGxSkeezyGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagexOGxSkeezy",
 		Name = "xOGxSkeezy Glyph",
 		Type = "Creator"
@@ -13627,16 +13884,17 @@ return {
 		CodexSecret = false,
 		Description = "A Glyph for your profile.",
 		ExcludeFromCodex = true,
-		Image = "XXVampixxGlyph.png",
+		Image = "XxVampixxGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageXxVampixx",
 		Name = "XXVampixx Glyph",
-		Type = "Creator"
+		PromoCode = "XxVampixx",
+		Type = "Creator Promo"
 	},
 	-- Y
 	["Yantzi Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "YantziGlyph.png",
+		Image = "YantziGlyphW10.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageYantzi",
 		Name = "Yantzi Glyph",
 		Type = "Creator"
@@ -13785,13 +14043,14 @@ return {
 		Image = "YourLuckyCloverGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageYourLuckyClover",
 		Name = "YourLuckyClover Glyph",
-		Type = "Creator"
+		PromoCode = "YourLuckyClover",
+		Type = "Creator Promo"
 	},
 	-- Z
 	["Zakguo Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ZakguoGlyph.png",
+		Image = "ZakguoGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZakguo",
 		Name = "Zakguo Glyph",
 		Type = "Creator"
@@ -13799,7 +14058,7 @@ return {
 	["Zanagoth Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ZanagothGlyph.png",
+		Image = "ZanagothGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZanagoth",
 		Name = "Zanagoth Glyph",
 		Type = "Creator"
@@ -13829,7 +14088,8 @@ return {
 		Image = "ZarionisGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZarionis",
 		Name = "Zarionis Glyph",
-		Type = "Creator"
+		PromoCode = "Zarionis",
+		Type = "Creator Promo"
 	},
 	["Zephyr Cierzo Glyph - Bright"] = {
 		CodexSecret = true,
@@ -13922,23 +14182,25 @@ return {
 	["zKoichi Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "zKoichiGlyph.png",
+		Image = "ZkoichiGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagezKoichi",
 		Name = "zKoichi Glyph",
-		Type = "Creator"
+		PromoCode = "Zkoichi",
+		Type = "Creator Promo"
 	},
 	["ZliDe Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ZliDeGlyph.png",
+		Image = "ZliDe.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZliDe",
 		Name = "ZliDe Glyph",
-		Type = "Creator"
+		PromoCode = "ZliDe",
+		Type = "Creator Promo"
 	},
 	["Zopney Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ZopneyGlyph.png",
+		Image = "ZopneyGlyphW7.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZopney",
 		Name = "Zopney Glyph",
 		Type = "Creator"
@@ -13946,7 +14208,7 @@ return {
 	["Zotbot Glyph"] = {
 		CodexSecret = true,
 		Description = "A Glyph for your profile.",
-		Image = "ZotbotGlyph.png",
+		Image = "ZotbotGlyphW12.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZotbot",
 		Name = "Zotbot Glyph",
 		Type = "Creator"
@@ -13958,6 +14220,7 @@ return {
 		Image = "ZxpferGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZxpfer",
 		Name = "Zxpfer Glyph",
-		Type = "Creator"
+		PromoCode = "Zxpfer",
+		Type = "Creator Promo"
 	},
 }

@@ -4,9 +4,9 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-19T10:00:36.599Z"
+    "converted_at": "2026-12-08T12:57:18.189Z"
   },
-  "_comments": "-- Search \"-- (Letter)\" to jump to the start of sections\n-- TODO: Check images for Creator Glyphs B through Z, some are uploaded with W* in name\n--- Run through Types; 662 are \"Uncategorized\", update \"Creator\" to \"Creator Promo\" where needed\n--- Add MarketPrice and PromoCode keys\n\t-- A\n\t-- B\n\t-- C\n\t-- D\n\t-- E\n\t-- F\n\t-- G\n\t-- H\n\t-- I\n\t-- J\n\t-- K\n\t-- L\n\t-- M\n\t-- N\n\t-- O\n\t-- P\n\t-- Q\n\t-- R\n\t-- S\n\t-- T\n\t-- U\n\t-- V\n\t-- W\n\t-- X\n\t-- Y\n\t-- Z",
+  "_comments": "-- Search \"-- (Letter)\" to jump to the start of sections\n-- TODO: Check images for Creator Glyphs B through Z, some are uploaded with W* in name\n--- Run through Types; 649 are \"Uncategorized\"\n--- Add MarketPrice and remaining PromoCode keys\n\t-- A\n\t-- B\n\t-- C\n\t-- D\n\t-- E\n\t-- F\n\t-- G\n\t-- H\n\t-- I\n\t-- J\n\t-- K\n\t-- L\n\t-- M\n\t-- N\n\t-- O\n\t-- P\n\t-- Q\n\t-- R\n\t-- S\n\t-- T\n\t-- U\n\t-- V\n\t-- W\n\t-- X\n\t-- Y\n\t-- Z",
   "Ash Glyph - Dark": {
     "Image": "AshGlyph-Dark.png",
     "Description": "A glyph depicting Ash on a dark background.",
@@ -16,7 +16,7 @@
     "CodexSecret": true
   },
   "TheReaperHunter Glyph": {
-    "Image": "TheReaperHunterGlyph.png",
+    "Image": "TheReaperHunterGlyphW15.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "TheReaperHunter Glyph",
@@ -65,9 +65,10 @@
     "CodexSecret": true
   },
   "Wanderbots Glyph": {
-    "Image": "WanderbotsGlyph.png",
+    "PromoCode": "Wanderbots",
+    "Image": "WanderbotsGlyphW14.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Wanderbots Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWanderbots",
     "CodexSecret": true
@@ -97,9 +98,10 @@
     "CodexSecret": true
   },
   "OOSIJ Glyph": {
+    "PromoCode": "OOSIJ",
     "Image": "OOSIJGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "OOSIJ Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOOSIJ",
     "ExcludeFromCodex": true,
@@ -122,9 +124,10 @@
     "CodexSecret": true
   },
   "EmpyreanCap Glyph": {
+    "PromoCode": "EmpyreanCap",
     "Image": "EmpyreanCapGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "EmpyreanCap Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEmpyreanCap",
     "ExcludeFromCodex": true,
@@ -147,9 +150,10 @@
     "CodexSecret": true
   },
   "MadFury Glyph": {
-    "Image": "MadFuryGlyph.png",
+    "PromoCode": "MadFury",
+    "Image": "DobraTVGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MadFury Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHypercaptai",
     "CodexSecret": true
@@ -213,9 +217,10 @@
     "CodexSecret": true
   },
   "UreiFen Glyph": {
+    "PromoCode": "UreiFen",
     "Image": "UreiFenGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "UreiFen Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageUreiFen",
     "ExcludeFromCodex": true,
@@ -246,9 +251,10 @@
     "CodexSecret": true
   },
   "Casardis Glyph": {
+    "PromoCode": "Casardis",
     "Image": "CasardisGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Casardis Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCasardis",
     "ExcludeFromCodex": true,
@@ -263,7 +269,7 @@
     "CodexSecret": true
   },
   "Cohony Glyph": {
-    "Image": "CohonyGlyph.png",
+    "Image": "CohonyGlyphW21.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Cohony Glyph",
@@ -279,9 +285,10 @@
     "CodexSecret": true
   },
   "Aggp Glyph": {
-    "Image": "AggpGlyph.png",
+    "PromoCode": "AGayGuyPlays",
+    "Image": "AGGPGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "Aggp Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorAGGP",
     "CodexSecret": true
@@ -335,7 +342,7 @@
     "CodexSecret": true
   },
   "S0lstep Glyph": {
-    "Image": "S0lstepGlyph.png",
+    "Image": "S0lstepGlyphW6.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "S0lstep Glyph",
@@ -343,7 +350,7 @@
     "CodexSecret": true
   },
   "Meme Sage Glyph": {
-    "Image": "MemeSageGlyph.png",
+    "Image": "MemeSageGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Meme Sage Glyph",
@@ -384,25 +391,28 @@
     "CodexSecret": false
   },
   "LeyzarGamingViews Glyph": {
-    "Image": "LeyzarGamingViewsGlyph.png",
+    "PromoCode": "LeyzarGamingViews",
+    "Image": "LeyzarViewGamingGlyphW14.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "LeyzarGamingViews Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLeyzarViewGaming",
     "CodexSecret": true
   },
   "Danker Glyph": {
-    "Image": "DankerGlyph.png",
+    "PromoCode": "D4NK3R",
+    "Image": "D4NK3RGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Danker Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageD4NK3R",
     "CodexSecret": true
   },
   "Kiwad Glyph": {
-    "Image": "KiwadGlyph.png",
+    "PromoCode": "Kiwad",
+    "Image": "KiwadGlyphW4.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Kiwad Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKiwad",
     "CodexSecret": true
@@ -481,7 +491,7 @@
     "CodexSecret": true
   },
   "Le Double Glyph": {
-    "Image": "LeDoubleGlyph.png",
+    "Image": "LeDoubleGlyphW9.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Le Double Glyph",
@@ -489,9 +499,10 @@
     "CodexSecret": true
   },
   "Vernoc Glyph": {
+    "PromoCode": "Vernoc",
     "Image": "VernocGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Vernoc Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVernoc",
     "CodexSecret": true
@@ -529,9 +540,10 @@
     "CodexSecret": true
   },
   "6ixgatsu Glyph": {
-    "Image": "6ixgatsuGlyph.png",
+    "PromoCode": "6ixGatsu",
+    "Image": "6ixGatsuGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "6ixgatsu Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSixixgatsu",
     "CodexSecret": true
@@ -553,9 +565,10 @@
     "CodexSecret": true
   },
   "ProfessorBroman Glyph": {
-    "Image": "ProfessorBromanGlyph.png",
+    "PromoCode": "ProfessorBroman",
+    "Image": "ProfessorBromanGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ProfessorBroman Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageProfessorBroman",
     "CodexSecret": true
@@ -585,9 +598,10 @@
     "CodexSecret": true
   },
   "SerdarSari Glyph": {
-    "Image": "SerdarSariGlyph.png",
+    "PromoCode": "SerdarSari",
+    "Image": "BBSChainWardenGlyphW6.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "SerdarSari Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBBSChainWarden",
     "CodexSecret": true
@@ -610,18 +624,20 @@
     "CodexSecret": true
   },
   "Trash Frame Glyph": {
+    "PromoCode": "TrashFrame",
     "Image": "TrashFrameGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Trash Frame Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTrashFrame",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "CalamityDeath Glyph": {
+    "PromoCode": "CalamityDeath",
     "Image": "CalamityDeathGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "CalamityDeath Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCalamityDeath",
     "ExcludeFromCodex": true,
@@ -661,9 +677,10 @@
     "CodexSecret": true
   },
   "VVhite Angel Glyph": {
-    "Image": "VVhiteAngelGlyph.png",
+    "PromoCode": "VVhiteAngel",
+    "Image": "VVhite AngelGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "VVhite Angel Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorVVhiteAngel",
     "CodexSecret": true
@@ -677,18 +694,20 @@
     "CodexSecret": true
   },
   "Gingy Glyph": {
+    "PromoCode": "Gingy",
     "Image": "GingyGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Gingy Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGingy",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "Vash Cowaii Glyph": {
+    "PromoCode": "VashCowaii",
     "Image": "VashCowaiiGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Vash Cowaii Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVashCowaii",
     "ExcludeFromCodex": true,
@@ -720,9 +739,10 @@
     "CodexSecret": true
   },
   "Smettbonia Glyph": {
+    "PromoCode": "Smettbonia",
     "Image": "SmettboniaGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Smettbonia Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSmettbonia",
     "CodexSecret": true
@@ -736,18 +756,20 @@
     "CodexSecret": true
   },
   "FR4G-TP Glyph": {
-    "Image": "FR4G-TPGlyph.png",
+    "PromoCode": "FR4G-TP",
+    "Image": "InfernoTheFireLordGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "FR4G-TP Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFR4GTP",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "EGirlTenno Glyph": {
-    "Image": "EGirlTennoGlyph.png",
+    "PromoCode": "EGirlTenno",
+    "Image": "EGirlTenno.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "EGirlTenno Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEGirlTenno",
     "CodexSecret": true
@@ -794,9 +816,10 @@
     "CodexSecret": false
   },
   "SherpaRage Glyph": {
+    "PromoCode": "Sherpa",
     "Image": "SherpaRageGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "SherpaRage Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSherpaRage",
     "CodexSecret": true
@@ -810,9 +833,10 @@
     "CodexSecret": true
   },
   "Varlinator Glyph": {
+    "PromoCode": "Varlinator",
     "Image": "VarlinatorGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Varlinator Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVarlinator",
     "ExcludeFromCodex": true,
@@ -827,18 +851,20 @@
     "CodexSecret": false
   },
   "Chelestra Glyph": {
+    "PromoCode": "Chelestra",
     "Image": "ChelestraGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Chelestra Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageChelestra",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "Originalwickedfun Glyph": {
-    "Image": "OriginalwickedfunGlyph.png",
+    "PromoCode": "OriginalWickedfun",
+    "Image": "OriginalWickedfunGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "Originalwickedfun Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorOriginalWickedfun",
     "CodexSecret": true
@@ -852,7 +878,7 @@
     "CodexSecret": true
   },
   "Miabyte Glyph": {
-    "Image": "MiabyteGlyph.png",
+    "Image": "SuperxinvaderGlyphW15.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Miabyte Glyph",
@@ -917,7 +943,7 @@
     "CodexSecret": true
   },
   "Zanagoth Glyph": {
-    "Image": "ZanagothGlyph.png",
+    "Image": "ZanagothGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Zanagoth Glyph",
@@ -965,9 +991,10 @@
     "CodexSecret": true
   },
   "Strippin Glyph": {
-    "Image": "StrippinGlyph.png",
+    "PromoCode": "Strippin",
+    "Image": "StrippinGlyphW13.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Strippin Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStrippin",
     "CodexSecret": true
@@ -1095,26 +1122,29 @@
     "CodexSecret": true
   },
   "Light_micke Glyph": {
+    "PromoCode": "LightMicke",
     "Image": "Light_mickeGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Light_micke Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLightmicke",
     "CodexSecret": true
   },
   "SpaceWaifu Glyph": {
+    "PromoCode": "SpaceWaifu",
     "Image": "SpaceWaifuGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "SpaceWaifu Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSpaceWaifu",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "XXVampixx Glyph": {
-    "Image": "XXVampixxGlyph.png",
+    "PromoCode": "XxVampixx",
+    "Image": "XxVampixxGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "XXVampixx Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageXxVampixx",
     "ExcludeFromCodex": true,
@@ -1282,9 +1312,10 @@
     "CodexSecret": true
   },
   "Bwana Glyph": {
-    "Image": "BwanaGlyph.png",
+    "PromoCode": "Bwana",
+    "Image": "BwanaGlyphW4.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Bwana Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBwana",
     "CodexSecret": true
@@ -1355,9 +1386,10 @@
     "CodexSecret": true
   },
   "7heClown Glyph": {
-    "Image": "7heClownGlyph.png",
+    "PromoCode": "Im7heClown",
+    "Image": "Im7heClownGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "7heClown Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIm7heClown",
     "CodexSecret": true
@@ -1371,9 +1403,10 @@
     "CodexSecret": true
   },
   "Carchara Glyph": {
+    "PromoCode": "Carchara",
     "Image": "CarcharaGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Carchara Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCarchara",
     "CodexSecret": true
@@ -1411,7 +1444,7 @@
     "CodexSecret": false
   },
   "LittleNavi Glyph": {
-    "Image": "LittleNaviGlyph.png",
+    "Image": "LittleNaviGlyphW8.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "LittleNavi Glyph",
@@ -1444,9 +1477,10 @@
     "CodexSecret": true
   },
   "Aznitrous Glyph": {
+    "PromoCode": "Aznitrous",
     "Image": "AznitrousGlyphW27.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Aznitrous Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAznitrous",
     "CodexSecret": false
@@ -1476,9 +1510,10 @@
     "CodexSecret": true
   },
   "Ikedo Glyph": {
+    "PromoCode": "Ikedo",
     "Image": "IkedoGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Ikedo Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIkedo",
     "ExcludeFromCodex": true,
@@ -1518,7 +1553,7 @@
     "CodexSecret": false
   },
   "Den Tw Glyph": {
-    "Image": "DenTwGlyph.png",
+    "Image": "DentwGlyph.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Den Tw Glyph",
@@ -1526,9 +1561,10 @@
     "CodexSecret": true
   },
   "InfernoTheFirelord Glyph": {
-    "Image": "InfernoTheFirelordGlyph.png",
+    "PromoCode": "InfernoTheFireLord",
+    "Image": "InfernoTheFireLordGlyph1.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "InfernoTheFirelord Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageInfernoTheFirelord",
     "ExcludeFromCodex": true,
@@ -1591,9 +1627,10 @@
     "CodexSecret": true
   },
   "MakariMorph Glyph": {
-    "Image": "MakariMorphGlyph.png",
+    "PromoCode": "Makarimorph",
+    "Image": "MakarimorphGlyphW6.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MakariMorph Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMakarimorph",
     "CodexSecret": true
@@ -1615,9 +1652,10 @@
     "CodexSecret": true
   },
   "DeejayKnight Glyph": {
-    "Image": "DeejayKnightGlyph.png",
+    "PromoCode": "DeejayKnight",
+    "Image": "DeejayKnightGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DeejayKnight Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDeejayKnight",
     "CodexSecret": true
@@ -1679,7 +1717,7 @@
     "CodexSecret": true
   },
   "NeoNess007 Glyph": {
-    "Image": "NeoNess007Glyph.png",
+    "Image": "NeoNessGlyphW5.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "NeoNess007 Glyph",
@@ -1728,7 +1766,7 @@
     "CodexSecret": true
   },
   "SerganIkari Glyph": {
-    "Image": "SerganIkariGlyph.png",
+    "Image": "SerganIkariGlyphW16.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "SerganIkari Glyph",
@@ -1736,7 +1774,7 @@
     "CodexSecret": true
   },
   "CaptWalker_1 Glyph": {
-    "Image": "CaptWalker_1Glyph.png",
+    "Image": "CaptWalker_1GlyphW12.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "CaptWalker_1 Glyph",
@@ -1752,7 +1790,7 @@
     "CodexSecret": true
   },
   "Trys_mj Glyph": {
-    "Image": "Trys_mjGlyph.png",
+    "Image": "TrysmjGlyphW22.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Trys_mj Glyph",
@@ -1768,9 +1806,10 @@
     "CodexSecret": true
   },
   "Danily Glyph": {
+    "PromoCode": "Danily",
     "Image": "DanilyGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Danily Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDanily",
     "ExcludeFromCodex": true,
@@ -1859,9 +1898,10 @@
     "CodexSecret": true
   },
   "Disfusional Glyph": {
+    "PromoCode": "Disfusional",
     "Image": "DisfusionalGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Disfusional Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDisfusional",
     "ExcludeFromCodex": true,
@@ -1876,7 +1916,7 @@
     "CodexSecret": true
   },
   "Rageypoo Glyph": {
-    "Image": "RageypooGlyph.png",
+    "Image": "RageyPooGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Rageypoo Glyph",
@@ -1892,9 +1932,10 @@
     "CodexSecret": true
   },
   "CaleyEmerald Glyph": {
+    "PromoCode": "CaleyEmerald",
     "Image": "CaleyEmeraldGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "CaleyEmerald Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCaleyEmerald",
     "ExcludeFromCodex": true,
@@ -1909,9 +1950,10 @@
     "CodexSecret": true
   },
   "JustHailey Glyph": {
+    "PromoCode": "JustHailey",
     "Image": "JustHaileyGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "JustHailey Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJustHailey",
     "CodexSecret": true
@@ -1941,9 +1983,10 @@
     "CodexSecret": true
   },
   "RagingTerror Glyph": {
+    "PromoCode": "RagingTerror",
     "Image": "RagingTerrorGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "RagingTerror Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRagingTerror",
     "ExcludeFromCodex": true,
@@ -1966,9 +2009,10 @@
     "CodexSecret": true
   },
   "LuckyGoblin Glyph": {
-    "Image": "LuckyGoblinGlyph.png",
+    "PromoCode": "LuckyGoblin",
+    "Image": "LuckyGoblin.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "LuckyGoblin Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLuckyGoblin",
     "CodexSecret": true
@@ -1990,9 +2034,10 @@
     "CodexSecret": true
   },
   "Hjemdg Glyph": {
-    "Image": "HjemdgGlyph.png",
+    "PromoCode": "Hjemdg",
+    "Image": "HjemdgGlyphGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Hjemdg Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHjemdgGlyph",
     "CodexSecret": true
@@ -2054,7 +2099,7 @@
     "CodexSecret": true
   },
   "Top Hat & Monocle Glyph": {
-    "Image": "TopHat&MonocleGlyph.png",
+    "Image": "TophatMonocleGlyphW25.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Top Hat & Monocle Glyph",
@@ -2190,7 +2235,7 @@
     "CodexSecret": true
   },
   "Mooha Glyph": {
-    "Image": "MoohaGlyph.png",
+    "Image": "MoohaGlyphW18.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Mooha Glyph",
@@ -2230,9 +2275,10 @@
     "CodexSecret": true
   },
   "Shul Glyph": {
-    "Image": "ShulGlyph.png",
+    "PromoCode": "Shul",
+    "Image": "ShulGamingGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Shul Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShulGaming",
     "CodexSecret": true
@@ -2278,9 +2324,10 @@
     "CodexSecret": true
   },
   "Gara Glyph": {
-    "Image": "GaraGlyph.png",
+    "PromoCode": "Gara",
+    "Image": "GaraGlyphW3.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Gara Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGara",
     "CodexSecret": true
@@ -2295,16 +2342,17 @@
     "CodexSecret": false
   },
   "FrostyNovaPrime Glyph": {
+    "PromoCode": "FrostyNovaPrime",
     "Image": "FrostyNovaPrimeGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "FrostyNovaPrime Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFrostyNovaPrime",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "RavenN Glyph": {
-    "Image": "RavenNGlyph.png",
+    "Image": "RaVeNZGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "RavenN Glyph",
@@ -2312,9 +2360,10 @@
     "CodexSecret": true
   },
   "Maomix Glyph": {
-    "Image": "MaomixGlyph.png",
+    "PromoCode": "MaoMix",
+    "Image": "MaoMixGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Maomix Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMaomix",
     "ExcludeFromCodex": true,
@@ -2329,7 +2378,7 @@
     "CodexSecret": true
   },
   "Crestbear Glyph": {
-    "Image": "CrestbearGlyph.png",
+    "Image": "CrestbearW8.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Crestbear Glyph",
@@ -2361,9 +2410,10 @@
     "CodexSecret": true
   },
   "RoyalPrat Glyph": {
+    "PromoCode": "RoyalPrat",
     "Image": "RoyalPratGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "RoyalPrat Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRoyalPrat",
     "ExcludeFromCodex": true,
@@ -2435,25 +2485,28 @@
     "CodexSecret": true
   },
   "Searyn Glyph": {
+    "PromoCode": "Searyn",
     "Image": "SearynGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Searyn Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSearyn",
     "CodexSecret": true
   },
   "ArgonSix Glyph": {
+    "PromoCode": "ArgonSix",
     "Image": "ArgonSixGlyphW13.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ArgonSix Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageArgonSix",
     "CodexSecret": true
   },
   "Akari_ayataka Glyph": {
+    "PromoCode": "Akari",
     "Image": "Akari_ayatakaGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Akari_ayataka Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAkariayataka",
     "CodexSecret": true
@@ -2483,9 +2536,10 @@
     "CodexSecret": true
   },
   "Joriale Glyph": {
+    "PromoCode": "Joriale",
     "Image": "JorialeGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Joriale Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJoriale",
     "ExcludeFromCodex": true,
@@ -2500,7 +2554,7 @@
     "CodexSecret": true
   },
   "Porphi Glyph": {
-    "Image": "PorphiGlyph.png",
+    "Image": "PorphiGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Porphi Glyph",
@@ -2540,17 +2594,19 @@
     "CodexSecret": false
   },
   "FreddyCaps Glyph": {
+    "PromoCode": "FreddyCaps",
     "Image": "FreddyCapsGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "FreddyCaps Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFreddyCaps",
     "CodexSecret": true
   },
   "MedusaCaptures Glyph": {
+    "PromoCode": "MedusaCaptures",
     "Image": "MedusaCapturesGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MedusaCaptures Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMedusaCaptures",
     "ExcludeFromCodex": true,
@@ -2573,7 +2629,7 @@
     "CodexSecret": true
   },
   "Wobbzie Glyph": {
-    "Image": "WobbzieGlyph.png",
+    "Image": "WobbzieGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Wobbzie Glyph",
@@ -2589,9 +2645,10 @@
     "CodexSecret": true
   },
   "RustyFin Glyph": {
+    "PromoCode": "RustyFin",
     "Image": "RustyFinGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "RustyFin Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRustyFin",
     "ExcludeFromCodex": true,
@@ -2606,9 +2663,10 @@
     "CodexSecret": true
   },
   "MuSingTian Glyph": {
+    "PromoCode": "MuSingTian",
     "Image": "MuSingTianGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MuSingTian Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMuSingTian",
     "CodexSecret": true
@@ -2656,23 +2714,25 @@
     "CodexSecret": true
   },
   "DeepBlueBeard Glyph": {
-    "Image": "DeepBlueBeardGlyph.png",
+    "PromoCode": "DeepBlueBeard",
+    "Image": "DeepBlueBeardGlyphW15.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DeepBlueBeard Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDeepBlueBeard",
     "CodexSecret": true
   },
   "Emovj Glyph": {
-    "Image": "EmovjGlyph.png",
+    "PromoCode": "Emovj",
+    "Image": "EmovjGlyphW9.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Emovj Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEmovj",
     "CodexSecret": true
   },
   "DappaDanMan Glyph": {
-    "Image": "DappaDanManGlyph.png",
+    "Image": "DappaDanManGlyphW6.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "DappaDanMan Glyph",
@@ -2704,9 +2764,10 @@
     "CodexSecret": true
   },
   "Triburos Glyph": {
-    "Image": "TriburosGlyph.png",
+    "PromoCode": "Triburos",
+    "Image": "TriburosGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Triburos Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTriburos",
     "CodexSecret": true
@@ -2720,9 +2781,10 @@
     "CodexSecret": true
   },
   "Lok King Macho Glyph": {
-    "Image": "LokKingMachoGlyph.png",
+    "PromoCode": "Macho",
+    "Image": "LokKingMachoGlyphW11.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Lok King Macho Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLokKingMacho",
     "CodexSecret": true
@@ -2752,7 +2814,7 @@
     "CodexSecret": true
   },
   "Vladislava Lynx Glyph": {
-    "Image": "VladislavaLynxGlyph.png",
+    "Image": "VladislavaLynxGlyphW9.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Vladislava Lynx Glyph",
@@ -2816,9 +2878,10 @@
     "CodexSecret": true
   },
   "Pherp Lancer Glyph": {
-    "Image": "PherpLancerGlyph.png",
+    "PromoCode": "PherpLancer",
+    "Image": "PherpLancer.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Pherp Lancer Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePherpLancer",
     "CodexSecret": true
@@ -2922,9 +2985,10 @@
     "CodexSecret": true
   },
   "4MORI4N Glyph": {
+    "PromoCode": "4MORI4N",
     "Image": "4MORI4NGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "4MORI4N Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImage4MORI4N",
     "CodexSecret": true
@@ -3149,9 +3213,10 @@
     "CodexSecret": true
   },
   "Kengineer Glyph": {
-    "Image": "KengineerGlyph.png",
+    "PromoCode": "TheKengineer",
+    "Image": "TheKengineerGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Kengineer Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKengineer",
     "ExcludeFromCodex": true,
@@ -3174,9 +3239,10 @@
     "CodexSecret": true
   },
   "MikeTheBard Glyph": {
-    "Image": "MikeTheBardGlyph.png",
+    "PromoCode": "MikeTheBard",
+    "Image": "MikeTheBardGlyphW8.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MikeTheBard Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTVSBOH",
     "CodexSecret": true
@@ -3206,7 +3272,7 @@
     "CodexSecret": true
   },
   "StreamingDownUnder Glyph": {
-    "Image": "StreamingDownUnderGlyph.png",
+    "Image": "StreamingDownUnderGlyphW9.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "StreamingDownUnder Glyph",
@@ -3214,7 +3280,7 @@
     "CodexSecret": true
   },
   "Porongo Glyph": {
-    "Image": "PorongoGlyph.png",
+    "Image": "PorongoGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Porongo Glyph",
@@ -3263,9 +3329,10 @@
     "CodexSecret": true
   },
   "Smoodie Glyph": {
-    "Image": "SmoodieGlyph.png",
+    "PromoCode": "Smoodie",
+    "Image": "SmoodieGlyphW16.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Smoodie Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSmoodie",
     "CodexSecret": true
@@ -3279,9 +3346,10 @@
     "CodexSecret": true
   },
   "Avelna Glyph": {
+    "PromoCode": "Avelna",
     "Image": "AvelnaGlyphW24.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Avelna Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAvelna",
     "CodexSecret": false
@@ -3351,7 +3419,7 @@
     "CodexSecret": true
   },
   "Crusader Glyph": {
-    "Image": "CrusaderGlyph.png",
+    "Image": "CrusaderGlyphW11.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Crusader Glyph",
@@ -3383,9 +3451,10 @@
     "CodexSecret": true
   },
   "AlainLove Glyph": {
+    "PromoCode": "AlainLove",
     "Image": "AlainLoveGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "AlainLove Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAlainLove",
     "ExcludeFromCodex": true,
@@ -3450,17 +3519,19 @@
     "CodexSecret": true
   },
   "MrSteelWar Glyph": {
-    "Image": "MrSteelWarGlyph.png",
+    "PromoCode": "MrSteelWar",
+    "Image": "MrSteelWarGlyphW9.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MrSteelWar Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMrSteelWar",
     "CodexSecret": true
   },
   "MCGamerCZ Glyph": {
-    "Image": "MCGamerCZGlyph.png",
+    "PromoCode": "MCGamerCZ",
+    "Image": "MCGamerCZGlyphW8.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MCGamerCZ Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMCGamerCZ",
     "CodexSecret": true
@@ -3532,7 +3603,7 @@
     "CodexSecret": false
   },
   "DadeFuye Glyph": {
-    "Image": "DadeFuyeGlyph.png",
+    "Image": "DadefuyeGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "DadeFuye Glyph",
@@ -3548,9 +3619,10 @@
     "CodexSecret": false
   },
   "WidescreenJohn Glyph": {
+    "PromoCode": "WideScreenJohn",
     "Image": "WidescreenJohnGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "WidescreenJohn Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWidescreenJohn",
     "ExcludeFromCodex": true,
@@ -3599,9 +3671,10 @@
     "CodexSecret": true
   },
   "Bricky Glyph": {
-    "Image": "BrickyGlyph.png",
+    "PromoCode": "Bricky",
+    "Image": "BrickyGlyphW9.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Bricky Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBricky",
     "CodexSecret": true
@@ -3631,7 +3704,7 @@
     "CodexSecret": true
   },
   "Qynchou Glyph": {
-    "Image": "QynchouGlyph.png",
+    "Image": "QynchouGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Qynchou Glyph",
@@ -3655,7 +3728,7 @@
     "CodexSecret": false
   },
   "Whiskey Cat Glyph": {
-    "Image": "WhiskeyCatGlyph.png",
+    "Image": "WhiskeyCatGlyphW11.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Whiskey Cat Glyph",
@@ -3687,7 +3760,7 @@
     "CodexSecret": true
   },
   "Mozetas Glyph": {
-    "Image": "MozetasGlyph.png",
+    "Image": "MozetasGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Mozetas Glyph",
@@ -3695,9 +3768,10 @@
     "CodexSecret": true
   },
   "Ashisogi Tenno Glyph": {
+    "PromoCode": "AshisogiTenno",
     "Image": "AshisogiTennoGlyphW21.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Ashisogi Tenno Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAshisogiTenno",
     "CodexSecret": true
@@ -3744,9 +3818,10 @@
     "CodexSecret": true
   },
   "PapaTLion Glyph": {
+    "PromoCode": "PapaTLion",
     "Image": "PapaTLionGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "PapaTLion Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePapaTLion",
     "ExcludeFromCodex": true,
@@ -3761,18 +3836,20 @@
     "CodexSecret": true
   },
   "Sharlazard Glyph": {
+    "PromoCode": "Sharlazard",
     "Image": "SharlazardGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Sharlazard Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSharlazard",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "AlexanderDario Glyph": {
+    "PromoCode": "AlexanderDario",
     "Image": "AlexanderDarioGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "AlexanderDario Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAlexanderDario",
     "ExcludeFromCodex": true,
@@ -3795,17 +3872,19 @@
     "CodexSecret": true
   },
   "np161 Glyph": {
-    "Image": "np161Glyph.png",
+    "PromoCode": "Np161",
+    "Image": "Np161Glyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "np161 Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagenponesixtyone",
     "CodexSecret": true
   },
   "Zxpfer Glyph": {
+    "PromoCode": "Zxpfer",
     "Image": "ZxpferGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Zxpfer Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZxpfer",
     "ExcludeFromCodex": true,
@@ -3828,7 +3907,7 @@
     "CodexSecret": true
   },
   "Zotbot Glyph": {
-    "Image": "ZotbotGlyph.png",
+    "Image": "ZotbotGlyphW12.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Zotbot Glyph",
@@ -3845,7 +3924,7 @@
     "CodexSecret": true
   },
   "Zopney Glyph": {
-    "Image": "ZopneyGlyph.png",
+    "Image": "ZopneyGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Zopney Glyph",
@@ -3853,9 +3932,10 @@
     "CodexSecret": true
   },
   "ZliDe Glyph": {
-    "Image": "ZliDeGlyph.png",
+    "PromoCode": "ZliDe",
+    "Image": "ZliDe.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ZliDe Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZliDe",
     "CodexSecret": true
@@ -3877,9 +3957,10 @@
     "CodexSecret": true
   },
   "ConfusedWarframe Glyph": {
+    "PromoCode": "ConfusedWarframe",
     "Image": "ConfusedWarframeGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ConfusedWarframe Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageConfusedWarframe",
     "ExcludeFromCodex": true,
@@ -3910,9 +3991,10 @@
     "CodexSecret": true
   },
   "LIL Lexi Glyph": {
-    "Image": "LILLexiGlyph.png",
+    "PromoCode": "LilLexi",
+    "Image": "LilLexiGlyphW9.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "LIL Lexi Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLilLexi",
     "CodexSecret": true
@@ -3926,18 +4008,20 @@
     "CodexSecret": true
   },
   "Voli Glyph": {
+    "PromoCode": "Voli",
     "Image": "VoliGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Voli Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVoli",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "Buff00n Glyph": {
-    "Image": "Buff00nGlyph.png",
+    "PromoCode": "BUFF00N",
+    "Image": "Buff00nGlyphW14.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Buff00n Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBuff00n",
     "CodexSecret": true
@@ -3951,7 +4035,7 @@
     "CodexSecret": true
   },
   "Stormcrown Glyph": {
-    "Image": "StormcrownGlyph.png",
+    "Image": "StormcrownGlyphW17.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Stormcrown Glyph",
@@ -3983,9 +4067,10 @@
     "CodexSecret": true
   },
   "ColdTiger Glyph": {
+    "PromoCode": "ColdTiger",
     "Image": "ColdTigerGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ColdTiger Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageColdTiger",
     "ExcludeFromCodex": true,
@@ -4032,9 +4117,10 @@
     "CodexSecret": true
   },
   "Zarionis Glyph": {
+    "PromoCode": "Zarionis",
     "Image": "ZarionisGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Zarionis Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageZarionis",
     "ExcludeFromCodex": true,
@@ -4074,7 +4160,7 @@
     "CodexSecret": true
   },
   "Zakguo Glyph": {
-    "Image": "ZakguoGlyph.png",
+    "Image": "ZakguoGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Zakguo Glyph",
@@ -4082,17 +4168,19 @@
     "CodexSecret": true
   },
   "TioRamon Glyph": {
-    "Image": "TioRamonGlyph.png",
+    "PromoCode": "TioRamon",
+    "Image": "TioRamonGlyphW18.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "TioRamon Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTioRamon",
     "CodexSecret": true
   },
   "YourLuckyClover Glyph": {
+    "PromoCode": "YourLuckyClover",
     "Image": "YourLuckyCloverGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "YourLuckyClover Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageYourLuckyClover",
     "ExcludeFromCodex": true,
@@ -4123,9 +4211,10 @@
     "CodexSecret": true
   },
   "Mischka Glyph": {
+    "PromoCode": "Mischka",
     "Image": "MischkaGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Mischka Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMischka",
     "CodexSecret": true
@@ -4140,7 +4229,7 @@
     "CodexSecret": false
   },
   "SabaiGuy Glyph": {
-    "Image": "SabaiGuyGlyph.png",
+    "Image": "SabaiGuyGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "SabaiGuy Glyph",
@@ -4166,9 +4255,10 @@
     "CodexSecret": true
   },
   "ShenZhao Glyph": {
-    "Image": "ShenZhaoGlyph.png",
+    "PromoCode": "ShenZhao",
+    "Image": "ShenzhaoGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ShenZhao Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShenzhao",
     "ExcludeFromCodex": true,
@@ -4183,9 +4273,10 @@
     "CodexSecret": true
   },
   "Extra Credits Glyph": {
-    "Image": "ExtraCreditsGlyph.png",
+    "PromoCode": "ExtraCredits",
+    "Image": "ExtraCreditsGlyphW21.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Extra Credits Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageExtraCredits",
     "CodexSecret": true
@@ -4239,9 +4330,10 @@
     "CodexSecret": true
   },
   "Annoying Killah Glyph": {
+    "PromoCode": "AnnoyingKillah",
     "Image": "AnnoyingKillahGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Annoying Killah Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAnnoyingKillah",
     "CodexSecret": true
@@ -4346,7 +4438,7 @@
     "CodexSecret": true
   },
   "TrainsyTV Glyph": {
-    "Image": "TrainsyTVGlyph.png",
+    "Image": "TrainsyTvGlyph.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "TrainsyTV Glyph",
@@ -4371,7 +4463,7 @@
     "CodexSecret": true
   },
   "xOGxSkeezy Glyph": {
-    "Image": "xOGxSkeezyGlyph.png",
+    "Image": "XOGxSkeezyGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "xOGxSkeezy Glyph",
@@ -4387,9 +4479,10 @@
     "CodexSecret": true
   },
   "DebbySheen Glyph": {
+    "PromoCode": "DebbySheen",
     "Image": "DebbySheenGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DebbySheen Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDebbysheen",
     "ExcludeFromCodex": true,
@@ -4445,7 +4538,7 @@
     "CodexSecret": true
   },
   "Xiarose Glyph": {
-    "Image": "XiaroseGlyph.png",
+    "Image": "XiaRoseGlyph.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Xiarose Glyph",
@@ -4453,17 +4546,19 @@
     "CodexSecret": true
   },
   "XiaoGuang Glyph": {
-    "Image": "XiaoGuangGlyph.png",
+    "PromoCode": "XiaoGuang",
+    "Image": "XiaoGuang.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "XiaoGuang Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageXiaoGuang",
     "CodexSecret": true
   },
   "Xenogelion Glyph": {
+    "PromoCode": "Xenogelion",
     "Image": "XenogelionGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "Xenogelion Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorXenogelion",
     "CodexSecret": true
@@ -4551,9 +4646,10 @@
     "CodexSecret": true
   },
   "WalterDV Glyph": {
-    "Image": "WalterDVGlyph.png",
+    "PromoCode": "WalterDV",
+    "Image": "WalterDVGlyphW27.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "WalterDV Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWalterDV",
     "CodexSecret": false
@@ -4639,7 +4735,7 @@
     "CodexSecret": true
   },
   "OriginalGamers Glyph": {
-    "Image": "OriginalGamersGlyph.png",
+    "Image": "OriginalGamersGlyphW16.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "OriginalGamers Glyph",
@@ -4713,7 +4809,7 @@
     "CodexSecret": true
   },
   "X3lp Glyph": {
-    "Image": "X3lpGlyph.png",
+    "Image": "X3lpGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "X3lp Glyph",
@@ -4857,7 +4953,7 @@
     "CodexSecret": true
   },
   "Ceratia Glyph": {
-    "Image": "CeratiaGlyph.png",
+    "Image": "CeratiaGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Ceratia Glyph",
@@ -4873,9 +4969,10 @@
     "CodexSecret": true
   },
   "RainbowWaffles Glyph": {
+    "PromoCode": "RainbowWaffles",
     "Image": "RainbowWafflesGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "RainbowWaffles Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRainbowWaffles",
     "ExcludeFromCodex": true,
@@ -4890,9 +4987,10 @@
     "CodexSecret": true
   },
   "L1fewater Glyph": {
+    "PromoCode": "L1feWater",
     "Image": "L1fewaterGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "L1fewater Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLifewater",
     "ExcludeFromCodex": true,
@@ -4948,9 +5046,10 @@
     "CodexSecret": true
   },
   "TennoBen Glyph": {
-    "Image": "TennoBenGlyph.png",
+    "PromoCode": "TennoBen",
+    "Image": "TennoBen.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "TennoBen Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTennoBen",
     "CodexSecret": true
@@ -4964,7 +5063,7 @@
     "CodexSecret": true
   },
   "Serafim_PT Glyph": {
-    "Image": "Serafim_PTGlyph.png",
+    "Image": "SerafimPTGlyphW14.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Serafim_PT Glyph",
@@ -4996,9 +5095,10 @@
     "CodexSecret": true
   },
   "zKoichi Glyph": {
-    "Image": "zKoichiGlyph.png",
+    "PromoCode": "Zkoichi",
+    "Image": "ZkoichiGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "zKoichi Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagezKoichi",
     "CodexSecret": true
@@ -5213,7 +5313,7 @@
     "CodexSecret": true
   },
   "-Chroma- Prime Partner Glyph": {
-    "Image": "-Chroma-PrimePartnerGlyph.png",
+    "Image": "Chroma-PrimeGlyphW21.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "-Chroma- Prime Partner Glyph",
@@ -5229,18 +5329,20 @@
     "CodexSecret": false
   },
   "PlagueDirector Glyph": {
+    "PromoCode": "PlagueDirector",
     "Image": "PlagueDirectorGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "PlagueDirector Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePlagueDirector",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "WealWest Glyph": {
-    "Image": "WealWestGlyph.png",
+    "PromoCode": "WealWest",
+    "Image": "WealwestGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "WealWest Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWealWest",
     "CodexSecret": true
@@ -5319,9 +5421,10 @@
     "CodexSecret": true
   },
   "DeuceTheGamer Glyph": {
-    "Image": "DeuceTheGamerGlyph.png",
+    "PromoCode": "DeuceTheGamer",
+    "Image": "DeuceTheGamerGlyphW16.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DeuceTheGamer Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDeuceTheGamer",
     "CodexSecret": true
@@ -5351,7 +5454,7 @@
     "CodexSecret": true
   },
   "FattShane Glyph": {
-    "Image": "FattShaneGlyph.png",
+    "Image": "FattShaneGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "FattShane Glyph",
@@ -5391,9 +5494,10 @@
     "CodexSecret": true
   },
   "Lynxaria Glyph": {
-    "Image": "LynxariaGlyph.png",
+    "PromoCode": "LynxAria",
+    "Image": "LynxariaGlyphW12.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Lynxaria Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLynxaria",
     "CodexSecret": true
@@ -5408,7 +5512,7 @@
     "CodexSecret": true
   },
   "MrMorgenstern Glyph": {
-    "Image": "MrMorgensternGlyph.png",
+    "Image": "MrMorgensternW10.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "MrMorgenstern Glyph",
@@ -5416,7 +5520,7 @@
     "CodexSecret": true
   },
   "ShadowFoxx086 Glyph": {
-    "Image": "ShadowFoxx086Glyph.png",
+    "Image": "ShadowFoxx086GlyphW9.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "ShadowFoxx086 Glyph",
@@ -5440,9 +5544,10 @@
     "CodexSecret": true
   },
   "Chacytay Glyph": {
-    "Image": "ChacytayGlyph.png",
+    "PromoCode": "ChacyTay",
+    "Image": "ChacyTayGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Chacytay Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageChacytay",
     "ExcludeFromCodex": true,
@@ -5473,9 +5578,10 @@
     "CodexSecret": true
   },
   "Dkdiamantes Glyph": {
-    "Image": "DkdiamantesGlyph.png",
+    "PromoCode": "DKDiamantes",
+    "Image": "DKDiamantesGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "Dkdiamantes Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorDKDiamantes",
     "CodexSecret": true
@@ -5514,7 +5620,7 @@
     "CodexSecret": true
   },
   "Volkeris Glyph": {
-    "Image": "VolkerisGlyph.png",
+    "Image": "VolkerisGlyphW11.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Volkeris Glyph",
@@ -5522,9 +5628,10 @@
     "CodexSecret": true
   },
   "Str8opticroyal Glyph": {
+    "PromoCode": "Str8opticroyal",
     "Image": "Str8opticroyalGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Str8opticroyal Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStr8opticroyal",
     "ExcludeFromCodex": true,
@@ -5555,9 +5662,10 @@
     "CodexSecret": true
   },
   "Cpt_Kim Glyph": {
+    "PromoCode": "Cpt_Kim",
     "Image": "Cpt_KimGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Cpt_Kim Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCptKim",
     "ExcludeFromCodex": true,
@@ -5620,17 +5728,19 @@
     "CodexSecret": true
   },
   "WD_Tortoise Glyph": {
-    "Image": "WD_TortoiseGlyph.png",
+    "PromoCode": "Tortoise",
+    "Image": "Wd_tortoiseGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "WD_Tortoise Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWDTortoise",
     "CodexSecret": true
   },
   "MrRoadBlock_ Glyph": {
-    "Image": "MrRoadBlock_Glyph.png",
+    "PromoCode": "MrRoadBlock",
+    "Image": "MrRoadBlockGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MrRoadBlock_ Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMrRoadBlock",
     "ExcludeFromCodex": true,
@@ -5694,9 +5804,10 @@
     "CodexSecret": true
   },
   "DatLoon Glyph": {
+    "PromoCode": "DatLoon",
     "Image": "DatLoonGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DatLoon Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDatLoon",
     "ExcludeFromCodex": true,
@@ -5711,9 +5822,10 @@
     "CodexSecret": true
   },
   "VoltTheHero Glyph": {
-    "Image": "VoltTheHeroGlyph.png",
+    "PromoCode": "VoltTheHero",
+    "Image": "VoltTheHeroGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "VoltTheHero Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVoltTheHero",
     "CodexSecret": true
@@ -5727,9 +5839,10 @@
     "CodexSecret": true
   },
   "VoidFissureBR Glyph": {
-    "Image": "VoidFissureBRGlyph.png",
+    "PromoCode": "VoidFissureBR",
+    "Image": "VoidFissureBRGlyphW14.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "VoidFissureBR Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVoidFissureBR",
     "CodexSecret": true
@@ -5743,9 +5856,10 @@
     "CodexSecret": true
   },
   "Pyrah Glyph": {
+    "PromoCode": "Pyrah",
     "Image": "PyrahGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Pyrah Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePyrah",
     "ExcludeFromCodex": true,
@@ -5897,9 +6011,10 @@
     "CodexSecret": true
   },
   "Edrick Glyph": {
-    "Image": "EdrickGlyph.png",
+    "PromoCode": "EdRick",
+    "Image": "EdRickGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Edrick Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEdrick",
     "ExcludeFromCodex": true,
@@ -5922,9 +6037,10 @@
     "CodexSecret": false
   },
   "BigJimID Glyph": {
-    "Image": "BigJimIDGlyph.png",
+    "PromoCode": "BigJimID",
+    "Image": "BigJimIDGlyphW4.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "BigJimID Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBigJimID",
     "CodexSecret": true
@@ -5973,7 +6089,7 @@
     "CodexSecret": true
   },
   "Vnorberto Glyph": {
-    "Image": "VnorbertoGlyph.png",
+    "Image": "VnorbertoGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Vnorberto Glyph",
@@ -5997,9 +6113,10 @@
     "CodexSecret": true
   },
   "Teawrex Glyph": {
-    "Image": "TeawrexGlyph.png",
+    "PromoCode": "Teawrex",
+    "Image": "TeawrexGlyphW14.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Teawrex Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTeawrex",
     "CodexSecret": true
@@ -6013,9 +6130,10 @@
     "CodexSecret": true
   },
   "K1llerBarbie Glyph": {
-    "Image": "K1llerBarbieGlyph.png",
+    "PromoCode": "K1llerBarbie",
+    "Image": "K1llerBarbieGlyph.jpg",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "K1llerBarbie Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKillerBarbie",
     "ExcludeFromCodex": true,
@@ -6030,9 +6148,10 @@
     "CodexSecret": true
   },
   "ViceroyCyndr Glyph": {
-    "Image": "ViceroyCyndrGlyph.png",
+    "PromoCode": "ViceroyCyndr",
+    "Image": "ViceroyCyndr.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ViceroyCyndr Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageViceroyCyndr",
     "CodexSecret": true
@@ -6054,9 +6173,10 @@
     "CodexSecret": true
   },
   "FerreusDemon Glyph": {
+    "PromoCode": "FerreusDemon",
     "Image": "FerreusDemonGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "FerreusDemon Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFerreusDemon",
     "CodexSecret": true
@@ -6078,7 +6198,7 @@
     "CodexSecret": true
   },
   "NRDabears Glyph": {
-    "Image": "NRDabearsGlyph.png",
+    "Image": "NRDabearsGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "NRDabears Glyph",
@@ -6127,9 +6247,10 @@
     "CodexSecret": true
   },
   "RLCGaming Glyph": {
+    "PromoCode": "JustRLC",
     "Image": "RLCGamingGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "RLCGaming Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRLCGaming",
     "CodexSecret": true
@@ -6151,7 +6272,7 @@
     "CodexSecret": true
   },
   "Aurorastarr Glyph": {
-    "Image": "AurorastarrGlyph.png",
+    "Image": "AuroraStarrGlyph.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Aurorastarr Glyph",
@@ -6279,9 +6400,10 @@
     "CodexSecret": true
   },
   "Finlaena Glyph": {
+    "PromoCode": "Finlaena",
     "Image": "FinlaenaGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Finlaena Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFinlaena",
     "ExcludeFromCodex": true,
@@ -6296,15 +6418,16 @@
     "CodexSecret": true
   },
   "NoSympathyy Glyph": {
-    "Image": "NoSympathyyGlyph.png",
+    "PromoCode": "NoSympathyy",
+    "Image": "NoSympathyyGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "NoSympathyy Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageNoSympathyy",
     "CodexSecret": true
   },
   "Vanthesque Glyph": {
-    "Image": "VanthesqueGlyph.png",
+    "Image": "VanthesqueGlyphW24.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Vanthesque Glyph",
@@ -6312,9 +6435,10 @@
     "CodexSecret": false
   },
   "Vamppy Glyph": {
-    "Image": "VamppyGlyph.png",
+    "PromoCode": "Vamppire",
+    "Image": "VamppireGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Vamppy Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageVamppire",
     "ExcludeFromCodex": true,
@@ -6409,9 +6533,10 @@
     "CodexSecret": true
   },
   "BLUTE Glyph": {
-    "Image": "BLUTEGlyph.png",
+    "PromoCode": "BruteBrown",
+    "Image": "BLUTE.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "BLUTE Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBLUTE",
     "CodexSecret": true
@@ -6490,9 +6615,10 @@
     "CodexSecret": true
   },
   "Shy_AnaBanana Glyph": {
-    "Image": "Shy_AnaBananaGlyph.png",
+    "PromoCode": "Shy_AnaBanana",
+    "Image": "ShyAnaBananaGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Shy_AnaBanana Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShyAnaBanana",
     "CodexSecret": true
@@ -6643,9 +6769,10 @@
     "CodexSecret": true
   },
   "Sarah Tsang Glyph": {
-    "Image": "SarahTsangGlyph.png",
+    "PromoCode": "SarahTsang",
+    "Image": "SarahTsangGlyphW21.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Sarah Tsang Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSarahTsang",
     "CodexSecret": true
@@ -6659,7 +6786,7 @@
     "CodexSecret": true
   },
   "ReclaimJoey Glyph": {
-    "Image": "ReclaimJoeyGlyph.png",
+    "Image": "ReclaimJoeyGlyphW17.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "ReclaimJoey Glyph",
@@ -6667,9 +6794,10 @@
     "CodexSecret": true
   },
   "ColdScar Glyph": {
-    "Image": "ColdScarGlyph.png",
+    "PromoCode": "ColdScar",
+    "Image": "ColdscarGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ColdScar Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageColdScar",
     "ExcludeFromCodex": true,
@@ -6693,7 +6821,7 @@
     "CodexSecret": false
   },
   "Uncle Cat Glyph": {
-    "Image": "UncleCatGlyph.png",
+    "Image": "UncleCatGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Uncle Cat Glyph",
@@ -6757,9 +6885,10 @@
     "CodexSecret": true
   },
   "Twila Glyph": {
-    "Image": "TwilaGlyph.png",
+    "PromoCode": "Twila",
+    "Image": "TwilaGlyphW26.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Twila Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTwila",
     "CodexSecret": false
@@ -6878,18 +7007,20 @@
     "CodexSecret": true
   },
   "SiejoUmbra Glyph": {
+    "PromoCode": "SiejoUmbra",
     "Image": "SiejoUmbraGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "SiejoUmbra Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSiejoUmbra",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "Homi Invocado Glyph": {
-    "Image": "HomiInvocadoGlyph.png",
+    "PromoCode": "Homiinvocado",
+    "Image": "HomiInvocadoGlyphW8.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Homi Invocado Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHomiInvocado",
     "CodexSecret": true
@@ -6911,7 +7042,7 @@
     "CodexSecret": true
   },
   "Toasted TV Glyph": {
-    "Image": "ToastedTVGlyph.png",
+    "Image": "ToastedTVGlyphW9.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Toasted TV Glyph",
@@ -6935,16 +7066,17 @@
     "CodexSecret": false
   },
   "TheGamio Glyph": {
+    "PromoCode": "TheGamio",
     "Image": "TheGamioGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "TheGamio Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTheGamio",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "Tenno Defton Glyph": {
-    "Image": "TennoDeftonGlyph.png",
+    "Image": "TdeftonGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Tenno Defton Glyph",
@@ -6984,9 +7116,10 @@
     "CodexSecret": true
   },
   "TioMario Glyph": {
-    "Image": "TioMarioGlyph.png",
+    "PromoCode": "TioMario",
+    "Image": "TioMarioGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "TioMario Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTioMario",
     "CodexSecret": true
@@ -7000,9 +7133,10 @@
     "CodexSecret": true
   },
   "TinBears Glyph": {
-    "Image": "TinBearsGlyph.png",
+    "PromoCode": "TinBears",
+    "Image": "TinBearsGlyphW22.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "TinBears Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTinBears",
     "CodexSecret": true
@@ -7040,9 +7174,10 @@
     "CodexSecret": true
   },
   "Fashion Frame Is Endgame Glyph": {
+    "PromoCode": "FashionFrameIsEndGame",
     "Image": "FashionFrameIsEndgameGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Fashion Frame Is Endgame Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFashionFrameIsEndgame",
     "ExcludeFromCodex": true,
@@ -7074,7 +7209,7 @@
     "CodexSecret": false
   },
   "TheLadyEgo Glyph": {
-    "Image": "TheLadyEgoGlyph.png",
+    "Image": "TheLadyEgoGlyphW18.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "TheLadyEgo Glyph",
@@ -7106,9 +7241,10 @@
     "CodexSecret": false
   },
   "Cyanfacade Glyph": {
+    "PromoCode": "Cyanfacade",
     "Image": "CyanfacadeGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Cyanfacade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCyanfacade",
     "CodexSecret": true
@@ -7139,9 +7275,10 @@
     "CodexSecret": true
   },
   "KingGothalion Glyph": {
-    "Image": "KingGothalionGlyph.png",
+    "PromoCode": "KingGothalion",
+    "Image": "KingGothalionGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "KingGothalion Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKingGothalion",
     "CodexSecret": true
@@ -7195,9 +7332,10 @@
     "CodexSecret": true
   },
   "MC Monkeys Glyph": {
-    "Image": "MCMonkeysGlyph.png",
+    "PromoCode": "MCMonkeys",
+    "Image": "MCMonkeysGlyphW11.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MC Monkeys Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMCMonkeys",
     "CodexSecret": true
@@ -7251,7 +7389,7 @@
     "CodexSecret": true
   },
   "DyllonKG Glyph": {
-    "Image": "DyllonKGGlyph.png",
+    "Image": "GooperativesGlyphW9.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "DyllonKG Glyph",
@@ -7267,9 +7405,10 @@
     "CodexSecret": true
   },
   "Destrohido Glyph": {
+    "PromoCode": "Destrohido",
     "Image": "DestrohidoGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Destrohido Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDestrohido",
     "ExcludeFromCodex": true,
@@ -7324,9 +7463,10 @@
     "CodexSecret": true
   },
   "Faceless Beanie Glyph": {
+    "PromoCode": "FacelessBeanie",
     "Image": "FacelessBeanieGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Faceless Beanie Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFacelessBeanie",
     "ExcludeFromCodex": true,
@@ -7341,7 +7481,7 @@
     "CodexSecret": true
   },
   "SilverShadowFR Glyph": {
-    "Image": "SilverShadowFRGlyph.png",
+    "Image": "SilverShadowGlyphW5.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "SilverShadowFR Glyph",
@@ -7397,9 +7537,10 @@
     "CodexSecret": true
   },
   "Brighan Glyph": {
+    "PromoCode": "Brighan",
     "Image": "BrighanGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Brighan Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBrighan",
     "CodexSecret": true
@@ -7480,9 +7621,10 @@
     "CodexSecret": false
   },
   "Crowdi Glyph": {
+    "PromoCode": "Crowdi",
     "Image": "CrowdiGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Crowdi Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCrowdi",
     "ExcludeFromCodex": true,
@@ -7498,9 +7640,10 @@
     "CodexSecret": false
   },
   "UnrealYuki Glyph": {
-    "Image": "UnrealYukiGlyph.png",
+    "PromoCode": "UnrealYuki",
+    "Image": "UnrealYukiGlyphW9.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "UnrealYuki Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageUnrealYuki",
     "CodexSecret": true
@@ -7541,9 +7684,10 @@
     "CodexSecret": false
   },
   "Eduiy16 Glyph": {
-    "Image": "Eduiy16Glyph.png",
+    "PromoCode": "Eduiy16",
+    "Image": "Eduiy16GlyphNew.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Eduiy16 Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEduiy",
     "CodexSecret": true
@@ -7584,7 +7728,7 @@
     "CodexSecret": false
   },
   "Nyxx Tv Glyph": {
-    "Image": "NyxxTvGlyph.png",
+    "Image": "NyxxtvGlyphW8.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Nyxx Tv Glyph",
@@ -7608,9 +7752,10 @@
     "CodexSecret": false
   },
   "FatedsChronicles Glyph": {
-    "Image": "FatedsChroniclesGlyph.png",
+    "PromoCode": "FatedsChronicles",
+    "Image": "Fated2PerishGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "FatedsChronicles Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFated2Perish",
     "ExcludeFromCodex": true,
@@ -7657,7 +7802,7 @@
     "CodexSecret": true
   },
   "Tenno Help Glyph": {
-    "Image": "TennoHelpGlyph.png",
+    "Image": "TennoHelpGlyphW27.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Tenno Help Glyph",
@@ -7729,9 +7874,10 @@
     "CodexSecret": true
   },
   "PyrrhicSerenity Glyph": {
-    "Image": "PyrrhicSerenityGlyph.png",
+    "PromoCode": "PyrrhicSerenity",
+    "Image": "PyrrhicserenityGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "PyrrhicSerenity Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePyrrhicSerenity",
     "CodexSecret": true
@@ -7745,16 +7891,17 @@
     "CodexSecret": true
   },
   "VikHayes Partner Glyph": {
-    "Image": "VikHayesPartnerGlyph.png",
+    "PromoCode": "VikHayes",
+    "Image": "VikHayesGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "VikHayes Partner Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCleoNaturin",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "BriannaKane Glyph": {
-    "Image": "BriannaKaneGlyph.png",
+    "Image": "BriannaKaneGlyphW25.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "BriannaKane Glyph",
@@ -7762,7 +7909,7 @@
     "CodexSecret": false
   },
   "TCN Glyph": {
-    "Image": "TCNGlyph.png",
+    "Image": "TCNGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "TCN Glyph",
@@ -7770,16 +7917,17 @@
     "CodexSecret": true
   },
   "TBG Karu Glyph": {
+    "PromoCode": "TBGKaru",
     "Image": "TBGKaruGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "TBG Karu Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTBGKaru",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "Tavier Corsair Glyph": {
-    "Image": "TavierCorsairGlyph.png",
+    "Image": "TavierCorsairGlyphW11.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Tavier Corsair Glyph",
@@ -7795,9 +7943,10 @@
     "CodexSecret": true
   },
   "Tanchan Glyph": {
+    "PromoCode": "Tanchan",
     "Image": "TanchanGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "Tanchan Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorTanchan",
     "CodexSecret": true
@@ -7820,9 +7969,10 @@
     "CodexSecret": true
   },
   "Anavi_Ivy Glyph": {
+    "PromoCode": "AnaviIvy",
     "Image": "AnaviIvyGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Anavi_Ivy Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAnaviIvy",
     "CodexSecret": true
@@ -7886,7 +8036,7 @@
     "CodexSecret": true
   },
   "SummerYuko Glyph": {
-    "Image": "SummerYukoGlyph.png",
+    "Image": "SummerYukoGlyphW24.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "SummerYuko Glyph",
@@ -7902,9 +8052,10 @@
     "CodexSecret": true
   },
   "ShiroKosha Glyph": {
-    "Image": "ShiroKoshaGlyph.png",
+    "PromoCode": "ShiroKosha",
+    "Image": "ShiroKosha.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ShiroKosha Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShiroKosha",
     "CodexSecret": true
@@ -7934,16 +8085,17 @@
     "CodexSecret": false
   },
   "HappinessDark Glyph": {
+    "PromoCode": "HappinessDark",
     "Image": "HappinessDarkGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "HappinessDark Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHappinessDark",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "Sealsdie Glyph": {
-    "Image": "SealsdieGlyph.png",
+    "Image": "SealsdieGlyphW15.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Sealsdie Glyph",
@@ -8031,7 +8183,7 @@
     "CodexSecret": true
   },
   "StrongArmy Glyph": {
-    "Image": "StrongArmyGlyph.png",
+    "Image": "StrongArmyGlyphW18.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "StrongArmy Glyph",
@@ -8047,7 +8199,7 @@
     "CodexSecret": true
   },
   "Revengal21 Glyph": {
-    "Image": "Revengal21Glyph.png",
+    "Image": "RevengalGlyphW21.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Revengal21 Glyph",
@@ -8063,7 +8215,7 @@
     "CodexSecret": true
   },
   "Yantzi Glyph": {
-    "Image": "YantziGlyph.png",
+    "Image": "YantziGlyphW10.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Yantzi Glyph",
@@ -8199,9 +8351,10 @@
     "CodexSecret": true
   },
   "DasterCreations Glyph": {
+    "PromoCode": "DasterCreations",
     "Image": "DasterCreationsGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DasterCreations Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDasterCreations",
     "CodexSecret": true
@@ -8376,7 +8529,7 @@
     "CodexSecret": true
   },
   "SpiritualJedi Glyph": {
-    "Image": "SpiritualJediGlyph.png",
+    "Image": "SpiritualJediGlyphW14.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "SpiritualJedi Glyph",
@@ -8408,7 +8561,7 @@
     "CodexSecret": true
   },
   "StallordD Glyph": {
-    "Image": "StallordDGlyph.png",
+    "Image": "StallordDGlyphW15.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "StallordD Glyph",
@@ -8432,16 +8585,17 @@
     "CodexSecret": true
   },
   "Spandy Glyph": {
+    "PromoCode": "Spandy",
     "Image": "SpandyGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Spandy Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSpandy",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "SpaceBeastX Glyph": {
-    "Image": "SpaceBeastXGlyph.png",
+    "Image": "SpacebeastxGlyphW8.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "SpaceBeastX Glyph",
@@ -8449,7 +8603,7 @@
     "CodexSecret": true
   },
   "Sp00nerism Glyph": {
-    "Image": "Sp00nerismGlyph.png",
+    "Image": "Sp00nerismGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Sp00nerism Glyph",
@@ -8513,9 +8667,10 @@
     "CodexSecret": true
   },
   "Silvervale Glyph": {
+    "PromoCode": "Silvervale",
     "Image": "SilvervaleGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Silvervale Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSilvervale",
     "CodexSecret": true
@@ -8545,9 +8700,10 @@
     "CodexSecret": true
   },
   "SnootyDeath Glyph": {
+    "PromoCode": "SnootyDeath",
     "Image": "SnootyDeathGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "SnootyDeath Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSnootyDeath",
     "CodexSecret": true
@@ -8570,7 +8726,7 @@
     "CodexSecret": true
   },
   "sNeewer4 Glyph": {
-    "Image": "sNeewer4Glyph.png",
+    "Image": "VgwfrGlyph.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "sNeewer4 Glyph",
@@ -8578,9 +8734,10 @@
     "CodexSecret": true
   },
   "Sn0wRC Glyph": {
-    "Image": "Sn0wRCGlyph.png",
+    "PromoCode": "Sn0wRC",
+    "Image": "Sn0wRCGlyphW22.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Sn0wRC Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSn0wRC",
     "CodexSecret": true
@@ -8594,17 +8751,19 @@
     "CodexSecret": true
   },
   "Mogamu Glyph": {
+    "PromoCode": "Mogamu",
     "Image": "MogamuGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "Mogamu Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorMogamu",
     "CodexSecret": true
   },
   "Pandaahhhhh Glyph": {
-    "Image": "PandaahhhhhGlyph.png",
+    "PromoCode": "Pandaahh",
+    "Image": "PandaahhGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Pandaahhhhh Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePandaahhhhh",
     "ExcludeFromCodex": true,
@@ -8660,7 +8819,7 @@
     "CodexSecret": true
   },
   "Slycker Glyph": {
-    "Image": "SlyckerGlyph.png",
+    "Image": "SlyckerGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Slycker Glyph",
@@ -8668,7 +8827,7 @@
     "CodexSecret": true
   },
   "Slivarito Glyph": {
-    "Image": "SlivaritoGlyph.png",
+    "Image": "SlivaritoGlyphW14.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Slivarito Glyph",
@@ -8692,9 +8851,10 @@
     "CodexSecret": true
   },
   "Skillup Glyph": {
-    "Image": "SkillupGlyph.png",
+    "PromoCode": "SkillUp",
+    "Image": "SkillUpGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Skillup Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSkillUp",
     "CodexSecret": true
@@ -8749,9 +8909,10 @@
     "CodexSecret": true
   },
   "Sillfix Glyph": {
+    "PromoCode": "SillFix",
     "Image": "SillfixGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Sillfix Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSillfix",
     "ExcludeFromCodex": true,
@@ -8774,9 +8935,10 @@
     "CodexSecret": true
   },
   "SilentMashiko Glyph": {
-    "Image": "SilentMashikoGlyph.png",
+    "PromoCode": "SilentMashiko",
+    "Image": "SilentMashikoGlyphW9.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "SilentMashiko Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSilentMashiko",
     "CodexSecret": true
@@ -8798,7 +8960,7 @@
     "CodexSecret": true
   },
   "Toyou Glyph": {
-    "Image": "ToyouGlyph.png",
+    "Image": "ToYouGlyphW5.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Toyou Glyph",
@@ -8814,9 +8976,10 @@
     "CodexSecret": false
   },
   "AuntieTan Glyph": {
-    "Image": "AuntieTanGlyph.png",
+    "PromoCode": "AuntieTan",
+    "Image": "FromThe70sGlyphNew.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "AuntieTan Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFromThe70s",
     "CodexSecret": true
@@ -8846,17 +9009,19 @@
     "CodexSecret": false
   },
   "Burnbxx Glyph": {
-    "Image": "BurnbxxGlyph.png",
+    "PromoCode": "BurnBxx",
+    "Image": "BurnBxxGlyphW14.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Burnbxx Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBurnBxx",
     "CodexSecret": true
   },
   "DaiDaiKiri Glyph": {
-    "Image": "DaiDaiKiriGlyph.png",
+    "PromoCode": "DAIDAIKIRI",
+    "Image": "DaidikiriGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DaiDaiKiri Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDaiDaiKiri",
     "ExcludeFromCodex": true,
@@ -8889,15 +9054,16 @@
     "CodexSecret": true
   },
   "Shenpai Glyph": {
+    "PromoCode": "Shenpai",
     "Image": "ShenpaiGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Shenpai Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageShenpai",
     "CodexSecret": true
   },
   "Shanksy Glyph": {
-    "Image": "ShanksyGlyph.png",
+    "Image": "ShanksyGlyphW16.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Shanksy Glyph",
@@ -8913,9 +9079,10 @@
     "CodexSecret": false
   },
   "Warframe Madness Glyph": {
-    "Image": "WarframeMadnessGlyph.png",
+    "PromoCode": "VAMP6X6X6X",
+    "Image": "WarframeMadnessNewGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Warframe Madness Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWarframeMadness",
     "CodexSecret": true
@@ -8954,7 +9121,7 @@
     "CodexSecret": false
   },
   "Nekrokrim Glyph": {
-    "Image": "NekrokrimGlyph.png",
+    "Image": "NekrokrimGlyphW11.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Nekrokrim Glyph",
@@ -8996,7 +9163,7 @@
     "CodexSecret": true
   },
   "Saturn Six Bar Discord Glyph": {
-    "Image": "SaturnSixBarDiscordGlyph.png",
+    "Image": "SaturnSixBarDiscordGlyphW26.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Saturn Six Bar Discord Glyph",
@@ -9036,7 +9203,7 @@
     "CodexSecret": true
   },
   "Seleste Glyph": {
-    "Image": "SelesteGlyph.png",
+    "Image": "SelesteGlyphW17.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Seleste Glyph",
@@ -9068,7 +9235,7 @@
     "CodexSecret": true
   },
   "ScrubbPupp Glyph": {
-    "Image": "ScrubbPuppGlyph.png",
+    "Image": "AlthaniGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "ScrubbPupp Glyph",
@@ -9084,9 +9251,10 @@
     "CodexSecret": true
   },
   "ScarletMoon Glyph": {
+    "PromoCode": "ScarletMoon",
     "Image": "ScarletMoonGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ScarletMoon Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageScarletMoon",
     "ExcludeFromCodex": true,
@@ -9125,9 +9293,10 @@
     "CodexSecret": false
   },
   "Tacticalpotato Glyph": {
-    "Image": "TacticalpotatoGlyph.png",
+    "PromoCode": "TacticalPotato",
+    "Image": "TacticalPotatoGlyphNew.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "Tacticalpotato Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorTacticalPotato",
     "CodexSecret": true
@@ -9200,9 +9369,10 @@
     "CodexSecret": true
   },
   "Scallion Glyph": {
+    "PromoCode": "Scallion",
     "Image": "ScallionGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Scallion Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageScallion",
     "ExcludeFromCodex": true,
@@ -9217,9 +9387,10 @@
     "CodexSecret": true
   },
   "StudioCyen Glyph": {
+    "PromoCode": "StudioCyen",
     "Image": "StudioCyenGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "StudioCyen Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageStudioCyen",
     "ExcludeFromCodex": true,
@@ -9307,9 +9478,10 @@
     "CodexSecret": true
   },
   "Sapmatic Glyph": {
-    "Image": "SapmaticGlyph.png",
+    "PromoCode": "Sapmatic",
+    "Image": "SapmaticGlyphW16.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Sapmatic Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageSapmatic",
     "CodexSecret": true
@@ -9333,7 +9505,7 @@
     "CodexSecret": true
   },
   "Sabuuchi Glyph": {
-    "Image": "SabuuchiGlyph.png",
+    "Image": "SabuuchiGlyphW9.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Sabuuchi Glyph",
@@ -9350,7 +9522,7 @@
     "CodexSecret": true
   },
   "Summit1G Glyph": {
-    "Image": "Summit1GGlyph.png",
+    "Image": "Summit1GGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Summit1G Glyph",
@@ -9358,15 +9530,16 @@
     "CodexSecret": true
   },
   "RoboMythos Glyph": {
-    "Image": "RoboMythosGlyph.png",
+    "PromoCode": "RoboMythos",
+    "Image": "RoboMythos.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "RoboMythos Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRoboMythos",
     "CodexSecret": true
   },
   "Canal Tenno Glyph": {
-    "Image": "CanalTennoGlyph.png",
+    "Image": "CanalTennoGlyphW11.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Canal Tenno Glyph",
@@ -9374,7 +9547,7 @@
     "CodexSecret": true
   },
   "OmniVoice Glyph": {
-    "Image": "OmniVoiceGlyph.png",
+    "Image": "OmniVoiceGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "OmniVoice Glyph",
@@ -9382,9 +9555,10 @@
     "CodexSecret": true
   },
   "Ritens Glyph": {
+    "PromoCode": "Ritens",
     "Image": "RitensGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Ritens Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRitens",
     "ExcludeFromCodex": true,
@@ -9407,9 +9581,10 @@
     "CodexSecret": true
   },
   "Rippz0r Glyph": {
-    "Image": "Rippz0rGlyph.png",
+    "PromoCode": "Rippz0r",
+    "Image": "Rippz0rGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Rippz0r Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRippz0r",
     "CodexSecret": true
@@ -9464,9 +9639,10 @@
     "CodexSecret": false
   },
   "Riesling Glyph": {
+    "PromoCode": "Riesling",
     "Image": "RieslingGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Riesling Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRiesling",
     "CodexSecret": true
@@ -9568,9 +9744,10 @@
     "CodexSecret": true
   },
   "Relentless Zen Glyph": {
+    "PromoCode": "RelentlessZen",
     "Image": "RelentlessZenGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Relentless Zen Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRelentlessZen",
     "ExcludeFromCodex": true,
@@ -9593,7 +9770,7 @@
     "CodexSecret": true
   },
   "Lokenplays Glyph": {
-    "Image": "LokenplaysGlyph.png",
+    "Image": "LokenPlaysGlyph.png",
     "Description": "A Glyph for your profile.",
     "Type": "Uncategorized",
     "Name": "Lokenplays Glyph",
@@ -9601,9 +9778,10 @@
     "CodexSecret": true
   },
   "CohhCarnage Glyph": {
-    "Image": "CohhCarnageGlyph.png",
+    "PromoCode": "CohhCarnage",
+    "Image": "CohhCarnageGlyphW15.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "CohhCarnage Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCohhCarnage",
     "CodexSecret": true
@@ -9634,7 +9812,7 @@
     "CodexSecret": true
   },
   "Relli5000 Glyph": {
-    "Image": "Relli5000Glyph.png",
+    "Image": "Relli5000W7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Relli5000 Glyph",
@@ -9642,9 +9820,10 @@
     "CodexSecret": true
   },
   "ReyGanso Glyph": {
-    "Image": "ReyGansoGlyph.png",
+    "PromoCode": "ReyGanso",
+    "Image": "ReyGansoGlyphW18.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ReyGanso Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageReyGanso",
     "CodexSecret": true
@@ -9756,9 +9935,10 @@
     "CodexSecret": true
   },
   "AnJetCat Glyph": {
-    "Image": "AnJetCatGlyphW17.png",
+    "PromoCode": "AnJetCat",
+    "Image": "AnJetCatGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "AnJetCat Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAnJetCat",
     "CodexSecret": true
@@ -9772,18 +9952,20 @@
     "CodexSecret": true
   },
   "JamieVoiceOver Glyph": {
+    "PromoCode": "JamieVoiceOver",
     "Image": "JamieVoiceOverGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "JamieVoiceOver Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJamieVoiceOver",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "BlackOni Glyph": {
-    "Image": "BlackOniGlyph.png",
+    "PromoCode": "BlackOni",
+    "Image": "BlackOniGlyphW13.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "BlackOni Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBlackOni",
     "CodexSecret": true
@@ -9797,7 +9979,7 @@
     "CodexSecret": true
   },
   "Random Surge Glyph": {
-    "Image": "RandomSurgeGlyph.png",
+    "Image": "RandomSurgeGlyphW12.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Random Surge Glyph",
@@ -9814,7 +9996,7 @@
     "CodexSecret": true
   },
   "Lluull Glyph": {
-    "Image": "LluullGlyph.png",
+    "Image": "LluulLGlyphW11.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Lluull Glyph",
@@ -9831,17 +10013,19 @@
     "CodexSecret": true
   },
   "DayJoBo Glyph": {
-    "Image": "DayJoBoGlyph.png",
+    "PromoCode": "DayJoBo",
+    "Image": "DayJoBoGlyphW9.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DayJoBo Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDayJoBo",
     "CodexSecret": true
   },
   "Rahny Glyph": {
+    "PromoCode": "Rahny",
     "Image": "RahnyGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Rahny Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRahny",
     "ExcludeFromCodex": true,
@@ -9864,9 +10048,10 @@
     "CodexSecret": true
   },
   "Quiteshallow Glyph": {
-    "Image": "QuiteshallowGlyph.png",
+    "PromoCode": "QuiteShallow",
+    "Image": "QuiteShallowGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "Quiteshallow Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorQuiteShallow",
     "CodexSecret": true
@@ -9936,25 +10121,27 @@
     "CodexSecret": true
   },
   "PurpleFlurp Glyph": {
+    "PromoCode": "PurpleFlurp",
     "Image": "PurpleFlurpGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "PurpleFlurp Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePurpleFlurp",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Purkinje Glyph": {
+    "PromoCode": "Purkinje",
     "Image": "PurkinjeGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Purkinje Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePurkinje",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Punch_l1ne Glyph": {
-    "Image": "Punch_l1neGlyph.png",
+    "Image": "PunchL1neGlyphW25.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Punch_l1ne Glyph",
@@ -10038,9 +10225,10 @@
     "CodexSecret": true
   },
   "Primed_Average Glyph": {
-    "Image": "Primed_AverageGlyph.png",
+    "PromoCode": "PrimedAverage",
+    "Image": "PrimedAverageGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Primed_Average Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePrimedAverage",
     "ExcludeFromCodex": true,
@@ -10063,7 +10251,7 @@
     "CodexSecret": true
   },
   "Leamxp Glyph": {
-    "Image": "LeamxpGlyph.png",
+    "Image": "LeamxpGlyphW26.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Leamxp Glyph",
@@ -10079,9 +10267,10 @@
     "CodexSecret": true
   },
   "Floofy Dwagon Glyph": {
+    "PromoCode": "FloofyDwagon",
     "Image": "FloofyDwagonGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Floofy Dwagon Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFloofyDwagon",
     "ExcludeFromCodex": true,
@@ -10136,9 +10325,10 @@
     "CodexSecret": true
   },
   "Eterion Glyph": {
+    "PromoCode": "Eterion",
     "Image": "EterionGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Eterion Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEterion",
     "ExcludeFromCodex": true,
@@ -10153,9 +10343,10 @@
     "CodexSecret": true
   },
   "AeonKnight86 Glyph": {
-    "Image": "AeonKnight86GlyphW7.png",
+    "PromoCode": "AeonKnight86",
+    "Image": "AeonKnightGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "AeonKnight86 Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAeonKnight",
     "CodexSecret": true
@@ -10202,7 +10393,7 @@
     "CodexSecret": true
   },
   "PixelReboot Glyph": {
-    "Image": "PixelRebootGlyph.png",
+    "Image": "PixelRebootGlyphW18.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "PixelReboot Glyph",
@@ -10299,18 +10490,20 @@
     "CodexSecret": true
   },
   "Pammy Jammy Glyph": {
+    "PromoCode": "PammyJammy",
     "Image": "PammyJammyGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Pammy Jammy Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePammyJammy",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "Ozku Glyph": {
+    "PromoCode": "Ozku",
     "Image": "OzkuGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Ozku Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOzku",
     "ExcludeFromCodex": true,
@@ -10349,9 +10542,10 @@
     "CodexSecret": true
   },
   "CopyKavat Glyph": {
+    "PromoCode": "CopyKavat",
     "Image": "CopyKavatGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "CopyKavat Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCopyKavat",
     "ExcludeFromCodex": true,
@@ -10398,15 +10592,16 @@
     "CodexSecret": true
   },
   "Codoma Glyph": {
+    "PromoCode": "Codoma",
     "Image": "CodomaGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Codoma Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCodoma",
     "CodexSecret": true
   },
   "CaptainTutu Glyph": {
-    "Image": "CaptainTutuGlyph.png",
+    "Image": "CaptainTutuGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "CaptainTutu Glyph",
@@ -10454,15 +10649,16 @@
     "CodexSecret": true
   },
   "OldDirtyDaz Glyph": {
-    "Image": "OldDirtyDazGlyph.png",
+    "PromoCode": "BrotherDaz",
+    "Image": "OldDirtyDazGlyphW13.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "OldDirtyDaz Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOldDirtyDaz",
     "CodexSecret": true
   },
   "Old Gamer 7 Glyph": {
-    "Image": "OldGamer7Glyph.png",
+    "Image": "OldGamer7GlyphW13.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Old Gamer 7 Glyph",
@@ -10470,9 +10666,10 @@
     "CodexSecret": true
   },
   "OddieOwl Glyph": {
+    "PromoCode": "OddieOwl",
     "Image": "OddieOwlGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "OddieOwl Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOddieowl",
     "ExcludeFromCodex": true,
@@ -10624,9 +10821,10 @@
     "CodexSecret": false
   },
   "DillyFrame Glyph": {
+    "PromoCode": "DillyFrame",
     "Image": "DillyFrameGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DillyFrame Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDillyFrame",
     "CodexSecret": true
@@ -10697,9 +10895,10 @@
     "CodexSecret": true
   },
   "MjikThize Glyph": {
+    "PromoCode": "MjikThize",
     "Image": "MjikThizeGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MjikThize Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMjikThize",
     "ExcludeFromCodex": true,
@@ -10788,7 +10987,7 @@
     "CodexSecret": true
   },
   "depths Glyph": {
-    "Image": "depthsGlyph.png",
+    "Image": "DepthsGlyph.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "depths Glyph",
@@ -10829,17 +11028,19 @@
     "CodexSecret": false
   },
   "Nononom12 Glyph": {
+    "PromoCode": "Nomnom",
     "Image": "Nononom12Glyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Nononom12 Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageNononom",
     "CodexSecret": true
   },
   "FeelLikeAPlayer Glyph": {
-    "Image": "FeelLikeAPlayerGlyph.png",
+    "PromoCode": "FeelLikeAPlayer",
+    "Image": "FeelLikeAPlayerGlyphW25.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "FeelLikeAPlayer Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFeelLikeAPlayer",
     "CodexSecret": false
@@ -10861,9 +11062,10 @@
     "CodexSecret": false
   },
   "Admiral Bahroo Glyph": {
+    "PromoCode": "AdmiralBahroo",
     "Image": "AdmiralBahrooGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Admiral Bahroo Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAdmiralBahroo",
     "CodexSecret": true
@@ -10933,7 +11135,7 @@
     "CodexSecret": true
   },
   "BikeMan Glyph": {
-    "Image": "BikeManGlyph.png",
+    "Image": "BikemanGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "BikeMan Glyph",
@@ -10957,7 +11159,7 @@
     "CodexSecret": false
   },
   "LordSaliak Glyph": {
-    "Image": "LordSaliakGlyph.png",
+    "Image": "LordSaliakGlyphW25.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "LordSaliak Glyph",
@@ -10989,9 +11191,10 @@
     "CodexSecret": true
   },
   "Char Glyph": {
-    "Image": "CharGlyph.png",
+    "PromoCode": "Char",
+    "Image": "CharGlyphW18.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Char Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageChar",
     "CodexSecret": true
@@ -11079,9 +11282,10 @@
     "CodexSecret": true
   },
   "Rahetalius Glyph": {
-    "Image": "RahetaliusGlyph.png",
+    "PromoCode": "Rahetalius",
+    "Image": "RahetaliusGlyphW9.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Rahetalius Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageRahetalius",
     "CodexSecret": true
@@ -11095,7 +11299,7 @@
     "CodexSecret": true
   },
   "Legendary LocoCrazy_ Glyph": {
-    "Image": "LegendaryLocoCrazy_Glyph.png",
+    "Image": "LocoCrazy_W14.png",
     "Description": "A Glyph for your profile.",
     "Type": "Uncategorized",
     "Name": "Legendary LocoCrazy_ Glyph",
@@ -11167,9 +11371,10 @@
     "CodexSecret": true
   },
   "PokketNinja Glyph": {
-    "Image": "PokketNinjaGlyph.png",
+    "PromoCode": "PokketNinja",
+    "Image": "PokketNinjaGlyphW12.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "PokketNinja Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePokketNinja",
     "CodexSecret": true
@@ -11199,9 +11404,10 @@
     "CodexSecret": true
   },
   "DNexus Glyph": {
-    "Image": "DNexusGlyph.png",
+    "PromoCode": "DNexus",
+    "Image": "DNexusGlyphW19.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DNexus Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDNexus",
     "CodexSecret": true
@@ -11224,7 +11430,7 @@
     "CodexSecret": true
   },
   "Neavo_0 Glyph": {
-    "Image": "Neavo_0Glyph.png",
+    "Image": "NeavoGlyphW12.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Neavo_0 Glyph",
@@ -11240,7 +11446,7 @@
     "CodexSecret": true
   },
   "EligibleMonster Glyph": {
-    "Image": "EligibleMonsterGlyph.png",
+    "Image": "EligibleMonsterGlyphW18.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "EligibleMonster Glyph",
@@ -11248,15 +11454,16 @@
     "CodexSecret": true
   },
   "Angry Unicorn Glyph": {
+    "PromoCode": "AngryUnicorn",
     "Image": "AngryUnicornGlyphW27.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Angry Unicorn Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageAngryUnicorn",
     "CodexSecret": false
   },
   "LordSchaby21 Glyph": {
-    "Image": "LordSchaby21Glyph.png",
+    "Image": "LordschabyGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "LordSchaby21 Glyph",
@@ -11328,9 +11535,10 @@
     "CodexSecret": true
   },
   "N00blshowtek Glyph": {
-    "Image": "N00blshowtekGlyph.png",
+    "PromoCode": "N00blShowtek",
+    "Image": "N00blShowtekGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "N00blshowtek Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorN00blShowtek",
     "CodexSecret": true
@@ -11361,7 +11569,7 @@
     "CodexSecret": false
   },
   "El Tio Prod Glyph": {
-    "Image": "ElTioProdGlyph.png",
+    "Image": "ElTioProdGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "El Tio Prod Glyph",
@@ -11369,7 +11577,7 @@
     "CodexSecret": true
   },
   "VorticoSeline75 Glyph": {
-    "Image": "VorticoSeline75Glyph.png",
+    "Image": "VorticoselineGlyphW20.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "VorticoSeline75 Glyph",
@@ -11434,7 +11642,7 @@
     "CodexSecret": true
   },
   "TheDorTip Glyph": {
-    "Image": "TheDorTipGlyph.png",
+    "Image": "TheDorTipGlyphW10.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "TheDorTip Glyph",
@@ -11530,16 +11738,17 @@
     "CodexSecret": false
   },
   "Leo Doodling Glyph": {
+    "PromoCode": "LeoDoodling",
     "Image": "LeoDoodlingGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Leo Doodling Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLeoDoodling",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "Fateful Glyph": {
-    "Image": "FatefulGlyph.png",
+    "Image": "FatefulYTGlyphW7.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Fateful Glyph",
@@ -11555,7 +11764,7 @@
     "CodexSecret": true
   },
   "MK3Gaming Glyph": {
-    "Image": "MK3GamingGlyph.png",
+    "Image": "MK3GamingGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "MK3Gaming Glyph",
@@ -11563,18 +11772,20 @@
     "CodexSecret": true
   },
   "MisterGamer Glyph": {
-    "Image": "MisterGamerGlyph.png",
+    "PromoCode": "MisterGamer",
+    "Image": "TennoForeverGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MisterGamer Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTennoForever",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "MissFwuffy Glyph": {
+    "PromoCode": "MissFwuffy",
     "Image": "MissFwuffyGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MissFwuffy Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMissFwuffy",
     "ExcludeFromCodex": true,
@@ -11605,17 +11816,19 @@
     "CodexSecret": true
   },
   "DimitriV2 Glyph": {
-    "Image": "DimitriV2Glyph.png",
+    "PromoCode": "DimitriV2",
+    "Image": "DimitriV2GlyphW4.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DimitriV2 Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDimitriVTwo",
     "CodexSecret": true
   },
   "Hydroxate Glyph": {
+    "PromoCode": "Hydroxate",
     "Image": "HydroxateGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Hydroxate Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHydroxate",
     "CodexSecret": true
@@ -11670,9 +11883,10 @@
     "CodexSecret": true
   },
   "Michel Postma Glyph": {
-    "Image": "MichelPostmaGlyph.png",
+    "PromoCode": "MichelPostma",
+    "Image": "MichelPostmaGlyphW4.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Michel Postma Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTheNextLevel",
     "CodexSecret": true
@@ -11702,17 +11916,19 @@
     "CodexSecret": true
   },
   "JoeyZero Glyph": {
-    "Image": "JoeyZeroGlyph.png",
+    "PromoCode": "JoeyZero",
+    "Image": "JoeyZeroGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "JoeyZero Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJoeyZero",
     "CodexSecret": true
   },
   "MHBlacky Glyph": {
+    "PromoCode": "MHBlacky",
     "Image": "MHBlackyGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MHBlacky Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMHBlacky",
     "ExcludeFromCodex": true,
@@ -11735,9 +11951,10 @@
     "CodexSecret": false
   },
   "LadyTheLaddy Glyph": {
+    "PromoCode": "LadyTheLaddy",
     "Image": "LadyTheLaddyGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "LadyTheLaddy Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLadyTheLaddy",
     "ExcludeFromCodex": true,
@@ -11769,9 +11986,10 @@
     "CodexSecret": true
   },
   "Iwoply Glyph": {
-    "Image": "IwoplyGlyph.png",
+    "PromoCode": "Iwoply",
+    "Image": "IwoplyGlyphW16.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Iwoply Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageIwoply",
     "CodexSecret": true
@@ -11786,9 +12004,10 @@
     "CodexSecret": true
   },
   "Bugbreach Glyph": {
-    "Image": "BugbreachGlyph.png",
+    "PromoCode": "Bugbreach",
+    "Image": "Bugbreach.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Bugbreach Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBugbreach",
     "CodexSecret": true
@@ -11867,9 +12086,10 @@
     "CodexSecret": true
   },
   "Endotti_ Glyph": {
-    "Image": "Endotti_Glyph.png",
+    "PromoCode": "Endotti_",
+    "Image": "EndottiGlyphW14.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Endotti_ Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEndotti",
     "CodexSecret": true
@@ -11899,9 +12119,10 @@
     "CodexSecret": true
   },
   "InfoDiversao Glyph": {
-    "Image": "InfoDiversaoGlyph.png",
+    "PromoCode": "Infodiversao",
+    "Image": "InfodiversaoGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "InfoDiversao Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageInfodiversao",
     "CodexSecret": true
@@ -11915,9 +12136,10 @@
     "CodexSecret": true
   },
   "ElnoraEleo Glyph": {
+    "PromoCode": "Elnoraeleo",
     "Image": "ElnoraEleoGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ElnoraEleo Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageElNoraEleo",
     "ExcludeFromCodex": true,
@@ -12023,9 +12245,10 @@
     "CodexSecret": true
   },
   "QueenMisrule Glyph": {
-    "Image": "QueenMisruleGlyph.png",
+    "PromoCode": "QueenMisrule",
+    "Image": "QueenMisruleGlyphW25.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "QueenMisrule Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageQueenMisrule",
     "CodexSecret": false
@@ -12120,9 +12343,10 @@
     "CodexSecret": true
   },
   "BlazingCobalt Glyph": {
+    "PromoCode": "BlazingCobalt",
     "Image": "BlazingCobaltGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "BlazingCobalt Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBlazingCobalt",
     "ExcludeFromCodex": true,
@@ -12153,9 +12377,10 @@
     "CodexSecret": true
   },
   "BlueBerryCat Glyph": {
-    "Image": "BlueBerryCatGlyph.png",
+    "PromoCode": "BlueberryCat",
+    "Image": "BlueberryCatGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "BlueBerryCat Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBlueberryCat",
     "ExcludeFromCodex": true,
@@ -12219,7 +12444,7 @@
     "CodexSecret": true
   },
   "LeonelGM Glyph": {
-    "Image": "LeonelGMGlyph.png",
+    "Image": "LeonelGMGlyphW8.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "LeonelGM Glyph",
@@ -12227,9 +12452,10 @@
     "CodexSecret": true
   },
   "Glam Shatterskull Glyph": {
-    "Image": "GlamShatterskullGlyph.png",
+    "PromoCode": "GlamShatterskull",
+    "Image": "GlamShatterskullGlyphW15.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Glam Shatterskull Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGlamShatterskull",
     "CodexSecret": true
@@ -12251,9 +12477,10 @@
     "CodexSecret": true
   },
   "ThePandaN8 Glyph": {
-    "Image": "ThePandaN8Glyph.png",
+    "PromoCode": "Thepanda8",
+    "Image": "Thepanda8Glyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ThePandaN8 Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageThePandaNEight",
     "CodexSecret": true
@@ -12267,9 +12494,10 @@
     "CodexSecret": true
   },
   "Bocchan_VT Glyph": {
-    "Image": "Bocchan_VTGlyph.png",
+    "PromoCode": "xBocchanVTx",
+    "Image": "Bocchan_vtGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Bocchan_VT Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBocchanVT",
     "CodexSecret": true
@@ -12291,9 +12519,10 @@
     "CodexSecret": true
   },
   "LadyNovita Glyph": {
+    "PromoCode": "LadyNovita",
     "Image": "LadyNovitaGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "LadyNovita Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLadyNovita",
     "CodexSecret": true
@@ -12323,18 +12552,20 @@
     "CodexSecret": true
   },
   "Kretduy Glyph": {
+    "PromoCode": "Kretduy",
     "Image": "KretduyGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Kretduy Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKretduy",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "Kr1ptonPlayer Glyph": {
-    "Image": "Kr1ptonPlayerGlyph.png",
+    "PromoCode": "Kr1ptonPlayer",
+    "Image": "Kry1ptonPlayerGlyphNew.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Kr1ptonPlayer Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKr1ptonPlayer",
     "CodexSecret": true
@@ -12364,9 +12595,10 @@
     "CodexSecret": true
   },
   "EliceGameplay Glyph": {
+    "PromoCode": "EliceGameplay",
     "Image": "EliceGameplayGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "EliceGameplay Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageEliceGameplay",
     "ExcludeFromCodex": true,
@@ -12397,18 +12629,20 @@
     "CodexSecret": true
   },
   "Kirarahime Glyph": {
+    "PromoCode": "Kirarahime",
     "Image": "KirarahimeGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Kirarahime Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKirarahime",
     "ExcludeFromCodex": true,
     "CodexSecret": true
   },
   "Woxli Glyph": {
+    "PromoCode": "Woxli",
     "Image": "WoxliGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Woxli Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageWoxli",
     "CodexSecret": true
@@ -12447,9 +12681,10 @@
     "CodexSecret": true
   },
   "LucianPlaysAllDay Glyph": {
+    "PromoCode": "LucianPlaysAllDay",
     "Image": "LucianPlaysAllDayGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "LucianPlaysAllDay Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLucianPlaysAllDay",
     "ExcludeFromCodex": true,
@@ -12472,9 +12707,10 @@
     "CodexSecret": false
   },
   "KenshinWF Glyph": {
+    "PromoCode": "KenshinWF",
     "Image": "KenshinWFGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "KenshinWF Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKenshinWF",
     "ExcludeFromCodex": true,
@@ -12489,9 +12725,10 @@
     "CodexSecret": true
   },
   "Hots'Hom Stories Glyph": {
-    "Image": "Hots'HomStoriesGlyph.png",
+    "PromoCode": "HotsHomStories",
+    "Image": "HotsHomStoriesGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Hots'Hom Stories Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageHotsHomStories",
     "CodexSecret": true
@@ -12513,25 +12750,28 @@
     "CodexSecret": true
   },
   "kakitaros Glyph": {
-    "Image": "kakitarosGlyph.png",
+    "PromoCode": "Kakitaros",
+    "Image": "Kakitaros.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "kakitaros Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageKakitaros",
     "CodexSecret": true
   },
   "MarcoMeatball Glyph": {
+    "PromoCode": "MarcoMeatball",
     "Image": "MarcoMeatballGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MarcoMeatball Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMarcoMeatball",
     "CodexSecret": true
   },
   "DJTechLive Glyph": {
-    "Image": "DJTechLiveGlyph.png",
+    "PromoCode": "DjTechLive",
+    "Image": "DJTechliveGlyphW8.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "DJTechLive Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDJTechlive",
     "CodexSecret": true
@@ -12545,9 +12785,10 @@
     "CodexSecret": true
   },
   "JessiThrower Glyph": {
-    "Image": "JessiThrowerGlyph.png",
+    "PromoCode": "JessiThrower",
+    "Image": "JessiThrowerGlyph.jpg",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "JessiThrower Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageJessiThrower",
     "ExcludeFromCodex": true,
@@ -12562,15 +12803,16 @@
     "CodexSecret": true
   },
   "CanOfCraig Glyph": {
+    "PromoCode": "CanOfCraig",
     "Image": "CanOfCraigGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "CanOfCraig Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCanOfCraig",
     "CodexSecret": true
   },
   "SlapstickLogic Glyph": {
-    "Image": "SlapstickLogicGlyph.png",
+    "Image": "SlapsticklogicGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "SlapstickLogic Glyph",
@@ -12578,9 +12820,10 @@
     "CodexSecret": true
   },
   "MrWarframeGuy Glyph": {
-    "Image": "MrWarframeGuyGlyph.png",
+    "PromoCode": "MrWarframeGuy",
+    "Image": "MrWarframeGuyGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "MrWarframeGuy Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMrWarframeGuy",
     "CodexSecret": true
@@ -12698,9 +12941,10 @@
     "CodexSecret": true
   },
   "ItsJustToe Glyph": {
+    "PromoCode": "ItsJustToe",
     "Image": "ItsJustToeGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "ItsJustToe Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageToxickToe",
     "CodexSecret": true
@@ -12738,7 +12982,7 @@
     "CodexSecret": true
   },
   "M C I K Glyph": {
-    "Image": "MCIKGlyph.png",
+    "Image": "MCIKGlyphW3.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "M C I K Glyph",
@@ -12787,7 +13031,7 @@
     "CodexSecret": true
   },
   "Bast 50 Glyph": {
-    "Image": "Bast50Glyph.png",
+    "Image": "Bast50GlyphW9.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Bast 50 Glyph",
@@ -12819,17 +13063,19 @@
     "CodexSecret": true
   },
   "Plexi Cosplay Glyph": {
+    "PromoCode": "PlexiCosplay",
     "Image": "PlexiCosplayGlyph.png",
     "Description": "Plexi Cosplay - Official TennoCon Cosplayer Glyph",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Plexi Cosplay Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePlexiCosplay",
     "CodexSecret": true
   },
   "iFlynn Glyph": {
-    "Image": "iFlynnGlyph.png",
+    "PromoCode": "iFlynn",
+    "Image": "IflynnGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "iFlynn Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorIflynn",
     "CodexSecret": true
@@ -12983,9 +13229,10 @@
     "CodexSecret": false
   },
   "H3dsh0t Glyph": {
+    "PromoCode": "H3dsh0t",
     "Image": "H3dsh0tGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "H3dsh0t Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorH3dsh0t",
     "CodexSecret": true
@@ -13039,9 +13286,10 @@
     "CodexSecret": true
   },
   "Orpheus Deluxe Glyph": {
-    "Image": "OrpheusDeluxeGlyph.png",
+    "PromoCode": "OrpheusDeluxe",
+    "Image": "OrpheusDeluxeGlyphW27.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Orpheus Deluxe Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageOrpheusDeluxe",
     "CodexSecret": false
@@ -13071,7 +13319,7 @@
     "CodexSecret": true
   },
   "Torkie Glyph": {
-    "Image": "TorkieGlyph.png",
+    "Image": "TorkieGlyphW18.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Torkie Glyph",
@@ -13119,7 +13367,7 @@
     "CodexSecret": true
   },
   "TyFighter559 Glyph": {
-    "Image": "TyFighter559Glyph.png",
+    "Image": "TyFighterGlyphW15.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "TyFighter559 Glyph",
@@ -13144,23 +13392,25 @@
     "CodexSecret": true
   },
   "Dyana.Csmythe Glyph": {
-    "Image": "Dyana.CsmytheGlyph.png",
+    "PromoCode": "Dyana",
+    "Image": "DyanaCsmytheGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Dyana.Csmythe Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDyanaCsmythe",
     "CodexSecret": true
   },
   "Goku707 Glyph": {
-    "Image": "Goku707Glyph.png",
+    "PromoCode": "Amprov",
+    "Image": "Goku70sevenGlyphW7.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Goku707 Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGoku",
     "CodexSecret": true
   },
   "Redx Glyph": {
-    "Image": "RedxGlyph.png",
+    "Image": "RedXW15.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "Redx Glyph",
@@ -13225,7 +13475,7 @@
     "CodexSecret": true
   },
   "XandyPants Glyph": {
-    "Image": "XandyPantsGlyph.png",
+    "Image": "XandyPantsGlyphW6.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "XandyPants Glyph",
@@ -13257,9 +13507,10 @@
     "CodexSecret": false
   },
   "Mecore Glyph": {
-    "Image": "MecoreGlyph.png",
+    "PromoCode": "MeCore",
+    "Image": "MeCoreGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Mecore Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMeCore",
     "ExcludeFromCodex": true,
@@ -13314,9 +13565,10 @@
     "CodexSecret": true
   },
   "FrozenBawz Glyph": {
-    "Image": "FrozenBawzGlyph.png",
+    "PromoCode": "Frozenballz",
+    "Image": "FrozenbawzGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "FrozenBawz Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageFrozenbawz",
     "CodexSecret": true
@@ -13411,7 +13663,7 @@
     "CodexSecret": true
   },
   "PrettyPoison105 Glyph": {
-    "Image": "PrettyPoison105Glyph.png",
+    "Image": "PrettyPoisonGlyphW4.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "PrettyPoison105 Glyph",
@@ -13427,9 +13679,10 @@
     "CodexSecret": true
   },
   "Brozime Glyph": {
-    "Image": "BrozimeGlyph.png",
+    "PromoCode": "Brozime",
+    "Image": "BrozimeGlyphW4.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Brozime Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageBrozime",
     "CodexSecret": true
@@ -13460,9 +13713,10 @@
     "CodexSecret": true
   },
   "Grind Hard Squad Glyph": {
-    "Image": "GrindHardSquadGlyph.png",
+    "PromoCode": "GrindHardSquad",
+    "Image": "GrindHardSquadGlyphW15.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Grind Hard Squad Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageGrindHardSquad",
     "CodexSecret": true
@@ -13533,9 +13787,10 @@
     "CodexSecret": true
   },
   "El Grineer Exiliado Glyph": {
+    "PromoCode": "ElGrineerExiliado",
     "Image": "ElGrineerExiliadoGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "El Grineer Exiliado Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageElGrineerExiliado",
     "ExcludeFromCodex": true,
@@ -13639,7 +13894,7 @@
     "CodexSecret": true
   },
   "DarkFreack Glyph": {
-    "Image": "DarkFreackGlyph.png",
+    "Image": "DarkfreackW8.png",
     "Description": "A Glyph for your profile.",
     "Type": "Creator",
     "Name": "DarkFreack Glyph",
@@ -13671,9 +13926,10 @@
     "CodexSecret": true
   },
   "Danielthedemon Glyph": {
-    "Image": "DanielthedemonGlyph.png",
+    "PromoCode": "DanieltheDemon",
+    "Image": "DanieltheDemonGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Uncategorized",
+    "Type": "Creator Promo",
     "Name": "Danielthedemon Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCreatorDanieltheDemon",
     "CodexSecret": true
@@ -13687,9 +13943,10 @@
     "CodexSecret": true
   },
   "AsuraTenshi Glyph": {
+    "PromoCode": "AsuraTenshi",
     "Image": "AsuraTenshiGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "AsuraTenshi Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageTenshi",
     "ExcludeFromCodex": true,
@@ -13737,9 +13994,10 @@
     "CodexSecret": true
   },
   "TotalN3wb Glyph": {
+    "PromoCode": "TotalN3wb",
     "Image": "TotalN3wbGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "TotalN3wb Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDayTotalN3wb",
     "CodexSecret": true
@@ -13810,9 +14068,10 @@
     "CodexSecret": true
   },
   "Dynoes Glyph": {
+    "PromoCode": "Dynoes",
     "Image": "DynoesGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Dynoes Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageDynoes",
     "CodexSecret": true
@@ -13834,9 +14093,10 @@
     "CodexSecret": true
   },
   "UpsideDownSmore Glyph": {
+    "PromoCode": "UpsideDownSmore",
     "Image": "UpsideDownSmoreGlyph.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "UpsideDownSmore Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageUpsideDownSmore",
     "CodexSecret": true
@@ -13866,9 +14126,10 @@
     "CodexSecret": true
   },
   "Cephalon Squared Glyph": {
-    "Image": "CephalonSquaredGlyph.png",
+    "PromoCode": "CephalonSquared",
+    "Image": "CephalonSquaredGlyphW26.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Cephalon Squared Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageCephalonSquared",
     "CodexSecret": false
@@ -13882,9 +14143,10 @@
     "CodexSecret": true
   },
   "Mactics Glyph": {
-    "Image": "MacticsGlyph.png",
+    "PromoCode": "Mactics",
+    "Image": "Mactics.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Mactics Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMactics",
     "CodexSecret": true
@@ -13930,9 +14192,10 @@
     "CodexSecret": true
   },
   "Postitv Glyph": {
-    "Image": "PostitvGlyph.png",
+    "PromoCode": "PostiTV",
+    "Image": "PostiTVGlyphW19.png",
     "Description": "A Glyph for your profile.",
-    "Type": "Creator",
+    "Type": "Creator Promo",
     "Name": "Postitv Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImagePostiTV",
     "CodexSecret": true

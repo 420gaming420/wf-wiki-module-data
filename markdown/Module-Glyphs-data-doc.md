@@ -1,7 +1,7 @@
 ---
 title: "Module:Glyphs/data/doc"
 wiki_url: "https://wiki.warframe.com/w/Module/Glyphs/data/doc"
-wiki_timestamp: "2026-11-18T18:29:46Z"
+wiki_timestamp: "2026-12-08T11:26:22Z"
 ---
 
 Database for [Glyphs](/w/Glyph "Glyph").
@@ -34,5 +34,5 @@ Glyph Entry Schema")]
 | `MarketPrice` | N/A | String | ❌ | Price in [Platinum](/w/Platinum "Platinum") of the Glyph as seen the [Market](/w/Market "Market") | `"20"` |
 | `InternalName` | `uniqueName` | String | ✔️ | The full unique name of the Glyph formatted as a file path | `"/Lotus/Types/StoreItems/AvatarImages/AvatarImageDefault"` |
 | `PromoCode` | N/A | String | ❌ | [Promo Code](/w/Promo_Codes "Promo Codes") of the Glyph as entered on  <https://www.warframe.com/en/promocode> | `"CARRYTHEFIRE"` |
-| `Type` | N/A | String | ✔️ | Relevant category of the Glyph | `"Creator"` `"Prime"` `"TennoGen"` |
+| `Type` | N/A | String | ✔️ | Relevant category of the Glyph; to be used for sorting [Glyphs](/w/Glyphs "Glyphs") | `"Creator"` `"Prime"` `"TennoGen"` |
 

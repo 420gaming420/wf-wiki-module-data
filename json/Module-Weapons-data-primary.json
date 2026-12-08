@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-15T08:57:24.049Z"
+    "converted_at": "2026-12-08T12:57:20.828Z"
   },
   "_comments": "\t\t--Users = { },",
   "Tenet Tetra": {
@@ -14728,6 +14728,7 @@
         "CritMultiplier": 2.5
       },
       {
+        "ChargeTime": 0.8,
         "CritChance": 0.2,
         "StatusChance": 0.2,
         "FireRate": 1,
@@ -15496,6 +15497,7 @@
         "CritMultiplier": 2.6
       },
       {
+        "ChargeTime": 0.24,
         "CritChance": 0.24,
         "StatusChance": 0.3,
         "FireRate": 2,

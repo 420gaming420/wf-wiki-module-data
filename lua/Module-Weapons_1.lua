@@ -495,9 +495,13 @@ AvgProcPerSec = function(weapAtk)
 	return statRead(weapAtk, 'AvgProcCount') * statRead(weapAtk, 'EffectiveFireRate')
 end,
 InterShotTime = function(weapAtk)
-	local v = statRead(weapAtk, 'Magazine') == 1 and statRead(weapAtk, 'Reload') + statRead(weapAtk, 'ReloadDelayEmpty') or 0
-	if v == 0 then v = 1 / statRead(weapAtk, 'FireRate') end
-	return v
+	if statRead(weapAtk, 'Class') == "Bow" and not weapAtk['IncarnonCharges'] then
+		return statRead(weapAtk, 'Reload')
+	elseif statRead(weapAtk, 'Family') == "Lanka" then
+		return 0
+	else
+		return 1 / statRead(weapAtk, 'FireRate')
+	end
 end,
 EffectiveFireRate = function(weapAtk)
 	return 1 / ( statRead(weapAtk, 'ChargeTime') + statRead(weapAtk, 'InterShotTime') )
@@ -553,6 +557,9 @@ CalcDamage = function(weapAtk)
 	local multishot = statRead(weapAtk, 'Multishot')
 	-- How much ammo is contained in the magazine
 	local magazine = statRead(weapAtk, 'Magazine')
+	if weapAtk['IncarnonCharges'] then
+		magazine = statRead(weapAtk, 'IncarnonCharges')
+	end
 	-- How much ammo can be drawn from reserves (or?, how much ammo can be used without picking up more)
 	local ammoMax = statRead(weapAtk, 'AmmoMax')
 
@@ -562,20 +569,26 @@ CalcDamage = function(weapAtk)
 	local shotTime = statRead(weapAtk, 'InterShotTime')
 	local chargeTime = statRead(weapAtk, 'ChargeTime')
 	local burstDelayTime = statRead(weapAtk, 'BurstDelay')
-	local reloadDelayTime = statRead(weapAtk, 'ReloadDelayEmpty')
 	local reloadTime = statRead(weapAtk, 'Reload')
+	
+	-- Overrides
+	if statRead(weapAtk, "Class") == "Bow" then
+		reloadTime = 0
+	end
+	
+	if weapAtk['ReloadDelay'] and weapAtk['ReloadDelay'] == 0 then
+		reloadTime = reloadTime - shotTime
+	end
+	
+	if statRead(weapAtk, "Family") == "Epitaph" then
+		reloadTime = 0	
+	end
+	
 	local tapTime = chargeTime + (tapShots - 1) * burstDelayTime
 	-- tapTime: The time between the last shot fired and the next valid attack input
 	-- (omitting latency of course).
 	-- Note that first shot of any non-charge trigger attack is instantenous
-	local magDepletionTime = magTaps * tapTime
-	if magDepletionTime == 0 then -- If attack is a charged attack
-		if shotTime == 0 then
-			shotTime = 1 / fireRate
-		end
-		magDepletionTime = magTaps / fireRate
-	end
-	local shotDelayTime = math.max(0, shotTime - tapTime)
+	local magDepletionTime = magTaps * (tapTime + shotTime)
 
 	-- Multiplier
 	local maxProgenitorBonus = statRead(weapAtk, 'IsLichWeapon') and 1.6 or 1
@@ -593,9 +606,9 @@ CalcDamage = function(weapAtk)
 	local avgLifetimeDmg = (ammoMax ~= nil) and avgDmgPerMag * (1 + (ammoMax / magazine)) or math.huge
 	
 	-- Damage / Time
-	local baseDps = hitDamage * multishot / shotTime
-	local avgSustainedDps = avgDmgPerMag / (magDepletionTime + reloadDelayTime + reloadTime) / tapShots
-	local avgBurstDps = avgDmgOnTap / (tapTime + shotDelayTime) / tapShots
+	local baseDps = (hitDamage * multishot * tapShots) / (tapTime + shotTime)
+	local avgBurstDps = avgDmgOnTap / (tapTime + shotTime)
+	local avgSustainedDps = avgDmgPerMag / (magDepletionTime + reloadTime)
 	-- Note that burst DPS can also be calculated as such:
 	-- local avgBurstDps = (hitDamage * avgCritMults * maxProgenitorBonus) * multishot / shotTime
 	-- local avgBurstDps = avgDmgPerMag / magDepletionTime
