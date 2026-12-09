@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-10-23T07:11:48.459Z"
+    "converted_at": "2026-12-09T14:28:37.279Z"
   },
   "_comments": "",
   "Castanas": {
@@ -6268,37 +6268,22 @@
     "AmmoType": "Secondary"
   },
   "Epitaph Prime": {
+    "Link": "Epitaph Prime",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Magazine": 1,
     "Tradable": 2,
-    "GripType": "GUN_ONE_HAND",
     "Slot": "Secondary",
+    "GripType": "GUN_ONE_HAND",
+    "SellPrice": 5000,
     "Introduced": "36.1",
     "Polarities": [
       "Madurai",
       "Madurai"
     ],
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeEpitaph/PrimeEpitaphSidearmWeapon",
-    "Link": "Epitaph Prime",
-    "AmmoType": "Secondary",
-    "Mastery": 14,
-    "_RetiredDisposition": 0.55,
-    "Accuracy": 80,
-    "Trigger": "Semi / Charge",
-    "ExilusPolarity": "Naramon",
-    "CompatibilityTags": [
-      "PROJECTILE",
-      "SINGLESHOT",
-      "AOE"
-    ],
-    "Reload": 0.6,
-    "AmmoPickup": 20,
     "Image": "EpitaphPrime.png",
-    "Name": "Epitaph Prime",
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeEpitaph/PrimeEpitaphSidearmWeapon",
     "Attacks": [
       {
         "CritChance": 0.5,
@@ -6378,6 +6363,22 @@
         "CritMultiplier": 1.8
       }
     ],
+    "Mastery": 14,
+    "Magazine": 1,
+    "_RetiredDisposition": 0.55,
+    "Accuracy": 80,
+    "Trigger": "Semi / Charge",
+    "ExilusPolarity": "Naramon",
+    "CompatibilityTags": [
+      "PROJECTILE",
+      "SINGLESHOT",
+      "AOE"
+    ],
+    "Reload": 0.6,
+    "AmmoPickup": 20,
+    "AmmoType": "Secondary",
+    "Name": "Epitaph Prime",
+    "CalcIgnoresReload": true,
     "Family": "Epitaph",
     "AmmoMax": 40,
     "Disposition": 1.2,
@@ -12281,37 +12282,22 @@
     "AmmoType": "Secondary"
   },
   "Epitaph": {
+    "Link": "Epitaph",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Magazine": 1,
     "Tradable": 2,
-    "GripType": "GUN_ONE_HAND",
     "Slot": "Secondary",
+    "GripType": "GUN_ONE_HAND",
+    "SellPrice": 5000,
     "Introduced": "30",
     "Polarities": [
       "Madurai",
       "Madurai"
     ],
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnWraitheSidearm/TnWraitheSidearmWeapon",
-    "Link": "Epitaph",
-    "AmmoType": "Secondary",
-    "Mastery": 8,
-    "_RetiredDisposition": 0.6,
-    "Accuracy": 80,
-    "Trigger": "Semi / Charge",
-    "ExilusPolarity": "Naramon",
-    "CompatibilityTags": [
-      "PROJECTILE",
-      "SINGLESHOT",
-      "AOE"
-    ],
-    "Reload": 0.6,
-    "AmmoPickup": 20,
     "Image": "Epitaph.png",
-    "Name": "Epitaph",
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnWraitheSidearm/TnWraitheSidearmWeapon",
     "Attacks": [
       {
         "CritChance": 0.48,
@@ -12390,6 +12376,22 @@
         "CritMultiplier": 1.2
       }
     ],
+    "Mastery": 8,
+    "Magazine": 1,
+    "_RetiredDisposition": 0.6,
+    "Accuracy": 80,
+    "Trigger": "Semi / Charge",
+    "ExilusPolarity": "Naramon",
+    "CompatibilityTags": [
+      "PROJECTILE",
+      "SINGLESHOT",
+      "AOE"
+    ],
+    "Reload": 0.6,
+    "AmmoPickup": 20,
+    "AmmoType": "Secondary",
+    "Name": "Epitaph",
+    "CalcIgnoresReload": true,
     "Family": "Epitaph",
     "AmmoMax": 40,
     "Disposition": 1.2,

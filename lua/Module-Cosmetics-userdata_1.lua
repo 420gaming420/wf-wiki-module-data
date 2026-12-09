@@ -2685,7 +2685,6 @@ return {
 			},
 			Skin = {
 				"Garuda Hinsa Skin",
-				"Garuda Hinsa Talons Skin",
 				"Garuda Prime Skin",
 				"Garuda Skin",
 				"Garuda Successor Skin",
@@ -2702,13 +2701,18 @@ return {
 	["Garuda Talons"] = {
 		Equipments = {
 			Skin = {
-				"Vena's Talons"
+				"Vena's Talons",
+				"Garuda Hinsa Talons Skin",
+				"Garuda Successor Talons Skin",
+				"Garuda Tengushin Talons Skin",
+				"Garuda Tiamat Talons Skin",
 			}
 		},
 		Variants = {
 			"Garuda Prime Talons"
 		},
-		Type = "Weapon"
+		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Gauss = {
 		Equipments = {
@@ -3231,6 +3235,19 @@ return {
 			"Inaros Prime",
 		},
 		Type = "Warframe",
+	},
+	["Iron Staff"] = {
+		Equipments = {
+			Skin = {
+				"Wukong Samadhi Iron Staff Skin",
+				"Wukong Qitian Iron Staff Skin",
+			},
+		},
+		Variants = {
+			"Iron Staff Prime",
+		},
+		Type = "Weapon",
+		ExcludeWeaponTypeSkins = 1,
 	},
 	Itzal = {
 		Equipments = {
@@ -5692,6 +5709,7 @@ return {
 	Regulators = {
 		Equipments = {
 			Skin = {
+				"Mesa Heirloom Regulators Skin",
 				"Mesa Presidio Regulators Skin",
 				"Mesa Projectilyst Regulators Skin",
 			},
@@ -7589,7 +7607,6 @@ return {
 				"Wukong Mithra Skin",
 				"Wukong Piercing Eye Skin",
 				"Wukong Prime Skin",
-				"Wukong Samadhi Iron Staff Skin",
 				"Wukong Samadhi Skin",
 				"Wukong Skin",
 				"Wukong Voidshell Skin",

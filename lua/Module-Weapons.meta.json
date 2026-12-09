@@ -1,13 +1,13 @@
 {
   "page": "Module:Weapons",
-  "wiki_timestamp": "2026-12-08T02:37:09Z",
-  "extracted_at": "2026-12-08T12:57:11.282156+00:00",
+  "wiki_timestamp": "2026-12-08T15:46:28Z",
+  "extracted_at": "2026-12-09T14:28:15.408286+00:00",
   "lua_files": [
     "Module-Weapons_0.lua",
     "Module-Weapons_1.lua"
   ],
   "lua_block_count": 2,
-  "file_size": 58505,
-  "comment_count": 407,
+  "file_size": 60417,
+  "comment_count": 443,
   "status": "success"
 }

@@ -2630,6 +2630,16 @@ return {
     	Name = "Mesa Heirloom Skin",
     	Type = "Skin",
     },
+    ["Mesa Heirloom Regulators Skin"] = {
+		CodexSecret = false,
+		Description = "Mesa Heirloom's signature Regulators.",
+		ExcludeFromCodex = true,
+		Image = "MesaHeirloomRegulatorsSkin.png",
+		InternalName = "/Lotus/Upgrades/Skins/Cowgirl/MesaHeirloomArmGunSkin",
+		Link = "Mesa Heirloom Skin",
+		Name = "Mesa Heirloom Regulators Skin",
+		Type = "Skin"
+	},
 	["Mesa Immortal Skin"] = {
 		CodexSecret = false,
 		Description = "The Immortal skin for the Mesa Warframe.",

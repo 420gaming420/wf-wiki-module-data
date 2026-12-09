@@ -92,7 +92,11 @@ buildInfobox = function(frame)
 		:row('MeleeRange', '[[Melee#Range|%s]]', weapon.MeleeRange and formatted('MeleeRange'), 'range')
 		:row('NoiseLevel', '[[Noise Level|%s]]', weapon.IsSilent and formatted('NoiseLevel'), 'noise-level')
 		:row('Magazine', '[[Ammo#Magazine Capacity|%s]]', weapon.Magazine and formatted('Magazine'), 'magazine-size')
-		:row('Reload', '[[Reload|%s]]', weapon.Reload and formatted('Reload'), 'reload-time')
+		:row('Reload', '[[Reload|%s]]', weapon.Reload and (
+			weapon.CalcIgnoresReload
+				and string.format('<span title="Arsenal value only, weapon does not reload." style="border-bottom: 1px dotted;">%s</span>', formatted('Reload'))
+				or formatted('Reload')
+		), 'reload-time')
 		:row('ReloadDelay', '[[Reload|%s]]', weapon.ReloadDelay and formatted('ReloadDelay'), 'reload-delay')
 		:row('ReloadRate', '[[Reload|%s]]', weapon.ReloadRate and formatted('ReloadRate'), 'reload-rate')
 		:row('ShotSpeed', '[[Projectile Speed|%s]]', weapon.ShotSpeed and formatted('ShotSpeed'), 'projectile-speed')
@@ -169,7 +173,13 @@ buildInfobox = function(frame)
 			-- A melee weapon's index 1 attack should always be a normal melee sweep so don't show this attack as
 			-- having a Fire Rate; additional attacks that are not Heavy/Slam/Slide attacks should display it as Fire Rate
 			-- like in the case of gunblades
-			:row(attack..'FireRate', '[[Fire Rate|%s]]', (i ~= 1 or not isMelee) and attackEntry.FireRate and atk_formatted('FireRate'), 'fire-rate')
+			:row(attack..'FireRate', '[[Fire Rate|%s]]', (i ~= 1 or not isMelee) and attackEntry.FireRate and (
+					((attackEntry.CalcIgnoresFireRate or weapon.CalcIgnoresFireRate)
+					and string.format('<span title="Arsenal value only, weapon has no delay between shots" style="border-bottom: 1px dotted;">%s</span>', atk_formatted('FireRate')))
+				or (((weapon.Class == "Bow" and not attackEntry.IncarnonCharges and attackEntry.CalcAlwaysReloads == nil) or attackEntry.CalcAlwaysReloads) 
+					and string.format('<span title="Arsenal value only, weapon instead reloads after every shot" style="border-bottom: 1px dotted;">%s</span>', atk_formatted('FireRate')))
+				or atk_formatted('FireRate')
+				), 'fire-rate')
 			:row(attack..'ForcedProcs', '[[Status Effect|%s]]', attackEntry.ForcedProcs and atk_formatted('ForcedProcs'), 'forced-procs')
 			:row(attack..'HeadshotMultiplier', '%s', attackEntry.HeadshotMultiplier and atk_formatted('HeadshotMultiplier'), 'headshot-multiplier')
 			:row(attack..'IncarnonCharges', '%s', attackEntry.IncarnonCharges and atk_formatted('IncarnonCharges'), 'incarnon-charges')

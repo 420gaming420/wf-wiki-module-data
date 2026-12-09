@@ -1,7 +1,7 @@
 ---
 title: "Module:Glyphs/data/doc"
 wiki_url: "https://wiki.warframe.com/w/Module/Glyphs/data/doc"
-wiki_timestamp: "2026-12-08T11:26:22Z"
+wiki_timestamp: "2026-12-09T00:15:00Z"
 ---
 
 Database for [Glyphs](/w/Glyph "Glyph").
@@ -34,5 +34,26 @@ Glyph Entry Schema")]
 | `MarketPrice` | N/A | String | ❌ | Price in [Platinum](/w/Platinum "Platinum") of the Glyph as seen the [Market](/w/Market "Market") | `"20"` |
 | `InternalName` | `uniqueName` | String | ✔️ | The full unique name of the Glyph formatted as a file path | `"/Lotus/Types/StoreItems/AvatarImages/AvatarImageDefault"` |
 | `PromoCode` | N/A | String | ❌ | [Promo Code](/w/Promo_Codes "Promo Codes") of the Glyph as entered on  <https://www.warframe.com/en/promocode> | `"CARRYTHEFIRE"` |
-| `Type` | N/A | String | ✔️ | Relevant category of the Glyph; to be used for sorting [Glyphs](/w/Glyphs "Glyphs") | `"Creator"` `"Prime"` `"TennoGen"` |
+| `Type` | N/A | String | ✔️ | Relevant category of the Glyph, multiple can be applied when appropriate; to be used for sorting [Glyphs](/w/Glyphs "Glyphs") | `"Creator"` `"Prime"` `"TennoGen"` |
+
+▾List of Types▾
+
+* Warframe - Dark / Bright (either Dark or Bright)
+* Prime - Dark / Bright (either Dark or Bright)
+* Deluxe (Glyphs depicting [Deluxe Skins](/w/Deluxe_Skins "Deluxe Skins"))
+* Creator
+* Creator Promo
+* Seasonal
+  + [Lunar Renewal](/w/Lunar_Renewal "Lunar Renewal")
+  + [Star Days](/w/Star_Days "Star Days")
+  + [Dog Days](/w/Dog_Days "Dog Days")
+  + [Nights of Naberus](/w/Nights_of_Naberus "Nights of Naberus")
+  + [Tennobaum](/w/Tennobaum "Tennobaum")
+* [TennoCon](/w/TennoCon "TennoCon")
+* [Conquera](/w/Conquera "Conquera")
+* Promo (Glyphs with a PromoCode that don't fall under Creator Glyphs)
+* Event (Event exclusive Glyphs)
+* Operation (Operation exclusive Glyphs)
+* Baro
+* TennoGen (Glyphs designed through TennoGen Program)
 

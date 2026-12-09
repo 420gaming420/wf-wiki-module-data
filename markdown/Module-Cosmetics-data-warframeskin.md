@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/warframeskin"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/warframeskin"
-wiki_timestamp: "2026-11-29T13:34:27Z"
+wiki_timestamp: "2026-12-08T23:03:09Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/warframeskin/doc](/w/Module:Cosmetics/data/warframeskin/doc?action=edit&redlink=1 "Module:Cosmetics/data/warframeskin/doc (page does not exist)")*
@@ -2638,6 +2638,16 @@ return {
     	Name = "Mesa Heirloom Skin",
     	Type = "Skin",
     },
+    ["Mesa Heirloom Regulators Skin"] = {
+		CodexSecret = false,
+		Description = "Mesa Heirloom's signature Regulators.",
+		ExcludeFromCodex = true,
+		Image = "MesaHeirloomRegulatorsSkin.png",
+		InternalName = "/Lotus/Upgrades/Skins/Cowgirl/MesaHeirloomArmGunSkin",
+		Link = "Mesa Heirloom Skin",
+		Name = "Mesa Heirloom Regulators Skin",
+		Type = "Skin"
+	},
 	["Mesa Immortal Skin"] = {
 		CodexSecret = false,
 		Description = "The Immortal skin for the Mesa Warframe.",

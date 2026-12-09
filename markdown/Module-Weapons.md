@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons"
-wiki_timestamp: "2026-12-08T02:37:09Z"
+wiki_timestamp: "2026-12-08T15:46:28Z"
 ---
 
 **Weapons** contains all of [WARFRAME](/w/WARFRAME "WARFRAME")'s [weapon](/w/Weapons "Weapons") data.
@@ -841,10 +841,15 @@ end,
 AvgProcPerSec = function(weapAtk)
 	return statRead(weapAtk, 'AvgProcCount') * statRead(weapAtk, 'EffectiveFireRate')
 end,
+CalcAlwaysReloads = function(weapAtk)
+	return statRead(weapAtk, 'Class') == "Bow" and statRead(weapAtk, 'IncarnonCharges') <= 0
+end,
+CalcIgnoresFireRate = false,
+CalcIgnoresReload = false,
 InterShotTime = function(weapAtk)
-	if statRead(weapAtk, 'Class') == "Bow" and not weapAtk['IncarnonCharges'] then
+	if statRead(weapAtk, 'CalcAlwaysReloads') then
 		return statRead(weapAtk, 'Reload')
-	elseif statRead(weapAtk, 'Family') == "Lanka" then
+	elseif statRead(weapAtk, 'CalcIgnoresFireRate') then
 		return 0
 	else
 		return 1 / statRead(weapAtk, 'FireRate')
@@ -855,7 +860,11 @@ EffectiveFireRate = function(weapAtk)
 end,
 ShotsPerMag = function(weapAtk)
 	-- Default to 1 "ammo cost" even if attack does not directly consume ammo (e.g. AoE hits, speargun throws, etc.)
-	return math.floor(statRead(weapAtk, 'Magazine') / (statRead(weapAtk, 'AmmoCost') or 1))
+	local magSize = statRead(weapAtk, 'Magazine')
+	if statRead(weapAtk, 'IncarnonCharges') > 0 then
+		magSize = statRead(weapAtk, 'IncarnonCharges')
+	end
+	return math.floor(magSize / (statRead(weapAtk, 'AmmoCost') or 1))
 end,
 FireRate = { function(weapAtk)
 	local dataFireRate = weapAtk['FireRate']
@@ -904,31 +913,28 @@ CalcDamage = function(weapAtk)
 	local multishot = statRead(weapAtk, 'Multishot')
 	-- How much ammo is contained in the magazine
 	local magazine = statRead(weapAtk, 'Magazine')
-	if weapAtk['IncarnonCharges'] then
-		magazine = statRead(weapAtk, 'IncarnonCharges')
-	end
 	-- How much ammo can be drawn from reserves (or?, how much ammo can be used without picking up more)
 	local ammoMax = statRead(weapAtk, 'AmmoMax')
+	
+	if statRead(weapAtk, 'IncarnonCharges') > 0 then
+		magazine = statRead(weapAtk, 'IncarnonCharges')
+		ammoMax = 0
+	end
 
-	-- Time^-1
-	local fireRate = statRead(weapAtk, 'FireRate')
 	-- Time
 	local shotTime = statRead(weapAtk, 'InterShotTime')
 	local chargeTime = statRead(weapAtk, 'ChargeTime')
 	local burstDelayTime = statRead(weapAtk, 'BurstDelay')
 	local reloadTime = statRead(weapAtk, 'Reload')
 	
-	-- Overrides
-	if statRead(weapAtk, "Class") == "Bow" then
+	if statRead(weapAtk, "CalcAlwaysReloads") then
+		--Weapons that always reload include reloadTime in shotTIme
 		reloadTime = 0
-	end
-	
-	if weapAtk['ReloadDelay'] and weapAtk['ReloadDelay'] == 0 then
+	elseif statRead(weapAtk, "CalcIgnoresReload") then
+		reloadTime = 0
+	elseif weapAtk['ReloadDelay'] and weapAtk['ReloadDelay'] == 0 then
+		--Weapons with ReloadDelay explicitly set to 0 don't have a shotTime delay after firing final shot
 		reloadTime = reloadTime - shotTime
-	end
-	
-	if statRead(weapAtk, "Family") == "Epitaph" then
-		reloadTime = 0	
 	end
 	
 	local tapTime = chargeTime + (tapShots - 1) * burstDelayTime
@@ -945,7 +951,6 @@ CalcDamage = function(weapAtk)
 	
 	-- TODO: Not accounting for Railjack MkII, MkIII, and MkIV turret max bonuses in Fire Rate or Elemental Damage
 	local avgDmgOnTap = hitDamage * avgCritMult * multishot * tapShots * maxProgenitorBonus
-	-- TODO: Not accurate for Incarnon Form b/c using Magazine not IncarnonCharges
 	local avgDmgPerMag = avgDmgOnTap * magTaps
 	
 	-- 1 is needed b/c one whole magazine is not included in reserve ammo count
@@ -1828,6 +1833,64 @@ function p.getRetiredRivenDispositionTable(frame)
 	table.insert(result, '|}')
 	return table.concat(result, '\n')
 end
+
+--[[
+function TableConcat(t1,t2)
+    for i=1,#t2 do
+        t1[#t1+1] = t2[i]
+    end
+    return t1
+end
+
+function p.CalcDamageTestSuite()
+	local weaps = {"Braton Prime", "Quartakk", "Burston Prime", "Vectis Prime", "Exergis", "Tonkor", "Opticor", "Lanka", "Paris Prime", "Epitaph"}
+	local tab = {{"WepName", "AtkName", "FR", "Mag", "Rld", "Dmg", "AvgDmg", "BuDps", "SuDps", "LiDmg", "BaDps", "MagDmg"}}
+	local lens = {7,7,3,2,3,3,6,5,5,5,5,6}
+	for k,v in ipairs(weaps) do
+		local wepTab = TestCalc(v)
+		for k1, v1 in ipairs(wepTab) do
+			for i=1,12,1 do
+				if #(v1[i]) > lens[i] then
+					lens[i] = #(v1[i])
+				end
+			end
+		end
+		tab = TableConcat(tab, wepTab)
+	end
+	for k,v in ipairs(tab) do
+		local temp = v
+		for i=1,12,1 do
+			if #temp[i] < lens[i] then
+				temp[i] = temp[i] .. "," .. string.rep(" ", lens[i] - #temp[i])
+			else
+				temp[i] = temp[i] .. ","	
+			end
+		end
+		mw.log(table.concat(temp, "   "))	
+	end
+	return tab
+end
+
+function TestCalc(weapName)
+	local weap = p._getWeapon(weapName)
+	local tab = {}
+	for k,v in ipairs(weap.Attacks) do
+		local atk = p._getAttack(weap, k)
+		local atkTab = {weapName, atk.AttackName, string.format("%.2f", statRead(atk, "FireRate")), statRead(atk, "Magazine"), string.format("%.2f", statRead(atk, "Reload"))}
+		if statRead(atk, "IncarnonCharges") > 0 then
+			atkTab[4] = statRead(atk, "IncarnonCharges")
+		end
+		atkTab[4] = tostring(atkTab[4])
+		local calcDmg = {}
+		for i=1,7,1 do
+			calcDmg[i] = string.format("%.2f", indexes('CalcDamage', i)(atk))
+		end
+		atkTab = TableConcat(atkTab, calcDmg)
+		tab[k] = atkTab
+	end
+	return tab
+end
+]]
 
 return p
 ```

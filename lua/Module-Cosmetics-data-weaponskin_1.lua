@@ -6,7 +6,6 @@ return {
         ExcludeFromCodex = false,
         Image = "AcceltraCaduceusSkin.png",
         InternalName = "/Lotus/Upgrades/Skins/Runner/DeluxeAcceltraSkin",
-        Link = "Acceltra Caduceus Skin",
         ItemCompatibility = "Acceltra",
         Name = "Acceltra Caduceus Skin",
         Type = "Weapon Skin"
@@ -2261,6 +2260,50 @@ return {
         Link = "Gammacor Solstice Skin",
         ItemCompatibility = "Gammacor",
         Name = "Gammacor Solstice Skin",
+        Type = "Weapon Skin"
+    },
+    ["Garuda Hinsa Talons Skin"] = {
+        CodexSecret = false,
+        Description = "Garuda Hinsa's signature talons.",
+        ExcludeFromCodex = false,
+        Image = "GarudaHinsaTalonsSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Garuda/GarudaDeluxeClawsSkin",
+        Link = "Garuda Hinsa Skin",
+        ItemCompatibility = "Garuda Talons",
+        Name = "Garuda Hinsa Talons Skin",
+        Type = "Weapon Skin"
+    },
+    ["Garuda Successor Talons Skin"] = {
+        CodexSecret = false,
+        Description = "A unique skin for Garuda's talons, designed by prosetisen.",
+        ExcludeFromCodex = false,
+        Image = "GarudaSuccessorTalonsSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Garuda/SWSuccessorClawsSkin",
+        Link = "Garuda Successor Skin",
+        ItemCompatibility = "Garuda Talons",
+        Name = "Garuda Successor Talons Skin",
+        Type = "Weapon Skin"
+    },
+    ["Garuda Tengushin Talons Skin"] = {
+        CodexSecret = false,
+        Description = "A unique skin for Garuda's talons, designed by Lubox.",
+        ExcludeFromCodex = false,
+        Image = "GarudaTengushinTalonsSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Garuda/SWGarudaTengushinClawsSkin",
+        Link = "Garuda Tengushin Skin",
+        ItemCompatibility = "Garuda Talons",
+        Name = "Garuda Tengushin Talons Skin",
+        Type = "Weapon Skin"
+    },
+    ["Garuda Tiamat Talons Skin"] = {
+        CodexSecret = false,
+        Description = "A unique skin for Garuda's talons, designed by Vulbjorn.",
+        ExcludeFromCodex = false,
+        Image = "GarudaTiamatTalonsSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Garuda/SWTiamatClawsSkin",
+        Link = "Garuda Tiamat Skin",
+        ItemCompatibility = "Garuda Talons",
+        Name = "Garuda Tiamat Talons Skin",
         Type = "Weapon Skin"
     },
     ["Glaive Boomie Skin"] = {
@@ -6847,10 +6890,10 @@ return {
         Description = "Vena's signature talons.",
         ExcludeFromCodex = false,
         Image = "Vena'sTalons.png",
-        InternalName = "/Lotus/Upgrades/Skins/Garuda/GarudaGeminiSkin",
+        InternalName = "/Lotus/Upgrades/Skins/Garuda/GarudaGeminiClawsSkin",
         Link = "Vena Gemini Skin",
         ItemCompatibility = "Garuda Talons",
-        Name = "Vena Gemini Skin",
+        Name = "Vena's Talons",
         Type = "Weapon Skin"
     },
     ["Veneum Shotgun Skin"] = {
@@ -7025,6 +7068,16 @@ return {
         Name = "Whip Wuush Skin",
         Type = "Weapon Skin"
     },
+    ["Wukong Qitian Iron Staff Skin"] = {
+		CodexSecret = false,
+		Description = "Iron Staff skin to match the Wukong Qitian Skin.",
+		ExcludeFromCodex = false,
+		Image = "WukongQitianIronStaffSkin.png",
+		InternalName = "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeBStaffSkin",
+		Link = "Wukong Qitian Iron Staff Skin",
+		Name = "Wukong Qitian Iron Staff Skin",
+		Type = "Weapon Skin"
+	},
     ["Xoris Elixis Skin"] = {
         CodexSecret = false,
         Description = "Give the Xoris a dose of old world class with this bronzed Elixis skin.",

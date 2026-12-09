@@ -1,7 +1,7 @@
 
 -- Search "-- (Letter)" to jump to the start of sections
--- TODO: Check images for Creator Glyphs B through Z, some are uploaded with W* in name
---- Run through Types; 649 are "Uncategorized"
+-- TODO:
+--- Run through Types; 624 are "Uncategorized"
 --- Add MarketPrice and remaining PromoCode keys
 return {
 	["-Chroma- Prime Partner Glyph"] = {
@@ -263,7 +263,7 @@ return {
 		Image = "AmirAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageAmirAccoladeGlyph",
 		Name = "Amir Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Amir Pixel Glyph"] = {
 		CodexSecret = true,
@@ -331,7 +331,7 @@ return {
 		Image = "AoiAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageAoiAccoladeGlyph",
 		Name = "Aoi Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Aoi Origami Glyph"] = {
 		CodexSecret = true,
@@ -389,7 +389,7 @@ return {
 		Image = "ArthurAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageArthurAccoladeGlyph",
 		Name = "Arthur Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Arthur In The Fridge Glyph"] = {
 		CodexSecret = true,
@@ -413,7 +413,7 @@ return {
 		Image = "ArturosVesselGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/VesselMaleGlyph",
 		Name = "Arturos Vessel Glyph",
-		Type = "Uncategorized"
+		Type = "Operation"
 	},
 	["Ash Accolade Glyph"] = {
 		CodexSecret = true,
@@ -421,7 +421,7 @@ return {
 		Image = "AshAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageAshAccoladeGlyph",
 		Name = "Ash Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Ash Glyph"] = {
 		CodexSecret = true,
@@ -560,7 +560,7 @@ return {
 		Image = "AtlasAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageAtlasAccoladeGlyph",
 		Name = "Atlas Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Atlas Glyph - Bright"] = {
 		CodexSecret = true,
@@ -1276,7 +1276,7 @@ return {
 		Image = "CalibanAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCalibanAccoladeGlyph",
 		Name = "Caliban Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Caliban Cranion Glyph - Bright"] = {
 		CodexSecret = true,
@@ -1594,7 +1594,7 @@ return {
 		Image = "ChromaAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageChromaAccoladeGlyph",
 		Name = "Chroma Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Chroma Amaru Glyph - Bright"] = {
 		CodexSecret = true,
@@ -1674,7 +1674,7 @@ return {
 		Image = "CitrineAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageCitrineAccoladeGlyph",
 		Name = "Citrine Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Citrine Aphrodita Glyph"] = {
 		CodexSecret = true,
@@ -3549,7 +3549,7 @@ return {
 		Image = "EleanorAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageEleanorAccoladeGlyph",
 		Name = "Eleanor Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Eleanor Pixel Glyph"] = {
 		CodexSecret = true,
@@ -3593,7 +3593,7 @@ return {
 		Image = "EmberAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageEmberAccoladeGlyph",
 		Name = "Ember Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Ember Backdraft Glyph - Bright"] = {
 		CodexSecret = true,
@@ -4786,7 +4786,7 @@ return {
 		Image = "GaussAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageGaussAccoladeGlyph",
 		Name = "Gauss Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Gauss Glyph - Bright"] = {
 		CodexSecret = true,
@@ -5420,7 +5420,7 @@ return {
 		Image = "HildrynAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageHildrynAccoladeGlyph",
 		Name = "Hildryn Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Hildryn Asuron Glyph - Bright"] = {
 		CodexSecret = true,
@@ -5990,7 +5990,7 @@ return {
 		Image = "JadeAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageJadeAccoladeGlyph",
 		Name = "Jade Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Jade Aureolt Glyph - Bright"] = {
 		CodexSecret = true,
@@ -6295,7 +6295,7 @@ return {
 		Image = "KhoraAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageKhoraAccoladeGlyph",
 		Name = "Khora Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Khora Delphi Glyph - Bright"] = {
 		CodexSecret = true,
@@ -6856,7 +6856,7 @@ return {
 		Image = "LettieAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageLettieAccoladeGlyph",
 		Name = "Lettie Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Lettie Pixel Glyph"] = {
 		CodexSecret = true,
@@ -6931,7 +6931,7 @@ return {
 		Image = "LimboAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageLimboAccoladeGlyph",
 		Name = "Limbo Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Limbo Aristeas Glyph - Bright"] = {
 		CodexSecret = true,
@@ -7725,7 +7725,7 @@ return {
 		Image = "MirageAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageMirageAccoladeGlyph",
 		Name = "Mirage Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Mirage Glyph - Bright"] = {
 		CodexSecret = true,
@@ -8507,7 +8507,7 @@ return {
 		Image = "NokkoAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageNokkoAccoladeGlyph",
 		Name = "Nokko Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Nokko Glyph - Bright"] = {
 		CodexSecret = true,
@@ -8826,7 +8826,7 @@ return {
 		Image = "OberonAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageOberonAccoladeGlyph",
 		Name = "Oberon Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Oberon Feyarch Glyph"] = {
 		CodexSecret = true,
@@ -9444,7 +9444,7 @@ return {
 		Image = "ProteaAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageProteaAccoladeGlyph",
 		Name = "Protea Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Protea Caladrius Glyph"] = {
 		CodexSecret = true,
@@ -9660,7 +9660,7 @@ return {
 		Image = "QuincyAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageQuincyAccoladeGlyph",
 		Name = "Quincy Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Quincy Pixel Glyph"] = {
 		CodexSecret = true,
@@ -10561,7 +10561,7 @@ return {
 		Image = "SevagothAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageSevagothAccoladeGlyph",
 		Name = "Sevagoth Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Sevagoth Glaukus Glyph"] = {
 		CodexSecret = true,
@@ -12668,7 +12668,7 @@ return {
 		Image = "VaubanAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageVaubanAccoladeGlyph",
 		Name = "Vauban Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Vauban Armistice Glyph - Bright"] = {
 		CodexSecret = true,
@@ -13530,7 +13530,7 @@ return {
 		Image = "WispAccoladeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageWispAccoladeGlyph",
 		Name = "Wisp Accolade Glyph",
-		Type = "Uncategorized"
+		Type = "Accolade"
 	},
 	["Wisp Gaoth Glyph - Bright"] = {
 		CodexSecret = true,

@@ -1,7 +1,7 @@
 ---
 title: "Module:Stances/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Stances/data"
-wiki_timestamp: "2026-10-02T11:57:23Z"
+wiki_timestamp: "2026-12-09T04:02:06Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Add support for Slams and Heavy Slams
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [Stance](/w/Stance "Stance") movement sets for melee weapons.
 
-:   *Last updated: Fri, 02 Oct 2026 11:57:23 +0000 (UTC) by [User:Happy2Help](/w/User:Happy2Help?action=edit&redlink=1 "User:Happy2Help (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Stances/data?diff=0))*
+:   *Last updated: Wed, 09 Dec 2026 04:02:06 +0000 (UTC) by [User:Hampsterdance](/w/User:Hampsterdance "User:Hampsterdance") ([change log](https://wiki.warframe.com/w/Module:Stances/data?diff=0))*
 
 ## Complex Combos
 
@@ -781,7 +781,7 @@ local StanceData = {
 			Attacks = { 
 				{ 
 					Dmg = { 1200 },
-					Hits = { 1 }
+					Hits = { 2 }
 				}
 			},
 			Image = "BayonetComboFinisherGround.gif",
@@ -6187,8 +6187,12 @@ local StanceData = {
 		Finisher = {
 			Attacks = { 
 				{ 
-					Dmg = { 250 },
+					Dmg = { 1000 },
 					Hits = { 5 }
+				},				
+				{ 
+					Dmg = { 400 },
+					Hits = { 1 }
 				}
 			},
 			Duration = 1.3,

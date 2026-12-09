@@ -4,9 +4,9 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-08T12:57:18.189Z"
+    "converted_at": "2026-12-09T14:28:29.321Z"
   },
-  "_comments": "-- Search \"-- (Letter)\" to jump to the start of sections\n-- TODO: Check images for Creator Glyphs B through Z, some are uploaded with W* in name\n--- Run through Types; 649 are \"Uncategorized\"\n--- Add MarketPrice and remaining PromoCode keys\n\t-- A\n\t-- B\n\t-- C\n\t-- D\n\t-- E\n\t-- F\n\t-- G\n\t-- H\n\t-- I\n\t-- J\n\t-- K\n\t-- L\n\t-- M\n\t-- N\n\t-- O\n\t-- P\n\t-- Q\n\t-- R\n\t-- S\n\t-- T\n\t-- U\n\t-- V\n\t-- W\n\t-- X\n\t-- Y\n\t-- Z",
+  "_comments": "-- Search \"-- (Letter)\" to jump to the start of sections\n-- TODO:\n--- Run through Types; 624 are \"Uncategorized\"\n--- Add MarketPrice and remaining PromoCode keys\n\t-- A\n\t-- B\n\t-- C\n\t-- D\n\t-- E\n\t-- F\n\t-- G\n\t-- H\n\t-- I\n\t-- J\n\t-- K\n\t-- L\n\t-- M\n\t-- N\n\t-- O\n\t-- P\n\t-- Q\n\t-- R\n\t-- S\n\t-- T\n\t-- U\n\t-- V\n\t-- W\n\t-- X\n\t-- Y\n\t-- Z",
   "Ash Glyph - Dark": {
     "Image": "AshGlyph-Dark.png",
     "Description": "A glyph depicting Ash on a dark background.",
@@ -716,7 +716,7 @@
   "Lettie Accolade Glyph": {
     "Image": "LettieAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Carl Tabora.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Lettie Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageLettieAccoladeGlyph",
     "CodexSecret": true
@@ -1496,7 +1496,7 @@
   "Quincy Accolade Glyph": {
     "Image": "QuincyAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Carl Tabora.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Quincy Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageQuincyAccoladeGlyph",
     "CodexSecret": true
@@ -1679,7 +1679,7 @@
   "Limbo Accolade Glyph": {
     "Image": "LimboAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Kedemel.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Limbo Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/ImageLimboAccoladeGlyph",
     "CodexSecret": false
@@ -1875,7 +1875,7 @@
   "Ash Accolade Glyph": {
     "Image": "AshAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Vik Hayes.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Ash Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageAshAccoladeGlyph",
     "CodexSecret": true
@@ -1961,7 +1961,7 @@
   "Arturos Vessel Glyph": {
     "Image": "ArturosVesselGlyph.png",
     "Description": "A glyph for your profile depicting the Arturos Vessel.",
-    "Type": "Uncategorized",
+    "Type": "Operation",
     "Name": "Arturos Vessel Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/VesselMaleGlyph",
     "CodexSecret": true
@@ -1977,7 +1977,7 @@
   "Vauban Accolade Glyph": {
     "Image": "VaubanAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Anavi_Ivy.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Vauban Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageVaubanAccoladeGlyph",
     "CodexSecret": true
@@ -2077,7 +2077,7 @@
   "Gauss Accolade Glyph": {
     "Image": "GaussAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Anavi_Ivy.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Gauss Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageGaussAccoladeGlyph",
     "CodexSecret": true
@@ -2093,7 +2093,7 @@
   "Jade Accolade Glyph": {
     "Image": "JadeAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Anavi_Ivy.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Jade Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageJadeAccoladeGlyph",
     "CodexSecret": true
@@ -2514,7 +2514,7 @@
   "Aoi Accolade Glyph": {
     "Image": "AoiAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Carl Tabora.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Aoi Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageAoiAccoladeGlyph",
     "CodexSecret": true
@@ -2971,7 +2971,7 @@
   "Mirage Accolade Glyph": {
     "Image": "MirageAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Anavi_Ivy.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Mirage Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageMirageAccoladeGlyph",
     "CodexSecret": true
@@ -3233,7 +3233,7 @@
   "Amir Accolade Glyph": {
     "Image": "AmirAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Carl Tabora.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Amir Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageAmirAccoladeGlyph",
     "CodexSecret": true
@@ -3357,7 +3357,7 @@
   "Eleanor Accolade Glyph": {
     "Image": "EleanorAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Carl Tabora.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Eleanor Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageEleanorAccoladeGlyph",
     "CodexSecret": true
@@ -4583,7 +4583,7 @@
   "Wisp Accolade Glyph": {
     "Image": "WispAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Vik Hayes.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Wisp Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageWispAccoladeGlyph",
     "CodexSecret": true
@@ -5706,7 +5706,7 @@
   "Caliban Accolade Glyph": {
     "Image": "CalibanAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Vik Hayes.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Caliban Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageCalibanAccoladeGlyph",
     "CodexSecret": true
@@ -7203,7 +7203,7 @@
   "Hildryn Accolade Glyph": {
     "Image": "HildrynAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Kedemel.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Hildryn Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/ImageHildrynAccoladeGlyph",
     "CodexSecret": false
@@ -7375,7 +7375,7 @@
   "Oberon Accolade Glyph": {
     "Image": "OberonAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Vik Hayes.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Oberon Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageOberonAccoladeGlyph",
     "CodexSecret": true
@@ -9173,7 +9173,7 @@
   "Sevagoth Accolade Glyph": {
     "Image": "SevagothAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Anavi_Ivy.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Sevagoth Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageSevagothAccoladeGlyph",
     "CodexSecret": true
@@ -11113,7 +11113,7 @@
   "Nokko Accolade Glyph": {
     "Image": "NokkoAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Vik Hayes.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Nokko Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageNokkoAccoladeGlyph",
     "CodexSecret": true
@@ -11145,7 +11145,7 @@
   "Protea Accolade Glyph": {
     "Image": "ProteaAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Anavi_Ivy.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Protea Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageProteaAccoladeGlyph",
     "CodexSecret": true
@@ -12272,7 +12272,7 @@
   "Chroma Accolade Glyph": {
     "Image": "ChromaAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Kedemel.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Chroma Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/ImageChromaAccoladeGlyph",
     "CodexSecret": false
@@ -12414,7 +12414,7 @@
   "Citrine Accolade Glyph": {
     "Image": "CitrineAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Kedemel.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Citrine Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/ImageCitrineAccoladeGlyph",
     "CodexSecret": false
@@ -12693,7 +12693,7 @@
   "Khora Accolade Glyph": {
     "Image": "KhoraAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Kedemel.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Khora Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/ImageKhoraAccoladeGlyph",
     "CodexSecret": false
@@ -12701,7 +12701,7 @@
   "Atlas Accolade Glyph": {
     "Image": "AtlasAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Kedemel.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Atlas Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/ImageAtlasAccoladeGlyph",
     "CodexSecret": false
@@ -13781,7 +13781,7 @@
   "Ember Accolade Glyph": {
     "Image": "EmberAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Vik Hayes.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Ember Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageEmberAccoladeGlyph",
     "CodexSecret": true
@@ -14162,7 +14162,7 @@
   "Arthur Accolade Glyph": {
     "Image": "ArthurAccoladeGlyph.png",
     "Description": "A glyph representing a feat of strength by community artist Carl Tabora.",
-    "Type": "Uncategorized",
+    "Type": "Accolade",
     "Name": "Arthur Accolade Glyph",
     "InternalName": "/Lotus/Types/StoreItems/AvatarImages/AvatarImageArthurAccoladeGlyph",
     "CodexSecret": true

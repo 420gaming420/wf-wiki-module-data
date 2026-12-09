@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-08T12:57:20.828Z"
+    "converted_at": "2026-12-09T14:28:34.635Z"
   },
   "_comments": "\t\t--Users = { },",
   "Tenet Tetra": {
@@ -12438,14 +12438,15 @@
   "Lanka": {
     "_TooltipAttackDisplay": 2,
     "Image": "Lanka.png",
-    "Conclave": true,
     "SniperComboReset": 6,
+    "Conclave": true,
+    "CalcIgnoresFireRate": true,
     "Class": "Sniper Rifle",
     "MaxRank": 30,
+    "Mastery": 10,
     "Traits": [
       "Corpus"
     ],
-    "Mastery": 10,
     "GripType": "",
     "Users": [
       "Sniper Crewman",
@@ -12485,7 +12486,7 @@
           "Reduction": 0.5,
           "StartRange": 400
         },
-        "FireRate": null,
+        "FireRate": 1,
         "Multishot": 1,
         "AttackIndex": 1,
         "AttackName": "Partially Charged Shot",
@@ -12505,7 +12506,7 @@
       },
       {
         "CritChance": 0.25,
-        "FireRate": null,
+        "FireRate": 1,
         "Multishot": 1,
         "AttackIndex": 2,
         "AttackName": "Charged Shot",
