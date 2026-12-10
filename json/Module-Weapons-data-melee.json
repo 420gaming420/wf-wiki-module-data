@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-03T00:04:09.434Z"
+    "converted_at": "2026-12-10T16:35:34.027Z"
   },
   "_comments": "",
   "Dakra Prime": {
@@ -961,6 +961,101 @@
     "Disposition": 1.2,
     "FollowThrough": 0.6
   },
+  "Reaper Prime": {
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Scythe",
+    "HeavyAttack": 1200,
+    "Slot": "Melee",
+    "Traits": [
+      "Prime",
+      "Vaulted"
+    ],
+    "GripType": "MELEE_ONE_HAND",
+    "BlockAngle": 60,
+    "Introduced": "8.0",
+    "SlideAttack": 400,
+    "Tradable": 2,
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/Scythe/ReaperWeapon",
+    "Name": "Reaper Prime",
+    "StancePolarity": "Naramon",
+    "WindUp": 1,
+    "_RetiredDisposition": 0.8,
+    "Link": "Reaper Prime",
+    "SellPrice": 5000,
+    "SweepRadius": 0.2,
+    "CompatibilityTags": [
+      "SCYTHES_STANCE"
+    ],
+    "MeleeRange": 2.8,
+    "Attacks": [
+      {
+        "FireRate": 1.08,
+        "CritChance": 0.35,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "IsSilent": true,
+        "StatusChance": 0.25,
+        "Damage": {
+          "Puncture": 30,
+          "Slash": 140,
+          "Impact": 30
+        },
+        "CritMultiplier": 2.5
+      },
+      {
+        "CritChance": 0.35,
+        "Falloff": {
+          "EndRange": 8,
+          "Reduction": 0.5,
+          "StartRange": 0
+        },
+        "Range": 8,
+        "FireRate": 1.08,
+        "StatusChance": 0.1,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 2,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
+        "ShotType": "AoE",
+        "Damage": {
+          "Impact": 400
+        },
+        "CritMultiplier": 2.5
+      },
+      {
+        "CritChance": 0.35,
+        "Falloff": {
+          "EndRange": 9,
+          "Reduction": 0.3,
+          "StartRange": 0
+        },
+        "Range": 9,
+        "FireRate": 1.08,
+        "StatusChance": 0.1,
+        "ForcedProcs": [
+          "Lifted"
+        ],
+        "AttackIndex": 3,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
+        "ShotType": "AoE",
+        "Damage": {
+          "Blast": 600
+        },
+        "CritMultiplier": 2.5
+      }
+    ],
+    "MaxRank": 30,
+    "ComboDur": 5,
+    "Mastery": 10,
+    "Family": "Reaper Prime",
+    "Image": "ReaperPrime.png",
+    "Disposition": 1.2,
+    "FollowThrough": 0.6
+  },
   "Redeemer": {
     "Conclave": true,
     "_TooltipAttackDisplay": 2,
@@ -1184,101 +1279,6 @@
     "Mastery": 1,
     "Disposition": 1.2,
     "FollowThrough": 0.8
-  },
-  "Reaper Prime": {
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Scythe",
-    "HeavyAttack": 1200,
-    "Slot": "Melee",
-    "Traits": [
-      "Prime",
-      "Vaulted"
-    ],
-    "GripType": "MELEE_ONE_HAND",
-    "BlockAngle": 60,
-    "Introduced": "8.0",
-    "SlideAttack": 400,
-    "Tradable": 2,
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/Scythe/ReaperWeapon",
-    "Name": "Reaper Prime",
-    "StancePolarity": "Naramon",
-    "WindUp": 1,
-    "_RetiredDisposition": 0.8,
-    "Link": "Reaper Prime",
-    "SellPrice": 5000,
-    "SweepRadius": 0.2,
-    "CompatibilityTags": [
-      "SCYTHES_STANCE"
-    ],
-    "MeleeRange": 2.8,
-    "Attacks": [
-      {
-        "FireRate": 1.08,
-        "CritChance": 0.35,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "IsSilent": true,
-        "StatusChance": 0.25,
-        "Damage": {
-          "Puncture": 30,
-          "Slash": 140,
-          "Impact": 30
-        },
-        "CritMultiplier": 2.5
-      },
-      {
-        "CritChance": 0.35,
-        "Falloff": {
-          "EndRange": 8,
-          "Reduction": 0.5,
-          "StartRange": 0
-        },
-        "Range": 8,
-        "FireRate": 1.08,
-        "StatusChance": 0.1,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "AttackIndex": 2,
-        "AttackName": "Slam Attack",
-        "IsSilent": true,
-        "ShotType": "AoE",
-        "Damage": {
-          "Impact": 400
-        },
-        "CritMultiplier": 2.5
-      },
-      {
-        "CritChance": 0.35,
-        "Falloff": {
-          "EndRange": 9,
-          "Reduction": 0.3,
-          "StartRange": 0
-        },
-        "Range": 9,
-        "FireRate": 1.08,
-        "StatusChance": 0.1,
-        "ForcedProcs": [
-          "Lifted"
-        ],
-        "AttackIndex": 3,
-        "AttackName": "Heavy Slam Attack",
-        "IsSilent": true,
-        "ShotType": "AoE",
-        "Damage": {
-          "Blast": 600
-        },
-        "CritMultiplier": 2.5
-      }
-    ],
-    "MaxRank": 30,
-    "ComboDur": 5,
-    "Mastery": 10,
-    "Family": "Reaper Prime",
-    "Image": "ReaperPrime.png",
-    "Disposition": 1.2,
-    "FollowThrough": 0.6
   },
   "Wrath": {
     "Traits": [
@@ -1534,6 +1534,105 @@
     "Disposition": 1.2,
     "FollowThrough": 0.4
   },
+  "Pride": {
+    "Traits": [
+      "Tenno"
+    ],
+    "SellPrice": 5000,
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Heavy Scythe",
+    "HeavyAttack": 4500,
+    "Tradable": 0,
+    "MeleeRange": 2.8,
+    "GripType": "MELEE_ONE_HAND",
+    "BlockAngle": 65,
+    "Introduced": "43",
+    "Polarities": [
+      "Madurai"
+    ],
+    "StancePolarity": "Madurai",
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/HeavyScythe/TnOrionSiriusScythe/TnSiriusScytheWeapon",
+    "Slot": "Melee",
+    "SlideAttack": 500,
+    "WindUp": 1,
+    "_RetiredDisposition": 0.7,
+    "Link": "Pride",
+    "Name": "Pride",
+    "SweepRadius": 0.25,
+    "CompatibilityTags": [
+      "HEAVY SCYTHE_STANCE"
+    ],
+    "MaxRank": 30,
+    "Attacks": [
+      {
+        "FireRate": 1.2,
+        "CritChance": 0.15,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "IsSilent": true,
+        "StatusChance": 0.35,
+        "Damage": {
+          "Puncture": 125,
+          "Slash": 125
+        },
+        "CritMultiplier": 2
+      },
+      {
+        "CritChance": 0.15,
+        "Falloff": {
+          "EndRange": 8,
+          "Reduction": 0.5,
+          "StartRange": 0
+        },
+        "Range": 8,
+        "FireRate": 1,
+        "StatusChance": 0.1,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 2,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
+        "ShotType": "AoE",
+        "Damage": {
+          "Impact": 500
+        },
+        "CritMultiplier": 2
+      },
+      {
+        "CritChance": 0.15,
+        "Falloff": {
+          "EndRange": 9,
+          "Reduction": 0.3,
+          "StartRange": 0
+        },
+        "Range": 9,
+        "FireRate": 1,
+        "StatusChance": 0.1,
+        "ForcedProcs": [
+          "Lifted"
+        ],
+        "AttackIndex": 3,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
+        "ShotType": "AoE",
+        "Damage": {
+          "Blast": 750
+        },
+        "CritMultiplier": 2
+      }
+    ],
+    "Mastery": 14,
+    "ComboDur": 5,
+    "Image": "Pride.png",
+    "Family": "Pride",
+    "FollowThrough": 0.4,
+    "Disposition": 1.2,
+    "DefaultUpgrades": [
+      "/Lotus/Weapons/Tenno/Melee/HeavyScythe/TnOrionSiriusScythe/TnSiriusInnateBuff"
+    ]
+  },
   "Sigma & Octantis": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -1758,105 +1857,6 @@
     "Disposition": 1.2,
     "FollowThrough": 0.6
   },
-  "Pride": {
-    "Traits": [
-      "Tenno"
-    ],
-    "SellPrice": 5000,
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Heavy Scythe",
-    "HeavyAttack": 4500,
-    "Tradable": 0,
-    "MeleeRange": 2.8,
-    "GripType": "MELEE_ONE_HAND",
-    "BlockAngle": 65,
-    "Introduced": "43",
-    "Polarities": [
-      "Madurai"
-    ],
-    "StancePolarity": "Madurai",
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/HeavyScythe/TnOrionSiriusScythe/TnSiriusScytheWeapon",
-    "Slot": "Melee",
-    "SlideAttack": 500,
-    "WindUp": 1,
-    "_RetiredDisposition": 0.7,
-    "Link": "Pride",
-    "Name": "Pride",
-    "SweepRadius": 0.25,
-    "CompatibilityTags": [
-      "HEAVY SCYTHE_STANCE"
-    ],
-    "MaxRank": 30,
-    "Attacks": [
-      {
-        "FireRate": 1.2,
-        "CritChance": 0.15,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "IsSilent": true,
-        "StatusChance": 0.35,
-        "Damage": {
-          "Puncture": 125,
-          "Slash": 125
-        },
-        "CritMultiplier": 2
-      },
-      {
-        "CritChance": 0.15,
-        "Falloff": {
-          "EndRange": 8,
-          "Reduction": 0.5,
-          "StartRange": 0
-        },
-        "Range": 8,
-        "FireRate": 1,
-        "StatusChance": 0.1,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "AttackIndex": 2,
-        "AttackName": "Slam Attack",
-        "IsSilent": true,
-        "ShotType": "AoE",
-        "Damage": {
-          "Impact": 500
-        },
-        "CritMultiplier": 2
-      },
-      {
-        "CritChance": 0.15,
-        "Falloff": {
-          "EndRange": 9,
-          "Reduction": 0.3,
-          "StartRange": 0
-        },
-        "Range": 9,
-        "FireRate": 1,
-        "StatusChance": 0.1,
-        "ForcedProcs": [
-          "Lifted"
-        ],
-        "AttackIndex": 3,
-        "AttackName": "Heavy Slam Attack",
-        "IsSilent": true,
-        "ShotType": "AoE",
-        "Damage": {
-          "Blast": 750
-        },
-        "CritMultiplier": 2
-      }
-    ],
-    "Mastery": 14,
-    "ComboDur": 5,
-    "Image": "Pride.png",
-    "Family": "Pride",
-    "FollowThrough": 0.4,
-    "Disposition": 1.2,
-    "DefaultUpgrades": [
-      "/Lotus/Weapons/Tenno/Melee/HeavyScythe/TnOrionSiriusScythe/TnSiriusInnateBuff"
-    ]
-  },
   "Exalted Umbra Blade": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -1955,104 +1955,6 @@
     "MaxRank": 30,
     "Image": "ExaltedUmbraBlade.png",
     "FollowThrough": 1
-  },
-  "Vericres": {
-    "SlideAttack": 180,
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Warfan",
-    "HeavyAttack": 720,
-    "Traits": [
-      "Tenno"
-    ],
-    "Tradable": 1,
-    "GripType": "MELEE_ONE_HAND",
-    "BlockAngle": 55,
-    "Introduced": "31.6.4",
-    "Polarities": [
-      "Madurai",
-      "Madurai"
-    ],
-    "Name": "Vericres",
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/Warfan/TnMoonWarfan/MoonWarfanWeapon",
-    "StancePolarity": "Naramon",
-    "Slot": "Melee",
-    "WindUp": 0.5,
-    "_RetiredDisposition": 1.15,
-    "Link": "Vericres",
-    "SellPrice": 5000,
-    "SweepRadius": 0.25,
-    "CompatibilityTags": [
-      "WARFAN_STANCE"
-    ],
-    "MeleeRange": 1.8,
-    "Attacks": [
-      {
-        "FireRate": 1,
-        "CritChance": 0.22,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "IsSilent": true,
-        "StatusChance": 0.2,
-        "Damage": {
-          "Puncture": 28.8,
-          "Slash": 129.6,
-          "Impact": 21.6
-        },
-        "CritMultiplier": 2
-      },
-      {
-        "CritChance": 0.22,
-        "Falloff": {
-          "EndRange": 6,
-          "Reduction": 0.5,
-          "StartRange": 0
-        },
-        "Range": 6,
-        "FireRate": 1,
-        "StatusChance": 0.1,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "AttackIndex": 2,
-        "AttackName": "Slam Attack",
-        "IsSilent": true,
-        "ShotType": "AoE",
-        "Damage": {
-          "Impact": 360
-        },
-        "CritMultiplier": 2
-      },
-      {
-        "CritChance": 0.22,
-        "Falloff": {
-          "EndRange": 8,
-          "Reduction": 0.3,
-          "StartRange": 0
-        },
-        "Range": 8,
-        "FireRate": 1,
-        "StatusChance": 0.28,
-        "ForcedProcs": [
-          "Lifted"
-        ],
-        "AttackIndex": 3,
-        "AttackName": "Heavy Slam Attack",
-        "IsSilent": true,
-        "ShotType": "AoE",
-        "Damage": {
-          "Blast": 540
-        },
-        "CritMultiplier": 2
-      }
-    ],
-    "MaxRank": 30,
-    "ComboDur": 5,
-    "Mastery": 8,
-    "Family": "Vericres",
-    "Image": "Vericres.png",
-    "Disposition": 1.2,
-    "FollowThrough": 0.7
   },
   "War Prime": {
     "Conclave": false,
@@ -2153,6 +2055,104 @@
     "FollowThrough": 0.6,
     "Disposition": 1.2,
     "CodexSecret": true
+  },
+  "Vericres": {
+    "SlideAttack": 180,
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Warfan",
+    "HeavyAttack": 720,
+    "Traits": [
+      "Tenno"
+    ],
+    "Tradable": 1,
+    "GripType": "MELEE_ONE_HAND",
+    "BlockAngle": 55,
+    "Introduced": "31.6.4",
+    "Polarities": [
+      "Madurai",
+      "Madurai"
+    ],
+    "Name": "Vericres",
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/Warfan/TnMoonWarfan/MoonWarfanWeapon",
+    "StancePolarity": "Naramon",
+    "Slot": "Melee",
+    "WindUp": 0.5,
+    "_RetiredDisposition": 1.15,
+    "Link": "Vericres",
+    "SellPrice": 5000,
+    "SweepRadius": 0.25,
+    "CompatibilityTags": [
+      "WARFAN_STANCE"
+    ],
+    "MeleeRange": 1.8,
+    "Attacks": [
+      {
+        "FireRate": 1,
+        "CritChance": 0.22,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "IsSilent": true,
+        "StatusChance": 0.2,
+        "Damage": {
+          "Puncture": 28.8,
+          "Slash": 129.6,
+          "Impact": 21.6
+        },
+        "CritMultiplier": 2
+      },
+      {
+        "CritChance": 0.22,
+        "Falloff": {
+          "EndRange": 6,
+          "Reduction": 0.5,
+          "StartRange": 0
+        },
+        "Range": 6,
+        "FireRate": 1,
+        "StatusChance": 0.1,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 2,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
+        "ShotType": "AoE",
+        "Damage": {
+          "Impact": 360
+        },
+        "CritMultiplier": 2
+      },
+      {
+        "CritChance": 0.22,
+        "Falloff": {
+          "EndRange": 8,
+          "Reduction": 0.3,
+          "StartRange": 0
+        },
+        "Range": 8,
+        "FireRate": 1,
+        "StatusChance": 0.28,
+        "ForcedProcs": [
+          "Lifted"
+        ],
+        "AttackIndex": 3,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
+        "ShotType": "AoE",
+        "Damage": {
+          "Blast": 540
+        },
+        "CritMultiplier": 2
+      }
+    ],
+    "MaxRank": 30,
+    "ComboDur": 5,
+    "Mastery": 8,
+    "Family": "Vericres",
+    "Image": "Vericres.png",
+    "Disposition": 1.2,
+    "FollowThrough": 0.7
   },
   "War": {
     "SlamAttack": 500,
@@ -2455,6 +2455,123 @@
     "DefaultUpgrades": [
       "/Lotus/Weapons/Tenno/Melee/Hammer/GlassHammer/GlassHammerInnateUpgrade"
     ]
+  },
+  "Vitrica Prime": {
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Heavy Blade",
+    "HeavyAttack": 2178,
+    "Slot": "Melee",
+    "GripType": "MELEE_ONE_HAND",
+    "BlockAngle": 60,
+    "Introduced": "45",
+    "Polarities": [
+      "Madurai",
+      "Madurai",
+      "Vazarin"
+    ],
+    "Traits": [
+      "Orokin",
+      "Prime"
+    ],
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeVitrica/PrimeVitrica",
+    "Name": "Vitrica",
+    "StancePolarity": "Vazarin",
+    "WindUp": 1.1,
+    "SlideAttack": 726,
+    "Link": "Vitrica Prime",
+    "SellPrice": 5000,
+    "SweepRadius": 0.2,
+    "CompatibilityTags": [
+      "HEAVY_BLADE_STANCE"
+    ],
+    "MeleeRange": 2.9,
+    "Attacks": [
+      {
+        "FireRate": 0.833,
+        "CritChance": 0.23,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "IsSilent": true,
+        "StatusChance": 0.43,
+        "Damage": {
+          "Puncture": 108.9,
+          "Slash": 145.2,
+          "Impact": 108.9
+        },
+        "CritMultiplier": 3
+      },
+      {
+        "CritChance": 0.23,
+        "Falloff": {
+          "EndRange": 6,
+          "Reduction": 0.9,
+          "StartRange": 0
+        },
+        "Range": 6,
+        "FireRate": 0.833,
+        "StatusChance": 0.43,
+        "AttackIndex": 2,
+        "AttackName": "Glass Explosion",
+        "IsSilent": true,
+        "ShotType": "AoE",
+        "Damage": {
+          "Puncture": 299.7,
+          "Slash": 399.6,
+          "Impact": 299.7
+        },
+        "CritMultiplier": 3
+      },
+      {
+        "CritChance": 0.23,
+        "Falloff": {
+          "EndRange": 8,
+          "Reduction": 0.5,
+          "StartRange": 0
+        },
+        "Range": 8,
+        "FireRate": 0.833,
+        "StatusChance": 0.5,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 3,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
+        "ShotType": "AoE",
+        "Damage": {
+          "Impact": 726
+        },
+        "CritMultiplier": 3
+      },
+      {
+        "CritChance": 0.23,
+        "Falloff": {
+          "EndRange": 9,
+          "Reduction": 0.3,
+          "StartRange": 0
+        },
+        "Range": 9,
+        "FireRate": 0.833,
+        "StatusChance": 0.5,
+        "ForcedProcs": {},
+        "AttackIndex": 4,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
+        "ShotType": "AoE",
+        "Damage": {
+          "Impact": 1089
+        },
+        "CritMultiplier": 3
+      }
+    ],
+    "MaxRank": 30,
+    "ComboDur": 10,
+    "Mastery": 17,
+    "Family": "Vitrica",
+    "Image": "VitricaPrime.png",
+    "Disposition": 1.2,
+    "FollowThrough": 0.6
   },
   "Prova Vandal": {
     "Conclave": true,

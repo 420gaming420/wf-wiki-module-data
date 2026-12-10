@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/syandana"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/syandana"
-wiki_timestamp: "2026-10-15T16:59:41Z"
+wiki_timestamp: "2026-12-10T01:00:26Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/syandana/doc](/w/Module:Cosmetics/data/syandana/doc?action=edit&redlink=1 "Module:Cosmetics/data/syandana/doc (page does not exist)")*
@@ -1600,6 +1600,16 @@ return {
         Name = "Laddak Cloak",
         Type = "Syandana"
     },
+    ["Laenta Prime Syandana"] = {
+        CodexSecret = false,
+        Description = "The heavy weight of Kullervo Prime's signature syandana is a constant reminder of the price of atonement.",
+        ExcludeFromCodex = false,
+        Image = "LaentaPrimeSyandana.png",
+        InternalName = "/Lotus/Upgrades/Skins/Scarves/KullervoPrimeSyandana",
+        Link = "Laenta Prime Syandana",
+        Name = "Laenta Prime Syandana",
+        Type = "Syandana"
+    },
     ["Lanex Syandana"] = {
         CodexSecret = false,
         Description = "A syandana for the intrepid.",
@@ -1748,6 +1758,16 @@ return {
         Round = "4",
         SteamLink = "https://steamcommunity.com/sharedfiles/filedetails/?id=726034842",
         Type = "TennoGen Syandana"
+    },
+    ["Malabou Syandana"] = {
+        CodexSecret = false,
+        Description = "In vogue and in charge. Koumei Enshoujo's signature syandana makes a sweeping statement, whether on the floor of the Lastbloom Lounge or on the battlefield.",
+        ExcludeFromCodex = false,
+        Image = "MalabouSyandana.png",
+        InternalName = "/Lotus/Upgrades/Skins/Scarves/KoumeiDeluxeSyandana",
+        Link = "Malabou Syandana",
+        Name = "Malabou Syandana",
+        Type = "Syandana"
     },
     ["Massif Prime Syandana"] = {
         CodexSecret = false,
@@ -2323,6 +2343,16 @@ return {
         Round = "8",
         SteamLink = "https://steamcommunity.com/sharedfiles/filedetails/?id=858577212",
         Type = "TennoGen Syandana"
+    },
+    ["Rainwalker Syandana"] = {
+        CodexSecret = false,
+        Description = "Prowl the rain slicked streets of Fornax with this Brysko's signature syandana.",
+        ExcludeFromCodex = false,
+        Image = "RainwalkerSyandana.png",
+        InternalName = "/Lotus/Upgrades/Skins/Scarves/SentBryskoShoulderCape",
+        Link = "Rainwalker Syandana",
+        Name = "Rainwalker Syandana",
+        Type = "Syandana"
     },
     ["Rakta Syandana"] = {
         CodexSecret = false,

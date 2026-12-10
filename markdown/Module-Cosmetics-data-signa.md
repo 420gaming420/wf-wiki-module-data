@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/signa"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/signa"
-wiki_timestamp: "2026-10-01T20:56:45Z"
+wiki_timestamp: "2026-12-09T23:02:11Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/signa/doc](/w/Module:Cosmetics/data/signa/doc?action=edit&redlink=1 "Module:Cosmetics/data/signa/doc (page does not exist)")*
@@ -50,6 +50,22 @@ return {
         Name = "Conquera Cateura Signa",
         Type = "Signa",
     },
+    ["Cykronox Signa"] = {
+		Artists = { "Vendrid" },
+		CodexSecret = false,
+		ConsolePrice = "60",
+		Description = "A unique signa for your Warframe, designed by Vendrid.",
+		ExcludeFromCodex = true,
+		Image = "CykronoxSigna.png",
+		InternalName = "/Lotus/Upgrades/Skins/Crowns/SWCykronoxCrown",
+		Introduced = "45",
+		Link = "Cykronox Signa",
+		Name = "Cykronox Signa",
+		PcPrice = "$3.49",
+		Round = "TennoGen Tau",
+		SteamLink = "https://steamcommunity.com/sharedfiles/filedetails/?id=3680058474",
+		Type = "TennoGen Signa",
+	},
     ["Dex Signa"] = {
         CodexSecret = false,
         Description = "A gift from the Lotus to commemorate the thirteenth anniversary of the first Tenno waking from Cryo stasis.",

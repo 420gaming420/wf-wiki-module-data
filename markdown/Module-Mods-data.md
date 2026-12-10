@@ -1,12 +1,12 @@
 ---
 title: "Module:Mods/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/data"
-wiki_timestamp: "2026-11-28T06:23:54Z"
+wiki_timestamp: "2026-12-10T08:12:24Z"
 ---
 
 Database for all [Mods](/w/Mod "Mod") in [WARFRAME](/w/WARFRAME "WARFRAME") (with the exception of unveiled [Riven Mods](/w/Riven_Mods "Riven Mods")). Preferably put new mods in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Sat, 28 Nov 2026 06:23:54 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
+:   *Last updated: Thu, 10 Dec 2026 08:12:24 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
 
 ## Contents
 
@@ -4849,6 +4849,42 @@ local modData = {
 			Tradable = true,
 			Transmutable = false,
 			Type = "Grendel" 
+		},
+		["Caustic Ravage"] = {
+			BaseDrain = 4,
+			CodexSecret = false,
+			Description = "+60% Corrosive\r\n+40% Critical Damage",
+			Icon = "CausticRavage.jpg",
+			Image = "CausticRavageMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/CorrosiveCritDamageShotgunMod",
+			Introduced = "45",
+			Link = "Caustic Ravage",
+			MaxRank = 3,
+			Name = "Caustic Ravage",
+			Polarity = "Madurai",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Shotgun",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_CRIT_DAMAGE" }
+		},
+		["Caustic Trigger"] = {
+			BaseDrain = 4,
+			CodexSecret = false,
+			Description = "+60% Corrosive\r\n+40% Fire Rate",
+			Icon = "CausticTrigger.jpg",
+			Image = "CausticTriggerMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Rifle/DualStat/CorrosiveFireRateRifleMod",
+			Introduced = "45",
+			Link = "Caustic Trigger",
+			MaxRank = 3,
+			Name = "Caustic Trigger",
+			Polarity = "Madurai",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Rifle",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_FIRE_RATE" }
 		},
 		["Cautious Shot"] = {
 			BaseDrain = 0,

@@ -1,7 +1,7 @@
 ---
 title: "Module:Version/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Version/data"
-wiki_timestamp: "2026-10-28T17:22:38Z"
+wiki_timestamp: "2026-12-09T22:12:38Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Include official index links in schema like <https://www.warframe.com/patch-note
 
 Database for [Module:Version](/w/Module:Version "Module:Version"). Entries are in order by date in ascending order and are indexed by `Name` and each element in `Aliases` tables.
 
-:   *Last updated: Wed, 28 Oct 2026 17:22:38 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
+:   *Last updated: Wed, 09 Dec 2026 22:12:38 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
 
 ## Contents
 
@@ -242,6 +242,7 @@ Full Version List")]
 | [Update 22.3](/w/Update_22#Update_22.3 "Update 22") | 22.3 | U22.3 | Operation Plague Star |  | ✔️ | 2017-11-15 | <https://forums.warframe.com/topic/879496-plains-of-eidolon-update-2230/> | 1510764655 | <https://web.archive.org/web/20211126181931/https://forums.warframe.com/topic/879496-plains-of-eidolon-update-2230/> | 2021-11-26 |
 | [Update 26.1](/w/Update_26#Update_26.1 "Update 26") | 26.1 | U26.1 | Rising Tide |  | ✔️ | 2019-11-22 | <https://forums.warframe.com/topic/1144842-rising-tide-update-261/> | 1574458714 | <https://web.archive.org/web/20211103190139/https://forums.warframe.com/topic/1144842-rising-tide-update-261/> | 2021-11-03 |
 | [Hotfix 31.2.1](/w/Update_31#Hotfix_31.2.1 "Update 31") | 31.0 | H31.2.1 |  |  | ❌ | 2022-03-18 | <https://forums.warframe.com/topic/1303084-noras-mix-volume-1-hotfix-3121/> | 1647636259 | <https://web.archive.org/web/20220318205548/https://forums.warframe.com/topic/1303084-noras-mix-volume-1-hotfix-3121/> | 2022-03-18 |
+| [Hotfix 45.0.1](/w/Update_45:_Warframe:_Tau#Hotfix_45.0.1 "Update 45: Warframe: Tau") | 45 | H45.0.1 |  |  | ❌ | 2026-12-09 | <https://forums.warframe.com/topic/1534954-tau-hotfix-4501/> | 1796854049 | [PH] | [PH] |
 | [Hotfix: Specters of the Rail 2.2](/w/Update_19#Hotfix:_Specters_of_the_Rail_2.2 "Update 19") | 19.1 | H18.16.2.2 |  |  | ❌ | 2016-08-10 | <https://forums.warframe.com/topic/685485-specters-of-the-rail-u22/> | 1470862877 | <https://web.archive.org/web/20200808112153/https://forums.warframe.com/topic/685485-specters-of-the-rail-u22/> | 2020-08-08 |
 | [Hotfix 20.4.6](/w/Update_20#Hotfix_20.4.6 "Update 20") | 20.4 | H20.4.6 |  |  | ❌ | 2017-05-11 | <https://forums.warframe.com/topic/795965-octavia%E2%80%99s-anthem-hotfix-2046/> | 1494529556 | <https://web.archive.org/web/20201028230229/https://forums.warframe.com/topic/795965-octavia%E2%80%99s-anthem-hotfix-2046/> | 2020-10-28 |
 | [Hotfix 14.0.6](/w/Update_14#Hotfix_14.0.6 "Update 14") | 14.0 | H14.0.6 |  |  | ❌ | 2014-07-22 | <https://forums.warframe.com/topic/270031-hotfix-1406/> | 1406052564 | <https://web.archive.org/web/20160411024247/https://forums.warframe.com/topic/270031-hotfix-1406/> | 2016-04-11 |
@@ -661,6 +662,7 @@ Full Version List")]
 | [Hotfix 39.0.2](/w/Update_39#Hotfix_39.0.2 "Update 39") | 39.0 | H39.0.2 |  |  | ❌ | 2025-06-26 | <https://forums.warframe.com/topic/1459568-isleweaver-hotfix-3902/> | 1750970010 | <https://web.archive.org/web/20250626220903/https://forums.warframe.com/topic/1459568-isleweaver-hotfix-3902/> | 2025-06-26 |
 | [Hotfix 19.4.2.1](/w/Update_19#Hotfix_19.4.2.1 "Update 19") | 19.0 | H19.4.2.1 |  |  | ❌ | 2016-12-20 | <https://forums.warframe.com/topic/737306-the-war-within-update-1942-19421/> | 1482277076 | <https://web.archive.org/web/20211125042920/https://forums.warframe.com/topic/737306-the-war-within-update-1942-19421/> | 2021-11-25 |
 | [Update 18.4](/w/Update_18#Update_18.4 "Update 18") | 18.4 | U18.4 | Trinity Deluxe Strega Collection |  | ✔️ | 2016-01-22 | <https://forums.warframe.com/topic/597888-update-1840/> | 1453422263 | <https://web.archive.org/web/20210508075720/https://forums.warframe.com/topic/597888-update-1840/> | 2021-05-08 |
+| [Update 25.8](/w/Update_25#Update_25.8 "Update 25") | 25.8 | U25.8 | Atlas Prime |  | ✔️ | 2019-10-01 | <https://forums.warframe.com/topic/1131643-atlas-prime-update-2580-25801/> | 1569952828 | <https://web.archive.org/web/20211106123848/https://forums.warframe.com/topic/1131643-atlas-prime-update-2580-25801/> | 2021-11-06 |
 | [Hotfix 44.1.4.1](/w/Update_44#Hotfix_44.1.4.1 "Update 44") | 44 | H44.1.4.1 |  |  | ❌ | 2026-10-28 | <https://forums.warframe.com/topic/1530579-iceblade-of-narin-the-icebind-hotfix-4414-44141/> | 1793207987 | [PH] | [PH] |
 | [Hotfix 11.1.2](/w/Update_11#Hotfix_11.1.2 "Update 11") | 11.1 | H11.1.2 |  |  | ❌ | 2013-11-29 | <https://forums.warframe.com/topic/140638-hotfix-1112/> | 1385747749 | <https://web.archive.org/web/20220129222818/https://forums.warframe.com/topic/140638-hotfix-1112/> | 2022-01-29 |
 | [Update 17.3](/w/Update_17#Update_17.3 "Update 17") | 17.3 | U17.3 | Tenno Reinforcements: Syndicate Weapons and Diriga |  | ✔️ | 2015-09-02 | <https://forums.warframe.com/topic/521781-update-1730/> | 1441227406 | <https://web.archive.org/web/20210508041801/https://forums.warframe.com/topic/521781-update-1730/> | 2021-05-08 |
@@ -1217,7 +1219,7 @@ Full Version List")]
 | [Hotfix 12.0.5](/w/Update_12#Hotfix_12.0.5 "Update 12") | 12.0 | H12.0.5 |  |  | ❌ | 2014-02-10 | <https://forums.warframe.com/topic/177262-hotfix-1205/> | 1392073953 | <https://web.archive.org/web/20220127043810/https://forums.warframe.com/topic/177262-hotfix-1205/> | 2022-01-27 |
 | [Hotfix 16.2.1](/w/Update_16#Hotfix_16.2.1 "Update 16") | 16.2 | H16.2.1 |  |  | ❌ | 2015-04-06 | <https://forums.warframe.com/topic/435632-hotfix-1621/> | 1428335194 | <https://web.archive.org/web/20210303190512/https://forums.warframe.com/topic/435632-hotfix-1621/> | 2021-03-03 |
 | [Hotfix 31.0.6](/w/Update_31#Hotfix_31.0.6 "Update 31") | 31.0 | H31.0.6 |  |  | ❌ | 2022-01-04 | <https://forums.warframe.com/topic/1295743-the-new-war-hotfix-3106/> | 1641326631 | <https://web.archive.org/web/20220104201008/https://forums.warframe.com/topic/1295743-the-new-war-hotfix-3106/> | 2022-01-04 |
-| [Update 25.8](/w/Update_25#Update_25.8 "Update 25") | 25.8 | U25.8 | Atlas Prime |  | ✔️ | 2019-10-01 | <https://forums.warframe.com/topic/1131643-atlas-prime-update-2580-25801/> | 1569952828 | <https://web.archive.org/web/20211106123848/https://forums.warframe.com/topic/1131643-atlas-prime-update-2580-25801/> | 2021-11-06 |
+| [Update 45](/w/Update_45:_Warframe:_Tau "Update 45: Warframe: Tau") | 45 | U45 |  |  | ✔️ | 2026-12-09 | <https://forums.warframe.com/topic/1534598-update-45-tau/> | 1796832211 | [PH] | [PH] |
 | [Hotfix 25.7.7](/w/Update_25#Hotfix_25.7.7 "Update 25") | 25.7 | H25.7.7 | TennoGen Round 17 & Nightwave: Series 2 Episode 5 |  | ❌ | 2019-09-26 | <https://forums.warframe.com/topic/1130656-tennogen-nightwave-episode-5-hotfix-2577/> | 1569514233 | <https://web.archive.org/web/20201111190439/https://forums.warframe.com/topic/1130656-tennogen-nightwave-episode-5-hotfix-2577/> | 2020-11-11 |
 | [Hotfix 25.7.6](/w/Update_25#Hotfix_25.7.6 "Update 25") | 25.7 | H25.7.6 | Arbitrations Revisited |  | ❌ | 2019-09-18 | <https://forums.warframe.com/topic/1129207-arbitrations-revisited-hotfix-2576/> | 1568833988 | <https://web.archive.org/web/20210123113535/https://forums.warframe.com/topic/1129207-arbitrations-revisited-hotfix-2576/> | 2021-01-23 |
 | [Hotfix 25.7.5](/w/Update_25#Hotfix_25.7.5 "Update 25") | 25.7 | H25.7.5 |  |  | ❌ | 2019-09-09 | <https://forums.warframe.com/topic/1127427-prime-vault-hotfix-2575/> | 1568055950 | <https://web.archive.org/web/20211109170637/https://forums.warframe.com/topic/1127427-prime-vault-hotfix-2575/> | 2021-11-09 |
@@ -21013,6 +21015,30 @@ local Versions = {
 		ArchiveLink = "[PH]",
 		ArchiveDate = "[PH]",
 		Timestamp = 1793207987,
+	},
+	{
+		Name = "Update 45",
+		Link = "Update 45: Warframe: Tau",
+		Aliases = { "45", "45.0", "Warframe: Tau" },
+		ShortName = "U45",
+		Date = "2026-12-09",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1534598-update-45-tau/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1796832211,
+	},
+	{
+		Name = "Hotfix 45.0.1",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.1",
+		Aliases = { "45.0.1" },
+		ShortName = "H45.0.1",
+		Date = "2026-12-09",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1534954-tau-hotfix-4501/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1796854049,
 	},
 }
 

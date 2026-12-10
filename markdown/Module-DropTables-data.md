@@ -1,7 +1,7 @@
 ---
 title: "Module:DropTables/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DropTables/data"
-wiki_timestamp: "2026-11-13T15:01:54Z"
+wiki_timestamp: "2026-12-10T08:35:41Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -19,7 +19,7 @@ Manually updated fork of the public [Drop Tables](/w/Drop_Tables "Drop Tables") 
 
 See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what various things this is being used for right now.
 
-:   *Last updated: Fri, 13 Nov 2026 15:01:54 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
+:   *Last updated: Thu, 10 Dec 2026 08:35:41 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
 
 ## Contents
 
@@ -11544,6 +11544,57 @@ local DropData = {
 			Name = "Summulyst",
 			ResourceChance = 50,
 			Resources = { { "Region Resource", "Resource", 97.42 }, { "Orokin Cell", "Resource", 2.58 } } 
+		},
+		["Sump Captor"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Caustic Edge", "Mod", 14.29 },
+				{ "Caustic Ammo Chain", "Mod", 14.29 },
+				{ "Caustic Reach", "Mod", 14.29 },
+				{ "Caustic Scope", "Mod", 14.29 },
+				{ "Caustic Trigger", "Mod", 14.29 },
+				{ "Caustic Furor", "Mod", 14.29 },
+				{ "Caustic Ravage", "Mod", 14.29 } 
+			},
+			Name = "Sump Captor",
+			ResourceChance = 100,
+			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
+		},
+		["Sump Grenadier"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Caustic Edge", "Mod", 14.29 },
+				{ "Caustic Ammo Chain", "Mod", 14.29 },
+				{ "Caustic Reach", "Mod", 14.29 },
+				{ "Caustic Scope", "Mod", 14.29 },
+				{ "Caustic Trigger", "Mod", 14.29 },
+				{ "Caustic Furor", "Mod", 14.29 },
+				{ "Caustic Ravage", "Mod", 14.29 } 
+			},
+			Name = "Sump Grenadier",
+			ResourceChance = 100,
+			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
+		},
+		["Sump Cataphract"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Caustic Edge", "Mod", 14.29 },
+				{ "Caustic Ammo Chain", "Mod", 14.29 },
+				{ "Caustic Reach", "Mod", 14.29 },
+				{ "Caustic Scope", "Mod", 14.29 },
+				{ "Caustic Trigger", "Mod", 14.29 },
+				{ "Caustic Furor", "Mod", 14.29 },
+				{ "Caustic Ravage", "Mod", 14.29 } 
+			},
+			Name = "Sump Cataphract",
+			ResourceChance = 100,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100.0 },
+				{ "Coleoptera Lashalus", "Resource", 29.96 },
+				{ "Coprophage Feaster", "Resource", 25.99 },
+				{ "Blattodea Skitter", "Resource", 24.01 },
+				{ "Mantodea Imperatrix", "Resource", 20.04 }
+			}
 		},
 		["Swarm Mutalist MOA"] = {
 			ModChance = 3,

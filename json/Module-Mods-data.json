@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-28T09:57:42.620Z"
+    "converted_at": "2026-12-10T16:35:17.168Z"
   },
   "_comments": "-- TODO: Add buff icons to certain conditional mods and show them in the mod infobox?\n-- TODO: Migrate/add mod descriptions to these tables so we autogenerate them in the main module.\n-- See https://wiki.warframe.com/w/Category:Companion_Mods\n-- https://wiki.warframe.com/w/Category:Warframe_Mods\n-- https://wiki.warframe.com/w/Category:Primary_Mods\n-- https://wiki.warframe.com/w/Category:Pistol_Mods\n-- https://wiki.warframe.com/w/Category:Melee_Mods\n-- https://wiki.warframe.com/w/Category:Necramech_Mods\n-- TODO: I think the last portion of uniqueName is unique enough for indexing\n-- (so that no two innate upgrades share the same index key) so it is safe to use it for innate upgrades and to not expose file path to readers\n-- Main issue being that means we have to use the shorthand index as reference in M:Weapons/data\n-- which I'm not sure if it is a good design decision to do so; using the full uniqueName as index is a much clearer\n-- way of referencing these innate upgrade entries as it guarantees uniqueness and leaves no room for different interpretations\n-- Edit: Tekko and Tekko Prime share the same last portion of their uniqueName\n\t\t\t--Incompatible = { \"\" },\n\t\t\t--UpgradeTypes = {  }",
   "Sets": {
@@ -12343,6 +12343,26 @@
       ],
       "CodexSecret": false
     },
+    "Zodiac Shred": {
+      "Transmutable": false,
+      "Type": "Archgun",
+      "Description": "+90% <DT_SLASH_COLOR>Slash",
+      "Link": "Zodiac Shred",
+      "UpgradeTypes": [
+        "WEAPON_PERCENT_BASE_DAMAGE_ADDED"
+      ],
+      "BaseDrain": 2,
+      "MaxRank": 5,
+      "Tradable": true,
+      "Rarity": "Rare",
+      "Image": "ZodiacShredMod.png",
+      "Name": "Zodiac Shred",
+      "Introduced": "Specters of the Rail",
+      "Polarity": "Naramon",
+      "InternalName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingDualStatSlashStatusMod",
+      "Icon": "ZodiacShred.png",
+      "CodexSecret": false
+    },
     "Magnetic Claws": {
       "Transmutable": false,
       "Type": "Claws",
@@ -12393,46 +12413,6 @@
       "Icon": "AffinityAmp.png",
       "Polarity": "Naramon"
     },
-    "Zodiac Shred": {
-      "Transmutable": false,
-      "Type": "Archgun",
-      "Description": "+90% <DT_SLASH_COLOR>Slash",
-      "Link": "Zodiac Shred",
-      "UpgradeTypes": [
-        "WEAPON_PERCENT_BASE_DAMAGE_ADDED"
-      ],
-      "BaseDrain": 2,
-      "MaxRank": 5,
-      "Tradable": true,
-      "Rarity": "Rare",
-      "Image": "ZodiacShredMod.png",
-      "Name": "Zodiac Shred",
-      "Introduced": "Specters of the Rail",
-      "Polarity": "Naramon",
-      "InternalName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingDualStatSlashStatusMod",
-      "Icon": "ZodiacShred.png",
-      "CodexSecret": false
-    },
-    "Crossing Snakes": {
-      "Transmutable": true,
-      "Type": "Dual Swords",
-      "Description": "Multi-angle strikes and deadly thrust attacks.",
-      "Link": "Crossing Snakes",
-      "Tradable": true,
-      "BaseDrain": -2,
-      "CompatibilityTags": [
-        "DUAL_SWORDS_STANCE"
-      ],
-      "Rarity": "Rare",
-      "Polarity": "Naramon",
-      "Image": "CrossingSnakesMod.png",
-      "Name": "Crossing Snakes",
-      "Introduced": "13",
-      "Icon": "CrossingSnakes.png",
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/DualSwordCmbTwoMeleeTree",
-      "CodexSecret": false
-    },
     "Zazvat-Kar": {
       "Description": "+75% Ammo Efficiency while Airborne",
       "UpgradeTypes": [
@@ -12472,6 +12452,26 @@
       "Icon": "YarDal.jpg",
       "Class": "Vazarin"
     },
+    "Crossing Snakes": {
+      "Transmutable": true,
+      "Type": "Dual Swords",
+      "Description": "Multi-angle strikes and deadly thrust attacks.",
+      "Link": "Crossing Snakes",
+      "Tradable": true,
+      "BaseDrain": -2,
+      "CompatibilityTags": [
+        "DUAL_SWORDS_STANCE"
+      ],
+      "Rarity": "Rare",
+      "Polarity": "Naramon",
+      "Image": "CrossingSnakesMod.png",
+      "Name": "Crossing Snakes",
+      "Introduced": "13",
+      "Icon": "CrossingSnakes.png",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/DualSwordCmbTwoMeleeTree",
+      "CodexSecret": false
+    },
     "Xata Invocation": {
       "Description": "Alternate Fire grants 1 Energy Regen/s for 20s for each enemy hit. Stacks up to 10 times.",
       "UpgradeTypes": [
@@ -12495,6 +12495,43 @@
         "Ris Invocation",
         "Vome Invocation"
       ],
+      "CodexSecret": false
+    },
+    "Xata": {
+      "Description": "Its heralds are the stars it fells\r\n\r\nThe sky and Earth aflame",
+      "Class": "Requiem",
+      "MaxRank": 3,
+      "NotUpgradable": true,
+      "Image": "XataMod.png",
+      "Introduced": "26",
+      "Icon": "Xata.png",
+      "Transmutable": true,
+      "Type": "Parazon",
+      "Rarity": "Rare",
+      "Link": "Xata",
+      "BaseDrain": 0,
+      "Polarity": "Universal",
+      "Name": "Xata",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/Immortal/ImmortalTwoMod",
+      "CodexSecret": false
+    },
+    "Wrecking Wall": {
+      "Transmutable": false,
+      "Type": "Qorvex",
+      "Description": "Containment Wall Augment: Strip 50% of armor and shields from struck enemies. Hitting 5 or more enemies will restart the duration of any Chyrinka Pillars and empower them.",
+      "Link": "Wrecking Wall",
+      "Tradable": true,
+      "BaseDrain": 6,
+      "IsAbilityAugment": true,
+      "Rarity": "Rare",
+      "Polarity": "Zenurik",
+      "Image": "WreckingWallMod.png",
+      "Name": "Wrecking Wall",
+      "Introduced": "36",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/ConcreteFrame/ConcreteWallAugmentCard",
+      "Icon": "WreckingWall.jpg",
       "CodexSecret": false
     },
     "Fatal Acceleration": {
@@ -12521,23 +12558,22 @@
       ],
       "CodexSecret": false
     },
-    "Xata": {
-      "Description": "Its heralds are the stars it fells\r\n\r\nThe sky and Earth aflame",
-      "Class": "Requiem",
-      "MaxRank": 3,
-      "NotUpgradable": true,
-      "Image": "XataMod.png",
-      "Introduced": "26",
-      "Icon": "Xata.png",
-      "Transmutable": true,
-      "Type": "Parazon",
-      "Rarity": "Rare",
-      "Link": "Xata",
-      "BaseDrain": 0,
-      "Polarity": "Universal",
-      "Name": "Xata",
+    "Wrath of Ukko": {
+      "Transmutable": false,
+      "Type": "Kullervo",
+      "Description": "Storm of Ukko Augment: Wrathful Advance moves the storm of daggers to the teleportation location and increases its duration by 6s.",
+      "Link": "Wrath of Ukko",
       "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Immortal/ImmortalTwoMod",
+      "BaseDrain": 6,
+      "IsAbilityAugment": true,
+      "Rarity": "Rare",
+      "Polarity": "Zenurik",
+      "Image": "WrathofUkkoMod.png",
+      "Name": "Wrath of Ukko",
+      "Introduced": "35.5",
+      "Icon": "WrathofUkko.jpg",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/PaxDuviricus/PaxFieldAugmentCard",
       "CodexSecret": false
     },
     "Hit And Run": {
@@ -12581,66 +12617,64 @@
       ],
       "CodexSecret": true
     },
-    "Wrecking Wall": {
-      "Transmutable": false,
-      "Type": "Qorvex",
-      "Description": "Containment Wall Augment: Strip 50% of armor and shields from struck enemies. Hitting 5 or more enemies will restart the duration of any Chyrinka Pillars and empower them.",
-      "Link": "Wrecking Wall",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
-      "Rarity": "Rare",
-      "Polarity": "Zenurik",
-      "Image": "WreckingWallMod.png",
-      "Name": "Wrecking Wall",
-      "Introduced": "36",
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/ConcreteFrame/ConcreteWallAugmentCard",
-      "Icon": "WreckingWall.jpg",
-      "CodexSecret": false
-    },
-    "Wrath of Ukko": {
-      "Transmutable": false,
-      "Type": "Kullervo",
-      "Description": "Storm of Ukko Augment: Wrathful Advance moves the storm of daggers to the teleportation location and increases its duration by 6s.",
-      "Link": "Wrath of Ukko",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
-      "Rarity": "Rare",
-      "Polarity": "Zenurik",
-      "Image": "WrathofUkkoMod.png",
-      "Name": "Wrath of Ukko",
-      "Introduced": "35.5",
-      "Icon": "WrathofUkko.jpg",
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/PaxDuviricus/PaxFieldAugmentCard",
-      "CodexSecret": false
-    },
-    "True Steel": {
-      "Description": "+120% Critical Chance (x2 for Heavy Attacks)",
+    "Deft Tempo": {
+      "Description": "On Headshot:\r\n+10% Mobility for 4s",
+      "Conclave": true,
       "UpgradeTypes": [
-        "WEAPON_CRIT_CHANCE"
+        "AVATAR_PARKOUR_BOOST"
       ],
-      "MaxRank": 5,
-      "Image": "TrueSteelMod.png",
-      "Introduced": "0",
-      "Icon": "TrueSteel.png",
-      "Transmutable": true,
-      "Type": "Melee",
-      "Rarity": "Common",
-      "Link": "True Steel",
-      "BaseDrain": 4,
-      "Polarity": "Madurai",
-      "Name": "True Steel",
+      "MaxRank": 3,
+      "Image": "DeftTempoMod.png",
+      "Introduced": "17.8",
+      "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Rifle/FasterBulletJumponHeadshotRifleMod",
+      "Transmutable": false,
+      "Type": "Assault Rifle",
+      "Rarity": "Rare",
+      "Link": "Deft Tempo",
+      "BaseDrain": 10,
+      "Polarity": "Naramon",
+      "Name": "Deft Tempo",
       "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Melee/WeaponCritChanceMod",
-      "Incompatible": [
-        "Galvanized Steel",
-        "Sacrificial Steel",
-        "Amalgam Ripkas True Steel",
-        "Flawed True Steel"
+      "Icon": "DeftTempo.png",
+      "IncompatibilityTags": [
+        "AOE"
       ],
+      "CodexSecret": false
+    },
+    "Worm's Torment": {
+      "Transmutable": false,
+      "Type": "Plexus",
+      "Description": "x1.27 Turret Damage vs Grineer",
+      "Link": "Worm's Torment",
+      "BaseDrain": 4,
+      "MaxRank": 5,
+      "Tradable": true,
+      "Rarity": "Rare",
+      "Image": "Worm'sTormentMod.png",
+      "Name": "Worm's Torment",
+      "Introduced": "29.10",
+      "Polarity": "Madurai",
+      "InternalName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/VidarGrineerKiller",
+      "Icon": "Worm'sTorment.png",
+      "CodexSecret": false
+    },
+    "Worm Away": {
+      "Description": "Get rid of malware, spyware, wetware and worms",
+      "Class": "Antivirus",
+      "MaxRank": 3,
+      "NotUpgradable": true,
+      "Image": "WormAwayMod.png",
+      "Introduced": "38.5",
+      "Icon": "WormAway.png",
+      "Transmutable": true,
+      "Type": "Parazon",
+      "Rarity": "Rare",
+      "Link": "Worm Away",
+      "BaseDrain": 0,
+      "Polarity": "Universal",
+      "Name": "Worm Away",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/Immortal/AntivirusTwoMod",
       "CodexSecret": false
     },
     "Blade Storm": {
@@ -12704,58 +12738,64 @@
       "InternalName": "/Lotus/Powersuits/Runner/RunnerTransferAugmentCard",
       "CodexSecret": false
     },
-    "Worm's Torment": {
-      "Transmutable": false,
-      "Type": "Plexus",
-      "Description": "x1.27 Turret Damage vs Grineer",
-      "Link": "Worm's Torment",
-      "BaseDrain": 4,
+    "Resourceful Retriever": {
+      "Description": "18% chance to double Resource pickups",
+      "Conclave": false,
       "MaxRank": 5,
-      "Tradable": true,
-      "Rarity": "Rare",
-      "Image": "Worm'sTormentMod.png",
-      "Name": "Worm's Torment",
-      "Introduced": "29.10",
-      "Polarity": "Madurai",
-      "InternalName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/VidarGrineerKiller",
-      "Icon": "Worm'sTorment.png",
-      "CodexSecret": false
-    },
-    "Worm Away": {
-      "Description": "Get rid of malware, spyware, wetware and worms",
-      "Class": "Antivirus",
-      "MaxRank": 3,
-      "NotUpgradable": true,
-      "Image": "WormAwayMod.png",
-      "Introduced": "38.5",
-      "Icon": "WormAway.png",
-      "Transmutable": true,
-      "Type": "Parazon",
-      "Rarity": "Rare",
-      "Link": "Worm Away",
-      "BaseDrain": 0,
-      "Polarity": "Universal",
-      "Name": "Worm Away",
-      "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Immortal/AntivirusTwoMod",
-      "CodexSecret": false
-    },
-    "Fused Crucible": {
+      "Image": "ResourcefulRetrieverMod.png",
+      "Introduced": "37",
+      "Icon": "ResourcefulRetriever.jpg",
       "Transmutable": false,
-      "Type": "Qorvex",
-      "Description": "Crucible Blast Augment: Becomes a channeled ability consuming 20 <ENERGY> Energy/s that ramps up. While active Chyrinka Pillars trigger chain reactions and their duration is frozen. Mobility is greatly reduced.",
-      "Link": "Fused Crucible",
+      "Type": "Beast",
+      "Rarity": "Rare",
+      "Link": "Resourceful Retriever",
+      "BaseDrain": 2,
+      "Polarity": "Naramon",
+      "Name": "Resourceful Retriever",
+      "Tradable": true,
+      "InternalName": "/Lotus/Types/Sentinels/SentinelPrecepts/BeastResourceDoublingMod",
+      "IncompatibilityTags": [
+        "VENARI_MOD"
+      ],
+      "Incompatible": [
+        "Loyal Retriever",
+        "Prosperous Retriever"
+      ],
+      "CodexSecret": false
+    },
+    "Reactive Storm": {
+      "Transmutable": false,
+      "Type": "Baruuk",
+      "Description": "Serene Storm Augment: Desert Wind is granted +250% Status Chance and changes its damage type to match enemy weaknesses.",
+      "Link": "Reactive Storm",
       "Tradable": true,
       "BaseDrain": 6,
       "IsAbilityAugment": true,
       "Rarity": "Rare",
       "Polarity": "Zenurik",
-      "Image": "FusedCrucibleMod.png",
-      "Name": "Fused Crucible",
-      "Introduced": "38.5",
+      "Image": "ReactiveStormMod.png",
+      "Name": "Reactive Storm",
+      "Introduced": "27.1",
       "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/ConcreteFrame/ConcreteLaserAugmentCard",
-      "Icon": "FusedCrucible.jpg",
+      "InternalName": "/Lotus/Powersuits/Pacifist/PacifistFistAugmentCard",
+      "Icon": "ReactiveStorm.png",
+      "CodexSecret": false
+    },
+    "Volatile Variant": {
+      "Transmutable": false,
+      "Type": "Sporothrix",
+      "Description": "Shots have +3 Punch Through and barbs explode instantly. Barbs that strike enemies directly have +4m radius and +50% Status Chance.",
+      "Link": "Volatile Variant",
+      "BaseDrain": 2,
+      "MaxRank": 5,
+      "Tradable": true,
+      "Rarity": "Rare",
+      "Image": "VolatileVariantMod.png",
+      "Name": "Volatile Variant",
+      "Introduced": "34.0.8",
+      "Polarity": "Madurai",
+      "InternalName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveSporothrixAugmentMod",
+      "Icon": "VolatileVariant.jpg",
       "CodexSecret": false
     },
     "Furor": {
@@ -12778,22 +12818,22 @@
       "Icon": "Furor.png",
       "CodexSecret": false
     },
-    "Reactive Storm": {
+    "Whipclaw": {
       "Transmutable": false,
-      "Type": "Baruuk",
-      "Description": "Serene Storm Augment: Desert Wind is granted +250% Status Chance and changes its damage type to match enemy weaknesses.",
-      "Link": "Reactive Storm",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
-      "Rarity": "Rare",
-      "Polarity": "Zenurik",
-      "Image": "ReactiveStormMod.png",
-      "Name": "Reactive Storm",
-      "Introduced": "27.1",
+      "Type": "Whipclaw",
+      "Description": "Stance: Send enemies reeling with a deafening whipcrack. Stats are boosted by the equipped mods on Whipclaw.",
+      "Link": "Whipclaw (Stance)",
+      "Tradable": false,
+      "BaseDrain": 0,
       "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Pacifist/PacifistFistAugmentCard",
-      "Icon": "ReactiveStorm.png",
+      "Rarity": "Common",
+      "NotUpgradable": true,
+      "Image": "WhipclawStanceMod.png",
+      "Name": "Whipclaw",
+      "Introduced": "38.5",
+      "Polarity": "Zenurik",
+      "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/KhoraWhipclawMeleeTree",
+      "Icon": "WhipclawModx256.png",
       "CodexSecret": false
     },
     "Infected Clip": {
@@ -12872,25 +12912,29 @@
       "InternalName": "/Lotus/Powersuits/Gyre/GyreSphereAugmentCard",
       "CodexSecret": false
     },
-    "Voltaic Strike": {
-      "Transmutable": false,
-      "Type": "Melee",
-      "Description": "+60% <DT_ELECTRICITY_COLOR>Electricity\r\n+60% Status Chance",
-      "Link": "Voltaic Strike",
+    "Weeping Wounds": {
+      "Description": "+40% Status Chance per Combo Multiplier",
       "UpgradeTypes": [
-        "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
         "WEAPON_PROC_CHANCE"
       ],
+      "MaxRank": 5,
+      "Image": "WeepingWoundsMod.png",
+      "Introduced": "18.4.1",
+      "Icon": "WeepingWounds.png",
+      "Transmutable": false,
+      "Type": "Melee",
+      "Rarity": "Uncommon",
+      "Link": "Weeping Wounds",
       "BaseDrain": 4,
-      "MaxRank": 3,
-      "Tradable": true,
-      "Rarity": "Rare",
-      "Image": "VoltaicStrikeMod.png",
-      "Name": "Voltaic Strike",
-      "Introduced": "12.4",
       "Polarity": "Madurai",
-      "InternalName": "/Lotus/Upgrades/Mods/Melee/DualStat/ElectEventMeleeMod",
-      "Icon": "VoltaicStrike.png",
+      "Name": "Weeping Wounds",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/Melee/Event/ComboStatusChanceMod",
+      "IncompatibilityTags": [
+        "POWER_WEAPON",
+        "SENTINEL_WEAPON",
+        "HOUND_WEAPON"
+      ],
       "CodexSecret": false
     },
     "Controlled Slide": {
@@ -12932,47 +12976,40 @@
       "InternalName": "/Lotus/Types/Sentinels/SentinelPrecepts/SentinelAttack",
       "CodexSecret": false
     },
-    "Whipclaw": {
+    "Waveband Disruptor": {
       "Transmutable": false,
-      "Type": "Whipclaw",
-      "Description": "Stance: Send enemies reeling with a deafening whipcrack. Stats are boosted by the equipped mods on Whipclaw.",
-      "Link": "Whipclaw (Stance)",
-      "Tradable": false,
-      "BaseDrain": 0,
-      "MaxRank": 3,
-      "Rarity": "Common",
-      "NotUpgradable": true,
-      "Image": "WhipclawStanceMod.png",
-      "Name": "Whipclaw",
-      "Introduced": "38.5",
-      "Polarity": "Zenurik",
-      "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/KhoraWhipclawMeleeTree",
-      "Icon": "WhipclawModx256.png",
+      "Type": "Plexus",
+      "Description": "+51% chance for Turret Critical Hits to ignore enemy Shields",
+      "Link": "Waveband Disruptor",
+      "BaseDrain": 4,
+      "MaxRank": 5,
+      "Tradable": true,
+      "Rarity": "Uncommon",
+      "Image": "WavebandDisruptorMod.png",
+      "Name": "Waveband Disruptor",
+      "Introduced": "29.10",
+      "Polarity": "Madurai",
+      "InternalName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanCritBypassShieldTurret",
+      "Icon": "WavebandDisruptor.png",
       "CodexSecret": false
     },
-    "Weeping Wounds": {
-      "Description": "+40% Status Chance per Combo Multiplier",
-      "UpgradeTypes": [
-        "WEAPON_PROC_CHANCE"
-      ],
-      "MaxRank": 5,
-      "Image": "WeepingWoundsMod.png",
-      "Introduced": "18.4.1",
-      "Icon": "WeepingWounds.png",
+    "Warrior's Rest": {
+      "Description": "Passive Augment: Umbra's Ability Strength increases by +15% but he no longer fights independently alongside his Operator.",
+      "IsExilus": true,
+      "IsAbilityAugment": true,
+      "Image": "Warrior'sRestMod.png",
+      "Introduced": "35.5",
+      "InternalName": "/Lotus/Powersuits/Excalibur/ExcaliburUmbraPassiveAugmentCard",
       "Transmutable": false,
-      "Type": "Melee",
-      "Rarity": "Uncommon",
-      "Link": "Weeping Wounds",
-      "BaseDrain": 4,
-      "Polarity": "Madurai",
-      "Name": "Weeping Wounds",
+      "Type": "Excalibur Umbra",
+      "Rarity": "Rare",
+      "Link": "Warrior's Rest",
+      "BaseDrain": 2,
+      "Polarity": "Zenurik",
+      "Name": "Warrior's Rest",
       "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Melee/Event/ComboStatusChanceMod",
-      "IncompatibilityTags": [
-        "POWER_WEAPON",
-        "SENTINEL_WEAPON",
-        "HOUND_WEAPON"
-      ],
+      "Icon": "Warrior'sRest.jpg",
+      "MaxRank": 5,
       "CodexSecret": false
     },
     "Necramech Thrusters": {
@@ -12995,59 +13032,60 @@
       "Icon": "NecramechThrusters.png",
       "CodexSecret": false
     },
-    "Waveband Disruptor": {
+    "Warrior": {
+      "Transmutable": false,
+      "Type": "Wyrm",
+      "Description": "Sentinel will attack the first visible enemy within 30m.",
+      "Link": "Warrior",
+      "_IgnoreEntry": true,
+      "BaseDrain": 0,
+      "MaxRank": 5,
+      "Tradable": false,
+      "Rarity": "Common",
+      "Image": "WarriorMod.png",
+      "Name": "Warrior",
+      "Introduced": "7",
+      "Polarity": "Penjaga",
+      "InternalName": "/Lotus/Types/Sentinels/SentinelPrecepts/Warrior",
+      "Icon": "Warrior.png",
+      "CodexSecret": false
+    },
+    "Caustic Trigger": {
+      "Transmutable": false,
+      "Type": "Rifle",
+      "Description": "+60% <DT_CORROSIVE_COLOR>Corrosive\r\n+40% Fire Rate",
+      "Link": "Caustic Trigger",
+      "UpgradeTypes": [
+        "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
+        "WEAPON_FIRE_RATE"
+      ],
+      "BaseDrain": 4,
+      "MaxRank": 3,
+      "Tradable": true,
+      "Rarity": "Rare",
+      "Image": "CausticTriggerMod.png",
+      "Name": "Caustic Trigger",
+      "Introduced": "45",
+      "Polarity": "Madurai",
+      "InternalName": "/Lotus/Upgrades/Mods/Rifle/DualStat/CorrosiveFireRateRifleMod",
+      "Icon": "CausticTrigger.jpg",
+      "CodexSecret": false
+    },
+    "Warhead": {
       "Transmutable": false,
       "Type": "Plexus",
-      "Description": "+51% chance for Turret Critical Hits to ignore enemy Shields",
-      "Link": "Waveband Disruptor",
-      "BaseDrain": 4,
-      "MaxRank": 5,
+      "Description": "+100% Ordnance Damage",
+      "Link": "Warhead (Mod)",
+      "BaseDrain": 6,
+      "MaxRank": 10,
       "Tradable": true,
       "Rarity": "Uncommon",
-      "Image": "WavebandDisruptorMod.png",
-      "Name": "Waveband Disruptor",
-      "Introduced": "29.10",
+      "Image": "WarheadMod.png",
+      "Name": "Warhead",
+      "Introduced": "27.0",
       "Polarity": "Madurai",
-      "InternalName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanCritBypassShieldTurret",
-      "Icon": "WavebandDisruptor.png",
-      "CodexSecret": false
-    },
-    "Turbo Protect": {
-      "Description": "Gain 10% Disinfection and 25% chance to drop an Antivirus mod",
-      "Class": "Potency",
-      "MaxRank": 3,
-      "NotUpgradable": true,
-      "Image": "TurboProtectMod.png",
-      "Introduced": "38.5",
-      "Icon": "TurboProtect.jpg",
-      "Transmutable": true,
-      "Type": "Parazon",
-      "Rarity": "Rare",
-      "Link": "Turbo Protect",
-      "BaseDrain": 0,
-      "Polarity": "Universal",
-      "Name": "Turbo Protect",
-      "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusAndSpeedOnUseMod",
-      "CodexSecret": false
-    },
-    "Warrior's Rest": {
-      "Description": "Passive Augment: Umbra's Ability Strength increases by +15% but he no longer fights independently alongside his Operator.",
-      "IsExilus": true,
-      "IsAbilityAugment": true,
-      "Image": "Warrior'sRestMod.png",
-      "Introduced": "35.5",
-      "InternalName": "/Lotus/Powersuits/Excalibur/ExcaliburUmbraPassiveAugmentCard",
-      "Transmutable": false,
-      "Type": "Excalibur Umbra",
-      "Rarity": "Rare",
-      "Link": "Warrior's Rest",
-      "BaseDrain": 2,
-      "Polarity": "Zenurik",
-      "Name": "Warrior's Rest",
-      "Tradable": true,
-      "Icon": "Warrior'sRest.jpg",
-      "MaxRank": 5,
+      "InternalName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanOrdnanceDamage",
+      "Icon": "WarheadModIcon.png",
       "CodexSecret": false
     },
     "Power of Three": {
@@ -13072,22 +13110,22 @@
       ],
       "CodexSecret": false
     },
-    "Warrior": {
+    "Warding Thurible": {
       "Transmutable": false,
-      "Type": "Wyrm",
-      "Description": "Sentinel will attack the first visible enemy within 30m.",
-      "Link": "Warrior",
-      "_IgnoreEntry": true,
-      "BaseDrain": 0,
-      "MaxRank": 5,
-      "Tradable": false,
-      "Rarity": "Common",
-      "Image": "WarriorMod.png",
-      "Name": "Warrior",
-      "Introduced": "7",
-      "Polarity": "Penjaga",
-      "InternalName": "/Lotus/Types/Sentinels/SentinelPrecepts/Warrior",
-      "Icon": "Warrior.png",
+      "Type": "Harrow",
+      "Description": "Thurible Augment: Allies in range take 50% less Damage while channeling Thurible and grant 1.0 additional Energy charge whenever damaged.",
+      "Link": "Warding Thurible",
+      "Tradable": true,
+      "BaseDrain": 6,
+      "IsAbilityAugment": true,
+      "Rarity": "Rare",
+      "Polarity": "Zenurik",
+      "Image": "WardingThuribleMod.png",
+      "Name": "Warding Thurible",
+      "Introduced": "23.0.6",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/Priest/PriestRavageAugmentCard",
+      "Icon": "WardingThurible.png",
       "CodexSecret": false
     },
     "Tek Gravity": {
@@ -13155,21 +13193,23 @@
       ],
       "CodexSecret": true
     },
-    "Warhead": {
+    "Ward Recovery": {
+      "Description": "Warding Halo Augment: 50% of the casting cost returned based on how much protection is left.",
+      "Conclave": true,
+      "IsAbilityAugment": true,
+      "Image": "WardRecoveryMod.png",
+      "Introduced": "18.5",
+      "Icon": "WardRecovery.png",
       "Transmutable": false,
-      "Type": "Plexus",
-      "Description": "+100% Ordnance Damage",
-      "Link": "Warhead (Mod)",
+      "Type": "Nezha",
+      "Rarity": "Rare",
+      "Link": "Ward Recovery",
       "BaseDrain": 6,
-      "MaxRank": 10,
+      "Polarity": "Zenurik",
+      "Name": "Ward Recovery",
       "Tradable": true,
-      "Rarity": "Uncommon",
-      "Image": "WarheadMod.png",
-      "Name": "Warhead",
-      "Introduced": "27.0",
-      "Polarity": "Madurai",
-      "InternalName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanOrdnanceDamage",
-      "Icon": "WarheadModIcon.png",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/Nezha/NezhaSashPvPAugmentCard",
       "CodexSecret": false
     },
     "Indomitable Matrix": {
@@ -13189,22 +13229,24 @@
       "Icon": "IndomitableMatrix.png",
       "CodexSecret": false
     },
-    "Warding Thurible": {
-      "Transmutable": false,
-      "Type": "Harrow",
-      "Description": "Thurible Augment: Allies in range take 50% less Damage while channeling Thurible and grant 1.0 additional Energy charge whenever damaged.",
-      "Link": "Warding Thurible",
+    "Vulpine Mask": {
+      "Transmutable": true,
+      "Type": "Rapiers",
+      "Description": "Swift cuts, lancing strikes.",
+      "Link": "Vulpine Mask",
       "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
+      "BaseDrain": -2,
+      "CompatibilityTags": [
+        "RAPIER_STANCE"
+      ],
       "Rarity": "Rare",
-      "Polarity": "Zenurik",
-      "Image": "WardingThuribleMod.png",
-      "Name": "Warding Thurible",
-      "Introduced": "23.0.6",
+      "Polarity": "Naramon",
+      "Image": "VulpineMaskMod.png",
+      "Name": "Vulpine Mask",
+      "Introduced": "18.3",
       "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Priest/PriestRavageAugmentCard",
-      "Icon": "WardingThurible.png",
+      "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/RapierCmbOneMeleeTree",
+      "Icon": "VulpineMask.png",
       "CodexSecret": false
     },
     "Nira's Contempt": {
@@ -13310,23 +13352,30 @@
       "InternalName": "/Lotus/Powersuits/Trinity/LinkAugmentCard",
       "CodexSecret": false
     },
-    "Ward Recovery": {
-      "Description": "Warding Halo Augment: 50% of the casting cost returned based on how much protection is left.",
-      "Conclave": true,
-      "IsAbilityAugment": true,
-      "Image": "WardRecoveryMod.png",
-      "Introduced": "18.5",
-      "Icon": "WardRecovery.png",
+    "Vulcan Blitz": {
+      "Description": "Enemies explode on death, dealing 300 <DT_EXPLOSION_COLOR>Blast Damage (+60% Enemy Max Health) in a 6m radius.",
+      "UpgradeTypes": [
+        "WEAPON_CORPSE_EXPLODE_DAMAGE",
+        "WEAPON_CORPSE_EXPLODE_DAMAGE_ENEMY_HEALTH_PCT",
+        "WEAPON_CORPSE_EXPLODE_RADIUS"
+      ],
+      "MaxRank": 5,
+      "Image": "VulcanBlitzMod.png",
+      "Introduced": "18.10",
+      "Icon": "VulcanBlitz.png",
       "Transmutable": false,
-      "Type": "Nezha",
-      "Rarity": "Rare",
-      "Link": "Ward Recovery",
-      "BaseDrain": 6,
-      "Polarity": "Zenurik",
-      "Name": "Ward Recovery",
+      "Type": "Jat Kittag",
+      "Rarity": "Uncommon",
+      "Link": "Vulcan Blitz",
+      "BaseDrain": 4,
+      "Polarity": "Madurai",
+      "Name": "Vulcan Blitz",
       "Tradable": true,
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Nezha/NezhaSashPvPAugmentCard",
+      "IncompatibilityTags": [
+        "POWER_WEAPON"
+      ],
+      "InternalName": "/Lotus/Upgrades/Mods/Melee/Event/ProjectNightwatch/JatKittagNightwatchMod",
+      "IsWeaponAugment": true,
       "CodexSecret": false
     },
     "Hydraulic Chamber": {
@@ -13382,24 +13431,24 @@
       ],
       "CodexSecret": true
     },
-    "Vulpine Mask": {
-      "Transmutable": true,
-      "Type": "Rapiers",
-      "Description": "Swift cuts, lancing strikes.",
-      "Link": "Vulpine Mask",
+    "Votive Onslaught": {
+      "Transmutable": false,
+      "Type": "Warfans",
+      "Description": "Precise, focused arcs and cuts not hampered by pity.",
+      "Link": "Votive Onslaught",
       "Tradable": true,
       "BaseDrain": -2,
       "CompatibilityTags": [
-        "RAPIER_STANCE"
+        "WARFAN_STANCE"
       ],
       "Rarity": "Rare",
       "Polarity": "Naramon",
-      "Image": "VulpineMaskMod.png",
-      "Name": "Vulpine Mask",
-      "Introduced": "18.3",
+      "Image": "VotiveOnslaughtMod.png",
+      "Name": "Votive Onslaught",
+      "Introduced": "29.10",
       "MaxRank": 3,
-      "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/RapierCmbOneMeleeTree",
-      "Icon": "VulpineMask.png",
+      "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/WarfanCmbTwoMeleeTree",
+      "Icon": "VotiveOnslaught.png",
       "CodexSecret": false
     },
     "Recuperate": {
@@ -13472,30 +13521,27 @@
       ],
       "CodexSecret": false
     },
-    "Vulcan Blitz": {
-      "Description": "Enemies explode on death, dealing 300 <DT_EXPLOSION_COLOR>Blast Damage (+60% Enemy Max Health) in a 6m radius.",
+    "Diamond Skin": {
+      "Description": "+45% <DT_RADIATION_COLOR>Radiation Resistance",
       "UpgradeTypes": [
-        "WEAPON_CORPSE_EXPLODE_DAMAGE",
-        "WEAPON_CORPSE_EXPLODE_DAMAGE_ENEMY_HEALTH_PCT",
-        "WEAPON_CORPSE_EXPLODE_RADIUS"
+        "AVATAR_DAMAGE_TAKEN"
       ],
       "MaxRank": 5,
-      "Image": "VulcanBlitzMod.png",
-      "Introduced": "18.10",
-      "Icon": "VulcanBlitz.png",
-      "Transmutable": false,
-      "Type": "Jat Kittag",
+      "Image": "DiamondSkinMod.png",
+      "Introduced": "8",
+      "InternalName": "/Lotus/Upgrades/Mods/Warframe/AvatarDamageResistanceLaser",
+      "Transmutable": true,
+      "Type": "Warframe",
       "Rarity": "Uncommon",
-      "Link": "Vulcan Blitz",
+      "Link": "Diamond Skin",
       "BaseDrain": 4,
-      "Polarity": "Madurai",
-      "Name": "Vulcan Blitz",
+      "Polarity": "Vazarin",
+      "Name": "Diamond Skin",
       "Tradable": true,
-      "IncompatibilityTags": [
-        "POWER_WEAPON"
+      "Icon": "DiamondSkin.png",
+      "Incompatible": [
+        "Flawed Diamond Skin"
       ],
-      "InternalName": "/Lotus/Upgrades/Mods/Melee/Event/ProjectNightwatch/JatKittagNightwatchMod",
-      "IsWeaponAugment": true,
       "CodexSecret": false
     },
     "Stand Ground": {
@@ -13519,24 +13565,23 @@
       "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Melee/AbilityDamageBlockMod",
       "CodexSecret": false
     },
-    "Votive Onslaught": {
-      "Transmutable": false,
-      "Type": "Warfans",
-      "Description": "Precise, focused arcs and cuts not hampered by pity.",
-      "Link": "Votive Onslaught",
-      "Tradable": true,
-      "BaseDrain": -2,
-      "CompatibilityTags": [
-        "WARFAN_STANCE"
-      ],
-      "Rarity": "Rare",
-      "Polarity": "Naramon",
-      "Image": "VotiveOnslaughtMod.png",
-      "Name": "Votive Onslaught",
-      "Introduced": "29.10",
+    "Vome": {
+      "Description": "To cosmic madness laws submit\r\n\r\nThough stalwart minds entreat",
+      "Class": "Requiem",
       "MaxRank": 3,
-      "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/WarfanCmbTwoMeleeTree",
-      "Icon": "VotiveOnslaught.png",
+      "NotUpgradable": true,
+      "Image": "VomeMod.png",
+      "Introduced": "26",
+      "Icon": "Vome.png",
+      "Transmutable": true,
+      "Type": "Parazon",
+      "Rarity": "Rare",
+      "Link": "Vome",
+      "BaseDrain": 0,
+      "Polarity": "Universal",
+      "Name": "Vome",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/Immortal/ImmortalFourMod",
       "CodexSecret": false
     },
     "Stand United": {
@@ -13580,27 +13625,25 @@
       "InternalName": "/Lotus/Upgrades/Mods/Sets/Vigilante/PrimaryVigilanteArmamentsMod",
       "CodexSecret": false
     },
-    "Diamond Skin": {
-      "Description": "+45% <DT_RADIATION_COLOR>Radiation Resistance",
+    "Voltaic Strike": {
+      "Transmutable": false,
+      "Type": "Melee",
+      "Description": "+60% <DT_ELECTRICITY_COLOR>Electricity\r\n+60% Status Chance",
+      "Link": "Voltaic Strike",
       "UpgradeTypes": [
-        "AVATAR_DAMAGE_TAKEN"
+        "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
+        "WEAPON_PROC_CHANCE"
       ],
-      "MaxRank": 5,
-      "Image": "DiamondSkinMod.png",
-      "Introduced": "8",
-      "InternalName": "/Lotus/Upgrades/Mods/Warframe/AvatarDamageResistanceLaser",
-      "Transmutable": true,
-      "Type": "Warframe",
-      "Rarity": "Uncommon",
-      "Link": "Diamond Skin",
       "BaseDrain": 4,
-      "Polarity": "Vazarin",
-      "Name": "Diamond Skin",
+      "MaxRank": 3,
       "Tradable": true,
-      "Icon": "DiamondSkin.png",
-      "Incompatible": [
-        "Flawed Diamond Skin"
-      ],
+      "Rarity": "Rare",
+      "Image": "VoltaicStrikeMod.png",
+      "Name": "Voltaic Strike",
+      "Introduced": "12.4",
+      "Polarity": "Madurai",
+      "InternalName": "/Lotus/Upgrades/Mods/Melee/DualStat/ElectEventMeleeMod",
+      "Icon": "VoltaicStrike.png",
       "CodexSecret": false
     },
     "Galvanized Aptitude": {
@@ -13632,42 +13675,6 @@
       ],
       "CodexSecret": false
     },
-    "Vome": {
-      "Description": "To cosmic madness laws submit\r\n\r\nThough stalwart minds entreat",
-      "Class": "Requiem",
-      "MaxRank": 3,
-      "NotUpgradable": true,
-      "Image": "VomeMod.png",
-      "Introduced": "26",
-      "Icon": "Vome.png",
-      "Transmutable": true,
-      "Type": "Parazon",
-      "Rarity": "Rare",
-      "Link": "Vome",
-      "BaseDrain": 0,
-      "Polarity": "Universal",
-      "Name": "Vome",
-      "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Immortal/ImmortalFourMod",
-      "CodexSecret": false
-    },
-    "Whiplash Mine": {
-      "Transmutable": false,
-      "Type": "MOA",
-      "Description": "Deploys a tether mine snaring all enemies in a 20m. After 3s, all enemies still in range get pulled to the mine.",
-      "Link": "Whiplash Mine",
-      "BaseDrain": 2,
-      "MaxRank": 3,
-      "Tradable": true,
-      "Rarity": "Common",
-      "Image": "WhiplashMineMod.png",
-      "Name": "Whiplash Mine",
-      "Introduced": "24",
-      "Polarity": "Penjaga",
-      "InternalName": "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetPrecept/MoaTetherVaccumMinePrecept",
-      "Icon": "WhiplashMine.png",
-      "CodexSecret": false
-    },
     "Mesmer Shield": {
       "Description": "Mesmer Skin Augment: Revenant receives +50% Mesmer Skin Strength and allies within Affinity Range are granted a maximum of 5 charges.",
       "Conclave": false,
@@ -13687,6 +13694,41 @@
       "IsFlawed": false,
       "IsExilus": false,
       "InternalName": "/Lotus/Powersuits/Revenant/RevenantSentientAugmentCard"
+    },
+    "Whiplash Mine": {
+      "Transmutable": false,
+      "Type": "MOA",
+      "Description": "Deploys a tether mine snaring all enemies in a 20m. After 3s, all enemies still in range get pulled to the mine.",
+      "Link": "Whiplash Mine",
+      "BaseDrain": 2,
+      "MaxRank": 3,
+      "Tradable": true,
+      "Rarity": "Common",
+      "Image": "WhiplashMineMod.png",
+      "Name": "Whiplash Mine",
+      "Introduced": "24",
+      "Polarity": "Penjaga",
+      "InternalName": "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetPrecept/MoaTetherVaccumMinePrecept",
+      "Icon": "WhiplashMine.png",
+      "CodexSecret": false
+    },
+    "Volatile Recompense": {
+      "Transmutable": false,
+      "Type": "Kullervo",
+      "Description": "Recompense Augment: Daggers whirl in a ring around Kullervo for 25s, slashing nearby foes and dealing <DT_EXPLOSION_COLOR>Blast Damage and Status Effect before returning to the ring.",
+      "Link": "Volatile Recompense",
+      "Tradable": true,
+      "BaseDrain": 6,
+      "IsAbilityAugment": true,
+      "Rarity": "Rare",
+      "Polarity": "Zenurik",
+      "Image": "VolatileRecompenseMod.png",
+      "Name": "Volatile Recompense",
+      "Introduced": "39",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/PaxDuviricus/PaxBladesAugmentCard",
+      "Icon": "VolatileRecompense.jpg",
+      "CodexSecret": false
     },
     "Enduring Affliction": {
       "Transmutable": false,
@@ -13724,41 +13766,6 @@
       "Polarity": "Naramon",
       "Icon": "AeroAgility.png",
       "InternalName": "/Lotus/Upgrades/Mods/Sets/Hawk/HawkModB",
-      "CodexSecret": false
-    },
-    "Volatile Variant": {
-      "Transmutable": false,
-      "Type": "Sporothrix",
-      "Description": "Shots have +3 Punch Through and barbs explode instantly. Barbs that strike enemies directly have +4m radius and +50% Status Chance.",
-      "Link": "Volatile Variant",
-      "BaseDrain": 2,
-      "MaxRank": 5,
-      "Tradable": true,
-      "Rarity": "Rare",
-      "Image": "VolatileVariantMod.png",
-      "Name": "Volatile Variant",
-      "Introduced": "34.0.8",
-      "Polarity": "Madurai",
-      "InternalName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveSporothrixAugmentMod",
-      "Icon": "VolatileVariant.jpg",
-      "CodexSecret": false
-    },
-    "Volatile Recompense": {
-      "Transmutable": false,
-      "Type": "Kullervo",
-      "Description": "Recompense Augment: Daggers whirl in a ring around Kullervo for 25s, slashing nearby foes and dealing <DT_EXPLOSION_COLOR>Blast Damage and Status Effect before returning to the ring.",
-      "Link": "Volatile Recompense",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
-      "Rarity": "Rare",
-      "Polarity": "Zenurik",
-      "Image": "VolatileRecompenseMod.png",
-      "Name": "Volatile Recompense",
-      "Introduced": "39",
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/PaxDuviricus/PaxBladesAugmentCard",
-      "Icon": "VolatileRecompense.jpg",
       "CodexSecret": false
     },
     "Volatile Quick Return": {
@@ -13843,6 +13850,57 @@
       "Icon": "VoidCloak.png",
       "CodexSecret": false
     },
+    "Vitality": {
+      "Description": "+100% Health",
+      "UpgradeTypes": [
+        "AVATAR_HEALTH_MAX"
+      ],
+      "MaxRank": 10,
+      "Image": "VitalityMod.png",
+      "Introduced": "0",
+      "Icon": "Vitality.png",
+      "Transmutable": true,
+      "Type": "Warframe",
+      "Rarity": "Common",
+      "Link": "Vitality",
+      "BaseDrain": 2,
+      "Polarity": "Vazarin",
+      "Name": "Vitality",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/Warframe/AvatarHealthMaxMod",
+      "Incompatible": [
+        "Archon Vitality",
+        "Umbral Vitality",
+        "Flawed Vitality",
+        "Parasitic Vitality"
+      ],
+      "CodexSecret": false
+    },
+    "Vital Systems Bypass": {
+      "Description": "+1 Health Regen/s\r\n+50% Shield Recharge Delay",
+      "Conclave": true,
+      "UpgradeTypes": [
+        "AVATAR_HEAL_RATE",
+        "AVATAR_SHIELD_RECHARGE_RATE"
+      ],
+      "MaxRank": 3,
+      "Image": "VitalSystemsBypassMod.png",
+      "Introduced": "17.2",
+      "Icon": "VitalSystemsBypass.png",
+      "Transmutable": false,
+      "Type": "Warframe",
+      "Rarity": "Rare",
+      "Link": "Vital Systems Bypass",
+      "BaseDrain": 10,
+      "Polarity": "Naramon",
+      "Name": "Vital Systems Bypass",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Warframe/HealthRegenLongerShieldRecharge",
+      "IncompatibilityTags": [
+        "SANDMAN"
+      ],
+      "CodexSecret": false
+    },
     "Amalgam Daikyu Target Acquired": {
       "Description": "+75% to Headshot Multiplier\r\n+3% Life Steal on Nikanas<LINE_SEPARATOR>60% chance to pickup used arrows.",
       "Class": "Amalgam",
@@ -13870,30 +13928,23 @@
       "IsWeaponAugment": true,
       "CodexSecret": false
     },
-    "Vitality": {
-      "Description": "+100% Health",
-      "UpgradeTypes": [
-        "AVATAR_HEALTH_MAX"
-      ],
-      "MaxRank": 10,
-      "Image": "VitalityMod.png",
-      "Introduced": "0",
-      "Icon": "Vitality.png",
+    "Soft Safe": {
+      "Description": "Keeping software safe by ALWAYS WATCHING",
+      "Class": "Antivirus",
+      "MaxRank": 3,
+      "NotUpgradable": true,
+      "Image": "SoftSafeMod.png",
+      "Introduced": "38.5",
+      "Icon": "SoftSafe.png",
       "Transmutable": true,
-      "Type": "Warframe",
-      "Rarity": "Common",
-      "Link": "Vitality",
-      "BaseDrain": 2,
-      "Polarity": "Vazarin",
-      "Name": "Vitality",
+      "Type": "Parazon",
+      "Rarity": "Rare",
+      "Link": "Soft Safe",
+      "BaseDrain": 0,
+      "Polarity": "Universal",
+      "Name": "Soft Safe",
       "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Warframe/AvatarHealthMaxMod",
-      "Incompatible": [
-        "Archon Vitality",
-        "Umbral Vitality",
-        "Flawed Vitality",
-        "Parasitic Vitality"
-      ],
+      "InternalName": "/Lotus/Upgrades/Mods/Immortal/AntivirusSixMod",
       "CodexSecret": false
     },
     "Flawed Split Chamber": {
@@ -13921,50 +13972,6 @@
         "Galvanized Chamber"
       ],
       "CodexSecret": true
-    },
-    "Vital Systems Bypass": {
-      "Description": "+1 Health Regen/s\r\n+50% Shield Recharge Delay",
-      "Conclave": true,
-      "UpgradeTypes": [
-        "AVATAR_HEAL_RATE",
-        "AVATAR_SHIELD_RECHARGE_RATE"
-      ],
-      "MaxRank": 3,
-      "Image": "VitalSystemsBypassMod.png",
-      "Introduced": "17.2",
-      "Icon": "VitalSystemsBypass.png",
-      "Transmutable": false,
-      "Type": "Warframe",
-      "Rarity": "Rare",
-      "Link": "Vital Systems Bypass",
-      "BaseDrain": 10,
-      "Polarity": "Naramon",
-      "Name": "Vital Systems Bypass",
-      "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Warframe/HealthRegenLongerShieldRecharge",
-      "IncompatibilityTags": [
-        "SANDMAN"
-      ],
-      "CodexSecret": false
-    },
-    "Soft Safe": {
-      "Description": "Keeping software safe by ALWAYS WATCHING",
-      "Class": "Antivirus",
-      "MaxRank": 3,
-      "NotUpgradable": true,
-      "Image": "SoftSafeMod.png",
-      "Introduced": "38.5",
-      "Icon": "SoftSafe.png",
-      "Transmutable": true,
-      "Type": "Parazon",
-      "Rarity": "Rare",
-      "Link": "Soft Safe",
-      "BaseDrain": 0,
-      "Polarity": "Universal",
-      "Name": "Soft Safe",
-      "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Immortal/AntivirusSixMod",
-      "CodexSecret": false
     },
     "Virulent Scourge": {
       "Transmutable": false,
@@ -14002,6 +14009,49 @@
       "Polarity": "Penjaga",
       "InternalName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedKavatViralQuillsPrecept",
       "Icon": "ViralQuills.png",
+      "CodexSecret": false
+    },
+    "Vile Precision": {
+      "Description": "-90% Weapon Recoil\r\n-36% Fire Rate (x2 for Bows)",
+      "IsExilus": true,
+      "UpgradeTypes": [
+        "WEAPON_RECOIL",
+        "WEAPON_FIRE_RATE"
+      ],
+      "MaxRank": 5,
+      "Image": "VilePrecisionMod.png",
+      "Introduced": "10.3",
+      "Icon": "VilePrecision.png",
+      "Transmutable": false,
+      "Type": "Rifle",
+      "Rarity": "Rare",
+      "Link": "Vile Precision",
+      "BaseDrain": 4,
+      "Polarity": "Naramon",
+      "Name": "Vile Precision",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/Rifle/DualStat/CorruptedRecoilFireRateRifle",
+      "CodexSecret": false
+    },
+    "Vile Acceleration": {
+      "Transmutable": false,
+      "Type": "Rifle",
+      "Description": "+90% Fire Rate (x2 for Bows)\r\n-15% Damage",
+      "Link": "Vile Acceleration",
+      "UpgradeTypes": [
+        "WEAPON_FIRE_RATE",
+        "WEAPON_DAMAGE_AMOUNT"
+      ],
+      "BaseDrain": 4,
+      "MaxRank": 5,
+      "Tradable": true,
+      "Rarity": "Rare",
+      "Image": "VileAccelerationMod.png",
+      "Name": "Vile Acceleration",
+      "Introduced": "15",
+      "Polarity": "Naramon",
+      "InternalName": "/Lotus/Upgrades/Mods/Rifle/DualStat/CorruptedFireRateDamageRifle",
+      "Icon": "VileAcceleration.png",
       "CodexSecret": false
     },
     "Bane of Grineer": {
@@ -14096,26 +14146,21 @@
       ],
       "CodexSecret": false
     },
-    "Vile Precision": {
-      "Description": "-90% Weapon Recoil\r\n-36% Fire Rate (x2 for Bows)",
-      "IsExilus": true,
-      "UpgradeTypes": [
-        "WEAPON_RECOIL",
-        "WEAPON_FIRE_RATE"
-      ],
-      "MaxRank": 5,
-      "Image": "VilePrecisionMod.png",
-      "Introduced": "10.3",
-      "Icon": "VilePrecision.png",
+    "Vigorous Swap": {
       "Transmutable": false,
-      "Type": "Rifle",
-      "Rarity": "Rare",
-      "Link": "Vile Precision",
-      "BaseDrain": 4,
-      "Polarity": "Naramon",
-      "Name": "Vile Precision",
+      "Type": "Warframe",
+      "Description": "On Equip:\r\n+165% Damage for 3s",
+      "Link": "Vigorous Swap",
+      "BaseDrain": 2,
+      "MaxRank": 10,
       "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Rifle/DualStat/CorruptedRecoilFireRateRifle",
+      "Rarity": "Rare",
+      "Image": "VigorousSwapMod.png",
+      "Name": "Vigorous Swap",
+      "Introduced": "23.10",
+      "Polarity": "Naramon",
+      "InternalName": "/Lotus/Upgrades/Mods/Warframe/AvatarHolsterDamageMod",
+      "Icon": "VigorousSwap.png",
       "CodexSecret": false
     },
     "Ion Infusion": {
@@ -14164,44 +14209,6 @@
       ],
       "CodexSecret": false
     },
-    "Vile Acceleration": {
-      "Transmutable": false,
-      "Type": "Rifle",
-      "Description": "+90% Fire Rate (x2 for Bows)\r\n-15% Damage",
-      "Link": "Vile Acceleration",
-      "UpgradeTypes": [
-        "WEAPON_FIRE_RATE",
-        "WEAPON_DAMAGE_AMOUNT"
-      ],
-      "BaseDrain": 4,
-      "MaxRank": 5,
-      "Tradable": true,
-      "Rarity": "Rare",
-      "Image": "VileAccelerationMod.png",
-      "Name": "Vile Acceleration",
-      "Introduced": "15",
-      "Polarity": "Naramon",
-      "InternalName": "/Lotus/Upgrades/Mods/Rifle/DualStat/CorruptedFireRateDamageRifle",
-      "Icon": "VileAcceleration.png",
-      "CodexSecret": false
-    },
-    "Vigorous Swap": {
-      "Transmutable": false,
-      "Type": "Warframe",
-      "Description": "On Equip:\r\n+165% Damage for 3s",
-      "Link": "Vigorous Swap",
-      "BaseDrain": 2,
-      "MaxRank": 10,
-      "Tradable": true,
-      "Rarity": "Rare",
-      "Image": "VigorousSwapMod.png",
-      "Name": "Vigorous Swap",
-      "Introduced": "23.10",
-      "Polarity": "Naramon",
-      "InternalName": "/Lotus/Upgrades/Mods/Warframe/AvatarHolsterDamageMod",
-      "Icon": "VigorousSwap.png",
-      "CodexSecret": false
-    },
     "Vigilante Vigor": {
       "Description": "+60% Shield Recharge\r\n-30% Shield Recharge Delay",
       "UpgradeTypes": [
@@ -14221,6 +14228,49 @@
       "Tradable": true,
       "Set": "Vigilante Set",
       "InternalName": "/Lotus/Upgrades/Mods/Sets/Vigilante/WarframeVigilanteVigorMod",
+      "CodexSecret": false
+    },
+    "Vigilante Supplies": {
+      "Description": "Converts Secondary ammo pickups to 30% of Ammo Pick Up.",
+      "IsExilus": true,
+      "UpgradeTypes": [
+        "WEAPON_CONVERT_AMMO"
+      ],
+      "MaxRank": 5,
+      "Image": "VigilanteSuppliesMod.png",
+      "Introduced": "22",
+      "Icon": "VigilanteSupplies.png",
+      "Transmutable": false,
+      "Type": "Primary",
+      "Rarity": "Rare",
+      "Link": "Vigilante Supplies",
+      "BaseDrain": 4,
+      "Polarity": "Naramon",
+      "Name": "Vigilante Supplies",
+      "Tradable": true,
+      "Set": "Vigilante Set",
+      "InternalName": "/Lotus/Upgrades/Mods/Sets/Vigilante/PrimaryVigilanteSuppliesMod",
+      "CodexSecret": false
+    },
+    "Vigilante Offense": {
+      "Description": "+1.5 Punch Through",
+      "UpgradeTypes": [
+        "WEAPON_PUNCTURE_DEPTH"
+      ],
+      "MaxRank": 5,
+      "Image": "VigilanteOffenseMod.png",
+      "Introduced": "22",
+      "Icon": "VigilanteOffense.png",
+      "Transmutable": false,
+      "Type": "Primary",
+      "Rarity": "Rare",
+      "Link": "Vigilante Offense",
+      "BaseDrain": 4,
+      "Polarity": "Naramon",
+      "Name": "Vigilante Offense",
+      "Tradable": true,
+      "Set": "Vigilante Set",
+      "InternalName": "/Lotus/Upgrades/Mods/Sets/Vigilante/PrimaryVigilanteOffenseMod",
       "CodexSecret": false
     },
     "Primed Cleanse Corpus": {
@@ -14268,26 +14318,27 @@
       "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPTonfaStanceOne",
       "CodexSecret": false
     },
-    "Vigilante Supplies": {
-      "Description": "Converts Secondary ammo pickups to 30% of Ammo Pick Up.",
-      "IsExilus": true,
+    "Primed Ammo Chain": {
+      "Description": "+165% Ammo Maximum",
       "UpgradeTypes": [
-        "WEAPON_CONVERT_AMMO"
+        "WEAPON_AMMO_MAX"
       ],
-      "MaxRank": 5,
-      "Image": "VigilanteSuppliesMod.png",
-      "Introduced": "22",
-      "Icon": "VigilanteSupplies.png",
+      "MaxRank": 10,
+      "Image": "PrimedAmmoChainMod.png",
+      "Introduced": "41.1.2",
+      "InternalName": "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingRifleAmmoMaxModExpert",
       "Transmutable": false,
-      "Type": "Primary",
-      "Rarity": "Rare",
-      "Link": "Vigilante Supplies",
-      "BaseDrain": 4,
+      "Type": "Archgun",
+      "Rarity": "Legendary",
+      "Link": "Primed Ammo Chain",
+      "BaseDrain": 0,
       "Polarity": "Naramon",
-      "Name": "Vigilante Supplies",
+      "Name": "Primed Ammo Chain",
       "Tradable": true,
-      "Set": "Vigilante Set",
-      "InternalName": "/Lotus/Upgrades/Mods/Sets/Vigilante/PrimaryVigilanteSuppliesMod",
+      "Icon": "AmmoChain.png",
+      "Incompatible": [
+        "Ammo Chain"
+      ],
       "CodexSecret": false
     },
     "Animal Instinct": {
@@ -14335,25 +14386,21 @@
       "InternalName": "/Lotus/Upgrades/Mods/Sets/Hunter/CompanionHunterRecoveryMod",
       "CodexSecret": false
     },
-    "Vigilante Offense": {
-      "Description": "+1.5 Punch Through",
-      "UpgradeTypes": [
-        "WEAPON_PUNCTURE_DEPTH"
-      ],
-      "MaxRank": 5,
-      "Image": "VigilanteOffenseMod.png",
-      "Introduced": "22",
-      "Icon": "VigilanteOffense.png",
+    "Viral Tempest": {
       "Transmutable": false,
-      "Type": "Primary",
-      "Rarity": "Rare",
-      "Link": "Vigilante Offense",
-      "BaseDrain": 4,
-      "Polarity": "Naramon",
-      "Name": "Vigilante Offense",
+      "Type": "Hydroid",
+      "Description": "Tempest Barrage Augment: Each projectile has a 100% chance of inflicting a <DT_VIRAL_COLOR>Viral Status Effect.",
+      "Link": "Viral Tempest",
+      "BaseDrain": 6,
+      "MaxRank": 3,
       "Tradable": true,
-      "Set": "Vigilante Set",
-      "InternalName": "/Lotus/Upgrades/Mods/Sets/Vigilante/PrimaryVigilanteOffenseMod",
+      "Rarity": "Rare",
+      "Image": "ViralTempestMod.png",
+      "Name": "Viral Tempest",
+      "Introduced": "34",
+      "Polarity": "Zenurik",
+      "InternalName": "/Lotus/Powersuits/Pirate/CannonBarrageAugmentCard",
+      "Icon": "ViralTempest.png",
       "CodexSecret": false
     },
     "Loaded Capacity": {
@@ -14385,24 +14432,21 @@
       ],
       "CodexSecret": false
     },
-    "Tempered Blade": {
-      "Transmutable": true,
-      "Type": "Archmelee",
-      "Description": "+150% Critical Chance",
-      "Link": "Tempered Blade",
-      "UpgradeTypes": [
-        "WEAPON_CRIT_CHANCE"
-      ],
-      "BaseDrain": 4,
+    "Fatal Attraction": {
+      "Transmutable": false,
+      "Type": "Djinn",
+      "Description": "Enemies within 20m are drawn to you. Once they are within 6m, they detonate for 250 Damage. Kill them before detonation to increase lure time and reduce cooldown.",
+      "Link": "Fatal Attraction",
+      "BaseDrain": 2,
       "MaxRank": 5,
       "Tradable": true,
       "Rarity": "Common",
-      "Image": "TemperedBladeMod.png",
-      "Name": "Tempered Blade",
-      "Introduced": "15",
-      "Polarity": "Madurai",
-      "InternalName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingMeleeCritChanceMod",
-      "Icon": "TemperedBlade.png",
+      "Image": "FatalAttractionMod.png",
+      "Name": "Fatal Attraction",
+      "Introduced": "10",
+      "Polarity": "Penjaga",
+      "Icon": "FatalAttraction.png",
+      "InternalName": "/Lotus/Types/Sentinels/SentinelPrecepts/Bait",
       "CodexSecret": false
     },
     "Acid Shells": {
@@ -14481,67 +14525,6 @@
       ],
       "CodexSecret": false
     },
-    "Viral Tempest": {
-      "Transmutable": false,
-      "Type": "Hydroid",
-      "Description": "Tempest Barrage Augment: Each projectile has a 100% chance of inflicting a <DT_VIRAL_COLOR>Viral Status Effect.",
-      "Link": "Viral Tempest",
-      "BaseDrain": 6,
-      "MaxRank": 3,
-      "Tradable": true,
-      "Rarity": "Rare",
-      "Image": "ViralTempestMod.png",
-      "Name": "Viral Tempest",
-      "Introduced": "34",
-      "Polarity": "Zenurik",
-      "InternalName": "/Lotus/Powersuits/Pirate/CannonBarrageAugmentCard",
-      "Icon": "ViralTempest.png",
-      "CodexSecret": false
-    },
-    "Fatal Attraction": {
-      "Transmutable": false,
-      "Type": "Djinn",
-      "Description": "Enemies within 20m are drawn to you. Once they are within 6m, they detonate for 250 Damage. Kill them before detonation to increase lure time and reduce cooldown.",
-      "Link": "Fatal Attraction",
-      "BaseDrain": 2,
-      "MaxRank": 5,
-      "Tradable": true,
-      "Rarity": "Common",
-      "Image": "FatalAttractionMod.png",
-      "Name": "Fatal Attraction",
-      "Introduced": "10",
-      "Polarity": "Penjaga",
-      "Icon": "FatalAttraction.png",
-      "InternalName": "/Lotus/Types/Sentinels/SentinelPrecepts/Bait",
-      "CodexSecret": false
-    },
-    "Flawed Serration": {
-      "Description": "+40% Damage",
-      "IsFlawed": true,
-      "UpgradeTypes": [
-        "WEAPON_DAMAGE_AMOUNT"
-      ],
-      "MaxRank": 3,
-      "Image": "FlawedSerrationMod.png",
-      "Introduced": "14",
-      "Icon": "Serration.png",
-      "Transmutable": false,
-      "Type": "Rifle",
-      "Rarity": "Uncommon",
-      "Link": "Serration",
-      "BaseDrain": 2,
-      "Polarity": "Madurai",
-      "Name": "Flawed Serration",
-      "Tradable": false,
-      "InternalName": "/Lotus/Upgrades/Mods/Rifle/Beginner/WeaponDamageAmountModBeginner",
-      "Incompatible": [
-        "Serration",
-        "Higasa Serration",
-        "Amalgam Serration",
-        "Spectral Serration"
-      ],
-      "CodexSecret": true
-    },
     "Vicious Spread": {
       "Transmutable": false,
       "Type": "Shotgun",
@@ -14584,24 +14567,32 @@
       "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPPunchKickStanceOne",
       "CodexSecret": false
     },
-    "Afterburn": {
-      "Description": "Spectral Scream Augment: Upon deactivation, Chroma will launch an elemental projectile dealing 100 Damage for each second the ability was active, to a maximum of 500 Damage.",
-      "Conclave": true,
-      "IsAbilityAugment": true,
-      "Image": "AfterburnMod.png",
-      "Introduced": "16",
-      "InternalName": "/Lotus/Powersuits/Dragon/DragonBreathAugmentCard",
-      "Transmutable": false,
-      "Type": "Chroma",
-      "Rarity": "Rare",
-      "Link": "Afterburn",
-      "BaseDrain": 6,
-      "Polarity": "Zenurik",
-      "Name": "Afterburn",
-      "Tradable": true,
-      "Icon": "Afterburn.png",
+    "Flawed Serration": {
+      "Description": "+40% Damage",
+      "IsFlawed": true,
+      "UpgradeTypes": [
+        "WEAPON_DAMAGE_AMOUNT"
+      ],
       "MaxRank": 3,
-      "CodexSecret": false
+      "Image": "FlawedSerrationMod.png",
+      "Introduced": "14",
+      "Icon": "Serration.png",
+      "Transmutable": false,
+      "Type": "Rifle",
+      "Rarity": "Uncommon",
+      "Link": "Serration",
+      "BaseDrain": 2,
+      "Polarity": "Madurai",
+      "Name": "Flawed Serration",
+      "Tradable": false,
+      "InternalName": "/Lotus/Upgrades/Mods/Rifle/Beginner/WeaponDamageAmountModBeginner",
+      "Incompatible": [
+        "Serration",
+        "Higasa Serration",
+        "Amalgam Serration",
+        "Spectral Serration"
+      ],
+      "CodexSecret": true
     },
     "Vexing Retaliation": {
       "Description": "Vex Armor Augment: Taking 150 Damage will trigger a 9m burst. Shield damage will cause a <DT_PUNCTURE_COLOR>Puncture Status effect while Health damage will cause a <DT_EXPLOSION_COLOR>Blast Status effect.",
@@ -14640,6 +14631,25 @@
       "MaxRank": 3,
       "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/ClawCmbTwoMeleeTree",
       "Icon": "VermillionStorm.png",
+      "CodexSecret": false
+    },
+    "Afterburn": {
+      "Description": "Spectral Scream Augment: Upon deactivation, Chroma will launch an elemental projectile dealing 100 Damage for each second the ability was active, to a maximum of 500 Damage.",
+      "Conclave": true,
+      "IsAbilityAugment": true,
+      "Image": "AfterburnMod.png",
+      "Introduced": "16",
+      "InternalName": "/Lotus/Powersuits/Dragon/DragonBreathAugmentCard",
+      "Transmutable": false,
+      "Type": "Chroma",
+      "Rarity": "Rare",
+      "Link": "Afterburn",
+      "BaseDrain": 6,
+      "Polarity": "Zenurik",
+      "Name": "Afterburn",
+      "Tradable": true,
+      "Icon": "Afterburn.png",
+      "MaxRank": 3,
       "CodexSecret": false
     },
     "Venomous Rise": {
@@ -14728,6 +14738,41 @@
       "MaxRank": 3,
       "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/StalkerSwordMeleeTree",
       "Icon": "VengefulRevenant.png",
+      "CodexSecret": false
+    },
+    "Venari Bodyguard": {
+      "Transmutable": false,
+      "Type": "Khora",
+      "Description": "Venari Augment: Venari dies in Khora's place. Recovery timer increased to 150s. Killing enemies decreases the timer by 4s.",
+      "Link": "Venari Bodyguard",
+      "Tradable": true,
+      "BaseDrain": 6,
+      "IsAbilityAugment": true,
+      "Rarity": "Rare",
+      "Polarity": "Zenurik",
+      "Image": "VenariBodyguardMod.png",
+      "Name": "Venari Bodyguard",
+      "Introduced": "24.2.7",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/Khora/KhoraKavatAugmentCard",
+      "Icon": "VenariBodyguard.png",
+      "CodexSecret": false
+    },
+    "Velox Conclusion": {
+      "Transmutable": false,
+      "Type": "Velox",
+      "Description": "On hit, gain +0.6% Ability Strength up to 60% maximum. Consumed on your next Ability cast.",
+      "Link": "Velox Conclusion",
+      "BaseDrain": 2,
+      "MaxRank": 5,
+      "Tradable": true,
+      "Rarity": "Rare",
+      "Image": "VeloxConclusionMod.png",
+      "Name": "Velox Conclusion",
+      "Introduced": "42.0.6",
+      "Polarity": "Madurai",
+      "InternalName": "/Lotus/Upgrades/Mods/Pistol/Event/Nightwave/NightwaveVeloxAugmentMod",
+      "Icon": "VeloxConclusion.jpg",
       "CodexSecret": false
     },
     "Amar's Anguish": {
@@ -14841,22 +14886,23 @@
       "InternalName": "/Lotus/Upgrades/Mods/Aura/PlayerSniperDamageAuraMod",
       "CodexSecret": false
     },
-    "Venari Bodyguard": {
-      "Transmutable": false,
-      "Type": "Khora",
-      "Description": "Venari Augment: Venari dies in Khora's place. Recovery timer increased to 150s. Killing enemies decreases the timer by 4s.",
-      "Link": "Venari Bodyguard",
-      "Tradable": true,
-      "BaseDrain": 6,
+    "Ice Wave Impedance": {
+      "Description": "Ice Wave Augment: Create a frozen trail for 12 seconds. Enemies that touch it are inflicted with <DT_FREEZE_COLOR>Cold Status every second.",
+      "Conclave": true,
       "IsAbilityAugment": true,
+      "Image": "IceWaveImpedanceMod.png",
+      "Introduced": "15.6",
+      "Icon": "IceWaveImpedance.png",
+      "Transmutable": false,
+      "Type": "Frost",
       "Rarity": "Rare",
+      "Link": "Ice Wave Impedance",
+      "BaseDrain": 6,
       "Polarity": "Zenurik",
-      "Image": "VenariBodyguardMod.png",
-      "Name": "Venari Bodyguard",
-      "Introduced": "24.2.7",
+      "Name": "Ice Wave Impedance",
+      "Tradable": true,
       "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Khora/KhoraKavatAugmentCard",
-      "Icon": "VenariBodyguard.png",
+      "InternalName": "/Lotus/Powersuits/Frost/IceSpikeAugmentCard",
       "CodexSecret": false
     },
     "Shepherd": {
@@ -14880,22 +14926,33 @@
       "Icon": "Shepherd.png",
       "CodexSecret": false
     },
-    "Velox Conclusion": {
-      "Transmutable": false,
-      "Type": "Velox",
-      "Description": "On hit, gain +0.6% Ability Strength up to 60% maximum. Consumed on your next Ability cast.",
-      "Link": "Velox Conclusion",
-      "BaseDrain": 2,
-      "MaxRank": 5,
-      "Tradable": true,
+    "Rifle Riven Mod": {
+      "Description": "You will need to prove yourself before I reveal the beauty within this work.",
+      "Class": "Riven",
+      "MaxRank": 0,
+      "Image": "RifleRivenMod.png",
+      "Introduced": "19",
+      "Icon": "RifleRivenMod.png",
+      "Transmutable": true,
+      "Type": "Rifle",
       "Rarity": "Rare",
-      "Image": "VeloxConclusionMod.png",
-      "Name": "Velox Conclusion",
-      "Introduced": "42.0.6",
-      "Polarity": "Madurai",
-      "InternalName": "/Lotus/Upgrades/Mods/Pistol/Event/Nightwave/NightwaveVeloxAugmentMod",
-      "Icon": "VeloxConclusion.jpg",
-      "CodexSecret": false
+      "Link": "Riven Mods",
+      "BaseDrain": 0,
+      "Polarity": "Universal",
+      "Name": "Rifle Riven Mod",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/Randomized/LotusRifleRandomModRare",
+      "Incompatible": [
+        "Rifle Riven Mod",
+        "Shotgun Riven Mod",
+        "Pistol Riven Mod",
+        "Melee Riven Mod",
+        "Zaw Riven Mod",
+        "Kitgun Riven Mod",
+        "Archgun Riven Mod",
+        "Companion Weapon Riven Mod"
+      ],
+      "CodexSecret": true
     },
     "Critical Mutation": {
       "Description": "Each kill increases Critical Chance and Critical Damage by 30% up to 300%. Reduce by 30% when fewer than 3 enemies are struck by the grenade explosion.",
@@ -14943,23 +15000,28 @@
       "Icon": "ArmoredEvade.png",
       "CodexSecret": false
     },
-    "Ice Wave Impedance": {
-      "Description": "Ice Wave Augment: Create a frozen trail for 12 seconds. Enemies that touch it are inflicted with <DT_FREEZE_COLOR>Cold Status every second.",
-      "Conclave": true,
-      "IsAbilityAugment": true,
-      "Image": "IceWaveImpedanceMod.png",
-      "Introduced": "15.6",
-      "Icon": "IceWaveImpedance.png",
-      "Transmutable": false,
-      "Type": "Frost",
-      "Rarity": "Rare",
-      "Link": "Ice Wave Impedance",
-      "BaseDrain": 6,
-      "Polarity": "Zenurik",
-      "Name": "Ice Wave Impedance",
+    "Trick Mag": {
+      "Description": "+90% Ammo Maximum",
+      "IsExilus": true,
+      "UpgradeTypes": [
+        "WEAPON_AMMO_MAX"
+      ],
+      "MaxRank": 5,
+      "Image": "TrickMagMod.png",
+      "Introduced": "0",
+      "Icon": "TrickMag.png",
+      "Transmutable": true,
+      "Type": "Pistol",
+      "Rarity": "Common",
+      "Link": "Trick Mag",
+      "BaseDrain": 2,
+      "Polarity": "Naramon",
+      "Name": "Trick Mag",
       "Tradable": true,
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Frost/IceSpikeAugmentCard",
+      "InternalName": "/Lotus/Upgrades/Mods/Pistol/WeaponAmmoMaxMod",
+      "Incompatible": [
+        "Flawed Trick Mag"
+      ],
       "CodexSecret": false
     },
     "Jagged Edge": {
@@ -15026,33 +15088,22 @@
       ],
       "CodexSecret": false
     },
-    "Rifle Riven Mod": {
-      "Description": "You will need to prove yourself before I reveal the beauty within this work.",
-      "Class": "Riven",
-      "MaxRank": 0,
-      "Image": "RifleRivenMod.png",
-      "Introduced": "19",
-      "Icon": "RifleRivenMod.png",
-      "Transmutable": true,
-      "Type": "Rifle",
-      "Rarity": "Rare",
-      "Link": "Riven Mods",
+    "Vazarin Transmute Core": {
+      "Transmutable": false,
+      "Type": "Mod",
+      "Description": "Ensures transmuted mod is of Vazarin polarity and eliminates credit cost.",
+      "Link": "Vazarin Transmute Core",
       "BaseDrain": 0,
-      "Polarity": "Universal",
-      "Name": "Rifle Riven Mod",
+      "MaxRank": 0,
       "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Randomized/LotusRifleRandomModRare",
-      "Incompatible": [
-        "Rifle Riven Mod",
-        "Shotgun Riven Mod",
-        "Pistol Riven Mod",
-        "Melee Riven Mod",
-        "Zaw Riven Mod",
-        "Kitgun Riven Mod",
-        "Archgun Riven Mod",
-        "Companion Weapon Riven Mod"
-      ],
-      "CodexSecret": true
+      "Rarity": "Rare",
+      "Image": "VazarinTransmuteCoreMod.png",
+      "Name": "Vazarin Transmute Core",
+      "Introduced": "16",
+      "Polarity": "Vazarin",
+      "InternalName": "/Lotus/Upgrades/Mods/TransmuteCores/DefenseTransmuteCore",
+      "Icon": "VazarinTransmuteCore.png",
+      "CodexSecret": false
     },
     "Proton Pulse": {
       "Description": "Wall Dashing grants +100% Bullet Jump Speed.",
@@ -15165,28 +15216,26 @@
       "InternalName": "/Lotus/Powersuits/Rhino/IronSkinAugmentCard",
       "CodexSecret": false
     },
-    "Terminal Velocity": {
-      "Description": "+60% Projectile Speed",
-      "IsExilus": true,
+    "Vanquished Prey": {
+      "Description": "On Kill:\r\n-100% Shield Recharge Delay for 10s\r\n-25% from Health Orbs",
+      "Conclave": true,
       "UpgradeTypes": [
-        "WEAPON_PROJECTILE_SPEED"
+        "AVATAR_SHIELD_RECHARGE_RATE",
+        "GAMEPLAY_PICKUP_AMOUNT"
       ],
       "MaxRank": 3,
-      "Image": "TerminalVelocityMod.png",
-      "Introduced": "15",
-      "Icon": "TerminalVelocity.png",
-      "Transmutable": true,
+      "Image": "VanquishedPreyMod.png",
+      "Introduced": "16.5",
+      "Icon": "VanquishedPrey.png",
+      "Transmutable": false,
       "Type": "Rifle",
-      "Rarity": "Uncommon",
-      "Link": "Terminal Velocity",
-      "BaseDrain": 4,
-      "CompatibilityTags": [
-        "PROJECTILE"
-      ],
-      "Name": "Terminal Velocity",
+      "Rarity": "Rare",
+      "Link": "Vanquished Prey",
+      "BaseDrain": 10,
+      "Polarity": "Vazarin",
+      "Name": "Vanquished Prey",
       "Tradable": true,
-      "Polarity": "Madurai",
-      "InternalName": "/Lotus/Upgrades/Mods/Rifle/WeaponProjectileSpeedMod",
+      "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Rifle/RestoreShieldsOnKillMod",
       "CodexSecret": false
     },
     "Energy Inversion": {
@@ -15275,21 +15324,30 @@
       "Icon": "SentientBarrage.png",
       "CodexSecret": false
     },
-    "Vazarin Transmute Core": {
+    "Proton Snap": {
+      "Description": "Hold Wall Latch for 2s to gain +100% <DT_POISON_COLOR>Toxin Damage\r\n and +50% Status Chance for 20s.",
+      "UpgradeTypes": [
+        "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
+        "WEAPON_PROC_CHANCE"
+      ],
+      "MaxRank": 3,
+      "Image": "ProtonSnapMod.png",
+      "Introduced": "25",
+      "Icon": "ProtonSnap.png",
       "Transmutable": false,
-      "Type": "Mod",
-      "Description": "Ensures transmuted mod is of Vazarin polarity and eliminates credit cost.",
-      "Link": "Vazarin Transmute Core",
-      "BaseDrain": 0,
-      "MaxRank": 0,
-      "Tradable": true,
+      "Type": "Melee",
       "Rarity": "Rare",
-      "Image": "VazarinTransmuteCoreMod.png",
-      "Name": "Vazarin Transmute Core",
-      "Introduced": "16",
-      "Polarity": "Vazarin",
-      "InternalName": "/Lotus/Upgrades/Mods/TransmuteCores/DefenseTransmuteCore",
-      "Icon": "VazarinTransmuteCore.png",
+      "Link": "Proton Snap",
+      "BaseDrain": 6,
+      "Polarity": "Madurai",
+      "Name": "Proton Snap",
+      "Tradable": true,
+      "Set": "Proton Set",
+      "InternalName": "/Lotus/Upgrades/Mods/Sets/Spider/SpiderModC",
+      "IncompatibilityTags": [
+        "SENTINEL_WEAPON",
+        "HOUND_WEAPON"
+      ],
       "CodexSecret": false
     },
     "Duality": {
@@ -15382,26 +15440,26 @@
       ],
       "CodexSecret": true
     },
-    "Vanquished Prey": {
-      "Description": "On Kill:\r\n-100% Shield Recharge Delay for 10s\r\n-25% from Health Orbs",
-      "Conclave": true,
+    "Neutralizing Justice": {
+      "Description": "Each Miter blade has a +90% chance to immediately destroy a Nullifier field.\r\n+1 'Justice'",
       "UpgradeTypes": [
-        "AVATAR_SHIELD_RECHARGE_RATE",
-        "GAMEPLAY_PICKUP_AMOUNT"
+        "WEAPON_NULLIFIER_BUBBLE_POP_CHANCE",
+        "WEAPON_SYNDICATE_POWER"
       ],
       "MaxRank": 3,
-      "Image": "VanquishedPreyMod.png",
-      "Introduced": "16.5",
-      "Icon": "VanquishedPrey.png",
+      "Image": "NeutralizingJusticeMod.png",
+      "Introduced": "20.4",
+      "Icon": "NeutralizingJustice.png",
       "Transmutable": false,
-      "Type": "Rifle",
+      "Type": "Miter",
       "Rarity": "Rare",
-      "Link": "Vanquished Prey",
-      "BaseDrain": 10,
+      "Link": "Neutralizing Justice",
+      "BaseDrain": 4,
       "Polarity": "Vazarin",
-      "Name": "Vanquished Prey",
+      "Name": "Neutralizing Justice",
       "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Rifle/RestoreShieldsOnKillMod",
+      "InternalName": "/Lotus/Upgrades/Mods/Syndicate/MiterMod",
+      "IsWeaponAugment": true,
       "CodexSecret": false
     },
     "Blind Justice": {
@@ -15467,52 +15525,39 @@
       ],
       "CodexSecret": true
     },
-    "Proton Snap": {
-      "Description": "Hold Wall Latch for 2s to gain +100% <DT_POISON_COLOR>Toxin Damage\r\n and +50% Status Chance for 20s.",
-      "UpgradeTypes": [
-        "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
-        "WEAPON_PROC_CHANCE"
-      ],
-      "MaxRank": 3,
-      "Image": "ProtonSnapMod.png",
-      "Introduced": "25",
-      "Icon": "ProtonSnap.png",
-      "Transmutable": false,
-      "Type": "Melee",
-      "Rarity": "Rare",
-      "Link": "Proton Snap",
-      "BaseDrain": 6,
-      "Polarity": "Madurai",
-      "Name": "Proton Snap",
+    "Untraceable": {
+      "Transmutable": true,
+      "Type": "Parazon",
+      "Description": "Invisible for 15s after Hacking",
+      "Link": "Untraceable",
+      "BaseDrain": 0,
+      "MaxRank": 0,
       "Tradable": true,
-      "Set": "Proton Set",
-      "InternalName": "/Lotus/Upgrades/Mods/Sets/Spider/SpiderModC",
-      "IncompatibilityTags": [
-        "SENTINEL_WEAPON",
-        "HOUND_WEAPON"
-      ],
+      "Rarity": "Rare",
+      "Image": "UntraceableMod.png",
+      "Name": "Untraceable",
+      "Introduced": "26",
+      "Polarity": "Universal",
+      "InternalName": "/Lotus/Upgrades/Mods/DataSpike/Cipher/OnHackInvisMod",
+      "Icon": "Untraceable.png",
       "CodexSecret": false
     },
-    "Neutralizing Justice": {
-      "Description": "Each Miter blade has a +90% chance to immediately destroy a Nullifier field.\r\n+1 'Justice'",
-      "UpgradeTypes": [
-        "WEAPON_NULLIFIER_BUBBLE_POP_CHANCE",
-        "WEAPON_SYNDICATE_POWER"
-      ],
-      "MaxRank": 3,
-      "Image": "NeutralizingJusticeMod.png",
-      "Introduced": "20.4",
-      "Icon": "NeutralizingJustice.png",
+    "Untime Rift": {
       "Transmutable": false,
-      "Type": "Miter",
-      "Rarity": "Rare",
-      "Link": "Neutralizing Justice",
-      "BaseDrain": 4,
-      "Polarity": "Vazarin",
-      "Name": "Neutralizing Justice",
+      "Type": "Xaku",
+      "Description": "The Vast Untime Augment: Creates a Rift that connects to enemies suffering from <DT_RADIANT_COLOR> Void Status Effect within 15m, doubling debuffs applied by The Vast Untime and maintaining <DT_RADIANT_COLOR> Void Status.",
+      "Link": "Untime Rift",
       "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Syndicate/MiterMod",
-      "IsWeaponAugment": true,
+      "BaseDrain": 6,
+      "IsAbilityAugment": true,
+      "Rarity": "Rare",
+      "Polarity": "Zenurik",
+      "Image": "UntimeRiftMod.png",
+      "Name": "Untime Rift",
+      "Introduced": "40",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/BrokenFrame/BrokenDestructAugmentCard",
+      "Icon": "UntimeRift.jpg",
       "CodexSecret": false
     },
     "Extend": {
@@ -15625,41 +15670,6 @@
       ],
       "CodexSecret": false
     },
-    "Untraceable": {
-      "Transmutable": true,
-      "Type": "Parazon",
-      "Description": "Invisible for 15s after Hacking",
-      "Link": "Untraceable",
-      "BaseDrain": 0,
-      "MaxRank": 0,
-      "Tradable": true,
-      "Rarity": "Rare",
-      "Image": "UntraceableMod.png",
-      "Name": "Untraceable",
-      "Introduced": "26",
-      "Polarity": "Universal",
-      "InternalName": "/Lotus/Upgrades/Mods/DataSpike/Cipher/OnHackInvisMod",
-      "Icon": "Untraceable.png",
-      "CodexSecret": false
-    },
-    "Untime Rift": {
-      "Transmutable": false,
-      "Type": "Xaku",
-      "Description": "The Vast Untime Augment: Creates a Rift that connects to enemies suffering from <DT_RADIANT_COLOR> Void Status Effect within 15m, doubling debuffs applied by The Vast Untime and maintaining <DT_RADIANT_COLOR> Void Status.",
-      "Link": "Untime Rift",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
-      "Rarity": "Rare",
-      "Polarity": "Zenurik",
-      "Image": "UntimeRiftMod.png",
-      "Name": "Untime Rift",
-      "Introduced": "40",
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/BrokenFrame/BrokenDestructAugmentCard",
-      "Icon": "UntimeRift.jpg",
-      "CodexSecret": false
-    },
     "Unseen Dread": {
       "Transmutable": false,
       "Type": "Dread",
@@ -15715,26 +15725,6 @@
       "Icon": "UndyingWill.png",
       "CodexSecret": false
     },
-    "Embedded Catalyzer": {
-      "Transmutable": false,
-      "Type": "Pistol",
-      "Description": "On Ability Cast:\r\n+90% Status Chance when Aiming for 9s",
-      "Link": "Embedded Catalyzer",
-      "UpgradeTypes": [
-        "WEAPON_PROC_CHANCE"
-      ],
-      "BaseDrain": 4,
-      "MaxRank": 5,
-      "Tradable": true,
-      "Rarity": "Uncommon",
-      "Image": "EmbeddedCatalyzerMod.png",
-      "Name": "Embedded Catalyzer",
-      "Introduced": "18.4.1",
-      "Polarity": "Madurai",
-      "Icon": "EmbeddedCatalyzer.png",
-      "InternalName": "/Lotus/Upgrades/Mods/Pistol/Event/StatusProcWhileAimingPistolMod",
-      "CodexSecret": false
-    },
     "Umbral Vitality": {
       "Description": "+100% Health\r\n+11% <DT_SENTIENT>Tau Resistance",
       "UpgradeTypes": [
@@ -15786,6 +15776,65 @@
       ],
       "CodexSecret": false
     },
+    "Embedded Catalyzer": {
+      "Transmutable": false,
+      "Type": "Pistol",
+      "Description": "On Ability Cast:\r\n+90% Status Chance when Aiming for 9s",
+      "Link": "Embedded Catalyzer",
+      "UpgradeTypes": [
+        "WEAPON_PROC_CHANCE"
+      ],
+      "BaseDrain": 4,
+      "MaxRank": 5,
+      "Tradable": true,
+      "Rarity": "Uncommon",
+      "Image": "EmbeddedCatalyzerMod.png",
+      "Name": "Embedded Catalyzer",
+      "Introduced": "18.4.1",
+      "Polarity": "Madurai",
+      "Icon": "EmbeddedCatalyzer.png",
+      "InternalName": "/Lotus/Upgrades/Mods/Pistol/Event/StatusProcWhileAimingPistolMod",
+      "CodexSecret": false
+    },
+    "Bursting Mass": {
+      "Description": "The infested mass accumulates 200% of the damage that goes through it and deals it in 15m radius when it expires. Secondary fire will manually detonate an existing mass.",
+      "MaxRank": 5,
+      "Image": "BurstingMassMod.png",
+      "Introduced": "24.3",
+      "InternalName": "/Lotus/Upgrades/Mods/Rifle/Event/Arbitration/InfCrpShockSwarmRifleArbitrationMod",
+      "Transmutable": false,
+      "Type": "Mutalist Quanta",
+      "Rarity": "Rare",
+      "Link": "Bursting Mass",
+      "BaseDrain": 4,
+      "Polarity": "Naramon",
+      "Name": "Bursting Mass",
+      "Tradable": true,
+      "Icon": "BurstingMass.png",
+      "IncompatibilityTags": [
+        "POWER_WEAPON"
+      ],
+      "IsWeaponAugment": true,
+      "CodexSecret": false
+    },
+    "Ulashta-Shol": {
+      "Transmutable": false,
+      "Type": "Antique",
+      "Description": "-60% Transference Static duration",
+      "Conclave": false,
+      "Tradable": true,
+      "BaseDrain": 0,
+      "MaxRank": 3,
+      "Rarity": "Common",
+      "Polarity": "Universal",
+      "Image": "Ulashta-SholMod.png",
+      "Name": "Ulashta-Shol",
+      "Introduced": "41",
+      "Link": "Ulashta-Shol",
+      "InternalName": "/Lotus/Upgrades/Mods/Antiques/ReduceDeathEffect",
+      "Icon": "Ulashta-Shol.jpg",
+      "Class": "Unairu"
+    },
     "Fast Hands": {
       "Description": "+30% Reload Speed",
       "UpgradeTypes": [
@@ -15834,45 +15883,6 @@
       ],
       "CodexSecret": false
     },
-    "Bursting Mass": {
-      "Description": "The infested mass accumulates 200% of the damage that goes through it and deals it in 15m radius when it expires. Secondary fire will manually detonate an existing mass.",
-      "MaxRank": 5,
-      "Image": "BurstingMassMod.png",
-      "Introduced": "24.3",
-      "InternalName": "/Lotus/Upgrades/Mods/Rifle/Event/Arbitration/InfCrpShockSwarmRifleArbitrationMod",
-      "Transmutable": false,
-      "Type": "Mutalist Quanta",
-      "Rarity": "Rare",
-      "Link": "Bursting Mass",
-      "BaseDrain": 4,
-      "Polarity": "Naramon",
-      "Name": "Bursting Mass",
-      "Tradable": true,
-      "Icon": "BurstingMass.png",
-      "IncompatibilityTags": [
-        "POWER_WEAPON"
-      ],
-      "IsWeaponAugment": true,
-      "CodexSecret": false
-    },
-    "Ulashta-Shol": {
-      "Transmutable": false,
-      "Type": "Antique",
-      "Description": "-60% Transference Static duration",
-      "Conclave": false,
-      "Tradable": true,
-      "BaseDrain": 0,
-      "MaxRank": 3,
-      "Rarity": "Common",
-      "Polarity": "Universal",
-      "Image": "Ulashta-SholMod.png",
-      "Name": "Ulashta-Shol",
-      "Introduced": "41",
-      "Link": "Ulashta-Shol",
-      "InternalName": "/Lotus/Upgrades/Mods/Antiques/ReduceDeathEffect",
-      "Icon": "Ulashta-Shol.jpg",
-      "Class": "Unairu"
-    },
     "Ubri-Kaneph": {
       "Transmutable": false,
       "Type": "Antique",
@@ -15906,6 +15916,51 @@
       "Polarity": "Madurai",
       "InternalName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/VidarTurretRangeAndSpeed",
       "Icon": "TurretVelocity.png",
+      "CodexSecret": false
+    },
+    "Turbo Protect": {
+      "Description": "Gain 10% Disinfection and 25% chance to drop an Antivirus mod",
+      "Class": "Potency",
+      "MaxRank": 3,
+      "NotUpgradable": true,
+      "Image": "TurboProtectMod.png",
+      "Introduced": "38.5",
+      "Icon": "TurboProtect.jpg",
+      "Transmutable": true,
+      "Type": "Parazon",
+      "Rarity": "Rare",
+      "Link": "Turbo Protect",
+      "BaseDrain": 0,
+      "Polarity": "Universal",
+      "Name": "Turbo Protect",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusAndSpeedOnUseMod",
+      "CodexSecret": false
+    },
+    "True Steel": {
+      "Description": "+120% Critical Chance (x2 for Heavy Attacks)",
+      "UpgradeTypes": [
+        "WEAPON_CRIT_CHANCE"
+      ],
+      "MaxRank": 5,
+      "Image": "TrueSteelMod.png",
+      "Introduced": "0",
+      "Icon": "TrueSteel.png",
+      "Transmutable": true,
+      "Type": "Melee",
+      "Rarity": "Common",
+      "Link": "True Steel",
+      "BaseDrain": 4,
+      "Polarity": "Madurai",
+      "Name": "True Steel",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/Melee/WeaponCritChanceMod",
+      "Incompatible": [
+        "Galvanized Steel",
+        "Sacrificial Steel",
+        "Amalgam Ripkas True Steel",
+        "Flawed True Steel"
+      ],
       "CodexSecret": false
     },
     "Disarming Purity": {
@@ -15946,28 +16001,22 @@
       "Icon": "WorthyComradery.png",
       "CodexSecret": false
     },
-    "Deft Tempo": {
-      "Description": "On Headshot:\r\n+10% Mobility for 4s",
-      "Conclave": true,
-      "UpgradeTypes": [
-        "AVATAR_PARKOUR_BOOST"
-      ],
-      "MaxRank": 3,
-      "Image": "DeftTempoMod.png",
-      "Introduced": "17.8",
-      "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Rifle/FasterBulletJumponHeadshotRifleMod",
+    "Fused Crucible": {
       "Transmutable": false,
-      "Type": "Assault Rifle",
-      "Rarity": "Rare",
-      "Link": "Deft Tempo",
-      "BaseDrain": 10,
-      "Polarity": "Naramon",
-      "Name": "Deft Tempo",
+      "Type": "Qorvex",
+      "Description": "Crucible Blast Augment: Becomes a channeled ability consuming 20 <ENERGY> Energy/s that ramps up. While active Chyrinka Pillars trigger chain reactions and their duration is frozen. Mobility is greatly reduced.",
+      "Link": "Fused Crucible",
       "Tradable": true,
-      "Icon": "DeftTempo.png",
-      "IncompatibilityTags": [
-        "AOE"
-      ],
+      "BaseDrain": 6,
+      "IsAbilityAugment": true,
+      "Rarity": "Rare",
+      "Polarity": "Zenurik",
+      "Image": "FusedCrucibleMod.png",
+      "Name": "Fused Crucible",
+      "Introduced": "38.5",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/ConcreteFrame/ConcreteLaserAugmentCard",
+      "Icon": "FusedCrucible.jpg",
       "CodexSecret": false
     },
     "Gourmand": {
@@ -16016,28 +16065,21 @@
       ],
       "CodexSecret": true
     },
-    "Trick Mag": {
-      "Description": "+90% Ammo Maximum",
-      "IsExilus": true,
-      "UpgradeTypes": [
-        "WEAPON_AMMO_MAX"
-      ],
-      "MaxRank": 5,
-      "Image": "TrickMagMod.png",
-      "Introduced": "0",
-      "Icon": "TrickMag.png",
+    "Power Drain": {
       "Transmutable": true,
-      "Type": "Pistol",
-      "Rarity": "Common",
-      "Link": "Trick Mag",
-      "BaseDrain": 2,
-      "Polarity": "Naramon",
-      "Name": "Trick Mag",
+      "Type": "Parazon",
+      "Description": "Next ability cast after Mercy Kill gains +50% Ability Strength",
+      "Link": "Power Drain",
+      "BaseDrain": 0,
+      "MaxRank": 0,
       "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Pistol/WeaponAmmoMaxMod",
-      "Incompatible": [
-        "Flawed Trick Mag"
-      ],
+      "Rarity": "Uncommon",
+      "Image": "PowerDrainMod.png",
+      "Name": "Power Drain",
+      "Introduced": "30.5",
+      "Polarity": "Universal",
+      "InternalName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionDrainPowerMod",
+      "Icon": "PowerDrain.png",
       "CodexSecret": false
     },
     "Primed Convulsion": {
@@ -16082,21 +16124,21 @@
       "InternalName": "/Lotus/Powersuits/BrokenFrame/BrokenEmbraceAugmentCard",
       "CodexSecret": false
     },
-    "Power Drain": {
+    "Guardian": {
       "Transmutable": true,
-      "Type": "Parazon",
-      "Description": "Next ability cast after Mercy Kill gains +50% Ability Strength",
-      "Link": "Power Drain",
-      "BaseDrain": 0,
-      "MaxRank": 0,
+      "Type": "Robotic",
+      "Description": "Boosts owner's shield by 100% when it runs out.",
+      "Link": "Guardian",
+      "BaseDrain": 2,
+      "MaxRank": 5,
       "Tradable": true,
-      "Rarity": "Uncommon",
-      "Image": "PowerDrainMod.png",
-      "Name": "Power Drain",
-      "Introduced": "30.5",
-      "Polarity": "Universal",
-      "InternalName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionDrainPowerMod",
-      "Icon": "PowerDrain.png",
+      "Rarity": "Common",
+      "Image": "GuardianMod.png",
+      "Name": "Guardian",
+      "Introduced": "7",
+      "Polarity": "Penjaga",
+      "InternalName": "/Lotus/Types/Sentinels/SentinelPrecepts/Guardian",
+      "Icon": "Guardian.png",
       "CodexSecret": false
     },
     "Focused Prospectus": {
@@ -16121,23 +16163,6 @@
         "Synergized Prospectus",
         "Aerial Prospectus"
       ],
-      "CodexSecret": false
-    },
-    "Guardian": {
-      "Transmutable": true,
-      "Type": "Robotic",
-      "Description": "Boosts owner's shield by 100% when it runs out.",
-      "Link": "Guardian",
-      "BaseDrain": 2,
-      "MaxRank": 5,
-      "Tradable": true,
-      "Rarity": "Common",
-      "Image": "GuardianMod.png",
-      "Name": "Guardian",
-      "Introduced": "7",
-      "Polarity": "Penjaga",
-      "InternalName": "/Lotus/Types/Sentinels/SentinelPrecepts/Guardian",
-      "Icon": "Guardian.png",
       "CodexSecret": false
     },
     "Transfusion": {
@@ -16203,24 +16228,27 @@
       "Icon": "ToxinResistance.png",
       "CodexSecret": false
     },
-    "Surging Dash": {
-      "Description": "Slash Dash Augment: Each enemy hit during Slash Dash further increases your Melee Counter by 8.",
-      "IsAbilityAugment": true,
-      "Image": "SurgingDashMod.png",
-      "Introduced": "15.6",
-      "Icon": "SurgingDash.png",
-      "Transmutable": false,
-      "Type": "Excalibur",
-      "Rarity": "Rare",
-      "Link": "Surging Dash",
-      "BaseDrain": 6,
-      "Polarity": "Zenurik",
-      "Name": "Surging Dash",
+    "Sure Shot": {
+      "Description": "+90% Status Chance",
+      "UpgradeTypes": [
+        "WEAPON_PROC_CHANCE"
+      ],
+      "MaxRank": 5,
+      "Image": "SureShotMod.png",
+      "Introduced": "11",
+      "Icon": "SureShot.png",
+      "Transmutable": true,
+      "Type": "Pistol",
+      "Rarity": "Uncommon",
+      "Link": "Sure Shot",
+      "BaseDrain": 2,
+      "Polarity": "Vazarin",
+      "Name": "Sure Shot",
       "Tradable": true,
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Excalibur/SlashDashAugmentCard",
+      "InternalName": "/Lotus/Upgrades/Mods/Pistol/WeaponStunChanceMod",
       "Incompatible": [
-        "Purging Slash"
+        "Flawed Sure Shot",
+        "Galvanized Shot"
       ],
       "CodexSecret": false
     },
@@ -16267,6 +16295,27 @@
       "Icon": "ToxicBarrage.png",
       "CodexSecret": false
     },
+    "Fateful Truth": {
+      "Description": "Fighting form devised for Conclave.",
+      "Conclave": true,
+      "MaxRank": 3,
+      "Image": "FatefulTruthMod.png",
+      "Introduced": "Specters of the Rail",
+      "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPKatanaStanceOne",
+      "Transmutable": false,
+      "Type": "Nikanas",
+      "Rarity": "Uncommon",
+      "Link": "Fateful Truth",
+      "BaseDrain": -2,
+      "CompatibilityTags": [
+        "NIKANAS_STANCE"
+      ],
+      "Name": "Fateful Truth",
+      "Tradable": true,
+      "Polarity": "Madurai",
+      "Icon": "FatefulTruth.png",
+      "CodexSecret": false
+    },
     "Flawed Charged Shell": {
       "Description": "+40% <DT_ELECTRICITY_COLOR>Electricity",
       "IsFlawed": true,
@@ -16311,27 +16360,6 @@
       "Tradable": true,
       "Polarity": "Madurai",
       "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPClawStanceOne",
-      "CodexSecret": false
-    },
-    "Fateful Truth": {
-      "Description": "Fighting form devised for Conclave.",
-      "Conclave": true,
-      "MaxRank": 3,
-      "Image": "FatefulTruthMod.png",
-      "Introduced": "Specters of the Rail",
-      "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPKatanaStanceOne",
-      "Transmutable": false,
-      "Type": "Nikanas",
-      "Rarity": "Uncommon",
-      "Link": "Fateful Truth",
-      "BaseDrain": -2,
-      "CompatibilityTags": [
-        "NIKANAS_STANCE"
-      ],
-      "Name": "Fateful Truth",
-      "Tradable": true,
-      "Polarity": "Madurai",
-      "Icon": "FatefulTruth.png",
       "CodexSecret": false
     },
     "Protective Shots": {
@@ -16401,6 +16429,24 @@
         "Primed Expel Corpus"
       ],
       "CodexSecret": true
+    },
+    "Thrall Pact": {
+      "Transmutable": false,
+      "Type": "Revenant",
+      "Description": "Enthrall Augment: Gain +25% Primary Weapon Damage for each active Thrall.",
+      "Link": "Thrall Pact",
+      "Tradable": true,
+      "BaseDrain": 6,
+      "IsAbilityAugment": true,
+      "Rarity": "Rare",
+      "Polarity": "Zenurik",
+      "Image": "ThrallPactMod.png",
+      "Name": "Thrall Pact",
+      "Introduced": "29.5",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/Revenant/RevenantMarkAugmentCard",
+      "Icon": "ThrallPact.png",
+      "CodexSecret": false
     },
     "Quick Thinking": {
       "Description": "Drains Energy to stop Lethal Damage with 240% Efficiency.",
@@ -16475,22 +16521,24 @@
       ],
       "CodexSecret": false
     },
-    "Thrall Pact": {
-      "Transmutable": false,
-      "Type": "Revenant",
-      "Description": "Enthrall Augment: Gain +25% Primary Weapon Damage for each active Thrall.",
-      "Link": "Thrall Pact",
+    "Hyperion Thrusters": {
+      "Transmutable": true,
+      "Type": "Archwing",
+      "Description": "+27.5% Flight Speed",
+      "Link": "Hyperion Thrusters",
+      "UpgradeTypes": [
+        "AVATAR_SPRINT_SPEED"
+      ],
+      "BaseDrain": 10,
+      "MaxRank": 10,
       "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
       "Rarity": "Rare",
-      "Polarity": "Zenurik",
-      "Image": "ThrallPactMod.png",
-      "Name": "Thrall Pact",
-      "Introduced": "29.5",
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Revenant/RevenantMarkAugmentCard",
-      "Icon": "ThrallPact.png",
+      "Image": "HyperionThrustersMod.png",
+      "Name": "Hyperion Thrusters",
+      "Introduced": "15",
+      "Polarity": "Naramon",
+      "InternalName": "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingSuitSprintSpeedMod",
+      "Icon": "HyperionThrusters.png",
       "CodexSecret": false
     },
     "Cunning Aspect": {
@@ -16543,26 +16591,6 @@
       ],
       "CodexSecret": false
     },
-    "Hyperion Thrusters": {
-      "Transmutable": true,
-      "Type": "Archwing",
-      "Description": "+27.5% Flight Speed",
-      "Link": "Hyperion Thrusters",
-      "UpgradeTypes": [
-        "AVATAR_SPRINT_SPEED"
-      ],
-      "BaseDrain": 10,
-      "MaxRank": 10,
-      "Tradable": true,
-      "Rarity": "Rare",
-      "Image": "HyperionThrustersMod.png",
-      "Name": "Hyperion Thrusters",
-      "Introduced": "15",
-      "Polarity": "Naramon",
-      "InternalName": "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingSuitSprintSpeedMod",
-      "Icon": "HyperionThrusters.png",
-      "CodexSecret": false
-    },
     "Thermite Rounds": {
       "Transmutable": false,
       "Type": "Rifle",
@@ -16602,23 +16630,6 @@
       "InternalName": "/Lotus/Powersuits/Hoplite/HopliteBashAugmentCard",
       "CodexSecret": false
     },
-    "Blood For Ammo": {
-      "Transmutable": true,
-      "Type": "Parazon",
-      "Description": "Mercy Kill refills Primary and Secondary Magazine by 100%",
-      "Link": "Blood For Ammo",
-      "BaseDrain": 0,
-      "MaxRank": 0,
-      "Tradable": true,
-      "Rarity": "Common",
-      "Image": "BloodForAmmoMod.png",
-      "Name": "Blood For Ammo",
-      "Introduced": "26",
-      "Polarity": "Universal",
-      "Icon": "BloodForAmmo.png",
-      "InternalName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionAmmoMod",
-      "CodexSecret": false
-    },
     "Tether Grenades": {
       "Description": "Grenades tether up to 5 enemies from 9m away.",
       "IsExilus": true,
@@ -16644,6 +16655,23 @@
       "IsWeaponAugment": true,
       "CodexSecret": false
     },
+    "Blood For Ammo": {
+      "Transmutable": true,
+      "Type": "Parazon",
+      "Description": "Mercy Kill refills Primary and Secondary Magazine by 100%",
+      "Link": "Blood For Ammo",
+      "BaseDrain": 0,
+      "MaxRank": 0,
+      "Tradable": true,
+      "Rarity": "Common",
+      "Image": "BloodForAmmoMod.png",
+      "Name": "Blood For Ammo",
+      "Introduced": "26",
+      "Polarity": "Universal",
+      "Icon": "BloodForAmmo.png",
+      "InternalName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionAmmoMod",
+      "CodexSecret": false
+    },
     "Tether": {
       "Transmutable": false,
       "Type": "Railjack (Battle, Slot 2)",
@@ -16659,6 +16687,23 @@
       "Polarity": "Universal",
       "InternalName": "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipTetherAbilityCard",
       "Icon": "Tether.png",
+      "CodexSecret": false
+    },
+    "Territorial Aggression": {
+      "Transmutable": false,
+      "Type": "Kavat",
+      "Description": "The Kavat stakes their territory in a radius of 6m for 15s. Each second, enemies within this area have a 30% chance of being attacked by a shadow Kavat.",
+      "Link": "Territorial Aggression",
+      "BaseDrain": 2,
+      "MaxRank": 3,
+      "Tradable": true,
+      "Rarity": "Uncommon",
+      "Image": "TerritorialAggressionMod.png",
+      "Name": "Territorial Aggression",
+      "Introduced": "Specters of the Rail",
+      "Polarity": "Penjaga",
+      "InternalName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowMarkTerritoryPrecept",
+      "Icon": "TerritorialAggression.png",
       "CodexSecret": false
     },
     "Point Strike": {
@@ -16685,21 +16730,28 @@
       ],
       "CodexSecret": false
     },
-    "Territorial Aggression": {
-      "Transmutable": false,
-      "Type": "Kavat",
-      "Description": "The Kavat stakes their territory in a radius of 6m for 15s. Each second, enemies within this area have a 30% chance of being attacked by a shadow Kavat.",
-      "Link": "Territorial Aggression",
-      "BaseDrain": 2,
+    "Terminal Velocity": {
+      "Description": "+60% Projectile Speed",
+      "IsExilus": true,
+      "UpgradeTypes": [
+        "WEAPON_PROJECTILE_SPEED"
+      ],
       "MaxRank": 3,
-      "Tradable": true,
+      "Image": "TerminalVelocityMod.png",
+      "Introduced": "15",
+      "Icon": "TerminalVelocity.png",
+      "Transmutable": true,
+      "Type": "Rifle",
       "Rarity": "Uncommon",
-      "Image": "TerritorialAggressionMod.png",
-      "Name": "Territorial Aggression",
-      "Introduced": "Specters of the Rail",
-      "Polarity": "Penjaga",
-      "InternalName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowMarkTerritoryPrecept",
-      "Icon": "TerritorialAggression.png",
+      "Link": "Terminal Velocity",
+      "BaseDrain": 4,
+      "CompatibilityTags": [
+        "PROJECTILE"
+      ],
+      "Name": "Terminal Velocity",
+      "Tradable": true,
+      "Polarity": "Madurai",
+      "InternalName": "/Lotus/Upgrades/Mods/Rifle/WeaponProjectileSpeedMod",
       "CodexSecret": false
     },
     "Necramech Continuity": {
@@ -16801,31 +16853,6 @@
       "Icon": "WiseRazor.png",
       "CodexSecret": false
     },
-    "Resourceful Retriever": {
-      "Description": "18% chance to double Resource pickups",
-      "Conclave": false,
-      "MaxRank": 5,
-      "Image": "ResourcefulRetrieverMod.png",
-      "Introduced": "37",
-      "Icon": "ResourcefulRetriever.jpg",
-      "Transmutable": false,
-      "Type": "Beast",
-      "Rarity": "Rare",
-      "Link": "Resourceful Retriever",
-      "BaseDrain": 2,
-      "Polarity": "Naramon",
-      "Name": "Resourceful Retriever",
-      "Tradable": true,
-      "InternalName": "/Lotus/Types/Sentinels/SentinelPrecepts/BeastResourceDoublingMod",
-      "IncompatibilityTags": [
-        "VENARI_MOD"
-      ],
-      "Incompatible": [
-        "Loyal Retriever",
-        "Prosperous Retriever"
-      ],
-      "CodexSecret": false
-    },
     "Tempered Bound": {
       "Description": "-10% Mobility\r\n+30 Shield Capacity",
       "Conclave": true,
@@ -16858,6 +16885,26 @@
         "Calculated Spring",
         "Rising Skill"
       ],
+      "CodexSecret": false
+    },
+    "Tempered Blade": {
+      "Transmutable": true,
+      "Type": "Archmelee",
+      "Description": "+150% Critical Chance",
+      "Link": "Tempered Blade",
+      "UpgradeTypes": [
+        "WEAPON_CRIT_CHANCE"
+      ],
+      "BaseDrain": 4,
+      "MaxRank": 5,
+      "Tradable": true,
+      "Rarity": "Common",
+      "Image": "TemperedBladeMod.png",
+      "Name": "Tempered Blade",
+      "Introduced": "15",
+      "Polarity": "Madurai",
+      "InternalName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingMeleeCritChanceMod",
+      "Icon": "TemperedBlade.png",
       "CodexSecret": false
     },
     "Pyroclastic Flow": {
@@ -17039,27 +17086,22 @@
       "IsWeaponAugment": true,
       "CodexSecret": false
     },
-    "Primed Ammo Chain": {
-      "Description": "+165% Ammo Maximum",
-      "UpgradeTypes": [
-        "WEAPON_AMMO_MAX"
-      ],
-      "MaxRank": 10,
-      "Image": "PrimedAmmoChainMod.png",
-      "Introduced": "41.1.2",
-      "InternalName": "/Lotus/Upgrades/Mods/Archwing/Rifle/Expert/ArchwingRifleAmmoMaxModExpert",
+    "Tek Collateral": {
       "Transmutable": false,
-      "Type": "Archgun",
-      "Rarity": "Legendary",
-      "Link": "Primed Ammo Chain",
-      "BaseDrain": 0,
-      "Polarity": "Naramon",
-      "Name": "Primed Ammo Chain",
+      "Type": "Warframe",
+      "Description": "Increased Pistol Ammo recovery.\r\n+100% Critical Damage when inside the Marked Zone.",
+      "Link": "Tek Collateral",
       "Tradable": true,
-      "Icon": "AmmoChain.png",
-      "Incompatible": [
-        "Ammo Chain"
-      ],
+      "BaseDrain": 2,
+      "MaxRank": 3,
+      "Set": "Tek Set",
+      "Rarity": "Rare",
+      "Image": "TekCollateralMod.png",
+      "Name": "Tek Collateral",
+      "Introduced": "24",
+      "Polarity": "Madurai",
+      "InternalName": "/Lotus/Upgrades/Mods/Sets/Tek/WarframeTekCollateralMod",
+      "Icon": "TekCollateral.png",
       "CodexSecret": false
     },
     "Critical Delay": {
@@ -17118,22 +17160,22 @@
       ],
       "CodexSecret": false
     },
-    "Tek Collateral": {
+    "Teeming Virulence": {
       "Transmutable": false,
-      "Type": "Warframe",
-      "Description": "Increased Pistol Ammo recovery.\r\n+100% Critical Damage when inside the Marked Zone.",
-      "Link": "Tek Collateral",
+      "Type": "Nidus",
+      "Description": "Virulence Augment: Hitting 4 enemies with Virulence grants 200% Primary Weapon Critical Chance for 15s.",
+      "Link": "Teeming Virulence",
       "Tradable": true,
-      "BaseDrain": 2,
-      "MaxRank": 3,
-      "Set": "Tek Set",
+      "BaseDrain": 6,
+      "IsAbilityAugment": true,
       "Rarity": "Rare",
-      "Image": "TekCollateralMod.png",
-      "Name": "Tek Collateral",
-      "Introduced": "24",
-      "Polarity": "Madurai",
-      "InternalName": "/Lotus/Upgrades/Mods/Sets/Tek/WarframeTekCollateralMod",
-      "Icon": "TekCollateral.png",
+      "Polarity": "Zenurik",
+      "Image": "TeemingVirulenceMod.png",
+      "Name": "Teeming Virulence",
+      "Introduced": "24.7",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/Infestation/InfestRuptureAugmentCard",
+      "Icon": "TeemingVirulence.png",
       "CodexSecret": false
     },
     "Semi-Pistol Cannonade": {
@@ -17175,24 +17217,6 @@
       "InternalName": "/Lotus/Upgrades/Mods/Immortal/AntivirusFiveMod",
       "CodexSecret": false
     },
-    "Teeming Virulence": {
-      "Transmutable": false,
-      "Type": "Nidus",
-      "Description": "Virulence Augment: Hitting 4 enemies with Virulence grants 200% Primary Weapon Critical Chance for 15s.",
-      "Link": "Teeming Virulence",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
-      "Rarity": "Rare",
-      "Polarity": "Zenurik",
-      "Image": "TeemingVirulenceMod.png",
-      "Name": "Teeming Virulence",
-      "Introduced": "24.7",
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Infestation/InfestRuptureAugmentCard",
-      "Icon": "TeemingVirulence.png",
-      "CodexSecret": false
-    },
     "Tear Gas": {
       "Description": "Smoke Screen Augment: Blinds enemies within 4m for 3s.",
       "Conclave": true,
@@ -17210,6 +17234,27 @@
       "Tradable": true,
       "MaxRank": 3,
       "InternalName": "/Lotus/Powersuits/Ninja/SmokeScreenPvPAugmentCard",
+      "CodexSecret": false
+    },
+    "Targeting Subsystem": {
+      "Description": "On Hit:\r\n+30% Accuracy when Aiming for 9s",
+      "IsExilus": true,
+      "UpgradeTypes": [
+        "WEAPON_SPREAD"
+      ],
+      "MaxRank": 5,
+      "Image": "TargetingSubsystemMod.png",
+      "Introduced": "18.4.1",
+      "Icon": "TargetingSubsystem.png",
+      "Transmutable": false,
+      "Type": "Pistol",
+      "Rarity": "Uncommon",
+      "Link": "Targeting Subsystem",
+      "BaseDrain": 2,
+      "Polarity": "Madurai",
+      "Name": "Targeting Subsystem",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/Pistol/Event/AccuracyWhileAimingPistolMod",
       "CodexSecret": false
     },
     "Blunderbuss": {
@@ -17234,27 +17279,6 @@
         "Flawed Blunderbuss",
         "Critical Deceleration"
       ],
-      "CodexSecret": false
-    },
-    "Targeting Subsystem": {
-      "Description": "On Hit:\r\n+30% Accuracy when Aiming for 9s",
-      "IsExilus": true,
-      "UpgradeTypes": [
-        "WEAPON_SPREAD"
-      ],
-      "MaxRank": 5,
-      "Image": "TargetingSubsystemMod.png",
-      "Introduced": "18.4.1",
-      "Icon": "TargetingSubsystem.png",
-      "Transmutable": false,
-      "Type": "Pistol",
-      "Rarity": "Uncommon",
-      "Link": "Targeting Subsystem",
-      "BaseDrain": 2,
-      "Polarity": "Madurai",
-      "Name": "Targeting Subsystem",
-      "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Pistol/Event/AccuracyWhileAimingPistolMod",
       "CodexSecret": false
     },
     "Targeting Receptor": {
@@ -17313,6 +17337,27 @@
       "Incompatible": [
         "Primed Target Cracker",
         "Flawed Target Cracker"
+      ],
+      "CodexSecret": false
+    },
+    "Surging Dash": {
+      "Description": "Slash Dash Augment: Each enemy hit during Slash Dash further increases your Melee Counter by 8.",
+      "IsAbilityAugment": true,
+      "Image": "SurgingDashMod.png",
+      "Introduced": "15.6",
+      "Icon": "SurgingDash.png",
+      "Transmutable": false,
+      "Type": "Excalibur",
+      "Rarity": "Rare",
+      "Link": "Surging Dash",
+      "BaseDrain": 6,
+      "Polarity": "Zenurik",
+      "Name": "Surging Dash",
+      "Tradable": true,
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/Excalibur/SlashDashAugmentCard",
+      "Incompatible": [
+        "Purging Slash"
       ],
       "CodexSecret": false
     },
@@ -17394,24 +17439,6 @@
         "Flawed Pressure Point"
       ],
       "CodexSecret": true
-    },
-    "Guardian Armor": {
-      "Transmutable": false,
-      "Type": "Chroma",
-      "Description": "Vex Armor Augment: Chroma reduces the damage his squadmates within <AFFINITY_SHARE>Affinity Range take by 75%. Squad kills restore 5% of his Health over 3s and increases Vex Armor duration by 1s.",
-      "Link": "Guardian Armor",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
-      "Rarity": "Rare",
-      "Polarity": "Zenurik",
-      "Image": "GuardianArmorMod.png",
-      "Name": "Guardian Armor",
-      "Introduced": "35.5",
-      "Icon": "GuardianArmor.jpg",
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Dragon/DragonScalesAugmentTwoCard",
-      "CodexSecret": false
     },
     "Shocking Speed": {
       "Transmutable": false,
@@ -17517,6 +17544,29 @@
       ],
       "CodexSecret": false
     },
+    "Tactical Retreat": {
+      "Description": "On Low Health:\r\n+10% Mobility for 4s",
+      "Conclave": true,
+      "UpgradeTypes": [
+        "AVATAR_PARKOUR_BOOST",
+        "AVATAR_SLIDE_BOOST",
+        "AVATAR_SLIDE_FRICTION"
+      ],
+      "MaxRank": 3,
+      "Image": "TacticalRetreatMod.png",
+      "Introduced": "18",
+      "Icon": "TacticalRetreat.png",
+      "Transmutable": false,
+      "Type": "Warframe",
+      "Rarity": "Rare",
+      "Link": "Tactical Retreat",
+      "BaseDrain": 10,
+      "Polarity": "Vazarin",
+      "Name": "Tactical Retreat",
+      "Tradable": true,
+      "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Warframe/IncreasedMobilityOnLowHealth",
+      "CodexSecret": false
+    },
     "Air Thrusters": {
       "Description": "+100% Slide Boost when Airborne\r\n-20% Mobility",
       "Conclave": true,
@@ -17568,29 +17618,6 @@
       "MaxRank": 3,
       "CodexSecret": false
     },
-    "Tactical Retreat": {
-      "Description": "On Low Health:\r\n+10% Mobility for 4s",
-      "Conclave": true,
-      "UpgradeTypes": [
-        "AVATAR_PARKOUR_BOOST",
-        "AVATAR_SLIDE_BOOST",
-        "AVATAR_SLIDE_FRICTION"
-      ],
-      "MaxRank": 3,
-      "Image": "TacticalRetreatMod.png",
-      "Introduced": "18",
-      "Icon": "TacticalRetreat.png",
-      "Transmutable": false,
-      "Type": "Warframe",
-      "Rarity": "Rare",
-      "Link": "Tactical Retreat",
-      "BaseDrain": 10,
-      "Polarity": "Vazarin",
-      "Name": "Tactical Retreat",
-      "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/PvPMods/Warframe/IncreasedMobilityOnLowHealth",
-      "CodexSecret": false
-    },
     "Tactical Reload": {
       "Description": "+20% Magazine Reloaded/s when Holstered",
       "Conclave": true,
@@ -17634,6 +17661,24 @@
       "Polarity": "Naramon",
       "InternalName": "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingSuitAbilityEfficiencyMod",
       "Icon": "SystemReroute.png",
+      "CodexSecret": false
+    },
+    "Synth Fiber": {
+      "Transmutable": false,
+      "Type": "Companion",
+      "Description": "Health Orbs increase Armor for Companions by 100% for 12s.",
+      "Link": "Synth Fiber",
+      "Tradable": true,
+      "BaseDrain": 4,
+      "MaxRank": 3,
+      "Set": "Synth Set",
+      "Rarity": "Rare",
+      "Image": "SynthFiberMod.png",
+      "Name": "Synth Fiber",
+      "Introduced": "24",
+      "Polarity": "Madurai",
+      "InternalName": "/Lotus/Upgrades/Mods/Sets/Synth/SentinelSynthFibersMod",
+      "Icon": "SynthFiber.png",
       "CodexSecret": false
     },
     "Flawed Smite Grineer": {
@@ -17770,22 +17815,22 @@
       "InternalName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanDamageOnKill",
       "CodexSecret": false
     },
-    "Synth Fiber": {
+    "Pool of Life": {
       "Transmutable": false,
-      "Type": "Companion",
-      "Description": "Health Orbs increase Armor for Companions by 100% for 12s.",
-      "Link": "Synth Fiber",
+      "Type": "Trinity",
+      "Description": "Well of Life Augment: On death, marked enemies will drop 4 Health Orbs with a 100% chance of dropping an Energy Orb.",
+      "Link": "Pool of Life",
       "Tradable": true,
-      "BaseDrain": 4,
-      "MaxRank": 3,
-      "Set": "Synth Set",
+      "BaseDrain": 6,
+      "IsAbilityAugment": true,
       "Rarity": "Rare",
-      "Image": "SynthFiberMod.png",
-      "Name": "Synth Fiber",
-      "Introduced": "24",
-      "Polarity": "Madurai",
-      "InternalName": "/Lotus/Upgrades/Mods/Sets/Synth/SentinelSynthFibersMod",
-      "Icon": "SynthFiber.png",
+      "Polarity": "Zenurik",
+      "Image": "PoolofLifeMod.png",
+      "Name": "Pool of Life",
+      "Introduced": "15",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/Trinity/WellOfLifeAugmentCard",
+      "Icon": "PoolofLife.png",
       "CodexSecret": false
     },
     "Draining Gloom": {
@@ -17854,22 +17899,24 @@
       "Icon": "Fulmination.png",
       "CodexSecret": false
     },
-    "Pool of Life": {
-      "Transmutable": false,
-      "Type": "Trinity",
-      "Description": "Well of Life Augment: On death, marked enemies will drop 4 Health Orbs with a 100% chance of dropping an Energy Orb.",
-      "Link": "Pool of Life",
+    "Swooping Falcon": {
+      "Transmutable": true,
+      "Type": "Swords",
+      "Description": "Quick slashes with spinning lunges.",
+      "Link": "Swooping Falcon",
       "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
+      "BaseDrain": -2,
+      "CompatibilityTags": [
+        "SWORDS_STANCE"
+      ],
       "Rarity": "Rare",
-      "Polarity": "Zenurik",
-      "Image": "PoolofLifeMod.png",
-      "Name": "Pool of Life",
-      "Introduced": "15",
+      "Polarity": "Madurai",
+      "Image": "SwoopingFalconMod.png",
+      "Name": "Swooping Falcon",
+      "Introduced": "22",
       "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Trinity/WellOfLifeAugmentCard",
-      "Icon": "PoolofLife.png",
+      "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/SwordCmbTwoMeleeTree",
+      "Icon": "SwoopingFalcon.png",
       "CodexSecret": false
     },
     "Sudden Impact": {
@@ -17892,26 +17939,6 @@
       "Icon": "SuddenImpact.png",
       "CodexSecret": false
     },
-    "Swooping Falcon": {
-      "Transmutable": true,
-      "Type": "Swords",
-      "Description": "Quick slashes with spinning lunges.",
-      "Link": "Swooping Falcon",
-      "Tradable": true,
-      "BaseDrain": -2,
-      "CompatibilityTags": [
-        "SWORDS_STANCE"
-      ],
-      "Rarity": "Rare",
-      "Polarity": "Madurai",
-      "Image": "SwoopingFalconMod.png",
-      "Name": "Swooping Falcon",
-      "Introduced": "22",
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/SwordCmbTwoMeleeTree",
-      "Icon": "SwoopingFalcon.png",
-      "CodexSecret": false
-    },
     "Swipe": {
       "Transmutable": false,
       "Type": "Kavat Claws",
@@ -17931,6 +17958,25 @@
       "Polarity": "Madurai",
       "InternalName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowSwipePrecept",
       "Icon": "Swipe.png",
+      "CodexSecret": false
+    },
+    "Swing Line": {
+      "Description": "Rip Line Augment: Rip Lines has no Energy cost while Airborne.\r\n+20% Parkour Velocity",
+      "IsExilus": true,
+      "IsAbilityAugment": true,
+      "Image": "SwingLineMod.png",
+      "Introduced": "15.6",
+      "Icon": "SwingLine.png",
+      "Transmutable": false,
+      "Type": "Valkyr",
+      "Rarity": "Rare",
+      "Link": "Swing Line",
+      "BaseDrain": 6,
+      "Polarity": "Zenurik",
+      "Name": "Swing Line",
+      "Tradable": true,
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/Berserker/GrappleAugmentCard",
       "CodexSecret": false
     },
     "Loot Detector": {
@@ -17973,25 +18019,6 @@
       "Icon": "SensateRounds.png",
       "CodexSecret": false
     },
-    "Swing Line": {
-      "Description": "Rip Line Augment: Rip Lines has no Energy cost while Airborne.\r\n+20% Parkour Velocity",
-      "IsExilus": true,
-      "IsAbilityAugment": true,
-      "Image": "SwingLineMod.png",
-      "Introduced": "15.6",
-      "Icon": "SwingLine.png",
-      "Transmutable": false,
-      "Type": "Valkyr",
-      "Rarity": "Rare",
-      "Link": "Swing Line",
-      "BaseDrain": 6,
-      "Polarity": "Zenurik",
-      "Name": "Swing Line",
-      "Tradable": true,
-      "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Berserker/GrappleAugmentCard",
-      "CodexSecret": false
-    },
     "Swift Momentum": {
       "Transmutable": false,
       "Type": "Aura",
@@ -18028,6 +18055,24 @@
       "Rarity": "Common",
       "Polarity": "Penjaga",
       "Icon": "SwiftDeth.png",
+      "CodexSecret": false
+    },
+    "Guardian Armor": {
+      "Transmutable": false,
+      "Type": "Chroma",
+      "Description": "Vex Armor Augment: Chroma reduces the damage his squadmates within <AFFINITY_SHARE>Affinity Range take by 75%. Squad kills restore 5% of his Health over 3s and increases Vex Armor duration by 1s.",
+      "Link": "Guardian Armor",
+      "Tradable": true,
+      "BaseDrain": 6,
+      "IsAbilityAugment": true,
+      "Rarity": "Rare",
+      "Polarity": "Zenurik",
+      "Image": "GuardianArmorMod.png",
+      "Name": "Guardian Armor",
+      "Introduced": "35.5",
+      "Icon": "GuardianArmor.jpg",
+      "MaxRank": 3,
+      "InternalName": "/Lotus/Powersuits/Dragon/DragonScalesAugmentTwoCard",
       "CodexSecret": false
     },
     "Neutralize": {
@@ -18104,47 +18149,6 @@
       "IsWeaponAugment": true,
       "CodexSecret": false
     },
-    "Sure Shot": {
-      "Description": "+90% Status Chance",
-      "UpgradeTypes": [
-        "WEAPON_PROC_CHANCE"
-      ],
-      "MaxRank": 5,
-      "Image": "SureShotMod.png",
-      "Introduced": "11",
-      "Icon": "SureShot.png",
-      "Transmutable": true,
-      "Type": "Pistol",
-      "Rarity": "Uncommon",
-      "Link": "Sure Shot",
-      "BaseDrain": 2,
-      "Polarity": "Vazarin",
-      "Name": "Sure Shot",
-      "Tradable": true,
-      "InternalName": "/Lotus/Upgrades/Mods/Pistol/WeaponStunChanceMod",
-      "Incompatible": [
-        "Flawed Sure Shot",
-        "Galvanized Shot"
-      ],
-      "CodexSecret": false
-    },
-    "Artillery Cheap Shot": {
-      "Transmutable": false,
-      "Type": "Plexus",
-      "Description": "Forward Artillery has a +60% chance to not consume Dome Charges",
-      "Link": "Artillery Cheap Shot",
-      "BaseDrain": 2,
-      "MaxRank": 5,
-      "Tradable": true,
-      "Rarity": "Rare",
-      "Image": "ArtilleryCheapShotMod.png",
-      "Name": "Artillery Cheap Shot",
-      "Introduced": "27.4",
-      "Polarity": "Naramon",
-      "Icon": "ArtilleryCheapShot.png",
-      "InternalName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/ZektiFreeSuperWeaponAmmo",
-      "CodexSecret": false
-    },
     "Primed Ammo Stock": {
       "Description": "+110% Magazine Capacity",
       "UpgradeTypes": [
@@ -18168,6 +18172,23 @@
         "Flawed Ammo Stock"
       ],
       "CodexSecret": true
+    },
+    "Artillery Cheap Shot": {
+      "Transmutable": false,
+      "Type": "Plexus",
+      "Description": "Forward Artillery has a +60% chance to not consume Dome Charges",
+      "Link": "Artillery Cheap Shot",
+      "BaseDrain": 2,
+      "MaxRank": 5,
+      "Tradable": true,
+      "Rarity": "Rare",
+      "Image": "ArtilleryCheapShotMod.png",
+      "Name": "Artillery Cheap Shot",
+      "Introduced": "27.4",
+      "Polarity": "Naramon",
+      "Icon": "ArtilleryCheapShot.png",
+      "InternalName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/ZektiFreeSuperWeaponAmmo",
+      "CodexSecret": false
     },
     "Suppress": {
       "Description": "Reduces the chance an enemy will hear gunfire by 100%.",
@@ -18231,6 +18252,27 @@
       "IncompatibilityTags": [
         "POWER_WEAPON"
       ],
+      "CodexSecret": false
+    },
+    "Caustic Ravage": {
+      "Transmutable": false,
+      "Type": "Shotgun",
+      "Description": "+60% <DT_CORROSIVE_COLOR>Corrosive\r\n+40% Critical Damage",
+      "Link": "Caustic Ravage",
+      "UpgradeTypes": [
+        "WEAPON_PERCENT_BASE_DAMAGE_ADDED",
+        "WEAPON_CRIT_DAMAGE"
+      ],
+      "BaseDrain": 4,
+      "MaxRank": 3,
+      "Tradable": true,
+      "Rarity": "Rare",
+      "Image": "CausticRavageMod.png",
+      "Name": "Caustic Ravage",
+      "Introduced": "45",
+      "Polarity": "Madurai",
+      "InternalName": "/Lotus/Upgrades/Mods/Shotgun/DualStat/CorrosiveCritDamageShotgunMod",
+      "Icon": "CausticRavage.jpg",
       "CodexSecret": false
     },
     "Rail Guards": {

@@ -3975,6 +3975,18 @@ return {
         Name = "Motherwrench Hammer Skin",
         Type = "Weapon Skin"
     },
+    ["Narissen Polearm Skin"] = {
+        CodexSecret = false,
+        Description = "Never be without a weapon. Koumei Enshoujo's signature polearm skin is a firm reminder to opponents to keep eyes on their own cards.",
+        ExcludeFromCodex = false,
+        Image = "NarissenPolearmSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Deluxe/KoumeiDeluxeNaginata",
+        Introduced = "45",
+        Link = "Narissen Polearm Skin",
+        ItemCompatibility = "Polearm",
+        Name = "Narissen Polearm Skin",
+        Type = "Weapon Skin"
+    },
     ["Nagantaka Lunaeus Skin"] = {
         CodexSecret = false,
         Description = "Encourage prosperity to come your way with this Nagantaka skin.",

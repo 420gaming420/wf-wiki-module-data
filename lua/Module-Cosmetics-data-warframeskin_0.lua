@@ -412,9 +412,19 @@ return {
 		Description = "The standard issue skin for the Brysko Warframe.",
 		ExcludeFromCodex = true,
 		Image = "Brysko_Thumb.png",
-		InternalName = "",
+		InternalName = "/Lotus/Upgrades/Skins/Brysko/BryskoSkin",
 		Link = "Brysko Skin",
 		Name = "Brysko Skin",
+		Type = "Skin"
+	},
+	["Brysko Chimera Skin"] = {
+		CodexSecret = false,
+		Description = "Albrecht Entrati's sentient hybrid Warframe Brysko has a lot on his mind. Grant the Tau-weary detective an inner-voice of his own with this Chimera Skin.",
+		ExcludeFromCodex = true,
+		Image = "BryskoChimeraSkin.png",
+		InternalName = "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraSkin",
+		Link = "Brysko Chimera Skin",
+		Name = "Brysko Chimera Skin",
 		Type = "Skin"
 	},
 	["Caliban Orfeo Skin"] = {
@@ -2107,6 +2117,16 @@ return {
 		Name = "Koumei Skin",
 		Type = "Skin"
 	},
+	["Koumei Enshoujo Skin"] = {
+		CodexSecret = false,
+		Description = "Dance with chaos and pluck the strings of fortune. Koumei Enshoujo navigates the vagaries of fate with impeccable flair.",
+		ExcludeFromCodex = true,
+		Image = "KoumeiEnshoujoSkin.png",
+		InternalName = "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeSkin",
+		Link = "Koumei Enshoujo Skin",
+		Name = "Koumei Enshoujo Skin",
+		Type = "Skin"
+	},
 	["Kullervo Skin"] = {
 		CodexSecret = false,
 		Description = "The standard issue skin for the Kullervo Warframe.",
@@ -2135,6 +2155,16 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/PaxDuviricus/SWPaxAscophiliaSkin",
 		Link = "Kullervo Ascophilia Skin",
 		Name = "Kullervo Ascophilia Skin",
+		Type = "Skin"
+	},
+	["Kullervo Prime Skin"] = {
+		CodexSecret = false,
+		Description = "The standard issue skin for the Kullervo Prime Warframe.",
+		ExcludeFromCodex = true,
+		Image = "KullervoPrime_Thumb.png",
+		InternalName = "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeSkin",
+		Link = "Kullervo Prime Skin",
+		Name = "Kullervo Prime Skin",
 		Type = "Skin"
 	},
 	["Lavos Kuvael Alchemist Skin"] = {

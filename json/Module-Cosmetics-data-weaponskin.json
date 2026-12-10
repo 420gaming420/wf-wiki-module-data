@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-09T14:28:23.786Z"
+    "converted_at": "2026-12-10T16:35:02.084Z"
   },
   "_comments": "",
   "Protokol 95 Pistol Skin": {
@@ -2208,6 +2208,18 @@
     "Image": "BrokenWarSolsticeSkin.png",
     "Name": "Broken War Solstice Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Promo/Seasonal/TennobaumBrokenWar",
+    "CodexSecret": false
+  },
+  "Narissen Polearm Skin": {
+    "Type": "Weapon Skin",
+    "Description": "Never be without a weapon. Koumei Enshoujo's signature polearm skin is a firm reminder to opponents to keep eyes on their own cards.",
+    "Link": "Narissen Polearm Skin",
+    "ItemCompatibility": "Polearm",
+    "ExcludeFromCodex": false,
+    "Image": "NarissenPolearmSkin.png",
+    "Name": "Narissen Polearm Skin",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Deluxe/KoumeiDeluxeNaginata",
     "CodexSecret": false
   },
   "Dual Keres Solstice Skin": {

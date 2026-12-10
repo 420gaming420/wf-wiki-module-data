@@ -1,14 +1,15 @@
 ---
 title: "Module:Factions/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Factions/data"
-wiki_timestamp: "2026-06-18T11:15:58Z"
+wiki_timestamp: "2026-12-10T03:01:30Z"
 ---
 
 Database for [WARFRAME](/w/WARFRAME "WARFRAME")'s [Factions](/w/Factions "Factions").
 
 ## Faction Entry Schema
 
-[[edit source](/w/Module:Factions/data/doc?action=edit&section=T-1 "Edit section's source code: Faction Entry Schema")]
+[[edit](/w/Module:Factions/data/doc?action=edit&section=T-1 "Edit Section using Source Editor:
+Faction Entry Schema")]
 
 ```lua
 	["Faction Name"] = {
@@ -363,6 +364,20 @@ return {
 		Introduced = "43",
 		Link = "Vena",
 		Name = "Garuda"
+	},
+	["Cleaving Glaive"] = {
+		Description = "Faction Description",
+		Image = "CleavingGlaiveSyndicate(xWhite).png",
+		Introduced = "45",
+		Link = "Cleaving Glaive",
+		Name = "Cleaving Glaive",
+	},
+	["Fornax Alliance"] = {
+		Description = "Despite their many differences, the Haulers, the Dazzlers, and the Kadilla have formed a city-wide alliance in the face of the Hunra's tyrannical greed.",
+		Image = "FornaxAllianceSyndicate(xWhite).png",
+		Introduced = "45",
+		Link = "Fornax Alliance",
+		Name = "Fornax Alliance",
 	}
 }
 ```

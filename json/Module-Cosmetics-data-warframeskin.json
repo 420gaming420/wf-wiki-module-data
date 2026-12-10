@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-09T14:28:21.140Z"
+    "converted_at": "2026-12-10T16:34:59.429Z"
   },
   "_comments": "",
   "Nyx Athena Skin": {
@@ -109,6 +109,16 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Volt Fulgursor Skin": {
+    "Type": "Skin",
+    "Image": "VoltFulgursorSkin.png",
+    "Description": "A unique skin for the Volt Warframe, designed by Vulbjorn.",
+    "Link": "Volt Fulgursor Skin",
+    "Name": "Volt Fulgursor Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWFulgursorSkin",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Nova Aozakura Skin": {
     "Type": "Skin",
     "Image": "NovaAozakuraSkin.png",
@@ -119,6 +129,16 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Yareli Skin": {
+    "Type": "Skin",
+    "Image": "Yareli_Thumb.png",
+    "Description": "The standard issue skin for the Yareli Warframe.",
+    "Link": "Yareli Skin",
+    "Name": "Yareli Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Yareli/YareliSkin",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
   "Limbo Voidshell Skin": {
     "Type": "Skin",
     "Image": "LimboVoidshellSkin.png",
@@ -126,6 +146,16 @@
     "Link": "Limbo Voidshell Skin",
     "Name": "Limbo Voidshell Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Magician/LimboVoidshellSkin",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Oberon Immortal Skin": {
+    "Type": "Skin",
+    "Image": "OberonImmortalSkin.png",
+    "Description": "The Immortal skin for the Oberon Warframe.",
+    "Link": "Oberon Immortal Skin",
+    "Name": "Oberon Immortal Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Paladin/OberonAlternateSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -151,14 +181,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Devourer/DevourerSkin",
     "CodexSecret": false
   },
-  "Volt Opal Skin": {
+  "Styanax Tonatiuh Skin": {
     "Type": "Skin",
-    "Image": "VoltOpalSkin.png",
-    "Description": "A next-generation skin for the Volt Warframe.",
-    "Link": "Volt Opal Skin",
-    "Name": "Volt Opal Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/NintendoVolt",
-    "ExcludeFromCodex": true,
+    "Image": "StyanaxTonatiuhSkin.png",
+    "Description": "The warrior spirit reincarnates in the image of a god.",
+    "Link": "Styanax Tonatiuh Skin",
+    "Name": "Styanax Tonatiuh Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Hoplite/StyanaxDeluxeSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mirage Winter Skin": {
@@ -182,23 +212,24 @@
     "InternalName": "/Lotus/Upgrades/Skins/Devourer/GrendelPrimeSkin",
     "CodexSecret": false
   },
-  "Zephyr Hagoromo Skin": {
+  "Excalibur Graxx Skin": {
     "Type": "Skin",
-    "Image": "ZephyrHagoromoSkin.png",
-    "Description": "A unique skin for the Zephyr Warframe, designed by Hitsu San.",
-    "Link": "Zephyr Hagoromo Skin",
-    "Name": "Zephyr Hagoromo Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Tengu/SWRThreeHagoromoSkin",
+    "Description": "A unique skin for the Excalibur Warframe, designed by Faven.",
+    "Link": "Excalibur Graxx Skin",
     "ExcludeFromCodex": false,
+    "Image": "ExcaliburGraxxSkin.png",
+    "Name": "Excalibur Graxx Skin",
+    "Introduced": "The Silver Grove 1.0",
+    "InternalName": "/Lotus/Upgrades/Skins/Excalibur/SWRFourExcaliburGraxxSkin",
     "CodexSecret": false
   },
-  "Oberon Youkai Skin": {
+  "Mag Alata Skin": {
     "Type": "Skin",
-    "Image": "OberonYoukaiSkin.png",
-    "Description": "A unique skin for the Oberon Warframe, designed by Hitsu San.",
-    "Link": "Oberon Youkai Skin",
-    "Name": "Oberon Youkai Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Paladin/SWOberonYoukaiSkin",
+    "Image": "MagAlataSkin.png",
+    "Description": "A unique skin for the Mag Warframe, designed by Hitsu San.",
+    "Link": "Mag Alata Skin",
+    "Name": "Mag Alata Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Mag/SWRThreeAlataSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -243,23 +274,23 @@
     "InternalName": "/Lotus/Upgrades/Skins/Decree/BansheeSkin",
     "CodexSecret": false
   },
-  "Ivara Skin": {
+  "Zephyr Hagoromo Skin": {
     "Type": "Skin",
-    "Image": "Ivara_Thumb.png",
-    "Description": "The standard issue skin for the Ivara Warframe.",
-    "Link": "Ivara Skin",
-    "Name": "Ivara Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Ranger/RangerSkin",
-    "ExcludeFromCodex": true,
+    "Image": "ZephyrHagoromoSkin.png",
+    "Description": "A unique skin for the Zephyr Warframe, designed by Hitsu San.",
+    "Link": "Zephyr Hagoromo Skin",
+    "Name": "Zephyr Hagoromo Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Tengu/SWRThreeHagoromoSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Mag Celestis Skin": {
+  "Zephyr Conquera Skin": {
     "Type": "Skin",
-    "Image": "MagCelestisSkin.png",
-    "Description": "A unique skin for the Mag Warframe, designed by malaya, Awk'Q-Luz and Jadie.",
-    "Link": "Mag Celestis Skin",
-    "Name": "Mag Celestis Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Mag/SWMagCelestisSkin",
+    "Image": "ZephyrConqueraSkin.png",
+    "Description": "An elegant skin for Zephyr with roseate accents, worn in support of the Quest to Conquer Cancer.",
+    "Link": "Zephyr Conquera Skin",
+    "Name": "Zephyr Conquera Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Tengu/ZephyrQTCCBodySkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -273,13 +304,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Mesa Projectilyst Skin": {
+  "Zephyr Blade Of The Lotus Skin": {
     "Type": "Skin",
-    "Image": "MesaProjectilystSkin.png",
-    "Description": "Mesa reimagined as the Sentients would have designed her.",
-    "Link": "Mesa Projectilyst Skin",
-    "Name": "Mesa Projectilyst Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeV2Skin",
+    "Image": "ZephyrBladeoftheLotusSkin.png",
+    "Description": "A unique skin for the Zephyr Warframe, designed by BeastBuster.",
+    "Link": "Zephyr Blade Of The Lotus Skin",
+    "Name": "Zephyr Blade Of The Lotus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Tengu/SWZephyrBotLSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -387,13 +418,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Frost/FrostXmasSkin",
     "CodexSecret": false
   },
-  "Zephyr Conquera Skin": {
+  "Rhino Voidshell Skin": {
     "Type": "Skin",
-    "Image": "ZephyrConqueraSkin.png",
-    "Description": "An elegant skin for Zephyr with roseate accents, worn in support of the Quest to Conquer Cancer.",
-    "Link": "Zephyr Conquera Skin",
-    "Name": "Zephyr Conquera Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Tengu/ZephyrQTCCBodySkin",
+    "Image": "RhinoVoidshellSkin.png",
+    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "Link": "Rhino Voidshell Skin",
+    "Name": "Rhino Voidshell Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Rhino/RhinoChameleonASkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -407,13 +438,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Zephyr Blade Of The Lotus Skin": {
+  "Yareli Pandea Skin": {
     "Type": "Skin",
-    "Image": "ZephyrBladeoftheLotusSkin.png",
-    "Description": "A unique skin for the Zephyr Warframe, designed by BeastBuster.",
-    "Link": "Zephyr Blade Of The Lotus Skin",
-    "Name": "Zephyr Blade Of The Lotus Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Tengu/SWZephyrBotLSkin",
+    "Image": "YareliPandeaSkin.png",
+    "Description": "With the fall of the Orokin, Yareli Pandea drifted into the ocean's depths where Hunhow rediscovered her. Now, she ascends to fight once more.",
+    "Link": "Yareli Pandea Skin",
+    "Name": "Yareli Pandea Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Yareli/YareliDeluxeSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -448,13 +479,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Yareli Skin": {
+  "Xaku Skin": {
     "Type": "Skin",
-    "Image": "Yareli_Thumb.png",
-    "Description": "The standard issue skin for the Yareli Warframe.",
-    "Link": "Yareli Skin",
-    "Name": "Yareli Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Yareli/YareliSkin",
+    "Image": "Xaku_Thumb.png",
+    "Description": "The standard issue skin for the Xaku Warframe.",
+    "Link": "Xaku Skin",
+    "Name": "Xaku Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/BrokenFrame/BrokenFrameSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -478,16 +509,15 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Ryoku Gemini Skin": {
+  "Nezha Devine Skin": {
     "Type": "Skin",
-    "Description": "The keenest blade is a well-ordered mind. Equal parts killer and mentor, Ryoku gives voice to the silent assassin, Ash.",
-    "Link": "Ryoku Gemini Skin",
+    "Image": "NezhaDevineSkin.png",
+    "Description": "A unique skin for the Nezha Warframe, designed by polygonmonster.",
+    "Link": "Nezha Devine Skin",
+    "Name": "Nezha Devine Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Nezha/SWDevineSkin",
     "ExcludeFromCodex": false,
-    "Image": "RyokuGeminiSkin.png",
-    "Name": "Ryoku Gemini Skin",
-    "Introduced": "43",
-    "InternalName": "/Lotus/Upgrades/Skins/Ninja/AshGeminiSkin",
-    "CodexSecret": true
+    "CodexSecret": false
   },
   "Dagath Skin": {
     "Type": "Skin",
@@ -500,14 +530,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Dagath/DagathSkin",
     "CodexSecret": false
   },
-  "Yareli Pandea Skin": {
+  "Xaku Prime Skin": {
     "Type": "Skin",
-    "Image": "YareliPandeaSkin.png",
-    "Description": "With the fall of the Orokin, Yareli Pandea drifted into the ocean's depths where Hunhow rediscovered her. Now, she ascends to fight once more.",
-    "Link": "Yareli Pandea Skin",
-    "Name": "Yareli Pandea Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Yareli/YareliDeluxeSkin",
-    "ExcludeFromCodex": false,
+    "Image": "XakuPrime_Thumb.png",
+    "Description": "The standard issue skin for the Xaku Prime Warframe.",
+    "Link": "Xaku Prime Skin",
+    "Name": "Xaku Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/BrokenFrame/XakuPrimeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Equinox Megaera Skin": {
@@ -593,14 +623,14 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Xaku Skin": {
+  "Xaku Kagura Skin": {
     "Type": "Skin",
-    "Image": "Xaku_Thumb.png",
-    "Description": "The standard issue skin for the Xaku Warframe.",
-    "Link": "Xaku Skin",
-    "Name": "Xaku Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/BrokenFrame/BrokenFrameSkin",
-    "ExcludeFromCodex": true,
+    "Image": "XakuKaguraSkin.png",
+    "Description": "Those who lead a noble life bear the honor of gilded scars.",
+    "Link": "Xaku Kagura Skin",
+    "Name": "Xaku Kagura Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/BrokenFrame/XakuDeluxeSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Ember Prime Skin": {
@@ -625,13 +655,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Decree/BansheeAlternateSkin",
     "CodexSecret": false
   },
-  "Nezha Empyrean Skin": {
+  "Xaku Deathea Skin": {
     "Type": "Skin",
-    "Image": "NezhaEmpyreanSkin.png",
-    "Description": "Descend from the heavens like a burning star to smite all challengers.",
-    "Link": "Nezha Empyrean Skin",
-    "Name": "Nezha Empyrean Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Nezha/NezhaDeluxeSkin",
+    "Image": "XakuDeatheaSkin.png",
+    "Description": "A skin for the Xaku Warframe, designed by kakarrot2812.",
+    "Link": "Xaku Deathea Skin",
+    "Name": "Xaku Deathea Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/BrokenFrame/SWXakuDeatheaSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -677,24 +707,24 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Xaku Prime Skin": {
+  "Wukong Voidshell Skin": {
     "Type": "Skin",
-    "Image": "XakuPrime_Thumb.png",
-    "Description": "The standard issue skin for the Xaku Prime Warframe.",
-    "Link": "Xaku Prime Skin",
-    "Name": "Xaku Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/BrokenFrame/XakuPrimeSkin",
-    "ExcludeFromCodex": true,
+    "Image": "WukongVoidshellSkin.png",
+    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "Link": "Wukong Voidshell Skin",
+    "Name": "Wukong Voidshell Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/MonkeyKingChamelionSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Xaku Kagura Skin": {
+  "Wukong Skin": {
     "Type": "Skin",
-    "Image": "XakuKaguraSkin.png",
-    "Description": "Those who lead a noble life bear the honor of gilded scars.",
-    "Link": "Xaku Kagura Skin",
-    "Name": "Xaku Kagura Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/BrokenFrame/XakuDeluxeSkin",
-    "ExcludeFromCodex": false,
+    "Image": "Wukong_Thumb.png",
+    "Description": "The standard issue skin for the Wukong Warframe.",
+    "Link": "Wukong Skin",
+    "Name": "Wukong Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/MonkeyKingSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Nezha Skin": {
@@ -729,13 +759,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Temple/WF1999TempleSkin",
     "CodexSecret": false
   },
-  "Xaku Deathea Skin": {
+  "Wukong Samadhi Skin": {
     "Type": "Skin",
-    "Image": "XakuDeatheaSkin.png",
-    "Description": "A skin for the Xaku Warframe, designed by kakarrot2812.",
-    "Link": "Xaku Deathea Skin",
-    "Name": "Xaku Deathea Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/BrokenFrame/SWXakuDeatheaSkin",
+    "Image": "WukongSamadhiSkin.png",
+    "Description": "From the cauldron's flame emerges the immortal Wukong Samadhi.",
+    "Link": "Wukong Samadhi Skin",
+    "Name": "Wukong Samadhi Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -750,13 +780,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Sentient/SentientSkin",
     "CodexSecret": false
   },
-  "Wukong Voidshell Skin": {
+  "Wukong Samadhi Iron Staff Skin": {
     "Type": "Skin",
-    "Image": "WukongVoidshellSkin.png",
-    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Wukong Voidshell Skin",
-    "Name": "Wukong Voidshell Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/MonkeyKingChamelionSkin",
+    "Image": "WukongSamadhiIronStaffSkin.png",
+    "Description": "Iron Staff skin to match the Wukong Samadhi Skin.",
+    "Link": "Wukong Samadhi Iron Staff Skin",
+    "Name": "Wukong Samadhi Iron Staff Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeStaffSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -770,33 +800,33 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Wukong Skin": {
+  "Wukong Qitian Skin": {
     "Type": "Skin",
-    "Image": "Wukong_Thumb.png",
-    "Description": "The standard issue skin for the Wukong Warframe.",
-    "Link": "Wukong Skin",
-    "Name": "Wukong Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/MonkeyKingSkin",
+    "Image": "WukongQitianSkin.png",
+    "Description": "Trickster, warrior, king. Wukong Qitian emerges supreme to claim his rightful title.",
+    "Link": "Wukong Qitian Skin",
+    "Name": "Wukong Qitian Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeBSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Wukong Samadhi Skin": {
+  "Vauban Skin": {
     "Type": "Skin",
-    "Image": "WukongSamadhiSkin.png",
-    "Description": "From the cauldron's flame emerges the immortal Wukong Samadhi.",
-    "Link": "Wukong Samadhi Skin",
-    "Name": "Wukong Samadhi Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeSkin",
-    "ExcludeFromCodex": false,
+    "Image": "Vauban_Thumb.png",
+    "Description": "The standard issue skin for the Vauban Warframe.",
+    "Link": "Vauban Skin",
+    "Name": "Vauban Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Trapper/TrapperSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Wukong Samadhi Iron Staff Skin": {
+  "Wukong Piercing Eye Skin": {
     "Type": "Skin",
-    "Image": "WukongSamadhiIronStaffSkin.png",
-    "Description": "Iron Staff skin to match the Wukong Samadhi Skin.",
-    "Link": "Wukong Samadhi Iron Staff Skin",
-    "Name": "Wukong Samadhi Iron Staff Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeStaffSkin",
+    "Image": "WukongPiercingEyeSkin.png",
+    "Description": "A skin for the Wukong Warframe, designed by Mz-3.",
+    "Link": "Wukong Piercing Eye Skin",
+    "Name": "Wukong Piercing Eye Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/SWPiercingEyeSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -821,13 +851,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Ember/EmberHeirloomSkin",
     "CodexSecret": false
   },
-  "Wukong Qitian Skin": {
+  "Protea Skin": {
     "Type": "Skin",
-    "Image": "WukongQitianSkin.png",
-    "Description": "Trickster, warrior, king. Wukong Qitian emerges supreme to claim his rightful title.",
-    "Link": "Wukong Qitian Skin",
-    "Name": "Wukong Qitian Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeBSkin",
+    "Image": "Protea_Thumb.png",
+    "Description": "The standard issue skin for the Protea Warframe.",
+    "Link": "Protea Skin",
+    "Name": "Protea Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Odalisk/OdaliskSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -842,14 +872,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Hydroid/HydroidDeluxeSuit",
     "CodexSecret": false
   },
-  "Volt Amethyst Skin": {
+  "Wukong Auman Skin": {
     "Type": "Skin",
-    "Image": "VoltAmethystSkin.png",
-    "Description": "An elite skin for the Volt Warframe.",
-    "Link": "Volt Amethyst Skin",
-    "Name": "Volt Amethyst Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/DiscordVolt",
-    "ExcludeFromCodex": true,
+    "Image": "WukongAumanSkin.png",
+    "Description": "A unique skin for the Wukong Warframe, designed by Rekkou.",
+    "Link": "Wukong Auman Skin",
+    "Name": "Wukong Auman Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/SWAumanSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Hildryn Einheri Skin": {
@@ -863,44 +893,44 @@
     "InternalName": "/Lotus/Upgrades/Skins/IronFrame/ShieldDeluxeBodySkin",
     "CodexSecret": false
   },
-  "Wukong Piercing Eye Skin": {
+  "Mesa Skin": {
     "Type": "Skin",
-    "Image": "WukongPiercingEyeSkin.png",
-    "Description": "A skin for the Wukong Warframe, designed by Mz-3.",
-    "Link": "Wukong Piercing Eye Skin",
-    "Name": "Wukong Piercing Eye Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/SWPiercingEyeSkin",
+    "Image": "Mesa_Thumb.png",
+    "Description": "The standard issue skin for the Mesa Warframe.",
+    "Link": "Mesa Skin",
+    "Name": "Mesa Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/CowgirlSkin",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
+  "Wisp Sycorax Skin": {
+    "Type": "Skin",
+    "Image": "WispSycoraxSkin.png",
+    "Description": "A skin for the Wisp Warframe, designed by Vulbjorn.",
+    "Link": "Wisp Sycorax Skin",
+    "Name": "Wisp Sycorax Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Wisp/SWSycoraxWispSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Loki Erebus Skin": {
+  "Vauban Suppressor Skin": {
     "Type": "Skin",
-    "Image": "LokiErebusSkin.png",
-    "Description": "A unique skin for the Loki Warframe, designed by Vulbjorn.",
-    "Link": "Loki Erebus Skin",
-    "Name": "Loki Erebus Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Loki/SWErebusSkin",
+    "Image": "VaubanSuppressorSkin.png",
+    "Description": "A unique skin for the Vauban Warframe, designed by Cheshire and prosetisen.",
+    "Link": "Vauban Suppressor Skin",
+    "Name": "Vauban Suppressor Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Trapper/SWSuppressorSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Wukong Auman Skin": {
+  "Wisp Skin": {
     "Type": "Skin",
-    "Image": "WukongAumanSkin.png",
-    "Description": "A unique skin for the Wukong Warframe, designed by Rekkou.",
-    "Link": "Wukong Auman Skin",
-    "Name": "Wukong Auman Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/SWAumanSkin",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Mirage Kuvael Jester Skin": {
-    "Type": "Skin",
-    "Image": "MirageKuvaelJesterSkin.png",
-    "Description": "A unique skin for the Mirage Warframe, designed by Erneix.",
-    "Link": "Mirage Kuvael Jester Skin",
-    "Name": "Mirage Kuvael Jester Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Harlequin/SWMirageKuvaelSkin",
-    "ExcludeFromCodex": false,
+    "Image": "Wisp_Thumb.png",
+    "Description": "The standard issue skin for the Wisp Warframe.",
+    "Link": "Wisp Skin",
+    "Name": "Wisp Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Wisp/WispSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Rhino Immortal Skin": {
@@ -913,13 +943,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Wisp Sycorax Skin": {
+  "Titania Solstice Skin": {
     "Type": "Skin",
-    "Image": "WispSycoraxSkin.png",
-    "Description": "A skin for the Wisp Warframe, designed by Vulbjorn.",
-    "Link": "Wisp Sycorax Skin",
-    "Name": "Wisp Sycorax Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Wisp/SWSycoraxWispSkin",
+    "Image": "TitaniaSolsticeSkin.png",
+    "Description": "A festive skin for the Titania Warframe.",
+    "Link": "Titania Solstice Skin",
+    "Name": "Titania Solstice Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Fairy/SolsticeFairySkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -985,13 +1015,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Volt Amp Skin": {
+  "Wisp Prime Skin": {
     "Type": "Skin",
-    "Image": "VoltAmpSkin.png",
-    "Description": "A skin for your Volt Warframe, designed by Faven_PS.",
-    "Link": "Volt Amp Skin",
-    "Name": "Volt Amp Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWROneVoltSkin",
+    "Image": "WispPrime_Thumb.png",
+    "Description": "The standard issue skin for the Wisp Prime Warframe.",
+    "Link": "Wisp Prime Skin",
+    "Name": "Wisp Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Wisp/WispPrimeSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1121,23 +1151,23 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Wisp Skin": {
+  "Rhino Ion Skin": {
     "Type": "Skin",
-    "Image": "Wisp_Thumb.png",
-    "Description": "The standard issue skin for the Wisp Warframe.",
-    "Link": "Wisp Skin",
-    "Name": "Wisp Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Wisp/WispSkin",
-    "ExcludeFromCodex": true,
+    "Image": "RhinoIonSkin.png",
+    "Description": "A unique skin for the Rhino Warframe, designed by Yatus.",
+    "Link": "Rhino Ion Skin",
+    "Name": "Rhino Ion Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Rhino/SWIonRhinoSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Trinity Immortal Skin": {
+  "Wisp Delusion Skin": {
     "Type": "Skin",
-    "Image": "TrinityImmortalSkin.png",
-    "Description": "The Immortal skin for the Trinity Warframe.",
-    "Link": "Trinity Immortal Skin",
-    "Name": "Trinity Immortal Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Trinity/TrinityAlternateSkin",
+    "Image": "WispDelusionSkin.png",
+    "Description": "A unique skin for the Wisp Warframe, designed by prosetisen.",
+    "Link": "Wisp Delusion Skin",
+    "Name": "Wisp Delusion Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Wisp/SWDelusionSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1152,13 +1182,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Pirate/SWGraxxHydroidSkin",
     "CodexSecret": false
   },
-  "Wisp Prime Skin": {
+  "Nezha Empyrean Skin": {
     "Type": "Skin",
-    "Image": "WispPrime_Thumb.png",
-    "Description": "The standard issue skin for the Wisp Prime Warframe.",
-    "Link": "Wisp Prime Skin",
-    "Name": "Wisp Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Wisp/WispPrimeSkin",
+    "Image": "NezhaEmpyreanSkin.png",
+    "Description": "Descend from the heavens like a burning star to smite all challengers.",
+    "Link": "Nezha Empyrean Skin",
+    "Name": "Nezha Empyrean Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Nezha/NezhaDeluxeSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1173,33 +1203,33 @@
     "InternalName": "/Lotus/Upgrades/Skins/Brawler/AtlasDeluxeSkin",
     "CodexSecret": false
   },
-  "Rhino Voidshell Skin": {
+  "Wisp Celestis Skin": {
     "Type": "Skin",
-    "Image": "RhinoVoidshellSkin.png",
-    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Rhino Voidshell Skin",
-    "Name": "Rhino Voidshell Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Rhino/RhinoChameleonASkin",
+    "Image": "WispCelestisSkin.png",
+    "Description": "A skin for the Wisp Warframe, designed by malaya and Awk'Q-Luz.",
+    "Link": "Wisp Celestis Skin",
+    "Name": "Wisp Celestis Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Wisp/SWCelestisWispSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Wisp Delusion Skin": {
+  "Limbo Prime Skin": {
     "Type": "Skin",
-    "Image": "WispDelusionSkin.png",
-    "Description": "A unique skin for the Wisp Warframe, designed by prosetisen.",
-    "Link": "Wisp Delusion Skin",
-    "Name": "Wisp Delusion Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Wisp/SWDelusionSkin",
-    "ExcludeFromCodex": false,
+    "Image": "LimboPrime_Thumb.png",
+    "Description": "The standard issue skin for the Limbo Prime Warframe.",
+    "Link": "Limbo Prime Skin",
+    "Name": "Limbo Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Magician/LimboPrimeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Nidus Night Hunter Skin": {
+  "Voruna Medeina Skin": {
     "Type": "Skin",
-    "Image": "NidusNightHunterSkin.png",
-    "Description": "A unique skin for the Nidus Warframe, designed by Mz-3.",
-    "Link": "Nidus Night Hunter Skin",
-    "Name": "Nidus Night Hunter Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Infestation/SWNightHunterSkin",
+    "Image": "VorunaMedeinaSkin.png",
+    "Description": "Voruna appears as a glorious forest goddess, loyal wolves comprising her graceful armor. The savage huntress is also a protector of the innocent, revered by those unjustly hunted.",
+    "Link": "Voruna Medeina Skin",
+    "Name": "Voruna Medeina Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Werewolf/VorunaDeluxeSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1213,24 +1243,24 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Wisp Celestis Skin": {
+  "Voruna Skin": {
     "Type": "Skin",
-    "Image": "WispCelestisSkin.png",
-    "Description": "A skin for the Wisp Warframe, designed by malaya and Awk'Q-Luz.",
-    "Link": "Wisp Celestis Skin",
-    "Name": "Wisp Celestis Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Wisp/SWCelestisWispSkin",
-    "ExcludeFromCodex": false,
+    "Image": "Voruna_Thumb.png",
+    "Description": "The standard skin for the Voruna Warframe.",
+    "Link": "Voruna Skin",
+    "Name": "Voruna Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Werewolf/WerewolfSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Inaros Ramses Skin": {
+  "Voruna Prime Skin": {
     "Type": "Skin",
-    "Image": "InarosRamsesSkin.png",
-    "Description": "A god among mortals. A king among Warframes. Ascend the throne and become Inaros Ramses.",
-    "Link": "Inaros Ramses Skin",
-    "Name": "Inaros Ramses Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Sandman/InarosDeluxeSkin",
-    "ExcludeFromCodex": false,
+    "Image": "VorunaPrime_Thumb.png",
+    "Description": "The standard skin for the Voruna Prime Warframe.",
+    "Link": "Voruna Prime Skin",
+    "Name": "Voruna Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Werewolf/VorunaPrimeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Khora Mithra Skin": {
@@ -1326,14 +1356,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Pacifist/BaruukImmortalSkin",
     "CodexSecret": false
   },
-  "Voruna Medeina Skin": {
+  "Valkyr Prime Skin": {
     "Type": "Skin",
-    "Image": "VorunaMedeinaSkin.png",
-    "Description": "Voruna appears as a glorious forest goddess, loyal wolves comprising her graceful armor. The savage huntress is also a protector of the innocent, revered by those unjustly hunted.",
-    "Link": "Voruna Medeina Skin",
-    "Name": "Voruna Medeina Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Werewolf/VorunaDeluxeSkin",
-    "ExcludeFromCodex": false,
+    "Image": "ValkyrPrime_Thumb.png",
+    "Description": "The standard issue skin for the Valkyr Prime Warframe.",
+    "Link": "Valkyr Prime Skin",
+    "Name": "Valkyr Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Berserker/ValkyrPrimeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Baruuk Doan Skin": {
@@ -1394,18 +1424,18 @@
     "Description": "The standard issue skin for the Brysko Warframe.",
     "Link": "Brysko Skin",
     "Name": "Brysko Skin",
-    "InternalName": "",
+    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Voruna Skin": {
+  "Volt Voidshell Skin": {
     "Type": "Skin",
-    "Image": "Voruna_Thumb.png",
-    "Description": "The standard skin for the Voruna Warframe.",
-    "Link": "Voruna Skin",
-    "Name": "Voruna Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Werewolf/WerewolfSkin",
-    "ExcludeFromCodex": true,
+    "Image": "VoltVoidshellSkin.png",
+    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "Link": "Volt Voidshell Skin",
+    "Name": "Volt Voidshell Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltChameleonASkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Nyx Aures Skin": {
@@ -1440,24 +1470,24 @@
     "InternalName": "/Lotus/Upgrades/Skins/YinYang/EquinoxPrimeSkin",
     "CodexSecret": false
   },
-  "Kullervo Ascophilia Skin": {
+  "Volt Technoshock Skin": {
     "Type": "Skin",
-    "Image": "KullervoAscophiliaSkin.png",
-    "Description": "A unique skin for the Kullvero Warframe, designed by Erneix.",
-    "Link": "Kullervo Ascophilia Skin",
-    "Name": "Kullervo Ascophilia Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/PaxDuviricus/SWPaxAscophiliaSkin",
-    "ExcludeFromCodex": true,
+    "Image": "VoltTechnoshockSkin.png",
+    "Description": "A unique skin for the Volt Warframe, designed by Master Noob.",
+    "Link": "Volt Technoshock Skin",
+    "Name": "Volt Technoshock Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWTechnoshockSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Vauban Graxx Skin": {
+  "Volt Skin": {
     "Type": "Skin",
-    "Image": "VaubanGraxxSkin.png",
-    "Description": "A unique skin for the Vauban Warframe, designed by Faven and Faven_LTD.",
-    "Link": "Vauban Graxx Skin",
-    "Name": "Vauban Graxx Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Trapper/SWGraxxVaubanSkin",
-    "ExcludeFromCodex": false,
+    "Image": "Volt_Thumb.png",
+    "Description": "The standard issue skin for the Volt Warframe.",
+    "Link": "Volt Skin",
+    "Name": "Volt Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Styanax Ares Skin": {
@@ -1492,43 +1522,43 @@
     "InternalName": "/Lotus/Upgrades/Skins/Runner/GaussDeluxeSkin",
     "CodexSecret": false
   },
-  "Volt Voidshell Skin": {
+  "Nidus Night Hunter Skin": {
     "Type": "Skin",
-    "Image": "VoltVoidshellSkin.png",
-    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Volt Voidshell Skin",
-    "Name": "Volt Voidshell Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltChameleonASkin",
+    "Image": "NidusNightHunterSkin.png",
+    "Description": "A unique skin for the Nidus Warframe, designed by Mz-3.",
+    "Link": "Nidus Night Hunter Skin",
+    "Name": "Nidus Night Hunter Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Infestation/SWNightHunterSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Volt Technoshock Skin": {
+  "Valkyr Jade Skin": {
     "Type": "Skin",
-    "Image": "VoltTechnoshockSkin.png",
-    "Description": "A unique skin for the Volt Warframe, designed by Master Noob.",
-    "Link": "Volt Technoshock Skin",
-    "Name": "Volt Technoshock Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWTechnoshockSkin",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Volt Skin": {
-    "Type": "Skin",
-    "Image": "Volt_Thumb.png",
-    "Description": "The standard issue skin for the Volt Warframe.",
-    "Link": "Volt Skin",
-    "Name": "Volt Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltSkin",
+    "Image": "ValkyrJadeSkin.png",
+    "Description": "A next-generation skin for Valkyr.",
+    "Link": "Valkyr Jade Skin",
+    "Name": "Valkyr Jade Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Berserker/JadeValkyrSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Nidus Technocyst Skin": {
+  "Volt Prominence Skin": {
     "Type": "Skin",
-    "Image": "NidusTechnocystSkin.png",
-    "Description": "A unique skin for the Nidus Warframe, designed by Master Noob.",
-    "Link": "Nidus Technocyst Skin",
-    "Name": "Nidus Technocyst Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Infestation/SWTechnocystSkin",
+    "Image": "VoltProminenceSkin.png",
+    "Description": "Draw attention with the bold geometric patterns in this exclusive Volt skin.",
+    "Link": "Volt Prominence Skin",
+    "Name": "Volt Prominence Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltTwitchSkin",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
+  "Lavos Khymia Skin": {
+    "Type": "Skin",
+    "Image": "LavosKhymiaSkin.png",
+    "Description": "The master of transmutation embraces the process that made him, imbued with the volatile quintessence of alchemy.",
+    "Link": "Lavos Khymia Skin",
+    "Name": "Lavos Khymia Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Alchemist/AlchemistDeluxeSuit",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1543,24 +1573,24 @@
     "InternalName": "/Lotus/Upgrades/Skins/Dragon/ChromaDeluxeSkin",
     "CodexSecret": false
   },
-  "Valkyr Prime Skin": {
+  "Volt Opal Skin": {
     "Type": "Skin",
-    "Image": "ValkyrPrime_Thumb.png",
-    "Description": "The standard issue skin for the Valkyr Prime Warframe.",
-    "Link": "Valkyr Prime Skin",
-    "Name": "Valkyr Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Berserker/ValkyrPrimeSkin",
+    "Image": "VoltOpalSkin.png",
+    "Description": "A next-generation skin for the Volt Warframe.",
+    "Link": "Volt Opal Skin",
+    "Name": "Volt Opal Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/NintendoVolt",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Volt Prominence Skin": {
+  "Volt Immortal Skin": {
     "Type": "Skin",
-    "Image": "VoltProminenceSkin.png",
-    "Description": "Draw attention with the bold geometric patterns in this exclusive Volt skin.",
-    "Link": "Volt Prominence Skin",
-    "Name": "Volt Prominence Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltTwitchSkin",
-    "ExcludeFromCodex": true,
+    "Image": "VoltImmortalSkin.png",
+    "Description": "The Immortal skin for the Volt Warframe.",
+    "Link": "Volt Immortal Skin",
+    "Name": "Volt Immortal Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltAlternateSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Baruuk Zamariu Skin": {
@@ -1574,14 +1604,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Pacifist/SWBaruukZamariuSkin",
     "CodexSecret": false
   },
-  "Rhino Prime Skin": {
+  "Volt Graxx Skin": {
     "Type": "Skin",
-    "Image": "RhinoPrime_Thumb.png",
-    "Description": "The standard issue skin for the Rhino Prime Warframe.",
-    "Link": "Rhino Prime Skin",
-    "Name": "Rhino Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Rhino/RhinoPrimeSkin",
-    "ExcludeFromCodex": true,
+    "Image": "VoltGraxxSkin.png",
+    "Description": "A unique skin for the Volt Warframe, designed by Faven.",
+    "Link": "Volt Graxx Skin",
+    "Name": "Volt Graxx Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWRFourVoltGraxxSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Khora Urushu Skin": {
@@ -1636,13 +1666,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/SteamEsteem/EsteemExcalibur",
     "CodexSecret": false
   },
-  "Volt Immortal Skin": {
+  "Volt Electrolyst Skin": {
     "Type": "Skin",
-    "Image": "VoltImmortalSkin.png",
-    "Description": "The Immortal skin for the Volt Warframe.",
-    "Link": "Volt Immortal Skin",
-    "Name": "Volt Immortal Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltAlternateSkin",
+    "Image": "VoltElectrolystSkin.png",
+    "Description": "Volt as he would have been, had the Sentients created him.",
+    "Link": "Volt Electrolyst Skin",
+    "Name": "Volt Electrolyst Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltDeluxeBSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1657,23 +1687,23 @@
     "InternalName": "/Lotus/Upgrades/Skins/Ninja/SWTsukuyomiSkin",
     "CodexSecret": false
   },
-  "Volt Graxx Skin": {
+  "Mirage Sigyn Skin": {
     "Type": "Skin",
-    "Image": "VoltGraxxSkin.png",
-    "Description": "A unique skin for the Volt Warframe, designed by Faven.",
-    "Link": "Volt Graxx Skin",
-    "Name": "Volt Graxx Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWRFourVoltGraxxSkin",
+    "Image": "MirageSigynSkin.png",
+    "Description": "A unique skin for the Mirage Warframe, designed by novadragon01.",
+    "Link": "Mirage Sigyn Skin",
+    "Name": "Mirage Sigyn Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Harlequin/SWRFourMirageSigynSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Volt Fulgursor Skin": {
+  "Volt Amp Skin": {
     "Type": "Skin",
-    "Image": "VoltFulgursorSkin.png",
-    "Description": "A unique skin for the Volt Warframe, designed by Vulbjorn.",
-    "Link": "Volt Fulgursor Skin",
-    "Name": "Volt Fulgursor Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWFulgursorSkin",
+    "Image": "VoltAmpSkin.png",
+    "Description": "A skin for your Volt Warframe, designed by Faven_PS.",
+    "Link": "Volt Amp Skin",
+    "Name": "Volt Amp Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWROneVoltSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1687,14 +1717,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Volt Electrolyst Skin": {
+  "Volt Amethyst Skin": {
     "Type": "Skin",
-    "Image": "VoltElectrolystSkin.png",
-    "Description": "Volt as he would have been, had the Sentients created him.",
-    "Link": "Volt Electrolyst Skin",
-    "Name": "Volt Electrolyst Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltDeluxeBSkin",
-    "ExcludeFromCodex": false,
+    "Image": "VoltAmethystSkin.png",
+    "Description": "An elite skin for the Volt Warframe.",
+    "Link": "Volt Amethyst Skin",
+    "Name": "Volt Amethyst Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/DiscordVolt",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Ember Magesty Skin": {
@@ -1719,16 +1749,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/Garuda/SWTiamatSkin",
     "CodexSecret": false
   },
-  "Hydroid Prime Skin": {
+  "Vena Gemini Skin": {
     "Type": "Skin",
-    "Description": "The standard issue skin for the Hydroid Prime Warframe.",
-    "Link": "Hydroid Prime Skin",
-    "ExcludeFromCodex": true,
-    "Image": "HydroidPrime_Thumb.png",
-    "Name": "Hydroid Prime Skin",
-    "Introduced": "21.6",
-    "InternalName": "/Lotus/Upgrades/Skins/Hydroid/HydroidPrimeSkin",
-    "CodexSecret": false
+    "Description": "Vena, the Wytch, emerges from a doomed future to put a sadistic smile on Garuda. Revel in the blood of all those who stand against her.",
+    "Link": "Vena Gemini Skin",
+    "ExcludeFromCodex": false,
+    "Image": "VenaGeminiSkin.png",
+    "Name": "Vena Gemini Skin",
+    "Introduced": "43",
+    "InternalName": "/Lotus/Upgrades/Skins/Garuda/GarudaGeminiSkin",
+    "CodexSecret": true
   },
   "Wisp Somnium Skin": {
     "Type": "Skin",
@@ -1760,24 +1790,23 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Vena Gemini Skin": {
+  "Vauban Prime Skin": {
     "Type": "Skin",
-    "Description": "Vena, the Wytch, emerges from a doomed future to put a sadistic smile on Garuda. Revel in the blood of all those who stand against her.",
-    "Link": "Vena Gemini Skin",
-    "ExcludeFromCodex": false,
-    "Image": "VenaGeminiSkin.png",
-    "Name": "Vena Gemini Skin",
-    "Introduced": "43",
-    "InternalName": "/Lotus/Upgrades/Skins/Garuda/GarudaGeminiSkin",
-    "CodexSecret": true
+    "Image": "VaubanPrime_Thumb.png",
+    "Description": "The standard issue skin for the Vauban Prime Warframe.",
+    "Link": "Vauban Prime Skin",
+    "Name": "Vauban Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Trapper/TrapperPrimeSkin",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
   },
-  "Vauban Suppressor Skin": {
+  "Vauban Phased Skin": {
     "Type": "Skin",
-    "Image": "VaubanSuppressorSkin.png",
-    "Description": "A unique skin for the Vauban Warframe, designed by Cheshire and prosetisen.",
-    "Link": "Vauban Suppressor Skin",
-    "Name": "Vauban Suppressor Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Trapper/SWSuppressorSkin",
+    "Image": "VaubanPhasedSkin.png",
+    "Description": "The Void's corrupting energy has scarred this Warframe, leaving it permanently out of phase with conventional space.",
+    "Link": "Vauban Phased Skin",
+    "Name": "Vauban Phased Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Trapper/VaubanVoidSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1792,54 +1821,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/YinYang/EquinoxDeluxeSkin",
     "CodexSecret": false
   },
-  "Vauban Skin": {
+  "Vauban Graxx Skin": {
     "Type": "Skin",
-    "Image": "Vauban_Thumb.png",
-    "Description": "The standard issue skin for the Vauban Warframe.",
-    "Link": "Vauban Skin",
-    "Name": "Vauban Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Trapper/TrapperSkin",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
-  "Vauban Prime Skin": {
-    "Type": "Skin",
-    "Image": "VaubanPrime_Thumb.png",
-    "Description": "The standard issue skin for the Vauban Prime Warframe.",
-    "Link": "Vauban Prime Skin",
-    "Name": "Vauban Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Trapper/TrapperPrimeSkin",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
-  "Ash Skin": {
-    "Type": "Skin",
-    "Description": "The standard issue skin for the Ash Warframe.",
-    "Link": "Ash Skin",
-    "ExcludeFromCodex": true,
-    "Image": "Ash_Thumb.png",
-    "Name": "Ash Skin",
-    "Introduced": "Vanilla",
-    "InternalName": "/Lotus/Upgrades/Skins/Ninja/NinjaSkin",
-    "CodexSecret": false
-  },
-  "Vauban Phased Skin": {
-    "Type": "Skin",
-    "Image": "VaubanPhasedSkin.png",
-    "Description": "The Void's corrupting energy has scarred this Warframe, leaving it permanently out of phase with conventional space.",
-    "Link": "Vauban Phased Skin",
-    "Name": "Vauban Phased Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Trapper/VaubanVoidSkin",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Volt Zener Skin": {
-    "Type": "Skin",
-    "Image": "VoltZenerSkin.png",
-    "Description": "A unique skin for the Volt Warframe, designed by Rekkou.",
-    "Link": "Volt Zener Skin",
-    "Name": "Volt Zener Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWZenerSkin",
+    "Image": "VaubanGraxxSkin.png",
+    "Description": "A unique skin for the Vauban Warframe, designed by Faven and Faven_LTD.",
+    "Link": "Vauban Graxx Skin",
+    "Name": "Vauban Graxx Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Trapper/SWGraxxVaubanSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1853,6 +1841,17 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Ash Skin": {
+    "Type": "Skin",
+    "Description": "The standard issue skin for the Ash Warframe.",
+    "Link": "Ash Skin",
+    "ExcludeFromCodex": true,
+    "Image": "Ash_Thumb.png",
+    "Name": "Ash Skin",
+    "Introduced": "Vanilla",
+    "InternalName": "/Lotus/Upgrades/Skins/Ninja/NinjaSkin",
+    "CodexSecret": false
+  },
   "Valkyr Skin": {
     "Type": "Skin",
     "Image": "Valkyr_Thumb.png",
@@ -1861,6 +1860,36 @@
     "Name": "Valkyr Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Berserker/BerserkerSkin",
     "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
+  "Volt Zener Skin": {
+    "Type": "Skin",
+    "Image": "VoltZenerSkin.png",
+    "Description": "A unique skin for the Volt Warframe, designed by Rekkou.",
+    "Link": "Volt Zener Skin",
+    "Name": "Volt Zener Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Volt/SWZenerSkin",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Sevagoth Glaukus Shadow Skin": {
+    "Type": "Skin",
+    "Image": "SevagothGlaukusShadowSkin.png",
+    "Description": "Rail agents told of the legendary battle between Sevagoth Glaukus and Hydroid Rakkam. Agents looked on as the pair disappeared into the Void, locked in combat. Nobody knows how much of the old railer's tale is true.",
+    "Link": "Sevagoth Glaukus Shadow Skin",
+    "Name": "Sevagoth Glaukus Shadow Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeShadowSkin",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Valkyr Leonessa Skin": {
+    "Type": "Skin",
+    "Image": "ValkyrLeonessaSkin.png",
+    "Description": "A unique skin for the Valkyr Warframe, designed by Hitsu San.",
+    "Link": "Valkyr Leonessa Skin",
+    "Name": "Valkyr Leonessa Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Berserker/SWLeonessaSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Volt Proto Skin": {
@@ -1884,14 +1913,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Brawler/AtlasPrimeSkin",
     "CodexSecret": false
   },
-  "Sevagoth Skin": {
+  "Rhino Graxx Skin": {
     "Type": "Skin",
-    "Image": "Sevagoth_Thumb.png",
-    "Description": "The standard issue skin for the Sevagoth Warframe.",
-    "Link": "Sevagoth Skin",
-    "Name": "Sevagoth Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Wraith/WraithSkin",
-    "ExcludeFromCodex": true,
+    "Image": "RhinoGraxxSkin.png",
+    "Description": "A unique skin for the Rhino Warframe, designed by Faven.",
+    "Link": "Rhino Graxx Skin",
+    "Name": "Rhino Graxx Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Rhino/SWRFourRhinoGraxxSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Ash Ichneumon Skin": {
@@ -1916,13 +1945,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Decree/BansheePrimeSkin",
     "CodexSecret": false
   },
-  "Valkyr Leonessa Skin": {
+  "Valkyr Heirloom Skin": {
     "Type": "Skin",
-    "Image": "ValkyrLeonessaSkin.png",
-    "Description": "A unique skin for the Valkyr Warframe, designed by Hitsu San.",
-    "Link": "Valkyr Leonessa Skin",
-    "Name": "Valkyr Leonessa Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Berserker/SWLeonessaSkin",
+    "Image": "ValkyrHeirloomSkin.png",
+    "Description": "Valkyr rises in majesty, casting off her legacy of torment. Heirloom skins signify the passage of time and the dedication of the Tenno.",
+    "Link": "Valkyr Heirloom Skin",
+    "Name": "Valkyr Heirloom Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Berserker/ValkyrHeirloomSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1937,14 +1966,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Devourer/SWMolochSkin",
     "CodexSecret": false
   },
-  "Valkyr Jade Skin": {
+  "Valkyr Gersemi Skin": {
     "Type": "Skin",
-    "Image": "ValkyrJadeSkin.png",
-    "Description": "A next-generation skin for Valkyr.",
-    "Link": "Valkyr Jade Skin",
-    "Name": "Valkyr Jade Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Berserker/JadeValkyrSkin",
-    "ExcludeFromCodex": true,
+    "Image": "ValkyrGersemiSkin.png",
+    "Description": "Before Alad V, before the experiments, there was Gersemi Valkyr. \r\n\r\n*Valkyr not included.",
+    "Link": "Valkyr Gersemi Skin",
+    "Name": "Valkyr Gersemi Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Berserker/BerserkerDeluxeSuit",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Baruuk Shiraan Skin": {
@@ -1979,13 +2008,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Valkyr Heirloom Skin": {
+  "Trinity Strega Skin": {
     "Type": "Skin",
-    "Image": "ValkyrHeirloomSkin.png",
-    "Description": "Valkyr rises in majesty, casting off her legacy of torment. Heirloom skins signify the passage of time and the dedication of the Tenno.",
-    "Link": "Valkyr Heirloom Skin",
-    "Name": "Valkyr Heirloom Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Berserker/ValkyrHeirloomSkin",
+    "Image": "TrinityStregaSkin.png",
+    "Description": "Embrace the dark power that swirls through this Trinity skin.",
+    "Link": "Trinity Strega Skin",
+    "Name": "Trinity Strega Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Trinity/TrinityDeluxeSuit",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2063,33 +2092,33 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Valkyr Gersemi Skin": {
+  "Trinity Skin": {
     "Type": "Skin",
-    "Image": "ValkyrGersemiSkin.png",
-    "Description": "Before Alad V, before the experiments, there was Gersemi Valkyr. \r\n\r\n*Valkyr not included.",
-    "Link": "Valkyr Gersemi Skin",
-    "Name": "Valkyr Gersemi Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Berserker/BerserkerDeluxeSuit",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Nyx Skin": {
-    "Type": "Skin",
-    "Image": "Nyx_Thumb.png",
-    "Description": "The standard issue skin for the Nyx Warframe.",
-    "Link": "Nyx Skin",
-    "Name": "Nyx Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Jade/NyxSkin",
+    "Image": "Trinity_Thumb.png",
+    "Description": "The standard issue skin for the Trinity Warframe.",
+    "Link": "Trinity Skin",
+    "Name": "Trinity Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Trinity/TrinitySkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Trinity Strega Skin": {
+  "Trinity Prime Skin": {
     "Type": "Skin",
-    "Image": "TrinityStregaSkin.png",
-    "Description": "Embrace the dark power that swirls through this Trinity skin.",
-    "Link": "Trinity Strega Skin",
-    "Name": "Trinity Strega Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Trinity/TrinityDeluxeSuit",
+    "Image": "TrinityPrime_Thumb.png",
+    "Description": "The standard issue skin for the Trinity Prime Warframe.",
+    "Link": "Trinity Prime Skin",
+    "Name": "Trinity Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Trinity/TrinityPrimeSkin",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
+  "Loki Erebus Skin": {
+    "Type": "Skin",
+    "Image": "LokiErebusSkin.png",
+    "Description": "A unique skin for the Loki Warframe, designed by Vulbjorn.",
+    "Link": "Loki Erebus Skin",
+    "Name": "Loki Erebus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Loki/SWErebusSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2104,14 +2133,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Brawler/SWAtlasBotLSkin",
     "CodexSecret": false
   },
-  "Trinity Skin": {
+  "Trinity Knightess Skin": {
     "Type": "Skin",
-    "Image": "Trinity_Thumb.png",
-    "Description": "The standard issue skin for the Trinity Warframe.",
-    "Link": "Trinity Skin",
-    "Name": "Trinity Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Trinity/TrinitySkin",
-    "ExcludeFromCodex": true,
+    "Image": "TrinityKnightessSkin.png",
+    "Description": "A unique skin for the Trinity Warframe, designed by Rekkou.",
+    "Link": "Trinity Knightess Skin",
+    "Name": "Trinity Knightess Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Trinity/SWKnightessSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Revenant Skin": {
@@ -2135,14 +2164,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Garuda/GarudaSkin",
     "CodexSecret": false
   },
-  "Trinity Prime Skin": {
+  "Trinity Immortal Skin": {
     "Type": "Skin",
-    "Image": "TrinityPrime_Thumb.png",
-    "Description": "The standard issue skin for the Trinity Prime Warframe.",
-    "Link": "Trinity Prime Skin",
-    "Name": "Trinity Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Trinity/TrinityPrimeSkin",
-    "ExcludeFromCodex": true,
+    "Image": "TrinityImmortalSkin.png",
+    "Description": "The Immortal skin for the Trinity Warframe.",
+    "Link": "Trinity Immortal Skin",
+    "Name": "Trinity Immortal Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Trinity/TrinityAlternateSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Lavos Kuvael Alchemist Skin": {
@@ -2166,23 +2195,23 @@
     "InternalName": "/Lotus/Upgrades/Skins/Pacifist/SWBedouinSkin",
     "CodexSecret": false
   },
-  "Loki Incubus Skin": {
+  "Trinity Blade Of The Lotus Skin": {
     "Type": "Skin",
-    "Image": "LokiIncubusSkin.png",
-    "Description": "A unique skin for the Loki Warframe, designed by kaz and Volkovyi.",
-    "Link": "Loki Incubus Skin",
-    "Name": "Loki Incubus Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Loki/SWIncubusSkin",
+    "Image": "TrinityBladeoftheLotusSkin.png",
+    "Description": "A unique skin for the Trinity Warframe, designed by BeastBuster.",
+    "Link": "Trinity Blade Of The Lotus Skin",
+    "Name": "Trinity Blade Of The Lotus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Trinity/SWTrinityBotLSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Trinity Knightess Skin": {
+  "Titania Unseelie Skin": {
     "Type": "Skin",
-    "Image": "TrinityKnightessSkin.png",
-    "Description": "A unique skin for the Trinity Warframe, designed by Rekkou.",
-    "Link": "Trinity Knightess Skin",
-    "Name": "Trinity Knightess Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Trinity/SWKnightessSkin",
+    "Image": "TitaniaUnseelieSkin.png",
+    "Description": "A unique skin for the Titania Warframe, designed by Rekkou.",
+    "Link": "Titania Unseelie Skin",
+    "Name": "Titania Unseelie Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Fairy/SWUnseelieSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2218,24 +2247,23 @@
     "InternalName": "/Lotus/Upgrades/Skins/Frost/FrostHeirloomSkin",
     "CodexSecret": false
   },
-  "Grendel Turbis Skin": {
+  "Titania Skin": {
     "Type": "Skin",
-    "Description": "Beware the howling maw. The imposing silhouette of Grendel Turbis inspires gnawing dread with the opening of his ventral hatch.",
-    "Link": "Grendel Turbis Skin",
-    "ExcludeFromCodex": false,
-    "Image": "GrendelTurbisSkin.png",
-    "Name": "Grendel Turbis Skin",
-    "Introduced": "42",
-    "InternalName": "/Lotus/Upgrades/Skins/Devourer/GrendelDeluxeIISkin",
+    "Image": "Titania_Thumb.png",
+    "Description": "The standard issue skin for the Titania Warframe.",
+    "Link": "Titania Skin",
+    "Name": "Titania Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Fairy/FairySkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Titania Unseelie Skin": {
+  "Nova Cygni Skin": {
     "Type": "Skin",
-    "Image": "TitaniaUnseelieSkin.png",
-    "Description": "A unique skin for the Titania Warframe, designed by Rekkou.",
-    "Link": "Titania Unseelie Skin",
-    "Name": "Titania Unseelie Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Fairy/SWUnseelieSkin",
+    "Image": "NovaCygniSkin.png",
+    "Description": "A unique skin for the Nova Warframe, designed by Arsenal.",
+    "Link": "Nova Cygni Skin",
+    "Name": "Nova Cygni Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/SWRThreeCygniSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2249,13 +2277,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Titania Solstice Skin": {
+  "Mesa Mesnificent Skin": {
     "Type": "Skin",
-    "Image": "TitaniaSolsticeSkin.png",
-    "Description": "A festive skin for the Titania Warframe.",
-    "Link": "Titania Solstice Skin",
-    "Name": "Titania Solstice Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Fairy/SolsticeFairySkin",
+    "Image": "MesaMesnificentSkin.png",
+    "Description": "A skin for the Mesa Warframe, designed by kakarrot2812.",
+    "Link": "Mesa Mesnificent Skin",
+    "Name": "Mesa Mesnificent Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/SWMesnificentSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2269,13 +2297,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Titania Skin": {
+  "Ivara Skin": {
     "Type": "Skin",
-    "Image": "Titania_Thumb.png",
-    "Description": "The standard issue skin for the Titania Warframe.",
-    "Link": "Titania Skin",
-    "Name": "Titania Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Fairy/FairySkin",
+    "Image": "Ivara_Thumb.png",
+    "Description": "The standard issue skin for the Ivara Warframe.",
+    "Link": "Ivara Skin",
+    "Name": "Ivara Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Ranger/RangerSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -2300,15 +2328,14 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Harrow Algalyst Skin": {
+  "Temple Skin": {
     "Type": "Skin",
-    "Description": "A skin for the Harrow Warframe, designed by Goosmo.",
-    "Link": "Harrow Algalyst Skin",
-    "ExcludeFromCodex": false,
-    "Image": "HarrowAlgalystSkin.png",
-    "Name": "Harrow Algalyst Skin",
-    "Introduced": "31.1",
-    "InternalName": "/Lotus/Upgrades/Skins/Priest/SWAlgalystSkin",
+    "Image": "Temple_Thumb.png",
+    "Description": "The standard issue skin for the Temple Warframe.",
+    "Link": "Temple Skin",
+    "Name": "Temple Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Temple/TempleSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Chroma Immortal Skin": {
@@ -2322,14 +2349,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Dragon/ChromaAlternateSkin",
     "CodexSecret": false
   },
-  "Mesa Projectilyst Regulators Skin": {
+  "Frost Prime Skin": {
     "Type": "Skin",
-    "Image": "MesaProjectilystRegulatorsSkin.png",
-    "Description": "Regulator skins to match the Mesa Projectilyst Skin.",
-    "Link": "Mesa Projectilyst Regulators Skin",
-    "Name": "Mesa Projectilyst Regulators Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeV2ArmGunSkin",
+    "Description": "The standard issue skin for the Frost Prime Warframe.",
+    "Link": "Frost Prime Skin",
     "ExcludeFromCodex": true,
+    "Image": "FrostPrime_Thumb.png",
+    "Name": "Frost Prime Skin",
+    "Introduced": "7.10",
+    "InternalName": "/Lotus/Upgrades/Skins/Frost/FrostPrimeSkin",
     "CodexSecret": false
   },
   "Lavos Skin": {
@@ -2404,13 +2432,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Temple Skin": {
+  "Styanax Skin": {
     "Type": "Skin",
-    "Image": "Temple_Thumb.png",
-    "Description": "The standard issue skin for the Temple Warframe.",
-    "Link": "Temple Skin",
-    "Name": "Temple Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Temple/TempleSkin",
+    "Image": "Styanax_Thumb.png",
+    "Description": "The standard issue skin for the Styanax Warframe.",
+    "Link": "Styanax Skin",
+    "Name": "Styanax Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Hoplite/HopliteSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -2445,33 +2473,33 @@
     "InternalName": "/Lotus/Upgrades/Skins/Excalibur/SWExcaliburBotLSkin",
     "CodexSecret": false
   },
-  "Nova Immortal Skin": {
+  "Ivara Astrea Skin": {
     "Type": "Skin",
-    "Image": "NovaImmortalSkin.png",
-    "Description": "The Immortal skin for the Nova Warframe.",
-    "Link": "Nova Immortal Skin",
-    "Name": "Nova Immortal Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/NovaAlternateSkin",
+    "Image": "IvaraAstreaSkin.png",
+    "Description": "A unique skin for the Ivara Warframe, designed by Rekkou.",
+    "Link": "Ivara Astrea Skin",
+    "Name": "Ivara Astrea Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Archer/SWAstreaSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Styanax Tonatiuh Skin": {
+  "Sirius Skin": {
     "Type": "Skin",
-    "Image": "StyanaxTonatiuhSkin.png",
-    "Description": "The warrior spirit reincarnates in the image of a god.",
-    "Link": "Styanax Tonatiuh Skin",
-    "Name": "Styanax Tonatiuh Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Hoplite/StyanaxDeluxeSkin",
-    "ExcludeFromCodex": false,
+    "Image": "Sirius_Thumb.png",
+    "Description": "The standard issue skin for the Sirius Warframe.",
+    "Link": "Sirius Skin",
+    "Name": "Sirius Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/SiriusOrion/SiriusSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Styanax Skin": {
+  "Sevagoth's Shadow Skin": {
     "Type": "Skin",
-    "Image": "Styanax_Thumb.png",
-    "Description": "The standard issue skin for the Styanax Warframe.",
-    "Link": "Styanax Skin",
-    "Name": "Styanax Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Hoplite/HopliteSkin",
+    "Image": "Sevagoth-Shadow_Thumb.png",
+    "Description": "The standard issue skin for Sevagoth's Shadow.",
+    "Link": "Sevagoth's Shadow Skin",
+    "Name": "Sevagoth's Shadow Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Wraith/ReaperSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -2496,13 +2524,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Ivara Astrea Skin": {
+  "Sevagoth's Shadow Ezriel Skin": {
     "Type": "Skin",
-    "Image": "IvaraAstreaSkin.png",
-    "Description": "A unique skin for the Ivara Warframe, designed by Rekkou.",
-    "Link": "Ivara Astrea Skin",
-    "Name": "Ivara Astrea Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Archer/SWAstreaSkin",
+    "Image": "Sevagoth'sShadowEzrielSkin.png",
+    "Description": "A unique skin for Sevagoth Shadow, designed by Goosmo.",
+    "Link": "Sevagoth's Shadow Ezriel Skin",
+    "Name": "Sevagoth's Shadow Ezriel Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SWSevagothEzrielReaperSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2538,13 +2566,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Excalibur/ExcaliburProtoSuit",
     "CodexSecret": false
   },
-  "Sirius Skin": {
+  "Sevagoth Skin": {
     "Type": "Skin",
-    "Image": "Sirius_Thumb.png",
-    "Description": "The standard issue skin for the Sirius Warframe.",
-    "Link": "Sirius Skin",
-    "Name": "Sirius Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/SiriusOrion/SiriusSkin",
+    "Image": "Sevagoth_Thumb.png",
+    "Description": "The standard issue skin for the Sevagoth Warframe.",
+    "Link": "Sevagoth Skin",
+    "Name": "Sevagoth Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Wraith/WraithSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -2579,13 +2607,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Frost/FrostDeluxeSuit",
     "CodexSecret": false
   },
-  "Sevagoth's Shadow Skin": {
+  "Sevagoth Prime's Shadow Skin": {
     "Type": "Skin",
-    "Image": "Sevagoth-Shadow_Thumb.png",
-    "Description": "The standard issue skin for Sevagoth's Shadow.",
-    "Link": "Sevagoth's Shadow Skin",
-    "Name": "Sevagoth's Shadow Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Wraith/ReaperSkin",
+    "Image": "SevagothPrime-Shadow_Thumb.png",
+    "Description": "The standard issue skin for Sevagoth's Shadow Prime.",
+    "Link": "Sevagoth Prime's Shadow Skin",
+    "Name": "Sevagoth Prime's Shadow Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothPrimeShadowSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -2600,13 +2628,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Ninja/SWRyugaSkin",
     "CodexSecret": false
   },
-  "Sevagoth's Shadow Ezriel Skin": {
+  "Sevagoth Glaukus Skin": {
     "Type": "Skin",
-    "Image": "Sevagoth'sShadowEzrielSkin.png",
-    "Description": "A unique skin for Sevagoth Shadow, designed by Goosmo.",
-    "Link": "Sevagoth's Shadow Ezriel Skin",
-    "Name": "Sevagoth's Shadow Ezriel Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SWSevagothEzrielReaperSkin",
+    "Image": "SevagothGlaukusSkin.png",
+    "Description": "Rail agents told of the legendary battle between Sevagoth Glaukus and Hydroid Rakkam. Agents looked on as the pair disappeared into the Void, locked in combat. Nobody knows how much of the old railer's tale is true.\r\n\r\nThis skin features a custom Tombstone and Sevagoth's Lullaby, a custom song that plays for Sevagoth's Shadow.",
+    "Link": "Sevagoth Glaukus Skin",
+    "Name": "Sevagoth Glaukus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2620,13 +2648,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Sevagoth Prime's Shadow Skin": {
+  "Sevagoth Glaukus Shadow Claws": {
     "Type": "Skin",
-    "Image": "SevagothPrime-Shadow_Thumb.png",
-    "Description": "The standard issue skin for Sevagoth's Shadow Prime.",
-    "Link": "Sevagoth Prime's Shadow Skin",
-    "Name": "Sevagoth Prime's Shadow Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothPrimeShadowSkin",
+    "Image": "SevagothGlaukusShadowClaws.png",
+    "Description": "The signature claws of Sevagoth Glaukus' Shadow.",
+    "Link": "Sevagoth Glaukus Shadow Claws",
+    "Name": "Sevagoth Glaukus Shadow Claws",
+    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeShadowClawsSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -2638,36 +2666,6 @@
     "Name": "Loki Knave Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Loki/LokiDeluxeSuit",
     "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Sevagoth Glaukus Skin": {
-    "Type": "Skin",
-    "Image": "SevagothGlaukusSkin.png",
-    "Description": "Rail agents told of the legendary battle between Sevagoth Glaukus and Hydroid Rakkam. Agents looked on as the pair disappeared into the Void, locked in combat. Nobody knows how much of the old railer's tale is true.\r\n\r\nThis skin features a custom Tombstone and Sevagoth's Lullaby, a custom song that plays for Sevagoth's Shadow.",
-    "Link": "Sevagoth Glaukus Skin",
-    "Name": "Sevagoth Glaukus Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeSkin",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Sevagoth Glaukus Shadow Skin": {
-    "Type": "Skin",
-    "Image": "SevagothGlaukusShadowSkin.png",
-    "Description": "Rail agents told of the legendary battle between Sevagoth Glaukus and Hydroid Rakkam. Agents looked on as the pair disappeared into the Void, locked in combat. Nobody knows how much of the old railer's tale is true.",
-    "Link": "Sevagoth Glaukus Shadow Skin",
-    "Name": "Sevagoth Glaukus Shadow Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeShadowSkin",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Sevagoth Glaukus Shadow Claws": {
-    "Type": "Skin",
-    "Image": "SevagothGlaukusShadowClaws.png",
-    "Description": "The signature claws of Sevagoth Glaukus' Shadow.",
-    "Link": "Sevagoth Glaukus Shadow Claws",
-    "Name": "Sevagoth Glaukus Shadow Claws",
-    "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeShadowClawsSkin",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Sevagoth Ezriel Skin": {
@@ -2690,24 +2688,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nova Skin": {
+  "Mirage Skin": {
     "Type": "Skin",
-    "Image": "Nova_Thumb.png",
-    "Description": "The standard issue skin for the Nova Warframe.",
-    "Link": "Nova Skin",
-    "Name": "Nova Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/NovaSkin",
+    "Image": "Mirage_Thumb.png",
+    "Description": "The standard issue skin for the Mirage Warframe.",
+    "Link": "Mirage Skin",
+    "Name": "Mirage Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Harlequin/MirageSkin",
     "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
-  "Nekros Graxx Skin": {
-    "Type": "Skin",
-    "Image": "NekrosGraxxSkin.png",
-    "Description": "A unique skin for the Nekros Warframe, designed by Faven.",
-    "Link": "Nekros Graxx Skin",
-    "Name": "Nekros Graxx Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Necro/SWNekrosGraxxSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Gauss Skin": {
@@ -2731,23 +2719,23 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Protea Technochron Skin": {
+  "Nova Skin": {
     "Type": "Skin",
-    "Image": "ProteaTechnochronSkin.png",
-    "Description": "A skin for the Protea Warframe, designed by Master Noob.",
-    "Link": "Protea Technochron Skin",
-    "Name": "Protea Technochron Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Odalisk/SWTechnochronSkin",
-    "ExcludeFromCodex": false,
+    "Image": "Nova_Thumb.png",
+    "Description": "The standard issue skin for the Nova Warframe.",
+    "Link": "Nova Skin",
+    "Name": "Nova Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/NovaSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Nyx Carnifex Skin": {
+  "Nova Immortal Skin": {
     "Type": "Skin",
-    "Image": "NyxCarnifexSkin.png",
-    "Description": "A unique skin for the Nyx Warframe, designed by Vulbjorn.",
-    "Link": "Nyx Carnifex Skin",
-    "Name": "Nyx Carnifex Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Jade/SWCarnifexSkin",
+    "Image": "NovaImmortalSkin.png",
+    "Description": "The Immortal skin for the Nova Warframe.",
+    "Link": "Nova Immortal Skin",
+    "Name": "Nova Immortal Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/NovaAlternateSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2768,6 +2756,46 @@
     "Link": "Saryn Night Hunter Skin",
     "Name": "Saryn Night Hunter Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Saryn/SWSarynNighthunterSkin",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Protea Technochron Skin": {
+    "Type": "Skin",
+    "Image": "ProteaTechnochronSkin.png",
+    "Description": "A skin for the Protea Warframe, designed by Master Noob.",
+    "Link": "Protea Technochron Skin",
+    "Name": "Protea Technochron Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Odalisk/SWTechnochronSkin",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Saryn Ion Skin": {
+    "Type": "Skin",
+    "Image": "SarynIonSkin.png",
+    "Description": "A unique skin for the Saryn Warframe, designed by Yatus.",
+    "Link": "Saryn Ion Skin",
+    "Name": "Saryn Ion Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Saryn/SWSarynIonSkin",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Nidus Prime Skin": {
+    "Type": "Skin",
+    "Image": "NidusPrime_Thumb.png",
+    "Description": "The standard issue skin for the Nidus Prime Warframe.",
+    "Link": "Nidus Prime Skin",
+    "Name": "Nidus Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Infestation/NidusPrimeSkin",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
+  "Saryn Immortal Skin": {
+    "Type": "Skin",
+    "Image": "SarynImmortalSkin.png",
+    "Description": "The Immortal Skin for the Saryn Warframe.",
+    "Link": "Saryn Immortal Skin",
+    "Name": "Saryn Immortal Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Asp/SarynAlternateSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2824,23 +2852,23 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Saryn Ion Skin": {
+  "Saryn Graxx Skin": {
     "Type": "Skin",
-    "Image": "SarynIonSkin.png",
-    "Description": "A unique skin for the Saryn Warframe, designed by Yatus.",
-    "Link": "Saryn Ion Skin",
-    "Name": "Saryn Ion Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Saryn/SWSarynIonSkin",
+    "Image": "SarynGraxxSkin.png",
+    "Description": "A unique skin for the Saryn Warframe, designed by Faven.",
+    "Link": "Saryn Graxx Skin",
+    "Name": "Saryn Graxx Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Saryn/SWRSixSarynGraxxSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nidus Voidshell Skin": {
+  "Saryn Blade Of The Lotus Skin": {
     "Type": "Skin",
-    "Image": "NidusVoidshellSkin.png",
-    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Nidus Voidshell Skin",
-    "Name": "Nidus Voidshell Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Infestation/NidusVoidShellSkin",
+    "Image": "SarynBladeoftheLotusSkin.png",
+    "Description": "A unique skin for the Saryn Warframe, designed by BeastBuster.",
+    "Link": "Saryn Blade Of The Lotus Skin",
+    "Name": "Saryn Blade Of The Lotus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Saryn/SWBotLSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2854,24 +2882,26 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Saryn Immortal Skin": {
+  "Ryoku Gemini Skin": {
     "Type": "Skin",
-    "Image": "SarynImmortalSkin.png",
-    "Description": "The Immortal Skin for the Saryn Warframe.",
-    "Link": "Saryn Immortal Skin",
-    "Name": "Saryn Immortal Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Asp/SarynAlternateSkin",
+    "Description": "The keenest blade is a well-ordered mind. Equal parts killer and mentor, Ryoku gives voice to the silent assassin, Ash.",
+    "Link": "Ryoku Gemini Skin",
     "ExcludeFromCodex": false,
-    "CodexSecret": false
+    "Image": "RyokuGeminiSkin.png",
+    "Name": "Ryoku Gemini Skin",
+    "Introduced": "43",
+    "InternalName": "/Lotus/Upgrades/Skins/Ninja/AshGeminiSkin",
+    "CodexSecret": true
   },
-  "Saryn Graxx Skin": {
+  "Roathe Gemini Skin": {
     "Type": "Skin",
-    "Image": "SarynGraxxSkin.png",
-    "Description": "A unique skin for the Saryn Warframe, designed by Faven.",
-    "Link": "Saryn Graxx Skin",
-    "Name": "Saryn Graxx Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Saryn/SWRSixSarynGraxxSkin",
+    "Description": "Grand Carnus Roathe, the Heretic of Xata, brings a human - though Orokin - face to the Uriel Warframe.",
+    "Link": "Roathe Gemini Skin",
     "ExcludeFromCodex": false,
+    "Image": "RoatheGeminiSkin.png",
+    "Name": "Roathe Gemini Skin",
+    "Introduced": "41",
+    "InternalName": "/Lotus/Upgrades/Skins/DemonFrame/GeminiDemonFrameSkin",
     "CodexSecret": false
   },
   "Grendel Voidshell Skin": {
@@ -2918,13 +2948,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Priest/HarrowGeminiSkin",
     "CodexSecret": false
   },
-  "Saryn Blade Of The Lotus Skin": {
+  "Rhino Vojnik Skin": {
     "Type": "Skin",
-    "Image": "SarynBladeoftheLotusSkin.png",
-    "Description": "A unique skin for the Saryn Warframe, designed by BeastBuster.",
-    "Link": "Saryn Blade Of The Lotus Skin",
-    "Name": "Saryn Blade Of The Lotus Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Saryn/SWBotLSkin",
+    "Image": "RhinoVojnikSkin.png",
+    "Description": "A unique skin for the Rhino Warframe, designed by Volkovyi.",
+    "Link": "Rhino Vojnik Skin",
+    "Name": "Rhino Vojnik Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Rhino/SWRFourRhinoVojnikSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2949,15 +2979,14 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Roathe Gemini Skin": {
+  "Rhino Prime Skin": {
     "Type": "Skin",
-    "Description": "Grand Carnus Roathe, the Heretic of Xata, brings a human - though Orokin - face to the Uriel Warframe.",
-    "Link": "Roathe Gemini Skin",
-    "ExcludeFromCodex": false,
-    "Image": "RoatheGeminiSkin.png",
-    "Name": "Roathe Gemini Skin",
-    "Introduced": "41",
-    "InternalName": "/Lotus/Upgrades/Skins/DemonFrame/GeminiDemonFrameSkin",
+    "Image": "RhinoPrime_Thumb.png",
+    "Description": "The standard issue skin for the Rhino Prime Warframe.",
+    "Link": "Rhino Prime Skin",
+    "Name": "Rhino Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Rhino/RhinoPrimeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Banshee Blade Of The Lotus Skin": {
@@ -2971,14 +3000,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Decree/SWBansheeBotLSkin",
     "CodexSecret": false
   },
-  "Rhino Vojnik Skin": {
+  "Rhino Jade Skin": {
     "Type": "Skin",
-    "Image": "RhinoVojnikSkin.png",
-    "Description": "A unique skin for the Rhino Warframe, designed by Volkovyi.",
-    "Link": "Rhino Vojnik Skin",
-    "Name": "Rhino Vojnik Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Rhino/SWRFourRhinoVojnikSkin",
-    "ExcludeFromCodex": false,
+    "Image": "RhinoJadeSkin.png",
+    "Description": "A next-generation skin for the Rhino Warframe.",
+    "Link": "Rhino Jade Skin",
+    "Name": "Rhino Jade Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Promo/Microsoft/JadeRhinoSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Wisp Graxx Skin": {
@@ -3021,13 +3050,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Rhino Jade Skin": {
+  "Rhino Bronze Skin": {
     "Type": "Skin",
-    "Image": "RhinoJadeSkin.png",
-    "Description": "A next-generation skin for the Rhino Warframe.",
-    "Link": "Rhino Jade Skin",
-    "Name": "Rhino Jade Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Promo/Microsoft/JadeRhinoSkin",
+    "Image": "RhinoBronzeSkin.png",
+    "Description": "This Rhino Warframe has been been laced with filaments of burnished bronze.",
+    "Link": "Rhino Bronze Skin",
+    "Name": "Rhino Bronze Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Rhino/ChangYou/CYRhinoRubedoSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -3051,13 +3080,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Rhino Ion Skin": {
+  "Rhino Blade Of The Lotus Skin": {
     "Type": "Skin",
-    "Image": "RhinoIonSkin.png",
-    "Description": "A unique skin for the Rhino Warframe, designed by Yatus.",
-    "Link": "Rhino Ion Skin",
-    "Name": "Rhino Ion Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Rhino/SWIonRhinoSkin",
+    "Image": "RhinoBladeoftheLotusSkin.png",
+    "Description": "A unique skin for the Rhino Warframe, designed by BeastBuster.",
+    "Link": "Rhino Blade Of The Lotus Skin",
+    "Name": "Rhino Blade Of The Lotus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Rhino/SWRhinoBotLSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3071,14 +3100,14 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Rhino Graxx Skin": {
+  "Revenant Prime Skin": {
     "Type": "Skin",
-    "Image": "RhinoGraxxSkin.png",
-    "Description": "A unique skin for the Rhino Warframe, designed by Faven.",
-    "Link": "Rhino Graxx Skin",
-    "Name": "Rhino Graxx Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Rhino/SWRFourRhinoGraxxSkin",
-    "ExcludeFromCodex": false,
+    "Image": "RevenantPrime_Thumb.png",
+    "Description": "The standard issue skin for the Revenant Prime Warframe.",
+    "Link": "Revenant Prime Skin",
+    "Name": "Revenant Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Revenant/RevenantPrimeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Frost Emperor Skin": {
@@ -3092,24 +3121,25 @@
     "InternalName": "/Lotus/Upgrades/Skins/Frost/SWRSixFrostEmperorSkin",
     "CodexSecret": false
   },
-  "Rhino Bronze Skin": {
+  "Excalibur Prisma Skin": {
     "Type": "Skin",
-    "Image": "RhinoBronzeSkin.png",
-    "Description": "This Rhino Warframe has been been laced with filaments of burnished bronze.",
-    "Link": "Rhino Bronze Skin",
-    "Name": "Rhino Bronze Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Rhino/ChangYou/CYRhinoRubedoSkin",
-    "ExcludeFromCodex": true,
+    "Description": "This Excalibur Warframe has been coated with liquid prisma, enriched by pure Void energy.",
+    "Link": "Excalibur Prisma Skin",
+    "ExcludeFromCodex": false,
+    "Image": "ExcaliburPrismaSkin.png",
+    "Name": "Excalibur Prisma Skin",
+    "Introduced": "16.9",
+    "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/VTExcaliburSkin",
     "CodexSecret": false
   },
-  "Rhino Blade Of The Lotus Skin": {
+  "Mag Prime Skin": {
     "Type": "Skin",
-    "Image": "RhinoBladeoftheLotusSkin.png",
-    "Description": "A unique skin for the Rhino Warframe, designed by BeastBuster.",
-    "Link": "Rhino Blade Of The Lotus Skin",
-    "Name": "Rhino Blade Of The Lotus Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Rhino/SWRhinoBotLSkin",
-    "ExcludeFromCodex": false,
+    "Image": "MagPrime_Thumb.png",
+    "Description": "The standard issue skin for the Mag Prime Warframe.",
+    "Link": "Mag Prime Skin",
+    "Name": "Mag Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Mag/MagPrimeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Koumei Skin": {
@@ -3122,14 +3152,14 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Revenant Prime Skin": {
+  "Limbo Vistyxio Skin": {
     "Type": "Skin",
-    "Image": "RevenantPrime_Thumb.png",
-    "Description": "The standard issue skin for the Revenant Prime Warframe.",
-    "Link": "Revenant Prime Skin",
-    "Name": "Revenant Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Revenant/RevenantPrimeSkin",
-    "ExcludeFromCodex": true,
+    "Image": "LimboVistyxioSkin.png",
+    "Description": "A unique skin for the Limbo Warframe, designed by led2012 and Hydroxate.",
+    "Link": "Limbo Vistyxio Skin",
+    "Name": "Limbo Vistyxio Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Magician/SWVistyxioSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Nyx Saikou Skin": {
@@ -3142,15 +3172,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Excalibur Prisma Skin": {
+  "Qorvex Skin": {
     "Type": "Skin",
-    "Description": "This Excalibur Warframe has been coated with liquid prisma, enriched by pure Void energy.",
-    "Link": "Excalibur Prisma Skin",
-    "ExcludeFromCodex": false,
-    "Image": "ExcaliburPrismaSkin.png",
-    "Name": "Excalibur Prisma Skin",
-    "Introduced": "16.9",
-    "InternalName": "/Lotus/Upgrades/Skins/VoidTrader/VTExcaliburSkin",
+    "Image": "Qorvex_Thumb.png",
+    "Description": "The standard issue skin for the Qorvex Warframe.",
+    "Link": "Qorvex Skin",
+    "Name": "Qorvex Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/ConcreteFrame/ConcreteFrameSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Hildryn Skin": {
@@ -3175,14 +3204,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Dragon/SWRSixChromaVojnikSkin",
     "CodexSecret": false
   },
-  "Mag Voidshell Skin": {
+  "Qorvex Basilica Skin": {
     "Type": "Skin",
-    "Image": "MagVoidshellSkin.png",
-    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Mag Voidshell Skin",
-    "Name": "Mag Voidshell Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Mag/MagVoidShellSkin",
-    "ExcludeFromCodex": false,
+    "Image": "QorvexBasilicaSkin.png",
+    "Description": "Avert the gaze of evildoers with the intricately carved spires of Qorvex Basilica. His grim shadow is a symbol of protection for his allies.",
+    "Link": "Qorvex Basilica Skin",
+    "Name": "Qorvex Basilica Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/ConcreteFrame/QorvexDeluxeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Jade Coven Skin": {
@@ -3205,23 +3234,23 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Qorvex Skin": {
+  "Protea Caladrius Skin": {
     "Type": "Skin",
-    "Image": "Qorvex_Thumb.png",
-    "Description": "The standard issue skin for the Qorvex Warframe.",
-    "Link": "Qorvex Skin",
-    "Name": "Qorvex Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/ConcreteFrame/ConcreteFrameSkin",
-    "ExcludeFromCodex": true,
+    "Image": "ProteaCaladriusSkin.png",
+    "Description": "Take command. Eliminate your adversaries. Restore order.",
+    "Link": "Protea Caladrius Skin",
+    "Name": "Protea Caladrius Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Odalisk/ProteaDeluxeSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Qorvex Basilica Skin": {
+  "Orion Skin": {
     "Type": "Skin",
-    "Image": "QorvexBasilicaSkin.png",
-    "Description": "Avert the gaze of evildoers with the intricately carved spires of Qorvex Basilica. His grim shadow is a symbol of protection for his allies.",
-    "Link": "Qorvex Basilica Skin",
-    "Name": "Qorvex Basilica Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/ConcreteFrame/QorvexDeluxeSkin",
+    "Image": "Orion_Thumb.png",
+    "Description": "The standard issue skin for the Orion Warframe.",
+    "Link": "Orion Skin",
+    "Name": "Orion Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/SiriusOrion/OrionSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -3257,33 +3286,33 @@
     "InternalName": "/Lotus/Upgrades/Skins/Excalibur/SWIonExcaliburSkin",
     "CodexSecret": false
   },
-  "Protea Skin": {
+  "Oraxia Skin": {
     "Type": "Skin",
-    "Image": "Protea_Thumb.png",
-    "Description": "The standard issue skin for the Protea Warframe.",
-    "Link": "Protea Skin",
-    "Name": "Protea Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Odalisk/OdaliskSkin",
+    "Image": "Oraxia_Thumb.png",
+    "Description": "The standard issue skin for the Oraxia Warframe.",
+    "Link": "Oraxia Skin",
+    "Name": "Oraxia Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Oraxia/OraxiaSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Protea Caladrius Skin": {
+  "Octavia Skin": {
     "Type": "Skin",
-    "Image": "ProteaCaladriusSkin.png",
-    "Description": "Take command. Eliminate your adversaries. Restore order.",
-    "Link": "Protea Caladrius Skin",
-    "Name": "Protea Caladrius Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Odalisk/ProteaDeluxeSkin",
-    "ExcludeFromCodex": false,
+    "Image": "Octavia_Thumb.png",
+    "Description": "The standard issue skin for the Octavia Warframe.",
+    "Link": "Octavia Skin",
+    "Name": "Octavia Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Bard/BardSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Orion Skin": {
+  "Octavia Prime Skin": {
     "Type": "Skin",
-    "Image": "Orion_Thumb.png",
-    "Description": "The standard issue skin for the Orion Warframe.",
-    "Link": "Orion Skin",
-    "Name": "Orion Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/SiriusOrion/OrionSkin",
+    "Image": "OctaviaPrime_Thumb.png",
+    "Description": "The standard issue skin for the Octavia Prime Warframe.",
+    "Link": "Octavia Prime Skin",
+    "Name": "Octavia Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Bard/OctaviaPrimeSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -3340,23 +3369,23 @@
     "InternalName": "/Lotus/Upgrades/Skins/Garuda/GarudaPrimeSkin",
     "CodexSecret": false
   },
-  "Oraxia Skin": {
+  "Octavia Mandachoralyst Skin": {
     "Type": "Skin",
-    "Image": "Oraxia_Thumb.png",
-    "Description": "The standard issue skin for the Oraxia Warframe.",
-    "Link": "Oraxia Skin",
-    "Name": "Oraxia Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Oraxia/OraxiaSkin",
-    "ExcludeFromCodex": true,
+    "Image": "OctaviaMandachoralystSkin.png",
+    "Description": "A unique skin for the Octavia Warframe, designed by kakarrot2812.",
+    "Link": "Octavia Mandachoralyst Skin",
+    "Name": "Octavia Mandachoralyst Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Bard/SWMandachoralystSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Octavia Skin": {
+  "Octavia Maestra Skin": {
     "Type": "Skin",
-    "Image": "Octavia_Thumb.png",
-    "Description": "The standard issue skin for the Octavia Warframe.",
-    "Link": "Octavia Skin",
-    "Name": "Octavia Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Bard/BardSkin",
+    "Image": "OctaviaMaestraSkin.png",
+    "Description": "Get ready for an encore with this reprise to Octavia’s concerto of mayhem. The audience awaits their Maestra.",
+    "Link": "Octavia Maestra Skin",
+    "Name": "Octavia Maestra Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Bard/OctaviaDeluxeSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -3381,14 +3410,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Geode/CitrineDeluxeSkin",
     "CodexSecret": false
   },
-  "Octavia Prime Skin": {
+  "Mesa Projectilyst Skin": {
     "Type": "Skin",
-    "Image": "OctaviaPrime_Thumb.png",
-    "Description": "The standard issue skin for the Octavia Prime Warframe.",
-    "Link": "Octavia Prime Skin",
-    "Name": "Octavia Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Bard/OctaviaPrimeSkin",
-    "ExcludeFromCodex": true,
+    "Image": "MesaProjectilystSkin.png",
+    "Description": "Mesa reimagined as the Sentients would have designed her.",
+    "Link": "Mesa Projectilyst Skin",
+    "Name": "Mesa Projectilyst Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeV2Skin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Khora Miyabi Skin": {
@@ -3412,13 +3441,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Frost/FrostSkin",
     "CodexSecret": false
   },
-  "Octavia Mandachoralyst Skin": {
+  "Octavia Diva Skin": {
     "Type": "Skin",
-    "Image": "OctaviaMandachoralystSkin.png",
-    "Description": "A unique skin for the Octavia Warframe, designed by kakarrot2812.",
-    "Link": "Octavia Mandachoralyst Skin",
-    "Name": "Octavia Mandachoralyst Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Bard/SWMandachoralystSkin",
+    "Image": "OctaviaDivaSkin.png",
+    "Description": "A unique skin for the Octavia Warframe, designed by lukinu_u.",
+    "Link": "Octavia Diva Skin",
+    "Name": "Octavia Diva Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Bard/SWDivaSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3443,14 +3472,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Ember/SWRSixEmberGraxxSkin",
     "CodexSecret": false
   },
-  "Octavia Maestra Skin": {
+  "Oberon Youkai Skin": {
     "Type": "Skin",
-    "Image": "OctaviaMaestraSkin.png",
-    "Description": "Get ready for an encore with this reprise to Octavia’s concerto of mayhem. The audience awaits their Maestra.",
-    "Link": "Octavia Maestra Skin",
-    "Name": "Octavia Maestra Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Bard/OctaviaDeluxeSkin",
-    "ExcludeFromCodex": true,
+    "Image": "OberonYoukaiSkin.png",
+    "Description": "A unique skin for the Oberon Warframe, designed by Hitsu San.",
+    "Link": "Oberon Youkai Skin",
+    "Name": "Oberon Youkai Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Paladin/SWOberonYoukaiSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Nekros Voidshell Skin": {
@@ -3473,13 +3502,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Mirage Kitsune Skin": {
+  "Oberon Wendigo Skin": {
     "Type": "Skin",
-    "Image": "MirageKitsuneSkin.png",
-    "Description": "A unique skin for the Mirage Warframe, designed by kakarrot2812 and Skyeraikes.",
-    "Link": "Mirage Kitsune Skin",
-    "Name": "Mirage Kitsune Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Harlequin/SWKitsuneSkin",
+    "Image": "OberonWendigoSkin.png",
+    "Description": "A unique skin for the Oberon Warframe, designed by Vulbjorn.",
+    "Link": "Oberon Wendigo Skin",
+    "Name": "Oberon Wendigo Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Paladin/SWWendigoSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3494,14 +3523,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Garuda/GarudaDeluxeClawsSkin",
     "CodexSecret": false
   },
-  "Octavia Diva Skin": {
+  "Oberon Prime Skin": {
     "Type": "Skin",
-    "Image": "OctaviaDivaSkin.png",
-    "Description": "A unique skin for the Octavia Warframe, designed by lukinu_u.",
-    "Link": "Octavia Diva Skin",
-    "Name": "Octavia Diva Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Bard/SWDivaSkin",
-    "ExcludeFromCodex": false,
+    "Image": "OberonPrime_Thumb.png",
+    "Description": "The standard issue skin for the Oberon Prime Warframe.",
+    "Link": "Oberon Prime Skin",
+    "Name": "Oberon Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Paladin/PaladinPrimeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Gara Prime Skin": {
@@ -3536,13 +3565,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Oberon Wendigo Skin": {
+  "Oberon Feyarch Skin": {
     "Type": "Skin",
-    "Image": "OberonWendigoSkin.png",
-    "Description": "A unique skin for the Oberon Warframe, designed by Vulbjorn.",
-    "Link": "Oberon Wendigo Skin",
-    "Name": "Oberon Wendigo Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Paladin/SWWendigoSkin",
+    "Image": "OberonFeyarchSkin.png",
+    "Description": "Emerge from the darkened forest with this gnarled old soul.",
+    "Link": "Oberon Feyarch Skin",
+    "Name": "Oberon Feyarch Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Paladin/PaladinDeluxeSuit",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3579,14 +3608,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Geode/GeodeSkin",
     "CodexSecret": false
   },
-  "Oberon Prime Skin": {
+  "Oberon Blade Of The Lotus Skin": {
     "Type": "Skin",
-    "Image": "OberonPrime_Thumb.png",
-    "Description": "The standard issue skin for the Oberon Prime Warframe.",
-    "Link": "Oberon Prime Skin",
-    "Name": "Oberon Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Paladin/PaladinPrimeSkin",
-    "ExcludeFromCodex": true,
+    "Image": "OberonBladeoftheLotusSkin.png",
+    "Description": "A unique skin for the Oberon Warframe, designed by BeastBuster.",
+    "Link": "Oberon Blade Of The Lotus Skin",
+    "Name": "Oberon Blade Of The Lotus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Paladin/SWOberonBotLSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Atlas Skin": {
@@ -3653,33 +3682,33 @@
     "InternalName": "/Lotus/Upgrades/Skins/Dragon/SWGraxxChromaSkin",
     "CodexSecret": false
   },
-  "Oberon Immortal Skin": {
+  "Nyx Skin": {
     "Type": "Skin",
-    "Image": "OberonImmortalSkin.png",
-    "Description": "The Immortal skin for the Oberon Warframe.",
-    "Link": "Oberon Immortal Skin",
-    "Name": "Oberon Immortal Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Paladin/OberonAlternateSkin",
-    "ExcludeFromCodex": false,
+    "Image": "Nyx_Thumb.png",
+    "Description": "The standard issue skin for the Nyx Warframe.",
+    "Link": "Nyx Skin",
+    "Name": "Nyx Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Jade/NyxSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Oberon Feyarch Skin": {
+  "Nyx Prime Skin": {
     "Type": "Skin",
-    "Image": "OberonFeyarchSkin.png",
-    "Description": "Emerge from the darkened forest with this gnarled old soul.",
-    "Link": "Oberon Feyarch Skin",
-    "Name": "Oberon Feyarch Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Paladin/PaladinDeluxeSuit",
-    "ExcludeFromCodex": false,
+    "Image": "NyxPrime_Thumb.png",
+    "Description": "The standard issue skin for the Nyx Prime Warframe.",
+    "Link": "Nyx Prime Skin",
+    "Name": "Nyx Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Jade/NyxPrimeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Oberon Blade Of The Lotus Skin": {
+  "Nyx Pasithea Skin": {
     "Type": "Skin",
-    "Image": "OberonBladeoftheLotusSkin.png",
-    "Description": "A unique skin for the Oberon Warframe, designed by BeastBuster.",
-    "Link": "Oberon Blade Of The Lotus Skin",
-    "Name": "Oberon Blade Of The Lotus Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Paladin/SWOberonBotLSkin",
+    "Image": "NyxPasitheaSkin.png",
+    "Description": "Perception is reality; control it with style and decadence.",
+    "Link": "Nyx Pasithea Skin",
+    "Name": "Nyx Pasithea Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Jade/NyxDeluxeSuit",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3714,14 +3743,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nyx Prime Skin": {
+  "Nyx Carnifex Skin": {
     "Type": "Skin",
-    "Image": "NyxPrime_Thumb.png",
-    "Description": "The standard issue skin for the Nyx Prime Warframe.",
-    "Link": "Nyx Prime Skin",
-    "Name": "Nyx Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Jade/NyxPrimeSkin",
-    "ExcludeFromCodex": true,
+    "Image": "NyxCarnifexSkin.png",
+    "Description": "A unique skin for the Nyx Warframe, designed by Vulbjorn.",
+    "Link": "Nyx Carnifex Skin",
+    "Name": "Nyx Carnifex Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Jade/SWCarnifexSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Gauss Moto Skin": {
@@ -3735,13 +3764,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Runner/GaussDeluxeIISkin",
     "CodexSecret": false
   },
-  "Nyx Pasithea Skin": {
+  "Nyx Aurelia Skin": {
     "Type": "Skin",
-    "Image": "NyxPasitheaSkin.png",
-    "Description": "Perception is reality; control it with style and decadence.",
-    "Link": "Nyx Pasithea Skin",
-    "Name": "Nyx Pasithea Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Jade/NyxDeluxeSuit",
+    "Image": "NyxAureliaSkin.png",
+    "Description": "A unique skin for the Nyx Warframe, designed by Hitsu San.",
+    "Link": "Nyx Aurelia Skin",
+    "Name": "Nyx Aurelia Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Jade/SWAureliaSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3756,14 +3785,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Dagath/DagathImmortalSkin",
     "CodexSecret": false
   },
-  "Limbo Graxx Skin": {
+  "Nokko Skin": {
     "Type": "Skin",
-    "Image": "LimboGraxxSkin.png",
-    "Description": "A unique skin for the Limbo Warframe, designed by Faven.",
-    "Link": "Limbo Graxx Skin",
-    "Name": "Limbo Graxx Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Magician/SWLimboGraxxSkin",
-    "ExcludeFromCodex": false,
+    "Image": "Nokko_Thumb.png",
+    "Description": "The standard issue skin for the Nokko Warframe.",
+    "Link": "Nokko Skin",
+    "Name": "Nokko Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Nokko/NokkoSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Saryn Prime Skin": {
@@ -3776,14 +3805,15 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Nyx Aurelia Skin": {
+  "Harrow Algalyst Skin": {
     "Type": "Skin",
-    "Image": "NyxAureliaSkin.png",
-    "Description": "A unique skin for the Nyx Warframe, designed by Hitsu San.",
-    "Link": "Nyx Aurelia Skin",
-    "Name": "Nyx Aurelia Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Jade/SWAureliaSkin",
+    "Description": "A skin for the Harrow Warframe, designed by Goosmo.",
+    "Link": "Harrow Algalyst Skin",
     "ExcludeFromCodex": false,
+    "Image": "HarrowAlgalystSkin.png",
+    "Name": "Harrow Algalyst Skin",
+    "Introduced": "31.1",
+    "InternalName": "/Lotus/Upgrades/Skins/Priest/SWAlgalystSkin",
     "CodexSecret": false
   },
   "Titania Lympharis Skin": {
@@ -3816,13 +3846,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nova Cygni Skin": {
+  "Nidus Voidshell Skin": {
     "Type": "Skin",
-    "Image": "NovaCygniSkin.png",
-    "Description": "A unique skin for the Nova Warframe, designed by Arsenal.",
-    "Link": "Nova Cygni Skin",
-    "Name": "Nova Cygni Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/SWRThreeCygniSkin",
+    "Image": "NidusVoidshellSkin.png",
+    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "Link": "Nidus Voidshell Skin",
+    "Name": "Nidus Voidshell Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Infestation/NidusVoidShellSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3848,23 +3878,23 @@
     "InternalName": "/Lotus/Upgrades/Skins/Glass/SWZamariuSkin",
     "CodexSecret": false
   },
-  "Mirage Skin": {
+  "Nidus Technocyst Skin": {
     "Type": "Skin",
-    "Image": "Mirage_Thumb.png",
-    "Description": "The standard issue skin for the Mirage Warframe.",
-    "Link": "Mirage Skin",
-    "Name": "Mirage Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Harlequin/MirageSkin",
-    "ExcludeFromCodex": true,
+    "Image": "NidusTechnocystSkin.png",
+    "Description": "A unique skin for the Nidus Warframe, designed by Master Noob.",
+    "Link": "Nidus Technocyst Skin",
+    "Name": "Nidus Technocyst Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Infestation/SWTechnocystSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nokko Skin": {
+  "Nidus Skin": {
     "Type": "Skin",
-    "Image": "Nokko_Thumb.png",
-    "Description": "The standard issue skin for the Nokko Warframe.",
-    "Link": "Nokko Skin",
-    "Name": "Nokko Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Nokko/NokkoSkin",
+    "Image": "Nidus_Thumb.png",
+    "Description": "The standard issue skin for the Nidus Warframe.",
+    "Link": "Nidus Skin",
+    "Name": "Nidus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Infestation/InfestationSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -3898,14 +3928,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nidus Skin": {
+  "Nidus Immortal Skin": {
     "Type": "Skin",
-    "Image": "Nidus_Thumb.png",
-    "Description": "The standard issue skin for the Nidus Warframe.",
-    "Link": "Nidus Skin",
-    "Name": "Nidus Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Infestation/InfestationSkin",
-    "ExcludeFromCodex": true,
+    "Image": "NidusImmortalSkin.png",
+    "Description": "The Immortal Skin for the Nidus Warframe.",
+    "Link": "Nidus Immortal Skin",
+    "Name": "Nidus Immortal Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Infestation/NidusAlternateSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Gyre Vortengeist Skin": {
@@ -3919,13 +3949,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Gyre/GyreDeluxeSkin",
     "CodexSecret": false
   },
-  "Nidus Prime Skin": {
+  "Nezha Prime Skin": {
     "Type": "Skin",
-    "Image": "NidusPrime_Thumb.png",
-    "Description": "The standard issue skin for the Nidus Prime Warframe.",
-    "Link": "Nidus Prime Skin",
-    "Name": "Nidus Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Infestation/NidusPrimeSkin",
+    "Image": "NezhaPrime_Thumb.png",
+    "Description": "The standard issue skin for the Nezha Prime Warframe.",
+    "Link": "Nezha Prime Skin",
+    "Name": "Nezha Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Nezha/NezhaPrimeSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -3939,13 +3969,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nidus Immortal Skin": {
+  "Nezha Dracun Skin": {
     "Type": "Skin",
-    "Image": "NidusImmortalSkin.png",
-    "Description": "The Immortal Skin for the Nidus Warframe.",
-    "Link": "Nidus Immortal Skin",
-    "Name": "Nidus Immortal Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Infestation/NidusAlternateSkin",
+    "Image": "NezhaDracunSkin.png",
+    "Description": "A unique skin for the Nezha Warframe, designed by Novabjorn.",
+    "Link": "Nezha Dracun Skin",
+    "Name": "Nezha Dracun Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Nezha/SWDracunSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3980,13 +4010,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nezha Prime Skin": {
+  "Koumei Enshoujo Skin": {
     "Type": "Skin",
-    "Image": "NezhaPrime_Thumb.png",
-    "Description": "The standard issue skin for the Nezha Prime Warframe.",
-    "Link": "Nezha Prime Skin",
-    "Name": "Nezha Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Nezha/NezhaPrimeSkin",
+    "Image": "KoumeiEnshoujoSkin.png",
+    "Description": "Dance with chaos and pluck the strings of fortune. Koumei Enshoujo navigates the vagaries of fate with impeccable flair.",
+    "Link": "Koumei Enshoujo Skin",
+    "Name": "Koumei Enshoujo Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -4000,24 +4030,24 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Nezha Dracun Skin": {
+  "Ivara Skathi Skin": {
     "Type": "Skin",
-    "Image": "NezhaDracunSkin.png",
-    "Description": "A unique skin for the Nezha Warframe, designed by Novabjorn.",
-    "Link": "Nezha Dracun Skin",
-    "Name": "Nezha Dracun Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Nezha/SWDracunSkin",
+    "Image": "IvaraSkathiSkin.png",
+    "Description": "From the darkest forest, a striking new huntress takes aim.",
+    "Link": "Ivara Skathi Skin",
+    "Name": "Ivara Skathi Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Archer/IvaraDeluxeSuit",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nezha Devine Skin": {
+  "Nekros Prime Skin": {
     "Type": "Skin",
-    "Image": "NezhaDevineSkin.png",
-    "Description": "A unique skin for the Nezha Warframe, designed by polygonmonster.",
-    "Link": "Nezha Devine Skin",
-    "Name": "Nezha Devine Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Nezha/SWDevineSkin",
-    "ExcludeFromCodex": false,
+    "Image": "NekrosPrime_Thumb.png",
+    "Description": "The standard issue skin for the Nekros Prime Warframe.",
+    "Link": "Nekros Prime Skin",
+    "Name": "Nekros Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Necro/NekrosPrimeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Excalibur Skin": {
@@ -4052,34 +4082,35 @@
     "InternalName": "/Lotus/Upgrades/Skins/Excalibur/DiscordExcalibur",
     "CodexSecret": false
   },
-  "Ivara Skathi Skin": {
+  "Mag Pneuma Skin": {
     "Type": "Skin",
-    "Image": "IvaraSkathiSkin.png",
-    "Description": "From the darkest forest, a striking new huntress takes aim.",
-    "Link": "Ivara Skathi Skin",
-    "Name": "Ivara Skathi Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Archer/IvaraDeluxeSuit",
+    "Image": "MagPneumaSkin.png",
+    "Description": "Breathe new life into Mag with her lavish new form.",
+    "Link": "Mag Pneuma Skin",
+    "Name": "Mag Pneuma Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Mag/MagDeluxeSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nekros Prime Skin": {
+  "Nekros Graxx Skin": {
     "Type": "Skin",
-    "Image": "NekrosPrime_Thumb.png",
-    "Description": "The standard issue skin for the Nekros Prime Warframe.",
-    "Link": "Nekros Prime Skin",
-    "Name": "Nekros Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Necro/NekrosPrimeSkin",
-    "ExcludeFromCodex": true,
+    "Image": "NekrosGraxxSkin.png",
+    "Description": "A unique skin for the Nekros Warframe, designed by Faven.",
+    "Link": "Nekros Graxx Skin",
+    "Name": "Nekros Graxx Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Necro/SWNekrosGraxxSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Mag Skin": {
+  "Hydroid Prime Skin": {
     "Type": "Skin",
-    "Image": "Mag_Thumb.png",
-    "Description": "The standard issue skin for the Mag Warframe.",
-    "Link": "Mag Skin",
-    "Name": "Mag Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Mag/MagSkin",
+    "Description": "The standard issue skin for the Hydroid Prime Warframe.",
+    "Link": "Hydroid Prime Skin",
     "ExcludeFromCodex": true,
+    "Image": "HydroidPrime_Thumb.png",
+    "Name": "Hydroid Prime Skin",
+    "Introduced": "21.6",
+    "InternalName": "/Lotus/Upgrades/Skins/Hydroid/HydroidPrimeSkin",
     "CodexSecret": false
   },
   "Saryn Voidshell Skin": {
@@ -4134,27 +4165,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Mirage Sigyn Skin": {
-    "Type": "Skin",
-    "Image": "MirageSigynSkin.png",
-    "Description": "A unique skin for the Mirage Warframe, designed by novadragon01.",
-    "Link": "Mirage Sigyn Skin",
-    "Name": "Mirage Sigyn Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Harlequin/SWRFourMirageSigynSkin",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Frost Prime Skin": {
-    "Type": "Skin",
-    "Description": "The standard issue skin for the Frost Prime Warframe.",
-    "Link": "Frost Prime Skin",
-    "ExcludeFromCodex": true,
-    "Image": "FrostPrime_Thumb.png",
-    "Name": "Frost Prime Skin",
-    "Introduced": "7.10",
-    "InternalName": "/Lotus/Upgrades/Skins/Frost/FrostPrimeSkin",
-    "CodexSecret": false
-  },
   "Mirage Morgaine Skin": {
     "Type": "Skin",
     "Image": "MirageMorgaineSkin.png",
@@ -4162,6 +4172,26 @@
     "Link": "Mirage Morgaine Skin",
     "Name": "Mirage Morgaine Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Harlequin/SWMorgaineSkin",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Mirage Kuvael Jester Skin": {
+    "Type": "Skin",
+    "Image": "MirageKuvaelJesterSkin.png",
+    "Description": "A unique skin for the Mirage Warframe, designed by Erneix.",
+    "Link": "Mirage Kuvael Jester Skin",
+    "Name": "Mirage Kuvael Jester Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Harlequin/SWMirageKuvaelSkin",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Mirage Kitsune Skin": {
+    "Type": "Skin",
+    "Image": "MirageKitsuneSkin.png",
+    "Description": "A unique skin for the Mirage Warframe, designed by kakarrot2812 and Skyeraikes.",
+    "Link": "Mirage Kitsune Skin",
+    "Name": "Mirage Kitsune Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Harlequin/SWKitsuneSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4196,13 +4226,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": true
   },
-  "Mesa Skin": {
+  "Mesa Projectilyst Regulators Skin": {
     "Type": "Skin",
-    "Image": "Mesa_Thumb.png",
-    "Description": "The standard issue skin for the Mesa Warframe.",
-    "Link": "Mesa Skin",
-    "Name": "Mesa Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/CowgirlSkin",
+    "Image": "MesaProjectilystRegulatorsSkin.png",
+    "Description": "Regulator skins to match the Mesa Projectilyst Skin.",
+    "Link": "Mesa Projectilyst Regulators Skin",
+    "Name": "Mesa Projectilyst Regulators Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeV2ArmGunSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -4248,15 +4278,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Jade/WF1999NyxSkin",
     "CodexSecret": false
   },
-  "Hildryn Sigrun Skin": {
+  "Mesa Marlet Skin": {
     "Type": "Skin",
-    "Description": "A unique skin for the Hildryn Warframe, designed by malaya, Jadie and Awk'Q-Luz.",
-    "Link": "Hildryn Sigrun Skin",
+    "Image": "MesaMarletSkin.png",
+    "Description": "A unique skin for the Mesa Warframe, designed by Cheshire and prosetisen.",
+    "Link": "Mesa Marlet Skin",
+    "Name": "Mesa Marlet Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/SWMarletSkin",
     "ExcludeFromCodex": false,
-    "Image": "HildrynSigrunSkin.png",
-    "Name": "Hildryn Sigrun Skin",
-    "Introduced": "29.2.1",
-    "InternalName": "/Lotus/Upgrades/Skins/IronFrame/SWHildrynSigrunSkin",
     "CodexSecret": false
   },
   "Loki Prime Skin": {
@@ -4291,13 +4320,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Runner/SWGaussAgitoSkin",
     "CodexSecret": false
   },
-  "Mesa Mesnificent Skin": {
+  "Mesa Immortal Skin": {
     "Type": "Skin",
-    "Image": "MesaMesnificentSkin.png",
-    "Description": "A skin for the Mesa Warframe, designed by kakarrot2812.",
-    "Link": "Mesa Mesnificent Skin",
-    "Name": "Mesa Mesnificent Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/SWMesnificentSkin",
+    "Image": "MesaImmortalSkin.png",
+    "Description": "The Immortal skin for the Mesa Warframe.",
+    "Link": "Mesa Immortal Skin",
+    "Name": "Mesa Immortal Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaImmortallSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4312,23 +4341,23 @@
     "InternalName": "/Lotus/Upgrades/Skins/Brawler/SWMonolithSkin",
     "CodexSecret": false
   },
-  "Mesa Marlet Skin": {
+  "Mesa Heirloom Regulators Skin": {
     "Type": "Skin",
-    "Image": "MesaMarletSkin.png",
-    "Description": "A unique skin for the Mesa Warframe, designed by Cheshire and prosetisen.",
-    "Link": "Mesa Marlet Skin",
-    "Name": "Mesa Marlet Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/SWMarletSkin",
-    "ExcludeFromCodex": false,
+    "Image": "MesaHeirloomRegulatorsSkin.png",
+    "Description": "Mesa Heirloom's signature Regulators.",
+    "Link": "Mesa Heirloom Skin",
+    "Name": "Mesa Heirloom Regulators Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaHeirloomArmGunSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Mesa Immortal Skin": {
+  "Merulina Pandea Skin": {
     "Type": "Skin",
-    "Image": "MesaImmortalSkin.png",
-    "Description": "The Immortal skin for the Mesa Warframe.",
-    "Link": "Mesa Immortal Skin",
-    "Name": "Mesa Immortal Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaImmortallSkin",
+    "Image": "MerulinaPandeaDomestikDrone.png",
+    "Description": "Call upon Yareli Pandea’s faithful companion.",
+    "Link": "Merulina Pandea Skin",
+    "Name": "Merulina Pandea Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Yareli/MerulinaDeluxe",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4354,14 +4383,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Garuda/SWGarudaTengushinSkin",
     "CodexSecret": false
   },
-  "Mesa Heirloom Regulators Skin": {
+  "Mag Voidshell Skin": {
     "Type": "Skin",
-    "Image": "MesaHeirloomRegulatorsSkin.png",
-    "Description": "Mesa Heirloom's signature Regulators.",
-    "Link": "Mesa Heirloom Skin",
-    "Name": "Mesa Heirloom Regulators Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaHeirloomArmGunSkin",
-    "ExcludeFromCodex": true,
+    "Image": "MagVoidshellSkin.png",
+    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "Link": "Mag Voidshell Skin",
+    "Name": "Mag Voidshell Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Mag/MagVoidShellSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Chroma Drevni Skin": {
@@ -4386,14 +4415,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Promo/Microsoft/ExcaliburXBoneSkin",
     "CodexSecret": false
   },
-  "Merulina Pandea Skin": {
+  "Mag Skin": {
     "Type": "Skin",
-    "Image": "MerulinaPandeaDomestikDrone.png",
-    "Description": "Call upon Yareli Pandea’s faithful companion.",
-    "Link": "Merulina Pandea Skin",
-    "Name": "Merulina Pandea Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Yareli/MerulinaDeluxe",
-    "ExcludeFromCodex": false,
+    "Image": "Mag_Thumb.png",
+    "Description": "The standard issue skin for the Mag Warframe.",
+    "Link": "Mag Skin",
+    "Name": "Mag Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Mag/MagSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Mag Immortal Skin": {
@@ -4437,37 +4466,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Mag Prime Skin": {
-    "Type": "Skin",
-    "Image": "MagPrime_Thumb.png",
-    "Description": "The standard issue skin for the Mag Prime Warframe.",
-    "Link": "Mag Prime Skin",
-    "Name": "Mag Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Mag/MagPrimeSkin",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
-  "Mag Pneuma Skin": {
-    "Type": "Skin",
-    "Image": "MagPneumaSkin.png",
-    "Description": "Breathe new life into Mag with her lavish new form.",
-    "Link": "Mag Pneuma Skin",
-    "Name": "Mag Pneuma Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Mag/MagDeluxeSkin",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Ember Pyraxis Skin": {
-    "Type": "Skin",
-    "Description": "Ember refined to her most searing elemental form, the primordial flame.",
-    "Link": "Ember Pyraxis Skin",
-    "ExcludeFromCodex": false,
-    "Image": "EmberPyraxisSkin.png",
-    "Name": "Ember Pyraxis Skin",
-    "Introduced": "30.5",
-    "InternalName": "/Lotus/Upgrades/Skins/Ember/EmberDeluxeIISkin",
-    "CodexSecret": false
-  },
   "Mag Opal Skin": {
     "Type": "Skin",
     "Image": "MagOpalSkin.png",
@@ -4488,15 +4486,15 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Chroma Morkai Skin": {
+  "Ember Pyraxis Skin": {
     "Type": "Skin",
-    "Description": "A unique skin for the Chroma Warframe, designed by lukinu_u.",
-    "Link": "Chroma Morkai Skin",
+    "Description": "Ember refined to her most searing elemental form, the primordial flame.",
+    "Link": "Ember Pyraxis Skin",
     "ExcludeFromCodex": false,
-    "Image": "ChromaMorkaiSkin.png",
-    "Name": "Chroma Morkai Skin",
-    "Introduced": "24.1",
-    "InternalName": "/Lotus/Upgrades/Skins/Dragon/SWMorkaiSkin",
+    "Image": "EmberPyraxisSkin.png",
+    "Name": "Ember Pyraxis Skin",
+    "Introduced": "30.5",
+    "InternalName": "/Lotus/Upgrades/Skins/Ember/EmberDeluxeIISkin",
     "CodexSecret": false
   },
   "Excalibur Umbra Skin": {
@@ -4508,6 +4506,38 @@
     "Name": "Excalibur Umbra Skin",
     "Introduced": "23",
     "InternalName": "/Lotus/Upgrades/Skins/Umbra/UmbraSkin",
+    "CodexSecret": false
+  },
+  "Hildryn Sigrun Skin": {
+    "Type": "Skin",
+    "Description": "A unique skin for the Hildryn Warframe, designed by malaya, Jadie and Awk'Q-Luz.",
+    "Link": "Hildryn Sigrun Skin",
+    "ExcludeFromCodex": false,
+    "Image": "HildrynSigrunSkin.png",
+    "Name": "Hildryn Sigrun Skin",
+    "Introduced": "29.2.1",
+    "InternalName": "/Lotus/Upgrades/Skins/IronFrame/SWHildrynSigrunSkin",
+    "CodexSecret": false
+  },
+  "Chroma Morkai Skin": {
+    "Type": "Skin",
+    "Description": "A unique skin for the Chroma Warframe, designed by lukinu_u.",
+    "Link": "Chroma Morkai Skin",
+    "ExcludeFromCodex": false,
+    "Image": "ChromaMorkaiSkin.png",
+    "Name": "Chroma Morkai Skin",
+    "Introduced": "24.1",
+    "InternalName": "/Lotus/Upgrades/Skins/Dragon/SWMorkaiSkin",
+    "CodexSecret": false
+  },
+  "Mag Celestis Skin": {
+    "Type": "Skin",
+    "Image": "MagCelestisSkin.png",
+    "Description": "A unique skin for the Mag Warframe, designed by malaya, Awk'Q-Luz and Jadie.",
+    "Link": "Mag Celestis Skin",
+    "Name": "Mag Celestis Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Mag/SWMagCelestisSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mesa Presidio Regulators Skin": {
@@ -4541,14 +4571,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Excalibur/ExcaliburVeilBreakerSkin",
     "CodexSecret": false
   },
-  "Mag Alata Skin": {
+  "Loki Opal Skin": {
     "Type": "Skin",
-    "Image": "MagAlataSkin.png",
-    "Description": "A unique skin for the Mag Warframe, designed by Hitsu San.",
-    "Link": "Mag Alata Skin",
-    "Name": "Mag Alata Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Mag/SWRThreeAlataSkin",
-    "ExcludeFromCodex": false,
+    "Image": "LokiOpalSkin.png",
+    "Description": "A next-generation skin for the Loki Warframe.",
+    "Link": "Loki Opal Skin",
+    "Name": "Loki Opal Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Loki/NintendoLoki",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Caliban Orfeo Skin": {
@@ -4562,15 +4592,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Sentient/CalibanDeluxeSkin",
     "CodexSecret": false
   },
-  "Excalibur Graxx Skin": {
+  "Loki Incubus Skin": {
     "Type": "Skin",
-    "Description": "A unique skin for the Excalibur Warframe, designed by Faven.",
-    "Link": "Excalibur Graxx Skin",
+    "Image": "LokiIncubusSkin.png",
+    "Description": "A unique skin for the Loki Warframe, designed by kaz and Volkovyi.",
+    "Link": "Loki Incubus Skin",
+    "Name": "Loki Incubus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Loki/SWIncubusSkin",
     "ExcludeFromCodex": false,
-    "Image": "ExcaliburGraxxSkin.png",
-    "Name": "Excalibur Graxx Skin",
-    "Introduced": "The Silver Grove 1.0",
-    "InternalName": "/Lotus/Upgrades/Skins/Excalibur/SWRFourExcaliburGraxxSkin",
     "CodexSecret": false
   },
   "Follie Skin": {
@@ -4595,14 +4624,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Frumentarius/FrumentariusSkin",
     "CodexSecret": false
   },
-  "Loki Opal Skin": {
+  "Loki Immortal Skin": {
     "Type": "Skin",
-    "Image": "LokiOpalSkin.png",
-    "Description": "A next-generation skin for the Loki Warframe.",
-    "Link": "Loki Opal Skin",
-    "Name": "Loki Opal Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Loki/NintendoLoki",
-    "ExcludeFromCodex": true,
+    "Image": "LokiImmortalSkin.png",
+    "Description": "The Immortal skin for the Loki Warframe.",
+    "Link": "Loki Immortal Skin",
+    "Name": "Loki Immortal Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Loki/LokiAlternateSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Trinity Nightingale Skin": {
@@ -4615,13 +4644,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Loki Immortal Skin": {
+  "Inaros Ramses Skin": {
     "Type": "Skin",
-    "Image": "LokiImmortalSkin.png",
-    "Description": "The Immortal skin for the Loki Warframe.",
-    "Link": "Loki Immortal Skin",
-    "Name": "Loki Immortal Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Loki/LokiAlternateSkin",
+    "Image": "InarosRamsesSkin.png",
+    "Description": "A god among mortals. A king among Warframes. Ascend the throne and become Inaros Ramses.",
+    "Link": "Inaros Ramses Skin",
+    "Name": "Inaros Ramses Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Sandman/InarosDeluxeSkin",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -4667,26 +4696,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Limbo Vistyxio Skin": {
-    "Type": "Skin",
-    "Image": "LimboVistyxioSkin.png",
-    "Description": "A unique skin for the Limbo Warframe, designed by led2012 and Hydroxate.",
-    "Link": "Limbo Vistyxio Skin",
-    "Name": "Limbo Vistyxio Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Magician/SWVistyxioSkin",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Limbo Prime Skin": {
-    "Type": "Skin",
-    "Image": "LimboPrime_Thumb.png",
-    "Description": "The standard issue skin for the Limbo Prime Warframe.",
-    "Link": "Limbo Prime Skin",
-    "Name": "Limbo Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Magician/LimboPrimeSkin",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
   "Limbo Limina Skin": {
     "Type": "Skin",
     "Image": "LimboLiminaSkin.png",
@@ -4695,6 +4704,27 @@
     "Name": "Limbo Limina Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Magician/LimboDeluxeSkin",
     "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Limbo Graxx Skin": {
+    "Type": "Skin",
+    "Image": "LimboGraxxSkin.png",
+    "Description": "A unique skin for the Limbo Warframe, designed by Faven.",
+    "Link": "Limbo Graxx Skin",
+    "Name": "Limbo Graxx Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Magician/SWLimboGraxxSkin",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Kaya Gemini Skin": {
+    "Type": "Skin",
+    "Description": "Kaya Velasco, a brilliant science student, brings a human face to the Nova Warframe.\r\n\r\nSwitch between Nova and Kaya's fully voiced, customizable Gemini Skin with the included Kaya Gemini Emote, even during missions.",
+    "Link": "Kaya Gemini Skin",
+    "ExcludeFromCodex": false,
+    "Image": "KayaGeminiSkin.png",
+    "Name": "Kaya Gemini Skin",
+    "Introduced": "38.5",
+    "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/WF1999NovaSkin",
     "CodexSecret": false
   },
   "Dante Skin": {
@@ -4739,15 +4769,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Ember/SWIgnitionSkin",
     "CodexSecret": false
   },
-  "Kaya Gemini Skin": {
+  "Grendel Turbis Skin": {
     "Type": "Skin",
-    "Description": "Kaya Velasco, a brilliant science student, brings a human face to the Nova Warframe.\r\n\r\nSwitch between Nova and Kaya's fully voiced, customizable Gemini Skin with the included Kaya Gemini Emote, even during missions.",
-    "Link": "Kaya Gemini Skin",
+    "Description": "Beware the howling maw. The imposing silhouette of Grendel Turbis inspires gnawing dread with the opening of his ventral hatch.",
+    "Link": "Grendel Turbis Skin",
     "ExcludeFromCodex": false,
-    "Image": "KayaGeminiSkin.png",
-    "Name": "Kaya Gemini Skin",
-    "Introduced": "38.5",
-    "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/WF1999NovaSkin",
+    "Image": "GrendelTurbisSkin.png",
+    "Name": "Grendel Turbis Skin",
+    "Introduced": "42",
+    "InternalName": "/Lotus/Upgrades/Skins/Devourer/GrendelDeluxeIISkin",
     "CodexSecret": false
   },
   "Excalibur Opal Skin": {
@@ -4761,14 +4791,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Excalibur/NintendoExcalibur",
     "CodexSecret": false
   },
-  "Lavos Khymia Skin": {
+  "Kullervo Ascophilia Skin": {
     "Type": "Skin",
-    "Image": "LavosKhymiaSkin.png",
-    "Description": "The master of transmutation embraces the process that made him, imbued with the volatile quintessence of alchemy.",
-    "Link": "Lavos Khymia Skin",
-    "Name": "Lavos Khymia Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Alchemist/AlchemistDeluxeSuit",
-    "ExcludeFromCodex": false,
+    "Image": "KullervoAscophiliaSkin.png",
+    "Description": "A unique skin for the Kullvero Warframe, designed by Erneix.",
+    "Link": "Kullervo Ascophilia Skin",
+    "Name": "Kullervo Ascophilia Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/PaxDuviricus/SWPaxAscophiliaSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Chroma Prime Skin": {
@@ -4804,13 +4834,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Decree/SWSonoritySkin",
     "CodexSecret": false
   },
-  "Voruna Prime Skin": {
+  "Brysko Chimera Skin": {
     "Type": "Skin",
-    "Image": "VorunaPrime_Thumb.png",
-    "Description": "The standard skin for the Voruna Prime Warframe.",
-    "Link": "Voruna Prime Skin",
-    "Name": "Voruna Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Werewolf/VorunaPrimeSkin",
+    "Image": "BryskoChimeraSkin.png",
+    "Description": "Albrecht Entrati's sentient hybrid Warframe Brysko has a lot on his mind. Grant the Tau-weary detective an inner-voice of his own with this Chimera Skin.",
+    "Link": "Brysko Chimera Skin",
+    "Name": "Brysko Chimera Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -5043,14 +5073,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Trinity Blade Of The Lotus Skin": {
+  "Kullervo Prime Skin": {
     "Type": "Skin",
-    "Image": "TrinityBladeoftheLotusSkin.png",
-    "Description": "A unique skin for the Trinity Warframe, designed by BeastBuster.",
-    "Link": "Trinity Blade Of The Lotus Skin",
-    "Name": "Trinity Blade Of The Lotus Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Trinity/SWTrinityBotLSkin",
-    "ExcludeFromCodex": false,
+    "Image": "KullervoPrime_Thumb.png",
+    "Description": "The standard issue skin for the Kullervo Prime Warframe.",
+    "Link": "Kullervo Prime Skin",
+    "Name": "Kullervo Prime Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeSkin",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Saryn Velenosa Skin": {

@@ -19328,6 +19328,30 @@ local Versions = {
 		ArchiveDate = "[PH]",
 		Timestamp = 1793207987,
 	},
+	{
+		Name = "Update 45",
+		Link = "Update 45: Warframe: Tau",
+		Aliases = { "45", "45.0", "Warframe: Tau" },
+		ShortName = "U45",
+		Date = "2026-12-09",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1534598-update-45-tau/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1796832211,
+	},
+	{
+		Name = "Hotfix 45.0.1",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.1",
+		Aliases = { "45.0.1" },
+		ShortName = "H45.0.1",
+		Date = "2026-12-09",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1534954-tau-hotfix-4501/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1796854049,
+	},
 }
 
 -- Building additional indexes from data

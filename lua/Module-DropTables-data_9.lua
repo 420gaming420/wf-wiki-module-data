@@ -11074,6 +11074,57 @@ local DropData = {
 			ResourceChance = 50,
 			Resources = { { "Region Resource", "Resource", 97.42 }, { "Orokin Cell", "Resource", 2.58 } } 
 		},
+		["Sump Captor"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Caustic Edge", "Mod", 14.29 },
+				{ "Caustic Ammo Chain", "Mod", 14.29 },
+				{ "Caustic Reach", "Mod", 14.29 },
+				{ "Caustic Scope", "Mod", 14.29 },
+				{ "Caustic Trigger", "Mod", 14.29 },
+				{ "Caustic Furor", "Mod", 14.29 },
+				{ "Caustic Ravage", "Mod", 14.29 } 
+			},
+			Name = "Sump Captor",
+			ResourceChance = 100,
+			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
+		},
+		["Sump Grenadier"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Caustic Edge", "Mod", 14.29 },
+				{ "Caustic Ammo Chain", "Mod", 14.29 },
+				{ "Caustic Reach", "Mod", 14.29 },
+				{ "Caustic Scope", "Mod", 14.29 },
+				{ "Caustic Trigger", "Mod", 14.29 },
+				{ "Caustic Furor", "Mod", 14.29 },
+				{ "Caustic Ravage", "Mod", 14.29 } 
+			},
+			Name = "Sump Grenadier",
+			ResourceChance = 100,
+			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
+		},
+		["Sump Cataphract"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Caustic Edge", "Mod", 14.29 },
+				{ "Caustic Ammo Chain", "Mod", 14.29 },
+				{ "Caustic Reach", "Mod", 14.29 },
+				{ "Caustic Scope", "Mod", 14.29 },
+				{ "Caustic Trigger", "Mod", 14.29 },
+				{ "Caustic Furor", "Mod", 14.29 },
+				{ "Caustic Ravage", "Mod", 14.29 } 
+			},
+			Name = "Sump Cataphract",
+			ResourceChance = 100,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100.0 },
+				{ "Coleoptera Lashalus", "Resource", 29.96 },
+				{ "Coprophage Feaster", "Resource", 25.99 },
+				{ "Blattodea Skitter", "Resource", 24.01 },
+				{ "Mantodea Imperatrix", "Resource", 20.04 }
+			}
+		},
 		["Swarm Mutalist MOA"] = {
 			ModChance = 3,
 			Mods = {

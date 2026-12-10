@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons/data/primary"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons/data/primary"
-wiki_timestamp: "2026-12-08T15:42:39Z"
+wiki_timestamp: "2026-12-10T07:28:32Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [Primary Weapons](/w/Primary_Weapon "Primary Weapon").
@@ -54,7 +54,7 @@ Thanks, you're awesome!
 * [11 Weapon Data](#Weapon_Data)
 * [12 References](#References)
 
-:   *Last updated: Tue, 08 Dec 2026 15:42:39 +0000 (UTC) by [User:Hypersycos](/w/User:Hypersycos "User:Hypersycos") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/primary?diff=0))*
+:   *Last updated: Thu, 10 Dec 2026 07:28:32 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/primary?diff=0))*
 
 ## Horizontal Partitions (and where to update data)
 
@@ -11769,6 +11769,50 @@ return {
 		Reload = 1.2,
 		Slot = "Primary",
 		Tradable = 2,
+		Trigger = "Semi-Auto"
+	},
+	["Rauta Prime"] = {
+		Accuracy = 4.76,
+		AmmoMax = 120,
+		AmmoPickup = 15,
+		AmmoType = "Primary",
+		Attacks = {
+			{
+				AmmoCost = 1,
+				AttackIndex = 1,
+				AttackName = "Normal Attack",
+				CritChance = 0.1,
+				CritMultiplier = 2,
+				Damage = { Impact = 26, Puncture = 26, Slash = 78 },
+				Falloff = { EndRange = 20, Reduction = 0.8, StartRange = 10 },
+				FireRate = 0.8,
+				MaxSpread = 30,
+				MinSpread = 12,
+				Multishot = 10,
+				ShotType = "Hit-Scan",
+				StatusChance = 0.3,
+				Trigger = "Semi-Auto"
+			}
+		},
+		Class = "Shotgun",
+		Conclave = false,
+		Disposition = 1.2,
+		ExilusPolarity = "Naramon",
+		Family = "Rauta",
+		GripType = "",
+		Image = "RautaPrime.png",
+		InternalName = "/Lotus/Weapons/Tenno/LongGuns/PrimeRauta/PrimeRauta",
+		Introduced = "45",
+		Link = "Rauta Prime",
+		Magazine = 8,
+		Mastery = 14,
+		MaxRank = 30,
+		Name = "Rauta Prime",
+		Polarities = { "Vazarin" },
+		Reload = 1.2,
+		Slot = "Primary",
+		Tradable = 2,
+		Traits = { "Prime" },
 		Trigger = "Semi-Auto"
 	},
 	Reconifex = {

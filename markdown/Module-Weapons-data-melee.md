@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons/data/melee"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons/data/melee"
-wiki_timestamp: "2026-12-02T16:56:20Z"
+wiki_timestamp: "2026-12-10T07:23:05Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [melee](/w/Melee "Melee") [weapons](/w/Weapons "Weapons").
@@ -54,7 +54,7 @@ Thanks, you're awesome!
 * [11 Weapon Data](#Weapon_Data)
 * [12 References](#References)
 
-:   *Last updated: Wed, 02 Dec 2026 16:56:20 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/melee?diff=0))*
+:   *Last updated: Thu, 10 Dec 2026 07:23:05 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/melee?diff=0))*
 
 ## Horizontal Partitions (and where to update data)
 
@@ -198,6 +198,9 @@ Gun Entry Schema")]
 | `AmmoMax` | Ammo Maximum | N/A | `AmmoCapacity` | Number (integer) | ✔️ | Gun's base maximum reserve ammo (this excludes magazine size) | `210` or `0` (represents infinite ammo, for weapons that don't use ammo) |
 | `AmmoPickup` | Ammo Pickup | N/A | `AmmoPickUpCount` | Number (integer) | ❌ | Amount of ammo recovered after walking over an ammo pickup | `1` |
 | `Attacks` | N/A | N/A | `AttackData`, `ExplosiveAttack`, `RadialDamage`, `EmbedAttack` | Table | ✔️ | Contains attack data for the weapon | See [#Attack Data Schema](#Attack_Data_Schema) |
+| `CalcAlwaysReloads` | N/A | N/A | N/A | Boolean | ❌ | If true calculated DPS uses the reload time as the interval between shots, rather than the reciprocal of Fire Rate. Defaults to true for non-incarnon Bow attacks. | `true` |
+| `CalcIgnoresFireRate` | N/A | N/A | N/A | Boolean | ❌ | If true calculated DPS uses no delay between shots. True for the Lanka. | `true` |
+| `CalcIgnoresReload` | N/A | N/A | N/A | Boolean | ❌ | If true calculated DPS uses a reload time of 0 rather than the arsenal value. True for the Epitaph | `true` |
 | `Class` | N/A | `productCategory` | `IsAbilityWeapon` for Exalted Weapons, otherwise no direct equivalent | String | ✔️ | Weapon class for modding or a subclass of the weapon in its equip slot; in the case of [Exalted Weapons](/w/Exalted_Weapon "Exalted Weapon"), it is just "Exalted Weapon" | `"Sniper Rifle"` |
 | `CodexSecret` | N/A | `codexSecret` | `CodexSecret` | Boolean | ❌ | Whether or not the weapon has an entry in the [Codex](/w/Codex "Codex") before the player acquires it; defaults to false | `false` |
 | `CompatibilityTags` | N/A | N/A | `CompatibilityTags` | Table (array of strings) | ❌ | Tags that denote item compatibility. In other words, items with these tags can/cannot have a particular mod installed with the same tag. | `{ "POWER_WEAPON" }` |
@@ -219,7 +222,7 @@ Gun Entry Schema")]
 | `Name` | N/A | `name` | `LocalizeTag` | String | ✔️ | Weapon's name | `"Primary Vermisplicer Chamber"` |
 | `Polarities` | N/A | N/A | `ArtifactSlots` | Table (array of strings) | ✔️ | Full names of the weapon's non-Universal [polarities](/w/Polarity "Polarity") | `{ "Naramon", "Madurai" }` |
 | `Reload` | Reload | `reloadTime` | `reloadTime` or `reloadEndTime`, `reloadLoopTime`, `reloadStartTime` for by shell reloads | Number (float) | ✔️ | Gun's base [reload](/w/Reload "Reload") time in seconds | `3.5` |
-| `ReloadDelay` | N/A | N/A | `HeavyBatteryRegenDelay` | Number (float) | ❌ | For rechargeable/battery weapons, the time in seconds after firing before magazine 'recharges' or is replenished. For  [Vectis](/w/Vectis "Vectis") and  [Exergis](/w/Exergis "Exergis"), the time in seconds after firing before reload animation starts. | `0.5` |
+| `ReloadDelay` | N/A | N/A | `HeavyBatteryRegenDelay` | Number (float) | ❌ | For rechargeable/battery weapons, the time in seconds after firing before magazine 'recharges' or is replenished. For non-battery weapons, use 0 to indicate a weapon with no delay before reloading on its final shot (such as the  [Vectis](/w/Vectis "Vectis") and  [Exergis](/w/Exergis "Exergis")). | `0.5` |
 | `ReloadDelayEmpty` | N/A | N/A | `HeavyBatteryRegenDelayFromEmpty` | Number (float) | ❌ | For rechargeable/battery weapons, the time in seconds after fully depleting magazine before magazine 'recharges' or is replenished | `1` |
 | `ReloadRate` | N/A | N/A | `HeavyBatteryRegenRate` | Number (float) | ❌ | For rechargeable/battery weapons, the rate at which magazine 'recharges' or is replenished per second | `40` |
 | `ReloadStyle` | N/A | N/A | N/A | String | ❌ | Gun's unique reload type for weapons like  [Cycron](/w/Cycron "Cycron") or  [Corinth](/w/Corinth "Corinth") | `"Regenerate"` or `"ByRound"` |
@@ -672,7 +675,11 @@ Data Validation")]
 [[edit](/w/Module:Weapons/data/doc?action=edit&section=T-12 "Edit Section using Source Editor:
 Validate data types of key-value pairs")]
 
-**p.validateDataTypes(frame): There are a total of 0 key-value errors**
+**p.validateDataTypes(frame): There are a total of 3 key-value errors**
+
+1. "[Epitaph](/w/Epitaph "Epitaph")" contains an unsupported key `CalcIgnoresReload`
+2. "[Epitaph Prime](/w/Epitaph_Prime "Epitaph Prime")" contains an unsupported key `CalcIgnoresReload`
+3. "[Lanka](/w/Lanka "Lanka")" contains an unsupported key `CalcIgnoresFireRate`
 
 ### Checking missing keys
 
@@ -19981,6 +19988,88 @@ return {
 		StancePolarity = "Vazarin",
 		SweepRadius = 0.2,
 		Traits = { "Orokin" },
+		WindUp = 1.1,
+		_TooltipAttackDisplay = 1 
+	},
+	["Vitrica Prime"] = {
+		Attacks = {
+			{
+				AttackIndex = 1,
+				AttackName = "Normal Attack",
+				CritChance = 0.23,
+				CritMultiplier = 3.0,
+				Damage = { Impact = 108.9, Puncture = 108.9, Slash = 145.2 },
+				FireRate = 0.833,
+				IsSilent = true,
+				StatusChance = 0.43 
+			},
+			{
+				AttackIndex = 2,
+				AttackName = "Glass Explosion",
+				CritChance = 0.23,
+				CritMultiplier = 3.0,
+				Damage = { Impact = 299.7, Puncture = 299.7, Slash = 399.6 },
+				Falloff = { EndRange = 6, Reduction = 0.9, StartRange = 0 },
+				FireRate = 0.833,
+				IsSilent = true,
+				Range = 6,
+				ShotType = "AoE",
+				StatusChance = 0.43 
+			},
+			{
+				AttackIndex = 3,
+				AttackName = "Slam Attack",
+				CritChance = 0.23,
+				CritMultiplier = 3.0,
+				Damage = { Impact = 726 },
+				Falloff = { EndRange = 8, Reduction = 0.5, StartRange = 0 },
+				FireRate = 0.833,
+				ForcedProcs = { "Impact" },
+				IsSilent = true,
+				Range = 8,
+				ShotType = "AoE",
+				StatusChance = 0.5 
+			},
+			{
+				AttackIndex = 4,
+				AttackName = "Heavy Slam Attack",
+				CritChance = 0.23,
+				CritMultiplier = 3.0,
+				Damage = { Impact = 1089 },
+				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
+				FireRate = 0.833,
+				ForcedProcs = {  },
+				IsSilent = true,
+				Range = 9,
+				ShotType = "AoE",
+				StatusChance = 0.5 
+			} 
+		},
+		BlockAngle = 60,
+		Class = "Heavy Blade",
+		ComboDur = 10,
+		CompatibilityTags = { "HEAVY_BLADE_STANCE" },
+		Conclave = false,
+		Disposition = 1.2,
+		Family = "Vitrica",
+		GripType = "MELEE_ONE_HAND",
+		FollowThrough = 0.6,
+		HeavyAttack = 2178,
+		Image = "VitricaPrime.png",
+		InternalName = "/Lotus/Weapons/Tenno/Melee/Swords/PrimeVitrica/PrimeVitrica",
+		Introduced = "45",
+		Link = "Vitrica Prime",
+		Mastery = 17,
+		MaxRank = 30,
+		MeleeRange = 2.9,
+		Name = "Vitrica",
+		Polarities = { "Madurai", "Madurai", "Vazarin" },
+		SellPrice = 5000,
+		SlideAttack = 726,
+		Slot = "Melee",
+		StancePolarity = "Vazarin",
+		SweepRadius = 0.2,
+		Traits = { "Orokin", "Prime" },
 		WindUp = 1.1,
 		_TooltipAttackDisplay = 1 
 	},

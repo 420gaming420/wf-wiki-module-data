@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/armor"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/armor"
-wiki_timestamp: "2026-10-01T17:01:36Z"
+wiki_timestamp: "2026-12-09T23:30:22Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/armor/doc](/w/Module:Cosmetics/data/armor/doc?action=edit&redlink=1 "Module:Cosmetics/data/armor/doc (page does not exist)")*
@@ -1420,6 +1420,39 @@ return {
         Part = "Arm",
         Type = "Armor"
     },
+    ["Fussami Arm Tassel"] = {
+        CodexSecret = false,
+        Description = "Koumei Enshoujo's signature armor flaunts the spoils of a high roller.",
+        ExcludeFromCodex = true,
+        Image = "FussamiArmTassel.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourA",
+        Link = "Fussami Arm Tassel",
+        Name = "Fussami Arm Tassel",
+        Part = "Arm",
+        Type = "Armor"
+    },
+    ["Fussami Chest Pendant"] = {
+        CodexSecret = false,
+        Description = "Koumei Enshoujo's signature armor flaunts the spoils of a high roller.",
+        ExcludeFromCodex = true,
+        Image = "FussamiChestPendant.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourC",
+        Link = "Fussami Chest Pendant",
+        Name = "Fussami Chest Pendant",
+        Part = "Chest",
+        Type = "Armor"
+    },
+    ["Fussami Leg Tassel"] = {
+        CodexSecret = false,
+        Description = "Koumei Enshoujo's signature armor flaunts the spoils of a high roller.",
+        ExcludeFromCodex = true,
+        Image = "FussamiLegTassel.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourL",
+        Link = "Fussami Leg Tassel",
+        Name = "Fussami Leg Tassel",
+        Part = "Leg",
+        Type = "Armor"
+    },
     ["Galvanik Chest Plate"] = {
         CodexSecret = false,
         Description = "Repurposed paramilitary dress, for a fast response to any situation.",
@@ -2113,6 +2146,39 @@ return {
         Part = "Arm",
         Type = "Armor"
     },
+    ["Kotinos Prime Pauldron"] = {
+        CodexSecret = false,
+        Description = "Decorate Kullervo with the laurels of a victory long denied by treachery.",
+        ExcludeFromCodex = true,
+        Image = "KotinosPrimePauldron.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorA",
+        Link = "Kotinos Prime Pauldron",
+        Name = "Kotinos Prime Pauldron",
+        Part = "Arm",
+        Type = "Armor"
+    },
+    ["Kotinos Prime Chest Armor"] = {
+        CodexSecret = false,
+        Description = "Decorate Kullervo with the laurels of a victory long denied by treachery.",
+        ExcludeFromCodex = true,
+        Image = "KotinosPrimeChestArmor.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorC",
+        Link = "Kotinos Prime Chest Armor",
+        Name = "Kotinos Prime Chest Armor",
+        Part = "Chest",
+        Type = "Armor"
+    },
+    ["Kotinos Prime Leg Armor"] = {
+        CodexSecret = false,
+        Description = "Decorate Kullervo with the laurels of a victory long denied by treachery.",
+        ExcludeFromCodex = true,
+        Image = "KotinosPrimeLegArmor.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorL",
+        Link = "Kotinos Prime Leg Armor",
+        Name = "Kotinos Prime Leg Armor",
+        Part = "Leg",
+        Type = "Armor"
+    },
     ["Krtrima Chest Armor"] = {
         CodexSecret = false,
         Description = "A unique chest armor for your Warframe, designed by kakarrot2812.",
@@ -2187,6 +2253,28 @@ return {
         InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoDeluxeArmArmor",
         Link = "Kullervo Apostate Shoulder Spikes",
         Name = "Kullervo Apostate Shoulder Spikes",
+        Part = "Arm",
+        Type = "Armor"
+    },
+    ["Kullervo Prime  Armor"] = {
+        CodexSecret = false,
+        Description = "Default armor for the Kullervo Prime Warframe.",
+        ExcludeFromCodex = true,
+        Image = "KullervoPrimeArmor.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeArmArmor",
+        Link = "Kullervo Prime  Armor",
+        Name = "Kullervo Prime  Armor",
+        Part = "Arm",
+        Type = "Armor"
+    },
+    ["Kullervo Prime Combined Armor"] = {
+        CodexSecret = false,
+        Description = "Combine Kullervo Prime's default pauldrons with the Kotinos Prime Pauldrons for the ultimate in gladiatorial glory.",
+        ExcludeFromCodex = true,
+        Image = "KullervoPrimeCombinedArmor.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeShoulderWristArmor",
+        Link = "Kullervo Prime Combined Armor",
+        Name = "Kullervo Prime Combined Armor",
         Part = "Arm",
         Type = "Armor"
     },
@@ -3721,6 +3809,17 @@ return {
         Part = "Chest",
         Type = "Armor"
     },
+    ["Rainwalker Shoulderpads"] = {
+        CodexSecret = false,
+        Description = "Prowl the rain slicked streets of Fornax with Brysko's signature shoulderpads.",
+        ExcludeFromCodex = true,
+        Image = "RainwalkerShoulderpads.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/SentBryskoShoulderCape/SentBryskoShoulderCapeAArmor",
+        Link = "Rainwalker Shoulderpads",
+        Name = "Rainwalker Shoulderpads",
+        Part = "Arm",
+        Type = "Armor"
+    },
     ["Ransha Prime Chest Plates"] = {
         CodexSecret = false,
         Description = "Battle dress suitable for the Prince of Flame.",
@@ -4917,6 +5016,17 @@ return {
         InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeArmArmor",
         Link = "Voruna Medeina Armor",
         Name = "Voruna Medeina Armor",
+        Part = "Arm",
+        Type = "Armor"
+    },
+    ["Voruna Niou Armor"] = {
+        CodexSecret = false,
+        Description = "A unique armor for the Voruna Warframe, designed by Goosmo.",
+        ExcludeFromCodex = true,
+        Image = "VorunaNiouArmor.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWShinwaVorunaArmArmor",
+        Link = "Voruna Niou Armor",
+        Name = "Voruna Niou Armor",
         Part = "Arm",
         Type = "Armor"
     },

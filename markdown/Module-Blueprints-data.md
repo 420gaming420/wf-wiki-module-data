@@ -1,7 +1,7 @@
 ---
 title: "Module:Blueprints/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Blueprints/data"
-wiki_timestamp: "2026-09-28T20:46:12Z"
+wiki_timestamp: "2026-12-10T02:42:33Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Database for blueprint recipes. Includes crafting requirements for [Railjack](/w
 
 Costs for Dojo [Decorations](/w/Decorations "Decorations") can be found in [Module:Decorations/data](/w/Module:Decorations/data "Module:Decorations/data") instead.
 
-:   *Last updated: Mon, 28 Sep 2026 20:46:12 +0000 (UTC) by [User:~2026-BlacklightHavemercyNatural52110](/w/User:~2026-BlacklightHavemercyNatural52110?action=edit&redlink=1 "User:~2026-BlacklightHavemercyNatural52110 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Blueprints/data?diff=0))*
+:   *Last updated: Thu, 10 Dec 2026 02:42:33 +0000 (UTC) by [User:Spiderman r m](/w/User:Spiderman_r_m "User:Spiderman r m") ([change log](https://wiki.warframe.com/w/Module:Blueprints/data?diff=0))*
 
 ## Contents
 
@@ -44,7 +44,7 @@ Blueprint Entry Schema")]
 			{ Count = 8000, Name = "Nano Spores", Type = "Resource" } 
 		},
 		Result = "Item Name",
-		Rush = 10,
+		Rush = 9000,
 		Time = 6 
 	},
 ```
@@ -7312,6 +7312,19 @@ return {
 			Rush = 50,
 			Time = 43200 
 		},
+		["Rauta Prime"] = {
+			Credits = 15000,
+			Name = "Rauta Prime Blueprint",
+			Parts = {
+				{ Count = 1, Name = "Barrel", Type = "PrimePart" },
+				{ Count = 1, Name = "Receiver", Type = "PrimePart" },
+				{ Count = 1, Name = "Stock", Type = "PrimePart" },
+				{ Count = 10, Name = "Orokin Cell", Type = "Resource" } 
+			},
+			Result = "Rauta Prime",
+			Rush = 50,
+			Time = 43200 
+		},
 		["Reaper Prime"] = {
 			Credits = 15000,
 			Name = "Reaper Prime Blueprint",
@@ -10076,6 +10089,18 @@ return {
 			Rush = 35,
 			Time = 43200 
 		},
+		["Vitrica Prime"] = {
+			Credits = 15000,
+			Name = "Vitrica Prime Blueprint",
+			Parts = {
+				{ Count = 15, Name = "Orokin Cell", Type = "Resource" },
+				{ Count = 1, Name = "Handle", Type = "PrimePart" },
+				{ Count = 1, Name = "Blade", Type = "PrimePart" },
+			},
+			Result = "Vitrica Prime",
+			Rush = 35,
+			Time = 43200 
+		},
 		Volnus = {
 			BPCost = 20000,
 			Credits = 20000,
@@ -11449,7 +11474,8 @@ return {
 			Rush = 25,
 			Time = 43200 
 		},
-		--please add the correct infos when we know more--
+		--please add the correct infos when we know more
+		--added requirements :) --
 		Brysko = {
 			Credits = 25000,
 			MarketCost = 0,
@@ -11458,7 +11484,7 @@ return {
 				{ Count = 1, Name = "Neuroptics", Type = "Item" },
 				{ Count = 1, Name = "Chassis", Type = "Item" },
 				{ Count = 1, Name = "Systems", Type = "Item" },
-				{ Count = 1, Name = "[PH]", Type = "Resource" }
+				{ Count = 10, Name = "Chimeric Distillate", Type = "Resource" }
 			},
 			ProductCategory = "Suits",
 			Result = "Brysko",
@@ -11469,10 +11495,10 @@ return {
 			Credits = 15000,
 			Name = "Brysko Chassis Blueprint",
 			Parts = {
-				{ Count = 3, Name = "[PH]", Type = "Resource" },
-				{ Count = 3250, Name = "[PH]", Type = "Resource" },
-				{ Count = 100, Name = "[PH]", Type = "Resource" },
-				{ Count = 5, Name = "[PH]", Type = "Resource" }
+				{ Count = 80, Name = "Hydraulystic Fluid", Type = "Resource" },
+				{ Count = 40, Name = "Lastbloom Signet", Type = "Resource" },
+				{ Count = 150, Name = "Hive-Drowned Core", Type = "Resource" },
+				{ Count = 80, Name = "Distilled Lashali", Type = "Resource" }
 			},
 			ProductCategory = "Suits",
 			Result = "Brysko Chassis",
@@ -11483,10 +11509,10 @@ return {
 			Credits = 15000,
 			Name = "Brysko Neuroptics Blueprint",
 			Parts = {
-				{ Count = 3, Name = "[PH]", Type = "Resource" },
-				{ Count = 2850, Name = "[PH]", Type = "Resource" },
-				{ Count = 50, Name = "[PH]", Type = "Resource" },
-				{ Count = 5, Name = "[PH]", Type = "Resource" }
+				{ Count = 1010, Name = "Sentient Vitalizer", Type = "Resource" },
+				{ Count = 150, Name = "Lastbloom Signet", Type = "Resource" },
+				{ Count = 50, Name = "Universal Amniotika", Type = "Resource" },
+				{ Count = 250, Name = "Hive-Drowned Core", Type = "Resource" }
 			},
 			ProductCategory = "Suits",
 			Result = "Brysko Neuroptics",
@@ -11497,10 +11523,10 @@ return {
 			Credits = 15000,
 			Name = "Brysko Systems Blueprint",
 			Parts = {
-				{ Count = 3, Name = "[PH]", Type = "Resource" },
-				{ Count = 2500, Name = "[PH]", Type = "Resource" },
-				{ Count = 10, Name = "[PH]", Type = "Resource" },
-				{ Count = 5, Name = "[PH]", Type = "Resource" } 
+				{ Count = 300, Name = "Sentient Vitalizer", Type = "Resource" },
+				{ Count = 120, Name = "Universal Amniotika", Type = "Resource" },
+				{ Count = 200, Name = "Hive-Drowned Core", Type = "Resource" },
+				{ Count = 80, Name = "Distilled Lashali", Type = "Resource" } 
 			},
 			ProductCategory = "Suits",
 			Result = "Brysko Systems",

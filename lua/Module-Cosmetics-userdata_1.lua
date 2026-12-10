@@ -198,6 +198,8 @@ return {
 				"Banshee Noble Animation Set",
 				"Baruuk Agile Animation Set",
 				"Baruuk Noble Animation Set",
+				"Brysko Agile Animation Set",
+				"Brysko Noble Animation Set",
 				"Caliban Agile Animation Set",
 				"Caliban Noble Animation Set",
 				"Chroma Agile Animation Set",
@@ -1055,6 +1057,22 @@ return {
 		},
 		Variants = {
 			"Baruuk Prime",
+		},
+		Type = "Warframe",
+	},
+	Brysko = {
+		Equipments = {
+			Helmet = {
+				"Brysko Helmet",
+				"Brysko Chimera Helmet",
+				"Brysko Quarryhunter Helmet",
+			},
+			Skin = {
+				"Brysko Skin",
+				"Brysko Chimera Skin",
+			},
+		},
+		Variants = {
 		},
 		Type = "Warframe",
 	},
@@ -3046,6 +3064,7 @@ return {
 				"Heavy Blade Dogma Skin",
 				"Heavy Blade Dominion Skin",
 				"Heavy Blade Grimstone Cleaver Skin",
+				"Heavy Blade Ignakk Skin",
 				"Heavy Blade Ion Skin",
 				"Heavy Blade Karv'r Skin",
 				"Heavy Blade Kilzorath Skin",
@@ -3672,10 +3691,12 @@ return {
 		Equipments = {
 			Helmet = {
 				"Koumei Helmet",
+				"Koumei Enshoujo Helmet",
 				"Koumei Orihime Helmet",
 			},
 			Skin = {
 				"Koumei Skin",
+				"Koumei Enshoujo Skin",
 			},
 		},
 		Type = "Warframe",
@@ -3849,17 +3870,23 @@ return {
 		Equipments = {
 			Auxiliary = {
 				"Baneful Blades",
-				"Kullervo Apostate Baneful Blades"
+				"Kullervo Apostate Baneful Blades",
+				"Kullervo Prime Baneful Blades",
 			},
 			Helmet = {
 				"Kullervo Helmet",
+				"Kullervo Prime Helmet",
 				"Kullervo Usvah Helmet",
 				"Kullervo Apostate Helmet",
 			},
 			Skin = {
 				"Kullervo Skin",
+				"Kullervo Prime Skin",
 				"Kullervo Apostate Skin",
 			},
+		},
+		Variants = {
+			"Kullervo Prime",
 		},
 		Type = "Warframe",
 	},
@@ -4614,6 +4641,7 @@ return {
 		Equipments = {
 			Helmet = {
 				"Nokko Mycorrhiza Helmet",
+				"Nokko Mycosec Helmet",
 				"Nokko Helmet",
 			},
 			Skin = {
@@ -5524,6 +5552,7 @@ return {
 		Equipments = {
 			Skin = {
 				"Heuris Polearm Skin",
+				"Narissen Polearm Skin",
 				"Polearm Aphria Skin",
 				"Polearm Diva Skin",
 				"Polearm Ion Skin",
@@ -7452,12 +7481,18 @@ return {
 				"Voruna Voidshell Armor",
 				"Voruna Prime Armor",
 				"Voruna Medeina Armor",
+				"Voruna Niou Armor",
 				"Voruna Demionna Armor",
 				"Voruna Kuvael Drahkaanis Armor",
 			},
 			Auxiliary = {
-				"Glow-Cloak (Voruna)",
-				"Semi-Cloak (Voruna)",
+				"Voruna Leg Armor",
+				"Voruna Voidshell Leg Armor",
+				"Voruna Prime Leg Armor",
+				"Voruna Medeina Leg Armor",
+				"Voruna Niou Leg Armor",
+				"Voruna Demionna Leg Armor",
+				"Voruna Kuvael Drahkaanis Leg Armor",
 			},
 			Helmet = {
 				"Voruna Anukas Helmet",
@@ -7465,6 +7500,7 @@ return {
 				"Voruna Voidshell Helmet",
 				"Voruna Prime Helmet",
 				"Voruna Medeina Helmet",
+				"Voruna Niou Helmet",
 				"Voruna Demionna Helmet",
 				"Voruna Kuvael Drahkaanis Helmet",
 			},
@@ -7473,6 +7509,7 @@ return {
 				"Voruna Voidshell Skin",
 				"Voruna Prime Skin",
 				"Voruna Medeina Skin",
+				"Voruna Niou Skin",
 				"Voruna Demionna Skin",
 				"Voruna Kuvael Drahkaanis Skin",
 			},

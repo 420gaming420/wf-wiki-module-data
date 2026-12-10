@@ -550,6 +550,19 @@ local AbilityData = {
 			Powersuit = "Garuda",
 			Subsumable = true
 		},
+		["Blood Gambit"] = {
+			Name = "Blood Gambit",
+			CardImage = "BloodGambitx256.png",
+			Preview = "BloodGambitPreview.webm",
+			PreviewFallback = "BloodGambitPreview.jpg",
+			Cost = 0,
+			Description = "Finish the fight at any cost. With Blood Gambit active, upfront damage is reduced and the remainder is distributed as <DT_SLASH_COLOR>Slash Status Effect over time. Ability Attacks gain Life Steal and a large Multishot bonus. Kills have a chance to clear the <DT_SLASH_COLOR>Slash Status Effect.",
+			Icon = "BloodGambitIcon(xWhite).png",
+			InternalName = "/Lotus/Powersuits/Brysko/Abilities/BryskoGritAbility",
+			Introduced = "45",
+			Key = 3,
+			Powersuit = "Brysko"
+		},
 		["Bloodletting"] = {
 			Name = "Bloodletting",
 			Augments = { "Blood Forge" },
@@ -828,6 +841,21 @@ local AbilityData = {
 			Key = 2,
 			Powersuit = "Elytron" 
 		},
+		["Corecracker"] = {
+			Name = "Corecracker",
+			CardImage = "Corecrackerx256.png",
+			Preview = "CorecrackerPreview.webm",
+			PreviewFallback = "CorecrackerPreview.jpg",
+			Cost = 0,
+			Description = "Brandish the Corecracker, Brysko’s devastating Exalted revolver. Kill shots spawn an oversphere that targets nearby enemies with precision blasts of <DT_SENTIENT_COLOR>Tau Damage and Status Effect.",
+			Icon = "CorecrackerIcon(xWhite).png",
+			InternalName = "/Lotus/Powersuits/Brysko/Abilities/BryskoRevolverAbility",
+			Introduced = "45",
+			IsChanneled = true,
+			Key = 4,
+			Powersuit = "Brysko",
+			Weapon = "Corecracker (Weapon)"
+		},
 		["Coronal Ejection"] = {
 			Name = "Coronal Ejection",
 			CardImage = "CoronalEjectionIcon(xWhite).png",
@@ -950,6 +978,19 @@ local AbilityData = {
 			Key = 3,
 			Powersuit = "Dante",
 			Subsumable = true
+		},
+		["Deadman's Hand"] = {
+			Name = "Deadman's Hand",
+			CardImage = "Deadman'sHandx256.png",
+			Preview = "Deadman'sHandPreview.webm",
+			PreviewFallback = "Deadman'sHandPreview.jpg",
+			Cost = 0,
+			Description = "Throw a volley of kinetic Portau cards, inflicting high <DT_ELECTRICITY_COLOR>Electricity Damage and Status Effect on nearby foes.",
+			Icon = "Deadman'sHandIcon(xWhite).png",
+			InternalName = "/Lotus/Powersuits/Brysko/Abilities/BryskoCardsAbility",
+			Introduced = "45",
+			Key = 1,
+			Powersuit = "Brysko"
 		},
 		["Death's Harvest"] = {
 			Name = "Death's Harvest",
@@ -4282,6 +4323,19 @@ local AbilityData = {
 			Introduced = "12",
 			Key = 1,
 			Powersuit = "Zephyr" 
+		},
+		["Takedown"] = {
+			Name = "Takedown",
+			CardImage = "Takedownx256.png",
+			Preview = "TakedownPreview.webm",
+			PreviewFallback = "TakedownPreview.jpg",
+			Cost = 0,
+			Description = "Command Brysko’s trusty hound Laika to round up nearby enemies, slowly drawing them in. Damage to any ensnared foe is distributed to all those afflicted.",
+			Icon = "TakedownIcon(xWhite).png",
+			InternalName = "/Lotus/Powersuits/Brysko/Abilities/BryskoHoundAbility",
+			Introduced = "45",
+			Key = 2,
+			Powersuit = "Brysko"
 		},
 		["Target Radar"] = {
 			Name = "Target Radar",

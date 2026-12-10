@@ -1,12 +1,12 @@
 ---
 title: "Module:Resources/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Resources/data"
-wiki_timestamp: "2026-10-20T10:23:34Z"
+wiki_timestamp: "2026-12-10T02:43:20Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME") [Resources](/w/Resources "Resources"), items, and components. For blueprints which require resources to be crafted, see [Module:Blueprints/data](/w/Module:Blueprints/data "Module:Blueprints/data").
 
-:   *Last updated: Tue, 20 Oct 2026 10:23:34 +0000 (UTC) by [User:Twilight053](/w/User:Twilight053 "User:Twilight053") ([change log](https://wiki.warframe.com/w/Module:Resources/data?diff=0))*
+:   *Last updated: Thu, 10 Dec 2026 02:43:20 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Resources/data?diff=0))*
 
 ## Contents
 
@@ -72,7 +72,7 @@ Data Validation")]
 [[edit](/w/Module:Resources/data/doc?action=edit&section=T-3 "Edit Section using Source Editor:
 Checking naming scheme of image names")]
 
-**p.checkImageName(frame): There are a total of 151 image names that do not follow mod image naming scheme ItemName.png**
+**p.checkImageName(frame): There are a total of 157 image names that do not follow mod image naming scheme ItemName.png**
 
 1. "[/Lotus/Language/Items/Relayreconstructionitemaname](/w/Module:Resources/data/Lotus/Language/Items/Relayreconstructionitemaname?action=edit&redlink=1 "Module:Resources/data/Lotus/Language/Items/Relayreconstructionitemaname (page does not exist)")": "[LotusLanguageItemsRelayreconstructionitemaname.png](/w/File:LotusLanguageItemsRelayreconstructionitemaname.png?action=edit&redlink=1 "File:LotusLanguageItemsRelayreconstructionitemaname.png (page does not exist)")"
 2. "[/Lotus/Language/Items/Relayreconstructionitembname](/w/Module:Resources/data/Lotus/Language/Items/Relayreconstructionitembname?action=edit&redlink=1 "Module:Resources/data/Lotus/Language/Items/Relayreconstructionitembname (page does not exist)")": "[LotusLanguageItemsRelayreconstructionitembname.png](/w/File:LotusLanguageItemsRelayreconstructionitembname.png?action=edit&redlink=1 "File:LotusLanguageItemsRelayreconstructionitembname.png (page does not exist)")"
@@ -120,111 +120,117 @@ Checking naming scheme of image names")]
 44. "[Equinox Night Aspect](/w/Equinox_Night_Aspect?action=edit&redlink=1 "Equinox Night Aspect (page does not exist)")": "[AnimaAspect.png](/w/File:AnimaAspect.png "File:AnimaAspect.png")"
 45. "[False Orange Pigment](/w/False_Orange_Pigment "False Orange Pigment")": "[PigmentFalseOrange.png](/w/File:PigmentFalseOrange.png "File:PigmentFalseOrange.png")"
 46. "[Focus](/w/Focus "Focus")": "[FocusLensFocus.png](/w/File:FocusLensFocus.png "File:FocusLensFocus.png")"
-47. "[Frost Systems](/w/Frost_Systems "Frost Systems")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
-48. "[Gamma Beacon](/w/Gamma_Beacon "Gamma Beacon")": "[NavCodeVayHekB.png](/w/File:NavCodeVayHekB.png "File:NavCodeVayHekB.png")"
-49. "[Garuda Systems](/w/Garuda_Systems "Garuda Systems")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
-50. "[Glacial Blue Pigment](/w/Glacial_Blue_Pigment "Glacial Blue Pigment")": "[PigmentGlacialBlue.png](/w/File:PigmentGlacialBlue.png "File:PigmentGlacialBlue.png")"
-51. "[Glyph Prism](/w/Glyph_Prism "Glyph Prism")": "[LotusSymbolGlyph.png](/w/File:LotusSymbolGlyph.png "File:LotusSymbolGlyph.png")"
-52. "[Greater Madurai Lens](/w/Greater_Madurai_Lens "Greater Madurai Lens")": "[GreaterFocusLens.png](/w/File:GreaterFocusLens.png "File:GreaterFocusLens.png")"
-53. "[Greater Naramon Lens](/w/Greater_Naramon_Lens "Greater Naramon Lens")": "[GreaterFocusLens.png](/w/File:GreaterFocusLens.png "File:GreaterFocusLens.png")"
-54. "[Greater Unairu Lens](/w/Greater_Unairu_Lens "Greater Unairu Lens")": "[GreaterFocusLens.png](/w/File:GreaterFocusLens.png "File:GreaterFocusLens.png")"
-55. "[Greater Vazarin Lens](/w/Greater_Vazarin_Lens "Greater Vazarin Lens")": "[GreaterFocusLens.png](/w/File:GreaterFocusLens.png "File:GreaterFocusLens.png")"
-56. "[Greater Zenurik Lens](/w/Greater_Zenurik_Lens "Greater Zenurik Lens")": "[GreaterFocusLens.png](/w/File:GreaterFocusLens.png "File:GreaterFocusLens.png")"
-57. "[Harmony Green Pigment](/w/Harmony_Green_Pigment "Harmony Green Pigment")": "[PigmentHarmonyGreen.png](/w/File:PigmentHarmonyGreen.png "File:PigmentHarmonyGreen.png")"
-58. "[Health Restore](/w/Health_Restore "Health Restore")": "[HealthRestore(Large).png](/w/File:HealthRestore(Large).png "File:HealthRestore(Large).png")"
-59. "[Hesperia Brown Pigment](/w/Hesperia_Brown_Pigment "Hesperia Brown Pigment")": "[PigmentHesperiaBrown.png](/w/File:PigmentHesperiaBrown.png "File:PigmentHesperiaBrown.png")"
-60. "[Höllars](/w/H%C3%B6llars "Höllars")": "[Hollars.png](/w/File:Hollars.png "File:Hollars.png")"
-61. "[Höllvanian Pitchweave Fragment](/w/H%C3%B6llvanian_Pitchweave_Fragment "Höllvanian Pitchweave Fragment")": "[HollvanianPitchweaveFragment.png](/w/File:HollvanianPitchweaveFragment.png "File:HollvanianPitchweaveFragment.png")"
-62. "[Intermission I Cred](/w/Intermission_I_Cred?action=edit&redlink=1 "Intermission I Cred (page does not exist)")": "[NoraCred64.png](/w/File:NoraCred64.png "File:NoraCred64.png")"
-63. "[Intermission II Cred](/w/Intermission_II_Cred?action=edit&redlink=1 "Intermission II Cred (page does not exist)")": "[Nora2Cred64.png](/w/File:Nora2Cred64.png "File:Nora2Cred64.png")"
-64. "[Intermission III Cred](/w/Intermission_III_Cred?action=edit&redlink=1 "Intermission III Cred (page does not exist)")": "[Nora3Cred64.png](/w/File:Nora3Cred64.png "File:Nora3Cred64.png")"
-65. "[Jackal Yellow Pigment](/w/Jackal_Yellow_Pigment "Jackal Yellow Pigment")": "[PigmentJackalYellow.png](/w/File:PigmentJackalYellow.png "File:PigmentJackalYellow.png")"
-66. "[Jordas Golem Assassinate](/w/Jordas_Golem_Assassinate "Jordas Golem Assassinate")": "[J3Golem.png](/w/File:J3Golem.png "File:J3Golem.png")"
-67. "[Kappa Beacon](/w/Kappa_Beacon "Kappa Beacon")": "[NavCodeVayHekC.png](/w/File:NavCodeVayHekC.png "File:NavCodeVayHekC.png")"
-68. "[Leaf Red Pigment](/w/Leaf_Red_Pigment "Leaf Red Pigment")": "[PigmentLeafRed.png](/w/File:PigmentLeafRed.png "File:PigmentLeafRed.png")"
-69. "[Leech Green Pigment](/w/Leech_Green_Pigment "Leech Green Pigment")": "[PigmentLeechGreen.png](/w/File:PigmentLeechGreen.png "File:PigmentLeechGreen.png")"
-70. "[Lua Madurai Lens](/w/Lua_Madurai_Lens "Lua Madurai Lens")": "[LuaLens.png](/w/File:LuaLens.png "File:LuaLens.png")"
-71. "[Lua Naramon Lens](/w/Lua_Naramon_Lens "Lua Naramon Lens")": "[LuaLens.png](/w/File:LuaLens.png "File:LuaLens.png")"
-72. "[Lua Unairu Lens](/w/Lua_Unairu_Lens "Lua Unairu Lens")": "[LuaLens.png](/w/File:LuaLens.png "File:LuaLens.png")"
-73. "[Lua Vazarin Lens](/w/Lua_Vazarin_Lens "Lua Vazarin Lens")": "[LuaLens.png](/w/File:LuaLens.png "File:LuaLens.png")"
-74. "[Lua Zenurik Lens](/w/Lua_Zenurik_Lens "Lua Zenurik Lens")": "[LuaLens.png](/w/File:LuaLens.png "File:LuaLens.png")"
-75. "[Madurai Lens](/w/Madurai_Lens "Madurai Lens")": "[FocusLens.png](/w/File:FocusLens.png "File:FocusLens.png")"
-76. "[Marks of Valiance](/w/Marks_of_Valiance "Marks of Valiance")": "[MarksOfValiance.png](/w/File:MarksOfValiance.png "File:MarksOfValiance.png")"
-77. "[Memoriam Purple Pigment](/w/Memoriam_Purple_Pigment "Memoriam Purple Pigment")": "[PigmentMemoriamPurple.png](/w/File:PigmentMemoriamPurple.png "File:PigmentMemoriamPurple.png")"
-78. "[Mergoo Pheromone Oota](/w/Mergoo_Pheromone_Oota "Mergoo Pheromone Oota")": "[KuakaPheromoneOota.png](/w/File:KuakaPheromoneOota.png "File:KuakaPheromoneOota.png")"
-79. "[Moa Green Pigment](/w/Moa_Green_Pigment "Moa Green Pigment")": "[PigmentMoaGreen.png](/w/File:PigmentMoaGreen.png "File:PigmentMoaGreen.png")"
-80. "[Morning Yellow Pigment](/w/Morning_Yellow_Pigment "Morning Yellow Pigment")": "[PigmentMorningYellow.png](/w/File:PigmentMorningYellow.png "File:PigmentMorningYellow.png")"
-81. "[Mortus Pink Pigment](/w/Mortus_Pink_Pigment "Mortus Pink Pigment")": "[PigmentMortusPink.png](/w/File:PigmentMortusPink.png "File:PigmentMortusPink.png")"
-82. "[Mutalist Alad V Assassinate](/w/Mutalist_Alad_V_Assassinate "Mutalist Alad V Assassinate")": "[PatientZero.png](/w/File:PatientZero.png "File:PatientZero.png")"
-83. "[Mutalist Red Pigment](/w/Mutalist_Red_Pigment "Mutalist Red Pigment")": "[PigmentMutalistRed.png](/w/File:PigmentMutalistRed.png "File:PigmentMutalistRed.png")"
-84. "[Nai-Zhen Kubrow Collar](/w/Nai-Zhen_Kubrow_Collar?action=edit&redlink=1 "Nai-Zhen Kubrow Collar (page does not exist)")": "[KubrowCollar.png](/w/File:KubrowCollar.png?action=edit&redlink=1 "File:KubrowCollar.png (page does not exist)")"
-85. "[Nanite Blue Pigment](/w/Nanite_Blue_Pigment "Nanite Blue Pigment")": "[PigmentNaniteBlue.png](/w/File:PigmentNaniteBlue.png "File:PigmentNaniteBlue.png")"
-86. "[Naramon Lens](/w/Naramon_Lens "Naramon Lens")": "[FocusLens.png](/w/File:FocusLens.png "File:FocusLens.png")"
-87. "[Nautilus Carapace](/w/Nautilus_Carapace?action=edit&redlink=1 "Nautilus Carapace (page does not exist)")": "[Chassis.png](/w/File:Chassis.png "File:Chassis.png")"
-88. "[Nautilus Cerebrum](/w/Nautilus_Cerebrum?action=edit&redlink=1 "Nautilus Cerebrum (page does not exist)")": "[Helmet.png](/w/File:Helmet.png "File:Helmet.png")"
-89. "[Nautilus Systems](/w/Nautilus_Systems?action=edit&redlink=1 "Nautilus Systems (page does not exist)")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
-90. "[Neo Pink Pigment](/w/Neo_Pink_Pigment "Neo Pink Pigment")": "[PigmentNeoPink.png](/w/File:PigmentNeoPink.png "File:PigmentNeoPink.png")"
-91. "[Night Blue Pigment](/w/Night_Blue_Pigment "Night Blue Pigment")": "[PigmentNightBlue.png](/w/File:PigmentNightBlue.png "File:PigmentNightBlue.png")"
-92. "[Nora's Choice Cred](/w/Nora%27s_Choice_Cred?action=edit&redlink=1 "Nora's Choice Cred (page does not exist)")": "[NoraCredOfferings.png](/w/File:NoraCredOfferings.png "File:NoraCredOfferings.png")"
-93. "[Nora's Mix Vol. 1 Cred](/w/Nora%27s_Mix_Vol._1_Cred?action=edit&redlink=1 "Nora's Mix Vol. 1 Cred (page does not exist)")": "[Nora'sMixVol1Cred.png](/w/File:Nora%27sMixVol1Cred.png "File:Nora'sMixVol1Cred.png")"
-94. "[Nora's Mix Vol. 2 Cred](/w/Nora%27s_Mix_Vol._2_Cred?action=edit&redlink=1 "Nora's Mix Vol. 2 Cred (page does not exist)")": "[Nora'sMixVol2Cred.png](/w/File:Nora%27sMixVol2Cred.png "File:Nora'sMixVol2Cred.png")"
-95. "[Nora's Mix Vol. 3 Cred](/w/Nora%27s_Mix_Vol._3_Cred?action=edit&redlink=1 "Nora's Mix Vol. 3 Cred (page does not exist)")": "[Nora'sMixVol2Cred.png](/w/File:Nora%27sMixVol2Cred.png "File:Nora'sMixVol2Cred.png")"
-96. "[Nora's Mix Vol. 4 Cred](/w/Nora%27s_Mix_Vol._4_Cred?action=edit&redlink=1 "Nora's Mix Vol. 4 Cred (page does not exist)")": "[Nora'sMixVol4Cred.png](/w/File:Nora%27sMixVol4Cred.png "File:Nora'sMixVol4Cred.png")"
-97. "[Nora's Mix Vol. 5 Cred](/w/Nora%27s_Mix_Vol._5_Cred?action=edit&redlink=1 "Nora's Mix Vol. 5 Cred (page does not exist)")": "[Nora'sMixVol5Cred.png](/w/File:Nora%27sMixVol5Cred.png "File:Nora'sMixVol5Cred.png")"
-98. "[Nora's Mix Vol. 6 Cred](/w/Nora%27s_Mix_Vol._6_Cred?action=edit&redlink=1 "Nora's Mix Vol. 6 Cred (page does not exist)")": "[Nora'sMixVol6Cred.png](/w/File:Nora%27sMixVol6Cred.png "File:Nora'sMixVol6Cred.png")"
-99. "[Nora's Mix Vol. 7 Cred](/w/Nora%27s_Mix_Vol._7_Cred?action=edit&redlink=1 "Nora's Mix Vol. 7 Cred (page does not exist)")": "[Nora'sMixVol7Cred.png](/w/File:Nora%27sMixVol7Cred.png "File:Nora'sMixVol7Cred.png")"
-100. "[Nora's Mix Vol. 8 Cred](/w/Nora%27s_Mix_Vol._8_Cred?action=edit&redlink=1 "Nora's Mix Vol. 8 Cred (page does not exist)")": "[Nora'sMixVol8Cred.png](/w/File:Nora%27sMixVol8Cred.png "File:Nora'sMixVol8Cred.png")"
-101. "[Nora's Mix Vol. 9 Cred](/w/Nora%27s_Mix_Vol._9_Cred?action=edit&redlink=1 "Nora's Mix Vol. 9 Cred (page does not exist)")": "[Nora'sMixVol9Cred.png](/w/File:Nora%27sMixVol9Cred.png "File:Nora'sMixVol9Cred.png")"
-102. "[Nora's Mix: Dreams of the Dead Cred](/w/Nora%27s_Mix:_Dreams_of_the_Dead_Cred?action=edit&redlink=1 "Nora's Mix: Dreams of the Dead Cred (page does not exist)")": "[Nora'sMixDreamsoftheDeadCred.png](/w/File:Nora%27sMixDreamsoftheDeadCred.png "File:Nora'sMixDreamsoftheDeadCred.png")"
-103. "[Nora's Mix: Time Tempests Cred](/w/Nora%27s_Mix:_Time_Tempests_Cred?action=edit&redlink=1 "Nora's Mix: Time Tempests Cred (page does not exist)")": "[Nora'sMixTimeTempestsCred.png](/w/File:Nora%27sMixTimeTempestsCred.png "File:Nora'sMixTimeTempestsCred.png")"
-104. "[Oak Brown Pigment](/w/Oak_Brown_Pigment "Oak Brown Pigment")": "[PigmentOakBrown.png](/w/File:PigmentOakBrown.png "File:PigmentOakBrown.png")"
-105. "[Oberon Systems](/w/Oberon_Systems?action=edit&redlink=1 "Oberon Systems (page does not exist)")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
-106. "[Olympus Blue Pigment](/w/Olympus_Blue_Pigment "Olympus Blue Pigment")": "[PigmentOlympusBlue.png](/w/File:PigmentOlympusBlue.png "File:PigmentOlympusBlue.png")"
-107. "[Omega Beacon](/w/Omega_Beacon "Omega Beacon")": "[NavCodeVayHekD.png](/w/File:NavCodeVayHekD.png "File:NavCodeVayHekD.png")"
-108. "[Omni Ammo Box](/w/Omni_Ammo_Box "Omni Ammo Box")": "[AmmoBox.png](/w/File:AmmoBox.png "File:AmmoBox.png")"
-109. "[Omni Forma](/w/Omni_Forma "Omni Forma")": "[AuraForma.png](/w/File:AuraForma.png "File:AuraForma.png")"
-110. "[Orokin Archive](/w/Orokin_Archive "Orokin Archive")": "[NavCoordinate.png](/w/File:NavCoordinate.png "File:NavCoordinate.png")"
-111. "[Pigment](/w/Pigment "Pigment")": "[GenericDojoColorPigment.png](/w/File:GenericDojoColorPigment.png "File:GenericDojoColorPigment.png")"
-112. "[Platinum](/w/Platinum "Platinum")": "[PlatinumLarge.png](/w/File:PlatinumLarge.png "File:PlatinumLarge.png")"
-113. "[Potent Pherliac Pods](/w/Potent_Pherliac_Pods "Potent Pherliac Pods")": "[PherliacPods.png](/w/File:PherliacPods.png "File:PherliacPods.png")"
-114. "[Proof Fragment](/w/Proof_Fragment "Proof Fragment")": "[NavCoordinate.png](/w/File:NavCoordinate.png "File:NavCoordinate.png")"
-115. "[Railgun Blue Pigment](/w/Railgun_Blue_Pigment "Railgun Blue Pigment")": "[PigmentRailgunBlue.png](/w/File:PigmentRailgunBlue.png "File:PigmentRailgunBlue.png")"
-116. "[Relay Strut Component](/w/Relay_Strut_Component "Relay Strut Component")": "[ThermicStrut.png](/w/File:ThermicStrut.png "File:ThermicStrut.png")"
-117. "[Remote Observer](/w/Remote_Observer "Remote Observer")": "[GenericComponentPlug.png](/w/File:GenericComponentPlug.png "File:GenericComponentPlug.png")"
-118. "[River Blue Pigment](/w/River_Blue_Pigment "River Blue Pigment")": "[PigmentRiverBlue.png](/w/File:PigmentRiverBlue.png "File:PigmentRiverBlue.png")"
-119. "[Sand Yellow Pigment](/w/Sand_Yellow_Pigment "Sand Yellow Pigment")": "[PigmentSandYellow.png](/w/File:PigmentSandYellow.png "File:PigmentSandYellow.png")"
-120. "[Scorched Beacon](/w/Scorched_Beacon?action=edit&redlink=1 "Scorched Beacon (page does not exist)")": "[ScorchedBeacon64.png](/w/File:ScorchedBeacon64.png "File:ScorchedBeacon64.png")"
-121. "[Shard Black Pigment](/w/Shard_Black_Pigment "Shard Black Pigment")": "[PigmentShardBlack.png](/w/File:PigmentShardBlack.png "File:PigmentShardBlack.png")"
-122. "[Sisters of Parvos Token](/w/Sisters_of_Parvos_Token?action=edit&redlink=1 "Sisters of Parvos Token (page does not exist)")": "[SistersOfParvosToken.png](/w/File:SistersOfParvosToken.png?action=edit&redlink=1 "File:SistersOfParvosToken.png (page does not exist)")"
-123. "[Squad Ammo Restore (Large)](/w/Squad_Ammo_Restore_(Large) "Squad Ammo Restore (Large)")": "[LargeTeamAmmoPack.png](/w/File:LargeTeamAmmoPack.png "File:LargeTeamAmmoPack.png")"
-124. "[Squad Ammo Restore (Medium)](/w/Squad_Ammo_Restore_(Medium) "Squad Ammo Restore (Medium)")": "[AmmoTotemMediumBundle.png](/w/File:AmmoTotemMediumBundle.png "File:AmmoTotemMediumBundle.png")"
-125. "[Squad Ammo Restore (Small)](/w/Squad_Ammo_Restore_(Small) "Squad Ammo Restore (Small)")": "[TeamAmmoRestore.png](/w/File:TeamAmmoRestore.png "File:TeamAmmoRestore.png")"
-126. "[Squad Energy Restore (Large)](/w/Squad_Energy_Restore_(Large) "Squad Energy Restore (Large)")": "[LargeTeamEnergyPack.png](/w/File:LargeTeamEnergyPack.png "File:LargeTeamEnergyPack.png")"
-127. "[Squad Energy Restore (Medium)](/w/Squad_Energy_Restore_(Medium) "Squad Energy Restore (Medium)")": "[EnergyTotemMediumBundle.png](/w/File:EnergyTotemMediumBundle.png "File:EnergyTotemMediumBundle.png")"
-128. "[Squad Energy Restore (Small)](/w/Squad_Energy_Restore_(Small) "Squad Energy Restore (Small)")": "[TeamEnergyRestore.png](/w/File:TeamEnergyRestore.png "File:TeamEnergyRestore.png")"
-129. "[Squad Health Restore (Large)](/w/Squad_Health_Restore_(Large) "Squad Health Restore (Large)")": "[LargeTeamHealPack.png](/w/File:LargeTeamHealPack.png "File:LargeTeamHealPack.png")"
-130. "[Squad Health Restore (Medium)](/w/Squad_Health_Restore_(Medium) "Squad Health Restore (Medium)")": "[HealthTotemMediumBundle.png](/w/File:HealthTotemMediumBundle.png "File:HealthTotemMediumBundle.png")"
-131. "[Squad Health Restore (Small)](/w/Squad_Health_Restore_(Small) "Squad Health Restore (Small)")": "[TeamHealRestore.png](/w/File:TeamHealRestore.png "File:TeamHealRestore.png")"
-132. "[Squad Shield Restore (Large)](/w/Squad_Shield_Restore_(Large) "Squad Shield Restore (Large)")": "[LargeTeamShieldPack.png](/w/File:LargeTeamShieldPack.png "File:LargeTeamShieldPack.png")"
-133. "[Squad Shield Restore (Medium)](/w/Squad_Shield_Restore_(Medium) "Squad Shield Restore (Medium)")": "[ShieldTotemMediumBundle.png](/w/File:ShieldTotemMediumBundle.png "File:ShieldTotemMediumBundle.png")"
-134. "[Squad Shield Restore (Small)](/w/Squad_Shield_Restore_(Small) "Squad Shield Restore (Small)")": "[TeamShieldRestore.png](/w/File:TeamShieldRestore.png "File:TeamShieldRestore.png")"
-135. "[Standing](/w/Standing "Standing")": "[ReputationLarge.png](/w/File:ReputationLarge.png "File:ReputationLarge.png")"
-136. "[Stock (Kahl)](/w/Stock_(Kahl) "Stock (Kahl)")": "[KahlStock.png](/w/File:KahlStock.png "File:KahlStock.png")"
-137. "[Syrtis Orange Pigment](/w/Syrtis_Orange_Pigment "Syrtis Orange Pigment")": "[PigmentSyrtisOrange.png](/w/File:PigmentSyrtisOrange.png "File:PigmentSyrtisOrange.png")"
-138. "[Tempest Brown Pigment](/w/Tempest_Brown_Pigment "Tempest Brown Pigment")": "[PigmentTempestBrown.png](/w/File:PigmentTempestBrown.png "File:PigmentTempestBrown.png")"
-139. "[Tharsis Brown Pigment](/w/Tharsis_Brown_Pigment "Tharsis Brown Pigment")": "[PigmentTharsisBrown.png](/w/File:PigmentTharsisBrown.png "File:PigmentTharsisBrown.png")"
-140. "[Tower White Pigment](/w/Tower_White_Pigment "Tower White Pigment")": "[PigmentTowerWhite.png](/w/File:PigmentTowerWhite.png "File:PigmentTowerWhite.png")"
-141. "[Trade](/w/Trade "Trade")": "[TradableIconxWhite.png](/w/File:TradableIconxWhite.png "File:TradableIconxWhite.png")"
-142. "[Tree Green Pigment](/w/Tree_Green_Pigment "Tree Green Pigment")": "[PigmentTreeGreen.png](/w/File:PigmentTreeGreen.png "File:PigmentTreeGreen.png")"
-143. "[Unairu Lens](/w/Unairu_Lens "Unairu Lens")": "[FocusLens.png](/w/File:FocusLens.png "File:FocusLens.png")"
-144. "[Vazarin Lens](/w/Vazarin_Lens "Vazarin Lens")": "[FocusLens.png](/w/File:FocusLens.png "File:FocusLens.png")"
-145. "[Veiled Riven Cipher](/w/Veiled_Riven_Cipher "Veiled Riven Cipher")": "[RivenCipher.png](/w/File:RivenCipher.png "File:RivenCipher.png")"
-146. "[Veldt Yellow Pigment](/w/Veldt_Yellow_Pigment "Veldt Yellow Pigment")": "[PigmentVeldtYellow.png](/w/File:PigmentVeldtYellow.png "File:PigmentVeldtYellow.png")"
-147. "[Volt Systems](/w/Volt_Systems?action=edit&redlink=1 "Volt Systems (page does not exist)")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
-148. "[Wisp Grey Pigment](/w/Wisp_Grey_Pigment "Wisp Grey Pigment")": "[PigmentWispGrey.png](/w/File:PigmentWispGrey.png "File:PigmentWispGrey.png")"
-149. "[Wolf Cred](/w/Wolf_Cred?action=edit&redlink=1 "Wolf Cred (page does not exist)")": "[WolfCred64.png](/w/File:WolfCred64.png "File:WolfCred64.png")"
-150. "[Zenurik Lens](/w/Zenurik_Lens "Zenurik Lens")": "[FocusLens.png](/w/File:FocusLens.png "File:FocusLens.png")"
-151. "[[[PH]]]": "[Panel.png](/w/File:Panel.png "File:Panel.png")"
+47. "[Fornax Alliance Ace Card](/w/Fornax_Alliance_Ace_Card?action=edit&redlink=1 "Fornax Alliance Ace Card (page does not exist)")": "[FornaxAlliancePortauAce.png](/w/File:FornaxAlliancePortauAce.png "File:FornaxAlliancePortauAce.png")"
+48. "[Fornax Alliance Jack Card](/w/Fornax_Alliance_Jack_Card?action=edit&redlink=1 "Fornax Alliance Jack Card (page does not exist)")": "[FornaxAlliancePortauJack.png](/w/File:FornaxAlliancePortauJack.png "File:FornaxAlliancePortauJack.png")"
+49. "[Fornax Alliance Joker Card](/w/Fornax_Alliance_Joker_Card?action=edit&redlink=1 "Fornax Alliance Joker Card (page does not exist)")": "[FornaxAlliancePortauJoker.png](/w/File:FornaxAlliancePortauJoker.png "File:FornaxAlliancePortauJoker.png")"
+50. "[Fornax Alliance King Card](/w/Fornax_Alliance_King_Card?action=edit&redlink=1 "Fornax Alliance King Card (page does not exist)")": "[FornaxAlliancePortauKing.png](/w/File:FornaxAlliancePortauKing.png "File:FornaxAlliancePortauKing.png")"
+51. "[Fornax Alliance Queen Card](/w/Fornax_Alliance_Queen_Card?action=edit&redlink=1 "Fornax Alliance Queen Card (page does not exist)")": "[FornaxAlliancePortauQueen.png](/w/File:FornaxAlliancePortauQueen.png "File:FornaxAlliancePortauQueen.png")"
+52. "[Frost Systems](/w/Frost_Systems "Frost Systems")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
+53. "[Gamma Beacon](/w/Gamma_Beacon "Gamma Beacon")": "[NavCodeVayHekB.png](/w/File:NavCodeVayHekB.png "File:NavCodeVayHekB.png")"
+54. "[Garuda Systems](/w/Garuda_Systems "Garuda Systems")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
+55. "[Glacial Blue Pigment](/w/Glacial_Blue_Pigment "Glacial Blue Pigment")": "[PigmentGlacialBlue.png](/w/File:PigmentGlacialBlue.png "File:PigmentGlacialBlue.png")"
+56. "[Glyph Prism](/w/Glyph_Prism "Glyph Prism")": "[LotusSymbolGlyph.png](/w/File:LotusSymbolGlyph.png "File:LotusSymbolGlyph.png")"
+57. "[Greater Madurai Lens](/w/Greater_Madurai_Lens "Greater Madurai Lens")": "[GreaterFocusLens.png](/w/File:GreaterFocusLens.png "File:GreaterFocusLens.png")"
+58. "[Greater Naramon Lens](/w/Greater_Naramon_Lens "Greater Naramon Lens")": "[GreaterFocusLens.png](/w/File:GreaterFocusLens.png "File:GreaterFocusLens.png")"
+59. "[Greater Unairu Lens](/w/Greater_Unairu_Lens "Greater Unairu Lens")": "[GreaterFocusLens.png](/w/File:GreaterFocusLens.png "File:GreaterFocusLens.png")"
+60. "[Greater Vazarin Lens](/w/Greater_Vazarin_Lens "Greater Vazarin Lens")": "[GreaterFocusLens.png](/w/File:GreaterFocusLens.png "File:GreaterFocusLens.png")"
+61. "[Greater Zenurik Lens](/w/Greater_Zenurik_Lens "Greater Zenurik Lens")": "[GreaterFocusLens.png](/w/File:GreaterFocusLens.png "File:GreaterFocusLens.png")"
+62. "[Harmony Green Pigment](/w/Harmony_Green_Pigment "Harmony Green Pigment")": "[PigmentHarmonyGreen.png](/w/File:PigmentHarmonyGreen.png "File:PigmentHarmonyGreen.png")"
+63. "[Health Restore](/w/Health_Restore "Health Restore")": "[HealthRestore(Large).png](/w/File:HealthRestore(Large).png "File:HealthRestore(Large).png")"
+64. "[Hesperia Brown Pigment](/w/Hesperia_Brown_Pigment "Hesperia Brown Pigment")": "[PigmentHesperiaBrown.png](/w/File:PigmentHesperiaBrown.png "File:PigmentHesperiaBrown.png")"
+65. "[Hive-Drowned Core](/w/Hive-Drowned_Core?action=edit&redlink=1 "Hive-Drowned Core (page does not exist)")": "[HiveDrownedCore.png](/w/File:HiveDrownedCore.png "File:HiveDrownedCore.png")"
+66. "[Höllars](/w/H%C3%B6llars "Höllars")": "[Hollars.png](/w/File:Hollars.png "File:Hollars.png")"
+67. "[Höllvanian Pitchweave Fragment](/w/H%C3%B6llvanian_Pitchweave_Fragment "Höllvanian Pitchweave Fragment")": "[HollvanianPitchweaveFragment.png](/w/File:HollvanianPitchweaveFragment.png "File:HollvanianPitchweaveFragment.png")"
+68. "[Intermission I Cred](/w/Intermission_I_Cred?action=edit&redlink=1 "Intermission I Cred (page does not exist)")": "[NoraCred64.png](/w/File:NoraCred64.png "File:NoraCred64.png")"
+69. "[Intermission II Cred](/w/Intermission_II_Cred?action=edit&redlink=1 "Intermission II Cred (page does not exist)")": "[Nora2Cred64.png](/w/File:Nora2Cred64.png "File:Nora2Cred64.png")"
+70. "[Intermission III Cred](/w/Intermission_III_Cred?action=edit&redlink=1 "Intermission III Cred (page does not exist)")": "[Nora3Cred64.png](/w/File:Nora3Cred64.png "File:Nora3Cred64.png")"
+71. "[Jackal Yellow Pigment](/w/Jackal_Yellow_Pigment "Jackal Yellow Pigment")": "[PigmentJackalYellow.png](/w/File:PigmentJackalYellow.png "File:PigmentJackalYellow.png")"
+72. "[Jordas Golem Assassinate](/w/Jordas_Golem_Assassinate "Jordas Golem Assassinate")": "[J3Golem.png](/w/File:J3Golem.png "File:J3Golem.png")"
+73. "[Kappa Beacon](/w/Kappa_Beacon "Kappa Beacon")": "[NavCodeVayHekC.png](/w/File:NavCodeVayHekC.png "File:NavCodeVayHekC.png")"
+74. "[Leaf Red Pigment](/w/Leaf_Red_Pigment "Leaf Red Pigment")": "[PigmentLeafRed.png](/w/File:PigmentLeafRed.png "File:PigmentLeafRed.png")"
+75. "[Leech Green Pigment](/w/Leech_Green_Pigment "Leech Green Pigment")": "[PigmentLeechGreen.png](/w/File:PigmentLeechGreen.png "File:PigmentLeechGreen.png")"
+76. "[Lua Madurai Lens](/w/Lua_Madurai_Lens "Lua Madurai Lens")": "[LuaLens.png](/w/File:LuaLens.png "File:LuaLens.png")"
+77. "[Lua Naramon Lens](/w/Lua_Naramon_Lens "Lua Naramon Lens")": "[LuaLens.png](/w/File:LuaLens.png "File:LuaLens.png")"
+78. "[Lua Unairu Lens](/w/Lua_Unairu_Lens "Lua Unairu Lens")": "[LuaLens.png](/w/File:LuaLens.png "File:LuaLens.png")"
+79. "[Lua Vazarin Lens](/w/Lua_Vazarin_Lens "Lua Vazarin Lens")": "[LuaLens.png](/w/File:LuaLens.png "File:LuaLens.png")"
+80. "[Lua Zenurik Lens](/w/Lua_Zenurik_Lens "Lua Zenurik Lens")": "[LuaLens.png](/w/File:LuaLens.png "File:LuaLens.png")"
+81. "[Madurai Lens](/w/Madurai_Lens "Madurai Lens")": "[FocusLens.png](/w/File:FocusLens.png "File:FocusLens.png")"
+82. "[Marks of Valiance](/w/Marks_of_Valiance "Marks of Valiance")": "[MarksOfValiance.png](/w/File:MarksOfValiance.png "File:MarksOfValiance.png")"
+83. "[Memoriam Purple Pigment](/w/Memoriam_Purple_Pigment "Memoriam Purple Pigment")": "[PigmentMemoriamPurple.png](/w/File:PigmentMemoriamPurple.png "File:PigmentMemoriamPurple.png")"
+84. "[Mergoo Pheromone Oota](/w/Mergoo_Pheromone_Oota "Mergoo Pheromone Oota")": "[KuakaPheromoneOota.png](/w/File:KuakaPheromoneOota.png "File:KuakaPheromoneOota.png")"
+85. "[Moa Green Pigment](/w/Moa_Green_Pigment "Moa Green Pigment")": "[PigmentMoaGreen.png](/w/File:PigmentMoaGreen.png "File:PigmentMoaGreen.png")"
+86. "[Morning Yellow Pigment](/w/Morning_Yellow_Pigment "Morning Yellow Pigment")": "[PigmentMorningYellow.png](/w/File:PigmentMorningYellow.png "File:PigmentMorningYellow.png")"
+87. "[Mortus Pink Pigment](/w/Mortus_Pink_Pigment "Mortus Pink Pigment")": "[PigmentMortusPink.png](/w/File:PigmentMortusPink.png "File:PigmentMortusPink.png")"
+88. "[Mutalist Alad V Assassinate](/w/Mutalist_Alad_V_Assassinate "Mutalist Alad V Assassinate")": "[PatientZero.png](/w/File:PatientZero.png "File:PatientZero.png")"
+89. "[Mutalist Red Pigment](/w/Mutalist_Red_Pigment "Mutalist Red Pigment")": "[PigmentMutalistRed.png](/w/File:PigmentMutalistRed.png "File:PigmentMutalistRed.png")"
+90. "[Nai-Zhen Kubrow Collar](/w/Nai-Zhen_Kubrow_Collar?action=edit&redlink=1 "Nai-Zhen Kubrow Collar (page does not exist)")": "[KubrowCollar.png](/w/File:KubrowCollar.png?action=edit&redlink=1 "File:KubrowCollar.png (page does not exist)")"
+91. "[Nanite Blue Pigment](/w/Nanite_Blue_Pigment "Nanite Blue Pigment")": "[PigmentNaniteBlue.png](/w/File:PigmentNaniteBlue.png "File:PigmentNaniteBlue.png")"
+92. "[Naramon Lens](/w/Naramon_Lens "Naramon Lens")": "[FocusLens.png](/w/File:FocusLens.png "File:FocusLens.png")"
+93. "[Nautilus Carapace](/w/Nautilus_Carapace?action=edit&redlink=1 "Nautilus Carapace (page does not exist)")": "[Chassis.png](/w/File:Chassis.png "File:Chassis.png")"
+94. "[Nautilus Cerebrum](/w/Nautilus_Cerebrum?action=edit&redlink=1 "Nautilus Cerebrum (page does not exist)")": "[Helmet.png](/w/File:Helmet.png "File:Helmet.png")"
+95. "[Nautilus Systems](/w/Nautilus_Systems?action=edit&redlink=1 "Nautilus Systems (page does not exist)")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
+96. "[Neo Pink Pigment](/w/Neo_Pink_Pigment "Neo Pink Pigment")": "[PigmentNeoPink.png](/w/File:PigmentNeoPink.png "File:PigmentNeoPink.png")"
+97. "[Night Blue Pigment](/w/Night_Blue_Pigment "Night Blue Pigment")": "[PigmentNightBlue.png](/w/File:PigmentNightBlue.png "File:PigmentNightBlue.png")"
+98. "[Nora's Choice Cred](/w/Nora%27s_Choice_Cred?action=edit&redlink=1 "Nora's Choice Cred (page does not exist)")": "[NoraCredOfferings.png](/w/File:NoraCredOfferings.png "File:NoraCredOfferings.png")"
+99. "[Nora's Mix Vol. 1 Cred](/w/Nora%27s_Mix_Vol._1_Cred?action=edit&redlink=1 "Nora's Mix Vol. 1 Cred (page does not exist)")": "[Nora'sMixVol1Cred.png](/w/File:Nora%27sMixVol1Cred.png "File:Nora'sMixVol1Cred.png")"
+100. "[Nora's Mix Vol. 2 Cred](/w/Nora%27s_Mix_Vol._2_Cred?action=edit&redlink=1 "Nora's Mix Vol. 2 Cred (page does not exist)")": "[Nora'sMixVol2Cred.png](/w/File:Nora%27sMixVol2Cred.png "File:Nora'sMixVol2Cred.png")"
+101. "[Nora's Mix Vol. 3 Cred](/w/Nora%27s_Mix_Vol._3_Cred?action=edit&redlink=1 "Nora's Mix Vol. 3 Cred (page does not exist)")": "[Nora'sMixVol2Cred.png](/w/File:Nora%27sMixVol2Cred.png "File:Nora'sMixVol2Cred.png")"
+102. "[Nora's Mix Vol. 4 Cred](/w/Nora%27s_Mix_Vol._4_Cred?action=edit&redlink=1 "Nora's Mix Vol. 4 Cred (page does not exist)")": "[Nora'sMixVol4Cred.png](/w/File:Nora%27sMixVol4Cred.png "File:Nora'sMixVol4Cred.png")"
+103. "[Nora's Mix Vol. 5 Cred](/w/Nora%27s_Mix_Vol._5_Cred?action=edit&redlink=1 "Nora's Mix Vol. 5 Cred (page does not exist)")": "[Nora'sMixVol5Cred.png](/w/File:Nora%27sMixVol5Cred.png "File:Nora'sMixVol5Cred.png")"
+104. "[Nora's Mix Vol. 6 Cred](/w/Nora%27s_Mix_Vol._6_Cred?action=edit&redlink=1 "Nora's Mix Vol. 6 Cred (page does not exist)")": "[Nora'sMixVol6Cred.png](/w/File:Nora%27sMixVol6Cred.png "File:Nora'sMixVol6Cred.png")"
+105. "[Nora's Mix Vol. 7 Cred](/w/Nora%27s_Mix_Vol._7_Cred?action=edit&redlink=1 "Nora's Mix Vol. 7 Cred (page does not exist)")": "[Nora'sMixVol7Cred.png](/w/File:Nora%27sMixVol7Cred.png "File:Nora'sMixVol7Cred.png")"
+106. "[Nora's Mix Vol. 8 Cred](/w/Nora%27s_Mix_Vol._8_Cred?action=edit&redlink=1 "Nora's Mix Vol. 8 Cred (page does not exist)")": "[Nora'sMixVol8Cred.png](/w/File:Nora%27sMixVol8Cred.png "File:Nora'sMixVol8Cred.png")"
+107. "[Nora's Mix Vol. 9 Cred](/w/Nora%27s_Mix_Vol._9_Cred?action=edit&redlink=1 "Nora's Mix Vol. 9 Cred (page does not exist)")": "[Nora'sMixVol9Cred.png](/w/File:Nora%27sMixVol9Cred.png "File:Nora'sMixVol9Cred.png")"
+108. "[Nora's Mix: Dreams of the Dead Cred](/w/Nora%27s_Mix:_Dreams_of_the_Dead_Cred?action=edit&redlink=1 "Nora's Mix: Dreams of the Dead Cred (page does not exist)")": "[Nora'sMixDreamsoftheDeadCred.png](/w/File:Nora%27sMixDreamsoftheDeadCred.png "File:Nora'sMixDreamsoftheDeadCred.png")"
+109. "[Nora's Mix: Time Tempests Cred](/w/Nora%27s_Mix:_Time_Tempests_Cred?action=edit&redlink=1 "Nora's Mix: Time Tempests Cred (page does not exist)")": "[Nora'sMixTimeTempestsCred.png](/w/File:Nora%27sMixTimeTempestsCred.png "File:Nora'sMixTimeTempestsCred.png")"
+110. "[Oak Brown Pigment](/w/Oak_Brown_Pigment "Oak Brown Pigment")": "[PigmentOakBrown.png](/w/File:PigmentOakBrown.png "File:PigmentOakBrown.png")"
+111. "[Oberon Systems](/w/Oberon_Systems?action=edit&redlink=1 "Oberon Systems (page does not exist)")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
+112. "[Olympus Blue Pigment](/w/Olympus_Blue_Pigment "Olympus Blue Pigment")": "[PigmentOlympusBlue.png](/w/File:PigmentOlympusBlue.png "File:PigmentOlympusBlue.png")"
+113. "[Omega Beacon](/w/Omega_Beacon "Omega Beacon")": "[NavCodeVayHekD.png](/w/File:NavCodeVayHekD.png "File:NavCodeVayHekD.png")"
+114. "[Omni Ammo Box](/w/Omni_Ammo_Box "Omni Ammo Box")": "[AmmoBox.png](/w/File:AmmoBox.png "File:AmmoBox.png")"
+115. "[Omni Forma](/w/Omni_Forma "Omni Forma")": "[AuraForma.png](/w/File:AuraForma.png "File:AuraForma.png")"
+116. "[Orokin Archive](/w/Orokin_Archive "Orokin Archive")": "[NavCoordinate.png](/w/File:NavCoordinate.png "File:NavCoordinate.png")"
+117. "[Pigment](/w/Pigment "Pigment")": "[GenericDojoColorPigment.png](/w/File:GenericDojoColorPigment.png "File:GenericDojoColorPigment.png")"
+118. "[Platinum](/w/Platinum "Platinum")": "[PlatinumLarge.png](/w/File:PlatinumLarge.png "File:PlatinumLarge.png")"
+119. "[Potent Pherliac Pods](/w/Potent_Pherliac_Pods "Potent Pherliac Pods")": "[PherliacPods.png](/w/File:PherliacPods.png "File:PherliacPods.png")"
+120. "[Proof Fragment](/w/Proof_Fragment "Proof Fragment")": "[NavCoordinate.png](/w/File:NavCoordinate.png "File:NavCoordinate.png")"
+121. "[Railgun Blue Pigment](/w/Railgun_Blue_Pigment "Railgun Blue Pigment")": "[PigmentRailgunBlue.png](/w/File:PigmentRailgunBlue.png "File:PigmentRailgunBlue.png")"
+122. "[Relay Strut Component](/w/Relay_Strut_Component "Relay Strut Component")": "[ThermicStrut.png](/w/File:ThermicStrut.png "File:ThermicStrut.png")"
+123. "[Remote Observer](/w/Remote_Observer "Remote Observer")": "[GenericComponentPlug.png](/w/File:GenericComponentPlug.png "File:GenericComponentPlug.png")"
+124. "[River Blue Pigment](/w/River_Blue_Pigment "River Blue Pigment")": "[PigmentRiverBlue.png](/w/File:PigmentRiverBlue.png "File:PigmentRiverBlue.png")"
+125. "[Sand Yellow Pigment](/w/Sand_Yellow_Pigment "Sand Yellow Pigment")": "[PigmentSandYellow.png](/w/File:PigmentSandYellow.png "File:PigmentSandYellow.png")"
+126. "[Scorched Beacon](/w/Scorched_Beacon?action=edit&redlink=1 "Scorched Beacon (page does not exist)")": "[ScorchedBeacon64.png](/w/File:ScorchedBeacon64.png "File:ScorchedBeacon64.png")"
+127. "[Shard Black Pigment](/w/Shard_Black_Pigment "Shard Black Pigment")": "[PigmentShardBlack.png](/w/File:PigmentShardBlack.png "File:PigmentShardBlack.png")"
+128. "[Sisters of Parvos Token](/w/Sisters_of_Parvos_Token?action=edit&redlink=1 "Sisters of Parvos Token (page does not exist)")": "[SistersOfParvosToken.png](/w/File:SistersOfParvosToken.png?action=edit&redlink=1 "File:SistersOfParvosToken.png (page does not exist)")"
+129. "[Squad Ammo Restore (Large)](/w/Squad_Ammo_Restore_(Large) "Squad Ammo Restore (Large)")": "[LargeTeamAmmoPack.png](/w/File:LargeTeamAmmoPack.png "File:LargeTeamAmmoPack.png")"
+130. "[Squad Ammo Restore (Medium)](/w/Squad_Ammo_Restore_(Medium) "Squad Ammo Restore (Medium)")": "[AmmoTotemMediumBundle.png](/w/File:AmmoTotemMediumBundle.png "File:AmmoTotemMediumBundle.png")"
+131. "[Squad Ammo Restore (Small)](/w/Squad_Ammo_Restore_(Small) "Squad Ammo Restore (Small)")": "[TeamAmmoRestore.png](/w/File:TeamAmmoRestore.png "File:TeamAmmoRestore.png")"
+132. "[Squad Energy Restore (Large)](/w/Squad_Energy_Restore_(Large) "Squad Energy Restore (Large)")": "[LargeTeamEnergyPack.png](/w/File:LargeTeamEnergyPack.png "File:LargeTeamEnergyPack.png")"
+133. "[Squad Energy Restore (Medium)](/w/Squad_Energy_Restore_(Medium) "Squad Energy Restore (Medium)")": "[EnergyTotemMediumBundle.png](/w/File:EnergyTotemMediumBundle.png "File:EnergyTotemMediumBundle.png")"
+134. "[Squad Energy Restore (Small)](/w/Squad_Energy_Restore_(Small) "Squad Energy Restore (Small)")": "[TeamEnergyRestore.png](/w/File:TeamEnergyRestore.png "File:TeamEnergyRestore.png")"
+135. "[Squad Health Restore (Large)](/w/Squad_Health_Restore_(Large) "Squad Health Restore (Large)")": "[LargeTeamHealPack.png](/w/File:LargeTeamHealPack.png "File:LargeTeamHealPack.png")"
+136. "[Squad Health Restore (Medium)](/w/Squad_Health_Restore_(Medium) "Squad Health Restore (Medium)")": "[HealthTotemMediumBundle.png](/w/File:HealthTotemMediumBundle.png "File:HealthTotemMediumBundle.png")"
+137. "[Squad Health Restore (Small)](/w/Squad_Health_Restore_(Small) "Squad Health Restore (Small)")": "[TeamHealRestore.png](/w/File:TeamHealRestore.png "File:TeamHealRestore.png")"
+138. "[Squad Shield Restore (Large)](/w/Squad_Shield_Restore_(Large) "Squad Shield Restore (Large)")": "[LargeTeamShieldPack.png](/w/File:LargeTeamShieldPack.png "File:LargeTeamShieldPack.png")"
+139. "[Squad Shield Restore (Medium)](/w/Squad_Shield_Restore_(Medium) "Squad Shield Restore (Medium)")": "[ShieldTotemMediumBundle.png](/w/File:ShieldTotemMediumBundle.png "File:ShieldTotemMediumBundle.png")"
+140. "[Squad Shield Restore (Small)](/w/Squad_Shield_Restore_(Small) "Squad Shield Restore (Small)")": "[TeamShieldRestore.png](/w/File:TeamShieldRestore.png "File:TeamShieldRestore.png")"
+141. "[Standing](/w/Standing "Standing")": "[ReputationLarge.png](/w/File:ReputationLarge.png "File:ReputationLarge.png")"
+142. "[Stock (Kahl)](/w/Stock_(Kahl) "Stock (Kahl)")": "[KahlStock.png](/w/File:KahlStock.png "File:KahlStock.png")"
+143. "[Syrtis Orange Pigment](/w/Syrtis_Orange_Pigment "Syrtis Orange Pigment")": "[PigmentSyrtisOrange.png](/w/File:PigmentSyrtisOrange.png "File:PigmentSyrtisOrange.png")"
+144. "[Tempest Brown Pigment](/w/Tempest_Brown_Pigment "Tempest Brown Pigment")": "[PigmentTempestBrown.png](/w/File:PigmentTempestBrown.png "File:PigmentTempestBrown.png")"
+145. "[Tharsis Brown Pigment](/w/Tharsis_Brown_Pigment "Tharsis Brown Pigment")": "[PigmentTharsisBrown.png](/w/File:PigmentTharsisBrown.png "File:PigmentTharsisBrown.png")"
+146. "[Tower White Pigment](/w/Tower_White_Pigment "Tower White Pigment")": "[PigmentTowerWhite.png](/w/File:PigmentTowerWhite.png "File:PigmentTowerWhite.png")"
+147. "[Trade](/w/Trade "Trade")": "[TradableIconxWhite.png](/w/File:TradableIconxWhite.png "File:TradableIconxWhite.png")"
+148. "[Tree Green Pigment](/w/Tree_Green_Pigment "Tree Green Pigment")": "[PigmentTreeGreen.png](/w/File:PigmentTreeGreen.png "File:PigmentTreeGreen.png")"
+149. "[Unairu Lens](/w/Unairu_Lens "Unairu Lens")": "[FocusLens.png](/w/File:FocusLens.png "File:FocusLens.png")"
+150. "[Vazarin Lens](/w/Vazarin_Lens "Vazarin Lens")": "[FocusLens.png](/w/File:FocusLens.png "File:FocusLens.png")"
+151. "[Veiled Riven Cipher](/w/Veiled_Riven_Cipher "Veiled Riven Cipher")": "[RivenCipher.png](/w/File:RivenCipher.png "File:RivenCipher.png")"
+152. "[Veldt Yellow Pigment](/w/Veldt_Yellow_Pigment "Veldt Yellow Pigment")": "[PigmentVeldtYellow.png](/w/File:PigmentVeldtYellow.png "File:PigmentVeldtYellow.png")"
+153. "[Volt Systems](/w/Volt_Systems?action=edit&redlink=1 "Volt Systems (page does not exist)")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
+154. "[Wisp Grey Pigment](/w/Wisp_Grey_Pigment "Wisp Grey Pigment")": "[PigmentWispGrey.png](/w/File:PigmentWispGrey.png "File:PigmentWispGrey.png")"
+155. "[Wolf Cred](/w/Wolf_Cred?action=edit&redlink=1 "Wolf Cred (page does not exist)")": "[WolfCred64.png](/w/File:WolfCred64.png "File:WolfCred64.png")"
+156. "[Zenurik Lens](/w/Zenurik_Lens "Zenurik Lens")": "[FocusLens.png](/w/File:FocusLens.png "File:FocusLens.png")"
+157. "[[[PH]]]": "[Panel.png](/w/File:Panel.png "File:Panel.png")"
 
 ## Resource Data
 
@@ -3003,7 +3009,7 @@ local ResourceData = {
 		Type = "Item"
 	},
 	["Umbra Forma"] = {
-		Description = "Forma that can apply the UMBRA polarity.\r\n\r\nThis shape-altering component is fundamental to Orokin construction. Allows you to change the polarity of a mod slot on a Warframe or Melee Weapon to UMBRA polarity and then resets their affinity to Unranked. This can only be used on max Rank Warframes and Melee Weapons.",
+		Description = "This Forma converts a mod slot to UMBRA polarity on max rank Warframes, Secondary Weapons, or Melee Weapons. Doing so will reset affinity to Unranked.\r\n\r\nThis shape-altering component is fundamental to Orokin construction.",
 		Image = "UmbraForma.png",
 		Introduced = "24.3",
 		InternalName = "/Lotus/Types/Items/MiscItems/FormaUmbra",
@@ -3126,6 +3132,17 @@ local ResourceData = {
 		Introduced = "38",
 		Link = "Credits",
 		Name = "Höllars",
+		SellPrice = 1,
+		Tradable = false,
+		Type = "Currency"
+	},
+	["Bits"] = {
+		Description = "Warframe's standard currency. Obtain Blueprints, Equipment, and other Credit items from the Market.\r\n\r\nEarn Credits by playing Warframe.",
+		Image = "Bits.png",
+		InternalName = "",
+		Introduced = "45",
+		Link = "Credits",
+		Name = "Bits",
 		SellPrice = 1,
 		Tradable = false,
 		Type = "Currency"
@@ -5374,7 +5391,7 @@ local ResourceData = {
 	},
 	["Mutalist Alad V Nav Coordinate"] = {
 		Amount = { 1, 1 },
-		Description = "These coordinates can be used to track Mutalist Alad V.\r\n\r\nLocation: Infestation Outbreaks Invasion Rewards, Hyf and Terrorem (Deimos), and Resource Caches found in Naeglar (Eris) and Formido (Deimos)",
+		Description = "These coordinates can be used to track Mutalist Alad V.\r\n\r\nLocation: Infestation Outbreaks Invasion Rewards, Hyf and Terrorem (Deimos), and Resource Caches found in Naeglar (Eris Mortem) and Formido (Deimos)",
 		Image = "MutalistAladVNavCoordinate.png",
 		InternalName = "/Lotus/Types/Items/MiscItems/InfestedAladCoordinate",
 		Introduced = "15.5",
@@ -5870,7 +5887,7 @@ local ResourceData = {
 	},
 	["Antiserum Injector Fragment"] = {
 		Amount = { 5, 15 },
-		Description = "A component of the Antiserum Injector.\r\n\r\nLocation: Oestrus on Eris",
+		Description = "A component of the Antiserum Injector.\r\n\r\nLocation: Oestrus on Eris Mortem",
 		HelminthCategory = "Bile",
 		HelminthCost = 900,
 		HelminthGain = 0.3,
@@ -8992,7 +9009,7 @@ local ResourceData = {
 	},
 	["Mutagen Sample"] = {
 		Amount = { 1, 1 },
-		Description = "These samples could advance our knowledge of biological research.\r\n\r\nLocation: Eris and Deimos",
+		Description = "These samples could advance our knowledge of biological research.\r\n\r\nLocation: Eris Mortem and Deimos",
 		HelminthCategory = "Pheromones",
 		HelminthCost = 125,
 		HelminthGain = 0.3,
@@ -9085,7 +9102,7 @@ local ResourceData = {
 	["Nano Spores"] = {
 		Amount = { 150, 200 },
 		ContainerImage = "NanoSporesContainer.png",
-		Description = "Fibrous technocyte tumour. Handle Infested tissue with caution.\r\n\r\nLocation: Saturn, Neptune, Eris, and Deimos",
+		Description = "Fibrous technocyte tumour. Handle Infested tissue with caution.\r\n\r\nLocation: Saturn, Neptune, Eris Mortem, and Deimos",
 		HelminthCategory = "Pheromones",
 		HelminthCost = 20000,
 		HelminthGain = 0.3,
@@ -9182,7 +9199,7 @@ local ResourceData = {
 	Neurodes = {
 		Amount = { 1, 1 },
 		ContainerImage = "NeurodesContainer.png",
-		Description = "Biotech sensor organ harvested from Infested entities.\r\n\r\nLocation: Earth, Lua, Eris, and Deimos",
+		Description = "Biotech sensor organ harvested from Infested entities.\r\n\r\nLocation: Earth, Lua, Eris Mortem, and Deimos",
 		HelminthCategory = "Pheromones",
 		HelminthCost = 15,
 		HelminthGain = 0.3,
@@ -9489,7 +9506,7 @@ local ResourceData = {
 	},
 	Oxium = {
 		Amount = { 7, 12 },
-		Description = "Oxium is a rare lighter than air alloy of Orokin origin, used in certain Corpus Robotics.\r\n\r\nLocation: Venus, Jupiter, Mars, Neptune, Pluto, Eris, Europa, and Lua.",
+		Description = "Oxium is a rare lighter than air alloy of Orokin origin, used in certain Corpus Robotics.\r\n\r\nLocation: Venus, Jupiter, Mars, Neptune, Pluto, Eris Mortem, Europa, and Lua.",
 		HelminthCategory = "Oxides",
 		HelminthCost = 750,
 		HelminthGain = 0.3,
@@ -9567,7 +9584,7 @@ local ResourceData = {
 	Plastids = {
 		Amount = { 15, 25 },
 		ContainerImage = "PlastidsContainer.png",
-		Description = "A disgusting nanite-infested tissue mass.\r\n\r\nLocation: Phobos, Saturn, Uranus, Pluto, and Eris",
+		Description = "A disgusting nanite-infested tissue mass.\r\n\r\nLocation: Phobos, Saturn, Uranus, Pluto, and Eris Mortem",
 		HelminthCategory = "Pheromones",
 		HelminthCost = 4000,
 		HelminthGain = 0.3,
@@ -9659,7 +9676,7 @@ local ResourceData = {
 			{ ItemCount = 2500, Name = "Plastids" } 
 		},
 		ConsumeOnBuild = false,
-		Description = "A parasitic growth that often infects Eximus units operating in Infested environs.\r\n\r\nLocation: Eris",
+		Description = "A parasitic growth that often infects Eximus units operating in Infested environs.\r\n\r\nLocation: Eris Mortem",
 		Image = "Pustrels.png",
 		InternalName = "/Lotus/Types/Items/RailjackMiscItems/PustrelsRailjackItem",
 		Introduced = "26.1",
@@ -12107,6 +12124,186 @@ local ResourceData = {
 		Introduced = "44.1",
 		Link = "Riven Splicer",
 		Name = "Riven Splicer",
+		Type = "Resource",
+	},
+	["Fornax Alliance Ace Card"] = { 
+		Description = "The Ace of Moons. Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nLocation: Tau (Fornax)",
+		Image = "FornaxAlliancePortauAce.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagAce",
+		Introduced = "45",
+		Link = "Fornax Alliance Ace Card",
+		Name = "Fornax Alliance Ace Card",
+		Type = "Resource",
+	},
+	["Fornax Alliance Joker Card"] = { 
+		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Ballas, known for his inconsistent loyalties, is depicted as the Joker, his face scratched off in scorn.\r\n\r\nLocation: Tau (Fornax)",
+		Image = "FornaxAlliancePortauJoker.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJoker",
+		Introduced = "45",
+		Link = "Fornax Alliance Joker Card",
+		Name = "Fornax Alliance Joker Card",
+		Type = "Resource",
+	},
+	["Fornax Alliance Jack Card"] = { 
+		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThe first Portau cards were looted from the Dax and defaced, a tradition that continues to this day. Executor Tormis, the first Orokin pioneer to enter Tau, is depicted as the Jack. \r\n\r\nLocation: Tau (Fornax)",
+		Image = "FornaxAlliancePortauJack.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJack",
+		Introduced = "45",
+		Link = "Fornax Alliance Jack Card",
+		Name = "Fornax Alliance Jack Card",
+		Type = "Resource",
+	},
+	["Fornax Alliance Queen Card"] = { 
+		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Nitokh, who aspired to govern Tau as her own, is pictured here as the queen but her visage has long since been scratched away. \r\n\r\nLocation: Tau (Fornax)",
+		Image = "FornaxAlliancePortauQueen.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagQueen",
+		Introduced = "45",
+		Link = "Fornax Alliance Queen Card",
+		Name = "Fornax Alliance Queen Card",
+		Type = "Resource",
+	},
+	["Fornax Alliance King Card"] = { 
+		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThis card features Executor Tuvul, patron of the ill-fated Zariman program, is depicted as the King. \r\n\r\nLocation: Tau (Fornax)",
+		Image = "FornaxAlliancePortauKing.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagKing",
+		Introduced = "45",
+		Link = "Fornax Alliance King Card",
+		Name = "Fornax Alliance King Card",
+		Type = "Resource",
+	},
+	["Chips"] = { 
+		Description = "Chips are the most commonly accepted tender in Fornax, proving that The Lastbloom Lounge has cornered the market on trade.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+		Image = "Chips.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
+		Introduced = "45",
+		Link = "Chips",
+		Name = "Chips",
+		Type = "Resource",
+	},
+	["Chimeric Distillate"] = { 
+		Description = "A rare and sought-after compound that promotes the growth of Sentient neural connections, increasing profundity of thought and individual volition.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+		Image = "ChimericDistillate.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+		Introduced = "45",
+		Link = "Chimeric Distillate",
+		Name = "Chimeric Distillate",
+		Type = "Resource",
+	},
+	["Hive-Drowned Core"] = { 
+		Description = "All that remains of a Sentient who has been lost to the black rain. Visually similar to a regular Sentient core but showing signs of black rain corruption.\r\n\r\nAcquired from Vulchies and Hive-Drowned enemies on Fornax (Tau).",
+		Image = "HiveDrownedCore.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+		Introduced = "45",
+		Link = "Hive-Drowned Core",
+		Name = "Hive-Drowned Core",
+		Type = "Resource",
+	},
+	["Hydraulystic Fluid"] = { 
+		Description = "Essential for Vehiculyst health, this smooth liquid is prized among the Junkyard denizens. Can be harvested from willing donors or salvaged from the remains of the fallen.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+		Image = "HydraulysticFluid.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+		Introduced = "45",
+		Link = "Hydraulystic Fluid",
+		Name = "Hydraulystic Fluid",
+		Type = "Resource",
+	},
+	["Lastbloom Signet"] = { 
+		Description = "An ornamental token issued by the Lastbloom Lounge in commemoration of legendary wins or exceptional performances. Highly prized among the casino elite.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+		Image = "LastbloomSignet.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+		Introduced = "45",
+		Link = "Lastbloom Signet",
+		Name = "Lastbloom Signet",
+		Type = "Resource",
+	},
+	["Sentient Vitalizer"] = { 
+		Description = "The perfect vitality source for the Sentient on the go. Provides a top-up to flagging energy cells. Can easily be jury-rigged into a power source for other projects.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+		Image = "SentientVitalizer.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+		Introduced = "45",
+		Link = "Sentient Vitalizer",
+		Name = "Sentient Vitalizer",
+		Type = "Resource",
+	},
+	["Universal Amniotika"] = { 
+		Description = "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+		Image = "UniversalAmniotika.png",
+		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+		Introduced = "45",
+		Link = "Universal Amniotika",
+		Name = "Universal Amniotika",
+		Type = "Resource",
+	},
+	["Coleoptera Lashalus"] = { 
+		Description = "Once numerous in the oases around Perita’s World-Seeders, these pollinating beetles have all but died out.",
+		Image = "ColeopteraLashalus.png",
+		InternalName = "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionA",
+		Introduced = "45",
+		Link = "Coleoptera Lashalus",
+		Name = "Coleoptera Lashalus",
+		Type = "Resource",
+	},
+	["Coprophage Feaster"] = { 
+		Description = "These fragrant insects serve a necessary, if disgusting, role in Perita’s ecosystem.",
+		Image = "CoprophageFeaster.png",
+		InternalName = "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionB",
+		Introduced = "45",
+		Link = "Coprophage Feaster",
+		Name = "Coprophage Feaster",
+		Type = "Resource",
+	},
+	["Blattodea Skitter"] = { 
+		Description = "Foragers and opportunistic parasites, these pests can survive even the worst Peritan conditions.",
+		Image = "BlattodeaSkitter.png",
+		InternalName = "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionC",
+		Introduced = "45",
+		Link = "Blattodea Skitter",
+		Name = "Blattodea Skitter",
+		Type = "Resource",
+	},
+	["Mantodea Imperatrix"] = { 
+		Description = "Beautiful but deadly, these monarchs of the Oasis use their raptorial forelegs to disembowel prey and eat it alive.",
+		Image = "MantodeaImperatrix.png",
+		InternalName = "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionD",
+		Introduced = "45",
+		Link = "Mantodea Imperatrix",
+		Name = "Mantodea Imperatrix",
+		Type = "Resource",
+	},
+	["Apexis Gouger"] = { 
+		Description = "A predatory insect with a disturbing propensity to cut and burrow its way beneath its victim’s skin.",
+		Image = "ApexisGouger.png",
+		InternalName = "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionE",
+		Introduced = "45",
+		Link = "Apexis Gouger",
+		Name = "Apexis Gouger",
+		Type = "Resource",
+	},
+	["Vespidae Lashalus"] = { 
+		Description = "While territorial and predatory towards most species, these aggressive insects exist in a symbiotic relationship with Perita’s pollinators.",
+		Image = "VespidaeLashalus.png",
+		InternalName = "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionF",
+		Introduced = "45",
+		Link = "Vespidae Lashalus",
+		Name = "Vespidae Lashalus",
+		Type = "Resource",
+	},
+	["Anarch Inductor"] = { 
+		Description = "Powerful, if crude, energy filters used in cobbled-together Dazannah technology.",
+		Image = "AnarchInductor.png",
+		InternalName = "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceRare",
+		Introduced = "45",
+		Link = "Anarch Inductor",
+		Name = "Anarch Inductor",
+		Type = "Resource",
+	},
+	["Distilled Lashali"] = { 
+		Description = "Nutrient-rich sediment from Perita dissolved into a concentrated solution.\r\n\r\nLocation: Perita Missions (Tau)",
+		Image = "DistilledLashali.png",
+		InternalName = "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+		Introduced = "45",
+		Link = "Distilled Lashali",
+		Name = "Distilled Lashali",
 		Type = "Resource",
 	},
 	

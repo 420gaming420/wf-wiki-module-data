@@ -10,6 +10,6 @@
 			{ Count = 8000, Name = "Nano Spores", Type = "Resource" } 
 		},
 		Result = "Item Name",
-		Rush = 10,
+		Rush = 9000,
 		Time = 6 
 	},

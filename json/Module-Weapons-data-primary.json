@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-09T14:28:34.635Z"
+    "converted_at": "2026-12-10T16:35:36.680Z"
   },
   "_comments": "\t\t--Users = { },",
   "Tenet Tetra": {
@@ -6250,6 +6250,97 @@
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
+  "Zhuge Prime": {
+    "Magazine": 30,
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Crossbow",
+    "MaxRank": 30,
+    "Traits": [
+      "Prime"
+    ],
+    "Tradable": 2,
+    "GripType": "",
+    "Slot": "Primary",
+    "Introduced": "25.3",
+    "Polarities": [
+      "Madurai",
+      "Madurai",
+      "Madurai"
+    ],
+    "SellPrice": 7500,
+    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/PrimeZhuge/PrimeZhugeCrossbow",
+    "Link": "Zhuge Prime",
+    "AmmoType": "Primary",
+    "Mastery": 14,
+    "_RetiredDisposition": 1.15,
+    "Accuracy": 40,
+    "Trigger": "Auto",
+    "ExilusPolarity": "Madurai",
+    "CompatibilityTags": [
+      "PROJECTILE",
+      "ZHUGE",
+      "CROSSBOW"
+    ],
+    "Reload": 3,
+    "AmmoPickup": 60,
+    "Image": "ZhugePrime.png",
+    "Name": "Zhuge Prime",
+    "Attacks": [
+      {
+        "CritChance": 0.26,
+        "StatusChance": 0.3,
+        "FireRate": 5.5,
+        "ShotSpeed": 80,
+        "IsSilent": true,
+        "MinSpread": 0,
+        "AmmoCost": 1,
+        "Multishot": 1,
+        "MaxSpread": 5,
+        "AttackIndex": 1,
+        "AttackName": "Arrow Impact",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
+        "Damage": {
+          "Puncture": 22.5,
+          "Slash": 17.5,
+          "Impact": 10
+        },
+        "CritMultiplier": 2
+      },
+      {
+        "CritChance": 0.26,
+        "StatusChance": 0.3,
+        "ShotType": "AoE",
+        "Falloff": {
+          "EndRange": 2.6,
+          "Reduction": 0.3,
+          "StartRange": 0
+        },
+        "AttackParentIndex": 1,
+        "Range": 2.6,
+        "FireRate": 5.5,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 2,
+        "AttackName": "Arrow Explosion",
+        "PunchThrough": 0,
+        "ExplosionDelay": 0.6,
+        "Damage": {
+          "Puncture": 4,
+          "Slash": 24.8,
+          "Impact": 11.2
+        },
+        "CritMultiplier": 2
+      }
+    ],
+    "Family": "Zhuge",
+    "AmmoMax": 270,
+    "Disposition": 1.2,
+    "DefaultUpgrades": [
+      "/Lotus/Weapons/Tenno/LongGuns/PrimeZhuge/ZhugePrimeReloadFromEmptyMod"
+    ]
+  },
   "Boar Prime": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -6498,96 +6589,86 @@
     "Disposition": 1.2,
     "CodexSecret": true
   },
-  "Zhuge Prime": {
-    "Magazine": 30,
+  "Zenith": {
     "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Crossbow",
+    "_TooltipAttackDisplay": 2,
+    "Class": "Rifle",
     "MaxRank": 30,
-    "Traits": [
-      "Prime"
-    ],
-    "Tradable": 2,
     "GripType": "",
-    "Slot": "Primary",
-    "Introduced": "25.3",
+    "Mastery": 10,
+    "Introduced": "20.2",
     "Polarities": [
-      "Madurai",
-      "Madurai",
+      "Naramon",
       "Madurai"
     ],
-    "SellPrice": 7500,
-    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/PrimeZhuge/PrimeZhugeCrossbow",
-    "Link": "Zhuge Prime",
-    "AmmoType": "Primary",
-    "Mastery": 14,
-    "_RetiredDisposition": 1.15,
-    "Accuracy": 40,
-    "Trigger": "Auto",
+    "Traits": [
+      "Tenno"
+    ],
+    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/LoginPrimary/SundialRifle",
+    "Slot": "Primary",
+    "Magazine": 90,
+    "Image": "Zenith.png",
+    "_RetiredDisposition": 1.1,
+    "Accuracy": 33.33,
+    "Trigger": "Auto / Semi",
     "ExilusPolarity": "Madurai",
     "CompatibilityTags": [
-      "PROJECTILE",
-      "ZHUGE",
-      "CROSSBOW"
+      "ASSAULT_AMMO"
     ],
-    "Reload": 3,
-    "AmmoPickup": 60,
-    "Image": "ZhugePrime.png",
-    "Name": "Zhuge Prime",
+    "Reload": 1.6,
+    "AmmoPickup": 80,
+    "Link": "Zenith",
+    "Name": "Zenith",
     "Attacks": [
       {
-        "CritChance": 0.26,
-        "StatusChance": 0.3,
-        "FireRate": 5.5,
-        "ShotSpeed": 80,
-        "IsSilent": true,
-        "MinSpread": 0,
+        "CritChance": 0.1,
+        "StatusChance": 0.34,
+        "FireRate": 10.83,
+        "MinSpread": 2,
+        "IsSilent": false,
+        "Range": 300,
         "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 5,
+        "MaxSpread": 4,
         "AttackIndex": 1,
-        "AttackName": "Arrow Impact",
+        "AttackName": "Auto Mode",
         "PunchThrough": 0,
-        "ShotType": "Projectile",
+        "ShotType": "Hit-Scan",
         "Damage": {
-          "Puncture": 22.5,
-          "Slash": 17.5,
-          "Impact": 10
+          "Puncture": 6,
+          "Slash": 19.5,
+          "Impact": 4.5
         },
         "CritMultiplier": 2
       },
       {
-        "CritChance": 0.26,
-        "StatusChance": 0.3,
-        "ShotType": "AoE",
-        "Falloff": {
-          "EndRange": 2.6,
-          "Reduction": 0.3,
-          "StartRange": 0
-        },
-        "AttackParentIndex": 1,
-        "Range": 2.6,
-        "FireRate": 5.5,
+        "CritChance": 0.35,
+        "Range": 300,
+        "FireRate": 3,
         "Multishot": 1,
-        "IsSilent": false,
         "AttackIndex": 2,
-        "AttackName": "Arrow Explosion",
-        "PunchThrough": 0,
-        "ExplosionDelay": 0.6,
+        "AttackName": "Semi-Auto Mode",
+        "ShotType": "Hit-Scan",
+        "CritMultiplier": 2.5,
+        "Trigger": "Semi-Auto",
+        "AmmoCost": 3,
+        "MaxSpread": 4,
+        "Reload": 1.4,
+        "MinSpread": 2,
+        "PunchThrough": 99999,
+        "StatusChance": 0.08,
+        "IsSilent": false,
         "Damage": {
-          "Puncture": 4,
-          "Slash": 24.8,
-          "Impact": 11.2
-        },
-        "CritMultiplier": 2
+          "Puncture": 120,
+          "Slash": 15,
+          "Impact": 15
+        }
       }
     ],
-    "Family": "Zhuge",
-    "AmmoMax": 270,
+    "Family": "Zenith",
+    "AmmoMax": 540,
     "Disposition": 1.2,
-    "DefaultUpgrades": [
-      "/Lotus/Weapons/Tenno/LongGuns/PrimeZhuge/ZhugePrimeReloadFromEmptyMod"
-    ]
+    "AmmoType": "Primary"
   },
   "Cedo Prime": {
     "Magazine": 40,
@@ -6762,84 +6843,120 @@
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
-  "Zenith": {
-    "Conclave": false,
-    "_TooltipAttackDisplay": 2,
-    "Class": "Rifle",
+  "Strun": {
     "MaxRank": 30,
-    "GripType": "",
-    "Mastery": 10,
-    "Introduced": "20.2",
-    "Polarities": [
-      "Naramon",
-      "Madurai"
-    ],
+    "SellPrice": 7500,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Shotgun",
+    "IncarnonChargeGain": 1,
     "Traits": [
       "Tenno"
     ],
-    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/LoginPrimary/SundialRifle",
     "Slot": "Primary",
-    "Magazine": 90,
-    "Image": "Zenith.png",
-    "_RetiredDisposition": 1.1,
-    "Accuracy": 33.33,
-    "Trigger": "Auto / Semi",
-    "ExilusPolarity": "Madurai",
-    "CompatibilityTags": [
-      "ASSAULT_AMMO"
+    "GripType": "",
+    "Users": [
+      "Corrupted Crewman"
     ],
-    "Reload": 1.6,
-    "AmmoPickup": 80,
-    "Link": "Zenith",
-    "Name": "Zenith",
+    "Introduced": "Vanilla",
+    "Polarities": [
+      "Naramon"
+    ],
+    "ReloadStyle": "ByRound",
+    "InternalName": "/Lotus/Weapons/Tenno/Shotgun/Shotgun",
+    "Magazine": 6,
+    "Image": "Strun.png",
+    "IncarnonImage": "StrunIncarnon.png",
+    "_RetiredDisposition": 1.4,
+    "Accuracy": 4,
+    "Trigger": "Semi-Auto",
+    "ExilusPolarity": "Madurai",
+    "Mastery": 1,
+    "Reload": 3.75,
+    "AmmoPickup": 15,
+    "Link": "Strun",
+    "Name": "Strun",
     "Attacks": [
       {
-        "CritChance": 0.1,
-        "StatusChance": 0.34,
-        "FireRate": 10.83,
-        "MinSpread": 2,
+        "StatusChance": 0.05,
+        "CritChance": 0.075,
+        "FireRate": 2.5,
+        "MinSpread": 15,
         "IsSilent": false,
+        "Falloff": {
+          "EndRange": 25,
+          "Reduction": 0.4,
+          "StartRange": 12
+        },
         "Range": 300,
         "AmmoCost": 1,
-        "Multishot": 1,
-        "MaxSpread": 4,
+        "Multishot": 12,
+        "MaxSpread": 35,
         "AttackIndex": 1,
-        "AttackName": "Auto Mode",
+        "AttackName": "Normal Attack",
         "PunchThrough": 0,
         "ShotType": "Hit-Scan",
         "Damage": {
-          "Puncture": 6,
-          "Slash": 19.5,
-          "Impact": 4.5
+          "Puncture": 3.75,
+          "Slash": 7.5,
+          "Impact": 13.75
         },
-        "CritMultiplier": 2
+        "CritMultiplier": 1.5
       },
       {
-        "CritChance": 0.35,
-        "Range": 300,
-        "FireRate": 3,
+        "CritChance": 0.44,
+        "FireRate": 2,
         "Multishot": 1,
         "AttackIndex": 2,
-        "AttackName": "Semi-Auto Mode",
-        "ShotType": "Hit-Scan",
-        "CritMultiplier": 2.5,
-        "Trigger": "Semi-Auto",
-        "AmmoCost": 3,
-        "MaxSpread": 4,
-        "Reload": 1.4,
-        "MinSpread": 2,
-        "PunchThrough": 99999,
-        "StatusChance": 0.08,
+        "AttackName": "Incarnon Form",
+        "ShotType": "Projectile",
+        "CritMultiplier": 2.8,
+        "Accuracy": 100,
+        "IncarnonCharges": 40,
+        "AmmoCost": 1,
+        "ShotSpeed": 200,
         "IsSilent": false,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.4,
+        "ForcedProcs": [
+          "Impact"
+        ],
         "Damage": {
-          "Puncture": 120,
-          "Slash": 15,
-          "Impact": 15
+          "Impact": 100
         }
+      },
+      {
+        "CritChance": 0.44,
+        "StatusChance": 0.4,
+        "Falloff": {
+          "EndRange": 4,
+          "Reduction": 0.2,
+          "StartRange": 0
+        },
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackParentIndex": 2,
+        "Range": 4,
+        "FireRate": 2,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 3,
+        "AttackName": "Incarnon Form AoE",
+        "PunchThrough": 0,
+        "ShotType": "AoE",
+        "Damage": {
+          "Blast": 60,
+          "Slash": 80,
+          "Puncture": 30
+        },
+        "CritMultiplier": 2.8
       }
     ],
-    "Family": "Zenith",
-    "AmmoMax": 540,
+    "Family": "Strun",
+    "AmmoMax": 120,
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
@@ -7469,123 +7586,6 @@
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
-  "Strun": {
-    "MaxRank": 30,
-    "SellPrice": 7500,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Shotgun",
-    "IncarnonChargeGain": 1,
-    "Traits": [
-      "Tenno"
-    ],
-    "Slot": "Primary",
-    "GripType": "",
-    "Users": [
-      "Corrupted Crewman"
-    ],
-    "Introduced": "Vanilla",
-    "Polarities": [
-      "Naramon"
-    ],
-    "ReloadStyle": "ByRound",
-    "InternalName": "/Lotus/Weapons/Tenno/Shotgun/Shotgun",
-    "Magazine": 6,
-    "Image": "Strun.png",
-    "IncarnonImage": "StrunIncarnon.png",
-    "_RetiredDisposition": 1.4,
-    "Accuracy": 4,
-    "Trigger": "Semi-Auto",
-    "ExilusPolarity": "Madurai",
-    "Mastery": 1,
-    "Reload": 3.75,
-    "AmmoPickup": 15,
-    "Link": "Strun",
-    "Name": "Strun",
-    "Attacks": [
-      {
-        "StatusChance": 0.05,
-        "CritChance": 0.075,
-        "FireRate": 2.5,
-        "MinSpread": 15,
-        "IsSilent": false,
-        "Falloff": {
-          "EndRange": 25,
-          "Reduction": 0.4,
-          "StartRange": 12
-        },
-        "Range": 300,
-        "AmmoCost": 1,
-        "Multishot": 12,
-        "MaxSpread": 35,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Hit-Scan",
-        "Damage": {
-          "Puncture": 3.75,
-          "Slash": 7.5,
-          "Impact": 13.75
-        },
-        "CritMultiplier": 1.5
-      },
-      {
-        "CritChance": 0.44,
-        "FireRate": 2,
-        "Multishot": 1,
-        "AttackIndex": 2,
-        "AttackName": "Incarnon Form",
-        "ShotType": "Projectile",
-        "CritMultiplier": 2.8,
-        "Accuracy": 100,
-        "IncarnonCharges": 40,
-        "AmmoCost": 1,
-        "ShotSpeed": 200,
-        "IsSilent": false,
-        "MaxSpread": 0,
-        "MinSpread": 0,
-        "PunchThrough": 0,
-        "StatusChance": 0.4,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "Damage": {
-          "Impact": 100
-        }
-      },
-      {
-        "CritChance": 0.44,
-        "StatusChance": 0.4,
-        "Falloff": {
-          "EndRange": 4,
-          "Reduction": 0.2,
-          "StartRange": 0
-        },
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "AttackParentIndex": 2,
-        "Range": 4,
-        "FireRate": 2,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 3,
-        "AttackName": "Incarnon Form AoE",
-        "PunchThrough": 0,
-        "ShotType": "AoE",
-        "Damage": {
-          "Blast": 60,
-          "Slash": 80,
-          "Puncture": 30
-        },
-        "CritMultiplier": 2.8
-      }
-    ],
-    "Family": "Strun",
-    "AmmoMax": 120,
-    "Disposition": 1.2,
-    "AmmoType": "Primary"
-  },
   "Vulkar": {
     "_TooltipAttackDisplay": 1,
     "Image": "Vulkar.png",
@@ -7658,6 +7658,62 @@
     ],
     "Family": "Vulkar",
     "AmmoMax": 72,
+    "Disposition": 1.2,
+    "AmmoType": "Primary"
+  },
+  "Veldt": {
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Rifle",
+    "MaxRank": 30,
+    "GripType": "",
+    "Mastery": 8,
+    "Introduced": "22.18",
+    "Polarities": [
+      "Naramon"
+    ],
+    "Slot": "Primary",
+    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/TnRevolverRifle/TnRevolverRifleGun",
+    "SellPrice": 7500,
+    "Magazine": 26,
+    "Image": "Veldt.png",
+    "_RetiredDisposition": 1.3,
+    "Accuracy": 32,
+    "Trigger": "Semi-Auto",
+    "ExilusPolarity": "Madurai",
+    "CompatibilityTags": [
+      "PROJECTILE",
+      "ASSAULT_AMMO"
+    ],
+    "Reload": 1.8,
+    "AmmoPickup": 80,
+    "Link": "Veldt",
+    "Name": "Veldt",
+    "Attacks": [
+      {
+        "CritChance": 0.22,
+        "StatusChance": 0.22,
+        "FireRate": 3.67,
+        "MinSpread": 0.25,
+        "IsSilent": false,
+        "Range": 300,
+        "AmmoCost": 1,
+        "Multishot": 1,
+        "MaxSpread": 6,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Puncture": 23.4,
+          "Slash": 43.2,
+          "Impact": 23.4
+        },
+        "CritMultiplier": 2.2
+      }
+    ],
+    "Family": "Veldt",
+    "AmmoMax": 546,
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
@@ -7880,60 +7936,155 @@
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
-  "Veldt": {
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Rifle",
-    "MaxRank": 30,
+  "Vectis Prime": {
+    "IncarnonChargeGain": 10,
     "GripType": "",
-    "Mastery": 8,
-    "Introduced": "22.18",
+    "Introduced": "16.11",
     "Polarities": [
+      "Madurai",
       "Naramon"
     ],
-    "Slot": "Primary",
-    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/TnRevolverRifle/TnRevolverRifleGun",
-    "SellPrice": 7500,
-    "Magazine": 26,
-    "Image": "Veldt.png",
-    "_RetiredDisposition": 1.3,
-    "Accuracy": 32,
-    "Trigger": "Semi-Auto",
-    "ExilusPolarity": "Madurai",
-    "CompatibilityTags": [
-      "PROJECTILE",
-      "ASSAULT_AMMO"
+    "SniperComboMin": 5,
+    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/PrimeVectis/PrimeVectisRifle",
+    "Zoom": [
+      "3.5x (+40% Headshot Damage)",
+      "6x (+60% Headshot Damage)"
     ],
-    "Reload": 1.8,
-    "AmmoPickup": 80,
-    "Link": "Veldt",
-    "Name": "Veldt",
+    "_RetiredDisposition": 1,
+    "Accuracy": 13.3,
+    "ExilusPolarity": "Naramon",
+    "Family": "Vectis",
+    "AmmoMax": 72,
+    "Disposition": 1.2,
+    "Conclave": true,
+    "SniperComboReset": 2,
+    "Class": "Sniper Rifle",
+    "Image": "VectisPrime.png",
+    "_TooltipAttackDisplay": 1,
+    "SellPrice": 7500,
+    "Slot": "Primary",
+    "IncarnonImage": "VectisPrimeIncarnon.png",
+    "Tradable": 2,
+    "Traits": [
+      "Prime"
+    ],
+    "Trigger": "Semi-Auto",
+    "ReloadDelay": 0,
+    "CompatibilityTags": [
+      "SNIPER_AMMO",
+      "SINGLESHOT"
+    ],
+    "Reload": 0.85,
+    "AmmoPickup": 15,
+    "MaxRank": 30,
+    "Name": "Vectis Prime",
+    "Magazine": 2,
+    "Mastery": 14,
+    "Link": "Vectis Prime",
     "Attacks": [
       {
-        "CritChance": 0.22,
-        "StatusChance": 0.22,
-        "FireRate": 3.67,
-        "MinSpread": 0.25,
-        "IsSilent": false,
-        "Range": 300,
-        "AmmoCost": 1,
+        "CritChance": 0.3,
+        "Falloff": {
+          "EndRange": 600,
+          "Reduction": 0.5,
+          "StartRange": 400
+        },
+        "Range": 1000,
+        "FireRate": 2.67,
         "Multishot": 1,
-        "MaxSpread": 6,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
+        "CritMultiplier": 2,
+        "AmmoCost": 1,
+        "IsSilent": false,
+        "MaxSpread": 15,
+        "MinSpread": 0,
+        "PunchThrough": 1,
+        "StatusChance": 0.3,
+        "ForcedProcs": [
+          "Stagger"
+        ],
         "Damage": {
-          "Puncture": 23.4,
-          "Slash": 43.2,
-          "Impact": 23.4
+          "Puncture": 157.5,
+          "Slash": 52.5,
+          "Impact": 140
+        }
+      },
+      {
+        "CritChance": 0.35,
+        "FireRate": 1.333,
+        "Multishot": 1,
+        "AttackIndex": 2,
+        "AttackName": "Incarnon Form",
+        "ShotType": "Projectile",
+        "CritMultiplier": 3,
+        "IncarnonCharges": 45,
+        "AmmoCost": 1,
+        "ShotSpeed": 300,
+        "IsSilent": false,
+        "MaxSpread": 15,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.3,
+        "ForcedProcs": [
+          "Cold"
+        ],
+        "Damage": {
+          "Cold": 150
+        }
+      },
+      {
+        "CritChance": 0.35,
+        "StatusChance": 0.3,
+        "Falloff": {
+          "EndRange": 6.7,
+          "Reduction": 0,
+          "StartRange": 0
         },
-        "CritMultiplier": 2.2
+        "ForcedProcs": [
+          "Cold"
+        ],
+        "AttackParentIndex": 2,
+        "Range": 6.7,
+        "FireRate": 1.333,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 3,
+        "AttackName": "Incarnon Form Headshot AoE",
+        "PunchThrough": 0,
+        "ShotType": "AoE",
+        "Damage": {
+          "Cold": 150
+        },
+        "CritMultiplier": 3
+      },
+      {
+        "CritChance": 0.35,
+        "StatusChance": 0.3,
+        "Falloff": {
+          "EndRange": 0.15,
+          "Reduction": 0,
+          "StartRange": 0
+        },
+        "ForcedProcs": [
+          "Cold"
+        ],
+        "AttackParentIndex": 2,
+        "Range": 0.15,
+        "FireRate": 1.333,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 4,
+        "AttackName": "Incarnon Form Embed AoE",
+        "PunchThrough": 0,
+        "ShotType": "AoE",
+        "Damage": {
+          "Cold": 25
+        },
+        "CritMultiplier": 3
       }
     ],
-    "Family": "Veldt",
-    "AmmoMax": 546,
-    "Disposition": 1.2,
     "AmmoType": "Primary"
   },
   "Panthera Prime": {
@@ -8299,157 +8450,6 @@
       "/Lotus/Weapons/Tenno/LongGuns/GyreRifle/GyreRifleInnateUpgrade"
     ]
   },
-  "Vectis Prime": {
-    "IncarnonChargeGain": 10,
-    "GripType": "",
-    "Introduced": "16.11",
-    "Polarities": [
-      "Madurai",
-      "Naramon"
-    ],
-    "SniperComboMin": 5,
-    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/PrimeVectis/PrimeVectisRifle",
-    "Zoom": [
-      "3.5x (+40% Headshot Damage)",
-      "6x (+60% Headshot Damage)"
-    ],
-    "_RetiredDisposition": 1,
-    "Accuracy": 13.3,
-    "ExilusPolarity": "Naramon",
-    "Family": "Vectis",
-    "AmmoMax": 72,
-    "Disposition": 1.2,
-    "Conclave": true,
-    "SniperComboReset": 2,
-    "Class": "Sniper Rifle",
-    "Image": "VectisPrime.png",
-    "_TooltipAttackDisplay": 1,
-    "SellPrice": 7500,
-    "Slot": "Primary",
-    "IncarnonImage": "VectisPrimeIncarnon.png",
-    "Tradable": 2,
-    "Traits": [
-      "Prime"
-    ],
-    "Trigger": "Semi-Auto",
-    "ReloadDelay": 0,
-    "CompatibilityTags": [
-      "SNIPER_AMMO",
-      "SINGLESHOT"
-    ],
-    "Reload": 0.85,
-    "AmmoPickup": 15,
-    "MaxRank": 30,
-    "Name": "Vectis Prime",
-    "Magazine": 2,
-    "Mastery": 14,
-    "Link": "Vectis Prime",
-    "Attacks": [
-      {
-        "CritChance": 0.3,
-        "Falloff": {
-          "EndRange": 600,
-          "Reduction": 0.5,
-          "StartRange": 400
-        },
-        "Range": 1000,
-        "FireRate": 2.67,
-        "Multishot": 1,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "ShotType": "Hit-Scan",
-        "CritMultiplier": 2,
-        "AmmoCost": 1,
-        "IsSilent": false,
-        "MaxSpread": 15,
-        "MinSpread": 0,
-        "PunchThrough": 1,
-        "StatusChance": 0.3,
-        "ForcedProcs": [
-          "Stagger"
-        ],
-        "Damage": {
-          "Puncture": 157.5,
-          "Slash": 52.5,
-          "Impact": 140
-        }
-      },
-      {
-        "CritChance": 0.35,
-        "FireRate": 1.333,
-        "Multishot": 1,
-        "AttackIndex": 2,
-        "AttackName": "Incarnon Form",
-        "ShotType": "Projectile",
-        "CritMultiplier": 3,
-        "IncarnonCharges": 45,
-        "AmmoCost": 1,
-        "ShotSpeed": 300,
-        "IsSilent": false,
-        "MaxSpread": 15,
-        "MinSpread": 0,
-        "PunchThrough": 0,
-        "StatusChance": 0.3,
-        "ForcedProcs": [
-          "Cold"
-        ],
-        "Damage": {
-          "Cold": 150
-        }
-      },
-      {
-        "CritChance": 0.35,
-        "StatusChance": 0.3,
-        "Falloff": {
-          "EndRange": 6.7,
-          "Reduction": 0,
-          "StartRange": 0
-        },
-        "ForcedProcs": [
-          "Cold"
-        ],
-        "AttackParentIndex": 2,
-        "Range": 6.7,
-        "FireRate": 1.333,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 3,
-        "AttackName": "Incarnon Form Headshot AoE",
-        "PunchThrough": 0,
-        "ShotType": "AoE",
-        "Damage": {
-          "Cold": 150
-        },
-        "CritMultiplier": 3
-      },
-      {
-        "CritChance": 0.35,
-        "StatusChance": 0.3,
-        "Falloff": {
-          "EndRange": 0.15,
-          "Reduction": 0,
-          "StartRange": 0
-        },
-        "ForcedProcs": [
-          "Cold"
-        ],
-        "AttackParentIndex": 2,
-        "Range": 0.15,
-        "FireRate": 1.333,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 4,
-        "AttackName": "Incarnon Form Embed AoE",
-        "PunchThrough": 0,
-        "ShotType": "AoE",
-        "Damage": {
-          "Cold": 25
-        },
-        "CritMultiplier": 3
-      }
-    ],
-    "AmmoType": "Primary"
-  },
   "Gotva Prime": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -8508,89 +8508,6 @@
     "AmmoMax": 840,
     "Disposition": 1.2,
     "AmmoType": "Primary"
-  },
-  "Tenet Envoy": {
-    "Link": "Tenet Envoy",
-    "Conclave": false,
-    "_TooltipAttackDisplay": 2,
-    "Class": "Launcher",
-    "MaxRank": 40,
-    "Traits": [
-      "Corpus",
-      "Tenet"
-    ],
-    "Tradable": 3,
-    "GripType": "",
-    "Slot": "Primary",
-    "Introduced": "30.5",
-    "SellPrice": 7500,
-    "IsLichWeapon": true,
-    "InternalName": "/Lotus/Weapons/Corpus/LongGuns/CrpBriefcaseLauncher/CrpBriefcaseLauncher",
-    "AmmoType": "Primary",
-    "Mastery": 16,
-    "Magazine": 8,
-    "_RetiredDisposition": 0.65,
-    "Accuracy": 100,
-    "Trigger": "Auto",
-    "ExilusPolarity": "Naramon",
-    "CompatibilityTags": [
-      "PROJECTILE",
-      "AOE"
-    ],
-    "Reload": 4,
-    "AmmoPickup": 4,
-    "Image": "TenetEnvoy.png",
-    "Name": "Tenet Envoy",
-    "Attacks": [
-      {
-        "CritChance": 0.28,
-        "StatusChance": 0.24,
-        "FireRate": 0.83,
-        "ShotSpeed": 40,
-        "IsSilent": false,
-        "MinSpread": 0,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "MaxSpread": 0,
-        "AttackIndex": 1,
-        "AttackName": "Grenade Impact",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
-        "Damage": {
-          "Impact": 100
-        },
-        "CritMultiplier": 2.6
-      },
-      {
-        "CritChance": 0.28,
-        "StatusChance": 0.24,
-        "Falloff": {
-          "EndRange": 8,
-          "Reduction": 0.8,
-          "StartRange": 0
-        },
-        "AttackParentIndex": 1,
-        "Range": 8,
-        "FireRate": 0.83,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 2,
-        "AttackName": "Rocket Explosion",
-        "PunchThrough": 0,
-        "ShotType": "AoE",
-        "Damage": {
-          "Cold": 640
-        },
-        "CritMultiplier": 2.6
-      }
-    ],
-    "Family": "Tenet Envoy",
-    "AmmoMax": 16,
-    "Disposition": 1.2,
-    "DefaultUpgrades": [
-      "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod",
-      "/Lotus/Weapons/Corpus/LongGuns/CrpBriefcaseLauncher/CrpBriefcaseLauncherInnateMod"
-    ]
   },
   "Vaykor Hek": {
     "Mastery": 12,
@@ -8660,6 +8577,62 @@
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
+  "Rauta Prime": {
+    "Conclave": false,
+    "Class": "Shotgun",
+    "MaxRank": 30,
+    "GripType": "",
+    "Introduced": "45",
+    "Polarities": [
+      "Vazarin"
+    ],
+    "Image": "RautaPrime.png",
+    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/PrimeRauta/PrimeRauta",
+    "Traits": [
+      "Prime"
+    ],
+    "Tradable": 2,
+    "Slot": "Primary",
+    "Magazine": 8,
+    "Accuracy": 4.76,
+    "Trigger": "Semi-Auto",
+    "ExilusPolarity": "Naramon",
+    "Mastery": 14,
+    "Reload": 1.2,
+    "AmmoPickup": 15,
+    "Link": "Rauta Prime",
+    "Name": "Rauta Prime",
+    "Attacks": [
+      {
+        "CritChance": 0.1,
+        "StatusChance": 0.3,
+        "Trigger": "Semi-Auto",
+        "Falloff": {
+          "EndRange": 20,
+          "Reduction": 0.8,
+          "StartRange": 10
+        },
+        "FireRate": 0.8,
+        "AmmoCost": 1,
+        "Multishot": 10,
+        "MinSpread": 12,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "MaxSpread": 30,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Puncture": 26,
+          "Slash": 78,
+          "Impact": 26
+        },
+        "CritMultiplier": 2
+      }
+    ],
+    "Family": "Rauta",
+    "AmmoMax": 120,
+    "Disposition": 1.2,
+    "AmmoType": "Primary"
+  },
   "Vadarya Prime": {
     "_TooltipAttackDisplay": 1,
     "Magazine": 16,
@@ -8722,6 +8695,127 @@
     "Disposition": 1.2,
     "DefaultUpgrades": [
       "/Lotus/Weapons/Tenno/LongGuns/PrimeLightningGun/VadaryaPrimePassiveDescUpgrade"
+    ]
+  },
+  "Trumna": {
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Rifle",
+    "MaxRank": 30,
+    "Magazine": 200,
+    "Traits": [
+      "Entrati"
+    ],
+    "GripType": "",
+    "Slot": "Primary",
+    "Introduced": "29",
+    "Polarities": {},
+    "SellPrice": 7500,
+    "InternalName": "/Lotus/Weapons/Thanotech/ThanoRifle/ThanotechRifle",
+    "Link": "Trumna",
+    "AmmoType": "Primary",
+    "Mastery": 13,
+    "_RetiredDisposition": 0.85,
+    "Accuracy": 200,
+    "Trigger": "Auto / Semi",
+    "ExilusPolarity": "Naramon",
+    "CompatibilityTags": [
+      "ASSAULT_AMMO",
+      "PROJECTILE",
+      "AOE"
+    ],
+    "Reload": 5,
+    "AmmoPickup": 60,
+    "Image": "Trumna.png",
+    "Name": "Trumna",
+    "Attacks": [
+      {
+        "MinSpread": 0.3,
+        "CritChance": 0.24,
+        "StatusChance": 0.3,
+        "FireRate": 4.67,
+        "Trigger": "Auto",
+        "IsSilent": false,
+        "Range": 300,
+        "AmmoCost": 1,
+        "Multishot": 1,
+        "MaxSpread": 0.7,
+        "AttackIndex": 1,
+        "AttackName": "Auto",
+        "PunchThrough": 0,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Impact": 29,
+          "Heat": 53
+        },
+        "CritMultiplier": 2.2
+      },
+      {
+        "CritChance": 0.24,
+        "StatusChance": 0.3,
+        "Falloff": {
+          "EndRange": 1.6,
+          "Reduction": 0.15,
+          "StartRange": 0
+        },
+        "Range": 1.6,
+        "FireRate": 4.67,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 2,
+        "AttackName": "Auto AoE",
+        "PunchThrough": 0,
+        "ShotType": "AoE",
+        "Damage": {
+          "Heat": 50
+        },
+        "CritMultiplier": 2.2
+      },
+      {
+        "CritChance": 0.38,
+        "Accuracy": 9.1,
+        "Trigger": "Semi-Auto",
+        "IsSilent": false,
+        "MaxSpread": 16,
+        "FireRate": 1.33,
+        "Multishot": 1,
+        "MinSpread": 6,
+        "AttackIndex": 3,
+        "AttackName": "Grenade Impact",
+        "PunchThrough": 0,
+        "StatusChance": 0.5,
+        "Damage": {
+          "Impact": 100
+        },
+        "CritMultiplier": 2.4
+      },
+      {
+        "CritChance": 0.38,
+        "StatusChance": 0.5,
+        "Falloff": {
+          "EndRange": 6,
+          "Reduction": 0.4,
+          "StartRange": 0
+        },
+        "Range": 6,
+        "FireRate": 1.33,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 4,
+        "AttackName": "Grenade Bounce AoE",
+        "PunchThrough": 0,
+        "ShotType": "AoE",
+        "Damage": {
+          "Heat": 1000
+        },
+        "CritMultiplier": 2.4
+      }
+    ],
+    "Family": "Trumna",
+    "AmmoMax": 400,
+    "Disposition": 1.2,
+    "DefaultUpgrades": [
+      "/Lotus/Weapons/Thanotech/ThanoRifle/ThanotechRifleWeaponInnateMod"
     ]
   },
   "Nagantaka Prime": {
@@ -8881,126 +8975,107 @@
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
-  "Trumna": {
+  "Torid": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
-    "Class": "Rifle",
-    "MaxRank": 30,
-    "Magazine": 200,
+    "Class": "Launcher",
+    "IncarnonChargeGain": 34,
+    "Mastery": 4,
     "Traits": [
-      "Entrati"
+      "Infested"
     ],
     "GripType": "",
     "Slot": "Primary",
-    "Introduced": "29",
-    "Polarities": {},
+    "Introduced": "8.0",
     "SellPrice": 7500,
-    "InternalName": "/Lotus/Weapons/Thanotech/ThanoRifle/ThanotechRifle",
-    "Link": "Trumna",
-    "AmmoType": "Primary",
-    "Mastery": 13,
-    "_RetiredDisposition": 0.85,
-    "Accuracy": 200,
-    "Trigger": "Auto / Semi",
+    "Magazine": 5,
+    "InternalName": "/Lotus/Weapons/ClanTech/Bio/BioWeapon",
+    "Image": "Torid.png",
+    "MaxRank": 30,
+    "IncarnonImage": "ToridIncarnon.png",
+    "_RetiredDisposition": 1.3,
+    "Accuracy": 100,
+    "Trigger": "Semi-Auto",
     "ExilusPolarity": "Naramon",
     "CompatibilityTags": [
-      "ASSAULT_AMMO",
       "PROJECTILE",
+      "SINGLESHOT",
       "AOE"
     ],
-    "Reload": 5,
-    "AmmoPickup": 60,
-    "Image": "Trumna.png",
-    "Name": "Trumna",
+    "Reload": 1.7,
+    "AmmoPickup": 10,
+    "Link": "Torid",
+    "Name": "Torid",
     "Attacks": [
       {
-        "MinSpread": 0.3,
-        "CritChance": 0.24,
-        "StatusChance": 0.3,
-        "FireRate": 4.67,
-        "Trigger": "Auto",
+        "CritChance": 0.15,
+        "StatusChance": 0.23,
+        "FireRate": 1.5,
+        "ShotSpeed": 40,
         "IsSilent": false,
-        "Range": 300,
+        "MinSpread": 0,
         "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 0.7,
+        "MaxSpread": 0,
         "AttackIndex": 1,
-        "AttackName": "Auto",
+        "AttackName": "Grenade Impact",
         "PunchThrough": 0,
-        "ShotType": "Hit-Scan",
+        "ShotType": "Projectile",
         "Damage": {
-          "Impact": 29,
-          "Heat": 53
+          "Toxin": 100
         },
-        "CritMultiplier": 2.2
+        "CritMultiplier": 2
       },
       {
-        "CritChance": 0.24,
-        "StatusChance": 0.3,
+        "CritChance": 0.15,
+        "StatusChance": 0.25,
         "Falloff": {
-          "EndRange": 1.6,
-          "Reduction": 0.15,
+          "EndRange": 3,
+          "Reduction": 1,
           "StartRange": 0
         },
-        "Range": 1.6,
-        "FireRate": 4.67,
+        "FireRate": 1,
+        "AttackParentIndex": 1,
+        "Range": 3,
+        "EffectDuration": 10,
         "Multishot": 1,
         "IsSilent": false,
         "AttackIndex": 2,
-        "AttackName": "Auto AoE",
+        "AttackName": "Poison Cloud",
         "PunchThrough": 0,
         "ShotType": "AoE",
         "Damage": {
-          "Heat": 50
+          "Toxin": 40
         },
-        "CritMultiplier": 2.2
+        "CritMultiplier": 2
       },
       {
-        "CritChance": 0.38,
-        "Accuracy": 9.1,
-        "Trigger": "Semi-Auto",
-        "IsSilent": false,
-        "MaxSpread": 16,
-        "FireRate": 1.33,
+        "CritChance": 0.29,
+        "Range": 37,
+        "FireRate": 8,
         "Multishot": 1,
-        "MinSpread": 6,
         "AttackIndex": 3,
-        "AttackName": "Grenade Impact",
-        "PunchThrough": 0,
-        "StatusChance": 0.5,
-        "Damage": {
-          "Impact": 100
-        },
-        "CritMultiplier": 2.4
-      },
-      {
-        "CritChance": 0.38,
-        "StatusChance": 0.5,
-        "Falloff": {
-          "EndRange": 6,
-          "Reduction": 0.4,
-          "StartRange": 0
-        },
-        "Range": 6,
-        "FireRate": 1.33,
-        "Multishot": 1,
+        "AttackName": "Incarnon Form",
+        "ShotType": "Hit-Scan",
+        "CritMultiplier": 3.1,
+        "Accuracy": 80,
+        "Trigger": "Held",
+        "AmmoCost": 1,
         "IsSilent": false,
-        "AttackIndex": 4,
-        "AttackName": "Grenade Bounce AoE",
+        "MaxSpread": 1.5,
+        "MinSpread": 1,
         "PunchThrough": 0,
-        "ShotType": "AoE",
+        "StatusChance": 0.39,
+        "IncarnonCharges": 170,
         "Damage": {
-          "Heat": 1000
-        },
-        "CritMultiplier": 2.4
+          "Toxin": 51
+        }
       }
     ],
-    "Family": "Trumna",
-    "AmmoMax": 400,
+    "Family": "Torid",
+    "AmmoMax": 60,
     "Disposition": 1.2,
-    "DefaultUpgrades": [
-      "/Lotus/Weapons/Thanotech/ThanoRifle/ThanotechRifleWeaponInnateMod"
-    ]
+    "AmmoType": "Primary"
   },
   "Panthera": {
     "Conclave": true,
@@ -9148,105 +9223,66 @@
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
-  "Torid": {
-    "Conclave": false,
+  "Supra Vandal": {
+    "Mastery": 14,
+    "Conclave": true,
     "_TooltipAttackDisplay": 1,
-    "Class": "Launcher",
-    "IncarnonChargeGain": 34,
-    "Mastery": 4,
-    "Traits": [
-      "Infested"
-    ],
-    "GripType": "",
-    "Slot": "Primary",
-    "Introduced": "8.0",
-    "SellPrice": 7500,
-    "Magazine": 5,
-    "InternalName": "/Lotus/Weapons/ClanTech/Bio/BioWeapon",
-    "Image": "Torid.png",
+    "Class": "Rifle",
     "MaxRank": 30,
-    "IncarnonImage": "ToridIncarnon.png",
-    "_RetiredDisposition": 1.3,
-    "Accuracy": 100,
-    "Trigger": "Semi-Auto",
-    "ExilusPolarity": "Naramon",
+    "Traits": [
+      "Corpus",
+      "Vandal"
+    ],
+    "Tradable": 1,
+    "GripType": "",
+    "Spool": 4,
+    "Introduced": "20.4",
+    "Polarities": [
+      "Madurai",
+      "Madurai"
+    ],
+    "Slot": "Primary",
+    "InternalName": "/Lotus/Weapons/Corpus/LongGuns/Machinegun/SupraVandal",
+    "SellPrice": 7500,
+    "Magazine": 300,
+    "Image": "SupraVandal.png",
+    "_RetiredDisposition": 1,
+    "Accuracy": 28.6,
+    "Trigger": "Auto-Spool",
+    "ExilusPolarity": "Madurai",
     "CompatibilityTags": [
       "PROJECTILE",
-      "SINGLESHOT",
-      "AOE"
+      "ASSAULT_AMMO"
     ],
-    "Reload": 1.7,
-    "AmmoPickup": 10,
-    "Link": "Torid",
-    "Name": "Torid",
+    "Reload": 3,
+    "AmmoPickup": 80,
+    "Link": "Supra Vandal",
+    "Name": "Supra Vandal",
     "Attacks": [
       {
-        "CritChance": 0.15,
-        "StatusChance": 0.23,
-        "FireRate": 1.5,
-        "ShotSpeed": 40,
+        "CritChance": 0.16,
+        "StatusChance": 0.3,
+        "FireRate": 12.5,
+        "ShotSpeed": 100,
         "IsSilent": false,
-        "MinSpread": 0,
+        "MinSpread": 3,
         "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 0,
+        "MaxSpread": 4,
         "AttackIndex": 1,
-        "AttackName": "Grenade Impact",
+        "AttackName": "Fully Spooled",
         "PunchThrough": 0,
         "ShotType": "Projectile",
         "Damage": {
-          "Toxin": 100
+          "Puncture": 30,
+          "Slash": 6,
+          "Impact": 4
         },
         "CritMultiplier": 2
-      },
-      {
-        "CritChance": 0.15,
-        "StatusChance": 0.25,
-        "Falloff": {
-          "EndRange": 3,
-          "Reduction": 1,
-          "StartRange": 0
-        },
-        "FireRate": 1,
-        "AttackParentIndex": 1,
-        "Range": 3,
-        "EffectDuration": 10,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 2,
-        "AttackName": "Poison Cloud",
-        "PunchThrough": 0,
-        "ShotType": "AoE",
-        "Damage": {
-          "Toxin": 40
-        },
-        "CritMultiplier": 2
-      },
-      {
-        "CritChance": 0.29,
-        "Range": 37,
-        "FireRate": 8,
-        "Multishot": 1,
-        "AttackIndex": 3,
-        "AttackName": "Incarnon Form",
-        "ShotType": "Hit-Scan",
-        "CritMultiplier": 3.1,
-        "Accuracy": 80,
-        "Trigger": "Held",
-        "AmmoCost": 1,
-        "IsSilent": false,
-        "MaxSpread": 1.5,
-        "MinSpread": 1,
-        "PunchThrough": 0,
-        "StatusChance": 0.39,
-        "IncarnonCharges": 170,
-        "Damage": {
-          "Toxin": 51
-        }
       }
     ],
-    "Family": "Torid",
-    "AmmoMax": 60,
+    "Family": "Supra",
+    "AmmoMax": 1600,
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
@@ -9319,69 +9355,6 @@
         "CritMultiplier": 2
       }
     ]
-  },
-  "Supra Vandal": {
-    "Mastery": 14,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Rifle",
-    "MaxRank": 30,
-    "Traits": [
-      "Corpus",
-      "Vandal"
-    ],
-    "Tradable": 1,
-    "GripType": "",
-    "Spool": 4,
-    "Introduced": "20.4",
-    "Polarities": [
-      "Madurai",
-      "Madurai"
-    ],
-    "Slot": "Primary",
-    "InternalName": "/Lotus/Weapons/Corpus/LongGuns/Machinegun/SupraVandal",
-    "SellPrice": 7500,
-    "Magazine": 300,
-    "Image": "SupraVandal.png",
-    "_RetiredDisposition": 1,
-    "Accuracy": 28.6,
-    "Trigger": "Auto-Spool",
-    "ExilusPolarity": "Madurai",
-    "CompatibilityTags": [
-      "PROJECTILE",
-      "ASSAULT_AMMO"
-    ],
-    "Reload": 3,
-    "AmmoPickup": 80,
-    "Link": "Supra Vandal",
-    "Name": "Supra Vandal",
-    "Attacks": [
-      {
-        "CritChance": 0.16,
-        "StatusChance": 0.3,
-        "FireRate": 12.5,
-        "ShotSpeed": 100,
-        "IsSilent": false,
-        "MinSpread": 3,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "MaxSpread": 4,
-        "AttackIndex": 1,
-        "AttackName": "Fully Spooled",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
-        "Damage": {
-          "Puncture": 30,
-          "Slash": 6,
-          "Impact": 4
-        },
-        "CritMultiplier": 2
-      }
-    ],
-    "Family": "Supra",
-    "AmmoMax": 1600,
-    "Disposition": 1.2,
-    "AmmoType": "Primary"
   },
   "Coda Hema": {
     "Conclave": false,
@@ -9737,6 +9710,134 @@
       "/Lotus/Weapons/Tenno/LongGuns/TnBardRifle/TnBardRifleInnateUpgrade"
     ]
   },
+  "Tenet Quanta": {
+    "Traits": [
+      "Corpus",
+      "Tenet"
+    ],
+    "Link": "Tenet Quanta",
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Rifle",
+    "MaxRank": 40,
+    "Tradable": 3,
+    "Slot": "Primary",
+    "GripType": "",
+    "SellPrice": 7500,
+    "Introduced": "42",
+    "Polarities": [
+      "Vazarin",
+      "Madurai",
+      "Naramon"
+    ],
+    "IsLichWeapon": true,
+    "InternalName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEQuanta/CrpBEQuanta",
+    "AmmoType": "Primary",
+    "Mastery": 16,
+    "Magazine": 100,
+    "_RetiredDisposition": 0.85,
+    "Accuracy": 100,
+    "Trigger": "Held / Semi",
+    "ExilusPolarity": "Naramon",
+    "CompatibilityTags": [
+      "PROJECTILE",
+      "BEAM",
+      "ASSAULT_AMMO"
+    ],
+    "Reload": 2,
+    "AmmoPickup": 80,
+    "Image": "TenetQuanta.png",
+    "Name": "Tenet Quanta",
+    "Attacks": [
+      {
+        "MinSpread": 0,
+        "CritChance": 0.31,
+        "StatusChance": 0.26,
+        "FireRate": 10,
+        "Trigger": "Held",
+        "IsSilent": false,
+        "Range": 50,
+        "AmmoCost": 0.5,
+        "Multishot": 2,
+        "MaxSpread": 0,
+        "AttackIndex": 1,
+        "AttackName": "Beam",
+        "PunchThrough": 0,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Electricity": 18
+        },
+        "CritMultiplier": 2.5
+      },
+      {
+        "CritChance": 0.05,
+        "Range": 15,
+        "FireRate": 4,
+        "Multishot": 1,
+        "AttackIndex": 2,
+        "AttackName": "Cube (direct hit)",
+        "ShotType": "Projectile",
+        "CritMultiplier": 1.5,
+        "Trigger": "Semi",
+        "AmmoCost": 10,
+        "MaxSpread": 6,
+        "ShotSpeed": 25,
+        "MinSpread": 2,
+        "PunchThrough": 0,
+        "StatusChance": 1,
+        "IsSilent": false,
+        "Damage": {
+          "Electricity": 180
+        }
+      },
+      {
+        "CritChance": 0.05,
+        "StatusChance": 0.26,
+        "Falloff": {
+          "EndRange": 0.5,
+          "Reduction": 0,
+          "StartRange": 0
+        },
+        "AttackParentIndex": 2,
+        "Range": 0.5,
+        "FireRate": 4,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 3,
+        "AttackName": "Cube Explosion",
+        "PunchThrough": 0,
+        "ShotType": "AoE",
+        "Damage": {
+          "Blast": 150
+        },
+        "CritMultiplier": 1.5
+      },
+      {
+        "CritChance": 0.05,
+        "Falloff": {
+          "EndRange": 6,
+          "Reduction": 0,
+          "StartRange": 0
+        },
+        "Range": 6,
+        "FireRate": 4,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 4,
+        "AttackName": "Cube (shot by player)",
+        "PunchThrough": 0,
+        "StatusChance": 0.26,
+        "Damage": {
+          "Blast": 600
+        },
+        "CritMultiplier": 1.5
+      }
+    ],
+    "Family": "Quanta",
+    "AmmoMax": 540,
+    "Disposition": 1.2,
+    "CodexSecret": true
+  },
   "Synapse": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -9921,133 +10022,65 @@
       "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
     ]
   },
-  "Tenet Quanta": {
-    "Traits": [
-      "Corpus",
-      "Tenet"
-    ],
-    "Link": "Tenet Quanta",
+  "Tenet Glaxion": {
+    "Link": "Tenet Glaxion",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Rifle",
     "MaxRank": 40,
-    "Tradable": 3,
-    "Slot": "Primary",
-    "GripType": "",
-    "SellPrice": 7500,
-    "Introduced": "42",
-    "Polarities": [
-      "Vazarin",
-      "Madurai",
-      "Naramon"
+    "Traits": [
+      "Corpus",
+      "Tenet"
     ],
+    "Tradable": 3,
+    "GripType": "",
+    "Slot": "Primary",
+    "Introduced": "35.6",
+    "SellPrice": 7500,
     "IsLichWeapon": true,
-    "InternalName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEQuanta/CrpBEQuanta",
+    "InternalName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEGlaxion/CrpBEGlaxion",
     "AmmoType": "Primary",
     "Mastery": 16,
-    "Magazine": 100,
-    "_RetiredDisposition": 0.85,
+    "Magazine": 90,
+    "_RetiredDisposition": 0.65,
     "Accuracy": 100,
-    "Trigger": "Held / Semi",
-    "ExilusPolarity": "Naramon",
+    "Trigger": "Held",
+    "ExilusPolarity": "Madurai",
     "CompatibilityTags": [
-      "PROJECTILE",
       "BEAM",
       "ASSAULT_AMMO"
     ],
     "Reload": 2,
     "AmmoPickup": 80,
-    "Image": "TenetQuanta.png",
-    "Name": "Tenet Quanta",
+    "Image": "TenetGlaxion.png",
+    "Name": "Tenet Glaxion",
     "Attacks": [
       {
+        "CritChance": 0.2,
+        "StatusChance": 0.4,
+        "FireRate": 12,
         "MinSpread": 0,
-        "CritChance": 0.31,
-        "StatusChance": 0.26,
-        "FireRate": 10,
-        "Trigger": "Held",
         "IsSilent": false,
-        "Range": 50,
+        "Range": 30,
         "AmmoCost": 0.5,
-        "Multishot": 2,
+        "Multishot": 1,
         "MaxSpread": 0,
         "AttackIndex": 1,
-        "AttackName": "Beam",
+        "AttackName": "Normal Attack",
         "PunchThrough": 0,
         "ShotType": "Hit-Scan",
         "Damage": {
-          "Electricity": 18
+          "Cold": 34
         },
-        "CritMultiplier": 2.5
-      },
-      {
-        "CritChance": 0.05,
-        "Range": 15,
-        "FireRate": 4,
-        "Multishot": 1,
-        "AttackIndex": 2,
-        "AttackName": "Cube (direct hit)",
-        "ShotType": "Projectile",
-        "CritMultiplier": 1.5,
-        "Trigger": "Semi",
-        "AmmoCost": 10,
-        "MaxSpread": 6,
-        "ShotSpeed": 25,
-        "MinSpread": 2,
-        "PunchThrough": 0,
-        "StatusChance": 1,
-        "IsSilent": false,
-        "Damage": {
-          "Electricity": 180
-        }
-      },
-      {
-        "CritChance": 0.05,
-        "StatusChance": 0.26,
-        "Falloff": {
-          "EndRange": 0.5,
-          "Reduction": 0,
-          "StartRange": 0
-        },
-        "AttackParentIndex": 2,
-        "Range": 0.5,
-        "FireRate": 4,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 3,
-        "AttackName": "Cube Explosion",
-        "PunchThrough": 0,
-        "ShotType": "AoE",
-        "Damage": {
-          "Blast": 150
-        },
-        "CritMultiplier": 1.5
-      },
-      {
-        "CritChance": 0.05,
-        "Falloff": {
-          "EndRange": 6,
-          "Reduction": 0,
-          "StartRange": 0
-        },
-        "Range": 6,
-        "FireRate": 4,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 4,
-        "AttackName": "Cube (shot by player)",
-        "PunchThrough": 0,
-        "StatusChance": 0.26,
-        "Damage": {
-          "Blast": 600
-        },
-        "CritMultiplier": 1.5
+        "CritMultiplier": 2.2
       }
     ],
-    "Family": "Quanta",
-    "AmmoMax": 540,
+    "Family": "Glaxion",
+    "AmmoMax": 810,
     "Disposition": 1.2,
-    "CodexSecret": true
+    "DefaultUpgrades": [
+      "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
+    ]
   },
   "Braton": {
     "Conclave": true,
@@ -10148,61 +10181,97 @@
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
-  "Tenet Glaxion": {
-    "Link": "Tenet Glaxion",
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Rifle",
-    "MaxRank": 40,
+  "Kuva Kohm": {
     "Traits": [
-      "Corpus",
-      "Tenet"
+      "Grineer",
+      "Kuva Lich"
     ],
-    "Tradable": 3,
-    "GripType": "",
     "Slot": "Primary",
-    "Introduced": "35.6",
-    "SellPrice": 7500,
-    "IsLichWeapon": true,
-    "InternalName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEGlaxion/CrpBEGlaxion",
-    "AmmoType": "Primary",
-    "Mastery": 16,
-    "Magazine": 90,
-    "_RetiredDisposition": 0.65,
-    "Accuracy": 100,
-    "Trigger": "Held",
-    "ExilusPolarity": "Madurai",
-    "CompatibilityTags": [
-      "BEAM",
-      "ASSAULT_AMMO"
+    "Magazine": 209,
+    "Conclave": false,
+    "_TooltipAttackDisplay": 2,
+    "Class": "Shotgun",
+    "MaxRank": 40,
+    "Tradable": 3,
+    "Spool": 5,
+    "GripType": "",
+    "Users": [
+      "Kuva Lich"
     ],
+    "Introduced": "26",
+    "Polarities": [
+      "Vazarin"
+    ],
+    "SellPrice": 7500,
+    "InternalName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Kohm/KuvaKohm",
+    "IsLichWeapon": true,
+    "AmmoType": "Primary",
+    "Mastery": 13,
+    "_RetiredDisposition": 0.9,
+    "Accuracy": 8,
+    "Trigger": "Auto-Spool",
+    "ExilusPolarity": "Madurai",
+    "Link": "Kuva Kohm",
     "Reload": 2,
-    "AmmoPickup": 80,
-    "Image": "TenetGlaxion.png",
-    "Name": "Tenet Glaxion",
+    "AmmoPickup": 40,
+    "Image": "KuvaKohm.png",
+    "Name": "Kuva Kohm",
     "Attacks": [
       {
-        "CritChance": 0.2,
-        "StatusChance": 0.4,
-        "FireRate": 12,
-        "MinSpread": 0,
+        "StatusChance": 0.9,
+        "CritChance": 0.19,
+        "FireRate": 0.8333,
+        "MinSpread": 5,
         "IsSilent": false,
-        "Range": 30,
-        "AmmoCost": 0.5,
+        "Falloff": {
+          "EndRange": 26,
+          "Reduction": 0.9,
+          "StartRange": 13
+        },
+        "Range": 300,
+        "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 0,
+        "MaxSpread": 20,
         "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
+        "AttackName": "Single Pellet",
+        "PunchThrough": 1.5,
         "ShotType": "Hit-Scan",
         "Damage": {
-          "Cold": 34
+          "Puncture": 4,
+          "Slash": 12,
+          "Impact": 4
         },
-        "CritMultiplier": 2.2
+        "CritMultiplier": 2.3
+      },
+      {
+        "StatusChance": 0.075,
+        "CritChance": 0.19,
+        "FireRate": 4.17,
+        "MinSpread": 5,
+        "IsSilent": false,
+        "Falloff": {
+          "EndRange": 26,
+          "Reduction": 0.9,
+          "StartRange": 13
+        },
+        "Range": 300,
+        "AmmoCost": 4,
+        "Multishot": 12,
+        "MaxSpread": 20,
+        "AttackIndex": 2,
+        "AttackName": "Fully Spooled",
+        "PunchThrough": 1.5,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Puncture": 4,
+          "Slash": 12,
+          "Impact": 4
+        },
+        "CritMultiplier": 2.3
       }
     ],
-    "Family": "Glaxion",
-    "AmmoMax": 810,
+    "Family": "Kohm",
+    "AmmoMax": 836,
     "Disposition": 1.2,
     "DefaultUpgrades": [
       "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
@@ -10309,100 +10378,87 @@
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
-  "Kuva Kohm": {
-    "Traits": [
-      "Grineer",
-      "Kuva Lich"
-    ],
-    "Slot": "Primary",
-    "Magazine": 209,
+  "Tenet Envoy": {
+    "Link": "Tenet Envoy",
     "Conclave": false,
     "_TooltipAttackDisplay": 2,
-    "Class": "Shotgun",
+    "Class": "Launcher",
     "MaxRank": 40,
+    "Traits": [
+      "Corpus",
+      "Tenet"
+    ],
     "Tradable": 3,
-    "Spool": 5,
     "GripType": "",
-    "Users": [
-      "Kuva Lich"
-    ],
-    "Introduced": "26",
-    "Polarities": [
-      "Vazarin"
-    ],
+    "Slot": "Primary",
+    "Introduced": "30.5",
     "SellPrice": 7500,
-    "InternalName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Kohm/KuvaKohm",
     "IsLichWeapon": true,
+    "InternalName": "/Lotus/Weapons/Corpus/LongGuns/CrpBriefcaseLauncher/CrpBriefcaseLauncher",
     "AmmoType": "Primary",
-    "Mastery": 13,
-    "_RetiredDisposition": 0.9,
-    "Accuracy": 8,
-    "Trigger": "Auto-Spool",
-    "ExilusPolarity": "Madurai",
-    "Link": "Kuva Kohm",
-    "Reload": 2,
-    "AmmoPickup": 40,
-    "Image": "KuvaKohm.png",
-    "Name": "Kuva Kohm",
+    "Mastery": 16,
+    "Magazine": 8,
+    "_RetiredDisposition": 0.65,
+    "Accuracy": 100,
+    "Trigger": "Auto",
+    "ExilusPolarity": "Naramon",
+    "CompatibilityTags": [
+      "PROJECTILE",
+      "AOE"
+    ],
+    "Reload": 4,
+    "AmmoPickup": 4,
+    "Image": "TenetEnvoy.png",
+    "Name": "Tenet Envoy",
     "Attacks": [
       {
-        "StatusChance": 0.9,
-        "CritChance": 0.19,
-        "FireRate": 0.8333,
-        "MinSpread": 5,
+        "CritChance": 0.28,
+        "StatusChance": 0.24,
+        "FireRate": 0.83,
+        "ShotSpeed": 40,
         "IsSilent": false,
-        "Falloff": {
-          "EndRange": 26,
-          "Reduction": 0.9,
-          "StartRange": 13
-        },
-        "Range": 300,
+        "MinSpread": 0,
         "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 20,
+        "MaxSpread": 0,
         "AttackIndex": 1,
-        "AttackName": "Single Pellet",
-        "PunchThrough": 1.5,
-        "ShotType": "Hit-Scan",
+        "AttackName": "Grenade Impact",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
         "Damage": {
-          "Puncture": 4,
-          "Slash": 12,
-          "Impact": 4
+          "Impact": 100
         },
-        "CritMultiplier": 2.3
+        "CritMultiplier": 2.6
       },
       {
-        "StatusChance": 0.075,
-        "CritChance": 0.19,
-        "FireRate": 4.17,
-        "MinSpread": 5,
-        "IsSilent": false,
+        "CritChance": 0.28,
+        "StatusChance": 0.24,
         "Falloff": {
-          "EndRange": 26,
-          "Reduction": 0.9,
-          "StartRange": 13
+          "EndRange": 8,
+          "Reduction": 0.8,
+          "StartRange": 0
         },
-        "Range": 300,
-        "AmmoCost": 4,
-        "Multishot": 12,
-        "MaxSpread": 20,
+        "AttackParentIndex": 1,
+        "Range": 8,
+        "FireRate": 0.83,
+        "Multishot": 1,
+        "IsSilent": false,
         "AttackIndex": 2,
-        "AttackName": "Fully Spooled",
-        "PunchThrough": 1.5,
-        "ShotType": "Hit-Scan",
+        "AttackName": "Rocket Explosion",
+        "PunchThrough": 0,
+        "ShotType": "AoE",
         "Damage": {
-          "Puncture": 4,
-          "Slash": 12,
-          "Impact": 4
+          "Cold": 640
         },
-        "CritMultiplier": 2.3
+        "CritMultiplier": 2.6
       }
     ],
-    "Family": "Kohm",
-    "AmmoMax": 836,
+    "Family": "Tenet Envoy",
+    "AmmoMax": 16,
     "Disposition": 1.2,
     "DefaultUpgrades": [
-      "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
+      "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod",
+      "/Lotus/Weapons/Corpus/LongGuns/CrpBriefcaseLauncher/CrpBriefcaseLauncherInnateMod"
     ]
   },
   "Thornbak": {

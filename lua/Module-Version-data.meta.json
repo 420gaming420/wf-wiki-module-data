@@ -1,13 +1,13 @@
 {
   "page": "Module:Version/data",
-  "wiki_timestamp": "2026-10-28T17:22:38Z",
-  "extracted_at": "2026-10-29T08:13:05.645591+00:00",
+  "wiki_timestamp": "2026-12-09T22:12:38Z",
+  "extracted_at": "2026-12-10T16:34:32.969638+00:00",
   "lua_files": [
     "Module-Version-data_0.lua",
     "Module-Version-data_1.lua"
   ],
   "lua_block_count": 2,
-  "file_size": 698949,
+  "file_size": 699596,
   "comment_count": 1,
   "status": "success"
 }

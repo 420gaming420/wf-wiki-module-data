@@ -4,9 +4,9 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-30T11:17:17.879Z"
+    "converted_at": "2026-12-10T16:35:31.365Z"
   },
-  "_comments": "\t\t-- Please edit the entry below with the correct info once we know more about --\n\t\t\t-- AuraPolarity = \"Naramon\",\n\t\t\t-- ExilusPolarity = \"Naramon\",\n\t\t\t--Introduced = \"45.0\",\n\t\t\t-- Subsumed = \"Balefire\",\n\t\t\t-- Tactical = \"Balefire\",\n\t\t\t--Armor = 550,\n\t\t\t--ArmorRank30 = 650,\n\t\t\t--AuraPolarity = \"Naramon\",\n\t\t\t--Energy = 175,\n\t\t\t--Health = 1005,\n\t\t\t--HealthRank30 = 1205,\n\t\t\t--InitialEnergy = 150,\n\t\t\t--Polarities = { \"Madurai\", \"Madurai\" },\n\t\t\t--Sprint = 1.1,\n\t\t    -- Subsumed = \"Jade Stars\",\n\t\t    -- Tactical = \"Light's Sanctuary\",",
+  "_comments": "\t\t-- Please edit the entry below with the correct info once we know more about --\n\t\t\t-- AuraPolarity = \"Naramon\",\n\t\t\t-- ExilusPolarity = \"Naramon\",\n\t\t\t--Armor = 550,\n\t\t\t--ArmorRank30 = 650,\n\t\t\t--AuraPolarity = \"Naramon\",\n\t\t\t--Energy = 175,\n\t\t\t--Health = 1005,\n\t\t\t--HealthRank30 = 1205,\n\t\t\t--InitialEnergy = 150,\n\t\t\t--Introduced = \"45.0\",\n\t\t\t--Polarities = { \"Madurai\", \"Madurai\" },\n\t\t\t--Sprint = 1.1,\n\t\t    -- Subsumed = \"Jade Stars\",\n\t\t    -- Tactical = \"Light's Sanctuary\",",
   "Archwings": {
     "Amesha": {
       "Sprint": 1.1,
@@ -6045,34 +6045,36 @@
       "Name": "Baruuk Prime"
     },
     "Brysko": {
-      "Sprint": 0,
+      "Sprint": 1.1,
       "EnergyRank30": 0,
-      "Description": "Brysko description goes here",
+      "Description": "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
       "Conclave": false,
       "Helmet": "BryskoHelmet.png",
+      "Type": "Warframe",
       "MaxRank": 30,
       "Themes": "Chimera Sentient, Detective Noir, Gambler, Houndmaster",
+      "Tactical": "Takedown",
       "Image": "Brysko_Thumb.png",
       "AugmentShop": {},
-      "_IgnoreEntry": true,
-      "Armor": 0,
+      "Introduced": "45.0",
+      "Armor": 600,
       "FullImages": [
         {
           "TabName": "Full Body",
           "Image": "Brysko.png"
         }
       ],
-      "InternalName": "",
-      "Type": "Warframe",
+      "InternalName": "/Lotus/Powersuits/Brysko/Brysko",
+      "Polarities": {},
       "Progenitor": "Impact",
       "SquadPortrait": "BryskoLargePortrait.png",
-      "Shield": 0,
+      "Shield": 200,
       "Link": "Brysko",
-      "Passive": "Brysko passive goes here",
+      "Passive": "CORE RETRIEVER: Upon receiving fatal damage, take control of Laika to collect the sentient cores needed to revive Brysko.",
       "SellPrice": 0,
       "Portrait": "Brysko_Thumb.png",
       "InitialEnergy": 0,
-      "Polarities": {},
+      "Subsumed": "Deadman's Hand",
       "Name": "Brysko",
       "Abilities": [
         "Deadman's Hand",
@@ -6082,8 +6084,8 @@
       ],
       "Sex": "Male",
       "Playstyle": {},
-      "Health": 0,
-      "Energy": 0,
+      "Health": 675,
+      "Energy": 175,
       "CodexSecret": false
     },
     "Mirage": {
@@ -6665,7 +6667,7 @@
       "Armor": 575,
       "Progenitor": "Magnetic",
       "SquadPortrait": "LavosPrimeLargePortrait.png",
-      "Vaulted": false,
+      "Vaulted": true,
       "Shield": 310,
       "InitialEnergy": 0,
       "SellPrice": 10000,

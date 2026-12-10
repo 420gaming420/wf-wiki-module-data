@@ -1,7 +1,7 @@
 ---
 title: "Module:DamageTypes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DamageTypes/data"
-wiki_timestamp: "2026-12-02T03:42:36Z"
+wiki_timestamp: "2026-12-10T04:54:34Z"
 ---
 
 ## Contents
@@ -423,6 +423,17 @@ local DamageTypes = {
             Name = "Corpus Amalgam",
 			Type = "Health" 
 		},
+		["Fornax Drowners"] = {
+			Color = "26, 31%",
+			CSSTextColorClass = "var(--faction-sentient-text-color)",
+			DarkModeColor = "#d58e58",
+			Faction = { "Fornax Drowners" },
+			InternalName = "",
+			Introduced = "45",
+			Link = "Damage/Fornax Drowners",
+            Name = "Fornax Drowners",
+			Type = "Health" 
+		},
 		Grineer = {
 			Color = "90, 5%",
 			CSSTextColorClass = "var(--faction-grineer-text-color)",
@@ -588,6 +599,17 @@ local DamageTypes = {
 			Introduced = "41",
 			Link = "Damage/Anarchs",
             Name = "Anarchs",
+			Type = "Health" 
+		},
+		["Sump Dazannah"] = {
+			Color = "153, 10%",
+			CSSTextColorClass = "var(--faction-anarch-text-color)",
+			DarkModeColor = "#97bbac",
+			Faction = { "Sump Dazannah" },
+			InternalName = "",
+			Introduced = "45",
+			Link = "Damage/Sump Dazannah",
+            Name = "Sump Dazannah",
 			Type = "Health" 
 		},
 		Armor = {
@@ -837,7 +859,7 @@ local DamageTypes = {
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
 			GlyphImage = "BindGlyph.png",
-			Icon = "DmgBindSmall64.png",
+			Icon = "IconBind(xWhite).png",
 			InternalName = "PT_",
 			Link = "Damage/Bind Damage",
 			Name = "Bind",
@@ -1124,7 +1146,7 @@ local DamageTypes = {
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
 			GlyphImage = "MarrowGlyph.png",
-			Icon = "DmgMarrowSmall64.png",
+			Icon = "IconMarrow(xWhite).png",
 			InternalName = "PT_",
 			Link = "Damage/Marrow Damage",
 			Name = "Marrow",
@@ -1186,7 +1208,7 @@ local DamageTypes = {
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
 			GlyphImage = "RendGlyph.png",
-			Icon = "DmgRendSmall64.png",
+			Icon = "IconRend(xWhite).png",
 			InternalName = "PT_",
 			Link = "Damage/Rend Damage",
 			Name = "Rend",
@@ -1420,7 +1442,7 @@ local DamageTypes = {
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
 			GlyphImage = "BindGlyph.png",
-			Icon = "DmgBindSmall64.png",
+			Icon = "IconBind(xWhite).png",
 			InternalName = "DT_",
 			Link = "Damage/Bind Damage",
 			Name = "Bind",
@@ -1626,7 +1648,7 @@ local DamageTypes = {
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
 			GlyphImage = "MarrowGlyph.png",
-			Icon = "DmgMarrowSmall64.png",
+			Icon = "IconMarrow(xWhite).png",
 			InternalName = "DT_",
 			Link = "Damage/Marrow Damage",
 			Name = "Marrow",
@@ -1681,7 +1703,7 @@ local DamageTypes = {
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
 			GlyphImage = "RendGlyph.png",
-			Icon = "DmgRendSmall64.png",
+			Icon = "IconRend(xWhite).png",
 			InternalName = "DT_",
 			Link = "Damage/Rend Damage",
 			Name = "Rend",

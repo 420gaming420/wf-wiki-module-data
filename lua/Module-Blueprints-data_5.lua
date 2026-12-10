@@ -7071,6 +7071,19 @@ return {
 			Rush = 50,
 			Time = 43200 
 		},
+		["Rauta Prime"] = {
+			Credits = 15000,
+			Name = "Rauta Prime Blueprint",
+			Parts = {
+				{ Count = 1, Name = "Barrel", Type = "PrimePart" },
+				{ Count = 1, Name = "Receiver", Type = "PrimePart" },
+				{ Count = 1, Name = "Stock", Type = "PrimePart" },
+				{ Count = 10, Name = "Orokin Cell", Type = "Resource" } 
+			},
+			Result = "Rauta Prime",
+			Rush = 50,
+			Time = 43200 
+		},
 		["Reaper Prime"] = {
 			Credits = 15000,
 			Name = "Reaper Prime Blueprint",
@@ -9835,6 +9848,18 @@ return {
 			Rush = 35,
 			Time = 43200 
 		},
+		["Vitrica Prime"] = {
+			Credits = 15000,
+			Name = "Vitrica Prime Blueprint",
+			Parts = {
+				{ Count = 15, Name = "Orokin Cell", Type = "Resource" },
+				{ Count = 1, Name = "Handle", Type = "PrimePart" },
+				{ Count = 1, Name = "Blade", Type = "PrimePart" },
+			},
+			Result = "Vitrica Prime",
+			Rush = 35,
+			Time = 43200 
+		},
 		Volnus = {
 			BPCost = 20000,
 			Credits = 20000,
@@ -11208,7 +11233,8 @@ return {
 			Rush = 25,
 			Time = 43200 
 		},
-		--please add the correct infos when we know more--
+		--please add the correct infos when we know more
+		--added requirements :) --
 		Brysko = {
 			Credits = 25000,
 			MarketCost = 0,
@@ -11217,7 +11243,7 @@ return {
 				{ Count = 1, Name = "Neuroptics", Type = "Item" },
 				{ Count = 1, Name = "Chassis", Type = "Item" },
 				{ Count = 1, Name = "Systems", Type = "Item" },
-				{ Count = 1, Name = "[PH]", Type = "Resource" }
+				{ Count = 10, Name = "Chimeric Distillate", Type = "Resource" }
 			},
 			ProductCategory = "Suits",
 			Result = "Brysko",
@@ -11228,10 +11254,10 @@ return {
 			Credits = 15000,
 			Name = "Brysko Chassis Blueprint",
 			Parts = {
-				{ Count = 3, Name = "[PH]", Type = "Resource" },
-				{ Count = 3250, Name = "[PH]", Type = "Resource" },
-				{ Count = 100, Name = "[PH]", Type = "Resource" },
-				{ Count = 5, Name = "[PH]", Type = "Resource" }
+				{ Count = 80, Name = "Hydraulystic Fluid", Type = "Resource" },
+				{ Count = 40, Name = "Lastbloom Signet", Type = "Resource" },
+				{ Count = 150, Name = "Hive-Drowned Core", Type = "Resource" },
+				{ Count = 80, Name = "Distilled Lashali", Type = "Resource" }
 			},
 			ProductCategory = "Suits",
 			Result = "Brysko Chassis",
@@ -11242,10 +11268,10 @@ return {
 			Credits = 15000,
 			Name = "Brysko Neuroptics Blueprint",
 			Parts = {
-				{ Count = 3, Name = "[PH]", Type = "Resource" },
-				{ Count = 2850, Name = "[PH]", Type = "Resource" },
-				{ Count = 50, Name = "[PH]", Type = "Resource" },
-				{ Count = 5, Name = "[PH]", Type = "Resource" }
+				{ Count = 1010, Name = "Sentient Vitalizer", Type = "Resource" },
+				{ Count = 150, Name = "Lastbloom Signet", Type = "Resource" },
+				{ Count = 50, Name = "Universal Amniotika", Type = "Resource" },
+				{ Count = 250, Name = "Hive-Drowned Core", Type = "Resource" }
 			},
 			ProductCategory = "Suits",
 			Result = "Brysko Neuroptics",
@@ -11256,10 +11282,10 @@ return {
 			Credits = 15000,
 			Name = "Brysko Systems Blueprint",
 			Parts = {
-				{ Count = 3, Name = "[PH]", Type = "Resource" },
-				{ Count = 2500, Name = "[PH]", Type = "Resource" },
-				{ Count = 10, Name = "[PH]", Type = "Resource" },
-				{ Count = 5, Name = "[PH]", Type = "Resource" } 
+				{ Count = 300, Name = "Sentient Vitalizer", Type = "Resource" },
+				{ Count = 120, Name = "Universal Amniotika", Type = "Resource" },
+				{ Count = 200, Name = "Hive-Drowned Core", Type = "Resource" },
+				{ Count = 80, Name = "Distilled Lashali", Type = "Resource" } 
 			},
 			ProductCategory = "Suits",
 			Result = "Brysko Systems",

@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-10-22T07:18:25.293Z"
+    "converted_at": "2026-12-10T16:35:19.836Z"
   },
   "_comments": "-- For images that are shared between multiple resources; these would not have\n-- their own article on the wiki and will be used in crafting requirement tables.\n-- Generic blueprints will be ignored for now as their images are not used in crafting \n-- requirement tables.\n\t-- first used by Xoris\n\t-- trick for Miter and Shedu\n\t-- trick for Miter\n\t-- a resource in crafting the weapon Pathocyst\n\t\t--InternalName = \"/Lotus/Types/Restoratives/Consumable/XXX\",\n\t\t--Amount = { 1, 1 },\n\t\t-- Rarity = \"Common\",\n\t\t-- Rarity = \"Uncommon\",\n\t\t--Rarity = \"Rare\"\n\t---1999 start\n\t--- 1999 end\n\t-- Jade Shadows: Constellations --\n\t-- Epoch Operation: Taubound --\n\t-- Redirecting o to ö",
   "GenericComponents": {
@@ -835,6 +835,15 @@
       "Name": "Eidolon Lens",
       "InternalName": "/Lotus/Types/Items/MiscItems/FocusLensOstron",
       "Link": "Eidolon Lens"
+    },
+    "Coprophage Feaster": {
+      "Image": "CoprophageFeaster.png",
+      "Description": "These fragrant insects serve a necessary, if disgusting, role in Perita’s ecosystem.",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Coprophage Feaster",
+      "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionB",
+      "Link": "Coprophage Feaster"
     },
     "Vega Toroid": {
       "RetrieverModAble": true,
@@ -1862,6 +1871,15 @@
       "InternalName": "/Lotus/Types/Restoratives/OpenArchwingSummon",
       "Link": "Archwing Launcher"
     },
+    "Hydraulystic Fluid": {
+      "Image": "HydraulysticFluid.png",
+      "Description": "Essential for Vehiculyst health, this smooth liquid is prized among the Junkyard denizens. Can be harvested from willing donors or salvaged from the remains of the fallen.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Hydraulystic Fluid",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+      "Link": "Hydraulystic Fluid"
+    },
     "Potent Pherliac Pods": {
       "Image": "PherliacPods.png",
       "Description": "Creates 50x Potent Pherliac Pods that releases powerful pheromones to attract the Infested.",
@@ -1892,6 +1910,15 @@
       "Name": "Mirewinder Bait",
       "InternalName": "/Lotus/Types/Game/FishBait/Venus/CaveContaminantTierA",
       "Link": "Mirewinder Bait"
+    },
+    "Hive-Drowned Core": {
+      "Image": "HiveDrownedCore.png",
+      "Description": "All that remains of a Sentient who has been lost to the black rain. Visually similar to a regular Sentient core but showing signs of black rain corruption.\r\n\r\nAcquired from Vulchies and Hive-Drowned enemies on Fornax (Tau).",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Hive-Drowned Core",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+      "Link": "Hive-Drowned Core"
     },
     "Sentirum": {
       "RetrieverModAble": true,
@@ -2264,6 +2291,22 @@
       "InternalName": "/Lotus/Types/Items/MushroomJournal/HeatMushroomJournalItem",
       "ResourceBoostAble": false
     },
+    "Hollvanian Pitchweave Fragment": {
+      "RetrieverModAble": true,
+      "Type": "Resource",
+      "Description": "An Efervon-resistant material used to craft Scaldra uniforms.\r\n\r\nLocation: 1999 (Höllvania)",
+      "Link": "Höllvanian Pitchweave Fragment",
+      "ContainerImage": "HöllvanianPitchweaveTarps.png",
+      "HelminthCategory": "Biotics",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "HollvanianPitchweaveFragment.png",
+      "Name": "Höllvanian Pitchweave Fragment",
+      "Introduced": "38",
+      "ResourceBoostAble": true,
+      "Rarity": "Common",
+      "InternalName": "/Lotus/Types/Gameplay/1999Wf/Resources/1999ResourceCommonB",
+      "HelminthCost": 700
+    },
     "Gravimag": {
       "Type": "Component",
       "Image": "Gravimag.png",
@@ -2327,6 +2370,68 @@
       "InternalName": "/Lotus/Types/Items/MushroomJournal/SlashMushroomJournalItem",
       "ResourceBoostAble": false
     },
+    "Hollars": {
+      "Type": "Currency",
+      "Description": "Warframe's standard currency. Obtain Blueprints, Equipment, and other Credit items from the Market.\r\n\r\nEarn Credits by playing Warframe.",
+      "Link": "Credits",
+      "SellPrice": 1,
+      "Image": "Hollars.png",
+      "Name": "Höllars",
+      "Introduced": "38",
+      "InternalName": "",
+      "Tradable": false
+    },
+    "Devar": {
+      "RetrieverModAble": true,
+      "ItemCount": 10,
+      "Description": "A cloudy crystal.\r\n\r\nLocation: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers",
+      "Link": "Devar",
+      "Parents": [
+        "Esher Devar"
+      ],
+      "ResourceDropChanceBoostAble": true,
+      "ResourceBoostAble": true,
+      "Image": "Devar.png",
+      "Name": "Devar",
+      "Amount": [
+        3,
+        6
+      ],
+      "Type": "Gem",
+      "Rarity": "Common",
+      "InternalName": "/Lotus/Types/Items/Gems/Eidolon/CommonGemBItem",
+      "Introduced": "22"
+    },
+    "Emerald Talent": {
+      "RetrieverModAble": false,
+      "Type": "Resource",
+      "Description": "A heavy token from Sirius' tortured future.\r\n\r\nSource: Support Ryoku against Vena (The Kuva Wytch, Uranus Proxima)",
+      "Link": "Emerald Talent",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "EmeraldTalent.png",
+      "Name": "Emerald Talent",
+      "Introduced": "43",
+      "InternalName": "",
+      "ResourceBoostAble": false
+    },
+    "Distilled Lashali": {
+      "Image": "DistilledLashali.png",
+      "Description": "Nutrient-rich sediment from Perita dissolved into a concentrated solution.\r\n\r\nLocation: Perita Missions (Tau)",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Distilled Lashali",
+      "InternalName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+      "Link": "Distilled Lashali"
+    },
+    "Anarch Inductor": {
+      "Image": "AnarchInductor.png",
+      "Description": "Powerful, if crude, energy filters used in cobbled-together Dazannah technology.",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Anarch Inductor",
+      "InternalName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceRare",
+      "Link": "Anarch Inductor"
+    },
     "Cosmic Specter Regiment": {
       "Image": "CosmicSpecterRegiment.png",
       "Description": "An army composed of cosmic-level Specter clones to be used in defense of the clan's Solar Rail. This Specter army will persist for four conflicts.",
@@ -2335,6 +2440,24 @@
       "Name": "Cosmic Specter Regiment",
       "InternalName": "/Lotus/Types/Game/SpectreArmies/PlatinumSpectreArmy",
       "Link": "Specter Regiment"
+    },
+    "Vespidae Lashalus": {
+      "Image": "VespidaeLashalus.png",
+      "Description": "While territorial and predatory towards most species, these aggressive insects exist in a symbiotic relationship with Perita’s pollinators.",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Vespidae Lashalus",
+      "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionF",
+      "Link": "Vespidae Lashalus"
+    },
+    "Apexis Gouger": {
+      "Image": "ApexisGouger.png",
+      "Description": "A predatory insect with a disturbing propensity to cut and burrow its way beneath its victim’s skin.",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Apexis Gouger",
+      "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionE",
+      "Link": "Apexis Gouger"
     },
     "Haav": {
       "RetrieverModAble": false,
@@ -2348,6 +2471,17 @@
       "InternalName": "/Lotus/Types/Gameplay/Duviri/Resource/Fish/DuviriFishCItem",
       "ResourceBoostAble": false
     },
+    "Leaf Red Pigment": {
+      "Type": "Pigment",
+      "Description": "Leaf Red pigments drop from the following enemies:\nStalker\nShadow Stalker",
+      "Link": "Pigment",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "PigmentLeafRed.png",
+      "Name": "Leaf Red Pigment",
+      "Introduced": "15.6",
+      "InternalName": "",
+      "ResourceBoostAble": true
+    },
     "Ferrofungus": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -2359,6 +2493,27 @@
       "Introduced": "40",
       "InternalName": "/Lotus/Types/Items/MushroomJournal/MagneticMushroomJournalItem",
       "ResourceBoostAble": false
+    },
+    "Coprun": {
+      "RetrieverModAble": true,
+      "ItemCount": 20,
+      "Description": "A soft, malleable metal.\r\n\r\nLocation: Plains of Eidolon (Earth) from Red Mining Veins",
+      "Link": "Coprun",
+      "Parents": [
+        "Coprite Alloy"
+      ],
+      "ResourceDropChanceBoostAble": false,
+      "ResourceBoostAble": true,
+      "Image": "Coprun.png",
+      "Name": "Coprun",
+      "Amount": [
+        5,
+        10
+      ],
+      "Type": "Ore",
+      "Rarity": "Common",
+      "InternalName": "/Lotus/Types/Items/Gems/Eidolon/CommonOreBItem",
+      "Introduced": "22"
     },
     "Furis Incarnon Genesis": {
       "Image": "FurisIncarnonGenesis.png",
@@ -2379,6 +2534,15 @@
       "InternalName": "/Lotus/Types/StoreItems/Boosters/CreditBoosterStoreItem",
       "Link": "Credit Booster"
     },
+    "Coleoptera Lashalus": {
+      "Image": "ColeopteraLashalus.png",
+      "Description": "Once numerous in the oases around Perita’s World-Seeders, these pollinating beetles have all but died out.",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Coleoptera Lashalus",
+      "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionA",
+      "Link": "Coleoptera Lashalus"
+    },
     "Amethyst Antitoxin": {
       "Type": "Gear",
       "Image": "AmethystAntitoxin.png",
@@ -2388,6 +2552,24 @@
       "Name": "Amethyst Antitoxin",
       "InternalName": "/Lotus/Types/Restoratives/Consumable/Toxins/NightCommonAntitoxin",
       "Link": "Antitoxin (Gear)#Amethyst"
+    },
+    "Universal Amniotika": {
+      "Image": "UniversalAmniotika.png",
+      "Description": "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Universal Amniotika",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+      "Link": "Universal Amniotika"
+    },
+    "Sentient Vitalizer": {
+      "Image": "SentientVitalizer.png",
+      "Description": "The perfect vitality source for the Sentient on the go. Provides a top-up to flagging energy cells. Can easily be jury-rigged into a power source for other projects.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Sentient Vitalizer",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+      "Link": "Sentient Vitalizer"
     },
     "Kubrow Egg": {
       "Image": "KubrowEgg.png",
@@ -2423,6 +2605,27 @@
       "Introduced": "29",
       "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/InfGorgaricusSeedItem",
       "HelminthCost": 25
+    },
+    "Morphics": {
+      "RetrieverModAble": true,
+      "Type": "Resource",
+      "Description": "An amorphous solid. Possibly Orokin technology.\r\n\r\nLocation: Mercury, Mars, Phobos, Europa, and Pluto",
+      "Link": "Morphics",
+      "ContainerImage": "MorphicsContainer.png",
+      "ResourceDropChanceBoostAble": true,
+      "HelminthCategory": "Bile",
+      "ResourceBoostAble": true,
+      "HelminthGain": 0.3,
+      "Image": "Morphics.png",
+      "Name": "Morphics",
+      "Amount": [
+        1,
+        1
+      ],
+      "Rarity": "Rare",
+      "Introduced": "Vanilla",
+      "InternalName": "/Lotus/Types/Items/MiscItems/Morphic",
+      "HelminthCost": 40
     },
     "Flawless Seed": {
       "Image": "FlawlessSeed.png",
@@ -2504,12 +2707,21 @@
     "Umbra Forma": {
       "Type": "Item",
       "Image": "UmbraForma.png",
-      "Description": "Forma that can apply the UMBRA polarity.\r\n\r\nThis shape-altering component is fundamental to Orokin construction. Allows you to change the polarity of a mod slot on a Warframe or Melee Weapon to UMBRA polarity and then resets their affinity to Unranked. This can only be used on max Rank Warframes and Melee Weapons.",
+      "Description": "This Forma converts a mod slot to UMBRA polarity on max rank Warframes, Secondary Weapons, or Melee Weapons. Doing so will reset affinity to Unranked.\r\n\r\nThis shape-altering component is fundamental to Orokin construction.",
       "Introduced": "24.3",
       "Tradable": false,
       "Name": "Umbra Forma",
       "InternalName": "/Lotus/Types/Items/MiscItems/FormaUmbra",
       "Link": "Umbra Forma"
+    },
+    "Chimeric Distillate": {
+      "Image": "ChimericDistillate.png",
+      "Description": "A rare and sought-after compound that promotes the growth of Sentient neural connections, increasing profundity of thought and individual volition.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Chimeric Distillate",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+      "Link": "Chimeric Distillate"
     },
     "Severed Bile Sac": {
       "RetrieverModAble": false,
@@ -2553,6 +2765,42 @@
       "InternalName": "/Lotus/Types/Items/Fish/Eidolon/BothCommonFishAItem",
       "Rarity": "Common"
     },
+    "Cortege Stock": {
+      "Type": "Resource",
+      "Description": "A Necramech weapon-crafting component.",
+      "Link": "Cortege Stock",
+      "ConsumeOnBuild": true,
+      "BuildQuantity": 1,
+      "Rush": 5,
+      "BuildTime": 60,
+      "Image": "CortegeStock.png",
+      "Name": "Cortege Stock",
+      "BuildPrice": 1000,
+      "Introduced": "29",
+      "Components": [
+        {
+          "Name": "Blueprint",
+          "ItemCount": 1
+        },
+        {
+          "Name": "Cabochon Embolos",
+          "ItemCount": 10
+        },
+        {
+          "Name": "Damaged Necramech Weapon Stock",
+          "ItemCount": 1
+        },
+        {
+          "Name": "Hexenon",
+          "ItemCount": 250
+        },
+        {
+          "Name": "Tempered Bapholite",
+          "ItemCount": 80
+        }
+      ],
+      "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Mechs/ThanotechArchGunStockItem"
+    },
     "Belric Crystal Fragment": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -2568,6 +2816,15 @@
       "Tradable": false,
       "InternalName": "/Lotus/Types/Items/MiscItems/LastWishItems/BlueCrystal",
       "HelminthCost": 250
+    },
+    "Fornax Alliance King Card": {
+      "Image": "FornaxAlliancePortauKing.png",
+      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThis card features Executor Tuvul, patron of the ill-fated Zariman program, is depicted as the King. \r\n\r\nLocation: Tau (Fornax)",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Fornax Alliance King Card",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagKing",
+      "Link": "Fornax Alliance King Card"
     },
     "7 Day Mod Drop Chance Booster": {
       "Type": "Booster",
@@ -2621,6 +2878,15 @@
         }
       ],
       "BuildPrice": 1000
+    },
+    "Fornax Alliance Queen Card": {
+      "Image": "FornaxAlliancePortauQueen.png",
+      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Nitokh, who aspired to govern Tau as her own, is pictured here as the queen but her visage has long since been scratched away. \r\n\r\nLocation: Tau (Fornax)",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Fornax Alliance Queen Card",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagQueen",
+      "Link": "Fornax Alliance Queen Card"
     },
     "Neural Sensors": {
       "RetrieverModAble": true,
@@ -2682,32 +2948,23 @@
       "InternalName": "/Lotus/Upgrades/Focus/TacticLensLua",
       "Link": "Lua Lens"
     },
-    "Hollvanian Pitchweave Fragment": {
-      "RetrieverModAble": true,
+    "Fornax Alliance Jack Card": {
+      "Image": "FornaxAlliancePortauJack.png",
+      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThe first Portau cards were looted from the Dax and defaced, a tradition that continues to this day. Executor Tormis, the first Orokin pioneer to enter Tau, is depicted as the Jack. \r\n\r\nLocation: Tau (Fornax)",
+      "Introduced": "45",
       "Type": "Resource",
-      "Description": "An Efervon-resistant material used to craft Scaldra uniforms.\r\n\r\nLocation: 1999 (Höllvania)",
-      "Link": "Höllvanian Pitchweave Fragment",
-      "ContainerImage": "HöllvanianPitchweaveTarps.png",
-      "HelminthCategory": "Biotics",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "HollvanianPitchweaveFragment.png",
-      "Name": "Höllvanian Pitchweave Fragment",
-      "Introduced": "38",
-      "ResourceBoostAble": true,
-      "Rarity": "Common",
-      "InternalName": "/Lotus/Types/Gameplay/1999Wf/Resources/1999ResourceCommonB",
-      "HelminthCost": 700
+      "Name": "Fornax Alliance Jack Card",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJack",
+      "Link": "Fornax Alliance Jack Card"
     },
-    "Hollars": {
-      "Type": "Currency",
-      "Description": "Warframe's standard currency. Obtain Blueprints, Equipment, and other Credit items from the Market.\r\n\r\nEarn Credits by playing Warframe.",
-      "Link": "Credits",
-      "SellPrice": 1,
-      "Image": "Hollars.png",
-      "Name": "Höllars",
-      "Introduced": "38",
-      "InternalName": "",
-      "Tradable": false
+    "Fornax Alliance Joker Card": {
+      "Image": "FornaxAlliancePortauJoker.png",
+      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Ballas, known for his inconsistent loyalties, is depicted as the Joker, his face scratched off in scorn.\r\n\r\nLocation: Tau (Fornax)",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Fornax Alliance Joker Card",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJoker",
+      "Link": "Fornax Alliance Joker Card"
     },
     "Spring Popper": {
       "RetrieverModAble": false,
@@ -2805,26 +3062,21 @@
       "InternalName": "/Lotus/Types/Items/MiscItems/NoraWolfTwoCreds",
       "Tradable": false
     },
-    "Devar": {
-      "RetrieverModAble": true,
-      "ItemCount": 10,
-      "Description": "A cloudy crystal.\r\n\r\nLocation: Plains of Eidolon (Earth) from Blue Mining Veins and Thumpers",
-      "Link": "Devar",
-      "Parents": [
-        "Esher Devar"
-      ],
-      "ResourceDropChanceBoostAble": true,
-      "ResourceBoostAble": true,
-      "Image": "Devar.png",
-      "Name": "Devar",
+    "Synthetic Eidolon Shard": {
+      "RetrieverModAble": false,
+      "Type": "Resource",
+      "Description": "Elite Sanctuary Onslaught, Rotation B gives 1 @ 8.43%\r\nSanctuary Onslaught, Rotation A gives 1 @ 7.14%\r\nSanctuary Onslaught, Rotation B gives 1 @ 7.14%",
+      "Link": "Synthetic Eidolon Shard",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "SyntheticEidolonShard.png",
+      "Name": "Synthetic Eidolon Shard",
       "Amount": [
-        3,
-        6
+        1,
+        1
       ],
-      "Type": "Gem",
-      "Rarity": "Common",
-      "InternalName": "/Lotus/Types/Items/Gems/Eidolon/CommonGemBItem",
-      "Introduced": "22"
+      "ResourceBoostAble": false,
+      "InternalName": "/Lotus/Types/Gameplay/Eidolon/Resources/SentientShards/SentientShardSynthesizedItem",
+      "Introduced": "22.18"
     },
     "Namaes": {
       "RetrieverModAble": false,
@@ -2838,18 +3090,6 @@
       "InternalName": "/Lotus/Types/Gameplay/Duviri/Resource/Fish/DuviriFishDItem",
       "ResourceBoostAble": false
     },
-    "Emerald Talent": {
-      "RetrieverModAble": false,
-      "Type": "Resource",
-      "Description": "A heavy token from Sirius' tortured future.\r\n\r\nSource: Support Ryoku against Vena (The Kuva Wytch, Uranus Proxima)",
-      "Link": "Emerald Talent",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "EmeraldTalent.png",
-      "Name": "Emerald Talent",
-      "Introduced": "43",
-      "InternalName": "",
-      "ResourceBoostAble": false
-    },
     "Riven Splicer": {
       "Image": "RivenSplicer.png",
       "Description": "Used in the Mod Workbench to splice Riven traits into a new trait from a special pool of possibilities.",
@@ -2858,6 +3098,18 @@
       "Name": "Riven Splicer",
       "InternalName": "/Lotus/Types/Items/MiscItems/RivenSplicer",
       "Link": "Riven Splicer"
+    },
+    "Scrap": {
+      "RetrieverModAble": false,
+      "Type": "Fish Part",
+      "Description": "A sample of sprockets, gyros and wires.\r\n\r\nAcquired by disassembling any Servofish.",
+      "Link": "Scrap",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "Scrap.png",
+      "Name": "Scrap",
+      "Introduced": "24",
+      "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/GenericFishScrapItem",
+      "ResourceBoostAble": false
     },
     "Flagellocanth": {
       "RetrieverModAble": true,
@@ -2873,22 +3125,6 @@
       "InternalName": "/Lotus/Types/Items/Fish/Deimos/InfestedRareAFishItem",
       "Rarity": "Rare"
     },
-    "Scrubber Exa Brain": {
-      "RetrieverModAble": true,
-      "Type": "Fish Part",
-      "Description": "A small, electronic brain capable of processing a billion giga-threads per second.\r\n\r\nSource: Dismantled from Scrubber servofish via The Business in Fortuna (Venus). Catch Scrubber in Orb Vallis caves during any weather. Also drops from resource containers across the Orb Vallis.",
-      "Link": "Scrubber Exa Brain",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "ScrubberExaBrain.png",
-      "Name": "Scrubber Exa Brain",
-      "Amount": [
-        1,
-        1
-      ],
-      "ResourceBoostAble": true,
-      "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/CorpusFishExaBrainItem",
-      "Introduced": "24"
-    },
     "Ascaris Prime": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -2900,6 +3136,16 @@
       "Introduced": "41",
       "InternalName": "/Lotus/Types/Gameplay/Tau/Resources/TwelveBossResourcePrimesItem",
       "ResourceBoostAble": false
+    },
+    "Omni": {
+      "Type": "Gear",
+      "Image": "Omni.png",
+      "Description": "An Omni is a multi-use Railjack tool for extinguishing fires, grounding electrical hazards, and repairing hull ruptures. Use outside the Railjack to instantly recall back to the ship.",
+      "Introduced": "27",
+      "Tradable": false,
+      "Name": "Omni",
+      "InternalName": "/Lotus/Types/Restoratives/Consumable/RepairTool",
+      "Link": "Omni"
     },
     "Mod Drop Chance Booster": {
       "Type": "Booster",
@@ -3027,15 +3273,17 @@
       "InternalName": "/Lotus/Types/Restoratives/Consumable/CameraConsumable",
       "Link": "Remote Observer"
     },
-    "Omni": {
-      "Type": "Gear",
-      "Image": "Omni.png",
-      "Description": "An Omni is a multi-use Railjack tool for extinguishing fires, grounding electrical hazards, and repairing hull ruptures. Use outside the Railjack to instantly recall back to the ship.",
-      "Introduced": "27",
-      "Tradable": false,
-      "Name": "Omni",
-      "InternalName": "/Lotus/Types/Restoratives/Consumable/RepairTool",
-      "Link": "Omni"
+    "Maphica": {
+      "RetrieverModAble": false,
+      "Type": "Resource",
+      "Description": "A core of rage, jealously guarded in a burnished shell.\r\n\r\nLocation: Obtained from crates and bosses in the Descendia (Dark Refractory).",
+      "Link": "Maphica",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "Maphica.png",
+      "Name": "Maphica",
+      "Introduced": "41",
+      "InternalName": "/Lotus/Types/Gameplay/Tau/Resources/CoHResourceRareItem",
+      "ResourceBoostAble": false
     },
     "3 Day Credit Booster": {
       "Type": "Booster",
@@ -3099,18 +3347,6 @@
       ],
       "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisCommonOreBAlloyItem"
     },
-    "Maphica": {
-      "RetrieverModAble": false,
-      "Type": "Resource",
-      "Description": "A core of rage, jealously guarded in a burnished shell.\r\n\r\nLocation: Obtained from crates and bosses in the Descendia (Dark Refractory).",
-      "Link": "Maphica",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "Maphica.png",
-      "Name": "Maphica",
-      "Introduced": "41",
-      "InternalName": "/Lotus/Types/Gameplay/Tau/Resources/CoHResourceRareItem",
-      "ResourceBoostAble": false
-    },
     "Ignia": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -3138,6 +3374,19 @@
       "InternalName": "/Lotus/Types/Items/MiscItems/VayHekCoordinateFragmentD",
       "Introduced": "13"
     },
+    "Temporal Dust": {
+      "RetrieverModAble": false,
+      "Type": "Resource",
+      "Description": "The dust of decayed universes, rich in entropy. Entrati's research postulates it as the animating agent of the nightmarish Murmur.\r\n\r\nObtained from Murmur in Isleweaver missions (Duviri)",
+      "Link": "Temporal Dust",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "TemporalDust.png",
+      "Name": "Temporal Dust",
+      "Introduced": "39",
+      "BountifulHarvestAble": false,
+      "InternalName": "/Lotus/Types/Gameplay/DuviriMITW/Resources/DuviriMurmurItemA",
+      "ResourceBoostAble": true
+    },
     "Nautilus Systems": {
       "Type": "Component",
       "Image": "Systems.png",
@@ -3158,19 +3407,6 @@
       "InternalName": "/Lotus/Types/Recipes/Weapons/WeaponParts/EmpyreanSentinelCarapace",
       "Link": "Nautilus"
     },
-    "Temporal Dust": {
-      "RetrieverModAble": false,
-      "Type": "Resource",
-      "Description": "The dust of decayed universes, rich in entropy. Entrati's research postulates it as the animating agent of the nightmarish Murmur.\r\n\r\nObtained from Murmur in Isleweaver missions (Duviri)",
-      "Link": "Temporal Dust",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "TemporalDust.png",
-      "Name": "Temporal Dust",
-      "Introduced": "39",
-      "BountifulHarvestAble": false,
-      "InternalName": "/Lotus/Types/Gameplay/DuviriMITW/Resources/DuviriMurmurItemA",
-      "ResourceBoostAble": true
-    },
     "Scuttler Husk": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -3183,6 +3419,16 @@
       "BountifulHarvestAble": false,
       "InternalName": "/Lotus/Types/Gameplay/DuviriMITW/Resources/DuviriMurmurItemB",
       "ResourceBoostAble": false
+    },
+    "Eidolon Unairu Lens": {
+      "Type": "Resource",
+      "Image": "EidolonLens.png",
+      "Description": "Converts 4.25% of excess Affinity into Focus for the Unairu Way.",
+      "Introduced": "22",
+      "Tradable": true,
+      "Name": "Eidolon Unairu Lens",
+      "InternalName": "/Lotus/Upgrades/Focus/WardLensOstron",
+      "Link": "Eidolon Lens"
     },
     "Atomos Incarnon Genesis": {
       "Image": "AtomosIncarnonGenesis.png",
@@ -3212,15 +3458,14 @@
       "InternalName": "/Lotus/Types/Gameplay/Venus/Resources/VenusMushroomItem",
       "Name": "Frostcap"
     },
-    "Eidolon Unairu Lens": {
-      "Type": "Resource",
-      "Image": "EidolonLens.png",
-      "Description": "Converts 4.25% of excess Affinity into Focus for the Unairu Way.",
-      "Introduced": "22",
-      "Tradable": true,
-      "Name": "Eidolon Unairu Lens",
-      "InternalName": "/Lotus/Upgrades/Focus/WardLensOstron",
-      "Link": "Eidolon Lens"
+    "Kahl Beacon": {
+      "Image": "KahlBeacon.png",
+      "Description": "Calls Kahl and a retinue of his Brothers to assist you for a limited time. Subsequent uses heal Kahl's squad and add an additional Brother.",
+      "Introduced": "32.1",
+      "Type": "Gear",
+      "Name": "Kahl Beacon",
+      "InternalName": "/Lotus/Types/Restoratives/LisetKahl",
+      "Link": "Kahl Beacon"
     },
     "Khut-Khut": {
       "RetrieverModAble": true,
@@ -3261,14 +3506,14 @@
       "InternalName": "",
       "ResourceBoostAble": true
     },
-    "Kahl Beacon": {
-      "Image": "KahlBeacon.png",
-      "Description": "Calls Kahl and a retinue of his Brothers to assist you for a limited time. Subsequent uses heal Kahl's squad and add an additional Brother.",
-      "Introduced": "32.1",
+    "Dreamers": {
+      "Image": "Dreamers.png",
+      "Description": "Nora sends enemies to dreamland with a calming tune.",
+      "Introduced": "27.5",
       "Type": "Gear",
-      "Name": "Kahl Beacon",
-      "InternalName": "/Lotus/Types/Restoratives/LisetKahl",
-      "Link": "Kahl Beacon"
+      "Name": "Dreamers",
+      "InternalName": "/Lotus/Types/Restoratives/LisetStun",
+      "Link": "Dreamers"
     },
     "Baro Void-Signal": {
       "Type": "Key",
@@ -3280,15 +3525,6 @@
       "InternalName": "/Lotus/Types/Keys/WeeklyMissions/BaroWeeklyMission",
       "Link": "Baro Void-Signal"
     },
-    "Dreamers": {
-      "Image": "Dreamers.png",
-      "Description": "Nora sends enemies to dreamland with a calming tune.",
-      "Introduced": "27.5",
-      "Type": "Gear",
-      "Name": "Dreamers",
-      "InternalName": "/Lotus/Types/Restoratives/LisetStun",
-      "Link": "Dreamers"
-    },
     "Sentry Gun": {
       "Image": "SentryGun.png",
       "Description": "Ordis delivers an automatic turret that will fire upon nearby visible enemies.",
@@ -3297,6 +3533,32 @@
       "Name": "Sentry Gun",
       "InternalName": "/Lotus/Types/Restoratives/LisetTurret",
       "Link": "Sentry Gun"
+    },
+    "Detonite Ampule": {
+      "ItemCount": 10,
+      "Description": "Researching the Detonite traces within could advance our weapon technology.\r\n\r\nLocation: Venus, Earth, Lua, Ceres, Saturn, Sedna, and the Kuva Fortress",
+      "Parents": [
+        "Detonite Injector",
+        "Gallos Rods",
+        "Komms"
+      ],
+      "HelminthCategory": "Synthetics",
+      "HelminthGain": 0.3,
+      "Image": "DetoniteAmpule.png",
+      "Amount": [
+        1,
+        1
+      ],
+      "InternalName": "/Lotus/Types/Items/Research/ChemFragment",
+      "HelminthCost": 125,
+      "RetrieverModAble": true,
+      "Type": "Research",
+      "Rarity": "Uncommon",
+      "Link": "Detonite Ampule",
+      "ResourceDropChanceBoostAble": true,
+      "Name": "Detonite Ampule",
+      "ResourceBoostAble": true,
+      "Introduced": "8"
     },
     "Damaged Necramech Pod": {
       "RetrieverModAble": true,
@@ -3346,31 +3608,14 @@
       "InternalName": "/Lotus/Types/Items/Plants/MiscItems/MossGroundCoverAPlantItem",
       "HelminthCost": 8
     },
-    "Detonite Ampule": {
-      "ItemCount": 10,
-      "Description": "Researching the Detonite traces within could advance our weapon technology.\r\n\r\nLocation: Venus, Earth, Lua, Ceres, Saturn, Sedna, and the Kuva Fortress",
-      "Parents": [
-        "Detonite Injector",
-        "Gallos Rods",
-        "Komms"
-      ],
-      "HelminthCategory": "Synthetics",
-      "HelminthGain": 0.3,
-      "Image": "DetoniteAmpule.png",
-      "Amount": [
-        1,
-        1
-      ],
-      "InternalName": "/Lotus/Types/Items/Research/ChemFragment",
-      "HelminthCost": 125,
-      "RetrieverModAble": true,
-      "Type": "Research",
-      "Rarity": "Uncommon",
-      "Link": "Detonite Ampule",
-      "ResourceDropChanceBoostAble": true,
-      "Name": "Detonite Ampule",
-      "ResourceBoostAble": true,
-      "Introduced": "8"
+    "Med-Tower": {
+      "Image": "Med-Tower.png",
+      "Description": "Ordis delivers a Med-Tower to restore health to nearby allies.",
+      "Introduced": "17.5",
+      "Type": "Gear",
+      "Name": "Med-Tower",
+      "InternalName": "/Lotus/Types/Restoratives/LisetMedStation",
+      "Link": "Med-Tower"
     },
     "Synthetics": {
       "Type": "Resource",
@@ -3384,14 +3629,14 @@
       "Rarity": "Uncommon",
       "HelminthCost": 1
     },
-    "Med-Tower": {
-      "Image": "Med-Tower.png",
-      "Description": "Ordis delivers a Med-Tower to restore health to nearby allies.",
+    "Override": {
+      "Image": "Override.png",
+      "Description": "Ordis hacks into enemy systems and disrupts security protocols for a short period.",
       "Introduced": "17.5",
       "Type": "Gear",
-      "Name": "Med-Tower",
-      "InternalName": "/Lotus/Types/Restoratives/LisetMedStation",
-      "Link": "Med-Tower"
+      "Name": "Override",
+      "InternalName": "/Lotus/Types/Restoratives/LisetAutoHack",
+      "Link": "Override"
     },
     "Goopolla Spleen": {
       "RetrieverModAble": true,
@@ -3405,14 +3650,16 @@
       "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/BothCommonFishBPartItem",
       "ResourceBoostAble": true
     },
-    "Override": {
-      "Image": "Override.png",
-      "Description": "Ordis hacks into enemy systems and disrupts security protocols for a short period.",
-      "Introduced": "17.5",
-      "Type": "Gear",
-      "Name": "Override",
-      "InternalName": "/Lotus/Types/Restoratives/LisetAutoHack",
-      "Link": "Override"
+    "Intermission III Cred": {
+      "Type": "Currency",
+      "Description": "Used to purchase Nightwave's Cred Offerings. Nightwave Creds from past Series can be kept as souvenirs or sold for <CREDITS>Credits.",
+      "Link": "Nightwave/Intermission III",
+      "SellPrice": 5000,
+      "Image": "Nora3Cred64.png",
+      "Name": "Intermission III Cred",
+      "Introduced": "29.7.0",
+      "InternalName": "/Lotus/Types/Items/MiscItems/NoraIntermissionThreeCreds",
+      "Tradable": false
     },
     "Voidrig Casing": {
       "Type": "Resource",
@@ -3644,28 +3891,6 @@
       "InternalName": "/Lotus/Types/Restoratives/Consumable/MapMarker",
       "Link": "Loc-Pin"
     },
-    "Intermission III Cred": {
-      "Type": "Currency",
-      "Description": "Used to purchase Nightwave's Cred Offerings. Nightwave Creds from past Series can be kept as souvenirs or sold for <CREDITS>Credits.",
-      "Link": "Nightwave/Intermission III",
-      "SellPrice": 5000,
-      "Image": "Nora3Cred64.png",
-      "Name": "Intermission III Cred",
-      "Introduced": "29.7.0",
-      "InternalName": "/Lotus/Types/Items/MiscItems/NoraIntermissionThreeCreds",
-      "Tradable": false
-    },
-    "Woodland Mergoo Tag": {
-      "RetrieverModAble": true,
-      "Type": "Conservation",
-      "Description": "For saving a specimen of this subspecies.",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "WoodlandMergooTag.png",
-      "Name": "Woodland Mergoo Tag",
-      "Introduced": "24.6",
-      "InternalName": "/Lotus/Types/Items/Eidolon/AnimalTagMergooUncommon",
-      "ResourceBoostAble": true
-    },
     "Barbisteo": {
       "RetrieverModAble": true,
       "Type": "Fish",
@@ -3680,6 +3905,17 @@
       "InternalName": "/Lotus/Types/Items/Fish/Deimos/InfestedCommonBFishItem",
       "Rarity": "Common"
     },
+    "Woodland Mergoo Tag": {
+      "RetrieverModAble": true,
+      "Type": "Conservation",
+      "Description": "For saving a specimen of this subspecies.",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "WoodlandMergooTag.png",
+      "Name": "Woodland Mergoo Tag",
+      "Introduced": "24.6",
+      "InternalName": "/Lotus/Types/Items/Eidolon/AnimalTagMergooUncommon",
+      "ResourceBoostAble": true
+    },
     "Predasite Pheromone Gland": {
       "Image": "PredasitePheromoneGland.png",
       "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Predasite.",
@@ -3688,6 +3924,15 @@
       "Name": "Predasite Pheromone Gland",
       "InternalName": "/Lotus/Types/Restoratives/Conservation/Deimos/InfestedPredatorRarityBoost",
       "Link": "Predasite Pheromone Gland"
+    },
+    "Vulpaphyla Pheromone Gland": {
+      "Image": "VulpaphylaPheromoneGland.png",
+      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Vulpaphyla.",
+      "Introduced": "29",
+      "Type": "Gear",
+      "Name": "Vulpaphyla Pheromone Gland",
+      "InternalName": "/Lotus/Types/Restoratives/Conservation/Deimos/InfestedCritterRarityBoost",
+      "Link": "Vulpaphyla Pheromone Gland"
     },
     "General Insignia": {
       "Image": "GeneralInsignia.png",
@@ -3698,14 +3943,14 @@
       "InternalName": "/Lotus/Types/Items/SyndicateDogTags/SteelMeridianRareDogTag",
       "Link": "Syndicate Medallions"
     },
-    "Vulpaphyla Pheromone Gland": {
-      "Image": "VulpaphylaPheromoneGland.png",
-      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Vulpaphyla.",
+    "Cryptilex Pheromone Gland": {
+      "Image": "CryptilexPheromoneGland.png",
+      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Cryptilex.",
       "Introduced": "29",
       "Type": "Gear",
-      "Name": "Vulpaphyla Pheromone Gland",
-      "InternalName": "/Lotus/Types/Restoratives/Conservation/Deimos/InfestedCritterRarityBoost",
-      "Link": "Vulpaphyla Pheromone Gland"
+      "Name": "Cryptilex Pheromone Gland",
+      "InternalName": "/Lotus/Types/Restoratives/Conservation/Deimos/InfestedMaggotRarityBoost",
+      "Link": "Cryptilex Pheromone Gland"
     },
     "Stalker Beacon": {
       "Type": "Gear",
@@ -3737,14 +3982,34 @@
       "InternalName": "/Lotus/Types/Items/MiscItems/FormaStance",
       "Link": "Stance Forma"
     },
-    "Cryptilex Pheromone Gland": {
-      "Image": "CryptilexPheromoneGland.png",
-      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Cryptilex.",
-      "Introduced": "29",
-      "Type": "Gear",
-      "Name": "Cryptilex Pheromone Gland",
-      "InternalName": "/Lotus/Types/Restoratives/Conservation/Deimos/InfestedMaggotRarityBoost",
-      "Link": "Cryptilex Pheromone Gland"
+    "Star Crimzian": {
+      "Type": "Gem",
+      "ItemCount": 6,
+      "Description": "Polished and cut to perfection.\r\n\r\nBlueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Link": "Star Crimzian",
+      "ConsumeOnBuild": false,
+      "Tradable": true,
+      "BuildQuantity": 6,
+      "Rush": 5,
+      "BuildTime": 60,
+      "Image": "StarCrimzian.png",
+      "Name": "Star Crimzian",
+      "BuildPrice": 5000,
+      "Parents": [
+        "Bonewidow Capsule"
+      ],
+      "Introduced": "22",
+      "Components": [
+        {
+          "Name": "Blueprint",
+          "ItemCount": 1
+        },
+        {
+          "Name": "Crimzian",
+          "ItemCount": 6
+        }
+      ],
+      "InternalName": "/Lotus/Types/Items/Gems/Eidolon/RareGemACutAItem"
     },
     "Crystal Cred": {
       "Type": "Currency",
@@ -3766,21 +4031,6 @@
       "InternalName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Primary/ParisIncarnonUnlocker",
       "Link": "Paris Incarnon Genesis"
     },
-    "Stela": {
-      "RetrieverModAble": true,
-      "Type": "Resource",
-      "Description": "This Void-touched stone contains an ominous essence.\r\n\r\nLocation: Albrecht's Laboratories (Deimos)",
-      "Link": "Stela",
-      "ContainerImage": "MurmurSarcophage.png",
-      "HelminthCategory": "Calx",
-      "Image": "Stela.png",
-      "Name": "Stela",
-      "Introduced": "35",
-      "ResourceDropChanceBoostAble": true,
-      "ResourceBoostAble": true,
-      "InternalName": "/Lotus/Types/Gameplay/EntratiLab/Resources/MurmurItem",
-      "HelminthCost": 180
-    },
     "Sawgaw Pheromone Synthesizer": {
       "Image": "SawgawPheromoneSynthesizer.png",
       "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Sawgaw.",
@@ -3790,40 +4040,27 @@
       "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/SnowBirdRarityBoost",
       "Link": "Sawgaw Pheromone Synthesizer"
     },
-    "Radian Sentirum": {
-      "Type": "Gem",
-      "ItemCount": 1,
-      "Description": "Polished and cut to perfection.\r\n\r\nBlueprint sold by Old Man Suumbaat in Cetus on Earth.",
-      "Link": "Radian Sentirum",
-      "ConsumeOnBuild": false,
-      "Tradable": true,
-      "BuildQuantity": 3,
-      "Rush": 5,
-      "BuildTime": 60,
-      "Image": "RadianSentirum.png",
-      "Name": "Radian Sentirum",
-      "BuildPrice": 10000,
-      "Parents": [
-        "Ceno Apparel",
-        "Ceno Cuirass",
-        "Ceno Greaves",
-        "Ceno Helmet",
-        "Ceno Pauldrons",
-        "Eidolon Ephemera",
-        "Exceptional Sentient Core"
+    "Pyrus Essence": {
+      "Type": "Event",
+      "Image": "PyrusEssence.png",
+      "Description": "With a blazing orange hue and rigid material strength, this compound is prized by ship and station architects.",
+      "Amount": [
+        1,
+        1
       ],
-      "Introduced": "22",
-      "Components": [
-        {
-          "Name": "Blueprint",
-          "ItemCount": 1
-        },
-        {
-          "Name": "Sentirum",
-          "ItemCount": 3
-        }
-      ],
-      "InternalName": "/Lotus/Types/Items/Gems/Eidolon/EidolonGemACutAItem"
+      "Name": "Pyrus Essence",
+      "Link": "Pyrus Essence",
+      "InternalName": "/Lotus/Types/Items/RelayRebuild/PhaseOneFireElement",
+      "Introduced": "23.6"
+    },
+    "Pobbers Pheromone Synthesizer": {
+      "Image": "PobbersPheromoneSynthesizer.png",
+      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Pobbers.",
+      "Introduced": "24.2",
+      "Type": "Gear",
+      "Name": "Pobbers Pheromone Synthesizer",
+      "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/SnowRodentRarityBoost",
+      "Link": "Pobbers Pheromone Synthesizer"
     },
     "Lunar Pitcher": {
       "RetrieverModAble": true,
@@ -3858,14 +4095,14 @@
       "InternalName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Primary/SybarisIncarnonUnlocker",
       "Link": "Sybaris Incarnon Genesis"
     },
-    "Pobbers Pheromone Synthesizer": {
-      "Image": "PobbersPheromoneSynthesizer.png",
-      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Pobbers.",
+    "Virmink Pheromone Synthesizer": {
+      "Image": "VirminkPheromoneSynthesizer.png",
+      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Virmink.",
       "Introduced": "24.2",
       "Type": "Gear",
-      "Name": "Pobbers Pheromone Synthesizer",
-      "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/SnowRodentRarityBoost",
-      "Link": "Pobbers Pheromone Synthesizer"
+      "Name": "Virmink Pheromone Synthesizer",
+      "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/SnowCritterRarityBoost",
+      "Link": "Virmink Pheromone Synthesizer"
     },
     "Synathid Bait": {
       "Type": "Gear",
@@ -3877,15 +4114,6 @@
       "InternalName": "/Lotus/Types/Game/FishBait/Venus/CaveContaminantTierC",
       "Link": "Synathid Bait"
     },
-    "Virmink Pheromone Synthesizer": {
-      "Image": "VirminkPheromoneSynthesizer.png",
-      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Virmink.",
-      "Introduced": "24.2",
-      "Type": "Gear",
-      "Name": "Virmink Pheromone Synthesizer",
-      "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/SnowCritterRarityBoost",
-      "Link": "Virmink Pheromone Synthesizer"
-    },
     "Kubrodon Pheromone Synthesizer": {
       "Image": "KubrodonPheromoneSynthesizer.png",
       "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Kubrodon.",
@@ -3894,6 +4122,15 @@
       "Name": "Kubrodon Pheromone Synthesizer",
       "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/LegendaryKubrowRarityBoost",
       "Link": "Kubrodon Pheromone Synthesizer"
+    },
+    "Vasca Kavat Pheromone Oota": {
+      "Image": "VascaKavatPheromoneOota.png",
+      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Vasca Kavat.",
+      "Introduced": "26",
+      "Type": "Gear",
+      "Name": "Vasca Kavat Pheromone Oota",
+      "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/VampireKavatRarityBoost",
+      "Link": "Vasca Kavat Pheromone Oota"
     },
     "Lua Thrax Plasm": {
       "RetrieverModAble": true,
@@ -3914,14 +4151,14 @@
       "InternalName": "/Lotus/Types/Gameplay/Zariman/Resources/EclipseVoidWraithItem",
       "HelminthCost": 20
     },
-    "Vasca Kavat Pheromone Oota": {
-      "Image": "VascaKavatPheromoneOota.png",
-      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Vasca Kavat.",
-      "Introduced": "26",
+    "Mergoo Pheromone Oota": {
+      "Image": "KuakaPheromoneOota.png",
+      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Mergoo.",
+      "Introduced": "24.6",
       "Type": "Gear",
-      "Name": "Vasca Kavat Pheromone Oota",
-      "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/VampireKavatRarityBoost",
-      "Link": "Vasca Kavat Pheromone Oota"
+      "Name": "Mergoo Pheromone Oota",
+      "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/MergooRarityBoost",
+      "Link": "Mergoo Pheromone Oota"
     },
     "Leech Green Pigment": {
       "Type": "Pigment",
@@ -3934,14 +4171,14 @@
       "InternalName": "",
       "ResourceBoostAble": true
     },
-    "Mergoo Pheromone Oota": {
+    "Kuaka Pheromone Oota": {
       "Image": "KuakaPheromoneOota.png",
-      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Mergoo.",
+      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Kuaka.",
       "Introduced": "24.6",
       "Type": "Gear",
-      "Name": "Mergoo Pheromone Oota",
-      "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/MergooRarityBoost",
-      "Link": "Mergoo Pheromone Oota"
+      "Name": "Kuaka Pheromone Oota",
+      "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/KuakaRarityBoost",
+      "Link": "Kuaka Pheromone Oota"
     },
     "Angstrum Incarnon Genesis": {
       "Image": "AngstrumIncarnonGenesis.png",
@@ -3952,14 +4189,14 @@
       "InternalName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Secondary/AngstrumIncarnonUnlocker",
       "Link": "Angstrum Incarnon Genesis"
     },
-    "Kuaka Pheromone Oota": {
-      "Image": "KuakaPheromoneOota.png",
-      "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Kuaka.",
-      "Introduced": "24.6",
+    "Spari Spear": {
+      "Image": "SpariSpear.png",
+      "Description": "Plumb the depths with this crafty fishing spear that's barely detectable to Infested and hybrid/Orokin fish. Due to its Infested aspect, it's one of the only known things that can pass through exocrine. \r\n\r\nObtained from Daughter in the Necralisk. This spear is most effective on fish found in the Cambion Drift (Deimos).",
+      "Introduced": "29",
       "Type": "Gear",
-      "Name": "Kuaka Pheromone Oota",
-      "InternalName": "/Lotus/Types/Restoratives/Conservation/RarityBoosts/KuakaRarityBoost",
-      "Link": "Kuaka Pheromone Oota"
+      "Name": "Spari Spear",
+      "InternalName": "/Lotus/Types/Restoratives/Consumable/InfestedFishingSpearA",
+      "Link": "Spari Spear"
     },
     "Reeking Puffball": {
       "RetrieverModAble": false,
@@ -3972,24 +4209,6 @@
       "Introduced": "40",
       "InternalName": "/Lotus/Types/Items/MushroomJournal/GasMushroomJournalItem",
       "ResourceBoostAble": false
-    },
-    "Spari Spear": {
-      "Image": "SpariSpear.png",
-      "Description": "Plumb the depths with this crafty fishing spear that's barely detectable to Infested and hybrid/Orokin fish. Due to its Infested aspect, it's one of the only known things that can pass through exocrine. \r\n\r\nObtained from Daughter in the Necralisk. This spear is most effective on fish found in the Cambion Drift (Deimos).",
-      "Introduced": "29",
-      "Type": "Gear",
-      "Name": "Spari Spear",
-      "InternalName": "/Lotus/Types/Restoratives/Consumable/InfestedFishingSpearA",
-      "Link": "Spari Spear"
-    },
-    "Tethron Antigen": {
-      "Image": "TethronAntigen.png",
-      "Description": "Attunes the Infestation within to the Penjaga polarity.",
-      "Introduced": "29",
-      "Type": "Component",
-      "Name": "Tethron Antigen",
-      "InternalName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePetParts/Deimos/InfestedPredatorAntigenD",
-      "Link": "Tethron Antigen"
     },
     "Damaged Necramech Weapon Barrel": {
       "RetrieverModAble": true,
@@ -4008,6 +4227,27 @@
       "Tradable": true,
       "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Mechs/DamagedMechWeaponBarrelItem",
       "Introduced": "29"
+    },
+    "Tethron Antigen": {
+      "Image": "TethronAntigen.png",
+      "Description": "Attunes the Infestation within to the Penjaga polarity.",
+      "Introduced": "29",
+      "Type": "Component",
+      "Name": "Tethron Antigen",
+      "InternalName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePetParts/Deimos/InfestedPredatorAntigenD",
+      "Link": "Tethron Antigen"
+    },
+    "Fass Residue": {
+      "RetrieverModAble": false,
+      "Type": "Resource",
+      "Description": "A chunk of the wyrm Fass, collected after his explosive death. Used to attract Glutinox, Ostimyr, and Vitreospina.",
+      "Link": "Fass Residue",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "FassResidue.png",
+      "Name": "Fass Residue",
+      "Introduced": "29",
+      "InternalName": "/Lotus/Types/Game/FishBait/Infested/InfestedFishBaitA",
+      "ResourceBoostAble": false
     },
     "Seed": {
       "Image": "Seed.png",
@@ -4028,21 +4268,14 @@
       "InternalName": "/Lotus/Types/Restoratives/Consumable/FireWorksCrate",
       "Link": "Grand Finale"
     },
-    "Pustulent Cognitive Nodule": {
-      "RetrieverModAble": true,
-      "Type": "Fish Part",
-      "Description": "The Infestation provokes the growth of multiple, seemingly redundant brain-like clusters, whose function may be linked to hivemind activity. \r\n\r\nSource: Cut from Aquapulmo and Cryptosuctus fish via Daughter in the Necralisk (Deimos). Catch Aquapulmo in Cambion Drift surface hotspots during Vome, and Cryptosuctus on the Cambion Drift surface during Fass. Also drops from Requiem Obelisks and Rolizor Infested Cysts in the Cambion Drift.",
-      "Link": "Pustulent Cognitive Nodule",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "PustulentCognitiveNodule.png",
-      "Name": "Pustulent Cognitive Nodule",
-      "Amount": [
-        1,
-        1
-      ],
-      "ResourceBoostAble": true,
-      "InternalName": "/Lotus/Types/Items/Fish/Deimos/FishParts/DeimosInfestedFishAPartItem",
-      "Introduced": "29"
+    "Shockprod Fishing Spear": {
+      "Image": "ShockprodFishingSpear.png",
+      "Description": "Purpose built to recover Servofish without damage. Delivers a disabling electromagnetic pulse after a successful hit if timed correctly.\r\n\r\nObtained from The Business in Fortuna. This spear is most effective on Servofish found in the Orb Vallis (Venus). ",
+      "Introduced": "24",
+      "Type": "Gear",
+      "Name": "Shockprod Fishing Spear",
+      "InternalName": "/Lotus/Types/Restoratives/Consumable/RobofishSpearB",
+      "Link": "Shockprod Fishing Spear"
     },
     "Marquise Thyst": {
       "Type": "Gem",
@@ -4089,40 +4322,6 @@
       ],
       "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisEidolonGemBCutItem"
     },
-    "Shockprod Fishing Spear": {
-      "Image": "ShockprodFishingSpear.png",
-      "Description": "Purpose built to recover Servofish without damage. Delivers a disabling electromagnetic pulse after a successful hit if timed correctly.\r\n\r\nObtained from The Business in Fortuna. This spear is most effective on Servofish found in the Orb Vallis (Venus). ",
-      "Introduced": "24",
-      "Type": "Gear",
-      "Name": "Shockprod Fishing Spear",
-      "InternalName": "/Lotus/Types/Restoratives/Consumable/RobofishSpearB",
-      "Link": "Shockprod Fishing Spear"
-    },
-    "Bo Incarnon Genesis": {
-      "Image": "BoIncarnonGenesis.png",
-      "Description": "Awaken this weapon's ability to increase Range and Heavy Attack Efficiency in Incarnon Form.",
-      "Introduced": "33",
-      "Type": "Item",
-      "Name": "Bo Incarnon Genesis",
-      "InternalName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Melee/BoIncarnonUnlocker",
-      "Link": "Bo Incarnon Genesis"
-    },
-    "Brickie Muon Battery": {
-      "RetrieverModAble": true,
-      "Type": "Fish Part",
-      "Description": "A small, atomic power source.\r\n\r\nSource: Dismantled from Brickie servofish via The Business in Fortuna (Venus). Catch Brickie in Orb Vallis ponds and rivers during Warm weather. Also drops from resource containers across the Orb Vallis.",
-      "Link": "Brickie Muon Battery",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "BrickieMuonBattery.png",
-      "Name": "Brickie Muon Battery",
-      "Amount": [
-        1,
-        1
-      ],
-      "ResourceBoostAble": true,
-      "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/CorpusFishMuonBatteryItem",
-      "Introduced": "24"
-    },
     "Maprico": {
       "RetrieverModAble": true,
       "ItemCount": 15,
@@ -4149,15 +4348,30 @@
       "InternalName": "/Lotus/Types/Gameplay/Eidolon/Resources/EidolonFruitItem",
       "HelminthCost": 50
     },
-    "Emerald Archon Shard": {
+    "Bo Incarnon Genesis": {
+      "Image": "BoIncarnonGenesis.png",
+      "Description": "Awaken this weapon's ability to increase Range and Heavy Attack Efficiency in Incarnon Form.",
+      "Introduced": "33",
       "Type": "Item",
-      "Image": "EmeraldArchonShard.png",
-      "Description": "A source of anti-entropic radiation ideal for empowering synthetic lifeforms, most notably Archons and Warframes.",
-      "Introduced": "35",
-      "Tradable": false,
-      "Name": "Emerald Archon Shard",
-      "InternalName": "/Lotus/Types/Gameplay/NarmerSorties/ArchonCrystalGreen",
-      "Link": "Emerald Archon Shard"
+      "Name": "Bo Incarnon Genesis",
+      "InternalName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Melee/BoIncarnonUnlocker",
+      "Link": "Bo Incarnon Genesis"
+    },
+    "Brickie Muon Battery": {
+      "RetrieverModAble": true,
+      "Type": "Fish Part",
+      "Description": "A small, atomic power source.\r\n\r\nSource: Dismantled from Brickie servofish via The Business in Fortuna (Venus). Catch Brickie in Orb Vallis ponds and rivers during Warm weather. Also drops from resource containers across the Orb Vallis.",
+      "Link": "Brickie Muon Battery",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "BrickieMuonBattery.png",
+      "Name": "Brickie Muon Battery",
+      "Amount": [
+        1,
+        1
+      ],
+      "ResourceBoostAble": true,
+      "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/CorpusFishMuonBatteryItem",
+      "Introduced": "24"
     },
     "Tulok Fishing Spear": {
       "Image": "TulokFishingSpear.png",
@@ -4168,15 +4382,15 @@
       "InternalName": "/Lotus/Types/Restoratives/Consumable/SpearFishingSpearB",
       "Link": "Tulok Fishing Spear"
     },
-    "Zanuka Hunter Beacon": {
-      "Type": "Gear",
-      "Image": "ZanukaHunterBeacon.png",
-      "Description": "Lures the Zanuka Hunter out of hiding. One-time use gear item that can only be used in locations where the assassin would normally appear.",
-      "Introduced": "18.4.10",
+    "Emerald Archon Shard": {
+      "Type": "Item",
+      "Image": "EmeraldArchonShard.png",
+      "Description": "A source of anti-entropic radiation ideal for empowering synthetic lifeforms, most notably Archons and Warframes.",
+      "Introduced": "35",
       "Tradable": false,
-      "Name": "Zanuka Hunter Beacon",
-      "InternalName": "/Lotus/Types/Restoratives/Consumable/AssassinBaitB",
-      "Link": "Zanuka Hunter Beacon"
+      "Name": "Emerald Archon Shard",
+      "InternalName": "/Lotus/Types/Gameplay/NarmerSorties/ArchonCrystalGreen",
+      "Link": "Emerald Archon Shard"
     },
     "Lanzo Fishing Spear": {
       "Image": "LanzoFishingSpear.png",
@@ -4187,16 +4401,15 @@
       "InternalName": "/Lotus/Types/Restoratives/Consumable/SpearFishingSpear",
       "Link": "Lanzo Fishing Spear"
     },
-    "Memoriam Purple Pigment": {
-      "Type": "Pigment",
-      "Description": "Memoriam Purple pigments drop from the following enemies:\nTerra Provisor\nTerra Elite Provisor",
-      "Link": "Pigment",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "PigmentMemoriamPurple.png",
-      "Name": "Memoriam Purple Pigment",
-      "Introduced": "24",
-      "InternalName": "",
-      "ResourceBoostAble": true
+    "Zanuka Hunter Beacon": {
+      "Type": "Gear",
+      "Image": "ZanukaHunterBeacon.png",
+      "Description": "Lures the Zanuka Hunter out of hiding. One-time use gear item that can only be used in locations where the assassin would normally appear.",
+      "Introduced": "18.4.10",
+      "Tradable": false,
+      "Name": "Zanuka Hunter Beacon",
+      "InternalName": "/Lotus/Types/Restoratives/Consumable/AssassinBaitB",
+      "Link": "Zanuka Hunter Beacon"
     },
     "Frostleaf": {
       "RetrieverModAble": true,
@@ -4221,6 +4434,17 @@
       "InternalName": "/Lotus/Types/Items/Plants/MiscItems/WildGingerBPlantItem",
       "HelminthCost": 8
     },
+    "Memoriam Purple Pigment": {
+      "Type": "Pigment",
+      "Description": "Memoriam Purple pigments drop from the following enemies:\nTerra Provisor\nTerra Elite Provisor",
+      "Link": "Pigment",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "PigmentMemoriamPurple.png",
+      "Name": "Memoriam Purple Pigment",
+      "Introduced": "24",
+      "InternalName": "",
+      "ResourceBoostAble": true
+    },
     "The Countessa Comic": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -4232,6 +4456,18 @@
       "Introduced": "38",
       "InternalName": "/Lotus/Types/Gameplay/1999Wf/Resources/HexDogTagAmir",
       "ResourceBoostAble": false
+    },
+    "Bile": {
+      "Type": "Resource",
+      "Description": "Helminth is able to digest all manner of miscellaneous substances, but generates a large surplus of bile in order to do so. Fortunately, this bile can be repurposed.",
+      "Link": "Helminth#Bile",
+      "HelminthCategory": "Bile",
+      "HelminthGain": 0.3,
+      "Image": "Bile.png",
+      "Name": "Bile",
+      "Introduced": "29",
+      "Rarity": "Uncommon",
+      "HelminthCost": 1
     },
     "Chroma Mark": {
       "Image": "ChromaMark64.png",
@@ -4252,16 +4488,6 @@
       "InternalName": "/Lotus/Upgrades/Focus/DefenseLens",
       "Link": "Regular Lens"
     },
-    "Focus": {
-      "Type": "Currency",
-      "Image": "FocusLensFocus.png",
-      "Description": "Focus Points can be accumulated by defeating enemies with a Focus Lens installed.",
-      "Introduced": "18",
-      "Tradable": false,
-      "Name": "Focus",
-      "InternalName": "",
-      "Link": "Focus"
-    },
     "Chuggin' Along Sixpack": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -4273,16 +4499,6 @@
       "Introduced": "38",
       "InternalName": "/Lotus/Types/Gameplay/1999Wf/Resources/HexDogTagArthur",
       "ResourceBoostAble": false
-    },
-    "7 Day Credit Booster": {
-      "Type": "Booster",
-      "Image": "7DayCreditBooster.png",
-      "Description": "Doubles the amount of credits you get from pickups.",
-      "Introduced": "Vanilla",
-      "Tradable": false,
-      "Name": "7 Day Credit Booster",
-      "InternalName": "/Lotus/Types/StoreItems/Boosters/CreditBooster7DayStoreItem",
-      "Link": "Credit Booster"
     },
     "Damaged Necramech Engine": {
       "RetrieverModAble": true,
@@ -4301,6 +4517,16 @@
       "Tradable": true,
       "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Mechs/DamagedMechPartEngineItem",
       "Introduced": "29"
+    },
+    "7 Day Credit Booster": {
+      "Type": "Booster",
+      "Image": "7DayCreditBooster.png",
+      "Description": "Doubles the amount of credits you get from pickups.",
+      "Introduced": "Vanilla",
+      "Tradable": false,
+      "Name": "7 Day Credit Booster",
+      "InternalName": "/Lotus/Types/StoreItems/Boosters/CreditBooster7DayStoreItem",
+      "Link": "Credit Booster"
     },
     "Big Bytes Pizza": {
       "RetrieverModAble": false,
@@ -4330,24 +4556,48 @@
       "InternalName": "/Lotus/Types/Gameplay/1999Wf/Resources/1999ResourceRareA",
       "HelminthCost": 25
     },
-    "Oxium": {
+    "Cubic Diodes": {
+      "Description": "Vital components used in the creation of Corpus photon-networks.\r\n\r\nLocation: Eximus units in the Corpus Ice Planet Tileset, and Railjack missions in Venus, Neptune, and Pluto Proximas",
+      "ConsumeOnBuild": false,
+      "BuildQuantity": 1,
+      "BuildTime": 120,
+      "Image": "CubicDiodes.png",
+      "Amount": [
+        15,
+        25
+      ],
+      "InternalName": "/Lotus/Types/Items/RailjackMiscItems/CubicsRailjackItem",
+      "HelminthCost": 7000,
       "RetrieverModAble": true,
       "Type": "Resource",
-      "Description": "Oxium is a rare lighter than air alloy of Orokin origin, used in certain Corpus Robotics.\r\n\r\nLocation: Venus, Jupiter, Mars, Neptune, Pluto, Eris, Europa, and Lua.",
-      "Link": "Oxium",
-      "ResourceDropChanceBoostAble": false,
-      "HelminthCategory": "Oxides",
-      "HelminthGain": 0.3,
-      "Image": "Oxium.png",
-      "Name": "Oxium",
-      "Amount": [
-        7,
-        12
-      ],
+      "Rarity": "Common",
+      "Link": "Cubic Diodes",
+      "ResourceDropChanceBoostAble": true,
+      "Rush": 5,
       "ResourceBoostAble": true,
-      "Introduced": "11.9",
-      "InternalName": "/Lotus/Types/Items/MiscItems/OxiumAlloy",
-      "HelminthCost": 750
+      "Name": "Cubic Diodes",
+      "Introduced": "26.1",
+      "HelminthGain": 0.3,
+      "HelminthCategory": "Calx",
+      "Components": [
+        {
+          "Name": "Blueprint",
+          "ItemCount": 1
+        },
+        {
+          "Name": "Circuits",
+          "ItemCount": 5500
+        },
+        {
+          "Name": "Ferrite",
+          "ItemCount": 8500
+        },
+        {
+          "Name": "Salvage",
+          "ItemCount": 9500
+        }
+      ],
+      "BuildPrice": 1000
     },
     "Experimental Arc-Relay": {
       "RetrieverModAble": true,
@@ -4365,17 +4615,6 @@
       "InternalName": "/Lotus/Types/Gameplay/1999Wf/Resources/1999ResourceUncommonB",
       "HelminthCost": 65
     },
-    "Crawler Blue Pigment": {
-      "Type": "Pigment",
-      "Description": "Crawler Blue pigments drop from the following enemies:\nCrawler",
-      "Link": "Pigment",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "PigmentCrawlerBlue.png",
-      "Name": "Crawler Blue Pigment",
-      "Introduced": "15.6",
-      "InternalName": "",
-      "ResourceBoostAble": true
-    },
     "Höllvanian Pitchweave Fragment": {
       "RetrieverModAble": true,
       "Type": "Resource",
@@ -4392,6 +4631,27 @@
       "InternalName": "/Lotus/Types/Gameplay/1999Wf/Resources/1999ResourceCommonB",
       "HelminthCost": 700
     },
+    "Crawler Blue Pigment": {
+      "Type": "Pigment",
+      "Description": "Crawler Blue pigments drop from the following enemies:\nCrawler",
+      "Link": "Pigment",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "PigmentCrawlerBlue.png",
+      "Name": "Crawler Blue Pigment",
+      "Introduced": "15.6",
+      "InternalName": "",
+      "ResourceBoostAble": true
+    },
+    "Ayatan Valana Sculpture": {
+      "Type": "Item",
+      "Image": "AyatanValanaSculpture.png",
+      "Description": "This kinetic Orokin sculpture springs to life when filled with Ayatan Stars. It may also be a source of Endo.",
+      "Introduced": "20",
+      "Tradable": true,
+      "Name": "Ayatan Valana Sculpture",
+      "InternalName": "/Lotus/Types/Items/FusionTreasures/OroFusexG",
+      "Link": "Ayatan Treasures"
+    },
     "Mirewinder": {
       "RetrieverModAble": true,
       "Type": "Fish",
@@ -4405,16 +4665,6 @@
       "Tradable": true,
       "InternalName": "/Lotus/Types/Items/Fish/Solaris/CorpusBothUncommonFishAItem",
       "Rarity": "Uncommon"
-    },
-    "Ayatan Valana Sculpture": {
-      "Type": "Item",
-      "Image": "AyatanValanaSculpture.png",
-      "Description": "This kinetic Orokin sculpture springs to life when filled with Ayatan Stars. It may also be a source of Endo.",
-      "Introduced": "20",
-      "Tradable": true,
-      "Name": "Ayatan Valana Sculpture",
-      "InternalName": "/Lotus/Types/Items/FusionTreasures/OroFusexG",
-      "Link": "Ayatan Treasures"
     },
     "Zealot Derelict Code": {
       "Image": "ZealotDerelictCode.png",
@@ -4481,6 +4731,18 @@
       "InternalName": "/Lotus/Types/Items/Gems/Deimos/DeimosEidolonGemAItem",
       "Introduced": "29"
     },
+    "Orokin Ballistics Matrix": {
+      "RetrieverModAble": true,
+      "Type": "Resource",
+      "Description": "A mech matrix that assists with the machine's weapon accuracy and control.\r\n\r\nLocation: Isolation Vault Bounty rewards on the Cambion Drift (Deimos), and from Enemy Necramechs found in Tier 2 Isolation Vault Bounties",
+      "Link": "Orokin Ballistics Matrix",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "OrokinBallisticsMatrix.png",
+      "Name": "Orokin Ballistics Matrix",
+      "Introduced": "29",
+      "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Necraloids/NecraloidStandingUncommonItem",
+      "ResourceBoostAble": true
+    },
     "Dracroot": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -4498,37 +4760,19 @@
       "InternalName": "/Lotus/Types/Gameplay/Duviri/Resource/DuviriPlantItemF",
       "HelminthCost": 75
     },
-    "Trachons": {
-      "Type": "Resource",
-      "Description": "An organ found on Infested Ships believed to facilitate communication within the Infested Hivemind.",
-      "Link": "Trachons",
-      "ConsumeOnBuild": false,
-      "BuildQuantity": 1,
-      "Rush": 5,
-      "BuildTime": 120,
-      "Image": "Trachons.png",
-      "Name": "Trachons",
-      "BuildPrice": 1000,
-      "Introduced": "27",
-      "Components": [
-        {
-          "Name": "Blueprint",
-          "ItemCount": 1
-        },
-        {
-          "Name": "Mutagen Sample",
-          "ItemCount": 45
-        },
-        {
-          "Name": "Nano Spores",
-          "ItemCount": 26000
-        },
-        {
-          "Name": "Plastids",
-          "ItemCount": 1500
-        }
-      ],
-      "InternalName": "/Lotus/Types/Items/RailjackMiscItems/TrachonsRailjackItem"
+    "Myxostomata": {
+      "RetrieverModAble": true,
+      "Type": "Fish",
+      "Description": "This exceptionally rare breed of fish is almost extinct, as its gilded Orokin flesh has a special savor for predators. It warily conceals itself in caves.\r\n\r\nLocation: Cambion Drift (Deimos), Cave Hotspot during Vome cycle with Processed Vome Residue as bait, using Spari / Ebisu fishing spear.",
+      "Link": "Myxostomata",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "Myxostomata.png",
+      "Name": "Myxostomata",
+      "Introduced": "29",
+      "ResourceBoostAble": true,
+      "Tradable": true,
+      "InternalName": "/Lotus/Types/Items/Fish/Deimos/OrokinLegendaryAFishItem",
+      "Rarity": "Rare"
     },
     "Tubercular Gill System": {
       "RetrieverModAble": false,
@@ -4545,20 +4789,6 @@
       "ResourceBoostAble": false,
       "InternalName": "/Lotus/Types/Items/Fish/Deimos/FishParts/DeimosGenericOrokinFishPartItem",
       "Introduced": "29"
-    },
-    "Myxostomata": {
-      "RetrieverModAble": true,
-      "Type": "Fish",
-      "Description": "This exceptionally rare breed of fish is almost extinct, as its gilded Orokin flesh has a special savor for predators. It warily conceals itself in caves.\r\n\r\nLocation: Cambion Drift (Deimos), Cave Hotspot during Vome cycle with Processed Vome Residue as bait, using Spari / Ebisu fishing spear.",
-      "Link": "Myxostomata",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "Myxostomata.png",
-      "Name": "Myxostomata",
-      "Introduced": "29",
-      "ResourceBoostAble": true,
-      "Tradable": true,
-      "InternalName": "/Lotus/Types/Items/Fish/Deimos/OrokinLegendaryAFishItem",
-      "Rarity": "Rare"
     },
     "/Lotus/Language/Relayreconstruction/Relayreconphase2clanitemname": {
       "Image": "LotusLanguageRelayreconstructionRelayreconphase2clanitemname.png",
@@ -4614,32 +4844,6 @@
       ],
       "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Mechs/NecromechPartEngineItem"
     },
-    "Rush Repair Drone": {
-      "Image": "RushRepairDrone.png",
-      "Description": "This single-use item instantly repairs a damaged component or armament in the Dry Dock.",
-      "Introduced": "27",
-      "Type": "Item",
-      "Name": "Rush Repair Drone",
-      "InternalName": "/Lotus/Types/Items/MiscItems/InstantSalvageRepairItem",
-      "Link": "Rush Repair Drone"
-    },
-    "Rune Marrow": {
-      "RetrieverModAble": false,
-      "Type": "Resource",
-      "Description": "Rune Marrow erupts from Duviri's core.\r\n\r\nLocation: The Undercroft in Duviri",
-      "Link": "Rune Marrow",
-      "ContainerImage": "RunicCompactDecoration.png",
-      "HelminthCategory": "Bile",
-      "ResourceDropChanceBoostAble": false,
-      "BountifulHarvestAble": true,
-      "Image": "RuneMarrow.png",
-      "Name": "Rune Marrow",
-      "Introduced": "33",
-      "ResourceBoostAble": true,
-      "Rarity": "Uncommon",
-      "InternalName": "/Lotus/Types/Gameplay/Duviri/Resource/DuviriFractalItem",
-      "HelminthCost": 75
-    },
     "Voidrig Capsule": {
       "Type": "Resource",
       "Description": "Capsule component for the VOIDRIG Necramech.",
@@ -4676,6 +4880,32 @@
       ],
       "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Mechs/NecromechPartSystemsItem"
     },
+    "Rush Repair Drone": {
+      "Image": "RushRepairDrone.png",
+      "Description": "This single-use item instantly repairs a damaged component or armament in the Dry Dock.",
+      "Introduced": "27",
+      "Type": "Item",
+      "Name": "Rush Repair Drone",
+      "InternalName": "/Lotus/Types/Items/MiscItems/InstantSalvageRepairItem",
+      "Link": "Rush Repair Drone"
+    },
+    "Rune Marrow": {
+      "RetrieverModAble": false,
+      "Type": "Resource",
+      "Description": "Rune Marrow erupts from Duviri's core.\r\n\r\nLocation: The Undercroft in Duviri",
+      "Link": "Rune Marrow",
+      "ContainerImage": "RunicCompactDecoration.png",
+      "HelminthCategory": "Bile",
+      "ResourceDropChanceBoostAble": false,
+      "BountifulHarvestAble": true,
+      "Image": "RuneMarrow.png",
+      "Name": "Rune Marrow",
+      "Introduced": "33",
+      "ResourceBoostAble": true,
+      "Rarity": "Uncommon",
+      "InternalName": "/Lotus/Types/Gameplay/Duviri/Resource/DuviriFractalItem",
+      "HelminthCost": 75
+    },
     "Voidplume Vane": {
       "Type": "Resource",
       "Description": "A metallic plume from a Void Angel's wing.\r\n\r\nLocation: Zariman",
@@ -4706,19 +4936,6 @@
       "InternalName": "/Lotus/Types/Gameplay/Zariman/Resources/ZarimanDogTagBounty",
       "Introduced": "31.5"
     },
-    "Fish Scales": {
-      "RetrieverModAble": false,
-      "Type": "Fish Part",
-      "Description": "A material used in tailoring clothes and cultivating synthetics.\r\n\r\nSource: Cut from all Plains of Eidolon Fish via Fisher Hai-Luk in Cetus (Earth).",
-      "Link": "Fish Scales",
-      "ResourceDropChanceBoostAble": false,
-      "SellPrice": 100,
-      "Image": "FishScales.png",
-      "Name": "Fish Scales",
-      "Introduced": "22",
-      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/EidolonFishScalesItem",
-      "ResourceBoostAble": false
-    },
     "Voidplume Pinion": {
       "Type": "Resource",
       "Description": "A Void Angel's living feather, ripped out in combat.\r\n\r\nLocation: Zariman",
@@ -4732,6 +4949,34 @@
       "Tradable": false,
       "Rarity": "Rare",
       "InternalName": "/Lotus/Types/Gameplay/Zariman/Resources/VoidAngelItem",
+      "Introduced": "31.5"
+    },
+    "Fish Scales": {
+      "RetrieverModAble": false,
+      "Type": "Fish Part",
+      "Description": "A material used in tailoring clothes and cultivating synthetics.\r\n\r\nSource: Cut from all Plains of Eidolon Fish via Fisher Hai-Luk in Cetus (Earth).",
+      "Link": "Fish Scales",
+      "ResourceDropChanceBoostAble": false,
+      "SellPrice": 100,
+      "Image": "FishScales.png",
+      "Name": "Fish Scales",
+      "Introduced": "22",
+      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/EidolonFishScalesItem",
+      "ResourceBoostAble": false
+    },
+    "Voidplume Crest": {
+      "Type": "Resource",
+      "Description": "The fine plumes from a Void Angel's crown.\r\n\r\nLocation: Zariman",
+      "Link": "Voidplume Crest",
+      "Image": "VoidplumeCrest.png",
+      "Name": "Voidplume Crest",
+      "Amount": [
+        1,
+        1
+      ],
+      "Tradable": false,
+      "Rarity": "Rare",
+      "InternalName": "/Lotus/Types/Gameplay/Zariman/Resources/ZarimanDogTagRare",
       "Introduced": "31.5"
     },
     "Poxi Antigen": {
@@ -4774,21 +5019,6 @@
       "InternalName": "/Lotus/Types/Restoratives/ClanTeamAmmoTotem",
       "Link": "Squad Ammo Restore"
     },
-    "Voidplume Crest": {
-      "Type": "Resource",
-      "Description": "The fine plumes from a Void Angel's crown.\r\n\r\nLocation: Zariman",
-      "Link": "Voidplume Crest",
-      "Image": "VoidplumeCrest.png",
-      "Name": "Voidplume Crest",
-      "Amount": [
-        1,
-        1
-      ],
-      "Tradable": false,
-      "Rarity": "Rare",
-      "InternalName": "/Lotus/Types/Gameplay/Zariman/Resources/ZarimanDogTagRare",
-      "Introduced": "31.5"
-    },
     "Void Traces": {
       "RetrieverModAble": true,
       "Type": "Resource",
@@ -4810,6 +5040,22 @@
       "Name": "Volt Systems",
       "InternalName": "/Lotus/Types/Recipes/WarframeRecipes/VOLTSystemsComponent",
       "Link": "Volt"
+    },
+    "Vitus Essence": {
+      "RetrieverModAble": true,
+      "Type": "Resource",
+      "Description": "Awarded by the Arbiters of Hexis to the few Tenno capable of surviving Arbitration.\r\n\r\nLocation: Arbitration Missions",
+      "Link": "Vitus Essence",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "VitusEssence.png",
+      "Name": "Vitus Essence",
+      "Amount": [
+        1,
+        1
+      ],
+      "ResourceBoostAble": true,
+      "InternalName": "/Lotus/Types/Items/MiscItems/Elitium",
+      "Introduced": "23.10"
     },
     "Shelter Debt-Bond": {
       "RetrieverModAble": true,
@@ -4848,21 +5094,17 @@
       "InternalName": "/Lotus/Types/Keys/TestKeyErisBoss",
       "Link": "Jordas Golem"
     },
-    "Vitus Essence": {
-      "RetrieverModAble": true,
+    "Vestigial Motes": {
+      "RetrieverModAble": false,
       "Type": "Resource",
-      "Description": "Awarded by the Arbiters of Hexis to the few Tenno capable of surviving Arbitration.\r\n\r\nLocation: Arbitration Missions",
-      "Link": "Vitus Essence",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "VitusEssence.png",
-      "Name": "Vitus Essence",
-      "Amount": [
-        1,
-        1
-      ],
-      "ResourceBoostAble": true,
-      "InternalName": "/Lotus/Types/Items/MiscItems/Elitium",
-      "Introduced": "23.10"
+      "Description": "Remnants of Jade's light. Echoes of her power.\r\n\r\nObtained from Ascension missions on Brutus, Uranus.",
+      "Link": "Vestigial Motes",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "VestigialMotes.png",
+      "Name": "Vestigial Motes",
+      "Introduced": "36",
+      "InternalName": "/Lotus/Types/Gameplay/JadeShadows/Resources/AscensionResourceItem",
+      "ResourceBoostAble": false
     },
     "Gallos Rods": {
       "Description": "Antimatter fuel cell that powers the Grineer Ships.\r\n\r\nLocation: Railjack missions in Earth, Saturn, and Veil Proximas",
@@ -4918,17 +5160,15 @@
       "InternalName": "/Lotus/Types/Items/Eidolon/AnimalTagCondrocRare",
       "ResourceBoostAble": true
     },
-    "Vestigial Motes": {
-      "RetrieverModAble": false,
-      "Type": "Resource",
-      "Description": "Remnants of Jade's light. Echoes of her power.\r\n\r\nObtained from Ascension missions on Brutus, Uranus.",
-      "Link": "Vestigial Motes",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "VestigialMotes.png",
-      "Name": "Vestigial Motes",
-      "Introduced": "36",
-      "InternalName": "/Lotus/Types/Gameplay/JadeShadows/Resources/AscensionResourceItem",
-      "ResourceBoostAble": false
+    "Azure Archon Shard": {
+      "Type": "Item",
+      "Image": "AzureArchonShard.png",
+      "Description": "A source of anti-entropic radiation ideal for empowering synthetic lifeforms, most notably Archons and Warframes.",
+      "Introduced": "32",
+      "Tradable": false,
+      "Name": "Azure Archon Shard",
+      "InternalName": "/Lotus/Types/Gameplay/NarmerSorties/ArchonCrystalBoreal",
+      "Link": "Azure Archon Shard"
     },
     "Brilliant Eidolon Shard": {
       "RetrieverModAble": false,
@@ -4945,26 +5185,6 @@
       "ResourceBoostAble": false,
       "InternalName": "/Lotus/Types/Gameplay/Eidolon/Resources/SentientShards/SentientShardBrilliantItem",
       "Introduced": "22.12"
-    },
-    "Azure Archon Shard": {
-      "Type": "Item",
-      "Image": "AzureArchonShard.png",
-      "Description": "A source of anti-entropic radiation ideal for empowering synthetic lifeforms, most notably Archons and Warframes.",
-      "Introduced": "32",
-      "Tradable": false,
-      "Name": "Azure Archon Shard",
-      "InternalName": "/Lotus/Types/Gameplay/NarmerSorties/ArchonCrystalBoreal",
-      "Link": "Azure Archon Shard"
-    },
-    "Nutrio Incubator Upgrade Segment": {
-      "Type": "Component",
-      "Image": "NutrioIncubatorUpgradeSegment.png",
-      "Description": "Upgrades the Orbiter's Incubator with the following features:\r\n\r\n- Regress genetic aging of mature companions\r\n- Egg incubation reduced by a day",
-      "Introduced": "17",
-      "Tradable": false,
-      "Name": "Nutrio Incubator Upgrade Segment",
-      "InternalName": "/Lotus/Types/Items/ShipFeatureItems/GeneticFoundryUpgradeFeatureItem",
-      "Link": "Nutrio Incubator Upgrade Segment"
     },
     "Veridos": {
       "RetrieverModAble": true,
@@ -4987,6 +5207,16 @@
       "InternalName": "/Lotus/Types/Items/Gems/Eidolon/UncommonGemAItem",
       "Introduced": "22"
     },
+    "Nutrio Incubator Upgrade Segment": {
+      "Type": "Component",
+      "Image": "NutrioIncubatorUpgradeSegment.png",
+      "Description": "Upgrades the Orbiter's Incubator with the following features:\r\n\r\n- Regress genetic aging of mature companions\r\n- Egg incubation reduced by a day",
+      "Introduced": "17",
+      "Tradable": false,
+      "Name": "Nutrio Incubator Upgrade Segment",
+      "InternalName": "/Lotus/Types/Items/ShipFeatureItems/GeneticFoundryUpgradeFeatureItem",
+      "Link": "Nutrio Incubator Upgrade Segment"
+    },
     "Venerol": {
       "RetrieverModAble": true,
       "ItemCount": 20,
@@ -5008,15 +5238,6 @@
       "Rarity": "Uncommon",
       "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisUncommonOreItem",
       "Introduced": "24"
-    },
-    "Force Specter Regiment": {
-      "Image": "ForceSpecterRegiment.png",
-      "Description": "An army composed of force-level Specter clones to be used in defense of the clan's Solar Rail. This Specter army will persist for three conflicts.",
-      "Introduced": "14",
-      "Type": "Resource",
-      "Name": "Force Specter Regiment",
-      "InternalName": "/Lotus/Types/Game/SpectreArmies/GoldSpectreArmy",
-      "Link": "Specter Regiment"
     },
     "Venerdo Alloy": {
       "ItemCount": 40,
@@ -5069,6 +5290,25 @@
         }
       ],
       "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisUncommonOreAAlloyItem"
+    },
+    "Force Specter Regiment": {
+      "Image": "ForceSpecterRegiment.png",
+      "Description": "An army composed of force-level Specter clones to be used in defense of the clan's Solar Rail. This Specter army will persist for three conflicts.",
+      "Introduced": "14",
+      "Type": "Resource",
+      "Name": "Force Specter Regiment",
+      "InternalName": "/Lotus/Types/Game/SpectreArmies/GoldSpectreArmy",
+      "Link": "Specter Regiment"
+    },
+    "7 Day Resource Booster": {
+      "Type": "Booster",
+      "Image": "7DayResourceBooster.png",
+      "Description": "Doubles the amount of resources you get from pickups.",
+      "Introduced": "Vanilla",
+      "Tradable": false,
+      "Name": "7 Day Resource Booster",
+      "InternalName": "/Lotus/Types/StoreItems/Boosters/ResourceAmount7DayStoreItem",
+      "Link": "Resource Booster"
     },
     "Proof Fragment": {
       "Type": "Resource",
@@ -5135,36 +5375,16 @@
       "InternalName": "/Lotus/Types/Items/Eidolon/AnimalTagVampireKavatRare",
       "ResourceBoostAble": true
     },
-    "7 Day Resource Booster": {
-      "Type": "Booster",
-      "Image": "7DayResourceBooster.png",
-      "Description": "Doubles the amount of resources you get from pickups.",
-      "Introduced": "Vanilla",
-      "Tradable": false,
-      "Name": "7 Day Resource Booster",
-      "InternalName": "/Lotus/Types/StoreItems/Boosters/ResourceAmount7DayStoreItem",
-      "Link": "Resource Booster"
-    },
-    "River Blue Pigment": {
-      "Type": "Pigment",
-      "Description": "River Blue pigments drop from the following enemies:\nSeeker",
-      "Link": "Pigment",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "PigmentRiverBlue.png",
-      "Name": "River Blue Pigment",
-      "Introduced": "15.6",
-      "InternalName": "",
-      "ResourceBoostAble": true
-    },
-    "Subterranean Pobber Tag": {
+    "Murkray Liver": {
       "RetrieverModAble": true,
-      "Type": "Conservation",
-      "Description": "For saving a specimen of this subspecies.",
+      "Type": "Fish Part",
+      "Description": "An ingredient used in Ostron cooking and medicine.\r\n\r\nSource: Cut from Murkray fish via Fisher Hai-Luk in Cetus (Earth). Catch Murkray in Plains of Eidolon ocean hotspots at any time of day using Murkray Bait. Also drops from Thumpers in the Plains of Eidolon.",
+      "Link": "Murkray Liver",
       "ResourceDropChanceBoostAble": false,
-      "Image": "SubterraneanPobberTag.png",
-      "Name": "Subterranean Pobber Tag",
-      "Introduced": "24",
-      "InternalName": "/Lotus/Types/Items/Solaris/AnimalTagPobbersRare",
+      "Image": "MurkrayLiver.png",
+      "Name": "Murkray Liver",
+      "Introduced": "22",
+      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/BothRareFishAPartItem",
       "ResourceBoostAble": true
     },
     "Tromyzon Entroplasma": {
@@ -5182,6 +5402,29 @@
       "ResourceBoostAble": true,
       "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/OrokinFishEntroplasmaItem",
       "Introduced": "24"
+    },
+    "Subterranean Pobber Tag": {
+      "RetrieverModAble": true,
+      "Type": "Conservation",
+      "Description": "For saving a specimen of this subspecies.",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "SubterraneanPobberTag.png",
+      "Name": "Subterranean Pobber Tag",
+      "Introduced": "24",
+      "InternalName": "/Lotus/Types/Items/Solaris/AnimalTagPobbersRare",
+      "ResourceBoostAble": true
+    },
+    "Burrowing Cryptilex Tag": {
+      "RetrieverModAble": true,
+      "Type": "Conservation",
+      "Description": "For saving a specimen of this species.",
+      "Link": "Conservation#Cryptilex",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "BurrowingCryptilexTag.png",
+      "Name": "Burrowing Cryptilex Tag",
+      "Introduced": "29",
+      "InternalName": "/Lotus/Types/Items/Deimos/AnimalTagInfestedMaggotCommon",
+      "ResourceBoostAble": true
     },
     "Extinguished Dragon Key": {
       "Type": "Gear",
@@ -5219,17 +5462,27 @@
       "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/CorpusFishAnoscopicSensorItem",
       "Introduced": "24"
     },
-    "Burrowing Cryptilex Tag": {
+    "Travoride": {
       "RetrieverModAble": true,
-      "Type": "Conservation",
-      "Description": "For saving a specimen of this species.",
-      "Link": "Conservation#Cryptilex",
+      "ItemCount": 20,
+      "Description": "A mineral hardened by the crushing pressure of the Venusian atmosphere.\r\n\r\nLocation: Orb Vallis (Venus) from Red Mining Veins and Resource Containers",
+      "Link": "Travoride",
+      "Parents": [
+        "Adramal Alloy",
+        "Travocyte Alloy"
+      ],
       "ResourceDropChanceBoostAble": false,
-      "Image": "BurrowingCryptilexTag.png",
-      "Name": "Burrowing Cryptilex Tag",
-      "Introduced": "29",
-      "InternalName": "/Lotus/Types/Items/Deimos/AnimalTagInfestedMaggotCommon",
-      "ResourceBoostAble": true
+      "ResourceBoostAble": true,
+      "Image": "Travoride.png",
+      "Name": "Travoride",
+      "Amount": [
+        5,
+        10
+      ],
+      "Type": "Ore",
+      "Rarity": "Common",
+      "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisCommonOreAItem",
+      "Introduced": "24"
     },
     "Tiametrite": {
       "RetrieverModAble": true,
@@ -5252,27 +5505,41 @@
       "InternalName": "/Lotus/Types/Items/Gems/Deimos/DeimosCommonGemAItem",
       "Introduced": "29"
     },
-    "Travoride": {
-      "RetrieverModAble": true,
-      "ItemCount": 20,
-      "Description": "A mineral hardened by the crushing pressure of the Venusian atmosphere.\r\n\r\nLocation: Orb Vallis (Venus) from Red Mining Veins and Resource Containers",
-      "Link": "Travoride",
-      "Parents": [
-        "Adramal Alloy",
-        "Travocyte Alloy"
-      ],
-      "ResourceDropChanceBoostAble": false,
-      "ResourceBoostAble": true,
-      "Image": "Travoride.png",
-      "Name": "Travoride",
-      "Amount": [
-        5,
-        10
-      ],
+    "Travocyte Alloy": {
+      "ItemCount": 30,
+      "Description": "A compound formed from Travoride.\r\n\r\nBlueprint sold by Smokefinger in Fortuna on Venus.",
+      "Link": "Travocyte Alloy",
+      "ConsumeOnBuild": false,
       "Type": "Ore",
-      "Rarity": "Common",
-      "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisCommonOreAItem",
-      "Introduced": "24"
+      "BuildQuantity": 20,
+      "Rush": 5,
+      "BuildTime": 60,
+      "Image": "TravocyteAlloy.png",
+      "Name": "Travocyte Alloy",
+      "BuildPrice": 1000,
+      "Parents": [
+        "Sunpoint Plasma Drill"
+      ],
+      "Introduced": "24",
+      "Components": [
+        {
+          "Name": "Blueprint",
+          "ItemCount": 1
+        },
+        {
+          "Name": "Plastids",
+          "ItemCount": 100
+        },
+        {
+          "Name": "Salvage",
+          "ItemCount": 500
+        },
+        {
+          "Name": "Travoride",
+          "ItemCount": 20
+        }
+      ],
+      "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisCommonOreAAlloyItem"
     },
     "Steel Essence": {
       "RetrieverModAble": true,
@@ -5327,42 +5594,6 @@
       "InternalName": "/Lotus/Types/Gameplay/NarmerSorties/ArchonCrystalGreenMythic",
       "Link": "Emerald Archon Shard"
     },
-    "Travocyte Alloy": {
-      "ItemCount": 30,
-      "Description": "A compound formed from Travoride.\r\n\r\nBlueprint sold by Smokefinger in Fortuna on Venus.",
-      "Link": "Travocyte Alloy",
-      "ConsumeOnBuild": false,
-      "Type": "Ore",
-      "BuildQuantity": 20,
-      "Rush": 5,
-      "BuildTime": 60,
-      "Image": "TravocyteAlloy.png",
-      "Name": "Travocyte Alloy",
-      "BuildPrice": 1000,
-      "Parents": [
-        "Sunpoint Plasma Drill"
-      ],
-      "Introduced": "24",
-      "Components": [
-        {
-          "Name": "Blueprint",
-          "ItemCount": 1
-        },
-        {
-          "Name": "Plastids",
-          "ItemCount": 100
-        },
-        {
-          "Name": "Salvage",
-          "ItemCount": 500
-        },
-        {
-          "Name": "Travoride",
-          "ItemCount": 20
-        }
-      ],
-      "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisCommonOreAAlloyItem"
-    },
     "Trapezium Xenorhast": {
       "ItemCount": 10,
       "Description": "Facets gleam with the un-light of the Void.\r\n\r\nBlueprint sold by Otak in the Necralisk on Deimos.",
@@ -5407,6 +5638,38 @@
       "Introduced": "29",
       "InternalName": "/Lotus/Types/Items/Deimos/AnimalTagInfestedMaggotRare",
       "ResourceBoostAble": true
+    },
+    "Trachons": {
+      "Type": "Resource",
+      "Description": "An organ found on Infested Ships believed to facilitate communication within the Infested Hivemind.",
+      "Link": "Trachons",
+      "ConsumeOnBuild": false,
+      "BuildQuantity": 1,
+      "Rush": 5,
+      "BuildTime": 120,
+      "Image": "Trachons.png",
+      "Name": "Trachons",
+      "BuildPrice": 1000,
+      "Introduced": "27",
+      "Components": [
+        {
+          "Name": "Blueprint",
+          "ItemCount": 1
+        },
+        {
+          "Name": "Mutagen Sample",
+          "ItemCount": 45
+        },
+        {
+          "Name": "Nano Spores",
+          "ItemCount": 26000
+        },
+        {
+          "Name": "Plastids",
+          "ItemCount": 1500
+        }
+      ],
+      "InternalName": "/Lotus/Types/Items/RailjackMiscItems/TrachonsRailjackItem"
     },
     "Dera Incarnon Genesis": {
       "Image": "DeraIncarnonGenesis.png",
@@ -5469,26 +5732,31 @@
       "InternalName": "/Lotus/Types/Gameplay/NarmerSorties/ArchonCrystalVioletMythic",
       "Link": "Violet Archon Shard"
     },
-    "Orokin Cell": {
+    "Sunlight Threshcone": {
       "RetrieverModAble": true,
-      "Type": "Resource",
-      "Description": "Ancient energy cell from the Orokin era.\r\n\r\nLocation: Ceres, Saturn, and Deimos",
-      "Link": "Orokin Cell",
-      "ContainerImage": "OrokinCellContainer.png",
-      "ResourceDropChanceBoostAble": true,
-      "HelminthCategory": "Synthetics",
+      "ItemCount": 15,
+      "Description": "This common plant can only be found during the day. \r\n\r\nLocation: Obtained by gathering Sunlight Threshcone plants that grow on Earth",
+      "Link": "Sunlight Threshcone",
+      "Parents": [
+        "Beryl Antitoxin",
+        "Citrine Antitoxin",
+        "Health Restore (Large)",
+        "Nightfall Apothic"
+      ],
+      "ResourceDropChanceBoostAble": false,
+      "HelminthCategory": "Biotics",
       "ResourceBoostAble": true,
       "HelminthGain": 0.3,
-      "Image": "OrokinCell.png",
-      "Name": "Orokin Cell",
+      "Image": "SunlightThreshcone.png",
+      "Name": "Sunlight Threshcone",
       "Amount": [
         1,
         1
       ],
-      "Rarity": "Rare",
-      "Introduced": "Vanilla",
-      "InternalName": "/Lotus/Types/Items/MiscItems/OrokinCell",
-      "HelminthCost": 15
+      "Type": "Plant",
+      "Introduced": "11.5",
+      "InternalName": "/Lotus/Types/Items/Plants/MiscItems/CommonDayPlantItem",
+      "HelminthCost": 8
     },
     "Trade": {
       "Type": "Currency",
@@ -5576,19 +5844,21 @@
       "InternalName": "/Lotus/Types/Restoratives/Consumable/Toxins/RareAntitoxin",
       "Link": "Antitoxin (Gear)#Lapis"
     },
-    "Mawfish": {
+    "Tink Dissipator Coil": {
       "RetrieverModAble": true,
-      "Type": "Fish",
-      "Description": "Its gaping maw allows it to scoop up smaller fish as it swims by them.\r\n\r\nLocation: Plains of Eidolon (Earth), Lake during Day with Peppered Bait, using Lanzo / Tulok / Peram fishing spear.",
-      "Link": "Mawfish",
+      "Type": "Fish Part",
+      "Description": "Discharges excess heat and energy through the casing.\r\n\r\nSource: Dismantled from Tink servofish via The Business in Fortuna (Venus). Catch Tink in Orb Vallis ponds during Cold weather.",
+      "Link": "Tink Dissipator Coil",
       "ResourceDropChanceBoostAble": false,
-      "Image": "Mawfish.png",
-      "Name": "Mawfish",
-      "Introduced": "22",
+      "Image": "TinkDissipatorCoil.png",
+      "Name": "Tink Dissipator Coil",
+      "Amount": [
+        1,
+        1
+      ],
       "ResourceBoostAble": true,
-      "Tradable": true,
-      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/DayCommonFishAItem",
-      "Rarity": "Common"
+      "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/SolarisFishDissipatorCoilItem",
+      "Introduced": "24"
     },
     "Sisters of Parvos Token": {
       "Type": "Resource",
@@ -5609,22 +5879,6 @@
       "Name": "Bleeding Dragon Key",
       "InternalName": "/Lotus/Types/Restoratives/Upgraded/HealthDebuffKey",
       "Link": "Bleeding Dragon Key"
-    },
-    "Tink Dissipator Coil": {
-      "RetrieverModAble": true,
-      "Type": "Fish Part",
-      "Description": "Discharges excess heat and energy through the casing.\r\n\r\nSource: Dismantled from Tink servofish via The Business in Fortuna (Venus). Catch Tink in Orb Vallis ponds during Cold weather.",
-      "Link": "Tink Dissipator Coil",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "TinkDissipatorCoil.png",
-      "Name": "Tink Dissipator Coil",
-      "Amount": [
-        1,
-        1
-      ],
-      "ResourceBoostAble": true,
-      "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/SolarisFishDissipatorCoilItem",
-      "Introduced": "24"
     },
     "Ticor Plate": {
       "RetrieverModAble": true,
@@ -5683,29 +5937,6 @@
       "InternalName": "/Lotus/Types/Items/MiscItems/ConcentratedGas",
       "HelminthCost": 300
     },
-    "Argon Purple Pigment": {
-      "Type": "Pigment",
-      "Description": "Argon Purple pigments drop from the following enemies:\nLua Thrax Legatus",
-      "Link": "Pigment",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "PigmentArgonPurple.png",
-      "Name": "Argon Purple Pigment",
-      "Introduced": "33",
-      "InternalName": "",
-      "ResourceBoostAble": true
-    },
-    "Cuthol Tendrils": {
-      "RetrieverModAble": true,
-      "Type": "Fish Part",
-      "Description": "Ostrons extract the toxin and apply it to their weapons when hunting animals.\r\n\r\nSource: Cut from Cuthol fish via Fisher Hai-Luk in Cetus (Earth). Catch Cuthol in Plains of Eidolon pond hotspots at Night. Also drops from Thumpers in the Plains of Eidolon.",
-      "Link": "Cuthol Tendrils",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "CutholTendrils.png",
-      "Name": "Cuthol Tendrils",
-      "Introduced": "22",
-      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/NightRareFishBPartItem",
-      "ResourceBoostAble": true
-    },
     "Hespazym Alloy": {
       "ItemCount": 50,
       "Description": "A compound formed from Hesperon.\r\n\r\nBlueprint sold by Smokefinger in Fortuna on Venus.",
@@ -5752,6 +5983,50 @@
         }
       ],
       "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisRareOreAAlloyItem"
+    },
+    "Argon Purple Pigment": {
+      "Type": "Pigment",
+      "Description": "Argon Purple pigments drop from the following enemies:\nLua Thrax Legatus",
+      "Link": "Pigment",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "PigmentArgonPurple.png",
+      "Name": "Argon Purple Pigment",
+      "Introduced": "33",
+      "InternalName": "",
+      "ResourceBoostAble": true
+    },
+    "Cuthol Tendrils": {
+      "RetrieverModAble": true,
+      "Type": "Fish Part",
+      "Description": "Ostrons extract the toxin and apply it to their weapons when hunting animals.\r\n\r\nSource: Cut from Cuthol fish via Fisher Hai-Luk in Cetus (Earth). Catch Cuthol in Plains of Eidolon pond hotspots at Night. Also drops from Thumpers in the Plains of Eidolon.",
+      "Link": "Cuthol Tendrils",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "CutholTendrils.png",
+      "Name": "Cuthol Tendrils",
+      "Introduced": "22",
+      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/NightRareFishBPartItem",
+      "ResourceBoostAble": true
+    },
+    "Thaumica": {
+      "RetrieverModAble": true,
+      "ItemCount": 20,
+      "Description": "Can be molded by the Infestation but remains resistant to it.\r\n\r\nLocation: Cambion Drift (Deimos) from Yellow Mining Lesions, Requiem Obelisks, and Spitia Infested Cysts.",
+      "Link": "Thaumica",
+      "Parents": [
+        "Thaumic Distillate"
+      ],
+      "ResourceDropChanceBoostAble": false,
+      "ResourceBoostAble": true,
+      "Image": "Thaumica.png",
+      "Name": "Thaumica",
+      "Amount": [
+        3,
+        6
+      ],
+      "Type": "Ore",
+      "Rarity": "Rare",
+      "InternalName": "/Lotus/Types/Items/Gems/Deimos/DeimosRareOreAItem",
+      "Introduced": "29"
     },
     "Splendid Mergoo Tag": {
       "RetrieverModAble": true,
@@ -5823,27 +6098,6 @@
       "InternalName": "/Lotus/Types/Items/Plants/MiscItems/UnCommonNightPlantItem",
       "HelminthCost": 8
     },
-    "Thaumica": {
-      "RetrieverModAble": true,
-      "ItemCount": 20,
-      "Description": "Can be molded by the Infestation but remains resistant to it.\r\n\r\nLocation: Cambion Drift (Deimos) from Yellow Mining Lesions, Requiem Obelisks, and Spitia Infested Cysts.",
-      "Link": "Thaumica",
-      "Parents": [
-        "Thaumic Distillate"
-      ],
-      "ResourceDropChanceBoostAble": false,
-      "ResourceBoostAble": true,
-      "Image": "Thaumica.png",
-      "Name": "Thaumica",
-      "Amount": [
-        3,
-        6
-      ],
-      "Type": "Ore",
-      "Rarity": "Rare",
-      "InternalName": "/Lotus/Types/Items/Gems/Deimos/DeimosRareOreAItem",
-      "Introduced": "29"
-    },
     "Tharsis Brown Pigment": {
       "Type": "Pigment",
       "Description": "Tharsis Brown pigments drop from the following enemies:\nBallista",
@@ -5854,16 +6108,6 @@
       "Introduced": "15.6",
       "InternalName": "",
       "ResourceBoostAble": true
-    },
-    "Exilus Warframe Adapter": {
-      "Type": "Item",
-      "Image": "ExilusWarframeAdapter.png",
-      "Description": "Fuses with a Warframe to unlock the Exilus Mod Slot.",
-      "Introduced": "17",
-      "Tradable": false,
-      "Name": "Exilus Warframe Adapter",
-      "InternalName": "/Lotus/Types/Items/MiscItems/UtilityUnlocker",
-      "Link": "Exilus Warframe Adapter"
     },
     "Thorny Bolarola Tag": {
       "RetrieverModAble": true,
@@ -5876,9 +6120,30 @@
       "InternalName": "/Lotus/Types/Items/Solaris/AnimalTagBolarolaRare",
       "ResourceBoostAble": true
     },
+    "Exilus Warframe Adapter": {
+      "Type": "Item",
+      "Image": "ExilusWarframeAdapter.png",
+      "Description": "Fuses with a Warframe to unlock the Exilus Mod Slot.",
+      "Introduced": "17",
+      "Tradable": false,
+      "Name": "Exilus Warframe Adapter",
+      "InternalName": "/Lotus/Types/Items/MiscItems/UtilityUnlocker",
+      "Link": "Exilus Warframe Adapter"
+    },
+    "Tempest Brown Pigment": {
+      "Type": "Pigment",
+      "Description": "Tempest Brown pigments drop from the following enemies:\nEclipse Thrax Centurion",
+      "Link": "Pigment",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "PigmentTempestBrown.png",
+      "Name": "Tempest Brown Pigment",
+      "Introduced": "33",
+      "InternalName": "",
+      "ResourceBoostAble": true
+    },
     "Mutagen Sample": {
       "ItemCount": 10,
-      "Description": "These samples could advance our knowledge of biological research.\r\n\r\nLocation: Eris and Deimos",
+      "Description": "These samples could advance our knowledge of biological research.\r\n\r\nLocation: Eris Mortem and Deimos",
       "Parents": [
         "Bracoid",
         "Mutagen Mass",
@@ -5902,17 +6167,6 @@
       "ResourceBoostAble": true,
       "Introduced": "8"
     },
-    "Tempest Brown Pigment": {
-      "Type": "Pigment",
-      "Description": "Tempest Brown pigments drop from the following enemies:\nEclipse Thrax Centurion",
-      "Link": "Pigment",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "PigmentTempestBrown.png",
-      "Name": "Tempest Brown Pigment",
-      "Introduced": "33",
-      "InternalName": "",
-      "ResourceBoostAble": true
-    },
     "Tellurium": {
       "RetrieverModAble": true,
       "Type": "Resource",
@@ -5932,6 +6186,27 @@
       "Introduced": "15.7.2",
       "InternalName": "/Lotus/Types/Items/MiscItems/Tellurium",
       "HelminthCost": 10
+    },
+    "Bapholite": {
+      "RetrieverModAble": true,
+      "ItemCount": 20,
+      "Description": "Malleable, owing to ingrown veins of Infestation protein.\r\n\r\nLocation: Cambion Drift (Deimos) from Yellow Mining Lesions, Rolizor Infested Cysts, and Bonus Vaults in Isolation Vault Bounties.",
+      "Link": "Bapholite",
+      "Parents": [
+        "Tempered Bapholite"
+      ],
+      "ResourceDropChanceBoostAble": false,
+      "ResourceBoostAble": true,
+      "Image": "Bapholite.png",
+      "Name": "Bapholite",
+      "Amount": [
+        5,
+        10
+      ],
+      "Type": "Ore",
+      "Rarity": "Common",
+      "InternalName": "/Lotus/Types/Items/Gems/Deimos/DeimosCommonOreBItem",
+      "Introduced": "29"
     },
     "Cortege Receiver": {
       "Type": "Resource",
@@ -5969,27 +6244,6 @@
       ],
       "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Mechs/ThanotechArchGunReceiverItem"
     },
-    "Bapholite": {
-      "RetrieverModAble": true,
-      "ItemCount": 20,
-      "Description": "Malleable, owing to ingrown veins of Infestation protein.\r\n\r\nLocation: Cambion Drift (Deimos) from Yellow Mining Lesions, Rolizor Infested Cysts, and Bonus Vaults in Isolation Vault Bounties.",
-      "Link": "Bapholite",
-      "Parents": [
-        "Tempered Bapholite"
-      ],
-      "ResourceDropChanceBoostAble": false,
-      "ResourceBoostAble": true,
-      "Image": "Bapholite.png",
-      "Name": "Bapholite",
-      "Amount": [
-        5,
-        10
-      ],
-      "Type": "Ore",
-      "Rarity": "Common",
-      "InternalName": "/Lotus/Types/Items/Gems/Deimos/DeimosCommonOreBItem",
-      "Introduced": "29"
-    },
     "Tasoma Extract": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -6006,6 +6260,17 @@
       "Rarity": "Rare",
       "InternalName": "/Lotus/Types/Gameplay/Duviri/Resource/DuviriMushroomItem",
       "HelminthCost": 35
+    },
+    "Syrtis Orange Pigment": {
+      "Type": "Pigment",
+      "Description": "Syrtis Orange pigments drop from the following enemies:\nArid Eviscerator",
+      "Link": "Pigment",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "PigmentSyrtisOrange.png",
+      "Name": "Syrtis Orange Pigment",
+      "Introduced": "15.6",
+      "InternalName": "",
+      "ResourceBoostAble": true
     },
     "30 Day Affinity Booster": {
       "Type": "Booster",
@@ -6056,17 +6321,6 @@
       "InternalName": "/Lotus/Types/Restoratives/Consumable/GoldSpectre",
       "Link": "Specter (Tenno)"
     },
-    "Syrtis Orange Pigment": {
-      "Type": "Pigment",
-      "Description": "Syrtis Orange pigments drop from the following enemies:\nArid Eviscerator",
-      "Link": "Pigment",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "PigmentSyrtisOrange.png",
-      "Name": "Syrtis Orange Pigment",
-      "Introduced": "15.6",
-      "InternalName": "",
-      "ResourceBoostAble": true
-    },
     "Synthula": {
       "Image": "Synthula.png",
       "Description": "Distilled fuel for stims.",
@@ -6076,21 +6330,28 @@
       "InternalName": "/Lotus/Types/Items/MiscItems/Eventium",
       "Link": "Synthula"
     },
-    "Synthetic Eidolon Shard": {
-      "RetrieverModAble": false,
+    "Fornax Alliance Ace Card": {
+      "Image": "FornaxAlliancePortauAce.png",
+      "Description": "The Ace of Moons. Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nLocation: Tau (Fornax)",
+      "Introduced": "45",
       "Type": "Resource",
-      "Description": "Elite Sanctuary Onslaught, Rotation B gives 1 @ 8.43%\r\nSanctuary Onslaught, Rotation A gives 1 @ 7.14%\r\nSanctuary Onslaught, Rotation B gives 1 @ 7.14%",
-      "Link": "Synthetic Eidolon Shard",
+      "Name": "Fornax Alliance Ace Card",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagAce",
+      "Link": "Fornax Alliance Ace Card"
+    },
+    "Mawfish": {
+      "RetrieverModAble": true,
+      "Type": "Fish",
+      "Description": "Its gaping maw allows it to scoop up smaller fish as it swims by them.\r\n\r\nLocation: Plains of Eidolon (Earth), Lake during Day with Peppered Bait, using Lanzo / Tulok / Peram fishing spear.",
+      "Link": "Mawfish",
       "ResourceDropChanceBoostAble": false,
-      "Image": "SyntheticEidolonShard.png",
-      "Name": "Synthetic Eidolon Shard",
-      "Amount": [
-        1,
-        1
-      ],
-      "ResourceBoostAble": false,
-      "InternalName": "/Lotus/Types/Gameplay/Eidolon/Resources/SentientShards/SentientShardSynthesizedItem",
-      "Introduced": "22.18"
+      "Image": "Mawfish.png",
+      "Name": "Mawfish",
+      "Introduced": "22",
+      "ResourceBoostAble": true,
+      "Tradable": true,
+      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/DayCommonFishAItem",
+      "Rarity": "Common"
     },
     "Veiled Riven Cipher": {
       "Type": "Item",
@@ -6126,32 +6387,6 @@
       "Name": "Titanium",
       "ResourceBoostAble": true,
       "Introduced": "27"
-    },
-    "Sunlight Threshcone": {
-      "RetrieverModAble": true,
-      "ItemCount": 15,
-      "Description": "This common plant can only be found during the day. \r\n\r\nLocation: Obtained by gathering Sunlight Threshcone plants that grow on Earth",
-      "Link": "Sunlight Threshcone",
-      "Parents": [
-        "Beryl Antitoxin",
-        "Citrine Antitoxin",
-        "Health Restore (Large)",
-        "Nightfall Apothic"
-      ],
-      "ResourceDropChanceBoostAble": false,
-      "HelminthCategory": "Biotics",
-      "ResourceBoostAble": true,
-      "HelminthGain": 0.3,
-      "Image": "SunlightThreshcone.png",
-      "Name": "Sunlight Threshcone",
-      "Amount": [
-        1,
-        1
-      ],
-      "Type": "Plant",
-      "Introduced": "11.5",
-      "InternalName": "/Lotus/Types/Items/Plants/MiscItems/CommonDayPlantItem",
-      "HelminthCost": 8
     },
     "Sunlight Jadeleaf": {
       "RetrieverModAble": true,
@@ -6227,6 +6462,21 @@
       "Link": "Sirius' Swaddle Syandana",
       "Introduced": "43.0"
     },
+    "Stela": {
+      "RetrieverModAble": true,
+      "Type": "Resource",
+      "Description": "This Void-touched stone contains an ominous essence.\r\n\r\nLocation: Albrecht's Laboratories (Deimos)",
+      "Link": "Stela",
+      "ContainerImage": "MurmurSarcophage.png",
+      "HelminthCategory": "Calx",
+      "Image": "Stela.png",
+      "Name": "Stela",
+      "Introduced": "35",
+      "ResourceDropChanceBoostAble": true,
+      "ResourceBoostAble": true,
+      "InternalName": "/Lotus/Types/Gameplay/EntratiLab/Resources/MurmurItem",
+      "HelminthCost": 180
+    },
     "Horrasque Pheromone Synthesizer": {
       "Image": "HorrasquePheromoneSynthesizer.png",
       "Description": "Deploy just before using the echo-lure to increase the chance of attracting a rarer subspecies of Horrasque.",
@@ -6245,34 +6495,15 @@
       "InternalName": "/Lotus/Types/Items/SyndicateDogTags/NewLokaUncommonDogTag",
       "Link": "Syndicate Medallions"
     },
-    "Star Crimzian": {
-      "Type": "Gem",
-      "ItemCount": 6,
-      "Description": "Polished and cut to perfection.\r\n\r\nBlueprint sold by Old Man Suumbaat in Cetus on Earth.",
-      "Link": "Star Crimzian",
-      "ConsumeOnBuild": false,
-      "Tradable": true,
-      "BuildQuantity": 6,
-      "Rush": 5,
-      "BuildTime": 60,
-      "Image": "StarCrimzian.png",
-      "Name": "Star Crimzian",
-      "BuildPrice": 5000,
-      "Parents": [
-        "Bonewidow Capsule"
-      ],
-      "Introduced": "22",
-      "Components": [
-        {
-          "Name": "Blueprint",
-          "ItemCount": 1
-        },
-        {
-          "Name": "Crimzian",
-          "ItemCount": 6
-        }
-      ],
-      "InternalName": "/Lotus/Types/Items/Gems/Eidolon/RareGemACutAItem"
+    "Focus": {
+      "Type": "Currency",
+      "Image": "FocusLensFocus.png",
+      "Description": "Focus Points can be accumulated by defeating enemies with a Focus Lens installed.",
+      "Introduced": "18",
+      "Tradable": false,
+      "Name": "Focus",
+      "InternalName": "",
+      "Link": "Focus"
     },
     "On-lyne CD": {
       "RetrieverModAble": false,
@@ -6285,18 +6516,6 @@
       "Introduced": "38",
       "InternalName": "/Lotus/Types/Gameplay/1999Wf/Resources/HexDogTagAoi",
       "ResourceBoostAble": false
-    },
-    "Bile": {
-      "Type": "Resource",
-      "Description": "Helminth is able to digest all manner of miscellaneous substances, but generates a large surplus of bile in order to do so. Fortunately, this bile can be repurposed.",
-      "Link": "Helminth#Bile",
-      "HelminthCategory": "Bile",
-      "HelminthGain": 0.3,
-      "Image": "Bile.png",
-      "Name": "Bile",
-      "Introduced": "29",
-      "Rarity": "Uncommon",
-      "HelminthCost": 1
     },
     "Norg": {
       "RetrieverModAble": true,
@@ -6311,16 +6530,6 @@
       "Tradable": true,
       "InternalName": "/Lotus/Types/Items/Fish/Eidolon/NightRareFishAItem",
       "Rarity": "Rare"
-    },
-    "Crimson Archon Shard": {
-      "Type": "Item",
-      "Image": "CrimsonArchonShard.png",
-      "Description": "A source of anti-entropic radiation ideal for empowering synthetic lifeforms, most notably Archons and Warframes.",
-      "Introduced": "32",
-      "Tradable": false,
-      "Name": "Crimson Archon Shard",
-      "InternalName": "/Lotus/Types/Gameplay/NarmerSorties/ArchonCrystalAmar",
-      "Link": "Crimson Archon Shard"
     },
     "Spectral Debris": {
       "RetrieverModAble": true,
@@ -6337,6 +6546,25 @@
       "ResourceBoostAble": true,
       "InternalName": "/Lotus/Types/Items/MiscItems/SpecterParticleResidue",
       "Introduced": "30.5"
+    },
+    "Crimson Archon Shard": {
+      "Type": "Item",
+      "Image": "CrimsonArchonShard.png",
+      "Description": "A source of anti-entropic radiation ideal for empowering synthetic lifeforms, most notably Archons and Warframes.",
+      "Introduced": "32",
+      "Tradable": false,
+      "Name": "Crimson Archon Shard",
+      "InternalName": "/Lotus/Types/Gameplay/NarmerSorties/ArchonCrystalAmar",
+      "Link": "Crimson Archon Shard"
+    },
+    "Son Token": {
+      "Image": "SonToken.png",
+      "Description": "A mark of Son's respect for services rendered.\r\n\r\nObtained from Son in the Necralisk on Deimos.",
+      "Introduced": "29",
+      "Type": "Resource",
+      "Name": "Son Token",
+      "InternalName": "/Lotus/Types/Items/Deimos/EntratiFragmentCommonB",
+      "Link": "Son Token"
     },
     "Fosfor Rahd": {
       "Type": "Gear",
@@ -6367,15 +6595,6 @@
       "InternalName": "/Lotus/Types/Items/RelayRebuild/PhaseThreeAirEssence",
       "Name": "/Lotus/Language/Relayreconstruction/Relayreconphase3leftitemname"
     },
-    "Son Token": {
-      "Image": "SonToken.png",
-      "Description": "A mark of Son's respect for services rendered.\r\n\r\nObtained from Son in the Necralisk on Deimos.",
-      "Introduced": "29",
-      "Type": "Resource",
-      "Name": "Son Token",
-      "InternalName": "/Lotus/Types/Items/Deimos/EntratiFragmentCommonB",
-      "Link": "Son Token"
-    },
     "Somatic Fibers": {
       "RetrieverModAble": true,
       "Type": "Resource",
@@ -6394,6 +6613,31 @@
       "Introduced": "25.7",
       "InternalName": "/Lotus/Types/Items/MiscItems/MemoryCryptoFragment",
       "HelminthCost": 10
+    },
+    "Smooth Phasmin": {
+      "Type": "Gem",
+      "Description": "Polished and cut to perfection.\r\n\r\nBlueprint sold by Smokefinger in Fortuna on Venus.",
+      "Link": "Smooth Phasmin",
+      "ConsumeOnBuild": false,
+      "BuildQuantity": 10,
+      "Rush": 5,
+      "BuildTime": 60,
+      "Image": "SmoothPhasmin.png",
+      "Name": "Smooth Phasmin",
+      "BuildPrice": 1000,
+      "Tradable": true,
+      "Introduced": "24",
+      "Components": [
+        {
+          "Name": "Blueprint",
+          "ItemCount": 1
+        },
+        {
+          "Name": "Phasmin",
+          "ItemCount": 10
+        }
+      ],
+      "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisCommonGemACutItem"
     },
     "Affinity Booster": {
       "Type": "Booster",
@@ -6422,40 +6666,6 @@
       "InternalName": "/Lotus/Types/Game/KubrowPet/KubrowPetFood",
       "Link": "DNA Stabilizer"
     },
-    "Smooth Phasmin": {
-      "Type": "Gem",
-      "Description": "Polished and cut to perfection.\r\n\r\nBlueprint sold by Smokefinger in Fortuna on Venus.",
-      "Link": "Smooth Phasmin",
-      "ConsumeOnBuild": false,
-      "BuildQuantity": 10,
-      "Rush": 5,
-      "BuildTime": 60,
-      "Image": "SmoothPhasmin.png",
-      "Name": "Smooth Phasmin",
-      "BuildPrice": 1000,
-      "Tradable": true,
-      "Introduced": "24",
-      "Components": [
-        {
-          "Name": "Blueprint",
-          "ItemCount": 1
-        },
-        {
-          "Name": "Phasmin",
-          "ItemCount": 10
-        }
-      ],
-      "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisCommonGemACutItem"
-    },
-    "Anku Incarnon Genesis": {
-      "Image": "AnkuIncarnonGenesis.png",
-      "Description": "Awaken this weapon's ability to temporarily increase Range and inflict guaranteed <DT_SLASH_COLOR>Slash Status for all attacks after a successful slide attack in Incarnon Form.",
-      "Introduced": "33.6",
-      "Type": "Item",
-      "Name": "Anku Incarnon Genesis",
-      "InternalName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Melee/AnkuIncarnonUnlocker",
-      "Link": "Anku Incarnon Genesis"
-    },
     "Silphsela": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -6473,6 +6683,15 @@
       "InternalName": "/Lotus/Types/Gameplay/Duviri/Resource/DuviriPlantItemE",
       "HelminthCost": 35
     },
+    "Anku Incarnon Genesis": {
+      "Image": "AnkuIncarnonGenesis.png",
+      "Description": "Awaken this weapon's ability to temporarily increase Range and inflict guaranteed <DT_SLASH_COLOR>Slash Status for all attacks after a successful slide attack in Incarnon Form.",
+      "Introduced": "33.6",
+      "Type": "Item",
+      "Name": "Anku Incarnon Genesis",
+      "InternalName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Melee/AnkuIncarnonUnlocker",
+      "Link": "Anku Incarnon Genesis"
+    },
     "Shrill Voca": {
       "Type": "Resource",
       "Image": "ShrillVoca.png",
@@ -6482,6 +6701,18 @@
       "Name": "Shrill Voca",
       "InternalName": "/Lotus/Types/Gameplay/EntratiLab/Resources/EntratiLabDogTagCommon",
       "Link": "Shrill Voca"
+    },
+    "Sharrac Teeth": {
+      "RetrieverModAble": true,
+      "Type": "Fish Part",
+      "Description": "These will often adorn ceremonial garb or as a reagent for synthetics.\r\n\r\nSource: Cut from Sharrac fish via Fisher Hai-Luk in Cetus (Earth). Catch Sharrac in the Plains of Eidolon ocean at any time of day using Twilight Bait. Also drops from Thumpers in the Plains of Eidolon.",
+      "Link": "Sharrac Teeth",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "SharracTeeth.png",
+      "Name": "Sharrac Teeth",
+      "Introduced": "22",
+      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/BothUncommonFishAPartItem",
+      "ResourceBoostAble": true
     },
     "Familial Debt-Bond": {
       "RetrieverModAble": true,
@@ -6495,16 +6726,15 @@
       "InternalName": "/Lotus/Types/Items/Solaris/DebtTokenE",
       "ResourceBoostAble": true
     },
-    "Sharrac Teeth": {
-      "RetrieverModAble": true,
-      "Type": "Fish Part",
-      "Description": "These will often adorn ceremonial garb or as a reagent for synthetics.\r\n\r\nSource: Cut from Sharrac fish via Fisher Hai-Luk in Cetus (Earth). Catch Sharrac in the Plains of Eidolon ocean at any time of day using Twilight Bait. Also drops from Thumpers in the Plains of Eidolon.",
-      "Link": "Sharrac Teeth",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "SharracTeeth.png",
-      "Name": "Sharrac Teeth",
-      "Introduced": "22",
-      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/BothUncommonFishAPartItem",
+    "Shard Black Pigment": {
+      "Type": "Pigment",
+      "Description": "Shard Black pigments drop from the following enemies:\nEidolon Vomvalyst",
+      "Link": "Pigment",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "PigmentShardBlack.png",
+      "Name": "Shard Black Pigment",
+      "Introduced": "22.20",
+      "InternalName": "",
       "ResourceBoostAble": true
     },
     "Orokin Archive": {
@@ -6526,17 +6756,6 @@
       "Introduced": "30.6",
       "InternalName": "/Lotus/Types/Items/MiscItems/NoraIntermissionFourCreds",
       "Tradable": false
-    },
-    "Shard Black Pigment": {
-      "Type": "Pigment",
-      "Description": "Shard Black pigments drop from the following enemies:\nEidolon Vomvalyst",
-      "Link": "Pigment",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "PigmentShardBlack.png",
-      "Name": "Shard Black Pigment",
-      "Introduced": "22.20",
-      "InternalName": "",
-      "ResourceBoostAble": true
     },
     "Seriglass Shard": {
       "Type": "Resource",
@@ -6563,6 +6782,22 @@
       "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/NightLegendaryFishAPartItem",
       "ResourceBoostAble": true
     },
+    "Scrubber Exa Brain": {
+      "RetrieverModAble": true,
+      "Type": "Fish Part",
+      "Description": "A small, electronic brain capable of processing a billion giga-threads per second.\r\n\r\nSource: Dismantled from Scrubber servofish via The Business in Fortuna (Venus). Catch Scrubber in Orb Vallis caves during any weather. Also drops from resource containers across the Orb Vallis.",
+      "Link": "Scrubber Exa Brain",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "ScrubberExaBrain.png",
+      "Name": "Scrubber Exa Brain",
+      "Amount": [
+        1,
+        1
+      ],
+      "ResourceBoostAble": true,
+      "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/CorpusFishExaBrainItem",
+      "Introduced": "24"
+    },
     "Furax Incarnon Genesis": {
       "Image": "FuraxIncarnonGenesis.png",
       "Description": "Awaken this weapon's ability to gain Heavy Slam Efficiency and leave behind <DT_FIRE_COLOR>Heat Damage fields after Heavy Slams in Incarnon Form.",
@@ -6583,18 +6818,6 @@
       "Introduced": "41",
       "InternalName": "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCommonItem",
       "ResourceBoostAble": true
-    },
-    "Scrap": {
-      "RetrieverModAble": false,
-      "Type": "Fish Part",
-      "Description": "A sample of sprockets, gyros and wires.\r\n\r\nAcquired by disassembling any Servofish.",
-      "Link": "Scrap",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "Scrap.png",
-      "Name": "Scrap",
-      "Introduced": "24",
-      "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/GenericFishScrapItem",
-      "ResourceBoostAble": false
     },
     "Scintillant": {
       "RetrieverModAble": true,
@@ -6621,16 +6844,6 @@
       "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/EntratiWispItem",
       "Introduced": "29"
     },
-    "Omni Ammo Box": {
-      "Type": "Gear",
-      "Image": "AmmoBox.png",
-      "Description": "Fully restores all ammo types.",
-      "Introduced": "7",
-      "Tradable": false,
-      "Name": "Omni Ammo Box",
-      "InternalName": "/Lotus/Types/Restoratives/SelfOmniAmmo",
-      "Link": "Omni Ammo Box"
-    },
     "Saturated Muscle Mass": {
       "RetrieverModAble": true,
       "Type": "Fish Part",
@@ -6647,6 +6860,16 @@
       "InternalName": "/Lotus/Types/Items/Fish/Deimos/FishParts/DeimosInfestedFishCPartItem",
       "Introduced": "29"
     },
+    "Omni Ammo Box": {
+      "Type": "Gear",
+      "Image": "AmmoBox.png",
+      "Description": "Fully restores all ammo types.",
+      "Introduced": "7",
+      "Tradable": false,
+      "Name": "Omni Ammo Box",
+      "InternalName": "/Lotus/Types/Restoratives/SelfOmniAmmo",
+      "Link": "Omni Ammo Box"
+    },
     "Sapcaddy Venedo Case": {
       "RetrieverModAble": true,
       "Type": "Fish Part",
@@ -6662,6 +6885,22 @@
       "ResourceBoostAble": true,
       "InternalName": "/Lotus/Types/Items/Fish/Solaris/FishParts/CorpusFishVenedoCaseItem",
       "Introduced": "24"
+    },
+    "Ganglion": {
+      "RetrieverModAble": true,
+      "Type": "Resource",
+      "Description": "A fallen clump of entangled nerve fibers, redundant organs, and thin sensory membranes.\r\n\r\nLocation: Cambion Drift on Deimos",
+      "Link": "Ganglion",
+      "ContainerImage": "HapticFrond.png",
+      "HelminthCategory": "Biotics",
+      "HelminthGain": 0.6,
+      "Image": "Ganglion.png",
+      "Name": "Ganglion",
+      "Introduced": "29",
+      "ResourceDropChanceBoostAble": false,
+      "ResourceBoostAble": true,
+      "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/InfMapricoFruitItem",
+      "HelminthCost": 50
     },
     "Oak Brown Pigment": {
       "Type": "Pigment",
@@ -6715,21 +6954,14 @@
       "InternalName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Secondary/GammacorIncarnonUnlocker",
       "Link": "Gammacor Incarnon Genesis"
     },
-    "Ganglion": {
-      "RetrieverModAble": true,
+    "Blattodea Skitter": {
+      "Image": "BlattodeaSkitter.png",
+      "Description": "Foragers and opportunistic parasites, these pests can survive even the worst Peritan conditions.",
+      "Introduced": "45",
       "Type": "Resource",
-      "Description": "A fallen clump of entangled nerve fibers, redundant organs, and thin sensory membranes.\r\n\r\nLocation: Cambion Drift on Deimos",
-      "Link": "Ganglion",
-      "ContainerImage": "HapticFrond.png",
-      "HelminthCategory": "Biotics",
-      "HelminthGain": 0.6,
-      "Image": "Ganglion.png",
-      "Name": "Ganglion",
-      "Introduced": "29",
-      "ResourceDropChanceBoostAble": false,
-      "ResourceBoostAble": true,
-      "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/InfMapricoFruitItem",
-      "HelminthCost": 50
+      "Name": "Blattodea Skitter",
+      "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionC",
+      "Link": "Blattodea Skitter"
     },
     "Brickie": {
       "RetrieverModAble": true,
@@ -6754,36 +6986,6 @@
       "InternalName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Melee/OkinaIncarnonUnlocker",
       "Link": "Okina Incarnon Genesis"
     },
-    "Coprun": {
-      "RetrieverModAble": true,
-      "ItemCount": 20,
-      "Description": "A soft, malleable metal.\r\n\r\nLocation: Plains of Eidolon (Earth) from Red Mining Veins",
-      "Link": "Coprun",
-      "Parents": [
-        "Coprite Alloy"
-      ],
-      "ResourceDropChanceBoostAble": false,
-      "ResourceBoostAble": true,
-      "Image": "Coprun.png",
-      "Name": "Coprun",
-      "Amount": [
-        5,
-        10
-      ],
-      "Type": "Ore",
-      "Rarity": "Common",
-      "InternalName": "/Lotus/Types/Items/Gems/Eidolon/CommonOreBItem",
-      "Introduced": "22"
-    },
-    "Sibear Incarnon Genesis": {
-      "Image": "SibearIncarnonGenesis.png",
-      "Description": "Awaken this weapon's ability to create a <DT_FREEZE_COLOR>Cold Blast Radius with Heavy Slams, slowing enemies and increasing Critical Damage in Incarnon Form.",
-      "Introduced": "33",
-      "Type": "Item",
-      "Name": "Sibear Incarnon Genesis",
-      "InternalName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Melee/SibearIncarnonUnlocker",
-      "Link": "Sibear Incarnon Genesis"
-    },
     "Saggen Pearl": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -6800,6 +7002,38 @@
       "Rarity": "Common",
       "InternalName": "/Lotus/Types/Gameplay/Duviri/Resource/DuviriProcessedItem",
       "HelminthCost": 200
+    },
+    "Sibear Incarnon Genesis": {
+      "Image": "SibearIncarnonGenesis.png",
+      "Description": "Awaken this weapon's ability to create a <DT_FREEZE_COLOR>Cold Blast Radius with Heavy Slams, slowing enemies and increasing Critical Damage in Incarnon Form.",
+      "Introduced": "33",
+      "Type": "Item",
+      "Name": "Sibear Incarnon Genesis",
+      "InternalName": "/Lotus/Types/Items/MiscItems/IncarnonAdapters/Melee/SibearIncarnonUnlocker",
+      "Link": "Sibear Incarnon Genesis"
+    },
+    "Ruk's Claw": {
+      "RetrieverModAble": true,
+      "ItemCount": 6,
+      "Description": "This plant was introduced to arid regions across the Origin System, for its ability to collect moisture in harsh environments. \r\n\r\nLocation: Obtained by gathering Ruk's Claw plants that grow on Mars",
+      "Link": "Ruk's Claw",
+      "Parents": [
+        "Twilight Apothic"
+      ],
+      "ResourceDropChanceBoostAble": false,
+      "HelminthCategory": "Biotics",
+      "ResourceBoostAble": true,
+      "HelminthGain": 0.3,
+      "Image": "Ruk'sClaw.png",
+      "Name": "Ruk's Claw",
+      "Amount": [
+        1,
+        1
+      ],
+      "Type": "Plant",
+      "Introduced": "Update: The Silver Grove",
+      "InternalName": "/Lotus/Types/Items/Plants/MiscItems/GftPlantRuksClawMaturePlantItem",
+      "HelminthCost": 8
     },
     "Fersteel Alloy": {
       "ItemCount": 20,
@@ -6878,29 +7112,6 @@
       "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Necraloids/NecraloidStandingRareItem",
       "ResourceBoostAble": true
     },
-    "Ruk's Claw": {
-      "RetrieverModAble": true,
-      "ItemCount": 6,
-      "Description": "This plant was introduced to arid regions across the Origin System, for its ability to collect moisture in harsh environments. \r\n\r\nLocation: Obtained by gathering Ruk's Claw plants that grow on Mars",
-      "Link": "Ruk's Claw",
-      "Parents": [
-        "Twilight Apothic"
-      ],
-      "ResourceDropChanceBoostAble": false,
-      "HelminthCategory": "Biotics",
-      "ResourceBoostAble": true,
-      "HelminthGain": 0.3,
-      "Image": "Ruk'sClaw.png",
-      "Name": "Ruk's Claw",
-      "Amount": [
-        1,
-        1
-      ],
-      "Type": "Plant",
-      "Introduced": "Update: The Silver Grove",
-      "InternalName": "/Lotus/Types/Items/Plants/MiscItems/GftPlantRuksClawMaturePlantItem",
-      "HelminthCost": 8
-    },
     "Conductor Gold Pigment": {
       "Type": "Pigment",
       "Description": "Conductor Gold pigments drop from the following enemies:\nTerra Embattor Moa\nTerra Elite Embattor Moa",
@@ -6909,6 +7120,17 @@
       "Image": "PigmentConductorGold.png",
       "Name": "Conductor Gold Pigment",
       "Introduced": "24",
+      "InternalName": "",
+      "ResourceBoostAble": true
+    },
+    "River Blue Pigment": {
+      "Type": "Pigment",
+      "Description": "River Blue pigments drop from the following enemies:\nSeeker",
+      "Link": "Pigment",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "PigmentRiverBlue.png",
+      "Name": "River Blue Pigment",
+      "Introduced": "15.6",
       "InternalName": "",
       "ResourceBoostAble": true
     },
@@ -6921,17 +7143,21 @@
       "InternalName": "/Lotus/Types/Restoratives/CatbrowVampireDisinfect",
       "Link": "Vasca Curative"
     },
-    "Murkray Liver": {
+    "Riven Sliver": {
       "RetrieverModAble": true,
-      "Type": "Fish Part",
-      "Description": "An ingredient used in Ostron cooking and medicine.\r\n\r\nSource: Cut from Murkray fish via Fisher Hai-Luk in Cetus (Earth). Catch Murkray in Plains of Eidolon ocean hotspots at any time of day using Murkray Bait. Also drops from Thumpers in the Plains of Eidolon.",
-      "Link": "Murkray Liver",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "MurkrayLiver.png",
-      "Name": "Murkray Liver",
-      "Introduced": "22",
-      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/BothRareFishAPartItem",
-      "ResourceBoostAble": true
+      "Type": "Resource",
+      "Description": "A fragment of a sundered Riven. It is known that, with enough slivers, Palladino is capable of reforging a complete Riven. Find her in the Iron Wake (Earth) after completing The Chains of Harrow quest.\r\n\r\nLocation: Eximus units and Requiem Relics",
+      "Link": "Riven Sliver",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "RivenSliver.png",
+      "Name": "Riven Sliver",
+      "Amount": [
+        1,
+        1
+      ],
+      "ResourceBoostAble": true,
+      "InternalName": "/Lotus/Types/Items/MiscItems/RivenFragment",
+      "Introduced": "26"
     },
     "Pyrol": {
       "RetrieverModAble": true,
@@ -6986,21 +7212,21 @@
       "InternalName": "/Lotus/Types/StoreItems/Boosters/ResourceAmountStoreItem",
       "Link": "Resource Booster"
     },
-    "Riven Sliver": {
-      "RetrieverModAble": true,
+    "Repeller Systems": {
       "Type": "Resource",
-      "Description": "A fragment of a sundered Riven. It is known that, with enough slivers, Palladino is capable of reforging a complete Riven. Find her in the Iron Wake (Earth) after completing The Chains of Harrow quest.\r\n\r\nLocation: Eximus units and Requiem Relics",
-      "Link": "Riven Sliver",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "RivenSliver.png",
-      "Name": "Riven Sliver",
+      "Description": "Anti-gravity system that allows massively heavy objects to be manipulated by a single user. \r\n\r\nLocation: Obtained by completing Heists on the Orb Vallis (Venus)",
+      "Link": "Repeller Systems",
+      "HelminthCategory": "Synthetics",
+      "HelminthGain": 0.3,
+      "Image": "RepellerSystems.png",
+      "Name": "Repeller Systems",
       "Amount": [
         1,
         1
       ],
-      "ResourceBoostAble": true,
-      "InternalName": "/Lotus/Types/Items/MiscItems/RivenFragment",
-      "Introduced": "26"
+      "Introduced": "24.2",
+      "InternalName": "/Lotus/Types/Gameplay/Venus/Resources/CorpusWidgetCItem",
+      "HelminthCost": 3
     },
     "Ayatan Sah Sculpture": {
       "Type": "Item",
@@ -7033,21 +7259,37 @@
       "InternalName": "/Lotus/Types/Items/Gems/Deimos/DeimosCommonGemBItem",
       "Introduced": "29"
     },
-    "Repeller Systems": {
+    "Relay Strut Component": {
       "Type": "Resource",
-      "Description": "Anti-gravity system that allows massively heavy objects to be manipulated by a single user. \r\n\r\nLocation: Obtained by completing Heists on the Orb Vallis (Venus)",
-      "Link": "Repeller Systems",
-      "HelminthCategory": "Synthetics",
-      "HelminthGain": 0.3,
-      "Image": "RepellerSystems.png",
-      "Name": "Repeller Systems",
-      "Amount": [
-        1,
-        1
+      "Description": "An integral building block in the construction of Tenno relays.",
+      "Link": "Relay Strut Component",
+      "ConsumeOnBuild": false,
+      "BuildQuantity": 1,
+      "Rush": 10,
+      "BuildTime": 10800,
+      "Image": "ThermicStrut.png",
+      "Name": "Relay Strut Component",
+      "BuildPrice": 5000,
+      "Introduced": "23.6",
+      "Components": [
+        {
+          "Name": "Blueprint",
+          "ItemCount": 1
+        },
+        {
+          "Name": "Morphics",
+          "ItemCount": 2
+        },
+        {
+          "Name": "Salvage",
+          "ItemCount": 5000
+        },
+        {
+          "Name": "Trembera Essence",
+          "ItemCount": 15
+        }
       ],
-      "Introduced": "24.2",
-      "InternalName": "/Lotus/Types/Gameplay/Venus/Resources/CorpusWidgetCItem",
-      "HelminthCost": 3
+      "InternalName": "/Lotus/Types/Items/RelayRebuild/PhaseOneClanItem"
     },
     "Advances Debt-Bond": {
       "RetrieverModAble": true,
@@ -7091,37 +7333,21 @@
       "InternalName": "/Lotus/Types/Restoratives/Consumable/Eidolon/InfestedEventIngredient",
       "Link": "Eidolon Phylaxis"
     },
-    "Relay Strut Component": {
+    "Nitain Extract": {
+      "RetrieverModAble": false,
       "Type": "Resource",
-      "Description": "An integral building block in the construction of Tenno relays.",
-      "Link": "Relay Strut Component",
-      "ConsumeOnBuild": false,
-      "BuildQuantity": 1,
-      "Rush": 10,
-      "BuildTime": 10800,
-      "Image": "ThermicStrut.png",
-      "Name": "Relay Strut Component",
-      "BuildPrice": 5000,
-      "Introduced": "23.6",
-      "Components": [
-        {
-          "Name": "Blueprint",
-          "ItemCount": 1
-        },
-        {
-          "Name": "Morphics",
-          "ItemCount": 2
-        },
-        {
-          "Name": "Salvage",
-          "ItemCount": 5000
-        },
-        {
-          "Name": "Trembera Essence",
-          "ItemCount": 15
-        }
+      "Description": "Each vial is produced by the painstaking expression of billions of rare, ocean-vent dwelling microorganisms.\r\n\r\nLocation: Nightwave Cred Offerings",
+      "Link": "Nitain Extract",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "NitainExtract.png",
+      "Name": "Nitain Extract",
+      "Amount": [
+        1,
+        1
       ],
-      "InternalName": "/Lotus/Types/Items/RelayRebuild/PhaseOneClanItem"
+      "ResourceBoostAble": false,
+      "InternalName": "/Lotus/Types/Items/MiscItems/Alertium",
+      "Introduced": "17.12"
     },
     "Corpus Cipher": {
       "Image": "CorpusCipher.png",
@@ -7162,21 +7388,16 @@
       "InternalName": "",
       "Link": "Standing"
     },
-    "Nitain Extract": {
-      "RetrieverModAble": false,
-      "Type": "Resource",
-      "Description": "Each vial is produced by the painstaking expression of billions of rare, ocean-vent dwelling microorganisms.\r\n\r\nLocation: Nightwave Cred Offerings",
-      "Link": "Nitain Extract",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "NitainExtract.png",
-      "Name": "Nitain Extract",
-      "Amount": [
-        1,
-        1
-      ],
-      "ResourceBoostAble": false,
-      "InternalName": "/Lotus/Types/Items/MiscItems/Alertium",
-      "Introduced": "17.12"
+    "Elysium Blue Pigment": {
+      "Type": "Pigment",
+      "Description": "Elysium Blue pigments drop from the following enemies:\nThe Sergeant",
+      "Link": "Pigment",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "PigmentElysiumBlue.png",
+      "Name": "Elysium Blue Pigment",
+      "Introduced": "15.6",
+      "InternalName": "",
+      "ResourceBoostAble": true
     },
     "Medjay Predasite Tag": {
       "RetrieverModAble": true,
@@ -7190,15 +7411,17 @@
       "InternalName": "/Lotus/Types/Items/Deimos/AnimalTagInfestedPredatorRare",
       "ResourceBoostAble": true
     },
-    "Elysium Blue Pigment": {
-      "Type": "Pigment",
-      "Description": "Elysium Blue pigments drop from the following enemies:\nThe Sergeant",
-      "Link": "Pigment",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "PigmentElysiumBlue.png",
-      "Name": "Elysium Blue Pigment",
-      "Introduced": "15.6",
-      "InternalName": "",
+    "Boot": {
+      "RetrieverModAble": true,
+      "Type": "Fish",
+      "Description": "Synthetic fibers and a molded foam insole were the basis for what was once a robust and comfortable combat boot. Now, it's a home for tiny aquatic organisms.",
+      "Link": "Boot",
+      "ResourceDropChanceBoostAble": false,
+      "SellPrice": 400,
+      "Image": "Boot.png",
+      "Name": "Boot",
+      "Introduced": "22",
+      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/GrineerBootItem",
       "ResourceBoostAble": true
     },
     "Credits": {
@@ -7230,29 +7453,6 @@
       "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Mechs/DamagedMechWeaponStockItem",
       "Introduced": "29"
     },
-    "Boot": {
-      "RetrieverModAble": true,
-      "Type": "Fish",
-      "Description": "Synthetic fibers and a molded foam insole were the basis for what was once a robust and comfortable combat boot. Now, it's a home for tiny aquatic organisms.",
-      "Link": "Boot",
-      "ResourceDropChanceBoostAble": false,
-      "SellPrice": 400,
-      "Image": "Boot.png",
-      "Name": "Boot",
-      "Introduced": "22",
-      "InternalName": "/Lotus/Types/Items/Fish/Eidolon/GrineerBootItem",
-      "ResourceBoostAble": true
-    },
-    "Ayatan Zambuka Sculpture": {
-      "Type": "Item",
-      "Image": "AyatanZambukaSculpture.png",
-      "Description": "This kinetic Orokin sculpture springs to life when filled with Ayatan Stars. It may also be a source of Endo.",
-      "Introduced": "26",
-      "Tradable": true,
-      "Name": "Ayatan Zambuka Sculpture",
-      "InternalName": "/Lotus/Types/Items/FusionTreasures/OroFusexH",
-      "Link": "Ayatan Treasures"
-    },
     "Radiant Eidolon Shard": {
       "RetrieverModAble": false,
       "Type": "Resource",
@@ -7268,6 +7468,51 @@
       "ResourceBoostAble": false,
       "InternalName": "/Lotus/Types/Gameplay/Eidolon/Resources/SentientShards/SentientShardBrilliantTierTwoItem",
       "Introduced": "22.12"
+    },
+    "Ayatan Zambuka Sculpture": {
+      "Type": "Item",
+      "Image": "AyatanZambukaSculpture.png",
+      "Description": "This kinetic Orokin sculpture springs to life when filled with Ayatan Stars. It may also be a source of Endo.",
+      "Introduced": "26",
+      "Tradable": true,
+      "Name": "Ayatan Zambuka Sculpture",
+      "InternalName": "/Lotus/Types/Items/FusionTreasures/OroFusexH",
+      "Link": "Ayatan Treasures"
+    },
+    "Radian Sentirum": {
+      "Type": "Gem",
+      "ItemCount": 1,
+      "Description": "Polished and cut to perfection.\r\n\r\nBlueprint sold by Old Man Suumbaat in Cetus on Earth.",
+      "Link": "Radian Sentirum",
+      "ConsumeOnBuild": false,
+      "Tradable": true,
+      "BuildQuantity": 3,
+      "Rush": 5,
+      "BuildTime": 60,
+      "Image": "RadianSentirum.png",
+      "Name": "Radian Sentirum",
+      "BuildPrice": 10000,
+      "Parents": [
+        "Ceno Apparel",
+        "Ceno Cuirass",
+        "Ceno Greaves",
+        "Ceno Helmet",
+        "Ceno Pauldrons",
+        "Eidolon Ephemera",
+        "Exceptional Sentient Core"
+      ],
+      "Introduced": "22",
+      "Components": [
+        {
+          "Name": "Blueprint",
+          "ItemCount": 1
+        },
+        {
+          "Name": "Sentirum",
+          "ItemCount": 3
+        }
+      ],
+      "InternalName": "/Lotus/Types/Items/Gems/Eidolon/EidolonGemACutAItem"
     },
     "Sporule Avichaea Tag": {
       "RetrieverModAble": true,
@@ -7460,50 +7705,6 @@
       "InternalName": "/Lotus/Types/Gameplay/Eidolon/Resources/GrokdrulItem",
       "HelminthCost": 30
     },
-    "Pyrus Essence": {
-      "Type": "Event",
-      "Image": "PyrusEssence.png",
-      "Description": "With a blazing orange hue and rigid material strength, this compound is prized by ship and station architects.",
-      "Amount": [
-        1,
-        1
-      ],
-      "Name": "Pyrus Essence",
-      "Link": "Pyrus Essence",
-      "InternalName": "/Lotus/Types/Items/RelayRebuild/PhaseOneFireElement",
-      "Introduced": "23.6"
-    },
-    "Ayatan Kitha Sculpture": {
-      "Type": "Item",
-      "Image": "AyatanKithaSculpture.png",
-      "Description": "Struck to commemorate the Entrati family's power and prestige, as well as safeguarding their memories of one another. Many things changed in the years that followed, and that which had once shone brightly grew dark and dim. But even a single Ayatan Star may make all the difference.",
-      "Introduced": "29",
-      "Tradable": true,
-      "Name": "Ayatan Kitha Sculpture",
-      "InternalName": "/Lotus/Types/Items/FusionTreasures/OroFusexEntrati",
-      "Link": "Ayatan Treasures"
-    },
-    "Noctrul": {
-      "RetrieverModAble": true,
-      "ItemCount": 10,
-      "Description": "A black gemstone, with iridescent blue impurities.\r\n\r\nLocation: Orb Vallis (Venus) from Blue Mining Veins and Resource Containers",
-      "Link": "Noctrul",
-      "Parents": [
-        "Heart Noctrul"
-      ],
-      "ResourceDropChanceBoostAble": true,
-      "ResourceBoostAble": true,
-      "Image": "Noctrul.png",
-      "Name": "Noctrul",
-      "Amount": [
-        3,
-        6
-      ],
-      "Type": "Gem",
-      "Rarity": "Common",
-      "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisCommonGemBItem",
-      "Introduced": "24"
-    },
     "Pyrotic Alloy": {
       "ItemCount": 40,
       "Description": "Pyrol that has been forged into a stronger metal.\r\n\r\nBlueprint sold by Old Man Suumbaat in Cetus on Earth.",
@@ -7545,6 +7746,53 @@
         }
       ],
       "InternalName": "/Lotus/Types/Items/Gems/Eidolon/CommonOreAAlloyAItem"
+    },
+    "Ayatan Kitha Sculpture": {
+      "Type": "Item",
+      "Image": "AyatanKithaSculpture.png",
+      "Description": "Struck to commemorate the Entrati family's power and prestige, as well as safeguarding their memories of one another. Many things changed in the years that followed, and that which had once shone brightly grew dark and dim. But even a single Ayatan Star may make all the difference.",
+      "Introduced": "29",
+      "Tradable": true,
+      "Name": "Ayatan Kitha Sculpture",
+      "InternalName": "/Lotus/Types/Items/FusionTreasures/OroFusexEntrati",
+      "Link": "Ayatan Treasures"
+    },
+    "Noctrul": {
+      "RetrieverModAble": true,
+      "ItemCount": 10,
+      "Description": "A black gemstone, with iridescent blue impurities.\r\n\r\nLocation: Orb Vallis (Venus) from Blue Mining Veins and Resource Containers",
+      "Link": "Noctrul",
+      "Parents": [
+        "Heart Noctrul"
+      ],
+      "ResourceDropChanceBoostAble": true,
+      "ResourceBoostAble": true,
+      "Image": "Noctrul.png",
+      "Name": "Noctrul",
+      "Amount": [
+        3,
+        6
+      ],
+      "Type": "Gem",
+      "Rarity": "Common",
+      "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisCommonGemBItem",
+      "Introduced": "24"
+    },
+    "Pustulent Cognitive Nodule": {
+      "RetrieverModAble": true,
+      "Type": "Fish Part",
+      "Description": "The Infestation provokes the growth of multiple, seemingly redundant brain-like clusters, whose function may be linked to hivemind activity. \r\n\r\nSource: Cut from Aquapulmo and Cryptosuctus fish via Daughter in the Necralisk (Deimos). Catch Aquapulmo in Cambion Drift surface hotspots during Vome, and Cryptosuctus on the Cambion Drift surface during Fass. Also drops from Requiem Obelisks and Rolizor Infested Cysts in the Cambion Drift.",
+      "Link": "Pustulent Cognitive Nodule",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "PustulentCognitiveNodule.png",
+      "Name": "Pustulent Cognitive Nodule",
+      "Amount": [
+        1,
+        1
+      ],
+      "ResourceBoostAble": true,
+      "InternalName": "/Lotus/Types/Items/Fish/Deimos/FishParts/DeimosInfestedFishAPartItem",
+      "Introduced": "29"
     },
     "Stunna Fishing Spear": {
       "Image": "StunnaFishingSpear.png",
@@ -7638,17 +7886,30 @@
       "InternalName": "/Lotus/Types/Items/Events/TennoConRelay2026EarlyAccess",
       "Introduced": "42.0.9"
     },
-    "Fass Residue": {
-      "RetrieverModAble": false,
-      "Type": "Resource",
-      "Description": "A chunk of the wyrm Fass, collected after his explosive death. Used to attract Glutinox, Ostimyr, and Vitreospina.",
-      "Link": "Fass Residue",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "FassResidue.png",
-      "Name": "Fass Residue",
+    "Purified Heciphron": {
+      "Type": "Gem",
+      "Description": "Extracted from the Infestation and cut into a prestigious gem.\r\n\r\nBlueprint sold by Otak in the Necralisk on Deimos.",
+      "Link": "Purified Heciphron",
+      "ConsumeOnBuild": false,
+      "BuildQuantity": 10,
+      "Rush": 5,
+      "BuildTime": 60,
+      "Image": "PurifiedHeciphron.png",
+      "Name": "Purified Heciphron",
+      "BuildPrice": 1000,
+      "Tradable": true,
       "Introduced": "29",
-      "InternalName": "/Lotus/Types/Game/FishBait/Infested/InfestedFishBaitA",
-      "ResourceBoostAble": false
+      "Components": [
+        {
+          "Name": "Blueprint",
+          "ItemCount": 1
+        },
+        {
+          "Name": "Heciphron",
+          "ItemCount": 10
+        }
+      ],
+      "InternalName": "/Lotus/Types/Items/Gems/Deimos/DeimosUncommonGemACutItem"
     },
     "Cranial Foremount": {
       "RetrieverModAble": true,
@@ -7682,40 +7943,6 @@
       "InternalName": "/Lotus/Types/Game/FishBait/Infested/OrokinFishBaitB",
       "Link": "Processed Vome Residue"
     },
-    "Purified Heciphron": {
-      "Type": "Gem",
-      "Description": "Extracted from the Infestation and cut into a prestigious gem.\r\n\r\nBlueprint sold by Otak in the Necralisk on Deimos.",
-      "Link": "Purified Heciphron",
-      "ConsumeOnBuild": false,
-      "BuildQuantity": 10,
-      "Rush": 5,
-      "BuildTime": 60,
-      "Image": "PurifiedHeciphron.png",
-      "Name": "Purified Heciphron",
-      "BuildPrice": 1000,
-      "Tradable": true,
-      "Introduced": "29",
-      "Components": [
-        {
-          "Name": "Blueprint",
-          "ItemCount": 1
-        },
-        {
-          "Name": "Heciphron",
-          "ItemCount": 10
-        }
-      ],
-      "InternalName": "/Lotus/Types/Items/Gems/Deimos/DeimosUncommonGemACutItem"
-    },
-    "Orokin Eye": {
-      "Image": "OrokinEye.png",
-      "Description": "Ordis scans the area for rare items.",
-      "Introduced": "31.6",
-      "Type": "Gear",
-      "Name": "Orokin Eye",
-      "InternalName": "/Lotus/Types/Restoratives/LisetGoldenInstinct",
-      "Link": "Orokin Eye"
-    },
     "Purged Dagonic": {
       "Type": "Gem",
       "Description": "Crystalline symmetry, a far cry from its corrupt origin.\r\n\r\nBlueprint sold by Otak in the Necralisk on Deimos.",
@@ -7741,14 +7968,14 @@
       ],
       "InternalName": "/Lotus/Types/Items/Gems/Deimos/DeimosCommonGemBCutItem"
     },
-    "Greater Focus Lens": {
-      "Image": "GreaterFocusLens.png",
-      "Description": "A Greater Lens that channels Affinity into Focus for one of the five Tenno Ways.",
-      "Introduced": "18",
-      "Type": "Resource",
-      "Name": "Greater Focus Lens",
-      "InternalName": "/Lotus/Types/Items/MiscItems/FocusLensGreater",
-      "Link": "Greater Lens"
+    "Orokin Eye": {
+      "Image": "OrokinEye.png",
+      "Description": "Ordis scans the area for rare items.",
+      "Introduced": "31.6",
+      "Type": "Gear",
+      "Name": "Orokin Eye",
+      "InternalName": "/Lotus/Types/Restoratives/LisetGoldenInstinct",
+      "Link": "Orokin Eye"
     },
     "Leptosam Mutagen": {
       "Image": "LeptosamMutagen.png",
@@ -7758,6 +7985,36 @@
       "Name": "Leptosam Mutagen",
       "InternalName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePetParts/Deimos/InfestedPredatorMutagenA",
       "Link": "Leptosam Mutagen"
+    },
+    "Greater Focus Lens": {
+      "Image": "GreaterFocusLens.png",
+      "Description": "A Greater Lens that channels Affinity into Focus for one of the five Tenno Ways.",
+      "Introduced": "18",
+      "Type": "Resource",
+      "Name": "Greater Focus Lens",
+      "InternalName": "/Lotus/Types/Items/MiscItems/FocusLensGreater",
+      "Link": "Greater Lens"
+    },
+    "Plastids": {
+      "RetrieverModAble": true,
+      "Type": "Resource",
+      "Description": "A disgusting nanite-infested tissue mass.\r\n\r\nLocation: Phobos, Saturn, Uranus, Pluto, and Eris Mortem",
+      "Link": "Plastids",
+      "ContainerImage": "PlastidsContainer.png",
+      "ResourceDropChanceBoostAble": true,
+      "HelminthCategory": "Pheromones",
+      "ResourceBoostAble": true,
+      "HelminthGain": 0.3,
+      "Image": "Plastids.png",
+      "Name": "Plastids",
+      "Amount": [
+        15,
+        25
+      ],
+      "Rarity": "Uncommon",
+      "Introduced": "Vanilla",
+      "InternalName": "/Lotus/Types/Items/MiscItems/Plastids",
+      "HelminthCost": 4000
     },
     "7 Day Affinity Booster": {
       "Type": "Booster",
@@ -7782,27 +8039,6 @@
       "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/EidolonFishOilItem",
       "ResourceBoostAble": false
     },
-    "Plastids": {
-      "RetrieverModAble": true,
-      "Type": "Resource",
-      "Description": "A disgusting nanite-infested tissue mass.\r\n\r\nLocation: Phobos, Saturn, Uranus, Pluto, and Eris",
-      "Link": "Plastids",
-      "ContainerImage": "PlastidsContainer.png",
-      "ResourceDropChanceBoostAble": true,
-      "HelminthCategory": "Pheromones",
-      "ResourceBoostAble": true,
-      "HelminthGain": 0.3,
-      "Image": "Plastids.png",
-      "Name": "Plastids",
-      "Amount": [
-        15,
-        25
-      ],
-      "Rarity": "Uncommon",
-      "Introduced": "Vanilla",
-      "InternalName": "/Lotus/Types/Items/MiscItems/Plastids",
-      "HelminthCost": 4000
-    },
     "Pix Chip": {
       "RetrieverModAble": false,
       "Type": "Currency",
@@ -7814,6 +8050,27 @@
       "Introduced": "38.5",
       "InternalName": "/Lotus/Types/Items/MiscItems/1999ConquestBucks",
       "ResourceBoostAble": false
+    },
+    "Phasmin": {
+      "RetrieverModAble": true,
+      "ItemCount": 10,
+      "Description": "An eerily green gem found encased in metallic shards.\r\n\r\nLocation: Orb Vallis (Venus) from Blue Mining Veins and Resource Containers",
+      "Link": "Phasmin",
+      "Parents": [
+        "Smooth Phasmin"
+      ],
+      "ResourceDropChanceBoostAble": true,
+      "ResourceBoostAble": true,
+      "Image": "Phasmin.png",
+      "Name": "Phasmin",
+      "Amount": [
+        3,
+        6
+      ],
+      "Type": "Gem",
+      "Rarity": "Common",
+      "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisCommonGemAItem",
+      "Introduced": "24"
     },
     "Eevani": {
       "RetrieverModAble": false,
@@ -7841,27 +8098,6 @@
       "InternalName": "/Lotus/Types/Recipes/WarframeRecipes/ChromaBeaconBComponent",
       "Link": "The New Strange/Chroma Signal"
     },
-    "Phasmin": {
-      "RetrieverModAble": true,
-      "ItemCount": 10,
-      "Description": "An eerily green gem found encased in metallic shards.\r\n\r\nLocation: Orb Vallis (Venus) from Blue Mining Veins and Resource Containers",
-      "Link": "Phasmin",
-      "Parents": [
-        "Smooth Phasmin"
-      ],
-      "ResourceDropChanceBoostAble": true,
-      "ResourceBoostAble": true,
-      "Image": "Phasmin.png",
-      "Name": "Phasmin",
-      "Amount": [
-        3,
-        6
-      ],
-      "Type": "Gem",
-      "Rarity": "Common",
-      "InternalName": "/Lotus/Types/Items/Gems/Solaris/SolarisCommonGemAItem",
-      "Introduced": "24"
-    },
     "Azurite": {
       "RetrieverModAble": true,
       "ItemCount": 10,
@@ -7882,6 +8118,25 @@
       "Rarity": "Common",
       "InternalName": "/Lotus/Types/Items/Gems/Eidolon/CommonGemAItem",
       "Introduced": "22"
+    },
+    "Oxium": {
+      "RetrieverModAble": true,
+      "Type": "Resource",
+      "Description": "Oxium is a rare lighter than air alloy of Orokin origin, used in certain Corpus Robotics.\r\n\r\nLocation: Venus, Jupiter, Mars, Neptune, Pluto, Eris Mortem, Europa, and Lua.",
+      "Link": "Oxium",
+      "ResourceDropChanceBoostAble": false,
+      "HelminthCategory": "Oxides",
+      "HelminthGain": 0.3,
+      "Image": "Oxium.png",
+      "Name": "Oxium",
+      "Amount": [
+        7,
+        12
+      ],
+      "ResourceBoostAble": true,
+      "Introduced": "11.9",
+      "InternalName": "/Lotus/Types/Items/MiscItems/OxiumAlloy",
+      "HelminthCost": 750
     },
     "Medical Debt-Bond": {
       "RetrieverModAble": true,
@@ -7923,49 +8178,6 @@
       "InternalName": "/Lotus/Types/Gameplay/1999Wf/Resources/1999ResourceUncommonA",
       "HelminthCost": 300
     },
-    "Cubic Diodes": {
-      "Description": "Vital components used in the creation of Corpus photon-networks.\r\n\r\nLocation: Eximus units in the Corpus Ice Planet Tileset, and Railjack missions in Venus, Neptune, and Pluto Proximas",
-      "ConsumeOnBuild": false,
-      "BuildQuantity": 1,
-      "BuildTime": 120,
-      "Image": "CubicDiodes.png",
-      "Amount": [
-        15,
-        25
-      ],
-      "InternalName": "/Lotus/Types/Items/RailjackMiscItems/CubicsRailjackItem",
-      "HelminthCost": 7000,
-      "RetrieverModAble": true,
-      "Type": "Resource",
-      "Rarity": "Common",
-      "Link": "Cubic Diodes",
-      "ResourceDropChanceBoostAble": true,
-      "Rush": 5,
-      "ResourceBoostAble": true,
-      "Name": "Cubic Diodes",
-      "Introduced": "26.1",
-      "HelminthGain": 0.3,
-      "HelminthCategory": "Calx",
-      "Components": [
-        {
-          "Name": "Blueprint",
-          "ItemCount": 1
-        },
-        {
-          "Name": "Circuits",
-          "ItemCount": 5500
-        },
-        {
-          "Name": "Ferrite",
-          "ItemCount": 8500
-        },
-        {
-          "Name": "Salvage",
-          "ItemCount": 9500
-        }
-      ],
-      "BuildPrice": 1000
-    },
     "Orokin Orientation Matrix": {
       "RetrieverModAble": true,
       "Type": "Resource",
@@ -7978,6 +8190,27 @@
       "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Necraloids/NecraloidStandingCommonItem",
       "ResourceBoostAble": true
     },
+    "Orokin Cell": {
+      "RetrieverModAble": true,
+      "Type": "Resource",
+      "Description": "Ancient energy cell from the Orokin era.\r\n\r\nLocation: Ceres, Saturn, and Deimos",
+      "Link": "Orokin Cell",
+      "ContainerImage": "OrokinCellContainer.png",
+      "ResourceDropChanceBoostAble": true,
+      "HelminthCategory": "Synthetics",
+      "ResourceBoostAble": true,
+      "HelminthGain": 0.3,
+      "Image": "OrokinCell.png",
+      "Name": "Orokin Cell",
+      "Amount": [
+        1,
+        1
+      ],
+      "Rarity": "Rare",
+      "Introduced": "Vanilla",
+      "InternalName": "/Lotus/Types/Items/MiscItems/OrokinCell",
+      "HelminthCost": 15
+    },
     "Tower White Pigment": {
       "Type": "Pigment",
       "Description": "Tower White pigments drop from the following enemies:\nKuva Jester",
@@ -7989,16 +8222,15 @@
       "InternalName": "",
       "ResourceBoostAble": true
     },
-    "Orokin Ballistics Matrix": {
-      "RetrieverModAble": true,
-      "Type": "Resource",
-      "Description": "A mech matrix that assists with the machine's weapon accuracy and control.\r\n\r\nLocation: Isolation Vault Bounty rewards on the Cambion Drift (Deimos), and from Enemy Necramechs found in Tier 2 Isolation Vault Bounties",
-      "Link": "Orokin Ballistics Matrix",
-      "ResourceDropChanceBoostAble": false,
-      "Image": "OrokinBallisticsMatrix.png",
-      "Name": "Orokin Ballistics Matrix",
-      "Introduced": "29",
-      "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Necraloids/NecraloidStandingUncommonItem",
+    "Glacial Blue Pigment": {
+      "Type": "Pigment",
+      "Description": "Glacial Blue pigments drop from the following enemies:\nCrewman",
+      "Link": "Pigment",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "PigmentGlacialBlue.png",
+      "Name": "Glacial Blue Pigment",
+      "Introduced": "15.6",
+      "InternalName": "",
       "ResourceBoostAble": true
     },
     "Axidite": {
@@ -8034,17 +8266,6 @@
       "InternalName": "/Lotus/Types/Gameplay/Duviri/Resource/Fish/DuviriFishEItem",
       "ResourceBoostAble": false
     },
-    "Glacial Blue Pigment": {
-      "Type": "Pigment",
-      "Description": "Glacial Blue pigments drop from the following enemies:\nCrewman",
-      "Link": "Pigment",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "PigmentGlacialBlue.png",
-      "Name": "Glacial Blue Pigment",
-      "Introduced": "15.6",
-      "InternalName": "",
-      "ResourceBoostAble": true
-    },
     "Olympus Blue Pigment": {
       "Type": "Pigment",
       "Description": "Olympus Blue pigments drop from the following enemies:\nLancer",
@@ -8055,6 +8276,17 @@
       "Introduced": "15.6",
       "InternalName": "",
       "ResourceBoostAble": true
+    },
+    "Bits": {
+      "Type": "Currency",
+      "Description": "Warframe's standard currency. Obtain Blueprints, Equipment, and other Credit items from the Market.\r\n\r\nEarn Credits by playing Warframe.",
+      "Link": "Credits",
+      "SellPrice": 1,
+      "Image": "Bits.png",
+      "Name": "Bits",
+      "Introduced": "45",
+      "InternalName": "",
+      "Tradable": false
     },
     "Bau Vasca Kavat Tag": {
       "RetrieverModAble": true,
@@ -8312,7 +8544,7 @@
     "Nano Spores": {
       "RetrieverModAble": true,
       "Type": "Resource",
-      "Description": "Fibrous technocyte tumour. Handle Infested tissue with caution.\r\n\r\nLocation: Saturn, Neptune, Eris, and Deimos",
+      "Description": "Fibrous technocyte tumour. Handle Infested tissue with caution.\r\n\r\nLocation: Saturn, Neptune, Eris Mortem, and Deimos",
       "Link": "Nano Spores",
       "ContainerImage": "NanoSporesContainer.png",
       "ResourceDropChanceBoostAble": true,
@@ -8518,26 +8750,14 @@
       "InternalName": "/Lotus/Types/Items/Fish/Eidolon/FishParts/DayUncommonFishBPartItem",
       "ResourceBoostAble": true
     },
-    "Morphics": {
-      "RetrieverModAble": true,
+    "Lastbloom Signet": {
+      "Image": "LastbloomSignet.png",
+      "Description": "An ornamental token issued by the Lastbloom Lounge in commemoration of legendary wins or exceptional performances. Highly prized among the casino elite.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Introduced": "45",
       "Type": "Resource",
-      "Description": "An amorphous solid. Possibly Orokin technology.\r\n\r\nLocation: Mercury, Mars, Phobos, Europa, and Pluto",
-      "Link": "Morphics",
-      "ContainerImage": "MorphicsContainer.png",
-      "ResourceDropChanceBoostAble": true,
-      "HelminthCategory": "Bile",
-      "ResourceBoostAble": true,
-      "HelminthGain": 0.3,
-      "Image": "Morphics.png",
-      "Name": "Morphics",
-      "Amount": [
-        1,
-        1
-      ],
-      "Rarity": "Rare",
-      "Introduced": "Vanilla",
-      "InternalName": "/Lotus/Types/Items/MiscItems/Morphic",
-      "HelminthCost": 40
+      "Name": "Lastbloom Signet",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+      "Link": "Lastbloom Signet"
     },
     "Morning Yellow Pigment": {
       "Type": "Pigment",
@@ -8933,16 +9153,14 @@
       "InternalName": "/Lotus/Types/Items/Solaris/AnimalTagKubrodonCommon",
       "ResourceBoostAble": true
     },
-    "Leaf Red Pigment": {
-      "Type": "Pigment",
-      "Description": "Leaf Red pigments drop from the following enemies:\nStalker\nShadow Stalker",
-      "Link": "Pigment",
-      "ResourceDropChanceBoostAble": true,
-      "Image": "PigmentLeafRed.png",
-      "Name": "Leaf Red Pigment",
-      "Introduced": "15.6",
-      "InternalName": "",
-      "ResourceBoostAble": true
+    "Mantodea Imperatrix": {
+      "Image": "MantodeaImperatrix.png",
+      "Description": "Beautiful but deadly, these monarchs of the Oasis use their raptorial forelegs to disembowel prey and eat it alive.",
+      "Introduced": "45",
+      "Type": "Resource",
+      "Name": "Mantodea Imperatrix",
+      "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionD",
+      "Link": "Mantodea Imperatrix"
     },
     "Lazulite Toroid": {
       "RetrieverModAble": true,
@@ -9054,7 +9272,7 @@
     },
     "Mutalist Alad V Nav Coordinate": {
       "Type": "Resource",
-      "Description": "These coordinates can be used to track Mutalist Alad V.\r\n\r\nLocation: Infestation Outbreaks Invasion Rewards, Hyf and Terrorem (Deimos), and Resource Caches found in Naeglar (Eris) and Formido (Deimos)",
+      "Description": "These coordinates can be used to track Mutalist Alad V.\r\n\r\nLocation: Infestation Outbreaks Invasion Rewards, Hyf and Terrorem (Deimos), and Resource Caches found in Naeglar (Eris Mortem) and Formido (Deimos)",
       "Link": "Mutalist Alad V Nav Coordinate",
       "SellPrice": 750,
       "Image": "MutalistAladVNavCoordinate.png",
@@ -9737,7 +9955,7 @@
     "Antiserum Injector Fragment": {
       "RetrieverModAble": true,
       "Type": "Research",
-      "Description": "A component of the Antiserum Injector.\r\n\r\nLocation: Oestrus on Eris",
+      "Description": "A component of the Antiserum Injector.\r\n\r\nLocation: Oestrus on Eris Mortem",
       "Link": "Antiserum Injector Fragment",
       "ResourceDropChanceBoostAble": true,
       "HelminthCategory": "Bile",
@@ -9879,7 +10097,7 @@
     },
     "Pustrels": {
       "Type": "Resource",
-      "Description": "A parasitic growth that often infects Eximus units operating in Infested environs.\r\n\r\nLocation: Eris",
+      "Description": "A parasitic growth that often infects Eximus units operating in Infested environs.\r\n\r\nLocation: Eris Mortem",
       "Link": "Pustrels",
       "ConsumeOnBuild": false,
       "BuildQuantity": 1,
@@ -10437,41 +10655,14 @@
       "InternalName": "/Lotus/Types/Keys/DojoKey",
       "Link": "Clan Key"
     },
-    "Cortege Stock": {
+    "Chips": {
+      "Image": "Chips.png",
+      "Description": "Chips are the most commonly accepted tender in Fornax, proving that The Lastbloom Lounge has cornered the market on trade.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Introduced": "45",
       "Type": "Resource",
-      "Description": "A Necramech weapon-crafting component.",
-      "Link": "Cortege Stock",
-      "ConsumeOnBuild": true,
-      "BuildQuantity": 1,
-      "Rush": 5,
-      "BuildTime": 60,
-      "Image": "CortegeStock.png",
-      "Name": "Cortege Stock",
-      "BuildPrice": 1000,
-      "Introduced": "29",
-      "Components": [
-        {
-          "Name": "Blueprint",
-          "ItemCount": 1
-        },
-        {
-          "Name": "Cabochon Embolos",
-          "ItemCount": 10
-        },
-        {
-          "Name": "Damaged Necramech Weapon Stock",
-          "ItemCount": 1
-        },
-        {
-          "Name": "Hexenon",
-          "ItemCount": 250
-        },
-        {
-          "Name": "Tempered Bapholite",
-          "ItemCount": 80
-        }
-      ],
-      "InternalName": "/Lotus/Types/Gameplay/InfestedMicroplanet/Resources/Mechs/ThanotechArchGunStockItem"
+      "Name": "Chips",
+      "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
+      "Link": "Chips"
     },
     "Animo Nav Beacon": {
       "Image": "AnimoNavBeacon.png",
@@ -11616,7 +11807,7 @@
     "Neurodes": {
       "RetrieverModAble": true,
       "Type": "Resource",
-      "Description": "Biotech sensor organ harvested from Infested entities.\r\n\r\nLocation: Earth, Lua, Eris, and Deimos",
+      "Description": "Biotech sensor organ harvested from Infested entities.\r\n\r\nLocation: Earth, Lua, Eris Mortem, and Deimos",
       "Link": "Neurodes",
       "ContainerImage": "NeurodesContainer.png",
       "ResourceDropChanceBoostAble": true,

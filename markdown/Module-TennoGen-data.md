@@ -1,7 +1,7 @@
 ---
 title: "Module:TennoGen/data"
 wiki_url: "https://wiki.warframe.com/w/Module/TennoGen/data"
-wiki_timestamp: "2026-12-03T19:49:43Z"
+wiki_timestamp: "2026-12-09T22:51:11Z"
 ---
 
 Database of [TennoGen](/w/TennoGen "TennoGen") items. For more canonical data related to TennoGen cosmetics see [Module:Cosmetics/data](/w/Module:Cosmetics/data "Module:Cosmetics/data").
@@ -539,6 +539,19 @@ return {
         Part = "Arm",
 		Type = "Armor"
 	},
+    ["Cykronox Signa"] = {
+     	Artists = { "Vendrid" },
+     	ConsolePrice = "60",
+     	Image = "CykronoxSigna.png",
+     	Link = "Cykronox Signa",
+     	Name = "Cykronox Signa",
+     	PcPrice = "$3.49",
+     	Round = "TennoGen Tau",
+		Introduced = "45",
+     	SteamLink = "https://steamcommunity.com/sharedfiles/filedetails/?id=3680058474",
+     	Description = "A unique signa for your Warframe, designed by Vendrid.",
+		Type = "Signa"
+    },
     ["Dagath Voiddax Helmet"] = {
      	Artists = { "kakarrot2812" },
      	ConsolePrice = "105",
@@ -1462,6 +1475,19 @@ return {
 		Description = "A unique Heavy Blade skin, designed by Vulbjorn.",
 		Type = "Weapon Skin"
 	},
+    ["Heavy Blade Ignakk Skin"] = {
+     	Artists = { "mizi" },
+     	ConsolePrice = "105",
+     	Image = "HeavyBladeIgnakkSkin.png",
+     	Link = "Heavy Blade Ignakk Skin",
+     	Name = "Heavy Blade Ignakk Skin",
+     	PcPrice = "$5.99",
+     	Round = "TennoGen Tau",
+		Introduced = "45",
+     	SteamLink = "https://steamcommunity.com/sharedfiles/filedetails/?id=3640244629",
+     	Description = "A unique heavy blade skin, designed by mizi.",
+		Type = "Weapon Skin"
+    },
 	["Heavy Blade Ion Skin"] = {
 		Artists = { "Yatus", "IgnusDei" },
 		ConsolePrice = "105",
@@ -3017,6 +3043,32 @@ return {
 		Description = "A unique Nikana skin, designed by Vulbjorn.",
 		Type = "Weapon Skin"
 	},
+	["Niou Syandana"] = {
+     	Artists = { "Goosmo" },
+     	ConsolePrice = "105",
+     	Image = "NiouSyandana.png",
+     	Link = "Niou Syandana",
+     	Name = "Niou Syandana",
+     	PcPrice = "$5.99",
+     	Round = "TennoGen Tau",
+		Introduced = "45",
+     	SteamLink = "https://steamcommunity.com/sharedfiles/filedetails/?id=3557474076",
+     	Description = "A syandana for your Warframe, designed by Goosmo.",
+		Type = "Syandana"
+    },
+    ["Nokko Mycosec Helmet"] = {
+     	Artists = { "edwino22" },
+     	ConsolePrice = "105",
+     	Image = "NokkoMycosecHelmet.png",
+     	Link = "Nokko Mycosec Helmet",
+     	Name = "Nokko Mycosec Helmet",
+     	PcPrice = "$5.99",
+     	Round = "TennoGen Tau",
+		Introduced = "45",
+     	SteamLink = "https://steamcommunity.com/sharedfiles/filedetails/?id=3771327613",
+     	Description = "A helmet for the Nokko Warframe, designed by edwino22.",
+		Type = "Helmet"
+    },
 	["Nova Corpra Skin"] = {
 		Artists = { "FrellingHazmot" },
 		ConsolePrice = "165",
@@ -4734,6 +4786,19 @@ return {
 		Introduced = "40",
      	SteamLink = "https://steamcommunity.com/sharedfiles/filedetails/?id=3197456212",
      	Description = "A unique skin for the Voruna Warframe, designed by Erneix.",
+		Type = "Deluxe"
+    },
+    ["Voruna Niou Skin"] = {
+     	Artists = { "Goosmo" },
+     	ConsolePrice = "165",
+     	Image = "VorunaNiouSkin.png",
+     	Link = "Voruna Niou Skin",
+     	Name = "Voruna Niou Skin",
+     	PcPrice = "$6.99",
+     	Round = "TennoGen Tau",
+		Introduced = "45",
+     	SteamLink = "https://steamcommunity.com/sharedfiles/filedetails/?id=3557389243",
+     	Description = "A unique skin for the Voruna Warframe, designed by Goosmo.",
 		Type = "Deluxe"
     },
 	["Whip Jotunheim Skin"] = {

@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/weaponskin"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/weaponskin"
-wiki_timestamp: "2026-12-08T22:21:42Z"
+wiki_timestamp: "2026-12-10T01:19:03Z"
 ---
 
 ## Weapon Skin Schema
@@ -4000,6 +4000,18 @@ return {
         Link = "Motherwrench Hammer Skin",
         ItemCompatibility = "Hammer",
         Name = "Motherwrench Hammer Skin",
+        Type = "Weapon Skin"
+    },
+    ["Narissen Polearm Skin"] = {
+        CodexSecret = false,
+        Description = "Never be without a weapon. Koumei Enshoujo's signature polearm skin is a firm reminder to opponents to keep eyes on their own cards.",
+        ExcludeFromCodex = false,
+        Image = "NarissenPolearmSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Deluxe/KoumeiDeluxeNaginata",
+        Introduced = "45",
+        Link = "Narissen Polearm Skin",
+        ItemCompatibility = "Polearm",
+        Name = "Narissen Polearm Skin",
         Type = "Weapon Skin"
     },
     ["Nagantaka Lunaeus Skin"] = {

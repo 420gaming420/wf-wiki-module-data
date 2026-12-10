@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-09T14:28:26.424Z"
+    "converted_at": "2026-12-10T16:35:04.726Z"
   },
   "_comments": "\t\t\t\t--\"Sirocco Amp Skin\",\n\t\t\t\t--\"Tempera Amp Skin\",\n\t\t\t\t--\"Vacis Amp Skin\",",
   "Heavy Scythe": {
@@ -1049,6 +1049,8 @@
         "Banshee Noble Animation Set",
         "Baruuk Agile Animation Set",
         "Baruuk Noble Animation Set",
+        "Brysko Agile Animation Set",
+        "Brysko Noble Animation Set",
         "Caliban Agile Animation Set",
         "Caliban Noble Animation Set",
         "Chroma Agile Animation Set",
@@ -2995,6 +2997,19 @@
       ]
     }
   },
+  "Wyrm": {
+    "Equipments": {
+      "Skin": [
+        "Wyrm Obsidian Skin",
+        "Wyrm Prime Skin",
+        "Wyrm Skin"
+      ]
+    },
+    "Variants": [
+      "Wyrm Prime"
+    ],
+    "Type": "Companion"
+  },
   "Xaku": {
     "Equipments": {
       "Auxiliary": [
@@ -3022,19 +3037,6 @@
       "Xaku Prime"
     ],
     "Type": "Warframe"
-  },
-  "Wyrm": {
-    "Equipments": {
-      "Skin": [
-        "Wyrm Obsidian Skin",
-        "Wyrm Prime Skin",
-        "Wyrm Skin"
-      ]
-    },
-    "Variants": [
-      "Wyrm Prime"
-    ],
-    "Type": "Companion"
   },
   "Wukong": {
     "Equipments": {
@@ -3068,13 +3070,18 @@
     ],
     "Type": "Warframe"
   },
-  "Stubba": {
-    "Type": "Weapon",
+  "Venari": {
     "Equipments": {
       "Skin": [
-        "Stubba Towsun Skin"
+        "Maculatia Venari Skin",
+        "Venari Prime Skin",
+        "Venari Skin"
       ]
-    }
+    },
+    "Variants": [
+      "Venari Prime"
+    ],
+    "Type": "Companion"
   },
   "Nukor": {
     "ExcludeWeaponTypeSkins": 1,
@@ -3091,51 +3098,13 @@
     ],
     "Type": "Weapon"
   },
-  "Saryn": {
+  "Morgha": {
+    "Type": "Weapon",
     "Equipments": {
-      "Helmet": [
-        "Arcane Chlora Helmet",
-        "Arcane Hemlock Helmet",
-        "Saryn Amalgama Helmet",
-        "Saryn Belladonna Helmet",
-        "Saryn Blade of the Lotus Helmet",
-        "Saryn Chlora Helmet",
-        "Saryn Graxx Helmet",
-        "Saryn Helmet",
-        "Saryn Hemlock Helmet",
-        "Saryn Integra Helmet",
-        "Saryn Ion Helmet",
-        "Saryn Napellus Helmet",
-        "Saryn Night Hunter Helmet",
-        "Saryn Nita's Moda Helmet",
-        "Saryn Orphid Helmet",
-        "Saryn Prime Helmet",
-        "Saryn Velenosa Helmet",
-        "Saryn Voidshell Helmet",
-        "Saryn Yuheng Helmet"
-      ],
       "Skin": [
-        "Saryn Amalgama Skin",
-        "Saryn Blade of the Lotus Skin",
-        "Saryn Graxx Skin",
-        "Saryn Immortal Skin",
-        "Saryn Integra Skin",
-        "Saryn Ion Skin",
-        "Saryn Napellus Skin",
-        "Saryn Night Hunter Skin",
-        "Saryn Nita's Moda Skin",
-        "Saryn Orphid Skin",
-        "Saryn Prime Skin",
-        "Saryn Skin",
-        "Saryn Velenosa Skin",
-        "Saryn Voidshell Skin",
-        "Saryn Yuheng Skin"
+        "Morgha Supulchrax Skin"
       ]
-    },
-    "Variants": [
-      "Saryn Prime"
-    ],
-    "Type": "Warframe"
+    }
   },
   "Vulkar": {
     "Equipments": {
@@ -3155,12 +3124,18 @@
         "Voruna Voidshell Armor",
         "Voruna Prime Armor",
         "Voruna Medeina Armor",
+        "Voruna Niou Armor",
         "Voruna Demionna Armor",
         "Voruna Kuvael Drahkaanis Armor"
       ],
       "Auxiliary": [
-        "Glow-Cloak (Voruna)",
-        "Semi-Cloak (Voruna)"
+        "Voruna Leg Armor",
+        "Voruna Voidshell Leg Armor",
+        "Voruna Prime Leg Armor",
+        "Voruna Medeina Leg Armor",
+        "Voruna Niou Leg Armor",
+        "Voruna Demionna Leg Armor",
+        "Voruna Kuvael Drahkaanis Leg Armor"
       ],
       "Helmet": [
         "Voruna Anukas Helmet",
@@ -3168,6 +3143,7 @@
         "Voruna Voidshell Helmet",
         "Voruna Prime Helmet",
         "Voruna Medeina Helmet",
+        "Voruna Niou Helmet",
         "Voruna Demionna Helmet",
         "Voruna Kuvael Drahkaanis Helmet"
       ],
@@ -3176,6 +3152,7 @@
         "Voruna Voidshell Skin",
         "Voruna Prime Skin",
         "Voruna Medeina Skin",
+        "Voruna Niou Skin",
         "Voruna Demionna Skin",
         "Voruna Kuvael Drahkaanis Skin"
       ]
@@ -3260,6 +3237,19 @@
       ]
     }
   },
+  "Strun": {
+    "Equipments": {
+      "Skin": [
+        "Strun Conclave Skin"
+      ]
+    },
+    "Variants": [
+      "Strun Prime",
+      "Strun Wraith",
+      "Mk1-Strun"
+    ],
+    "Type": "Weapon"
+  },
   "Dethcube": {
     "Equipments": {
       "Skin": [
@@ -3330,19 +3320,6 @@
     ],
     "Type": "Warframe"
   },
-  "Venari": {
-    "Equipments": {
-      "Skin": [
-        "Maculatia Venari Skin",
-        "Venari Prime Skin",
-        "Venari Skin"
-      ]
-    },
-    "Variants": [
-      "Venari Prime"
-    ],
-    "Type": "Companion"
-  },
   "Flamethrower": {
     "Type": "Weapon Class",
     "Equipments": {
@@ -3351,6 +3328,21 @@
         "Freedom Flamethrower Skin"
       ]
     }
+  },
+  "Vasto": {
+    "Equipments": {
+      "Skin": [
+        "Vasto Conclave Skin",
+        "Vasto Day of the Dead Skin",
+        "Vasto Forest-Camo Skin",
+        "Vasto Phased Skin",
+        "Vasto Tekelu Skin"
+      ]
+    },
+    "Variants": [
+      "Vasto Prime"
+    ],
+    "Type": "Weapon"
   },
   "Oxylus": {
     "Type": "Companion",
@@ -3449,30 +3441,25 @@
       ]
     }
   },
-  "Vasto": {
+  "Speargun": {
+    "Type": "Weapon Class",
     "Equipments": {
       "Skin": [
-        "Vasto Conclave Skin",
-        "Vasto Day of the Dead Skin",
-        "Vasto Forest-Camo Skin",
-        "Vasto Phased Skin",
-        "Vasto Tekelu Skin"
+        "Ascension Speargun Skin",
+        "Carcinus Speargun Skin",
+        "Renuntio Speargun Skin"
       ]
-    },
-    "Variants": [
-      "Vasto Prime"
-    ],
-    "Type": "Weapon"
+    }
   },
-  "Spira": {
+  "Cernos": {
     "Equipments": {
       "Skin": [
-        "Spira Day of the Dead Skin",
-        "Spira Obsidian Skin"
+        "Cernos Lunaeus Skin"
       ]
     },
     "Variants": [
-      "Spira Prime"
+      "Cernos Prime",
+      "Rakta Cernos"
     ],
     "Type": "Weapon"
   },
@@ -3517,57 +3504,78 @@
     ],
     "Type": "Weapon"
   },
-  "Rapier": {
-    "Type": "Weapon Class",
+  "Brysko": {
     "Equipments": {
-      "Skin": [
-        "Nefertym Rapier Skin",
-        "Neote Rapier Skin",
-        "Rapier Arashi Skin",
-        "Rapier Ferita Skin",
-        "Rapier Ni'duhl Skin",
-        "Rapier Tributaker Skin",
-        "Viktor's Rapier Skin"
+      "Helmet": [
+        "Brysko Helmet",
+        "Brysko Chimera Helmet",
+        "Brysko Quarryhunter Helmet"
       ],
-      "Holster": [
-        "Rapier Standard Holster",
-        "Rapier Upper Back Holster"
-      ]
-    }
-  },
-  "Cernos": {
-    "Equipments": {
       "Skin": [
-        "Cernos Lunaeus Skin"
+        "Brysko Skin",
+        "Brysko Chimera Skin"
+      ]
+    },
+    "Variants": {},
+    "Type": "Warframe"
+  },
+  "Rhino": {
+    "Equipments": {
+      "Auxiliary": [
+        "Deathwatch Iron Skin Override",
+        "Heirloom Iron Skin Override",
+        "Invisible Iron Skin Override",
+        "Palatine Iron Skin Override",
+        "Prime Iron Skin Override",
+        "Rhino Deathwatch Wings"
+      ],
+      "Helmet": [
+        "Arcane Thrak Helmet",
+        "Arcane Vanguard Helmet",
+        "BRONZE RHINO HELMET",
+        "Rhino Blade of the Lotus Helmet",
+        "Rhino Deathwatch Helmet",
+        "Rhino Dex Helmet",
+        "Rhino Graxx Helmet",
+        "Rhino Heirloom Helmet",
+        "Rhino Helmet",
+        "Rhino Ion Helmet",
+        "Rhino Jade Helmet",
+        "Rhino Mastodon Helmet",
+        "Rhino Palatine Helmet",
+        "Rhino Prime Helmet",
+        "Rhino Rubedo Plated Helmet",
+        "Rhino Scarab Sect Helmet",
+        "Rhino Teutonic Helmet",
+        "Rhino Thrak Helmet",
+        "Rhino Vanguard Helmet",
+        "Rhino Voidshell Helmet",
+        "Rhino Warlust Helmet"
+      ],
+      "Skin": [
+        "Rhino Blade of the Lotus Skin",
+        "RHINO BRONZE SKIN",
+        "Rhino Deathwatch Skin",
+        "Rhino Dex Skin",
+        "Rhino Graxx Skin",
+        "Rhino Heirloom Skin",
+        "Rhino Immortal Skin",
+        "Rhino Ion Skin",
+        "Rhino Jade Skin",
+        "Rhino Mastodon Skin",
+        "Rhino Palatine Skin",
+        "Rhino Prime Skin",
+        "Rhino Rubedo Plated Skin",
+        "Rhino Scarab Sect Skin",
+        "Rhino Skin",
+        "Rhino Voidshell Skin",
+        "Rhino Vojnik Skin"
       ]
     },
     "Variants": [
-      "Cernos Prime",
-      "Rakta Cernos"
+      "Rhino Prime"
     ],
-    "Type": "Weapon"
-  },
-  "Rifle": {
-    "Type": "Weapon Class",
-    "Equipments": {
-      "Skin": [
-        "Justice Rifle Skin",
-        "Oscira Rifle Skin",
-        "Soaktron Rifle Skin",
-        "Tau Dax Rifle Skin"
-      ]
-    }
-  },
-  "Baza": {
-    "Equipments": {
-      "Skin": [
-        "Baza Tekelu Skin"
-      ]
-    },
-    "Variants": [
-      "Baza Prime"
-    ],
-    "Type": "Weapon"
+    "Type": "Warframe"
   },
   "Trinity": {
     "Equipments": {
@@ -3601,15 +3609,14 @@
     ],
     "Type": "Warframe"
   },
-  "Arca Plasmor": {
+  "Baza": {
     "Equipments": {
       "Skin": [
-        "Arcosolium Arca Plasmor Skin",
-        "Arca Plasmor Solstice Skin"
+        "Baza Tekelu Skin"
       ]
     },
     "Variants": [
-      "Tenet Arca Plasmor"
+      "Baza Prime"
     ],
     "Type": "Weapon"
   },
@@ -3630,14 +3637,15 @@
       ]
     }
   },
-  "Pandero": {
+  "Arca Plasmor": {
     "Equipments": {
       "Skin": [
-        "Pandero Ceramica Skin"
+        "Arcosolium Arca Plasmor Skin",
+        "Arca Plasmor Solstice Skin"
       ]
     },
     "Variants": [
-      "Pandero Prime"
+      "Tenet Arca Plasmor"
     ],
     "Type": "Weapon"
   },
@@ -3674,13 +3682,16 @@
     ],
     "Type": "Warframe"
   },
-  "Halberd": {
-    "Type": "Weapon Class",
+  "Pandero": {
     "Equipments": {
-      "Holster": [
-        "Halberd Standard Holster"
+      "Skin": [
+        "Pandero Ceramica Skin"
       ]
-    }
+    },
+    "Variants": [
+      "Pandero Prime"
+    ],
+    "Type": "Weapon"
   },
   "Tipedo": {
     "Equipments": {
@@ -3693,6 +3704,14 @@
       "Tipedo Prime"
     ],
     "Type": "Weapon"
+  },
+  "Halberd": {
+    "Type": "Weapon Class",
+    "Equipments": {
+      "Holster": [
+        "Halberd Standard Holster"
+      ]
+    }
   },
   "Tigris": {
     "Equipments": {
@@ -3710,6 +3729,48 @@
     ],
     "Type": "Weapon"
   },
+  "Kahl-175": {
+    "Type": "Avatar",
+    "Equipments": {
+      "Armor": [
+        "Aridkref Chest Armor",
+        "Aridkref Shoulder Plates",
+        "Arktuk Back Armor",
+        "Arktuk Shoulder Guard",
+        "Brauld Gaiters",
+        "Grearlance Back Armor",
+        "Grearlance Chest Armor",
+        "Grearlance Leg Guard",
+        "Grearlance Shoulder Plates",
+        "Rekk Back Armor",
+        "Rekk Leg Guard",
+        "Rekk Shoulder Plates",
+        "Rhunr Back Armor",
+        "Rhunr Shoulder Plate",
+        "Sorex Back Armor"
+      ],
+      "Helmet": [
+        "Aridkref Helmet",
+        "Comorre Helmet",
+        "Grearlance Helmet",
+        "Rafellion Helmet",
+        "Regrevis Helmet",
+        "Rekk Helmet",
+        "Rekk Visor Helmet",
+        "Sorex Helmet",
+        "Ukstru Helmet",
+        "Xiel Helmet"
+      ],
+      "Eye-Guard": [
+        "Aegrae Eye-Guard",
+        "Krunan Eye-Guard",
+        "Massehtt Mask",
+        "Okt Mask",
+        "Resalv Eye-Guard",
+        "Tchertu Mask"
+      ]
+    }
+  },
   "Corinth": {
     "Equipments": {
       "Skin": [
@@ -3722,48 +3783,6 @@
       "Corinth Prime"
     ],
     "Type": "Weapon"
-  },
-  "Signa": {
-    "Type": "Attachment",
-    "Equipments": {
-      "Signa": [
-        "Acheta Signa",
-        "Centurio Signa",
-        "Conquera Cateura Signa",
-        "Dex Signa",
-        "Diraeus Signa",
-        "Ember Heirloom Signa",
-        "Envine Signa",
-        "Erato Signa",
-        "Flankon Signa",
-        "Frost Heirloom Signa",
-        "Fumulo Signa",
-        "Gothica Signa",
-        "Hana Ikada Signa",
-        "Invictus Signa",
-        "Invictus Apex Signa",
-        "Invictus Emergent Signa",
-        "Isageum Signa",
-        "Karotic Signa",
-        "Krios Signa",
-        "Ki'Teer Nobilis Signa",
-        "Kyzen Signa",
-        "Liania Signa",
-        "Mag Heirloom Signa",
-        "Maginav Prime Signa",
-        "Mesa Heirloom Signa",
-        "Motetique Signa",
-        "Pragmatica Signa",
-        "Rhino Heirloom Signa",
-        "Stardust Signa",
-        "Tomoe Signa",
-        "Valkyr Heirloom Signa",
-        "Vermis Signa",
-        "Vauban Heirloom Signa",
-        "Vizor Signa",
-        "Zamariu Signa"
-      ]
-    }
   },
   "Thrown": {
     "Type": "Weapon Class",
@@ -3789,14 +3808,6 @@
     ],
     "Type": "Weapon"
   },
-  "Cortege": {
-    "Type": "Weapon",
-    "Equipments": {
-      "Skin": [
-        "Cortege Supulchrax Skin"
-      ]
-    }
-  },
   "Temple": {
     "Type": "Warframe",
     "Equipments": {
@@ -3807,6 +3818,14 @@
       "Skin": [
         "Temple Skin",
         "Flare Gemini Skin"
+      ]
+    }
+  },
+  "Cortege": {
+    "Type": "Weapon",
+    "Equipments": {
+      "Skin": [
+        "Cortege Supulchrax Skin"
       ]
     }
   },
@@ -4165,31 +4184,6 @@
       ]
     }
   },
-  "Dual Swords": {
-    "Type": "Weapon Class",
-    "Equipments": {
-      "Skin": [
-        "Dual Swords Cyskis Skin",
-        "Dual Sword Lemnas Skin",
-        "Dual Swords Lunaeus Skin",
-        "Dual Swords Nari & Vali Skin",
-        "Dual Swords Stavika Skin"
-      ],
-      "Holster": [
-        "Dual Blades Hip Holster",
-        "Dual Blades Shoulder Holster",
-        "Dual Blades Standard Holster"
-      ]
-    }
-  },
-  "Paracyst": {
-    "Type": "Weapon",
-    "Equipments": {
-      "Skin": [
-        "Paracyst Zebra Skin"
-      ]
-    }
-  },
   "Sword": {
     "Type": "Weapon Class",
     "Equipments": {
@@ -4215,11 +4209,44 @@
       ]
     }
   },
+  "Dual Swords": {
+    "Type": "Weapon Class",
+    "Equipments": {
+      "Skin": [
+        "Dual Swords Cyskis Skin",
+        "Dual Sword Lemnas Skin",
+        "Dual Swords Lunaeus Skin",
+        "Dual Swords Nari & Vali Skin",
+        "Dual Swords Stavika Skin"
+      ],
+      "Holster": [
+        "Dual Blades Hip Holster",
+        "Dual Blades Shoulder Holster",
+        "Dual Blades Standard Holster"
+      ]
+    }
+  },
+  "Paracyst": {
+    "Type": "Weapon",
+    "Equipments": {
+      "Skin": [
+        "Paracyst Zebra Skin"
+      ]
+    }
+  },
   "Sun & Moon": {
     "Type": "Weapon",
     "Equipments": {
       "Skin": [
         "Tiandi Sun & Moon Skin"
+      ]
+    }
+  },
+  "Stubba": {
+    "Type": "Weapon",
+    "Equipments": {
+      "Skin": [
+        "Stubba Towsun Skin"
       ]
     }
   },
@@ -4253,24 +4280,14 @@
     ],
     "Type": "Weapon"
   },
-  "Strun": {
+  "Rifle": {
+    "Type": "Weapon Class",
     "Equipments": {
       "Skin": [
-        "Strun Conclave Skin"
-      ]
-    },
-    "Variants": [
-      "Strun Prime",
-      "Strun Wraith",
-      "Mk1-Strun"
-    ],
-    "Type": "Weapon"
-  },
-  "Morgha": {
-    "Type": "Weapon",
-    "Equipments": {
-      "Skin": [
-        "Morgha Supulchrax Skin"
+        "Justice Rifle Skin",
+        "Oscira Rifle Skin",
+        "Soaktron Rifle Skin",
+        "Tau Dax Rifle Skin"
       ]
     }
   },
@@ -4293,6 +4310,18 @@
       ]
     }
   },
+  "Spira": {
+    "Equipments": {
+      "Skin": [
+        "Spira Day of the Dead Skin",
+        "Spira Obsidian Skin"
+      ]
+    },
+    "Variants": [
+      "Spira Prime"
+    ],
+    "Type": "Weapon"
+  },
   "Two-Handed Nikana": {
     "Type": "Weapon Class",
     "Equipments": {
@@ -4308,15 +4337,18 @@
       ]
     }
   },
-  "Speargun": {
-    "Type": "Weapon Class",
+  "Guandao": {
     "Equipments": {
       "Skin": [
-        "Ascension Speargun Skin",
-        "Carcinus Speargun Skin",
-        "Renuntio Speargun Skin"
+        "Guandao Opal Skin",
+        "Guandao Solstice Skin",
+        "Guandao Synoid Skin"
       ]
-    }
+    },
+    "Variants": [
+      "Guandao Prime"
+    ],
+    "Type": "Weapon"
   },
   "Gauss": {
     "Equipments": {
@@ -4379,16 +4411,15 @@
     ],
     "Type": "Warframe"
   },
-  "Guandao": {
+  "Sobek": {
     "Equipments": {
       "Skin": [
-        "Guandao Opal Skin",
-        "Guandao Solstice Skin",
-        "Guandao Synoid Skin"
+        "Sobek Day of the Dead Skin",
+        "Sobek Desert-Camo Skin"
       ]
     },
     "Variants": [
-      "Guandao Prime"
+      "Kuva Sobek"
     ],
     "Type": "Weapon"
   },
@@ -4409,23 +4440,20 @@
     ],
     "Type": "Weapon"
   },
-  "Sobek": {
-    "Equipments": {
-      "Skin": [
-        "Sobek Day of the Dead Skin",
-        "Sobek Desert-Camo Skin"
-      ]
-    },
-    "Variants": [
-      "Kuva Sobek"
-    ],
-    "Type": "Weapon"
-  },
   "Quellor": {
     "Type": "Weapon",
     "Equipments": {
       "Skin": [
         "Niveus Quellor Skin"
+      ]
+    }
+  },
+  "Sniper Rifle": {
+    "Type": "Weapon Class",
+    "Equipments": {
+      "Skin": [
+        "Alamos Sniper Skin",
+        "Avex Sniper Skin"
       ]
     }
   },
@@ -4457,12 +4485,12 @@
     ],
     "Type": "Warframe"
   },
-  "Sniper Rifle": {
-    "Type": "Weapon Class",
+  "Skiajati": {
+    "Type": "Weapon",
     "Equipments": {
       "Skin": [
-        "Alamos Sniper Skin",
-        "Avex Sniper Skin"
+        "Skiajati Day of the Dead Skin",
+        "Skiajati Solstice Skin"
       ]
     }
   },
@@ -4492,15 +4520,6 @@
     ],
     "Type": "Weapon"
   },
-  "Skiajati": {
-    "Type": "Weapon",
-    "Equipments": {
-      "Skin": [
-        "Skiajati Day of the Dead Skin",
-        "Skiajati Solstice Skin"
-      ]
-    }
-  },
   "Skaut": {
     "Type": "Landing Craft",
     "Equipments": {
@@ -4525,6 +4544,48 @@
       "Skana Prime"
     ],
     "Type": "Weapon"
+  },
+  "Signa": {
+    "Type": "Attachment",
+    "Equipments": {
+      "Signa": [
+        "Acheta Signa",
+        "Centurio Signa",
+        "Conquera Cateura Signa",
+        "Dex Signa",
+        "Diraeus Signa",
+        "Ember Heirloom Signa",
+        "Envine Signa",
+        "Erato Signa",
+        "Flankon Signa",
+        "Frost Heirloom Signa",
+        "Fumulo Signa",
+        "Gothica Signa",
+        "Hana Ikada Signa",
+        "Invictus Signa",
+        "Invictus Apex Signa",
+        "Invictus Emergent Signa",
+        "Isageum Signa",
+        "Karotic Signa",
+        "Krios Signa",
+        "Ki'Teer Nobilis Signa",
+        "Kyzen Signa",
+        "Liania Signa",
+        "Mag Heirloom Signa",
+        "Maginav Prime Signa",
+        "Mesa Heirloom Signa",
+        "Motetique Signa",
+        "Pragmatica Signa",
+        "Rhino Heirloom Signa",
+        "Stardust Signa",
+        "Tomoe Signa",
+        "Valkyr Heirloom Signa",
+        "Vermis Signa",
+        "Vauban Heirloom Signa",
+        "Vizor Signa",
+        "Zamariu Signa"
+      ]
+    }
   },
   "Tiberon": {
     "Equipments": {
@@ -4623,47 +4684,40 @@
     ],
     "Type": "Warframe"
   },
-  "Kahl-175": {
-    "Type": "Avatar",
+  "Sevagoth": {
     "Equipments": {
       "Armor": [
-        "Aridkref Chest Armor",
-        "Aridkref Shoulder Plates",
-        "Arktuk Back Armor",
-        "Arktuk Shoulder Guard",
-        "Brauld Gaiters",
-        "Grearlance Back Armor",
-        "Grearlance Chest Armor",
-        "Grearlance Leg Guard",
-        "Grearlance Shoulder Plates",
-        "Rekk Back Armor",
-        "Rekk Leg Guard",
-        "Rekk Shoulder Plates",
-        "Rhunr Back Armor",
-        "Rhunr Shoulder Plate",
-        "Sorex Back Armor"
+        "Sevagoth Glaukus Shoulder Armor"
+      ],
+      "Auxiliary": [
+        "Glaukus Halyard"
       ],
       "Helmet": [
-        "Aridkref Helmet",
-        "Comorre Helmet",
-        "Grearlance Helmet",
-        "Rafellion Helmet",
-        "Regrevis Helmet",
-        "Rekk Helmet",
-        "Rekk Visor Helmet",
-        "Sorex Helmet",
-        "Ukstru Helmet",
-        "Xiel Helmet"
+        "Sevagoth Ezriel Helmet",
+        "Sevagoth Glaukus Helmet",
+        "Sevagoth Helmet",
+        "Sevagoth Lucifuge Helmet",
+        "Sevagoth Prime Helmet",
+        "Sevagoth Glaukus Shadow Helmet",
+        "Sevagoth's Shadow Ezriel Helmet",
+        "Sevagoth's Shadow Helmet",
+        "Sevagoth Prime's Shadow Helmet"
       ],
-      "Eye-Guard": [
-        "Aegrae Eye-Guard",
-        "Krunan Eye-Guard",
-        "Massehtt Mask",
-        "Okt Mask",
-        "Resalv Eye-Guard",
-        "Tchertu Mask"
+      "Skin": [
+        "Sevagoth Ezriel Skin",
+        "Sevagoth Glaukus Skin",
+        "Sevagoth Prime Skin",
+        "Sevagoth Skin",
+        "Sevagoth's Shadow Ezriel Skin",
+        "Sevagoth Glaukus Shadow Skin",
+        "Sevagoth's Shadow Skin",
+        "Sevagoth Prime's Shadow Skin"
       ]
-    }
+    },
+    "Variants": [
+      "Sevagoth Prime"
+    ],
+    "Type": "Warframe"
   },
   "Kaithe": {
     "Type": "Vehicle",
@@ -4748,49 +4802,6 @@
     ],
     "Type": "Warframe"
   },
-  "Sevagoth": {
-    "Equipments": {
-      "Armor": [
-        "Sevagoth Glaukus Shoulder Armor"
-      ],
-      "Auxiliary": [
-        "Glaukus Halyard"
-      ],
-      "Helmet": [
-        "Sevagoth Ezriel Helmet",
-        "Sevagoth Glaukus Helmet",
-        "Sevagoth Helmet",
-        "Sevagoth Lucifuge Helmet",
-        "Sevagoth Prime Helmet",
-        "Sevagoth Glaukus Shadow Helmet",
-        "Sevagoth's Shadow Ezriel Helmet",
-        "Sevagoth's Shadow Helmet",
-        "Sevagoth Prime's Shadow Helmet"
-      ],
-      "Skin": [
-        "Sevagoth Ezriel Skin",
-        "Sevagoth Glaukus Skin",
-        "Sevagoth Prime Skin",
-        "Sevagoth Skin",
-        "Sevagoth's Shadow Ezriel Skin",
-        "Sevagoth Glaukus Shadow Skin",
-        "Sevagoth's Shadow Skin",
-        "Sevagoth Prime's Shadow Skin"
-      ]
-    },
-    "Variants": [
-      "Sevagoth Prime"
-    ],
-    "Type": "Warframe"
-  },
-  "Scoliac": {
-    "Type": "Weapon",
-    "Equipments": {
-      "Skin": [
-        "Scoliac Obsidian Skin"
-      ]
-    }
-  },
   "Scythe": {
     "Type": "Weapon Class",
     "Equipments": {
@@ -4798,6 +4809,14 @@
         "Seighe Scythe Skin",
         "Spearmint Scythe Skin",
         "Thanatos Scythe Skin"
+      ]
+    }
+  },
+  "Scoliac": {
+    "Type": "Weapon",
+    "Equipments": {
+      "Skin": [
+        "Scoliac Obsidian Skin"
       ]
     }
   },
@@ -4864,6 +4883,52 @@
     },
     "Variants": [
       "Nyx Prime"
+    ],
+    "Type": "Warframe"
+  },
+  "Saryn": {
+    "Equipments": {
+      "Helmet": [
+        "Arcane Chlora Helmet",
+        "Arcane Hemlock Helmet",
+        "Saryn Amalgama Helmet",
+        "Saryn Belladonna Helmet",
+        "Saryn Blade of the Lotus Helmet",
+        "Saryn Chlora Helmet",
+        "Saryn Graxx Helmet",
+        "Saryn Helmet",
+        "Saryn Hemlock Helmet",
+        "Saryn Integra Helmet",
+        "Saryn Ion Helmet",
+        "Saryn Napellus Helmet",
+        "Saryn Night Hunter Helmet",
+        "Saryn Nita's Moda Helmet",
+        "Saryn Orphid Helmet",
+        "Saryn Prime Helmet",
+        "Saryn Velenosa Helmet",
+        "Saryn Voidshell Helmet",
+        "Saryn Yuheng Helmet"
+      ],
+      "Skin": [
+        "Saryn Amalgama Skin",
+        "Saryn Blade of the Lotus Skin",
+        "Saryn Graxx Skin",
+        "Saryn Immortal Skin",
+        "Saryn Integra Skin",
+        "Saryn Ion Skin",
+        "Saryn Napellus Skin",
+        "Saryn Night Hunter Skin",
+        "Saryn Nita's Moda Skin",
+        "Saryn Orphid Skin",
+        "Saryn Prime Skin",
+        "Saryn Skin",
+        "Saryn Velenosa Skin",
+        "Saryn Voidshell Skin",
+        "Saryn Yuheng Skin"
+      ]
+    },
+    "Variants": [
+      "Saryn Prime"
     ],
     "Type": "Warframe"
   },
@@ -4957,63 +5022,23 @@
       ]
     }
   },
-  "Rhino": {
+  "Rapier": {
+    "Type": "Weapon Class",
     "Equipments": {
-      "Auxiliary": [
-        "Deathwatch Iron Skin Override",
-        "Heirloom Iron Skin Override",
-        "Invisible Iron Skin Override",
-        "Palatine Iron Skin Override",
-        "Prime Iron Skin Override",
-        "Rhino Deathwatch Wings"
-      ],
-      "Helmet": [
-        "Arcane Thrak Helmet",
-        "Arcane Vanguard Helmet",
-        "BRONZE RHINO HELMET",
-        "Rhino Blade of the Lotus Helmet",
-        "Rhino Deathwatch Helmet",
-        "Rhino Dex Helmet",
-        "Rhino Graxx Helmet",
-        "Rhino Heirloom Helmet",
-        "Rhino Helmet",
-        "Rhino Ion Helmet",
-        "Rhino Jade Helmet",
-        "Rhino Mastodon Helmet",
-        "Rhino Palatine Helmet",
-        "Rhino Prime Helmet",
-        "Rhino Rubedo Plated Helmet",
-        "Rhino Scarab Sect Helmet",
-        "Rhino Teutonic Helmet",
-        "Rhino Thrak Helmet",
-        "Rhino Vanguard Helmet",
-        "Rhino Voidshell Helmet",
-        "Rhino Warlust Helmet"
-      ],
       "Skin": [
-        "Rhino Blade of the Lotus Skin",
-        "RHINO BRONZE SKIN",
-        "Rhino Deathwatch Skin",
-        "Rhino Dex Skin",
-        "Rhino Graxx Skin",
-        "Rhino Heirloom Skin",
-        "Rhino Immortal Skin",
-        "Rhino Ion Skin",
-        "Rhino Jade Skin",
-        "Rhino Mastodon Skin",
-        "Rhino Palatine Skin",
-        "Rhino Prime Skin",
-        "Rhino Rubedo Plated Skin",
-        "Rhino Scarab Sect Skin",
-        "Rhino Skin",
-        "Rhino Voidshell Skin",
-        "Rhino Vojnik Skin"
+        "Nefertym Rapier Skin",
+        "Neote Rapier Skin",
+        "Rapier Arashi Skin",
+        "Rapier Ferita Skin",
+        "Rapier Ni'duhl Skin",
+        "Rapier Tributaker Skin",
+        "Viktor's Rapier Skin"
+      ],
+      "Holster": [
+        "Rapier Standard Holster",
+        "Rapier Upper Back Holster"
       ]
-    },
-    "Variants": [
-      "Rhino Prime"
-    ],
-    "Type": "Warframe"
+    }
   },
   "Kama": {
     "Type": "Weapon",
@@ -5079,6 +5104,7 @@
     "Equipments": {
       "Skin": [
         "Heuris Polearm Skin",
+        "Narissen Polearm Skin",
         "Polearm Aphria Skin",
         "Polearm Diva Skin",
         "Polearm Ion Skin",
@@ -5183,10 +5209,12 @@
     "Equipments": {
       "Helmet": [
         "Koumei Helmet",
+        "Koumei Enshoujo Helmet",
         "Koumei Orihime Helmet"
       ],
       "Skin": [
-        "Koumei Skin"
+        "Koumei Skin",
+        "Koumei Enshoujo Skin"
       ]
     }
   },
@@ -6264,22 +6292,28 @@
     "Type": "Weapon"
   },
   "Kullervo": {
-    "Type": "Warframe",
     "Equipments": {
       "Auxiliary": [
         "Baneful Blades",
-        "Kullervo Apostate Baneful Blades"
+        "Kullervo Apostate Baneful Blades",
+        "Kullervo Prime Baneful Blades"
       ],
       "Helmet": [
         "Kullervo Helmet",
+        "Kullervo Prime Helmet",
         "Kullervo Usvah Helmet",
         "Kullervo Apostate Helmet"
       ],
       "Skin": [
         "Kullervo Skin",
+        "Kullervo Prime Skin",
         "Kullervo Apostate Skin"
       ]
-    }
+    },
+    "Variants": [
+      "Kullervo Prime"
+    ],
+    "Type": "Warframe"
   },
   "Dex Furis": {
     "Type": "Weapon",
@@ -6806,6 +6840,7 @@
         "Heavy Blade Dogma Skin",
         "Heavy Blade Dominion Skin",
         "Heavy Blade Grimstone Cleaver Skin",
+        "Heavy Blade Ignakk Skin",
         "Heavy Blade Ion Skin",
         "Heavy Blade Karv'r Skin",
         "Heavy Blade Kilzorath Skin",
@@ -7681,6 +7716,7 @@
     "Equipments": {
       "Helmet": [
         "Nokko Mycorrhiza Helmet",
+        "Nokko Mycosec Helmet",
         "Nokko Helmet"
       ],
       "Skin": [

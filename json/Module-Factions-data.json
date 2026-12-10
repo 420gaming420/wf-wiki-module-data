@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-08-30T18:57:36.768Z"
+    "converted_at": "2026-12-10T16:35:14.477Z"
   },
   "_comments": "",
   "The Murmur": {
@@ -176,6 +176,20 @@
     "Name": "Solaris United",
     "InternalName": "/Lotus/Syndicates/Solaris/SolarisSyndicate",
     "Link": "Solaris United"
+  },
+  "Fornax Alliance": {
+    "Image": "FornaxAllianceSyndicate(xWhite).png",
+    "Description": "Despite their many differences, the Haulers, the Dazzlers, and the Kadilla have formed a city-wide alliance in the face of the Hunra's tyrannical greed.",
+    "Introduced": "45",
+    "Name": "Fornax Alliance",
+    "Link": "Fornax Alliance"
+  },
+  "Cleaving Glaive": {
+    "Image": "CleavingGlaiveSyndicate(xWhite).png",
+    "Description": "Faction Description",
+    "Introduced": "45",
+    "Name": "Cleaving Glaive",
+    "Link": "Cleaving Glaive"
   },
   "Conclave": {
     "Image": "ConclaveSigil.png",

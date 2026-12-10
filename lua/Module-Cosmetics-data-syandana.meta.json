@@ -1,12 +1,12 @@
 {
   "page": "Module:Cosmetics/data/syandana",
-  "wiki_timestamp": "2026-10-15T16:59:41Z",
-  "extracted_at": "2026-10-16T06:52:15.960211+00:00",
+  "wiki_timestamp": "2026-12-10T01:00:26Z",
+  "extracted_at": "2026-12-10T16:34:32.857309+00:00",
   "lua_files": [
     "Module-Cosmetics-data-syandana_0.lua"
   ],
   "lua_block_count": 1,
-  "file_size": 147974,
+  "file_size": 149359,
   "comment_count": 0,
   "status": "success"
 }

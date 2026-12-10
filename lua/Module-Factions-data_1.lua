@@ -330,5 +330,19 @@ return {
 		Introduced = "43",
 		Link = "Vena",
 		Name = "Garuda"
+	},
+	["Cleaving Glaive"] = {
+		Description = "Faction Description",
+		Image = "CleavingGlaiveSyndicate(xWhite).png",
+		Introduced = "45",
+		Link = "Cleaving Glaive",
+		Name = "Cleaving Glaive",
+	},
+	["Fornax Alliance"] = {
+		Description = "Despite their many differences, the Haulers, the Dazzlers, and the Kadilla have formed a city-wide alliance in the face of the Hunra's tyrannical greed.",
+		Image = "FornaxAllianceSyndicate(xWhite).png",
+		Introduced = "45",
+		Link = "Fornax Alliance",
+		Name = "Fornax Alliance",
 	}
 }

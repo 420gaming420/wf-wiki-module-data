@@ -1,7 +1,7 @@
 ---
 title: "Module:Warframes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Warframes/data"
-wiki_timestamp: "2026-11-29T13:21:40Z"
+wiki_timestamp: "2026-12-09T20:42:09Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s playable avatars which includes [Warframes](/w/Warframes "Warframes"), [Necramechs](/w/Necramech "Necramech"), [Archwings](/w/Archwing "Archwing"), and [Operators](/w/Operator "Operator").
@@ -13,7 +13,7 @@ Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s playable avatars which includes
 * [3 Data Sources](#Data_Sources)
 * [4 Warframe/Avatar Data](#Warframe/Avatar_Data)
 
-:   *Last updated: Sun, 29 Nov 2026 13:21:40 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Warframes/data?diff=0))*
+:   *Last updated: Wed, 09 Dec 2026 20:42:09 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Warframes/data?diff=0))*
 
 ## Warframe/Avatar Data Schema
 
@@ -647,40 +647,39 @@ return {
 		-- Please edit the entry below with the correct info once we know more about --
 		Brysko = {
 			Abilities = { "Deadman's Hand","Takedown","Blood Gambit","Corecracker" },
-			Armor = 0,
+			Armor = 600,
 			AugmentShop = {},
 			-- AuraPolarity = "Naramon",
 			CodexSecret = false,
 			Conclave = false,
-			Description = "Brysko description goes here",
-			Energy = 0,
+			Description = "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
+			Energy = 175,
 			EnergyRank30 = 0,
 			-- ExilusPolarity = "Naramon",
 			FullImages = { { TabName = "Full Body", Image = "Brysko.png" } },
-			Health = 0,
+			Health = 675,
 			Helmet = "BryskoHelmet.png",
 			Image = "Brysko_Thumb.png",
 			InitialEnergy = 0,
-			InternalName = "",
-			--Introduced = "45.0",
+			InternalName = "/Lotus/Powersuits/Brysko/Brysko",
+			Introduced = "45.0",
 			Link = "Brysko",
 			MaxRank = 30,
 			Name = "Brysko",
-			Passive = "Brysko passive goes here",
+			Passive = "CORE RETRIEVER: Upon receiving fatal damage, take control of Laika to collect the sentient cores needed to revive Brysko.",
 			Playstyle = { }, -- { "Damage", "Crowd Control" },
 			Polarities = { }, -- { "Vazarin", "Vazarin" },
 			Portrait = "Brysko_Thumb.png",
 			Progenitor = "Impact",
 			SellPrice = 0,
 			Sex = "Male",
-			Shield = 0,
-			Sprint = 0,
+			Shield = 200,
+			Sprint = 1.1,
 			SquadPortrait = "BryskoLargePortrait.png",
-			-- Subsumed = "Balefire",
-			-- Tactical = "Balefire",
+			Subsumed = "Deadman's Hand",
+			Tactical = "Takedown",
 			Themes = "Chimera Sentient, Detective Noir, Gambler, Houndmaster",
-			Type = "Warframe" ,
-			_IgnoreEntry = true 
+			Type = "Warframe"
 		},
 		Caliban = {
 			Abilities = { "Razor Gyre", "Sentient Wrath", "Lethal Progeny", "Fusion Strike" },
@@ -2409,7 +2408,7 @@ return {
 			Tactical = "Catalyze",
 			Themes = "Alchemy, Serpentine",
 			Type = "Warframe",
-			Vaulted = false
+			Vaulted = true
 		},
 		Limbo = {
 			Abilities = { "Banish", "Stasis", "Rift Surge", "Cataclysm" },

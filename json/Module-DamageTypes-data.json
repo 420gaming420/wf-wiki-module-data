@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-03T00:04:04.174Z"
+    "converted_at": "2026-12-10T16:35:07.374Z"
   },
   "_comments": "\t\t--- Deprecated health/armor types as of U36; keeping to preserve links and template calls on wiki\n\t\t-- May not simply be blocking, still needs further testing.\n\t\t\t--Negatives = { \"\", \"\" },\n\t\t\t--Positives = { \"\", \"\", \"\" },\n--[==[creation script:\n--health type patch creation:\n\t\t\t--error(v[1])\n--[= =[\n\t\t\t--put patch script here\n\t\t\t\t--\t  total\t  [valname][other one]   +-val\n\t--HSL to RGB converter\n\t--mostly by u:gigamicro\n\t--C and m from https://www.rapidtables.com/convert/color/hsl-to-rgb.html\n\t--where the horizontal axis is H, _ is m, ‾ is C+m, and /\\ are linterps\n\t--r ‾\\__/‾\n\t--g /‾‾\\__\n\t--b __/‾‾\\\n\t--hex\n\t--t.Positives, t.Negatives, t.Bypass = t.Positives[1] and t.Positives, t.Negatives[1] and t.Negatives, t.Bypass[1] and t.Bypass -- empty lists -> nil\n--]==]",
   "Notes": [
@@ -304,6 +304,21 @@
       "Nickname": "Machine",
       "InternalName": "RK_MACHINERY",
       "Introduced": "11"
+    },
+    "Fornax Drowners": {
+      "Type": "Health",
+      "Link": "Damage/Fornax Drowners",
+      "Color": "#856146",
+      "DarkModeColor": "#d58e58",
+      "ColorBorder": "#A77A57",
+      "CSSTextColorClass": "var(--faction-sentient-text-color)",
+      "Faction": [
+        "Fornax Drowners"
+      ],
+      "ColorBackground": "#E4D7CC",
+      "Name": "Fornax Drowners",
+      "InternalName": "",
+      "Introduced": "45"
     },
     "Object": {
       "Nickname": "Object",
@@ -825,19 +840,6 @@
       "InternalName": "RK_OROKIN_FACTION",
       "Introduced": "36"
     },
-    "Tenno Armor": {
-      "Type": "Armor",
-      "Link": "Tenno Armor",
-      "Color": "#6B6B60",
-      "DarkModeColor": "#c2c25e",
-      "Name": "Tenno Armor",
-      "Faction": [
-        "Tenno"
-      ],
-      "ColorBackground": "#DADAD6",
-      "InternalName": "RK_TENNO_ARMOR",
-      "ColorBorder": "#858579"
-    },
     "Shield": {
       "Negatives": [
         [
@@ -883,30 +885,18 @@
       ],
       "InternalName": "RK_SHIELD"
     },
-    "Infested": {
-      "Type": "Health",
-      "Link": "Damage/Infested",
-      "Color": "#606B6B",
-      "Positives": [
-        [
-          "Heat",
-          50
-        ],
-        [
-          "Slash",
-          50
-        ]
-      ],
-      "DarkModeColor": "#9db9b9",
-      "ColorBorder": "#798585",
-      "CSSTextColorClass": "var(--faction-infested-text-color)",
+    "Tenno Armor": {
+      "Type": "Armor",
+      "Link": "Tenno Armor",
+      "Color": "#6B6B60",
+      "DarkModeColor": "#c2c25e",
+      "Name": "Tenno Armor",
       "Faction": [
-        "Infested"
+        "Tenno"
       ],
-      "ColorBackground": "#D6DADA",
-      "Name": "Infested",
-      "InternalName": "RK_INFESTED_FACTION",
-      "Introduced": "36"
+      "ColorBackground": "#DADAD6",
+      "InternalName": "RK_TENNO_ARMOR",
+      "ColorBorder": "#858579"
     },
     "Fossilized": {
       "Negatives": [
@@ -950,6 +940,46 @@
       "Nickname": "Fossil",
       "InternalName": "RK_FOSSILIZED",
       "Introduced": "11"
+    },
+    "Infested": {
+      "Type": "Health",
+      "Link": "Damage/Infested",
+      "Color": "#606B6B",
+      "Positives": [
+        [
+          "Heat",
+          50
+        ],
+        [
+          "Slash",
+          50
+        ]
+      ],
+      "DarkModeColor": "#9db9b9",
+      "ColorBorder": "#798585",
+      "CSSTextColorClass": "var(--faction-infested-text-color)",
+      "Faction": [
+        "Infested"
+      ],
+      "ColorBackground": "#D6DADA",
+      "Name": "Infested",
+      "InternalName": "RK_INFESTED_FACTION",
+      "Introduced": "36"
+    },
+    "Sump Dazannah": {
+      "Type": "Health",
+      "Link": "Damage/Sump Dazannah",
+      "Color": "#5B7067",
+      "DarkModeColor": "#97bbac",
+      "ColorBorder": "#728C80",
+      "CSSTextColorClass": "var(--faction-anarch-text-color)",
+      "Faction": [
+        "Sump Dazannah"
+      ],
+      "ColorBackground": "#D4DCD9",
+      "Name": "Sump Dazannah",
+      "InternalName": "",
+      "Introduced": "45"
     },
     "Tenno Shield": {
       "Negatives": [
@@ -1230,7 +1260,7 @@
         "Killed enemies pull in other enemies within 5 meters"
       ],
       "InternalName": "PT_",
-      "Icon": "DmgBindSmall64.png",
+      "Icon": "IconBind(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "PT_VOID": {
@@ -1723,7 +1753,7 @@
         "Increased odds of health orb and energy orb pickups"
       ],
       "InternalName": "PT_",
-      "Icon": "DmgRendSmall64.png",
+      "Icon": "IconRend(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Disarmed": {
@@ -1869,7 +1899,7 @@
         "Damage dealt to the player is redirected to the afflicted enemy"
       ],
       "InternalName": "PT_",
-      "Icon": "DmgMarrowSmall64.png",
+      "Icon": "IconMarrow(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     }
   },
@@ -2296,7 +2326,7 @@
         "Increased odds of health orb and energy orb pickups"
       ],
       "InternalName": "DT_",
-      "Icon": "DmgRendSmall64.png",
+      "Icon": "IconRend(xWhite).png",
       "Types": [
         "Slash",
         "Tau"
@@ -2332,7 +2362,7 @@
         "Killed enemies pull in other enemies within 5 meters"
       ],
       "InternalName": "DT_",
-      "Icon": "DmgBindSmall64.png",
+      "Icon": "IconBind(xWhite).png",
       "Types": [
         "Impact",
         "Tau"
@@ -2815,7 +2845,7 @@
         "Damage dealt to the player is redirected to the afflicted enemy"
       ],
       "InternalName": "DT_",
-      "Icon": "DmgMarrowSmall64.png",
+      "Icon": "IconMarrow(xWhite).png",
       "Types": [
         "Puncture",
         "Tau"

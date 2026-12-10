@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-10-02T08:08:42.723Z"
+    "converted_at": "2026-12-10T16:34:51.487Z"
   },
   "_comments": "",
   "Vermis Signa": {
@@ -253,6 +253,16 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
+  "Vauban Heirloom Signa": {
+    "Type": "Signa",
+    "Image": "VaubanHeirloomSigna.png",
+    "Description": "Vauban Heirloom’s signa, fashioned from coils of living energy.",
+    "Link": "Vauban Heirloom Signa",
+    "Name": "Vauban Heirloom Signa",
+    "InternalName": "/Lotus/Upgrades/Skins/Crowns/HeirloomVaubanCrown",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
   "Isageum Signa": {
     "Type": "Signa",
     "Description": "A circlet from ancient times, its ornamentation signifying wisdom and strength.",
@@ -262,16 +272,6 @@
     "Name": "Isageum Signa",
     "Introduced": "44",
     "InternalName": "",
-    "CodexSecret": false
-  },
-  "Rhino Heirloom Signa": {
-    "Type": "Signa",
-    "Image": "RhinoHeirloomSigna.png",
-    "Description": "Horns of primordial power crown Rhino with the majesty of the beast.",
-    "Link": "Rhino Heirloom Signa",
-    "Name": "Rhino Heirloom Signa",
-    "InternalName": "/Lotus/Upgrades/Skins/Crowns/HeirloomRhinoCrown",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Valkyr Heirloom Signa": {
@@ -294,14 +294,32 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Vauban Heirloom Signa": {
+  "Rhino Heirloom Signa": {
     "Type": "Signa",
-    "Image": "VaubanHeirloomSigna.png",
-    "Description": "Vauban Heirloom’s signa, fashioned from coils of living energy.",
-    "Link": "Vauban Heirloom Signa",
-    "Name": "Vauban Heirloom Signa",
-    "InternalName": "/Lotus/Upgrades/Skins/Crowns/HeirloomVaubanCrown",
+    "Image": "RhinoHeirloomSigna.png",
+    "Description": "Horns of primordial power crown Rhino with the majesty of the beast.",
+    "Link": "Rhino Heirloom Signa",
+    "Name": "Rhino Heirloom Signa",
+    "InternalName": "/Lotus/Upgrades/Skins/Crowns/HeirloomRhinoCrown",
     "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
+  "Cykronox Signa": {
+    "ConsolePrice": "60",
+    "Type": "TennoGen Signa",
+    "Description": "A unique signa for your Warframe, designed by Vendrid.",
+    "Link": "Cykronox Signa",
+    "ExcludeFromCodex": true,
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3680058474",
+    "Round": "TennoGen Tau",
+    "Image": "CykronoxSigna.png",
+    "Artists": [
+      "Vendrid"
+    ],
+    "Introduced": "45",
+    "Name": "Cykronox Signa",
+    "PcPrice": "$3.49",
+    "InternalName": "/Lotus/Upgrades/Skins/Crowns/SWCykronoxCrown",
     "CodexSecret": false
   },
   "Erato Signa": {

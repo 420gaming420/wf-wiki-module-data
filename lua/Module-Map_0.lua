@@ -53,7 +53,11 @@ function p.main(frame)
 			:done()
 	end
 
-	return tostring(div)
+local styles = frame:extensionTag {
+	name = 'templatestyles',
+	args = { src = 'Template:Map/style.css' }
+}
+	return styles .. tostring(div)
 end
 
 return p

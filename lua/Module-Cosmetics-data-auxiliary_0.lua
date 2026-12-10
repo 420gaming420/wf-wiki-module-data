@@ -229,6 +229,16 @@ return {
 		Name = "Kullervo Ascophilia Baneful Blades",
 		Type = "Auxiliary"
 	},
+	["Kullervo Prime Baneful Blades"] = {
+		CodexSecret = false,
+		Description = "Kullervo Prime's signature adornment.",
+		ExcludeFromCodex = true,
+		Image = "KullervoPrimeBanefulBlades.png",
+		InternalName = "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeBodyBlades",
+		Link = "Kullervo Prime Baneful Blades",
+		Name = "Kullervo Prime Baneful Blades",
+		Type = "Auxiliary"
+	},
 	["Lavos Khymia Shoulder Vial"] = {
 		CodexSecret = false,
 		Description = "Default armor for Lavos Khymia.",
@@ -659,6 +669,76 @@ return {
 		Name = "Volt Raijin Sleeves",
 		Type = "Auxiliary"
 	},
+    ["Voruna Leg Armor"] = {
+        CodexSecret = false,
+        Description = "Auxiliary accessory for Voruna.",
+        ExcludeFromCodex = true,
+        Image = "VorunaLegArmor.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/WerewolfLegAux",
+        Link = "Voruna Leg Armor",
+        Name = "Voruna Leg Armor",
+        Type = "Auxiliary"
+    },
+    ["Voruna Demionna Leg Armor"] = {
+        CodexSecret = false,
+        Description = "Auxiliary accessory for the Voruna Demionna skin, designed by kakarrot2812.",
+        ExcludeFromCodex = true,
+        Image = "VorunaDemionnaLegArmor.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaDemionnaLegAux",
+        Link = "Voruna Demionna Leg Armor",
+        Name = "Voruna Demionna Leg Armor",
+        Type = "Auxiliary"
+    },
+    ["Voruna Kuvael Drahkaanis Leg Armor"] = {
+        CodexSecret = false,
+        Description = "Auxiliary accessory for the Voruna Demionna skin, designed by Erneix.",
+        ExcludeFromCodex = true,
+        Image = "VorunaKuvaelDrahkaanisLegArmor.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWVorunaKuvaelLegAux",
+        Link = "Voruna Kuvael Drahkaanis Leg Armor",
+        Name = "Voruna Kuvael Drahkaanis Leg Armor",
+        Type = "Auxiliary"
+    },
+    ["Voruna Medeina Leg Armor"] = {
+        CodexSecret = false,
+        Description = "Auxiliary accessory for the Voruna Medeina Skin.",
+        ExcludeFromCodex = true,
+        Image = "VorunaMedeinaLegArmor.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeLegAux",
+        Link = "Voruna Medeina Leg Armor",
+        Name = "Voruna Medeina Leg Armor",
+        Type = "Auxiliary"
+    },
+    ["Voruna Niou Leg Armor"] = {
+		CodexSecret = false,
+		Description = "Auxiliary accessory for the Voruna Niou skin, designed by Goosmo.",
+		ExcludeFromCodex = true,
+		Image = "VorunaNiouLegArmor.png",
+		InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWShinwasVorunaLegAux",
+		Link = "Voruna Niou Skin",
+		Name = "Voruna Niou Leg Armor",
+		Type = "Auxiliary"
+	},
+    ["Voruna Prime Leg Armor"] = {
+        CodexSecret = false,
+        Description = "Auxiliary accessory for Voruna Prime.",
+        ExcludeFromCodex = true,
+        Image = "VorunaPrimeLegArmor.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaPrimeLegAux",
+        Link = "Voruna Prime Leg Armor",
+        Name = "Voruna Prime Leg Armor",
+        Type = "Auxiliary"
+    },
+    ["Voruna Voidshell Leg Armor"] = {
+        CodexSecret = false,
+        Description = "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+        ExcludeFromCodex = true,
+        Image = "VorunaVoidshellLegArmor.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaVoidshellLegAux",
+        Link = "Voruna Voidshell Leg Armor",
+        Name = "Voruna Voidshell Leg Armor",
+        Type = "Auxiliary"
+    },
 	["Wisp Prime Shroud"] = {
 		CodexSecret = false,
 		Description = "Wisp Prime's signature adornment.",

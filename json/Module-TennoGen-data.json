@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-04T02:58:01.800Z"
+    "converted_at": "2026-12-10T16:35:22.478Z"
   },
   "_comments": "",
   "Dagath Voiddax Helmet": {
@@ -427,6 +427,21 @@
     "PcPrice": "$4.99",
     "Round": "3",
     "Name": "Nova Stinger Skin"
+  },
+  "Cykronox Signa": {
+    "ConsolePrice": "60",
+    "Type": "Signa",
+    "Description": "A unique signa for your Warframe, designed by Vendrid.",
+    "Link": "Cykronox Signa",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3680058474",
+    "Image": "CykronoxSigna.png",
+    "Artists": [
+      "Vendrid"
+    ],
+    "Introduced": "45",
+    "PcPrice": "$3.49",
+    "Round": "TennoGen Tau",
+    "Name": "Cykronox Signa"
   },
   "Ivara Astrea Skin": {
     "ConsolePrice": "165",
@@ -913,6 +928,21 @@
     "PcPrice": "$4.99",
     "Round": "2",
     "Name": "Excalibur Sentient Slayer Skin"
+  },
+  "Heavy Blade Ignakk Skin": {
+    "ConsolePrice": "105",
+    "Type": "Weapon Skin",
+    "Description": "A unique heavy blade skin, designed by mizi.",
+    "Link": "Heavy Blade Ignakk Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3640244629",
+    "Image": "HeavyBladeIgnakkSkin.png",
+    "Artists": [
+      "mizi"
+    ],
+    "Introduced": "45",
+    "PcPrice": "$5.99",
+    "Round": "TennoGen Tau",
+    "Name": "Heavy Blade Ignakk Skin"
   },
   "Nidus Technocyst Skin": {
     "ConsolePrice": "165",
@@ -2220,6 +2250,22 @@
     "Round": "6",
     "Name": "Ash Carabid Helmet"
   },
+  "Zhivira Shoulder Armor": {
+    "ConsolePrice": "50",
+    "Type": "Armor",
+    "Description": "A unique shoulder armor for your Warframe, designed by blazingcobalt.",
+    "Link": "Zhivira Shoulder Armor",
+    "Part": "Arm",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2838618329",
+    "Image": "ZhiviraShoulderArmor.png",
+    "Artists": [
+      "blazingcobalt"
+    ],
+    "Introduced": "33.5",
+    "PcPrice": "$2.99",
+    "Round": "23 [Batch 2]",
+    "Name": "Zhivira Shoulder Armor"
+  },
   "Frost Himavat Helmet": {
     "ConsolePrice": "105",
     "Type": "Helmet",
@@ -2263,6 +2309,21 @@
     "PcPrice": "40",
     "Round": "Weapons Skin Contest",
     "Name": "Scindo Kuberus Skin"
+  },
+  "Nikana Khatuun Skin": {
+    "ConsolePrice": "105",
+    "Type": "Weapon Skin",
+    "Description": "A unique Nikana skin, designed by VoidPunch.",
+    "Link": "Nikana Khatuun Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1794814744",
+    "Image": "NikanaKhatuunSkin.png",
+    "Artists": [
+      "VoidPunch"
+    ],
+    "Introduced": "25.7.7",
+    "PcPrice": "$5.99",
+    "Round": "17",
+    "Name": "Nikana Khatuun Skin"
   },
   "Limbo Venari Helmet": {
     "ConsolePrice": "105",
@@ -2310,6 +2371,21 @@
     "Round": "10",
     "Name": "Valkyr Ion Helmet"
   },
+  "Zephyr Monsoon Helmet": {
+    "ConsolePrice": "N/A",
+    "Type": "Helmet",
+    "Description": "A helmet for the Zephyr Warframe, designed by artarrwen.",
+    "Link": "Zephyr Monsoon Helmet",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=605985394",
+    "Image": "ZephyrMonsoonHelmet.png",
+    "Artists": [
+      "artarrwen"
+    ],
+    "Introduced": "18.6.3",
+    "PcPrice": "$5.99",
+    "Round": "2",
+    "Name": "Zephyr Monsoon Helmet"
+  },
   "Frost Vojnik Skin": {
     "ConsolePrice": "N/A",
     "Type": "Skin",
@@ -2325,37 +2401,36 @@
     "Round": "3",
     "Name": "Frost Vojnik Skin"
   },
-  "Zhivira Shoulder Armor": {
-    "ConsolePrice": "50",
-    "Type": "Armor",
-    "Description": "A unique shoulder armor for your Warframe, designed by blazingcobalt.",
-    "Link": "Zhivira Shoulder Armor",
-    "Part": "Arm",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2838618329",
-    "Image": "ZhiviraShoulderArmor.png",
+  "Zephyr Migisi Helmet": {
+    "ConsolePrice": "N/A",
+    "Type": "Helmet",
+    "Description": "A helmet for the Zephyr Warframe, designed by FrellingHazmot.",
+    "Link": "Zephyr Migisi Helmet",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=709549507",
+    "Image": "ZephyrMigisiHelmet.png",
     "Artists": [
-      "blazingcobalt"
+      "FrellingHazmot"
     ],
-    "Introduced": "33.5",
-    "PcPrice": "$2.99",
-    "Round": "23 [Batch 2]",
-    "Name": "Zhivira Shoulder Armor"
+    "Introduced": "The Silver Grove 1.0",
+    "PcPrice": "$5.99",
+    "Round": "4",
+    "Name": "Zephyr Migisi Helmet"
   },
-  "Vikasa Shoulder Plates": {
-    "ConsolePrice": "50",
-    "Type": "Armor",
-    "Description": "A unique shoulder armor for your Warframe, designed by blazingcobalt.",
-    "Link": "Vikasa Shoulder Plates",
-    "Part": "Arm",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2729906267",
-    "Image": "VikasaShoulderPlates.png",
+  "Machete Kuther Skin": {
+    "ConsolePrice": "105",
+    "Type": "Weapon Skin",
+    "Description": "A unique Machete skin, designed by lukinu_u and HEILAH.",
+    "Link": "Machete Kuther Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2396821316",
+    "Image": "MacheteKutherSkin.png",
     "Artists": [
-      "blazingcobalt"
+      "lukinu_u",
+      "HEILAH"
     ],
-    "Introduced": "32",
-    "PcPrice": "$2.99",
-    "Round": "22 [Batch 2]",
-    "Name": "Vikasa Shoulder Plates"
+    "Introduced": "30.1",
+    "PcPrice": "$5.99",
+    "Round": "20 [Batch 1]",
+    "Name": "Machete Kuther Skin"
   },
   "Harrow Profitas Skin": {
     "ConsolePrice": "165",
@@ -2373,35 +2448,35 @@
     "Round": "TennoGen Fables & Frontiers",
     "Name": "Harrow Profitas Skin"
   },
-  "Zephyr Monsoon Helmet": {
-    "ConsolePrice": "N/A",
-    "Type": "Helmet",
-    "Description": "A helmet for the Zephyr Warframe, designed by artarrwen.",
-    "Link": "Zephyr Monsoon Helmet",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=605985394",
-    "Image": "ZephyrMonsoonHelmet.png",
+  "Zephyr Graxx Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Zephyr Warframe, designed by Faven.",
+    "Link": "Zephyr Graxx Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1309153880",
+    "Image": "ZephyrGraxxSkin.png",
     "Artists": [
-      "artarrwen"
+      "Faven"
     ],
-    "Introduced": "18.6.3",
-    "PcPrice": "$5.99",
-    "Round": "2",
-    "Name": "Zephyr Monsoon Helmet"
+    "Introduced": "24.1",
+    "PcPrice": "$6.99",
+    "Round": "14",
+    "Name": "Zephyr Graxx Skin"
   },
-  "Zephyr Migisi Helmet": {
-    "ConsolePrice": "N/A",
-    "Type": "Helmet",
-    "Description": "A helmet for the Zephyr Warframe, designed by FrellingHazmot.",
-    "Link": "Zephyr Migisi Helmet",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=709549507",
-    "Image": "ZephyrMigisiHelmet.png",
+  "Zephyr Blade Of The Lotus Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Zephyr Warframe, designed by BeastBuster.",
+    "Link": "Zephyr Blade Of The Lotus Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1973982041",
+    "Image": "ZephyrBladeOfTheLotusSkin.png",
     "Artists": [
-      "FrellingHazmot"
+      "BeastBuster"
     ],
-    "Introduced": "The Silver Grove 1.0",
-    "PcPrice": "$5.99",
-    "Round": "4",
-    "Name": "Zephyr Migisi Helmet"
+    "Introduced": "29.2.1",
+    "PcPrice": "$6.99",
+    "Round": "19 [Batch 1]",
+    "Name": "Zephyr Blade Of The Lotus Skin"
   },
   "Gara Adora Helmet": {
     "ConsolePrice": "105",
@@ -2434,21 +2509,21 @@
     "Round": "13",
     "Name": "Nova Corpra Skin"
   },
-  "Machete Kuther Skin": {
-    "ConsolePrice": "105",
-    "Type": "Weapon Skin",
-    "Description": "A unique Machete skin, designed by lukinu_u and HEILAH.",
-    "Link": "Machete Kuther Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2396821316",
-    "Image": "MacheteKutherSkin.png",
+  "Xulatu Chest Armor": {
+    "ConsolePrice": "45",
+    "Type": "Armor",
+    "Description": "A unique chest armor for your Warframe, designed by led2012.",
+    "Link": "Xulatu Chest Armor",
+    "Part": "Chest",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2167813896",
+    "Image": "XulatuChestArmor.png",
     "Artists": [
-      "lukinu_u",
-      "HEILAH"
+      "led2012"
     ],
-    "Introduced": "30.1",
-    "PcPrice": "$5.99",
-    "Round": "20 [Batch 1]",
-    "Name": "Machete Kuther Skin"
+    "Introduced": "29.2.1",
+    "PcPrice": "$2.49",
+    "Round": "19 [Batch 1]",
+    "Name": "Xulatu Chest Armor"
   },
   "Khora Laveau Helmet": {
     "ConsolePrice": "105",
@@ -2497,20 +2572,19 @@
     "Round": "9",
     "Name": "Equinox Insomnia Skin"
   },
-  "Zephyr Graxx Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Zephyr Warframe, designed by Faven.",
-    "Link": "Zephyr Graxx Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1309153880",
-    "Image": "ZephyrGraxxSkin.png",
+  "Xiphos Lilieae Skin": {
+    "ConsolePrice": "90",
+    "Type": "Landing Craft",
+    "Link": "Xiphos Lilieae Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2595993786",
+    "Image": "XiphosLilieaeSkin.png",
     "Artists": [
-      "Faven"
+      "MaceMadunusus"
     ],
-    "Introduced": "24.1",
-    "PcPrice": "$6.99",
-    "Round": "14",
-    "Name": "Zephyr Graxx Skin"
+    "Introduced": "31.1.7",
+    "PcPrice": "$4.99",
+    "Round": "21 [Batch 2]",
+    "Name": "Xiphos Lilieae Skin"
   },
   "Oraxia Agamva Helmet": {
     "ConsolePrice": "105",
@@ -2526,65 +2600,68 @@
     "Round": "TennoGen Fables & Frontiers",
     "Name": "Oraxia Agamva Helmet"
   },
-  "Zephyr Blade Of The Lotus Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Zephyr Warframe, designed by BeastBuster.",
-    "Link": "Zephyr Blade Of The Lotus Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1973982041",
-    "Image": "ZephyrBladeOfTheLotusSkin.png",
-    "Artists": [
-      "BeastBuster"
-    ],
-    "Introduced": "29.2.1",
-    "PcPrice": "$6.99",
-    "Round": "19 [Batch 1]",
-    "Name": "Zephyr Blade Of The Lotus Skin"
-  },
-  "Xulatu Chest Armor": {
+  "Krtrima Chest Armor": {
     "ConsolePrice": "45",
     "Type": "Armor",
-    "Description": "A unique chest armor for your Warframe, designed by led2012.",
-    "Link": "Xulatu Chest Armor",
+    "Description": "A unique chest armor for your Warframe, designed by kakarrot2812.",
+    "Link": "Krtrima Chest Armor",
     "Part": "Chest",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2167813896",
-    "Image": "XulatuChestArmor.png",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2893527881",
+    "Image": "KrtrimaChestArmor.png",
     "Artists": [
-      "led2012"
+      "kakarrot2812"
     ],
-    "Introduced": "29.2.1",
+    "Introduced": "33.5",
     "PcPrice": "$2.49",
-    "Round": "19 [Batch 1]",
-    "Name": "Xulatu Chest Armor"
+    "Round": "23 [Batch 2]",
+    "Name": "Krtrima Chest Armor"
   },
-  "Xiphos Lilieae Skin": {
-    "ConsolePrice": "90",
-    "Type": "Landing Craft",
-    "Link": "Xiphos Lilieae Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2595993786",
-    "Image": "XiphosLilieaeSkin.png",
+  "Xairaks Chest Armor": {
+    "ConsolePrice": "45",
+    "Type": "Armor",
+    "Description": "A unique chest armor for your Warframe, designed by lex182 and cedd00.",
+    "Link": "Xairaks Chest Armor",
+    "Part": "Chest",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3218713835",
+    "Image": "XairaksChestArmor.png",
     "Artists": [
-      "MaceMadunusus"
+      "lex182",
+      "cedd00"
     ],
-    "Introduced": "31.1.7",
-    "PcPrice": "$4.99",
-    "Round": "21 [Batch 2]",
-    "Name": "Xiphos Lilieae Skin"
+    "Introduced": "39.1",
+    "PcPrice": "$2.49",
+    "Round": "TennoGen Factions",
+    "Name": "Xairaks Chest Armor"
   },
-  "Nova Cygni Skin": {
-    "ConsolePrice": "N/A",
-    "Type": "Skin",
-    "Description": "A unique skin for the Nova Warframe, designed by Arsenal.",
-    "Link": "Nova Cygni Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=611832310",
-    "Image": "NovaCygniSkin.png",
+  "Xaku Deathea Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Xaku Warframe, designed by kakarrot2812.",
+    "Link": "Xaku Deathea Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2877135903",
+    "Image": "XakuDeatheaSkin.png",
     "Artists": [
-      "Arsenal"
+      "kakarrot2812"
     ],
-    "Introduced": "18.6.3",
-    "PcPrice": "$4.99",
-    "Round": "2",
-    "Name": "Nova Cygni Skin"
+    "Introduced": "33",
+    "PcPrice": "$6.99",
+    "Round": "23 [Batch 1]",
+    "Name": "Xaku Deathea Skin"
+  },
+  "Wukong Xingzhe Helmet": {
+    "ConsolePrice": "75",
+    "Type": "Helmet",
+    "Description": "A helmet for the Wukong Warframe, designed by Rekkou.",
+    "Link": "Wukong Xingzhe Helmet",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=740966643",
+    "Image": "WukongXingzheHelmet.png",
+    "Artists": [
+      "Rekkou"
+    ],
+    "Introduced": "The Index Preview",
+    "PcPrice": "$5.99",
+    "Round": "5",
+    "Name": "Wukong Xingzhe Helmet"
   },
   "Banshee Blade Of The Lotus Skin": {
     "ConsolePrice": "165",
@@ -2632,85 +2709,6 @@
     "Round": "20 [Batch 1]",
     "Name": "Octavia Giocoso Helmet"
   },
-  "Xairaks Chest Armor": {
-    "ConsolePrice": "45",
-    "Type": "Armor",
-    "Description": "A unique chest armor for your Warframe, designed by lex182 and cedd00.",
-    "Link": "Xairaks Chest Armor",
-    "Part": "Chest",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3218713835",
-    "Image": "XairaksChestArmor.png",
-    "Artists": [
-      "lex182",
-      "cedd00"
-    ],
-    "Introduced": "39.1",
-    "PcPrice": "$2.49",
-    "Round": "TennoGen Factions",
-    "Name": "Xairaks Chest Armor"
-  },
-  "Xaku Deathea Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Xaku Warframe, designed by kakarrot2812.",
-    "Link": "Xaku Deathea Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2877135903",
-    "Image": "XakuDeatheaSkin.png",
-    "Artists": [
-      "kakarrot2812"
-    ],
-    "Introduced": "33",
-    "PcPrice": "$6.99",
-    "Round": "23 [Batch 1]",
-    "Name": "Xaku Deathea Skin"
-  },
-  "Paxis Shoulder Armor": {
-    "ConsolePrice": "50",
-    "Type": "Armor",
-    "Description": "A unique shoulder armor for your Warframe, designed by malaya and Jadie.",
-    "Link": "Paxis Shoulder Armor",
-    "Part": "Arm",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2772749709",
-    "Image": "PaxisShoulderArmor.png",
-    "Artists": [
-      "malaya",
-      "Jadie"
-    ],
-    "Introduced": "32",
-    "PcPrice": "$2.99",
-    "Round": "22 [Batch 2]",
-    "Name": "Paxis Shoulder Armor"
-  },
-  "Wukong Xingzhe Helmet": {
-    "ConsolePrice": "75",
-    "Type": "Helmet",
-    "Description": "A helmet for the Wukong Warframe, designed by Rekkou.",
-    "Link": "Wukong Xingzhe Helmet",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=740966643",
-    "Image": "WukongXingzheHelmet.png",
-    "Artists": [
-      "Rekkou"
-    ],
-    "Introduced": "The Index Preview",
-    "PcPrice": "$5.99",
-    "Round": "5",
-    "Name": "Wukong Xingzhe Helmet"
-  },
-  "Mag Knaita Skin": {
-    "ConsolePrice": "90",
-    "Type": "Skin",
-    "Description": "A unique skin for the Mag Warframe, designed by prosetisen.",
-    "Link": "Mag Knaita Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=548916770",
-    "Image": "MagKnaitaSkin.png",
-    "Artists": [
-      "prosetisen"
-    ],
-    "Introduced": "17.12",
-    "PcPrice": "$4.99",
-    "Round": "1",
-    "Name": "Mag Knaita Skin"
-  },
   "Wukong Piercing Eye Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -2741,6 +2739,23 @@
     "Round": "16",
     "Name": "Wukong Mithra Skin"
   },
+  "Paxis Shoulder Armor": {
+    "ConsolePrice": "50",
+    "Type": "Armor",
+    "Description": "A unique shoulder armor for your Warframe, designed by malaya and Jadie.",
+    "Link": "Paxis Shoulder Armor",
+    "Part": "Arm",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2772749709",
+    "Image": "PaxisShoulderArmor.png",
+    "Artists": [
+      "malaya",
+      "Jadie"
+    ],
+    "Introduced": "32",
+    "PcPrice": "$2.99",
+    "Round": "22 [Batch 2]",
+    "Name": "Paxis Shoulder Armor"
+  },
   "Wukong Auman Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -2756,35 +2771,35 @@
     "Round": "11 [Batch 1]",
     "Name": "Wukong Auman Skin"
   },
-  "Mesa Devil Ranger Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Mesa Warframe, designed by Mz-3.",
-    "Link": "Mesa Devil Ranger Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1122269051",
-    "Image": " MesaDevilRangerSkin.png",
+  "Mag Knaita Skin": {
+    "ConsolePrice": "90",
+    "Type": "Skin",
+    "Description": "A unique skin for the Mag Warframe, designed by prosetisen.",
+    "Link": "Mag Knaita Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=548916770",
+    "Image": "MagKnaitaSkin.png",
     "Artists": [
-      "Mz-3"
+      "prosetisen"
     ],
-    "Introduced": "22.9",
-    "PcPrice": "$6.99",
-    "Round": "10",
-    "Name": "Mesa Devil Ranger Skin"
+    "Introduced": "17.12",
+    "PcPrice": "$4.99",
+    "Round": "1",
+    "Name": "Mag Knaita Skin"
   },
-  "Frost Emperor Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Frost Warframe, designed by Hitsu San.",
-    "Link": "Frost Emperor Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=727935543",
-    "Image": "FrostEmperorSkin.png",
+  "Polearm Lahnss Skin": {
+    "ConsolePrice": "105",
+    "Type": "Weapon Skin",
+    "Description": "A unique Polearm skin, designed by Faven.",
+    "Link": "Polearm Lahnss Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1824770631",
+    "Image": "PolearmLahnssSkin.png",
     "Artists": [
-      "Hitsu San"
+      "Faven"
     ],
-    "Introduced": "19.4",
-    "PcPrice": "$6.99",
-    "Round": "6",
-    "Name": "Frost Emperor Skin"
+    "Introduced": "25.7.7",
+    "PcPrice": "$5.99",
+    "Round": "17",
+    "Name": "Polearm Lahnss Skin"
   },
   "Wisp Sycorax Skin": {
     "ConsolePrice": "165",
@@ -2832,6 +2847,67 @@
     "Round": "17",
     "Name": "Wisp Graxx Skin"
   },
+  "Frost Emperor Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Frost Warframe, designed by Hitsu San.",
+    "Link": "Frost Emperor Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=727935543",
+    "Image": "FrostEmperorSkin.png",
+    "Artists": [
+      "Hitsu San"
+    ],
+    "Introduced": "19.4",
+    "PcPrice": "$6.99",
+    "Round": "6",
+    "Name": "Frost Emperor Skin"
+  },
+  "Wisp Damas Helmet": {
+    "ConsolePrice": "105",
+    "Type": "Helmet",
+    "Description": "A helmet for the Wisp Warframe, designed by FrellingHazmot.",
+    "Link": "Wisp Damas Helmet",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1832943485",
+    "Image": "WispDamasHelmet.png",
+    "Artists": [
+      "FrellingHazmot"
+    ],
+    "Introduced": "25.7.7",
+    "PcPrice": "$5.99",
+    "Round": "17",
+    "Name": "Wisp Damas Helmet"
+  },
+  "Nyx Aures Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Nyx Warframe, designed by lukinu_u and HariPear.",
+    "Link": "Nyx Aures Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1617367226",
+    "Image": "NyxAuresSkin.png",
+    "Artists": [
+      "lukinu_u",
+      "HariPear"
+    ],
+    "Introduced": "25.1",
+    "PcPrice": "$6.99",
+    "Round": "16",
+    "Name": "Nyx Aures Skin"
+  },
+  "Whip Wuush Skin": {
+    "ConsolePrice": "105",
+    "Type": "Weapon Skin",
+    "Description": "A unique Whip skin, designed by Faven.",
+    "Link": "Whip Wuush Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1835456310",
+    "Image": "WhipWuushSkin.png",
+    "Artists": [
+      "Faven"
+    ],
+    "Introduced": "25.7.7",
+    "PcPrice": "$5.99",
+    "Round": "17",
+    "Name": "Whip Wuush Skin"
+  },
   "Krtrima Leg Armor": {
     "ConsolePrice": "50",
     "Type": "Armor",
@@ -2863,35 +2939,35 @@
     "Round": "7",
     "Name": "Nyx Saikou Skin"
   },
-  "Wisp Damas Helmet": {
+  "Whip Jotunheim Skin": {
     "ConsolePrice": "105",
-    "Type": "Helmet",
-    "Description": "A helmet for the Wisp Warframe, designed by FrellingHazmot.",
-    "Link": "Wisp Damas Helmet",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1832943485",
-    "Image": "WispDamasHelmet.png",
+    "Type": "Weapon Skin",
+    "Description": "A unique Whip skin, designed by Mz-3.",
+    "Link": "Whip Jotunheim Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3220029877",
+    "Image": "WhipJotunheimSkin.png",
+    "Artists": [
+      "Mz-3"
+    ],
+    "Introduced": "39.1",
+    "PcPrice": "$5.99",
+    "Round": "TennoGen Factions",
+    "Name": "Whip Jotunheim Skin"
+  },
+  "Excalibur Corpra Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Excalibur Warframe, designed by FrellingHazmot.",
+    "Link": "Excalibur Corpra Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1193024927",
+    "Image": "ExcaliburCorpraSkin.png",
     "Artists": [
       "FrellingHazmot"
     ],
-    "Introduced": "25.7.7",
-    "PcPrice": "$5.99",
-    "Round": "17",
-    "Name": "Wisp Damas Helmet"
-  },
-  "Inaros Ozymandias Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Inaros Warframe, designed by matzan481.",
-    "Link": "Inaros Ozymandias Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2079578690",
-    "Image": "InarosOzymandiasSkin.png",
-    "Artists": [
-      "matzan481"
-    ],
-    "Introduced": "30.1",
+    "Introduced": "22.11",
     "PcPrice": "$6.99",
-    "Round": "20 [Batch 1]",
-    "Name": "Inaros Ozymandias Skin"
+    "Round": "11 [Batch 2]",
+    "Name": "Excalibur Corpra Skin"
   },
   "Chroma Vojnik Skin": {
     "ConsolePrice": "N/A",
@@ -2908,20 +2984,20 @@
     "Round": "6",
     "Name": "Chroma Vojnik Skin"
   },
-  "Whip Wuush Skin": {
-    "ConsolePrice": "105",
-    "Type": "Weapon Skin",
-    "Description": "A unique Whip skin, designed by Faven.",
-    "Link": "Whip Wuush Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1835456310",
-    "Image": "WhipWuushSkin.png",
+  "Voruna Demionna Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Voruna Warframe, designed by kakarrot2812.",
+    "Link": "Voruna Demionna Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3024051843",
+    "Image": "VorunaDemionnaSkin.png",
     "Artists": [
-      "Faven"
+      "kakarrot2812"
     ],
-    "Introduced": "25.7.7",
-    "PcPrice": "$5.99",
-    "Round": "17",
-    "Name": "Whip Wuush Skin"
+    "Introduced": "38.5",
+    "PcPrice": "$6.99",
+    "Round": "TennoGen Encore",
+    "Name": "Voruna Demionna Skin"
   },
   "Jade Coven Skin": {
     "ConsolePrice": "165",
@@ -2969,20 +3045,20 @@
     "Round": "14",
     "Name": "Nekros Charon Helmet"
   },
-  "Whip Jotunheim Skin": {
-    "ConsolePrice": "105",
-    "Type": "Weapon Skin",
-    "Description": "A unique Whip skin, designed by Mz-3.",
-    "Link": "Whip Jotunheim Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3220029877",
-    "Image": "WhipJotunheimSkin.png",
+  "Volt Zener Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Volt Warframe, designed by Rekkou.",
+    "Link": "Volt Zener Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=890868264",
+    "Image": "VoltZenerSkin.png",
     "Artists": [
-      "Mz-3"
+      "Rekkou"
     ],
-    "Introduced": "39.1",
-    "PcPrice": "$5.99",
-    "Round": "TennoGen Factions",
-    "Name": "Whip Jotunheim Skin"
+    "Introduced": "20.5",
+    "PcPrice": "$6.99",
+    "Round": "8",
+    "Name": "Volt Zener Skin"
   },
   "Nyx Graxx Skin": {
     "ConsolePrice": "165",
@@ -3029,36 +3105,6 @@
     "Round": "15",
     "Name": "Excalibur Ion Skin"
   },
-  "Voruna Demionna Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Voruna Warframe, designed by kakarrot2812.",
-    "Link": "Voruna Demionna Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3024051843",
-    "Image": "VorunaDemionnaSkin.png",
-    "Artists": [
-      "kakarrot2812"
-    ],
-    "Introduced": "38.5",
-    "PcPrice": "$6.99",
-    "Round": "TennoGen Encore",
-    "Name": "Voruna Demionna Skin"
-  },
-  "Volt Zener Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Volt Warframe, designed by Rekkou.",
-    "Link": "Volt Zener Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=890868264",
-    "Image": "VoltZenerSkin.png",
-    "Artists": [
-      "Rekkou"
-    ],
-    "Introduced": "20.5",
-    "PcPrice": "$6.99",
-    "Round": "8",
-    "Name": "Volt Zener Skin"
-  },
   "Volt Thales Helmet": {
     "ConsolePrice": "105",
     "Type": "Helmet",
@@ -3073,6 +3119,36 @@
     "PcPrice": "$5.99",
     "Round": "Polycount",
     "Name": "Volt Thales Helmet"
+  },
+  "Volt Technoshock Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Volt Warframe, designed by Master Noob.",
+    "Link": "Volt Technoshock Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2773971192",
+    "Image": "VoltTechnoshockSkin.png",
+    "Artists": [
+      "Master Noob"
+    ],
+    "Introduced": "32",
+    "PcPrice": "$6.99",
+    "Round": "22 [Batch 2]",
+    "Name": "Volt Technoshock Skin"
+  },
+  "Volt Relay Helmet": {
+    "ConsolePrice": "N/A",
+    "Type": "Helmet",
+    "Description": "A helmet for the Volt Warframe, designed by DespicableCheese.",
+    "Link": "Volt Relay Helmet",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=565180799",
+    "Image": "VoltRelayHelmet.png",
+    "Artists": [
+      "DespicableCheese"
+    ],
+    "Introduced": "18.1.4",
+    "PcPrice": "$5.99",
+    "Round": "Polycount",
+    "Name": "Volt Relay Helmet"
   },
   "Nova Lamia Skin": {
     "ConsolePrice": "90",
@@ -3151,20 +3227,20 @@
     "Round": "23 [Batch 2]",
     "Name": "Krtrima Shoulder Armor"
   },
-  "Volt Technoshock Skin": {
+  "Volt Graxx Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
-    "Description": "A unique skin for the Volt Warframe, designed by Master Noob.",
-    "Link": "Volt Technoshock Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2773971192",
-    "Image": "VoltTechnoshockSkin.png",
+    "Description": "A unique skin for the Volt Warframe, designed by Faven.",
+    "Link": "Volt Graxx Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=699760707",
+    "Image": "VoltGraxxSkin.png",
     "Artists": [
-      "Master Noob"
+      "Faven"
     ],
-    "Introduced": "32",
+    "Introduced": "The Silver Grove 1.0",
     "PcPrice": "$6.99",
-    "Round": "22 [Batch 2]",
-    "Name": "Volt Technoshock Skin"
+    "Round": "4",
+    "Name": "Volt Graxx Skin"
   },
   "Longsword Ion Skin": {
     "ConsolePrice": "105",
@@ -3197,35 +3273,35 @@
     "Round": "7",
     "Name": "Limbo Aureolus Helmet"
   },
-  "Skana Infested Skin": {
-    "ConsolePrice": "N/A",
-    "Type": "Weapon Skin",
-    "Description": "A unique Skana skin, designed by Dencio Aggression.",
-    "Link": "Skana Infested Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=565667639",
-    "Image": "SkanaInfestedSkin.png",
-    "Artists": [
-      "Dencio Aggression"
-    ],
-    "Introduced": "18.1.4",
-    "PcPrice": "$5.99",
-    "Round": "Polycount",
-    "Name": "Skana Infested Skin"
-  },
-  "Volt Relay Helmet": {
-    "ConsolePrice": "N/A",
+  "Nokko Mycosec Helmet": {
+    "ConsolePrice": "105",
     "Type": "Helmet",
-    "Description": "A helmet for the Volt Warframe, designed by DespicableCheese.",
-    "Link": "Volt Relay Helmet",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=565180799",
-    "Image": "VoltRelayHelmet.png",
+    "Description": "A helmet for the Nokko Warframe, designed by edwino22.",
+    "Link": "Nokko Mycosec Helmet",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3771327613",
+    "Image": "NokkoMycosecHelmet.png",
     "Artists": [
-      "DespicableCheese"
+      "edwino22"
     ],
-    "Introduced": "18.1.4",
+    "Introduced": "45",
     "PcPrice": "$5.99",
-    "Round": "Polycount",
-    "Name": "Volt Relay Helmet"
+    "Round": "TennoGen Tau",
+    "Name": "Nokko Mycosec Helmet"
+  },
+  "Volt Fulgursor Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Volt Warframe, designed by Vulbjorn.",
+    "Link": "Volt Fulgursor Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1262456931",
+    "Image": "VoltFulgursorSkin.png",
+    "Artists": [
+      "Vulbjorn"
+    ],
+    "Introduced": "22.19",
+    "PcPrice": "$6.99",
+    "Round": "12",
+    "Name": "Volt Fulgursor Skin"
   },
   "Khora Miyabi Skin": {
     "ConsolePrice": "165",
@@ -3303,35 +3379,35 @@
     "Round": "6",
     "Name": "Ember Graxx Skin"
   },
-  "Volt Graxx Skin": {
+  "Oberon Blade Of The Lotus Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
-    "Description": "A unique skin for the Volt Warframe, designed by Faven.",
-    "Link": "Volt Graxx Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=699760707",
-    "Image": "VoltGraxxSkin.png",
+    "Description": "A unique skin for the Oberon Warframe, designed by BeastBuster.",
+    "Link": "Oberon Blade Of The Lotus Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1194231399",
+    "Image": "OberonBladeOfTheLotusSkin.png",
     "Artists": [
-      "Faven"
+      "BeastBuster"
     ],
-    "Introduced": "The Silver Grove 1.0",
+    "Introduced": "23.1",
     "PcPrice": "$6.99",
-    "Round": "4",
-    "Name": "Volt Graxx Skin"
+    "Round": "13",
+    "Name": "Oberon Blade Of The Lotus Skin"
   },
-  "Volt Fulgursor Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Volt Warframe, designed by Vulbjorn.",
-    "Link": "Volt Fulgursor Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1262456931",
-    "Image": "VoltFulgursorSkin.png",
+  "Volt Arrester Helmet": {
+    "ConsolePrice": "75",
+    "Type": "Helmet",
+    "Description": "A helmet for the Volt Warframe, designed by Rekkou.",
+    "Link": "Volt Arrester Helmet",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=566475141",
+    "Image": "VoltArresterHelmet.png",
     "Artists": [
-      "Vulbjorn"
+      "Rekkou"
     ],
-    "Introduced": "22.19",
-    "PcPrice": "$6.99",
-    "Round": "12",
-    "Name": "Volt Fulgursor Skin"
+    "Introduced": "18.1.4",
+    "PcPrice": "$5.99",
+    "Round": "Polycount",
+    "Name": "Volt Arrester Helmet"
   },
   "Rapier Ferita Skin": {
     "ConsolePrice": "105",
@@ -3349,22 +3425,21 @@
     "Round": "14",
     "Name": "Rapier Ferita Skin"
   },
-  "Revenant Wight Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Revenant Warframe, designed by malaya, Awk'Q-Luz and Jadie.",
-    "Link": "Revenant Wight Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2773349110",
-    "Image": "RevenantWightSkin.png",
+  "Vikasa Shoulder Plates": {
+    "ConsolePrice": "50",
+    "Type": "Armor",
+    "Description": "A unique shoulder armor for your Warframe, designed by blazingcobalt.",
+    "Link": "Vikasa Shoulder Plates",
+    "Part": "Arm",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2729906267",
+    "Image": "VikasaShoulderPlates.png",
     "Artists": [
-      "malaya",
-      "Awk'Q-Luz",
-      "Jadie"
+      "blazingcobalt"
     ],
-    "Introduced": "35.6",
-    "PcPrice": "$6.99",
-    "Round": "Tennogen Unbound",
-    "Name": "Revenant Wight Skin"
+    "Introduced": "32",
+    "PcPrice": "$2.99",
+    "Round": "22 [Batch 2]",
+    "Name": "Vikasa Shoulder Plates"
   },
   "Tonfa Yamex Skin": {
     "ConsolePrice": "105",
@@ -3381,20 +3456,19 @@
     "Round": "20 [Batch 2]",
     "Name": "Tonfa Yamex Skin"
   },
-  "Volt Arrester Helmet": {
-    "ConsolePrice": "75",
-    "Type": "Helmet",
-    "Description": "A helmet for the Volt Warframe, designed by Rekkou.",
-    "Link": "Volt Arrester Helmet",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=566475141",
-    "Image": "VoltArresterHelmet.png",
+  "Vectis Silferer Skin": {
+    "ConsolePrice": "40",
+    "Type": "Weapon Skin",
+    "Description": "A unique Vectis skin, designed by Rekkou.",
+    "Link": "Vectis Silferer Skin",
+    "SteamLink": "https://forums.warframe.com/topic/313983-weapon-skins-contest-final-results/",
+    "Image": "VectisSilfererSkin.png",
     "Artists": [
       "Rekkou"
     ],
-    "Introduced": "18.1.4",
-    "PcPrice": "$5.99",
-    "Round": "Polycount",
-    "Name": "Volt Arrester Helmet"
+    "PcPrice": "40",
+    "Round": "Weapons Skin Contest",
+    "Name": "Vectis Silferer Skin"
   },
   "Loki Lupu Helmet": {
     "ConsolePrice": "N/A",
@@ -3441,50 +3515,6 @@
     "Round": "2",
     "Name": "Zephyr Skeiron Skin"
   },
-  "Vectis Silferer Skin": {
-    "ConsolePrice": "40",
-    "Type": "Weapon Skin",
-    "Description": "A unique Vectis skin, designed by Rekkou.",
-    "Link": "Vectis Silferer Skin",
-    "SteamLink": "https://forums.warframe.com/topic/313983-weapon-skins-contest-final-results/",
-    "Image": "VectisSilfererSkin.png",
-    "Artists": [
-      "Rekkou"
-    ],
-    "PcPrice": "40",
-    "Round": "Weapons Skin Contest",
-    "Name": "Vectis Silferer Skin"
-  },
-  "Nikana Khatuun Skin": {
-    "ConsolePrice": "105",
-    "Type": "Weapon Skin",
-    "Description": "A unique Nikana skin, designed by VoidPunch.",
-    "Link": "Nikana Khatuun Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1794814744",
-    "Image": "NikanaKhatuunSkin.png",
-    "Artists": [
-      "VoidPunch"
-    ],
-    "Introduced": "25.7.7",
-    "PcPrice": "$5.99",
-    "Round": "17",
-    "Name": "Nikana Khatuun Skin"
-  },
-  "Excalibur Apex Skin": {
-    "ConsolePrice": "90",
-    "Type": "Skin",
-    "Description": "A unique skin for the Excalibur Warframe, designed by A-p-o-l-l-y-o-n.",
-    "Link": "Excalibur Apex Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=705011721",
-    "Image": "ExcaliburApexSkin.png",
-    "Artists": [
-      "A-p-o-l-l-y-o-n"
-    ],
-    "Introduced": "The Silver Grove 1.0",
-    "PcPrice": "$4.99",
-    "Round": "4",
-    "Name": "Excalibur Apex Skin"
-  },
   "Vauban Graxx Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -3516,6 +3546,51 @@
     "PcPrice": "$6.99",
     "Round": "22 [Batch 1]",
     "Name": "Vauban Bonaparte Skin"
+  },
+  "Excalibur Apex Skin": {
+    "ConsolePrice": "90",
+    "Type": "Skin",
+    "Description": "A unique skin for the Excalibur Warframe, designed by A-p-o-l-l-y-o-n.",
+    "Link": "Excalibur Apex Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=705011721",
+    "Image": "ExcaliburApexSkin.png",
+    "Artists": [
+      "A-p-o-l-l-y-o-n"
+    ],
+    "Introduced": "The Silver Grove 1.0",
+    "PcPrice": "$4.99",
+    "Round": "4",
+    "Name": "Excalibur Apex Skin"
+  },
+  "Valkyr Leonessa Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Valkyr Warframe, designed by Hitsu San.",
+    "Link": "Valkyr Leonessa Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1590544946",
+    "Image": "ValkyrLeonessaSkin.png",
+    "Artists": [
+      "Hitsu San"
+    ],
+    "Introduced": "25.1",
+    "PcPrice": "$6.99",
+    "Round": "16",
+    "Name": "Valkyr Leonessa Skin"
+  },
+  "Two-Handed Nikana Ksara Skin": {
+    "ConsolePrice": "105",
+    "Type": "Weapon Skin",
+    "Description": "A unique two-handed Nikana skin, designed by kakarrot2812.",
+    "Link": "Two-Handed Nikana Ksara Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2500078680",
+    "Image": "Two-HandedNikanaKsaraSkin.png",
+    "Artists": [
+      "kakarrot2812"
+    ],
+    "Introduced": "31.1",
+    "PcPrice": "$5.99",
+    "Round": "21 [Batch 1]",
+    "Name": "Two-Handed Nikana Ksara Skin"
   },
   "Mesa Marlet Skin": {
     "ConsolePrice": "165",
@@ -3564,65 +3639,20 @@
     "Round": "22 [Batch 1]",
     "Name": "Asteria Chest Armor"
   },
-  "Valkyr Leonessa Skin": {
+  "Voruna Niou Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
-    "Description": "A unique skin for the Valkyr Warframe, designed by Hitsu San.",
-    "Link": "Valkyr Leonessa Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1590544946",
-    "Image": "ValkyrLeonessaSkin.png",
+    "Description": "A unique skin for the Voruna Warframe, designed by Goosmo.",
+    "Link": "Voruna Niou Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3557389243",
+    "Image": "VorunaNiouSkin.png",
     "Artists": [
-      "Hitsu San"
+      "Goosmo"
     ],
-    "Introduced": "25.1",
+    "Introduced": "45",
     "PcPrice": "$6.99",
-    "Round": "16",
-    "Name": "Valkyr Leonessa Skin"
-  },
-  "Two-Handed Nikana Ksara Skin": {
-    "ConsolePrice": "105",
-    "Type": "Weapon Skin",
-    "Description": "A unique two-handed Nikana skin, designed by kakarrot2812.",
-    "Link": "Two-Handed Nikana Ksara Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2500078680",
-    "Image": "Two-HandedNikanaKsaraSkin.png",
-    "Artists": [
-      "kakarrot2812"
-    ],
-    "Introduced": "31.1",
-    "PcPrice": "$5.99",
-    "Round": "21 [Batch 1]",
-    "Name": "Two-Handed Nikana Ksara Skin"
-  },
-  "Chroma Graxx Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Chroma Warframe, designed by Faven.",
-    "Link": "Chroma Graxx Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1307968380",
-    "Image": "ChromaGraxxSkin.png",
-    "Artists": [
-      "Faven"
-    ],
-    "Introduced": "22.19",
-    "PcPrice": "$6.99",
-    "Round": "12",
-    "Name": "Chroma Graxx Skin"
-  },
-  "Excalibur Corpra Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Excalibur Warframe, designed by FrellingHazmot.",
-    "Link": "Excalibur Corpra Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1193024927",
-    "Image": "ExcaliburCorpraSkin.png",
-    "Artists": [
-      "FrellingHazmot"
-    ],
-    "Introduced": "22.11",
-    "PcPrice": "$6.99",
-    "Round": "11 [Batch 2]",
-    "Name": "Excalibur Corpra Skin"
+    "Round": "TennoGen Tau",
+    "Name": "Voruna Niou Skin"
   },
   "Two-Handed Nikana Arashi Skin": {
     "ConsolePrice": "105",
@@ -3639,6 +3669,21 @@
     "Round": "18",
     "Name": "Two-Handed Nikana Arashi Skin"
   },
+  "Chroma Graxx Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Chroma Warframe, designed by Faven.",
+    "Link": "Chroma Graxx Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1307968380",
+    "Image": "ChromaGraxxSkin.png",
+    "Artists": [
+      "Faven"
+    ],
+    "Introduced": "22.19",
+    "PcPrice": "$6.99",
+    "Round": "12",
+    "Name": "Chroma Graxx Skin"
+  },
   "Trinity Nightingale Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -3654,49 +3699,35 @@
     "Round": "17",
     "Name": "Trinity Nightingale Skin"
   },
-  "Titania Pixialyst Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Titania Warframe, designed by kakarrot2812.",
-    "Link": "Titania Pixialyst Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2343014724",
-    "Image": "TitaniaPixialystSkin.png",
+  "Sybaris Overload Skin": {
+    "ConsolePrice": "50",
+    "Type": "Weapon Skin",
+    "Description": "A unique Sybaris skin, designed by Reisen.Udonge.",
+    "Link": "Sybaris Overload Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=541655548",
+    "Image": "SybarisOverloadSkin.png",
     "Artists": [
-      "kakarrot2812"
+      "Reisen.Udonge"
     ],
-    "Introduced": "31.1",
-    "PcPrice": "$6.99",
-    "Round": "21 [Batch 1]",
-    "Name": "Titania Pixialyst Skin"
+    "Introduced": "17.12",
+    "PcPrice": "$5.99",
+    "Round": "1",
+    "Name": "Sybaris Overload Skin"
   },
-  "Polearm Lahnss Skin": {
+  "Polearm Jotunheim Skin": {
     "ConsolePrice": "105",
     "Type": "Weapon Skin",
-    "Description": "A unique Polearm skin, designed by Faven.",
-    "Link": "Polearm Lahnss Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1824770631",
-    "Image": "PolearmLahnssSkin.png",
+    "Description": "A unique Polearm skin, designed by Mz-3.",
+    "Link": "Polearm Jotunheim Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1843567594",
+    "Image": "PolearmJotunheimSkin.png",
     "Artists": [
-      "Faven"
+      "Mz-3"
     ],
-    "Introduced": "25.7.7",
+    "Introduced": "27.3.8",
     "PcPrice": "$5.99",
-    "Round": "17",
-    "Name": "Polearm Lahnss Skin"
-  },
-  "Magnus Dakila Skin": {
-    "ConsolePrice": "40",
-    "Type": "Weapon Skin",
-    "Description": "A unique Magnus skin, designed by MaaYuu.",
-    "Link": "Magnus Dakila Skin",
-    "SteamLink": "https://forums.warframe.com/topic/313983-weapon-skins-contest-final-results/",
-    "Image": "MagnusDakilaSkin.png",
-    "Artists": [
-      "MaaYuu"
-    ],
-    "PcPrice": "40",
-    "Round": "Weapons Skin Contest",
-    "Name": "Magnus Dakila Skin"
+    "Round": "18",
+    "Name": "Polearm Jotunheim Skin"
   },
   "Trinity Blade Of The Lotus Skin": {
     "ConsolePrice": "165",
@@ -3713,6 +3744,50 @@
     "Round": "13",
     "Name": "Trinity Blade Of The Lotus Skin"
   },
+  "Longsword Ezriel Skin": {
+    "ConsolePrice": "105",
+    "Type": "Weapon Skin",
+    "Description": "A unique Longsword skin, designed by Goosmo.",
+    "Link": "Longsword Ezriel Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2951514915",
+    "Image": "LongswordEzrielSkin.png",
+    "Artists": [
+      "Goosmo"
+    ],
+    "Introduced": "35.6",
+    "PcPrice": "$5.99",
+    "Round": "Tennogen Unbound",
+    "Name": "Longsword Ezriel Skin"
+  },
+  "Magnus Dakila Skin": {
+    "ConsolePrice": "40",
+    "Type": "Weapon Skin",
+    "Description": "A unique Magnus skin, designed by MaaYuu.",
+    "Link": "Magnus Dakila Skin",
+    "SteamLink": "https://forums.warframe.com/topic/313983-weapon-skins-contest-final-results/",
+    "Image": "MagnusDakilaSkin.png",
+    "Artists": [
+      "MaaYuu"
+    ],
+    "PcPrice": "40",
+    "Round": "Weapons Skin Contest",
+    "Name": "Magnus Dakila Skin"
+  },
+  "Titania Pixialyst Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Titania Warframe, designed by kakarrot2812.",
+    "Link": "Titania Pixialyst Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2343014724",
+    "Image": "TitaniaPixialystSkin.png",
+    "Artists": [
+      "kakarrot2812"
+    ],
+    "Introduced": "31.1",
+    "PcPrice": "$6.99",
+    "Round": "21 [Batch 1]",
+    "Name": "Titania Pixialyst Skin"
+  },
   "Hydroid Rorqual Helmet": {
     "ConsolePrice": "75",
     "Type": "Helmet",
@@ -3728,20 +3803,20 @@
     "Round": "7",
     "Name": "Hydroid Rorqual Helmet"
   },
-  "Longsword Ezriel Skin": {
-    "ConsolePrice": "105",
+  "Skana Infested Skin": {
+    "ConsolePrice": "N/A",
     "Type": "Weapon Skin",
-    "Description": "A unique Longsword skin, designed by Goosmo.",
-    "Link": "Longsword Ezriel Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2951514915",
-    "Image": "LongswordEzrielSkin.png",
+    "Description": "A unique Skana skin, designed by Dencio Aggression.",
+    "Link": "Skana Infested Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=565667639",
+    "Image": "SkanaInfestedSkin.png",
     "Artists": [
-      "Goosmo"
+      "Dencio Aggression"
     ],
-    "Introduced": "35.6",
+    "Introduced": "18.1.4",
     "PcPrice": "$5.99",
-    "Round": "Tennogen Unbound",
-    "Name": "Longsword Ezriel Skin"
+    "Round": "Polycount",
+    "Name": "Skana Infested Skin"
   },
   "Ivara Graxx Skin": {
     "ConsolePrice": "165",
@@ -3789,20 +3864,20 @@
     "Round": "Tennogen Encore",
     "Name": "Styanax Huzarr Skin"
   },
-  "Sybaris Overload Skin": {
-    "ConsolePrice": "50",
-    "Type": "Weapon Skin",
-    "Description": "A unique Sybaris skin, designed by Reisen.Udonge.",
-    "Link": "Sybaris Overload Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=541655548",
-    "Image": "SybarisOverloadSkin.png",
+  "Nyx Aurelia Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Nyx Warframe, designed by Hitsu San.",
+    "Link": "Nyx Aurelia Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1329001809",
+    "Image": "NyxAureliaSkin.png",
     "Artists": [
-      "Reisen.Udonge"
+      "Hitsu San"
     ],
-    "Introduced": "17.12",
-    "PcPrice": "$5.99",
-    "Round": "1",
-    "Name": "Sybaris Overload Skin"
+    "Introduced": "22.19",
+    "PcPrice": "$6.99",
+    "Round": "12",
+    "Name": "Nyx Aurelia Skin"
   },
   "Titania Lympharis Skin": {
     "ConsolePrice": "165",
@@ -3819,36 +3894,6 @@
     "Round": "14",
     "Name": "Titania Lympharis Skin"
   },
-  "Nyx Aures Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Nyx Warframe, designed by lukinu_u and HariPear.",
-    "Link": "Nyx Aures Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1617367226",
-    "Image": "NyxAuresSkin.png",
-    "Artists": [
-      "lukinu_u",
-      "HariPear"
-    ],
-    "Introduced": "25.1",
-    "PcPrice": "$6.99",
-    "Round": "16",
-    "Name": "Nyx Aures Skin"
-  },
-  "Liset Herulyst Skin": {
-    "ConsolePrice": "90",
-    "Type": "Landing Craft",
-    "Link": "Liset Herulyst Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2843536779",
-    "Image": "LisetHerulystSkin.png",
-    "Artists": [
-      "LostEpoch"
-    ],
-    "Introduced": "33.5",
-    "PcPrice": "$4.99",
-    "Round": "23 [Batch 2]",
-    "Name": "Liset Herulyst Skin"
-  },
   "Sevagoth Ezriel Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -3863,6 +3908,20 @@
     "PcPrice": "$6.99",
     "Round": "Tennogen Unbound",
     "Name": "Sevagoth Ezriel Skin"
+  },
+  "Liset Herulyst Skin": {
+    "ConsolePrice": "90",
+    "Type": "Landing Craft",
+    "Link": "Liset Herulyst Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2843536779",
+    "Image": "LisetHerulystSkin.png",
+    "Artists": [
+      "LostEpoch"
+    ],
+    "Introduced": "33.5",
+    "PcPrice": "$4.99",
+    "Round": "23 [Batch 2]",
+    "Name": "Liset Herulyst Skin"
   },
   "Seraphim Chest Plate": {
     "ConsolePrice": "45",
@@ -3881,6 +3940,21 @@
     "Round": "18",
     "Name": "Seraphim Chest Plate"
   },
+  "Saryn Velenosa Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Saryn Warframe, designed by Hitsu San.",
+    "Link": "Saryn Velenosa Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1194891968",
+    "Image": "SarynVelenosaSkin.png",
+    "Artists": [
+      "Hitsu San"
+    ],
+    "Introduced": "22.11",
+    "PcPrice": "$6.99",
+    "Round": "11 [Batch 2]",
+    "Name": "Saryn Velenosa Skin"
+  },
   "Gara Zamariu Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -3897,21 +3971,6 @@
     "Round": "14",
     "Name": "Gara Zamariu Skin"
   },
-  "Saryn Velenosa Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Saryn Warframe, designed by Hitsu San.",
-    "Link": "Saryn Velenosa Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1194891968",
-    "Image": "SarynVelenosaSkin.png",
-    "Artists": [
-      "Hitsu San"
-    ],
-    "Introduced": "22.11",
-    "PcPrice": "$6.99",
-    "Round": "11 [Batch 2]",
-    "Name": "Saryn Velenosa Skin"
-  },
   "Saryn Nita's Moda Skin": {
     "ConsolePrice": "165",
     "Type": "Skin",
@@ -3926,6 +3985,21 @@
     "PcPrice": "$4.99",
     "Round": "11 [Batch 3]",
     "Name": "Saryn Nita's Moda Skin"
+  },
+  "Khora Graxx Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Khora Warframe, designed by Faven.",
+    "Link": "Khora Graxx Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2289022506",
+    "Image": "KhoraGraxxSkin.png",
+    "Artists": [
+      "Faven"
+    ],
+    "Introduced": "30.2",
+    "PcPrice": "$6.99",
+    "Round": "20 [Batch 2]",
+    "Name": "Khora Graxx Skin"
   },
   "Saryn Integra Skin": {
     "ConsolePrice": "165",
@@ -3958,21 +4032,6 @@
     "Round": "TennoGen Encore",
     "Name": "Endocitos Shoulder Armor"
   },
-  "Khora Graxx Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Khora Warframe, designed by Faven.",
-    "Link": "Khora Graxx Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2289022506",
-    "Image": "KhoraGraxxSkin.png",
-    "Artists": [
-      "Faven"
-    ],
-    "Introduced": "30.2",
-    "PcPrice": "$6.99",
-    "Round": "20 [Batch 2]",
-    "Name": "Khora Graxx Skin"
-  },
   "Saryn Graxx Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -4002,6 +4061,21 @@
     "PcPrice": "$6.99",
     "Round": "15",
     "Name": "Saryn Blade Of The Lotus Skin"
+  },
+  "Inaros Ozymandias Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Inaros Warframe, designed by matzan481.",
+    "Link": "Inaros Ozymandias Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2079578690",
+    "Image": "InarosOzymandiasSkin.png",
+    "Artists": [
+      "matzan481"
+    ],
+    "Introduced": "30.1",
+    "PcPrice": "$6.99",
+    "Round": "20 [Batch 1]",
+    "Name": "Inaros Ozymandias Skin"
   },
   "Heavy Blade Arashi Skin": {
     "ConsolePrice": "105",
@@ -4035,20 +4109,20 @@
     "Round": "21 [Batch 2]",
     "Name": "Wisp Coven Skin"
   },
-  "Oberon Blade Of The Lotus Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Oberon Warframe, designed by BeastBuster.",
-    "Link": "Oberon Blade Of The Lotus Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1194231399",
-    "Image": "OberonBladeOfTheLotusSkin.png",
+  "Rhino Vojnik Skin": {
+    "ConsolePrice": "90",
+    "Type": "Skin",
+    "Description": "A unique skin for the Rhino Warframe, designed by Volkovyi.",
+    "Link": "Rhino Vojnik Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=706304997",
+    "Image": "RhinoVojnikSkin.png",
     "Artists": [
-      "BeastBuster"
+      "Volkovyi"
     ],
-    "Introduced": "23.1",
-    "PcPrice": "$6.99",
-    "Round": "13",
-    "Name": "Oberon Blade Of The Lotus Skin"
+    "Introduced": "The Silver Grove 1.0",
+    "PcPrice": "$4.99",
+    "Round": "4",
+    "Name": "Rhino Vojnik Skin"
   },
   "Mesa Kudegra Skin": {
     "ConsolePrice": "165",
@@ -4097,20 +4171,20 @@
     "Round": "14",
     "Name": "Dagger Crubbak Skin"
   },
-  "Rhino Vojnik Skin": {
-    "ConsolePrice": "90",
-    "Type": "Skin",
-    "Description": "A unique skin for the Rhino Warframe, designed by Volkovyi.",
-    "Link": "Rhino Vojnik Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=706304997",
-    "Image": "RhinoVojnikSkin.png",
+  "Rhino Teutonic Helmet": {
+    "ConsolePrice": "75",
+    "Type": "Helmet",
+    "Description": "A helmet for the Rhino Warframe, designed by Faven.",
+    "Link": "Rhino Teutonic Helmet",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=793996762",
+    "Image": "RhinoTeutonicHelmet.png",
     "Artists": [
-      "Volkovyi"
+      "Faven"
     ],
-    "Introduced": "The Silver Grove 1.0",
-    "PcPrice": "$4.99",
-    "Round": "4",
-    "Name": "Rhino Vojnik Skin"
+    "Introduced": "19.11",
+    "PcPrice": "$5.99",
+    "Round": "7",
+    "Name": "Rhino Teutonic Helmet"
   },
   "Fist Impaktor Skin": {
     "ConsolePrice": "105",
@@ -4126,21 +4200,6 @@
     "PcPrice": "$5.99",
     "Round": "TennoGen Shadows",
     "Name": "Fist Impaktor Skin"
-  },
-  "Rhino Teutonic Helmet": {
-    "ConsolePrice": "75",
-    "Type": "Helmet",
-    "Description": "A helmet for the Rhino Warframe, designed by Faven.",
-    "Link": "Rhino Teutonic Helmet",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=793996762",
-    "Image": "RhinoTeutonicHelmet.png",
-    "Artists": [
-      "Faven"
-    ],
-    "Introduced": "19.11",
-    "PcPrice": "$5.99",
-    "Round": "7",
-    "Name": "Rhino Teutonic Helmet"
   },
   "Rhino Scarab Sect Skin": {
     "ConsolePrice": "165",
@@ -4187,6 +4246,21 @@
     "Round": "4",
     "Name": "Rhino Graxx Skin"
   },
+  "Rhino Blade Of The Lotus Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Rhino Warframe, designed by BeastBuster.",
+    "Link": "Rhino Blade Of The Lotus Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1194210547",
+    "Image": "RhinoBladeOfTheLotusSkin.png",
+    "Artists": [
+      "BeastBuster"
+    ],
+    "Introduced": "23.1",
+    "PcPrice": "$6.99",
+    "Round": "13",
+    "Name": "Rhino Blade Of The Lotus Skin"
+  },
   "Nyx Carnifex Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -4218,20 +4292,22 @@
     "Round": "21 [Batch 2]",
     "Name": "Inflatable Shoulder Armor"
   },
-  "Rhino Blade Of The Lotus Skin": {
+  "Revenant Wight Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
-    "Description": "A unique skin for the Rhino Warframe, designed by BeastBuster.",
-    "Link": "Rhino Blade Of The Lotus Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1194210547",
-    "Image": "RhinoBladeOfTheLotusSkin.png",
+    "Description": "A unique skin for the Revenant Warframe, designed by malaya, Awk'Q-Luz and Jadie.",
+    "Link": "Revenant Wight Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2773349110",
+    "Image": "RevenantWightSkin.png",
     "Artists": [
-      "BeastBuster"
+      "malaya",
+      "Awk'Q-Luz",
+      "Jadie"
     ],
-    "Introduced": "23.1",
+    "Introduced": "35.6",
     "PcPrice": "$6.99",
-    "Round": "13",
-    "Name": "Rhino Blade Of The Lotus Skin"
+    "Round": "Tennogen Unbound",
+    "Name": "Revenant Wight Skin"
   },
   "Polearm Osiris Skin": {
     "ConsolePrice": "105",
@@ -4309,21 +4385,6 @@
     "Round": "17",
     "Name": "Harrow Veles Skin"
   },
-  "Oberon Destrier Helmet": {
-    "ConsolePrice": "105",
-    "Type": "Helmet",
-    "Description": "A helmet for the Oberon Warframe, designed by Rekkou.",
-    "Link": "Oberon Destrier Helmet",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=751322424",
-    "Image": "OberonDestrierHelmet.png",
-    "Artists": [
-      "Rekkou"
-    ],
-    "Introduced": "The Index Preview",
-    "PcPrice": "$5.99",
-    "Round": "5",
-    "Name": "Oberon Destrier Helmet"
-  },
   "Revenant Ahriman Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -4338,6 +4399,21 @@
     "PcPrice": "$6.99",
     "Round": "22 [Batch 2]",
     "Name": "Revenant Ahriman Skin"
+  },
+  "Protea Technochron Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Protea Warframe, designed by Master Noob.",
+    "Link": "Protea Technochron Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2590625920",
+    "Image": "ProteaTechnochronSkin.png",
+    "Artists": [
+      "Master Noob"
+    ],
+    "Introduced": "31.1.7",
+    "PcPrice": "$6.99",
+    "Round": "21 [Batch 2]",
+    "Name": "Protea Technochron Skin"
   },
   "Nikana Mithra Skin": {
     "ConsolePrice": "105",
@@ -4354,20 +4430,20 @@
     "Round": "15",
     "Name": "Nikana Mithra Skin"
   },
-  "Protea Technochron Skin": {
+  "Mesa Devil Ranger Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
-    "Description": "A unique skin for the Protea Warframe, designed by Master Noob.",
-    "Link": "Protea Technochron Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2590625920",
-    "Image": "ProteaTechnochronSkin.png",
+    "Description": "A unique skin for the Mesa Warframe, designed by Mz-3.",
+    "Link": "Mesa Devil Ranger Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1122269051",
+    "Image": " MesaDevilRangerSkin.png",
     "Artists": [
-      "Master Noob"
+      "Mz-3"
     ],
-    "Introduced": "31.1.7",
+    "Introduced": "22.9",
     "PcPrice": "$6.99",
-    "Round": "21 [Batch 2]",
-    "Name": "Protea Technochron Skin"
+    "Round": "10",
+    "Name": "Mesa Devil Ranger Skin"
   },
   "Wisp Zamariu Skin": {
     "ConsolePrice": "165",
@@ -4415,21 +4491,6 @@
     "Round": "11 [Batch 2]",
     "Name": "Trinity Knightess Skin"
   },
-  "Polearm Jotunheim Skin": {
-    "ConsolePrice": "105",
-    "Type": "Weapon Skin",
-    "Description": "A unique Polearm skin, designed by Mz-3.",
-    "Link": "Polearm Jotunheim Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1843567594",
-    "Image": "PolearmJotunheimSkin.png",
-    "Artists": [
-      "Mz-3"
-    ],
-    "Introduced": "27.3.8",
-    "PcPrice": "$5.99",
-    "Round": "18",
-    "Name": "Polearm Jotunheim Skin"
-  },
   "Polearm Ion Skin": {
     "ConsolePrice": "105",
     "Type": "Weapon Skin",
@@ -4446,21 +4507,6 @@
     "Round": "18",
     "Name": "Polearm Ion Skin"
   },
-  "Excalibur Exaltation Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Excalibur Warframe, designed by Cheshire.",
-    "Link": "Excalibur Exaltation Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=951099563",
-    "Image": "ExcaliburExaltationSkin.png",
-    "Artists": [
-      "Cheshire"
-    ],
-    "Introduced": "23.1",
-    "PcPrice": "$6.99",
-    "Round": "13",
-    "Name": "Excalibur Exaltation Skin"
-  },
   "Limbo Vistyxio Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -4476,6 +4522,21 @@
     "PcPrice": "$6.99",
     "Round": "10",
     "Name": "Limbo Vistyxio Skin"
+  },
+  "Excalibur Exaltation Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Excalibur Warframe, designed by Cheshire.",
+    "Link": "Excalibur Exaltation Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=951099563",
+    "Image": "ExcaliburExaltationSkin.png",
+    "Artists": [
+      "Cheshire"
+    ],
+    "Introduced": "23.1",
+    "PcPrice": "$6.99",
+    "Round": "13",
+    "Name": "Excalibur Exaltation Skin"
   },
   "Polearm Diva Skin": {
     "ConsolePrice": "105",
@@ -4539,6 +4600,21 @@
     "Round": "17",
     "Name": "Paxis Chest Plate"
   },
+  "Orthos Magesty Skin": {
+    "ConsolePrice": "105",
+    "Type": "Weapon Skin",
+    "Description": "A unique Orthos skin, designed by prosetisen.",
+    "Link": "Orthos Magesty Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=728136853",
+    "Image": "OrthosMagestySkin.png",
+    "Artists": [
+      "prosetisen"
+    ],
+    "Introduced": "The Index Preview",
+    "PcPrice": "$5.99",
+    "Round": "5",
+    "Name": "Orthos Magesty Skin"
+  },
   "Gauss Agito Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -4554,20 +4630,20 @@
     "Round": "19 [Batch 1]",
     "Name": "Gauss Agito Skin"
   },
-  "Orthos Magesty Skin": {
-    "ConsolePrice": "105",
-    "Type": "Weapon Skin",
-    "Description": "A unique Orthos skin, designed by prosetisen.",
-    "Link": "Orthos Magesty Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=728136853",
-    "Image": "OrthosMagestySkin.png",
+  "Octavia Mandachoralyst Skin": {
+    "ConsolePrice": "165",
+    "Type": "Deluxe",
+    "Description": "A unique skin for the Octavia Warframe, designed by kakarrot2812.",
+    "Link": "Octavia Mandachoralyst Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2593100067",
+    "Image": "OctaviaMandachoralystSkin.png",
     "Artists": [
-      "prosetisen"
+      "kakarrot2812"
     ],
-    "Introduced": "The Index Preview",
-    "PcPrice": "$5.99",
-    "Round": "5",
-    "Name": "Orthos Magesty Skin"
+    "Introduced": "32",
+    "PcPrice": "$6.99",
+    "Round": "22 [Batch 2]",
+    "Name": "Octavia Mandachoralyst Skin"
   },
   "Atlas Monolith Skin": {
     "ConsolePrice": "165",
@@ -4584,20 +4660,20 @@
     "Round": "9",
     "Name": "Atlas Monolith Skin"
   },
-  "Octavia Mandachoralyst Skin": {
+  "Octavia Diva Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
-    "Description": "A unique skin for the Octavia Warframe, designed by kakarrot2812.",
-    "Link": "Octavia Mandachoralyst Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2593100067",
-    "Image": "OctaviaMandachoralystSkin.png",
+    "Description": "A unique skin for the Octavia Warframe, designed by lukinu_u.",
+    "Link": "Octavia Diva Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1162252618",
+    "Image": "OctaviaDivaSkin.png",
     "Artists": [
-      "kakarrot2812"
+      "lukinu_u"
     ],
-    "Introduced": "32",
+    "Introduced": "22.11",
     "PcPrice": "$6.99",
-    "Round": "22 [Batch 2]",
-    "Name": "Octavia Mandachoralyst Skin"
+    "Round": "11 [Batch 2]",
+    "Name": "Octavia Diva Skin"
   },
   "Frost Manta-Z Helmet": {
     "ConsolePrice": "105",
@@ -4644,20 +4720,20 @@
     "Round": "19 [Batch 2]",
     "Name": "Garuda Tengushin Skin"
   },
-  "Octavia Diva Skin": {
+  "Oberon Youkai Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
-    "Description": "A unique skin for the Octavia Warframe, designed by lukinu_u.",
-    "Link": "Octavia Diva Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1162252618",
-    "Image": "OctaviaDivaSkin.png",
+    "Description": "A unique skin for the Oberon Warframe, designed by Hitsu San.",
+    "Link": "Oberon Youkai Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1843793574",
+    "Image": "OberonYoukaiSkin.png",
     "Artists": [
-      "lukinu_u"
+      "Hitsu San"
     ],
-    "Introduced": "22.11",
+    "Introduced": "27.3.8",
     "PcPrice": "$6.99",
-    "Round": "11 [Batch 2]",
-    "Name": "Octavia Diva Skin"
+    "Round": "18",
+    "Name": "Oberon Youkai Skin"
   },
   "Chroma Drevni Skin": {
     "ConsolePrice": "90",
@@ -4673,21 +4749,6 @@
     "PcPrice": "$4.99",
     "Round": "5",
     "Name": "Chroma Drevni Skin"
-  },
-  "Oberon Youkai Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Oberon Warframe, designed by Hitsu San.",
-    "Link": "Oberon Youkai Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1843793574",
-    "Image": "OberonYoukaiSkin.png",
-    "Artists": [
-      "Hitsu San"
-    ],
-    "Introduced": "27.3.8",
-    "PcPrice": "$6.99",
-    "Round": "18",
-    "Name": "Oberon Youkai Skin"
   },
   "Oberon Wendigo Skin": {
     "ConsolePrice": "165",
@@ -4718,6 +4779,21 @@
     "PcPrice": "$5.99",
     "Round": "23 [Batch 2]",
     "Name": "Nikana Krtrima Skin"
+  },
+  "Oberon Destrier Helmet": {
+    "ConsolePrice": "105",
+    "Type": "Helmet",
+    "Description": "A helmet for the Oberon Warframe, designed by Rekkou.",
+    "Link": "Oberon Destrier Helmet",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=751322424",
+    "Image": "OberonDestrierHelmet.png",
+    "Artists": [
+      "Rekkou"
+    ],
+    "Introduced": "The Index Preview",
+    "PcPrice": "$5.99",
+    "Round": "5",
+    "Name": "Oberon Destrier Helmet"
   },
   "Revenant Draugen Skin": {
     "ConsolePrice": "165",
@@ -4779,20 +4855,20 @@
     "Round": "19 [Batch 2]",
     "Name": "Staff Eklypsa Skin"
   },
-  "Nyx Aurelia Skin": {
+  "Nyx Athena Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
-    "Description": "A unique skin for the Nyx Warframe, designed by Hitsu San.",
-    "Link": "Nyx Aurelia Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1329001809",
-    "Image": "NyxAureliaSkin.png",
+    "Description": "A unique skin for the Nyx Warframe, designed by prosetisen.",
+    "Link": "Nyx Athena Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=725268258",
+    "Image": "NyxAthenaSkin.png",
     "Artists": [
-      "Hitsu San"
+      "prosetisen"
     ],
-    "Introduced": "22.19",
+    "Introduced": "The Silver Grove 1.0",
     "PcPrice": "$6.99",
-    "Round": "12",
-    "Name": "Nyx Aurelia Skin"
+    "Round": "4",
+    "Name": "Nyx Athena Skin"
   },
   "Ivara Youkai Skin": {
     "ConsolePrice": "165",
@@ -4809,21 +4885,6 @@
     "Round": "8",
     "Name": "Ivara Youkai Skin"
   },
-  "Nyx Athena Skin": {
-    "ConsolePrice": "165",
-    "Type": "Deluxe",
-    "Description": "A unique skin for the Nyx Warframe, designed by prosetisen.",
-    "Link": "Nyx Athena Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=725268258",
-    "Image": "NyxAthenaSkin.png",
-    "Artists": [
-      "prosetisen"
-    ],
-    "Introduced": "The Silver Grove 1.0",
-    "PcPrice": "$6.99",
-    "Round": "4",
-    "Name": "Nyx Athena Skin"
-  },
   "Nova Visage Skin": {
     "ConsolePrice": "165",
     "Type": "Deluxe",
@@ -4838,6 +4899,22 @@
     "PcPrice": "$6.99",
     "Round": "3",
     "Name": "Nova Visage Skin"
+  },
+  "Heavy Blade Kuvael Ximitotix Skin": {
+    "ConsolePrice": "105",
+    "Type": "Weapon Skin",
+    "Description": "A unique Heavy Blade skin, designed by edwino22 & Erneix.",
+    "Link": "Heavy Blade Kuvael Ximitotix Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2938109433",
+    "Image": "HeavyBladeKuvaelXimitotixSkin.png",
+    "Artists": [
+      "edwino22",
+      "Erneix"
+    ],
+    "Introduced": "36.1",
+    "PcPrice": "$5.99",
+    "Round": "TennoGen Shadows",
+    "Name": "Heavy Blade Kuvael Ximitotix Skin"
   },
   "Chroma Morkai Skin": {
     "ConsolePrice": "165",
@@ -4868,22 +4945,6 @@
     "PcPrice": "$5.99",
     "Round": "11 [Batch 1]",
     "Name": "Longsword Dero Skin"
-  },
-  "Heavy Blade Kuvael Ximitotix Skin": {
-    "ConsolePrice": "105",
-    "Type": "Weapon Skin",
-    "Description": "A unique Heavy Blade skin, designed by edwino22 & Erneix.",
-    "Link": "Heavy Blade Kuvael Ximitotix Skin",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2938109433",
-    "Image": "HeavyBladeKuvaelXimitotixSkin.png",
-    "Artists": [
-      "edwino22",
-      "Erneix"
-    ],
-    "Introduced": "36.1",
-    "PcPrice": "$5.99",
-    "Round": "TennoGen Shadows",
-    "Name": "Heavy Blade Kuvael Ximitotix Skin"
   },
   "Nova Lamia Helmet": {
     "ConsolePrice": "75",
@@ -4930,6 +4991,21 @@
     "PcPrice": "$5.99",
     "Round": "4",
     "Name": "Nova Fusion Helmet"
+  },
+  "Nova Cygni Skin": {
+    "ConsolePrice": "N/A",
+    "Type": "Skin",
+    "Description": "A unique skin for the Nova Warframe, designed by Arsenal.",
+    "Link": "Nova Cygni Skin",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=611832310",
+    "Image": "NovaCygniSkin.png",
+    "Artists": [
+      "Arsenal"
+    ],
+    "Introduced": "18.6.3",
+    "PcPrice": "$4.99",
+    "Round": "2",
+    "Name": "Nova Cygni Skin"
   },
   "Mantis Vammatar Skin": {
     "ConsolePrice": "90",
@@ -5538,21 +5614,20 @@
     "Round": "TennoGen Fables & Frontiers",
     "Name": "Kullervo Ascophilia Skin"
   },
-  "Krtrima Chest Armor": {
-    "ConsolePrice": "45",
-    "Type": "Armor",
-    "Description": "A unique chest armor for your Warframe, designed by kakarrot2812.",
-    "Link": "Krtrima Chest Armor",
-    "Part": "Chest",
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2893527881",
-    "Image": "KrtrimaChestArmor.png",
+  "Niou Syandana": {
+    "ConsolePrice": "105",
+    "Type": "Syandana",
+    "Description": "A syandana for your Warframe, designed by Goosmo.",
+    "Link": "Niou Syandana",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3557474076",
+    "Image": "NiouSyandana.png",
     "Artists": [
-      "kakarrot2812"
+      "Goosmo"
     ],
-    "Introduced": "33.5",
-    "PcPrice": "$2.49",
-    "Round": "23 [Batch 2]",
-    "Name": "Krtrima Chest Armor"
+    "Introduced": "45",
+    "PcPrice": "$5.99",
+    "Round": "TennoGen Tau",
+    "Name": "Niou Syandana"
   },
   "Kishikami Chest Armor": {
     "ConsolePrice": "45",
