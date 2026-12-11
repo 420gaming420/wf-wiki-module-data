@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-10T16:35:04.726Z"
+    "converted_at": "2026-12-11T17:49:30.500Z"
   },
   "_comments": "\t\t\t\t--\"Sirocco Amp Skin\",\n\t\t\t\t--\"Tempera Amp Skin\",\n\t\t\t\t--\"Vacis Amp Skin\",",
   "Heavy Scythe": {
@@ -51,6 +51,7 @@
   "Kunai": {
     "Equipments": {
       "Skin": [
+        "Dazannah Kunai Skin",
         "Kunai Day of the Dead Skin",
         "Kunai Kintsugi Skin",
         "Kunai Nocturne Skin",
@@ -1626,6 +1627,7 @@
     "Type": "Weapon Class",
     "Equipments": {
       "Skin": [
+        "Dazannah Glaive Skin",
         "Glaive Boomie Skin",
         "Glaive Proto Skin",
         "Traciens Glaive Skin"
@@ -1854,6 +1856,7 @@
     "Type": "Weapon Class",
     "Equipments": {
       "Skin": [
+        "Dazannah Hammer Skin",
         "Diode Hammer Skin",
         "Hammer Axonnak Skin",
         "Hammer Ogun Skin",
@@ -2102,6 +2105,7 @@
       "Skin": [
         "Bow Dryad Skin",
         "Causta Bow Skin",
+        "Dazannah Bow Skin",
         "Elfame Bow Skin",
         "Oscira Bow Skin",
         "Tau Dax Bow Skin"
@@ -2695,6 +2699,7 @@
   "Nikana": {
     "Equipments": {
       "Skin": [
+        "Dazannah Nikana Skin",
         "Nikana Conclave Skin",
         "Nikana Day of the Dead Skin",
         "Nikana Elixis Skin",
@@ -4284,6 +4289,7 @@
     "Type": "Weapon Class",
     "Equipments": {
       "Skin": [
+        "Dazannah Lever Rifle Skin",
         "Justice Rifle Skin",
         "Oscira Rifle Skin",
         "Soaktron Rifle Skin",
@@ -6027,6 +6033,7 @@
   "Grattler": {
     "Equipments": {
       "Skin": [
+        "Dazannah Archgun Skin",
         "Grattler Obsidian Skin",
         "Tau Dax Grattler Skin"
       ]

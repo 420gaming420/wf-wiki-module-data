@@ -1,12 +1,12 @@
 ---
 title: "Module:Resources/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Resources/data"
-wiki_timestamp: "2026-12-10T02:43:20Z"
+wiki_timestamp: "2026-12-11T15:02:44Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME") [Resources](/w/Resources "Resources"), items, and components. For blueprints which require resources to be crafted, see [Module:Blueprints/data](/w/Module:Blueprints/data "Module:Blueprints/data").
 
-:   *Last updated: Thu, 10 Dec 2026 02:43:20 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Resources/data?diff=0))*
+:   *Last updated: Fri, 11 Dec 2026 15:02:44 +0000 (UTC) by [User:Vetuli](/w/User:Vetuli?action=edit&redlink=1 "User:Vetuli (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Resources/data?diff=0))*
 
 ## Contents
 
@@ -12305,6 +12305,8 @@ local ResourceData = {
 		Link = "Distilled Lashali",
 		Name = "Distilled Lashali",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	
 	-- Jade Shadows: Constellations --

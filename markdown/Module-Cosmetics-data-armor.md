@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/armor"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/armor"
-wiki_timestamp: "2026-12-09T23:30:22Z"
+wiki_timestamp: "2026-12-10T19:05:09Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/armor/doc](/w/Module:Cosmetics/data/armor/doc?action=edit&redlink=1 "Module:Cosmetics/data/armor/doc (page does not exist)")*
@@ -2256,14 +2256,14 @@ return {
         Part = "Arm",
         Type = "Armor"
     },
-    ["Kullervo Prime  Armor"] = {
+    ["Kullervo Prime Armor"] = {
         CodexSecret = false,
         Description = "Default armor for the Kullervo Prime Warframe.",
         ExcludeFromCodex = true,
         Image = "KullervoPrimeArmor.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeArmArmor",
-        Link = "Kullervo Prime  Armor",
-        Name = "Kullervo Prime  Armor",
+        Link = "Kullervo Prime Armor",
+        Name = "Kullervo Prime Armor",
         Part = "Arm",
         Type = "Armor"
     },

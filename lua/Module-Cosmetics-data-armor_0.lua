@@ -2248,14 +2248,14 @@ return {
         Part = "Arm",
         Type = "Armor"
     },
-    ["Kullervo Prime  Armor"] = {
+    ["Kullervo Prime Armor"] = {
         CodexSecret = false,
         Description = "Default armor for the Kullervo Prime Warframe.",
         ExcludeFromCodex = true,
         Image = "KullervoPrimeArmor.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/KullervoPrimeArmArmor",
-        Link = "Kullervo Prime  Armor",
-        Name = "Kullervo Prime  Armor",
+        Link = "Kullervo Prime Armor",
+        Name = "Kullervo Prime Armor",
         Part = "Arm",
         Type = "Armor"
     },

@@ -16819,7 +16819,7 @@ RelicData = {
 			},
 			{
 				Item = "Glaive Prime",
-				Part = "Disc Blueprint",
+				Part = "Disc",
 				Rarity = "Uncommon",
 			},
 			{

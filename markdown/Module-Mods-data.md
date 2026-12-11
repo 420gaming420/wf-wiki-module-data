@@ -1,12 +1,12 @@
 ---
 title: "Module:Mods/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/data"
-wiki_timestamp: "2026-12-10T08:12:24Z"
+wiki_timestamp: "2026-12-11T12:31:45Z"
 ---
 
 Database for all [Mods](/w/Mod "Mod") in [WARFRAME](/w/WARFRAME "WARFRAME") (with the exception of unveiled [Riven Mods](/w/Riven_Mods "Riven Mods")). Preferably put new mods in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Thu, 10 Dec 2026 08:12:24 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
+:   *Last updated: Fri, 11 Dec 2026 12:31:45 +0000 (UTC) by [User:Anvilvapre](/w/User:Anvilvapre?action=edit&redlink=1 "User:Anvilvapre (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
 
 ## Contents
 
@@ -4850,17 +4850,17 @@ local modData = {
 			Transmutable = false,
 			Type = "Grendel" 
 		},
-		["Caustic Ravage"] = {
+		["Caustic Ruinate"] = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Corrosive\r\n+40% Critical Damage",
-			Icon = "CausticRavage.jpg",
-			Image = "CausticRavageMod.png",
+			Icon = "CausticRuinate.jpg",
+			Image = "CausticRuinateMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/CorrosiveCritDamageShotgunMod",
 			Introduced = "45",
-			Link = "Caustic Ravage",
+			Link = "Caustic Ruinate",
 			MaxRank = 3,
-			Name = "Caustic Ravage",
+			Name = "Caustic Ruinate",
 			Polarity = "Madurai",
 			Rarity = "Rare",
 			Tradable = true,
@@ -4868,23 +4868,113 @@ local modData = {
 			Type = "Shotgun",
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_CRIT_DAMAGE" }
 		},
-		["Caustic Trigger"] = {
+		["Caustic Induction"] = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Corrosive\r\n+40% Fire Rate",
-			Icon = "CausticTrigger.jpg",
-			Image = "CausticTriggerMod.png",
+			Icon = "CausticInduction.jpg",
+			Image = "CausticInductionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/DualStat/CorrosiveFireRateRifleMod",
 			Introduced = "45",
-			Link = "Caustic Trigger",
+			Link = "Caustic Induction",
 			MaxRank = 3,
-			Name = "Caustic Trigger",
+			Name = "Caustic Induction",
 			Polarity = "Madurai",
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
 			Type = "Rifle",
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_FIRE_RATE" }
+		},
+		["Caustic Fortuity"] = {
+			BaseDrain = 4,
+			CodexSecret = false,
+			Description = "+60% Corrosive\r\n+40% Critical Chance",
+			Icon = "CausticFortuity.jpg",
+			Image = "CausticFortuityMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/CorrosiveCritChancePistolMod",
+			Introduced = "45",
+			Link = "Caustic Fortuity",
+			MaxRank = 3,
+			Name = "Caustic Fortuity",
+			Polarity = "Madurai",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Pistol",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_CRIT_CHANCE" }
+		},
+		["Caustic Span"] = {
+			BaseDrain = 4,
+			CodexSecret = false,
+			Description = "+60% Corrosive\r\n+1 Range",
+			Icon = "CausticSpan.jpg",
+			Image = "CausticSpanMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Melee/DualStat/CorrosiveRangeMeleeMod",
+			Introduced = "45",
+			Link = "Caustic Span",
+			MaxRank = 3,
+			Name = "Caustic Span",
+			Polarity = "Madurai",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Melee",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_RANGE" }
+		},
+		["Caustic Barillet"] = {
+			BaseDrain = 4,
+			CodexSecret = false,
+			Description = "+60% Corrosive\r\n+40% Ammo Maximum",
+			Icon = "CausticBarillet.jpg",
+			Image = "CausticBarilletMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventCorrosiveAmmoMaxRifleMod",
+			Introduced = "45",
+			Link = "Caustic Barillet",
+			MaxRank = 3,
+			Name = "Caustic Barillet",
+			Polarity = "Madurai",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Archgun",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_AMMO_MAX" }
+		},
+		["Caustic Severity"] = {
+			BaseDrain = 4,
+			CodexSecret = false,
+			Description = "+60% Corrosive\r\n+40% Melee Damage",
+			Icon = "CausticSeverity.jpg",
+			Image = "CausticSeverityMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventCorrosiveMeleeDamageMeleeMod",
+			Introduced = "45",
+			Link = "Caustic Severity",
+			MaxRank = 3,
+			Name = "Caustic Severity",
+			Polarity = "Madurai",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Archmelee",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_MELEE_DAMAGE" }
+		},
+		["Caustic Bloodlust"] = {
+			BaseDrain = 4,
+			CodexSecret = false,
+			Description = "+60% Corrosive\r\n+10% Attack Speed",
+			Icon = "CausticBloodlust.jpg",
+			Image = "CausticBloodlustMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowCorrosiveEventMeleeMod",
+			Introduced = "45",
+			Link = "Caustic Bloodlust",
+			MaxRank = 3,
+			Name = "Caustic Bloodlust",
+			Polarity = "Madurai",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Claws",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
 		},
 		["Cautious Shot"] = {
 			BaseDrain = 0,
@@ -22014,6 +22104,24 @@ local modData = {
 			Type = "K-Drive",
 			UpgradeTypes = { "VEHICLE_SPEED_ALT" }
 		},
+		["Rakhali's Charge"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "Rakhali's Cavalry Augment: Dagath mounts her warhorse Rakhali. Trampling foes or Secondary kills while mounted increase Max Health by 15% and add 0.5% Life Steal for Dagath and her allies for 30s.",
+			Icon = "Rakhali'sCharge.jpg",
+			Image = "Rakhali'sChargeMod.png",
+			InternalName = "/Lotus/Powersuits/Dagath/DagathHorseAugmentCard",
+			Introduced = "45",
+			IsAbilityAugment = true,
+			Link = "Rakhali's Charge",
+			MaxRank = 3,
+			Name = "Rakhali's Charge",
+			Polarity = "Zenurik",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Dagath",
+		},
 		["Range Advantage"] = {
 			BaseDrain = 4,
 			Description = "+300% damage if no enemies are within 10m.",
@@ -24279,8 +24387,26 @@ local modData = {
 			Transmutable = false,
 			Type = "Rifle" 
 		},
+	    ["Sensate Barrel"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "+90% Tau Damage",
+			Icon = "SensateBarrel.png",
+			Image = "SensateBarrelMod.png",
+			InternalName = "",
+			Introduced = "45",
+			Link = "Sensate Barrel",
+			MaxRank = 5,
+			Name = "Sensate Barrel",
+			Polarity = "Naramon",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Archgun",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
+		},
 		["Sensate Claws"] = {
-			BaseDrain = 4,
+			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+90% Tau Damage",
 			Icon = "SensateClaws.png",
@@ -24290,11 +24416,29 @@ local modData = {
 			Link = "Sensate Claws",
 			MaxRank = 5,
 			Name = "Sensate Claws",
-			Polarity = "Madurai",
+			Polarity = "Naramon",
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
 			Type = "Claws",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
+		},
+	    ["Sensate Edge"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "+90% Tau Damage",
+			Icon = "SensateEdge.png",
+			Image = "SensateEdgeMod.png",
+			InternalName = "",
+			Introduced = "45",
+			Link = "Sensate Edge",
+			MaxRank = 5,
+			Name = "Sensate Edge",
+			Polarity = "Naramon",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Archmelee",
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
 		},
 		["Sensate Rounds"] = {
@@ -24326,7 +24470,7 @@ local modData = {
 			Link = "Sensate Shell",
 			MaxRank = 5,
 			Name = "Sensate Shell",
-			Polarity = "Vazarin",
+			Polarity = "Naramon",
 			Rarity = "Uncommon",
 			Tradable = true,
 			Transmutable = false,
@@ -24362,7 +24506,7 @@ local modData = {
 			Link = "Sensate Strike",
 			MaxRank = 5,
 			Name = "Sensate Strike",
-			Polarity = "Vazarin",
+			Polarity = "Naramon",
 			Rarity = "Uncommon",
 			Tradable = true,
 			Transmutable = false,

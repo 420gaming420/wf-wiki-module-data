@@ -1,12 +1,12 @@
 ---
 title: "Module:Honorias/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Honorias/data"
-wiki_timestamp: "2026-11-08T17:51:48Z"
+wiki_timestamp: "2026-12-11T07:13:12Z"
 ---
 
 Database for all [Honorias](/w/Honoria "Honoria") in [WARFRAME](/w/WARFRAME "WARFRAME"). Preferably put new honorias in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Sun, 08 Nov 2026 17:51:48 +0000 (UTC) by [User:Sparrows413](/w/User:Sparrows413 "User:Sparrows413") ([change log](https://wiki.warframe.com/w/Module:Honorias/data?diff=0))*
+:   *Last updated: Fri, 11 Dec 2026 07:13:12 +0000 (UTC) by [User:Iamnotmega](/w/User:Iamnotmega?action=edit&redlink=1 "User:Iamnotmega (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Honorias/data?diff=0))*
 
 ## Contents
 
@@ -59,7 +59,9 @@ Data Validation")]
 Checking for required keys
 ```
 
-No missing required keys found in Module:Honorias/data!
+**p.checkRequiredKeysExist(frame): There are a total of 1 key-value errors**
+
+1. "[Hey Kiddo](/w/Hey_Kiddo "Hey Kiddo")" is missing required key `InternalName`
 
 ---
 
@@ -75,10 +77,9 @@ All data types are valid in Module:Honorias/data!
 Validating data types of values
 ```
 
-**p.validateFieldValues(frame): There are a total of 2 value errors**
+**p.validateFieldValues(frame): There are a total of 1 value errors**
 
-1. "[The Haunted](/w/The_Haunted?action=edit&redlink=1 "The Haunted (page does not exist)")" contains invalid tag `Baro Ki'Teer` in Tags table
-2. "[The Moon Killer](/w/The_Moon_Killer?action=edit&redlink=1 "The Moon Killer (page does not exist)")" contains invalid tag `Praghasa` in Tags table
+1. "[Hey Kiddo](/w/Hey_Kiddo "Hey Kiddo")" has invalid InternalName  (must start with /Lotus/)
 
 ## References
 
@@ -1989,6 +1990,17 @@ local honoriaData = {
 		ExcludeFromCodex = true,
 		Tags = { "Quest" },
 	},
+	["Hey Kiddo"] = {
+		Name = "Hey Kiddo",
+		Link = "Hey Kiddo",
+		Description = "Awarded for completing the Quest '[[Tau (Quest)|Tau]]'.",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "",
+		CodexSecret = true,
+		ExcludeFromCodex = true,
+		Tags = { "Quest" },
+	},
 	["The Heir of Two Kingdoms"] = {
 		Name = "The Heir of Two Kingdoms",
 		Link = "The Heir of Two Kingdoms",
@@ -2525,7 +2537,7 @@ local honoriaData = {
 		InternalName = "/Lotus/Types/Items/Titles/MoonfleshTitle",
 		CodexSecret = false,
 		ExcludeFromCodex = true,
-		Tags = { "Praghasa", "Event" },
+		Tags = { "Event" },
 	},
 	["The Haunted"] = {
 		Name = "The Haunted",
@@ -2536,7 +2548,7 @@ local honoriaData = {
 		InternalName = "/Lotus/Types/Items/Titles/EvilBaroTitle",
 		CodexSecret = false,
 		ExcludeFromCodex = true,
-		Tags = { "Baro Ki'Teer", "Miscellaneous" },
+		Tags = { "Event" },
 	},
 	--["Conquera"] = {
 	--	_IgnoreEntry = true,

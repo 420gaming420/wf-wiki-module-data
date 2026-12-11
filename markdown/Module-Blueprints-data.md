@@ -1,7 +1,7 @@
 ---
 title: "Module:Blueprints/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Blueprints/data"
-wiki_timestamp: "2026-12-10T02:42:33Z"
+wiki_timestamp: "2026-12-10T19:43:14Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Database for blueprint recipes. Includes crafting requirements for [Railjack](/w
 
 Costs for Dojo [Decorations](/w/Decorations "Decorations") can be found in [Module:Decorations/data](/w/Module:Decorations/data "Module:Decorations/data") instead.
 
-:   *Last updated: Thu, 10 Dec 2026 02:42:33 +0000 (UTC) by [User:Spiderman r m](/w/User:Spiderman_r_m "User:Spiderman r m") ([change log](https://wiki.warframe.com/w/Module:Blueprints/data?diff=0))*
+:   *Last updated: Thu, 10 Dec 2026 19:43:14 +0000 (UTC) by [User:Spiderman r m](/w/User:Spiderman_r_m "User:Spiderman r m") ([change log](https://wiki.warframe.com/w/Module:Blueprints/data?diff=0))*
 
 ## Contents
 
@@ -13882,6 +13882,62 @@ return {
 			},
 			ProductCategory = "Suits",
 			Result = "Kullervo Systems",
+			Rush = 25,
+			Time = 43200 
+		},
+		["Kullervo Prime"] = {
+			Credits = 25000,
+			Name = "Kullervo Prime Blueprint",
+			Parts = {
+				{ Count = 1, Name = "Prime Neuroptics", Type = "Item" },
+				{ Count = 1, Name = "Prime Chassis", Type = "Item" },
+				{ Count = 1, Name = "Prime Systems", Type = "Item" },
+				{ Count = 5, Name = "Orokin Cell", Type = "Resource" } 
+			},
+			ProductCategory = "Suits",
+			Result = "Kullervo Prime",
+			Rush = 50,
+			Time = 259200 
+		},
+		["Kullervo Prime Chassis"] = {
+			Credits = 15000,
+			Name = "Kullervo Prime Chassis Blueprint",
+			Parts = {
+				{ Count = 2, Name = "Tellurium", Type = "Resource" },
+				{ Count = 450, Name = "Plastids", Type = "Resource" },
+				{ Count = 1425, Name = "Polymer Bundle", Type = "Resource" },
+				{ Count = 5500, Name = "Alloy Plate", Type = "Resource"}
+			},
+			ProductCategory = "Suits",
+			Result = "Kullervo Prime Chassis",
+			Rush = 25,
+			Time = 43200 
+		},
+		["Kullervo Prime Neuroptics"] = {
+			Credits = 15000,
+			Name = "Kullervo Prime Neuroptics Blueprint",
+			Parts = {
+				{ Count = 2, Name = "Argon Crystal", Type = "Resource" },
+				{ Count = 600, Name = "Cryotic", Type = "Resource" },
+				{ Count = 1100, Name = "Circuits", Type = "Resource" },
+				{ Count = 4975, Name = "Nano Spores", Type = "Resource" } 
+			},
+			ProductCategory = "Suits",
+			Result = "Kullervo Prime Neuroptics",
+			Rush = 25,
+			Time = 43200 
+		},
+		["Kullervo Prime Systems"] = {
+			Credits = 15000,
+			Name = "Kullervo Prime Systems Blueprint",
+			Parts = {
+				{ Count = 2, Name = "Nitain Extract", Type = "Resource" },
+				{ Count = 3, Name = "Neurodes", Type = "Resource" },
+				{ Count = 1250, Name = "Rubedo", Type = "Resource" },
+				{ Count = 3800, Name = "Salvage", Type = "Resource" } 
+			},
+			ProductCategory = "Suits",
+			Result = "Kullervo Prime Systems",
 			Rush = 25,
 			Time = 43200 
 		},

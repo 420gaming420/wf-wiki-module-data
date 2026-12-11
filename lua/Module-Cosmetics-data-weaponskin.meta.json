@@ -1,13 +1,13 @@
 {
   "page": "Module:Cosmetics/data/weaponskin",
-  "wiki_timestamp": "2026-12-10T01:19:03Z",
-  "extracted_at": "2026-12-10T16:34:32.873947+00:00",
+  "wiki_timestamp": "2026-12-10T19:57:14Z",
+  "extracted_at": "2026-12-11T17:49:13.583968+00:00",
   "lua_files": [
     "Module-Cosmetics-data-weaponskin_0.lua",
     "Module-Cosmetics-data-weaponskin_1.lua"
   ],
   "lua_block_count": 2,
-  "file_size": 296131,
+  "file_size": 300231,
   "comment_count": 0,
   "status": "success"
 }

@@ -1,7 +1,7 @@
 ---
 title: "Module:Version/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Version/data"
-wiki_timestamp: "2026-12-09T22:12:38Z"
+wiki_timestamp: "2026-12-11T01:21:44Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Include official index links in schema like <https://www.warframe.com/patch-note
 
 Database for [Module:Version](/w/Module:Version "Module:Version"). Entries are in order by date in ascending order and are indexed by `Name` and each element in `Aliases` tables.
 
-:   *Last updated: Wed, 09 Dec 2026 22:12:38 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
+:   *Last updated: Fri, 11 Dec 2026 01:21:44 +0000 (UTC) by [User:Violyse](/w/User:Violyse?action=edit&redlink=1 "User:Violyse (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
 
 ## Contents
 
@@ -660,6 +660,7 @@ Full Version List")]
 | [Hotfix 19.7.1](/w/Update_19#Hotfix_19.7.1 "Update 19") | 19.5 | H19.7.1 |  |  | ❌ | 2017-01-19 | <https://forums.warframe.com/topic/751967-the-glast-gambit-hotfix-1971/> | 1484846593 | <https://web.archive.org/web/20191028152844/https://forums.warframe.com/topic/751967-the-glast-gambit-hotfix-1971/> | 2019-10-28 |
 | [Hotfix 24.7.2](/w/Update_24#Hotfix_24.7.2 "Update 24") | 24.7 | H24.7.2 |  |  | ❌ | 2019-04-17 | <https://forums.warframe.com/topic/1085611-plains-of-eidolon-remaster-hotfix-2472/> | 1555530376 | <https://web.archive.org/web/20201124155056/https://forums.warframe.com/topic/1085611-plains-of-eidolon-remaster-hotfix-2472/> | 2020-11-24 |
 | [Hotfix 39.0.2](/w/Update_39#Hotfix_39.0.2 "Update 39") | 39.0 | H39.0.2 |  |  | ❌ | 2025-06-26 | <https://forums.warframe.com/topic/1459568-isleweaver-hotfix-3902/> | 1750970010 | <https://web.archive.org/web/20250626220903/https://forums.warframe.com/topic/1459568-isleweaver-hotfix-3902/> | 2025-06-26 |
+| [Hotfix 45.0.2](/w/Update_45:_Warframe:_Tau#Hotfix_45.0.2 "Update 45: Warframe: Tau") | 45 | H45.0.2 |  |  | ❌ | 2026-12-10 | <https://forums.warframe.com/topic/1535935-tau-hotfix-4502/> | 1796940755 | [PH] | [PH] |
 | [Hotfix 19.4.2.1](/w/Update_19#Hotfix_19.4.2.1 "Update 19") | 19.0 | H19.4.2.1 |  |  | ❌ | 2016-12-20 | <https://forums.warframe.com/topic/737306-the-war-within-update-1942-19421/> | 1482277076 | <https://web.archive.org/web/20211125042920/https://forums.warframe.com/topic/737306-the-war-within-update-1942-19421/> | 2021-11-25 |
 | [Update 18.4](/w/Update_18#Update_18.4 "Update 18") | 18.4 | U18.4 | Trinity Deluxe Strega Collection |  | ✔️ | 2016-01-22 | <https://forums.warframe.com/topic/597888-update-1840/> | 1453422263 | <https://web.archive.org/web/20210508075720/https://forums.warframe.com/topic/597888-update-1840/> | 2021-05-08 |
 | [Update 25.8](/w/Update_25#Update_25.8 "Update 25") | 25.8 | U25.8 | Atlas Prime |  | ✔️ | 2019-10-01 | <https://forums.warframe.com/topic/1131643-atlas-prime-update-2580-25801/> | 1569952828 | <https://web.archive.org/web/20211106123848/https://forums.warframe.com/topic/1131643-atlas-prime-update-2580-25801/> | 2021-11-06 |
@@ -21039,6 +21040,18 @@ local Versions = {
 		ArchiveLink = "[PH]",
 		ArchiveDate = "[PH]",
 		Timestamp = 1796854049,
+	},
+	{
+		Name = "Hotfix 45.0.2",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.2",
+		Aliases = { "45.0.2" },
+		ShortName = "H45.0.2",
+		Date = "2026-12-10",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1535935-tau-hotfix-4502/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1796940755
 	},
 }
 

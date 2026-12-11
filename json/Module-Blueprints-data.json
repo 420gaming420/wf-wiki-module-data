@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-10T16:34:43.565Z"
+    "converted_at": "2026-12-11T17:49:22.511Z"
   },
   "_comments": "\t\t\t--BPCost = ,\n\t\t-- [Warframe Name Here] = {\n\t\t-- \tCredits = 25000,\n\t\t-- \tMarketCost = 0,\n\t\t-- \tName = \"[Warframe Name Here] Blueprint\",\n\t\t-- \tParts = {\n\t\t-- \t\t{ Count = 1, Name = \"Neuroptics\", Type = \"Item\" },\n\t\t-- \t\t{ Count = 1, Name = \"Chassis\", Type = \"Item\" },\n\t\t-- \t\t{ Count = 1, Name = \"Systems\", Type = \"Item\" },\n\t\t-- \t\t{ Count = 1, Name = \"[PH]\", Type = \"Resource\" }\n\t\t-- \t},\n\t\t-- \tProductCategory = \"Suits\",\n\t\t-- \tResult = \"[Warframe Name Here]\",\n\t\t-- \tRush = 50,\n\t\t-- \tTime = 259200\n\t\t-- },\n\t\t-- [\"[Warframe Name Here] Chassis\"] = {\n\t\t-- \tCredits = 15000,\n\t\t-- \tName = \"[Warframe Name Here] Chassis Blueprint\",\n\t\t-- \t\t{ Count = 3, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 3250, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 100, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 5, Name = \"[PH]\", Type = \"Resource\" }\n\t\t-- \tResult = \"[Warframe Name Here] Chassis\",\n\t\t-- \tRush = 25,\n\t\t-- \tTime = 43200\n\t\t-- [\"[Warframe Name Here] Neuroptics\"] = {\n\t\t-- \tName = \"[Warframe Name Here] Neuroptics Blueprint\",\n\t\t-- \t\t{ Count = 2850, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 50, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \tResult = \"[Warframe Name Here] Neuroptics\",\n\t\t-- [\"[Warframe Name Here] Systems\"] = {\n\t\t-- \tName = \"[Warframe Name Here] Systems Blueprint\",\n\t\t-- \t\t{ Count = 2500, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 10, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \tResult = \"[Warframe Name Here] Systems\",\n\t\t--please add the correct infos when we know more\n\t\t--added requirements :) --",
   "Blueprints": {
@@ -23648,6 +23648,96 @@
       "Result": "Limbo Neuroptics",
       "Credits": 15000
     },
+    "Dante Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Dante Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Entrati Lanthorn"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4000,
+          "Name": "Circuits"
+        },
+        {
+          "Type": "Resource",
+          "Count": 9000,
+          "Name": "Entrati Obols"
+        },
+        {
+          "Type": "Resource",
+          "Count": 450,
+          "Name": "Necracoil"
+        }
+      ],
+      "Result": "Dante Systems",
+      "Credits": 15000
+    },
+    "Dante Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Dante Neuroptics Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Entrati Lanthorn"
+        },
+        {
+          "Type": "Resource",
+          "Count": 10,
+          "Name": "Control Module"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4,
+          "Name": "Bellow Voca"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4,
+          "Name": "Neural Sensors"
+        }
+      ],
+      "Result": "Dante Neuroptics",
+      "Credits": 15000
+    },
+    "Dante Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Dante Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Entrati Lanthorn"
+        },
+        {
+          "Type": "Resource",
+          "Count": 8000,
+          "Name": "Alloy Plate"
+        },
+        {
+          "Type": "Resource",
+          "Count": 12000,
+          "Name": "Entrati Obols"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2000,
+          "Name": "Plastids"
+        }
+      ],
+      "Result": "Dante Chassis",
+      "Credits": 15000
+    },
     "Inaros Systems": {
       "ProductCategory": "Suits",
       "Name": "Inaros Systems Blueprint",
@@ -23733,36 +23823,35 @@
       "Result": "Equinox Day Chassis",
       "Credits": 15000
     },
-    "Nidus": {
-      "Time": 259200,
-      "MarketCost": 225,
-      "Name": "Nidus Blueprint",
-      "Rush": 50,
+    "Kullervo Prime Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Kullervo Prime Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
       "Parts": [
         {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Systems"
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Tellurium"
         },
         {
           "Type": "Resource",
-          "Count": 2000,
-          "Name": "Kuva"
+          "Count": 450,
+          "Name": "Plastids"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1425,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 5500,
+          "Name": "Alloy Plate"
         }
       ],
-      "ProductCategory": "Suits",
-      "Result": "Nidus",
-      "Credits": 25000
+      "Result": "Kullervo Prime Chassis",
+      "Credits": 15000
     },
     "Banshee Prime Systems": {
       "ProductCategory": "Suits",
@@ -24054,64 +24143,95 @@
       "Result": "Gyre Chassis",
       "Credits": 15000
     },
-    "Dante Systems": {
+    "Dante": {
+      "Time": 259200,
+      "MarketCost": 350,
+      "Name": "Dante Blueprint",
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Systems"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Orokin Cell"
+        }
+      ],
       "ProductCategory": "Suits",
-      "Name": "Dante Systems Blueprint",
+      "Result": "Dante",
+      "Credits": 25000
+    },
+    "Loki Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Loki Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 3,
-          "Name": "Entrati Lanthorn"
+          "Count": 150,
+          "Name": "Alloy Plate"
         },
         {
           "Type": "Resource",
-          "Count": 4000,
-          "Name": "Circuits"
+          "Count": 1,
+          "Name": "Neural Sensors"
         },
         {
           "Type": "Resource",
-          "Count": 9000,
-          "Name": "Entrati Obols"
+          "Count": 150,
+          "Name": "Polymer Bundle"
         },
         {
           "Type": "Resource",
-          "Count": 450,
-          "Name": "Necracoil"
+          "Count": 500,
+          "Name": "Rubedo"
         }
       ],
-      "Result": "Dante Systems",
+      "Result": "Loki Neuroptics",
       "Credits": 15000
     },
-    "Dante Neuroptics": {
+    "Vauban Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Dante Neuroptics Blueprint",
+      "Name": "Vauban Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 3,
-          "Name": "Entrati Lanthorn"
+          "Count": 150,
+          "Name": "Alloy Plate"
         },
         {
           "Type": "Resource",
-          "Count": 10,
-          "Name": "Control Module"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4,
-          "Name": "Bellow Voca"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4,
+          "Count": 1,
           "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 150,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Rubedo"
         }
       ],
-      "Result": "Dante Neuroptics",
+      "Result": "Vauban Neuroptics",
       "Credits": 15000
     },
     "Wukong Neuroptics": {
@@ -24235,35 +24355,36 @@
       "Result": "Kullervo Chassis",
       "Credits": 15000
     },
-    "Dante Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Dante Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
+    "Qorvex": {
+      "Time": 259200,
+      "MarketCost": 325,
+      "Name": "Qorvex Blueprint",
+      "Rush": 50,
       "Parts": [
         {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Entrati Lanthorn"
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Systems"
         },
         {
           "Type": "Resource",
-          "Count": 8000,
-          "Name": "Alloy Plate"
-        },
-        {
-          "Type": "Resource",
-          "Count": 12000,
-          "Name": "Entrati Obols"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2000,
-          "Name": "Plastids"
+          "Count": 1,
+          "Name": "Echo Voca"
         }
       ],
-      "Result": "Dante Chassis",
-      "Credits": 15000
+      "ProductCategory": "Suits",
+      "Result": "Qorvex",
+      "Credits": 25000
     },
     "Nova Prime Systems": {
       "ProductCategory": "Suits",
@@ -24415,36 +24536,35 @@
       "Result": "Octavia Systems",
       "Credits": 15000
     },
-    "Dante": {
-      "Time": 259200,
-      "MarketCost": 350,
-      "Name": "Dante Blueprint",
-      "Rush": 50,
+    "Protea Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Protea Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
       "Parts": [
         {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Systems"
+          "Type": "Resource",
+          "Count": 13400,
+          "Name": "Ferrite"
         },
         {
           "Type": "Resource",
-          "Count": 3,
-          "Name": "Orokin Cell"
+          "Count": 1000,
+          "Name": "Cryotic"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1750,
+          "Name": "Titanium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 10,
+          "Name": "Control Module"
         }
       ],
-      "ProductCategory": "Suits",
-      "Result": "Dante",
-      "Credits": 25000
+      "Result": "Protea Systems",
+      "Credits": 15000
     },
     "Ember Chassis": {
       "ProductCategory": "Suits",
@@ -24471,34 +24591,35 @@
       "Result": "Ember Chassis",
       "Credits": 15000
     },
-    "Sevagoth Prime Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Sevagoth Prime Chassis Blueprint",
+    "Dagath Neuroptics": {
       "Time": 43200,
+      "ProductCategory": "Suits",
+      "Name": "Dagath Neuroptics Blueprint",
       "Rush": 25,
+      "BPCost": 15000,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 8,
+          "Count": 34,
+          "Name": "Vainthorn"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2000,
+          "Name": "Alloy Plate"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3,
           "Name": "Neurodes"
         },
         {
           "Type": "Resource",
-          "Count": 2,
-          "Name": "Nitain Extract"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1100,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3750,
-          "Name": "Alloy Plate"
+          "Count": 3,
+          "Name": "Neural Sensors"
         }
       ],
-      "Result": "Sevagoth Prime Chassis",
+      "Result": "Dagath Neuroptics",
       "Credits": 15000
     },
     "Ash": {
@@ -24564,36 +24685,41 @@
       "Result": "Oraxia",
       "Credits": 25000
     },
-    "Volt Chassis": {
+    "Dagath Chassis": {
       "Time": 43200,
       "ProductCategory": "Suits",
-      "Name": "Volt Chassis Blueprint",
+      "Name": "Dagath Chassis Blueprint",
       "Rush": 25,
       "BPCost": 15000,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 1,
+          "Count": 34,
+          "Name": "Vainthorn"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1500,
+          "Name": "Salvage"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4,
           "Name": "Morphics"
         },
         {
           "Type": "Resource",
-          "Count": 1000,
-          "Name": "Ferrite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 300,
-          "Name": "Rubedo"
+          "Count": 2,
+          "Name": "Argon Crystal"
         }
       ],
-      "Result": "Volt Chassis",
+      "Result": "Dagath Chassis",
       "Credits": 15000
     },
-    "Qorvex": {
+    "Xaku": {
       "Time": 259200,
       "MarketCost": 325,
-      "Name": "Qorvex Blueprint",
+      "Name": "Xaku Blueprint",
       "Rush": 50,
       "Parts": [
         {
@@ -24613,12 +24739,12 @@
         },
         {
           "Type": "Resource",
-          "Count": 1,
-          "Name": "Echo Voca"
+          "Count": 3,
+          "Name": "Orokin Cell"
         }
       ],
       "ProductCategory": "Suits",
-      "Result": "Qorvex",
+      "Result": "Xaku",
       "Credits": 25000
     },
     "Equinox Prime Neuroptics": {
@@ -24771,248 +24897,6 @@
       "Result": "Gara Prime Systems",
       "Credits": 15000
     },
-    "Revenant Prime Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Revenant Prime Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Nitain Extract"
-        },
-        {
-          "Type": "Resource",
-          "Count": 10,
-          "Name": "Neurodes"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1975,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 9250,
-          "Name": "Nano Spores"
-        }
-      ],
-      "Result": "Revenant Prime Chassis",
-      "Credits": 15000
-    },
-    "Dagath Neuroptics": {
-      "Time": 43200,
-      "ProductCategory": "Suits",
-      "Name": "Dagath Neuroptics Blueprint",
-      "Rush": 25,
-      "BPCost": 15000,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 34,
-          "Name": "Vainthorn"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2000,
-          "Name": "Alloy Plate"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Neurodes"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Neural Sensors"
-        }
-      ],
-      "Result": "Dagath Neuroptics",
-      "Credits": 15000
-    },
-    "Dagath Chassis": {
-      "Time": 43200,
-      "ProductCategory": "Suits",
-      "Name": "Dagath Chassis Blueprint",
-      "Rush": 25,
-      "BPCost": 15000,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 34,
-          "Name": "Vainthorn"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1500,
-          "Name": "Salvage"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4,
-          "Name": "Morphics"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Argon Crystal"
-        }
-      ],
-      "Result": "Dagath Chassis",
-      "Credits": 15000
-    },
-    "Xaku Prime": {
-      "ProductCategory": "Suits",
-      "Name": "Xaku Prime Blueprint",
-      "Time": 259200,
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Systems"
-        },
-        {
-          "Type": "Resource",
-          "Count": 5,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "Result": "Xaku Prime",
-      "Credits": 25000
-    },
-    "Brysko Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Brysko Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 1010,
-          "Name": "Sentient Vitalizer"
-        },
-        {
-          "Type": "Resource",
-          "Count": 150,
-          "Name": "Lastbloom Signet"
-        },
-        {
-          "Type": "Resource",
-          "Count": 50,
-          "Name": "Universal Amniotika"
-        },
-        {
-          "Type": "Resource",
-          "Count": 250,
-          "Name": "Hive-Drowned Core"
-        }
-      ],
-      "Result": "Brysko Neuroptics",
-      "Credits": 15000
-    },
-    "Sevagoth Systems": {
-      "ProductCategory": "Suits",
-      "Name": "Sevagoth Systems Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Argon Crystal"
-        },
-        {
-          "Type": "Resource",
-          "Count": 250,
-          "Name": "Oxium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 15,
-          "Name": "Asterite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2950,
-          "Name": "Nano Spores"
-        }
-      ],
-      "Result": "Sevagoth Systems",
-      "Credits": 15000
-    },
-    "Gara Systems": {
-      "ProductCategory": "Suits",
-      "Name": "Gara Systems Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Morphics"
-        },
-        {
-          "Type": "Resource",
-          "Count": 35,
-          "Name": "Charc Electroplax"
-        },
-        {
-          "Type": "Resource",
-          "Count": 25,
-          "Name": "Esher Devar"
-        },
-        {
-          "Type": "Resource",
-          "Count": 850,
-          "Name": "Circuits"
-        }
-      ],
-      "Result": "Gara Systems",
-      "Credits": 15000
-    },
-    "Gauss Prime Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Gauss Prime Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Nitain Extract"
-        },
-        {
-          "Type": "Resource",
-          "Count": 450,
-          "Name": "Plastids"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1425,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 5500,
-          "Name": "Alloy Plate"
-        }
-      ],
-      "Result": "Gauss Prime Chassis",
-      "Credits": 15000
-    },
     "Zephyr Systems": {
       "Time": 43200,
       "ProductCategory": "Suits",
@@ -25074,6 +24958,247 @@
       "Result": "Zephyr Prime Systems",
       "Credits": 15000
     },
+    "Zephyr Prime Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Zephyr Prime Neuroptics Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 250,
+          "Name": "Oxium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 350,
+          "Name": "Plastids"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4250,
+          "Name": "Alloy Plate"
+        }
+      ],
+      "Result": "Zephyr Prime Neuroptics",
+      "Credits": 15000
+    },
+    "Zephyr Prime Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Zephyr Prime Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Nitain Extract"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Tellurium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3600,
+          "Name": "Ferrite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 300,
+          "Name": "Oxium"
+        }
+      ],
+      "Result": "Zephyr Prime Chassis",
+      "Credits": 15000
+    },
+    "Brysko Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Brysko Neuroptics Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 1010,
+          "Name": "Sentient Vitalizer"
+        },
+        {
+          "Type": "Resource",
+          "Count": 150,
+          "Name": "Lastbloom Signet"
+        },
+        {
+          "Type": "Resource",
+          "Count": 50,
+          "Name": "Universal Amniotika"
+        },
+        {
+          "Type": "Resource",
+          "Count": 250,
+          "Name": "Hive-Drowned Core"
+        }
+      ],
+      "Result": "Brysko Neuroptics",
+      "Credits": 15000
+    },
+    "Kullervo Prime": {
+      "ProductCategory": "Suits",
+      "Name": "Kullervo Prime Blueprint",
+      "Time": 259200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Systems"
+        },
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Orokin Cell"
+        }
+      ],
+      "Result": "Kullervo Prime",
+      "Credits": 25000
+    },
+    "Gara Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Gara Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Morphics"
+        },
+        {
+          "Type": "Resource",
+          "Count": 35,
+          "Name": "Charc Electroplax"
+        },
+        {
+          "Type": "Resource",
+          "Count": 25,
+          "Name": "Esher Devar"
+        },
+        {
+          "Type": "Resource",
+          "Count": 850,
+          "Name": "Circuits"
+        }
+      ],
+      "Result": "Gara Systems",
+      "Credits": 15000
+    },
+    "Gauss Prime Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Gauss Prime Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Nitain Extract"
+        },
+        {
+          "Type": "Resource",
+          "Count": 450,
+          "Name": "Plastids"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1425,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 5500,
+          "Name": "Alloy Plate"
+        }
+      ],
+      "Result": "Gauss Prime Chassis",
+      "Credits": 15000
+    },
+    "Zephyr Prime": {
+      "ProductCategory": "Suits",
+      "Name": "Zephyr Prime Blueprint",
+      "Time": 259200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Systems"
+        },
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Orokin Cell"
+        }
+      ],
+      "Result": "Zephyr Prime",
+      "Credits": 25000
+    },
+    "Zephyr Neuroptics": {
+      "Time": 43200,
+      "ProductCategory": "Suits",
+      "Name": "Zephyr Neuroptics Blueprint",
+      "Rush": 25,
+      "BPCost": 15000,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 150,
+          "Name": "Circuits"
+        },
+        {
+          "Type": "Resource",
+          "Count": 200,
+          "Name": "Oxium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 200,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Salvage"
+        }
+      ],
+      "Result": "Zephyr Neuroptics",
+      "Credits": 15000
+    },
     "Loki Chassis": {
       "ProductCategory": "Suits",
       "Name": "Loki Chassis Blueprint",
@@ -25124,34 +25249,30 @@
       "Result": "Rhino Chassis",
       "Credits": 15000
     },
-    "Zephyr Prime Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Zephyr Prime Neuroptics Blueprint",
+    "Zephyr Chassis": {
       "Time": 43200,
+      "ProductCategory": "Suits",
+      "Name": "Zephyr Chassis Blueprint",
       "Rush": 25,
+      "BPCost": 15000,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 3,
-          "Name": "Neural Sensors"
-        },
-        {
-          "Type": "Resource",
-          "Count": 250,
+          "Count": 200,
           "Name": "Oxium"
         },
         {
           "Type": "Resource",
-          "Count": 350,
-          "Name": "Plastids"
+          "Count": 900,
+          "Name": "Nano Spores"
         },
         {
           "Type": "Resource",
-          "Count": 4250,
-          "Name": "Alloy Plate"
+          "Count": 50,
+          "Name": "Rubedo"
         }
       ],
-      "Result": "Zephyr Prime Neuroptics",
+      "Result": "Zephyr Chassis",
       "Credits": 15000
     },
     "Chroma Prime": {
@@ -25244,9 +25365,41 @@
       "Result": "Limbo Systems",
       "Credits": 15000
     },
-    "Zephyr Prime Chassis": {
+    "Zephyr": {
+      "MarketCost": 275,
+      "BPCost": 35000,
+      "Rush": 50,
+      "Name": "Zephyr Blueprint",
+      "Time": 259200,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Systems"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Orokin Cell"
+        }
+      ],
       "ProductCategory": "Suits",
-      "Name": "Zephyr Prime Chassis Blueprint",
+      "Result": "Zephyr",
+      "Credits": 25000
+    },
+    "Yareli Prime Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Yareli Prime Chassis Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
@@ -25271,12 +25424,12 @@
           "Name": "Oxium"
         }
       ],
-      "Result": "Zephyr Prime Chassis",
+      "Result": "Yareli Prime Chassis",
       "Credits": 15000
     },
-    "Zephyr Prime": {
+    "Yareli Prime": {
       "ProductCategory": "Suits",
-      "Name": "Zephyr Prime Blueprint",
+      "Name": "Yareli Prime Blueprint",
       "Time": 259200,
       "Rush": 50,
       "Parts": [
@@ -25301,39 +25454,8 @@
           "Name": "Orokin Cell"
         }
       ],
-      "Result": "Zephyr Prime",
+      "Result": "Yareli Prime",
       "Credits": 25000
-    },
-    "Zephyr Neuroptics": {
-      "Time": 43200,
-      "ProductCategory": "Suits",
-      "Name": "Zephyr Neuroptics Blueprint",
-      "Rush": 25,
-      "BPCost": 15000,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 150,
-          "Name": "Circuits"
-        },
-        {
-          "Type": "Resource",
-          "Count": 200,
-          "Name": "Oxium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 200,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Salvage"
-        }
-      ],
-      "Result": "Zephyr Neuroptics",
-      "Credits": 15000
     },
     "Banshee Prime Chassis": {
       "ProductCategory": "Suits",
@@ -25579,38 +25701,102 @@
       "Result": "Hildryn",
       "Credits": 25000
     },
-    "Zephyr Chassis": {
+    "Yareli Systems": {
       "Time": 43200,
       "ProductCategory": "Suits",
-      "Name": "Zephyr Chassis Blueprint",
+      "Name": "Yareli Systems Blueprint",
       "Rush": 25,
       "BPCost": 15000,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 200,
-          "Name": "Oxium"
+          "Count": 2,
+          "Name": "Nitain Extract"
         },
         {
           "Type": "Resource",
-          "Count": 900,
-          "Name": "Nano Spores"
+          "Count": 350,
+          "Name": "Cryotic"
         },
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Scrubber Exa Brain"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1750,
+          "Name": "Alloy Plate"
+        }
+      ],
+      "Result": "Yareli Systems",
+      "Credits": 15000
+    },
+    "Oraxia Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Oraxia Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
         {
           "Type": "Resource",
           "Count": 50,
-          "Name": "Rubedo"
+          "Name": "Temporal Dust"
+        },
+        {
+          "Type": "Resource",
+          "Count": 400,
+          "Name": "Necracoil"
+        },
+        {
+          "Type": "Resource",
+          "Count": 200,
+          "Name": "Aggristone"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Morphics"
         }
       ],
-      "Result": "Zephyr Chassis",
+      "Result": "Oraxia Chassis",
       "Credits": 15000
     },
-    "Zephyr": {
-      "MarketCost": 275,
-      "BPCost": 35000,
-      "Rush": 50,
-      "Name": "Zephyr Blueprint",
+    "Vauban Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Vauban Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Control Module"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Morphics"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Salvage"
+        },
+        {
+          "Type": "Resource",
+          "Count": 220,
+          "Name": "Plastids"
+        }
+      ],
+      "Result": "Vauban Systems",
+      "Credits": 15000
+    },
+    "Yareli": {
       "Time": 259200,
+      "MarketCost": 325,
+      "Name": "Yareli Blueprint",
+      "Rush": 50,
       "Parts": [
         {
           "Type": "Item",
@@ -25629,72 +25815,12 @@
         },
         {
           "Type": "Resource",
-          "Count": 1,
+          "Count": 3,
           "Name": "Orokin Cell"
         }
       ],
       "ProductCategory": "Suits",
-      "Result": "Zephyr",
-      "Credits": 25000
-    },
-    "Yareli Prime Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Yareli Prime Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Nitain Extract"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Tellurium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3600,
-          "Name": "Ferrite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 300,
-          "Name": "Oxium"
-        }
-      ],
-      "Result": "Yareli Prime Chassis",
-      "Credits": 15000
-    },
-    "Yareli Prime": {
-      "ProductCategory": "Suits",
-      "Name": "Yareli Prime Blueprint",
-      "Time": 259200,
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Systems"
-        },
-        {
-          "Type": "Resource",
-          "Count": 5,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "Result": "Yareli Prime",
+      "Result": "Yareli",
       "Credits": 25000
     },
     "Mesa Prime Neuroptics": {
@@ -25787,12 +25913,11 @@
       "Result": "Inaros Neuroptics",
       "Credits": 15000
     },
-    "Yareli Systems": {
-      "Time": 43200,
+    "Styanax Prime Chassis": {
       "ProductCategory": "Suits",
-      "Name": "Yareli Systems Blueprint",
+      "Name": "Styanax Prime Chassis Blueprint",
+      "Time": 43200,
       "Rush": 25,
-      "BPCost": 15000,
       "Parts": [
         {
           "Type": "Resource",
@@ -25801,21 +25926,21 @@
         },
         {
           "Type": "Resource",
-          "Count": 350,
-          "Name": "Cryotic"
-        },
-        {
-          "Type": "Resource",
-          "Count": 5,
-          "Name": "Scrubber Exa Brain"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1750,
+          "Count": 4750,
           "Name": "Alloy Plate"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1450,
+          "Name": "Circuits"
+        },
+        {
+          "Type": "Resource",
+          "Count": 8,
+          "Name": "Morphics"
         }
       ],
-      "Result": "Yareli Systems",
+      "Result": "Styanax Prime Chassis",
       "Credits": 15000
     },
     "Nyx Neuroptics": {
@@ -25848,34 +25973,34 @@
       "Result": "Nyx Neuroptics",
       "Credits": 15000
     },
-    "Octavia Prime Neuroptics": {
+    "Nezha Prime Systems": {
       "ProductCategory": "Suits",
-      "Name": "Octavia Prime Neuroptics Blueprint",
+      "Name": "Nezha Prime Systems Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 8,
-          "Name": "Neural Sensors"
-        },
-        {
-          "Type": "Resource",
-          "Count": 10,
+          "Count": 1,
           "Name": "Control Module"
         },
         {
           "Type": "Resource",
-          "Count": 250,
-          "Name": "Oxium"
+          "Count": 3,
+          "Name": "Tellurium"
         },
         {
           "Type": "Resource",
-          "Count": 3750,
-          "Name": "Salvage"
+          "Count": 4300,
+          "Name": "Ferrite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1450,
+          "Name": "Circuits"
         }
       ],
-      "Result": "Octavia Prime Neuroptics",
+      "Result": "Nezha Prime Systems",
       "Credits": 15000
     },
     "Equinox Day Neuroptics": {
@@ -26000,126 +26125,120 @@
       "Result": "Oberon Prime Neuroptics",
       "Credits": 15000
     },
-    "Volt Prime Systems": {
+    "Xaku Prime": {
       "ProductCategory": "Suits",
-      "Name": "Volt Prime Systems Blueprint",
+      "Name": "Xaku Prime Blueprint",
+      "Time": 259200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Systems"
+        },
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Orokin Cell"
+        }
+      ],
+      "Result": "Xaku Prime",
+      "Credits": 25000
+    },
+    "Xaku Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Xaku Systems Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 3,
-          "Name": "Control Module"
+          "Count": 10,
+          "Name": "Breath Of The Eidolon"
         },
         {
           "Type": "Resource",
+          "Count": 5,
+          "Name": "Scintillant"
+        },
+        {
+          "Type": "Resource",
+          "Count": 45,
+          "Name": "Pustulite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 60,
+          "Name": "Ganglion"
+        }
+      ],
+      "Result": "Xaku Systems",
+      "Credits": 15000
+    },
+    "Xaku Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Xaku Neuroptics Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 10,
+          "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 60,
+          "Name": "Thaumic Distillate"
+        },
+        {
+          "Type": "Resource",
+          "Count": 20,
+          "Name": "Sharrac Teeth"
+        },
+        {
+          "Type": "Resource",
+          "Count": 40,
+          "Name": "Esher Devar"
+        }
+      ],
+      "Result": "Xaku Neuroptics",
+      "Credits": 15000
+    },
+    "Volt Chassis": {
+      "Time": 43200,
+      "ProductCategory": "Suits",
+      "Name": "Volt Chassis Blueprint",
+      "Rush": 25,
+      "BPCost": 15000,
+      "Parts": [
+        {
+          "Type": "Resource",
           "Count": 1,
-          "Name": "Orokin Cell"
+          "Name": "Morphics"
         },
         {
           "Type": "Resource",
           "Count": 1000,
-          "Name": "Salvage"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Circuits"
-        }
-      ],
-      "Result": "Volt Prime Systems",
-      "Credits": 15000
-    },
-    "Yareli": {
-      "Time": 259200,
-      "MarketCost": 325,
-      "Name": "Yareli Blueprint",
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Systems"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "ProductCategory": "Suits",
-      "Result": "Yareli",
-      "Credits": 25000
-    },
-    "Temple": {
-      "Time": 259200,
-      "MarketCost": 370,
-      "Name": "Temple Blueprint",
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Systems"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "ProductCategory": "Suits",
-      "Result": "Temple",
-      "Credits": 25000
-    },
-    "Nezha Prime Systems": {
-      "ProductCategory": "Suits",
-      "Name": "Nezha Prime Systems Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Control Module"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Tellurium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4300,
           "Name": "Ferrite"
         },
         {
           "Type": "Resource",
-          "Count": 1450,
-          "Name": "Circuits"
+          "Count": 300,
+          "Name": "Rubedo"
         }
       ],
-      "Result": "Nezha Prime Systems",
+      "Result": "Volt Chassis",
       "Credits": 15000
     },
     "Ash Chassis": {
@@ -26179,34 +26298,33 @@
       "Result": "Dagath",
       "Credits": 25000
     },
-    "Xaku Systems": {
-      "ProductCategory": "Suits",
-      "Name": "Xaku Systems Blueprint",
-      "Time": 43200,
-      "Rush": 25,
+    "Wyrm Prime": {
+      "Name": "Wyrm Prime Blueprint",
+      "Time": 86400,
+      "Rush": 30,
       "Parts": [
         {
-          "Type": "Resource",
-          "Count": 10,
-          "Name": "Breath Of The Eidolon"
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Prime Cerebrum"
+        },
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Prime Carapace"
+        },
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Prime Systems"
         },
         {
           "Type": "Resource",
-          "Count": 5,
-          "Name": "Scintillant"
-        },
-        {
-          "Type": "Resource",
-          "Count": 45,
-          "Name": "Pustulite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 60,
-          "Name": "Ganglion"
+          "Count": 6,
+          "Name": "Orokin Cell"
         }
       ],
-      "Result": "Xaku Systems",
+      "Result": "Wyrm Prime",
       "Credits": 15000
     },
     "Banshee": {
@@ -26333,39 +26451,70 @@
       "Result": "Titania Chassis",
       "Credits": 15000
     },
-    "Xaku Neuroptics": {
+    "Wukong Systems": {
+      "Time": 43200,
       "ProductCategory": "Suits",
-      "Name": "Xaku Neuroptics Blueprint",
+      "Name": "Wukong Systems Blueprint",
+      "Rush": 25,
+      "BPCost": 15000,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Argon Crystal"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Neurodes"
+        },
+        {
+          "Type": "Resource",
+          "Count": 8000,
+          "Name": "Salvage"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4000,
+          "Name": "Plastids"
+        }
+      ],
+      "Result": "Wukong Systems",
+      "Credits": 15000
+    },
+    "Wukong Prime Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Wukong Prime Chassis Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 10,
-          "Name": "Neural Sensors"
+          "Count": 2,
+          "Name": "Argon Crystal"
         },
         {
           "Type": "Resource",
-          "Count": 60,
-          "Name": "Thaumic Distillate"
+          "Count": 6,
+          "Name": "Control Module"
         },
         {
           "Type": "Resource",
-          "Count": 20,
-          "Name": "Sharrac Teeth"
+          "Count": 825,
+          "Name": "Circuits"
         },
         {
           "Type": "Resource",
-          "Count": 40,
-          "Name": "Esher Devar"
+          "Count": 2200,
+          "Name": "Nano Spores"
         }
       ],
-      "Result": "Xaku Neuroptics",
+      "Result": "Wukong Prime Chassis",
       "Credits": 15000
     },
-    "Trinity Prime": {
+    "Wukong Prime": {
       "ProductCategory": "Suits",
-      "Name": "Trinity Prime Blueprint",
+      "Name": "Wukong Prime Blueprint",
       "Time": 259200,
       "Rush": 50,
       "Parts": [
@@ -26386,42 +26535,11 @@
         },
         {
           "Type": "Resource",
-          "Count": 1,
+          "Count": 5,
           "Name": "Orokin Cell"
         }
       ],
-      "Result": "Trinity Prime",
-      "Credits": 25000
-    },
-    "Xaku": {
-      "Time": 259200,
-      "MarketCost": 325,
-      "Name": "Xaku Blueprint",
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Systems"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "ProductCategory": "Suits",
-      "Result": "Xaku",
+      "Result": "Wukong Prime",
       "Credits": 25000
     },
     "Follie": {
@@ -26752,94 +26870,97 @@
       "Result": "Trinity Neuroptics",
       "Credits": 15000
     },
-    "Wyrm Prime": {
-      "Name": "Wyrm Prime Blueprint",
-      "Time": 86400,
-      "Rush": 30,
-      "Parts": [
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Prime Cerebrum"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Prime Carapace"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Prime Systems"
-        },
-        {
-          "Type": "Resource",
-          "Count": 6,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "Result": "Wyrm Prime",
-      "Credits": 15000
-    },
-    "Wukong Systems": {
+    "Wukong Chassis": {
       "Time": 43200,
       "ProductCategory": "Suits",
-      "Name": "Wukong Systems Blueprint",
+      "Name": "Wukong Chassis Blueprint",
       "Rush": 25,
       "BPCost": 15000,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 2,
-          "Name": "Argon Crystal"
+          "Count": 1,
+          "Name": "Morphics"
         },
         {
           "Type": "Resource",
-          "Count": 2,
-          "Name": "Neurodes"
+          "Count": 900,
+          "Name": "Ferrite"
         },
         {
           "Type": "Resource",
-          "Count": 8000,
-          "Name": "Salvage"
+          "Count": 50,
+          "Name": "Rubedo"
         },
         {
           "Type": "Resource",
-          "Count": 4000,
-          "Name": "Plastids"
+          "Count": 4,
+          "Name": "Nitain Extract"
         }
       ],
-      "Result": "Wukong Systems",
+      "Result": "Wukong Chassis",
       "Credits": 15000
     },
-    "Wukong Prime Chassis": {
+    "Wukong": {
+      "MarketCost": 275,
+      "BPCost": 35000,
+      "Rush": 50,
+      "Name": "Wukong Blueprint",
+      "Time": 259200,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Systems"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Orokin Cell"
+        }
+      ],
       "ProductCategory": "Suits",
-      "Name": "Wukong Prime Chassis Blueprint",
+      "Result": "Wukong",
+      "Credits": 25000
+    },
+    "Wisp Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Wisp Systems Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
+          "Count": 400,
+          "Name": "Hexenon"
+        },
+        {
+          "Type": "Resource",
           "Count": 2,
-          "Name": "Argon Crystal"
+          "Name": "Nitain Extract"
         },
         {
           "Type": "Resource",
-          "Count": 6,
-          "Name": "Control Module"
+          "Count": 950,
+          "Name": "Rubedo"
         },
         {
           "Type": "Resource",
-          "Count": 825,
-          "Name": "Circuits"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2200,
-          "Name": "Nano Spores"
+          "Count": 10000,
+          "Name": "Salvage"
         }
       ],
-      "Result": "Wukong Prime Chassis",
+      "Result": "Wisp Systems",
       "Credits": 15000
     },
     "Sevagoth": {
@@ -26965,34 +27086,34 @@
       "Result": "Loki",
       "Credits": 25000
     },
-    "Octavia Neuroptics": {
+    "Kullervo Prime Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Octavia Neuroptics Blueprint",
+      "Name": "Kullervo Prime Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 1000,
-          "Name": "Oxium"
+          "Count": 2,
+          "Name": "Argon Crystal"
         },
         {
           "Type": "Resource",
-          "Count": 4800,
-          "Name": "Polymer Bundle"
+          "Count": 600,
+          "Name": "Cryotic"
         },
         {
           "Type": "Resource",
-          "Count": 2600,
-          "Name": "Plastids"
+          "Count": 1100,
+          "Name": "Circuits"
         },
         {
           "Type": "Resource",
-          "Count": 5,
-          "Name": "Neural Sensors"
+          "Count": 4975,
+          "Name": "Nano Spores"
         }
       ],
-      "Result": "Octavia Neuroptics",
+      "Result": "Kullervo Prime Neuroptics",
       "Credits": 15000
     },
     "Equinox Night Aspect": {
@@ -27025,43 +27146,47 @@
       "Result": "Equinox Night Aspect",
       "Credits": 25000
     },
-    "Wukong Prime": {
+    "Wisp Prime Systems": {
       "ProductCategory": "Suits",
-      "Name": "Wukong Prime Blueprint",
-      "Time": 259200,
-      "Rush": 50,
+      "Name": "Wisp Prime Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
       "Parts": [
         {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Systems"
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Nitain Extract"
         },
         {
           "Type": "Resource",
-          "Count": 5,
-          "Name": "Orokin Cell"
+          "Count": 2,
+          "Name": "Tellurium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1350,
+          "Name": "Circuits"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4375,
+          "Name": "Salvage"
         }
       ],
-      "Result": "Wukong Prime",
-      "Credits": 25000
+      "Result": "Wisp Prime Systems",
+      "Credits": 15000
     },
-    "Wukong Chassis": {
-      "Time": 43200,
+    "Valkyr Systems": {
       "ProductCategory": "Suits",
-      "Name": "Wukong Chassis Blueprint",
+      "Name": "Valkyr Systems Blueprint",
+      "Time": 43200,
       "Rush": 25,
-      "BPCost": 15000,
       "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Control Module"
+        },
         {
           "Type": "Resource",
           "Count": 1,
@@ -27069,21 +27194,16 @@
         },
         {
           "Type": "Resource",
-          "Count": 900,
-          "Name": "Ferrite"
+          "Count": 500,
+          "Name": "Salvage"
         },
         {
           "Type": "Resource",
-          "Count": 50,
-          "Name": "Rubedo"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4,
-          "Name": "Nitain Extract"
+          "Count": 400,
+          "Name": "Plastids"
         }
       ],
-      "Result": "Wukong Chassis",
+      "Result": "Valkyr Systems",
       "Credits": 15000
     },
     "Harrow Chassis": {
@@ -27146,37 +27266,35 @@
       "Result": "Revenant Chassis",
       "Credits": 15000
     },
-    "Wukong": {
-      "MarketCost": 275,
-      "BPCost": 35000,
-      "Rush": 50,
-      "Name": "Wukong Blueprint",
-      "Time": 259200,
+    "Nidus Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Nidus Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
       "Parts": [
         {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Systems"
+          "Type": "Resource",
+          "Count": 6000,
+          "Name": "Polymer Bundle"
         },
         {
           "Type": "Resource",
-          "Count": 1,
-          "Name": "Orokin Cell"
+          "Count": 5000,
+          "Name": "Nano Spores"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1400,
+          "Name": "Plastids"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Neurodes"
         }
       ],
-      "ProductCategory": "Suits",
-      "Result": "Wukong",
-      "Credits": 25000
+      "Result": "Nidus Chassis",
+      "Credits": 15000
     },
     "Mirage Neuroptics": {
       "ProductCategory": "Suits",
@@ -27238,34 +27356,34 @@
       "Result": "Gauss Prime",
       "Credits": 25000
     },
-    "Wisp Systems": {
+    "Rhino Systems": {
       "ProductCategory": "Suits",
-      "Name": "Wisp Systems Blueprint",
+      "Name": "Rhino Systems Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
+          "Count": 500,
+          "Name": "Ferrite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 250,
+          "Name": "Circuits"
+        },
+        {
+          "Type": "Resource",
+          "Count": 100,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
           "Count": 400,
-          "Name": "Hexenon"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Nitain Extract"
-        },
-        {
-          "Type": "Resource",
-          "Count": 950,
           "Name": "Rubedo"
-        },
-        {
-          "Type": "Resource",
-          "Count": 10000,
-          "Name": "Salvage"
         }
       ],
-      "Result": "Wisp Systems",
+      "Result": "Rhino Systems",
       "Credits": 15000
     },
     "Caliban Neuroptics": {
@@ -27413,34 +27531,34 @@
       "Result": "Mirage Prime",
       "Credits": 25000
     },
-    "Wisp Prime Systems": {
+    "Wisp Chassis": {
       "ProductCategory": "Suits",
-      "Name": "Wisp Prime Systems Blueprint",
+      "Name": "Wisp Chassis Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 2,
-          "Name": "Nitain Extract"
+          "Count": 500,
+          "Name": "Hexenon"
         },
         {
           "Type": "Resource",
-          "Count": 2,
-          "Name": "Tellurium"
+          "Count": 1,
+          "Name": "Argon Crystal"
         },
         {
           "Type": "Resource",
-          "Count": 1350,
-          "Name": "Circuits"
+          "Count": 700,
+          "Name": "Oxium"
         },
         {
           "Type": "Resource",
-          "Count": 4375,
-          "Name": "Salvage"
+          "Count": 2750,
+          "Name": "Alloy Plate"
         }
       ],
-      "Result": "Wisp Prime Systems",
+      "Result": "Wisp Chassis",
       "Credits": 15000
     },
     "Excalibur Systems": {
@@ -27473,35 +27591,36 @@
       "Result": "Excalibur Systems",
       "Credits": 15000
     },
-    "Vauban Prime Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Vauban Prime Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
+    "Wisp": {
+      "Time": 259200,
+      "MarketCost": 325,
+      "Name": "Wisp Blueprint",
+      "Rush": 50,
       "Parts": [
         {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Argon Crystal"
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Systems"
         },
         {
           "Type": "Resource",
-          "Count": 7000,
-          "Name": "Oxium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 5,
-          "Name": "Nitain Extract"
-        },
-        {
-          "Type": "Resource",
-          "Count": 13000,
-          "Name": "Alloy Plate"
+          "Count": 3,
+          "Name": "Orokin Cell"
         }
       ],
-      "Result": "Vauban Prime Chassis",
-      "Credits": 15000
+      "ProductCategory": "Suits",
+      "Result": "Wisp",
+      "Credits": 25000
     },
     "Protea": {
       "MarketCost": 325,
@@ -27626,64 +27745,64 @@
       "Result": "Garuda Systems",
       "Credits": 15000
     },
-    "Vauban Neuroptics": {
+    "Voruna Prime Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Vauban Neuroptics Blueprint",
+      "Name": "Voruna Prime Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 150,
-          "Name": "Alloy Plate"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
+          "Count": 3,
           "Name": "Neural Sensors"
         },
         {
           "Type": "Resource",
-          "Count": 150,
-          "Name": "Polymer Bundle"
+          "Count": 250,
+          "Name": "Oxium"
         },
         {
           "Type": "Resource",
-          "Count": 500,
-          "Name": "Rubedo"
+          "Count": 350,
+          "Name": "Plastids"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4250,
+          "Name": "Alloy Plate"
         }
       ],
-      "Result": "Vauban Neuroptics",
+      "Result": "Voruna Prime Neuroptics",
       "Credits": 15000
     },
-    "Wisp Chassis": {
+    "Koumei Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Wisp Chassis Blueprint",
+      "Name": "Koumei Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 500,
-          "Name": "Hexenon"
+          "Count": 24,
+          "Name": "Fate Pearl"
+        },
+        {
+          "Type": "Resource",
+          "Count": 100,
+          "Name": "Rubedo"
         },
         {
           "Type": "Resource",
           "Count": 1,
-          "Name": "Argon Crystal"
+          "Name": "Neurodes"
         },
         {
           "Type": "Resource",
-          "Count": 700,
-          "Name": "Oxium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2750,
-          "Name": "Alloy Plate"
+          "Count": 50,
+          "Name": "Iradite"
         }
       ],
-      "Result": "Wisp Chassis",
+      "Result": "Koumei Neuroptics",
       "Credits": 15000
     },
     "Gara Prime Chassis": {
@@ -27771,157 +27890,6 @@
       "Result": "Mirage Prime Chassis",
       "Credits": 15000
     },
-    "Wisp": {
-      "Time": 259200,
-      "MarketCost": 325,
-      "Name": "Wisp Blueprint",
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Systems"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "ProductCategory": "Suits",
-      "Result": "Wisp",
-      "Credits": 25000
-    },
-    "Protea Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Protea Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 20000,
-          "Name": "Alloy Plate"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2750,
-          "Name": "Carbides"
-        },
-        {
-          "Type": "Resource",
-          "Count": 550,
-          "Name": "Oxium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 12,
-          "Name": "Morphics"
-        }
-      ],
-      "Result": "Protea Chassis",
-      "Credits": 15000
-    },
-    "Voruna Prime Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Voruna Prime Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Neural Sensors"
-        },
-        {
-          "Type": "Resource",
-          "Count": 250,
-          "Name": "Oxium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 350,
-          "Name": "Plastids"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4250,
-          "Name": "Alloy Plate"
-        }
-      ],
-      "Result": "Voruna Prime Neuroptics",
-      "Credits": 15000
-    },
-    "Koumei Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Koumei Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 24,
-          "Name": "Fate Pearl"
-        },
-        {
-          "Type": "Resource",
-          "Count": 100,
-          "Name": "Rubedo"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Neurodes"
-        },
-        {
-          "Type": "Resource",
-          "Count": 50,
-          "Name": "Iradite"
-        }
-      ],
-      "Result": "Koumei Neuroptics",
-      "Credits": 15000
-    },
-    "Khora Prime Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Khora Prime Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Argon Crystal"
-        },
-        {
-          "Type": "Resource",
-          "Count": 600,
-          "Name": "Cryotic"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1100,
-          "Name": "Circuits"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4975,
-          "Name": "Nano Spores"
-        }
-      ],
-      "Result": "Khora Prime Neuroptics",
-      "Credits": 15000
-    },
     "Brysko Chassis": {
       "ProductCategory": "Suits",
       "Name": "Brysko Chassis Blueprint",
@@ -27982,36 +27950,6 @@
       "Result": "Voruna Neuroptics",
       "Credits": 15000
     },
-    "Sevagoth Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Sevagoth Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 8,
-          "Name": "Morphics"
-        },
-        {
-          "Type": "Resource",
-          "Count": 650,
-          "Name": "Cryotic"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Nullstones"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3300,
-          "Name": "Alloy Plate"
-        }
-      ],
-      "Result": "Sevagoth Chassis",
-      "Credits": 15000
-    },
     "Voruna Chassis": {
       "ProductCategory": "Suits",
       "Name": "Voruna Chassis Blueprint",
@@ -28040,36 +27978,6 @@
         }
       ],
       "Result": "Voruna Chassis",
-      "Credits": 15000
-    },
-    "Mag Prime Systems": {
-      "ProductCategory": "Suits",
-      "Name": "Mag Prime Systems Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Control Module"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Morphics"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Salvage"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Plastids"
-        }
-      ],
-      "Result": "Mag Prime Systems",
       "Credits": 15000
     },
     "Voruna": {
@@ -28102,6 +28010,212 @@
       "ProductCategory": "Suits",
       "Result": "Voruna",
       "Credits": 25000
+    },
+    "Khora Prime Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Khora Prime Neuroptics Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Argon Crystal"
+        },
+        {
+          "Type": "Resource",
+          "Count": 600,
+          "Name": "Cryotic"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1100,
+          "Name": "Circuits"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4975,
+          "Name": "Nano Spores"
+        }
+      ],
+      "Result": "Khora Prime Neuroptics",
+      "Credits": 15000
+    },
+    "Titania Prime Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Titania Prime Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 10,
+          "Name": "Control Module"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Tellurium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4300,
+          "Name": "Ferrite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1450,
+          "Name": "Circuits"
+        }
+      ],
+      "Result": "Titania Prime Systems",
+      "Credits": 15000
+    },
+    "Volt Prime Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Volt Prime Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Control Module"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Orokin Cell"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1000,
+          "Name": "Salvage"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Circuits"
+        }
+      ],
+      "Result": "Volt Prime Systems",
+      "Credits": 15000
+    },
+    "Sevagoth Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Sevagoth Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 8,
+          "Name": "Morphics"
+        },
+        {
+          "Type": "Resource",
+          "Count": 650,
+          "Name": "Cryotic"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Nullstones"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3300,
+          "Name": "Alloy Plate"
+        }
+      ],
+      "Result": "Sevagoth Chassis",
+      "Credits": 15000
+    },
+    "Volt Prime Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Volt Prime Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1000,
+          "Name": "Alloy Plate"
+        },
+        {
+          "Type": "Resource",
+          "Count": 400,
+          "Name": "Rubedo"
+        }
+      ],
+      "Result": "Volt Prime Chassis",
+      "Credits": 15000
+    },
+    "Mag Prime Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Mag Prime Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Control Module"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Morphics"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Salvage"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Plastids"
+        }
+      ],
+      "Result": "Mag Prime Systems",
+      "Credits": 15000
+    },
+    "Volt Neuroptics": {
+      "Time": 43200,
+      "ProductCategory": "Suits",
+      "Name": "Volt Neuroptics Blueprint",
+      "Rush": 25,
+      "BPCost": 15000,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 150,
+          "Name": "Alloy Plate"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 150,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Rubedo"
+        }
+      ],
+      "Result": "Volt Neuroptics",
+      "Credits": 15000
     },
     "Follie Systems": {
       "ProductCategory": "Suits",
@@ -28274,60 +28388,66 @@
       "Result": "Ash Prime Chassis",
       "Credits": 15000
     },
-    "Volt Prime Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Volt Prime Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
+    "Nezha": {
+      "MarketCost": 275,
+      "BPCost": 35000,
+      "Rush": 50,
+      "Name": "Nezha Blueprint",
+      "Time": 259200,
       "Parts": [
         {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Neural Sensors"
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Neuroptics"
         },
         {
-          "Type": "Resource",
-          "Count": 1000,
-          "Name": "Alloy Plate"
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Chassis"
         },
         {
-          "Type": "Resource",
-          "Count": 400,
-          "Name": "Rubedo"
-        }
-      ],
-      "Result": "Volt Prime Chassis",
-      "Credits": 15000
-    },
-    "Volt Neuroptics": {
-      "Time": 43200,
-      "ProductCategory": "Suits",
-      "Name": "Volt Neuroptics Blueprint",
-      "Rush": 25,
-      "BPCost": 15000,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 150,
-          "Name": "Alloy Plate"
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Systems"
         },
         {
           "Type": "Resource",
           "Count": 1,
-          "Name": "Neural Sensors"
-        },
-        {
-          "Type": "Resource",
-          "Count": 150,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Rubedo"
+          "Name": "Orokin Cell"
         }
       ],
-      "Result": "Volt Neuroptics",
+      "ProductCategory": "Suits",
+      "Result": "Nezha",
+      "Credits": 25000
+    },
+    "Vauban Prime Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Vauban Prime Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Argon Crystal"
+        },
+        {
+          "Type": "Resource",
+          "Count": 7000,
+          "Name": "Oxium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Nitain Extract"
+        },
+        {
+          "Type": "Resource",
+          "Count": 13000,
+          "Name": "Alloy Plate"
+        }
+      ],
+      "Result": "Vauban Prime Chassis",
       "Credits": 15000
     },
     "Atlas Prime": {
@@ -28651,17 +28771,12 @@
       "Result": "Temple Neuroptics",
       "Credits": 15000
     },
-    "Vauban Systems": {
+    "Vauban Chassis": {
       "ProductCategory": "Suits",
-      "Name": "Vauban Systems Blueprint",
+      "Name": "Vauban Chassis Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Control Module"
-        },
         {
           "Type": "Resource",
           "Count": 1,
@@ -28669,49 +28784,47 @@
         },
         {
           "Type": "Resource",
-          "Count": 500,
-          "Name": "Salvage"
+          "Count": 1000,
+          "Name": "Ferrite"
         },
         {
           "Type": "Resource",
-          "Count": 220,
-          "Name": "Plastids"
+          "Count": 300,
+          "Name": "Rubedo"
         }
       ],
-      "Result": "Vauban Systems",
+      "Result": "Vauban Chassis",
       "Credits": 15000
     },
-    "Nezha": {
-      "MarketCost": 275,
-      "BPCost": 35000,
-      "Rush": 50,
-      "Name": "Nezha Blueprint",
-      "Time": 259200,
+    "Narin Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Narin Neuroptics Blueprint",
+      "Time": 43200,
+      "Rush": 25,
       "Parts": [
         {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Systems"
+          "Type": "Resource",
+          "Count": 2900,
+          "Name": "Plastids"
         },
         {
           "Type": "Resource",
-          "Count": 1,
-          "Name": "Orokin Cell"
+          "Count": 4,
+          "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 6,
+          "Name": "Entrati Lanthorn"
+        },
+        {
+          "Type": "Resource",
+          "Count": 400,
+          "Name": "Thrax Plasm"
         }
       ],
-      "ProductCategory": "Suits",
-      "Result": "Nezha",
-      "Credits": 25000
+      "Result": "Narin Neuroptics",
+      "Credits": 15000
     },
     "Wisp Prime Chassis": {
       "ProductCategory": "Suits",
@@ -28773,29 +28886,34 @@
       "Result": "Wisp Neuroptics",
       "Credits": 15000
     },
-    "Vauban Chassis": {
+    "Garuda Prime Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Vauban Chassis Blueprint",
+      "Name": "Garuda Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 1,
-          "Name": "Morphics"
+          "Count": 2,
+          "Name": "Argon Crystal"
         },
         {
           "Type": "Resource",
-          "Count": 1000,
-          "Name": "Ferrite"
+          "Count": 600,
+          "Name": "Cryotic"
         },
         {
           "Type": "Resource",
-          "Count": 300,
-          "Name": "Rubedo"
+          "Count": 1100,
+          "Name": "Circuits"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4975,
+          "Name": "Nano Spores"
         }
       ],
-      "Result": "Vauban Chassis",
+      "Result": "Garuda Prime Neuroptics",
       "Credits": 15000
     },
     "Follie Chassis": {
@@ -28859,89 +28977,95 @@
       "Result": "Cyte-09 Neuroptics",
       "Credits": 15000
     },
-    "Nyx Prime Neuroptics": {
+    "Temple": {
+      "Time": 259200,
+      "MarketCost": 370,
+      "Name": "Temple Blueprint",
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Systems"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Orokin Cell"
+        }
+      ],
       "ProductCategory": "Suits",
-      "Name": "Nyx Prime Neuroptics Blueprint",
+      "Result": "Temple",
+      "Credits": 25000
+    },
+    "Kullervo Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Kullervo Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 100,
+          "Name": "Aggristone"
+        },
+        {
+          "Type": "Resource",
+          "Count": 100,
+          "Name": "Eevani"
+        },
+        {
+          "Type": "Resource",
+          "Count": 360,
+          "Name": "Ariette Scale"
+        },
+        {
+          "Type": "Resource",
+          "Count": 100,
+          "Name": "Ueymag"
+        }
+      ],
+      "Result": "Kullervo Systems",
+      "Credits": 15000
+    },
+    "Valkyr Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Valkyr Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
           "Count": 150,
-          "Name": "Alloy Plate"
+          "Name": "Circuits"
         },
         {
           "Type": "Resource",
-          "Count": 2,
+          "Count": 1,
           "Name": "Neural Sensors"
         },
         {
           "Type": "Resource",
-          "Count": 1000,
-          "Name": "Salvage"
-        },
-        {
-          "Type": "Resource",
-          "Count": 750,
-          "Name": "Rubedo"
-        }
-      ],
-      "Result": "Nyx Prime Neuroptics",
-      "Credits": 15000
-    },
-    "Valkyr Systems": {
-      "ProductCategory": "Suits",
-      "Name": "Valkyr Systems Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Control Module"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Morphics"
+          "Count": 200,
+          "Name": "Polymer Bundle"
         },
         {
           "Type": "Resource",
           "Count": 500,
           "Name": "Salvage"
-        },
-        {
-          "Type": "Resource",
-          "Count": 400,
-          "Name": "Plastids"
         }
       ],
-      "Result": "Valkyr Systems",
-      "Credits": 15000
-    },
-    "Saryn Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Saryn Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Morphics"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1000,
-          "Name": "Ferrite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 50,
-          "Name": "Rubedo"
-        }
-      ],
-      "Result": "Saryn Chassis",
+      "Result": "Valkyr Neuroptics",
       "Credits": 15000
     },
     "Citrine Prime Chassis": {
@@ -29006,34 +29130,30 @@
       "Result": "Mirage",
       "Credits": 25000
     },
-    "Excalibur Umbra": {
+    "Valkyr Chassis": {
       "ProductCategory": "Suits",
-      "Name": "Excalibur Umbra Blueprint",
-      "Time": 10,
+      "Name": "Valkyr Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
           "Count": 1,
-          "Name": "Orokin Cell"
+          "Name": "Morphics"
         },
         {
           "Type": "Resource",
-          "Count": 60,
-          "Name": "Kuva"
+          "Count": 900,
+          "Name": "Ferrite"
         },
         {
           "Type": "Resource",
-          "Count": 1200,
-          "Name": "Nano Spores"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1600,
-          "Name": "Alloy Plate"
+          "Count": 50,
+          "Name": "Rubedo"
         }
       ],
-      "Result": "Excalibur Umbra",
-      "Credits": 10000
+      "Result": "Valkyr Chassis",
+      "Credits": 15000
     },
     "Styanax Chassis": {
       "ProductCategory": "Suits",
@@ -29125,9 +29245,39 @@
       "Result": "Atlas Neuroptics",
       "Credits": 15000
     },
-    "Titania Prime": {
+    "Sevagoth Prime Chassis": {
       "ProductCategory": "Suits",
-      "Name": "Titania Prime Blueprint",
+      "Name": "Sevagoth Prime Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 8,
+          "Name": "Neurodes"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Nitain Extract"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1100,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3750,
+          "Name": "Alloy Plate"
+        }
+      ],
+      "Result": "Sevagoth Prime Chassis",
+      "Credits": 15000
+    },
+    "Nidus Prime": {
+      "ProductCategory": "Suits",
+      "Name": "Nidus Prime Blueprint",
       "Time": 259200,
       "Rush": 50,
       "Parts": [
@@ -29152,38 +29302,8 @@
           "Name": "Orokin Cell"
         }
       ],
-      "Result": "Titania Prime",
+      "Result": "Nidus Prime",
       "Credits": 25000
-    },
-    "Kullervo Systems": {
-      "ProductCategory": "Suits",
-      "Name": "Kullervo Systems Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 100,
-          "Name": "Aggristone"
-        },
-        {
-          "Type": "Resource",
-          "Count": 100,
-          "Name": "Eevani"
-        },
-        {
-          "Type": "Resource",
-          "Count": 360,
-          "Name": "Ariette Scale"
-        },
-        {
-          "Type": "Resource",
-          "Count": 100,
-          "Name": "Ueymag"
-        }
-      ],
-      "Result": "Kullervo Systems",
-      "Credits": 15000
     },
     "Lavos Prime Chassis": {
       "ProductCategory": "Suits",
@@ -29215,34 +29335,29 @@
       "Result": "Lavos Prime Chassis",
       "Credits": 15000
     },
-    "Valkyr Neuroptics": {
+    "Uriel Chassis": {
       "ProductCategory": "Suits",
-      "Name": "Valkyr Neuroptics Blueprint",
+      "Name": "Uriel Chassis Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 150,
-          "Name": "Circuits"
+          "Count": 925,
+          "Name": "Agnovidisc"
         },
         {
           "Type": "Resource",
-          "Count": 1,
-          "Name": "Neural Sensors"
+          "Count": 130,
+          "Name": "Laudavi"
         },
         {
           "Type": "Resource",
-          "Count": 200,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Salvage"
+          "Count": 145,
+          "Name": "Servoris"
         }
       ],
-      "Result": "Valkyr Neuroptics",
+      "Result": "Uriel Chassis",
       "Credits": 15000
     },
     "Inaros Prime Systems": {
@@ -29275,29 +29390,34 @@
       "Result": "Inaros Prime Systems",
       "Credits": 15000
     },
-    "Valkyr Chassis": {
+    "Revenant Systems": {
       "ProductCategory": "Suits",
-      "Name": "Valkyr Chassis Blueprint",
+      "Name": "Revenant Systems Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 1,
-          "Name": "Morphics"
+          "Count": 3,
+          "Name": "Control Module"
         },
         {
           "Type": "Resource",
-          "Count": 900,
-          "Name": "Ferrite"
+          "Count": 3,
+          "Name": "Cetus Wisp"
         },
         {
           "Type": "Resource",
-          "Count": 50,
-          "Name": "Rubedo"
+          "Count": 8000,
+          "Name": "Salvage"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3000,
+          "Name": "Polymer Bundle"
         }
       ],
-      "Result": "Valkyr Chassis",
+      "Result": "Revenant Systems",
       "Credits": 15000
     },
     "Citrine Prime Systems": {
@@ -29330,120 +29450,34 @@
       "Result": "Citrine Prime Systems",
       "Credits": 15000
     },
-    "Nezha Neuroptics": {
-      "Time": 43200,
+    "Kullervo Prime Systems": {
       "ProductCategory": "Suits",
-      "Name": "Nezha Neuroptics Blueprint",
-      "Rush": 25,
-      "BPCost": 15000,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Argon Crystal"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Neural Sensors"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2100,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4500,
-          "Name": "Salvage"
-        }
-      ],
-      "Result": "Nezha Neuroptics",
-      "Credits": 15000
-    },
-    "Garuda Prime Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Garuda Neuroptics Blueprint",
+      "Name": "Kullervo Prime Systems Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
           "Count": 2,
-          "Name": "Argon Crystal"
+          "Name": "Nitain Extract"
         },
         {
           "Type": "Resource",
-          "Count": 600,
-          "Name": "Cryotic"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1100,
-          "Name": "Circuits"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4975,
-          "Name": "Nano Spores"
-        }
-      ],
-      "Result": "Garuda Prime Neuroptics",
-      "Credits": 15000
-    },
-    "Uriel Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Uriel Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 925,
-          "Name": "Agnovidisc"
-        },
-        {
-          "Type": "Resource",
-          "Count": 130,
-          "Name": "Laudavi"
-        },
-        {
-          "Type": "Resource",
-          "Count": 145,
-          "Name": "Servoris"
-        }
-      ],
-      "Result": "Uriel Chassis",
-      "Credits": 15000
-    },
-    "Rhino Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Rhino Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 150,
-          "Name": "Alloy Plate"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
+          "Count": 3,
           "Name": "Neurodes"
         },
         {
           "Type": "Resource",
-          "Count": 150,
-          "Name": "Polymer Bundle"
+          "Count": 1250,
+          "Name": "Rubedo"
         },
         {
           "Type": "Resource",
-          "Count": 500,
-          "Name": "Rubedo"
+          "Count": 3800,
+          "Name": "Salvage"
         }
       ],
-      "Result": "Rhino Neuroptics",
+      "Result": "Kullervo Prime Systems",
       "Credits": 15000
     },
     "Trinity Systems": {
@@ -29531,36 +29565,35 @@
       "Result": "Trinity Prime Chassis",
       "Credits": 15000
     },
-    "Volt Systems": {
-      "Time": 43200,
+    "Trinity Prime": {
       "ProductCategory": "Suits",
-      "Name": "Volt Systems Blueprint",
-      "Rush": 25,
-      "BPCost": 15000,
+      "Name": "Trinity Prime Blueprint",
+      "Time": 259200,
+      "Rush": 50,
       "Parts": [
         {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Systems"
+        },
+        {
           "Type": "Resource",
           "Count": 1,
-          "Name": "Control Module"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Morphics"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Salvage"
-        },
-        {
-          "Type": "Resource",
-          "Count": 220,
-          "Name": "Plastids"
+          "Name": "Orokin Cell"
         }
       ],
-      "Result": "Volt Systems",
-      "Credits": 15000
+      "Result": "Trinity Prime",
+      "Credits": 25000
     },
     "Trinity": {
       "MarketCost": 225,
@@ -29625,64 +29658,35 @@
       "Result": "Garuda",
       "Credits": 25000
     },
-    "Titania Prime Systems": {
-      "ProductCategory": "Suits",
-      "Name": "Titania Prime Systems Blueprint",
+    "Volt Systems": {
       "Time": 43200,
+      "ProductCategory": "Suits",
+      "Name": "Volt Systems Blueprint",
       "Rush": 25,
+      "BPCost": 15000,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 10,
+          "Count": 1,
           "Name": "Control Module"
         },
         {
           "Type": "Resource",
-          "Count": 3,
-          "Name": "Tellurium"
+          "Count": 1,
+          "Name": "Morphics"
         },
         {
           "Type": "Resource",
-          "Count": 4300,
-          "Name": "Ferrite"
+          "Count": 500,
+          "Name": "Salvage"
         },
         {
           "Type": "Resource",
-          "Count": 1450,
-          "Name": "Circuits"
+          "Count": 220,
+          "Name": "Plastids"
         }
       ],
-      "Result": "Titania Prime Systems",
-      "Credits": 15000
-    },
-    "Caliban Prime Systems": {
-      "ProductCategory": "Suits",
-      "Name": "Caliban Prime Systems Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Argon Crystal"
-        },
-        {
-          "Type": "Resource",
-          "Count": 5,
-          "Name": "Neural Sensors"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1775,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4000,
-          "Name": "Ferrite"
-        }
-      ],
-      "Result": "Caliban Prime Systems",
+      "Result": "Volt Systems",
       "Credits": 15000
     },
     "Hildryn Prime": {
@@ -29715,64 +29719,94 @@
       "Result": "Hildryn Prime",
       "Credits": 25000
     },
-    "Valkyr Prime Chassis": {
+    "Titania Prime": {
       "ProductCategory": "Suits",
-      "Name": "Valkyr Prime Chassis Blueprint",
+      "Name": "Titania Prime Blueprint",
+      "Time": 259200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Systems"
+        },
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Orokin Cell"
+        }
+      ],
+      "Result": "Titania Prime",
+      "Credits": 25000
+    },
+    "Loki Prime Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Loki Prime Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 3,
-          "Name": "Morphics"
-        },
-        {
-          "Type": "Resource",
-          "Count": 18000,
-          "Name": "Ferrite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 6000,
-          "Name": "Rubedo"
+          "Count": 150,
+          "Name": "Alloy Plate"
         },
         {
           "Type": "Resource",
           "Count": 2,
-          "Name": "Argon Crystal"
+          "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1000,
+          "Name": "Salvage"
+        },
+        {
+          "Type": "Resource",
+          "Count": 750,
+          "Name": "Rubedo"
         }
       ],
-      "Result": "Valkyr Prime Chassis",
+      "Result": "Loki Prime Neuroptics",
       "Credits": 15000
     },
-    "Oraxia Neuroptics": {
+    "Caliban Prime Systems": {
       "ProductCategory": "Suits",
-      "Name": "Oraxia Neuroptics Blueprint",
+      "Name": "Caliban Prime Systems Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 50,
-          "Name": "Temporal Dust"
+          "Count": 2,
+          "Name": "Argon Crystal"
         },
         {
           "Type": "Resource",
-          "Count": 1500,
-          "Name": "Entrati Obols"
-        },
-        {
-          "Type": "Resource",
-          "Count": 200,
-          "Name": "Kovnik"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4,
+          "Count": 5,
           "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1775,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4000,
+          "Name": "Ferrite"
         }
       ],
-      "Result": "Oraxia Neuroptics",
+      "Result": "Caliban Prime Systems",
       "Credits": 15000
     },
     "Temple Chassis": {
@@ -29803,6 +29837,96 @@
         }
       ],
       "Result": "Temple Chassis",
+      "Credits": 15000
+    },
+    "Valkyr Prime Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Valkyr Prime Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Morphics"
+        },
+        {
+          "Type": "Resource",
+          "Count": 18000,
+          "Name": "Ferrite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 6000,
+          "Name": "Rubedo"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Argon Crystal"
+        }
+      ],
+      "Result": "Valkyr Prime Chassis",
+      "Credits": 15000
+    },
+    "Protea Prime Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Protea Prime Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Nitain Extract"
+        },
+        {
+          "Type": "Resource",
+          "Count": 370,
+          "Name": "Cryotic"
+        },
+        {
+          "Type": "Resource",
+          "Count": 875,
+          "Name": "Circuits"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4800,
+          "Name": "Nano Spores"
+        }
+      ],
+      "Result": "Protea Prime Systems",
+      "Credits": 15000
+    },
+    "Styanax Prime Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Styanax Prime Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Tellurium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 10,
+          "Name": "Control Module"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1450,
+          "Name": "Circuits"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4300,
+          "Name": "Salvage"
+        }
+      ],
+      "Result": "Styanax Prime Systems",
       "Credits": 15000
     },
     "Xaku Prime Systems": {
@@ -29866,35 +29990,35 @@
       "Result": "Cyte-09 Chassis",
       "Credits": 15000
     },
-    "Narin Neuroptics": {
+    "Nyx Prime": {
       "ProductCategory": "Suits",
-      "Name": "Narin Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
+      "Name": "Nyx Prime Blueprint",
+      "Time": 259200,
+      "Rush": 50,
       "Parts": [
         {
-          "Type": "Resource",
-          "Count": 2900,
-          "Name": "Plastids"
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Systems"
         },
         {
           "Type": "Resource",
-          "Count": 4,
-          "Name": "Neural Sensors"
-        },
-        {
-          "Type": "Resource",
-          "Count": 6,
-          "Name": "Entrati Lanthorn"
-        },
-        {
-          "Type": "Resource",
-          "Count": 400,
-          "Name": "Thrax Plasm"
+          "Count": 1,
+          "Name": "Orokin Cell"
         }
       ],
-      "Result": "Narin Neuroptics",
-      "Credits": 15000
+      "Result": "Nyx Prime",
+      "Credits": 25000
     },
     "Brysko Systems": {
       "ProductCategory": "Suits",
@@ -29956,64 +30080,64 @@
       "Result": "Mesa Prime Systems",
       "Credits": 15000
     },
-    "Styanax Prime Systems": {
+    "Oraxia Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Styanax Prime Systems Blueprint",
+      "Name": "Oraxia Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 3,
-          "Name": "Tellurium"
+          "Count": 50,
+          "Name": "Temporal Dust"
         },
         {
           "Type": "Resource",
-          "Count": 10,
-          "Name": "Control Module"
+          "Count": 1500,
+          "Name": "Entrati Obols"
         },
         {
           "Type": "Resource",
-          "Count": 1450,
-          "Name": "Circuits"
+          "Count": 200,
+          "Name": "Kovnik"
         },
         {
           "Type": "Resource",
-          "Count": 4300,
-          "Name": "Salvage"
+          "Count": 4,
+          "Name": "Neural Sensors"
         }
       ],
-      "Result": "Styanax Prime Systems",
+      "Result": "Oraxia Neuroptics",
       "Credits": 15000
     },
-    "Styanax Prime Chassis": {
+    "Styanax Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Styanax Prime Chassis Blueprint",
+      "Name": "Warframe Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
           "Count": 2,
-          "Name": "Nitain Extract"
+          "Name": "Argon Crystal"
         },
         {
           "Type": "Resource",
-          "Count": 4750,
-          "Name": "Alloy Plate"
+          "Count": 3000,
+          "Name": "Ferrite"
         },
         {
           "Type": "Resource",
-          "Count": 1450,
-          "Name": "Circuits"
+          "Count": 40,
+          "Name": "Purged Dagonic"
         },
         {
           "Type": "Resource",
-          "Count": 8,
-          "Name": "Morphics"
+          "Count": 5,
+          "Name": "Norg Brain"
         }
       ],
-      "Result": "Styanax Prime Chassis",
+      "Result": "Styanax Neuroptics",
       "Credits": 15000
     },
     "Vauban": {
@@ -30108,64 +30232,59 @@
       "Result": "Nova Prime",
       "Credits": 25000
     },
-    "Lavos Neuroptics": {
+    "Sirius & Orion Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Lavos Neuroptics Blueprint",
+      "Name": "Sirius & Orion Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 6,
-          "Name": "Trapezium Xenorhast"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2000,
-          "Name": "Titanium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 750,
-          "Name": "Oxium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2750,
-          "Name": "Rubedo"
-        }
-      ],
-      "Result": "Lavos Neuroptics",
-      "Credits": 15000
-    },
-    "Styanax Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Warframe Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Argon Crystal"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3000,
-          "Name": "Ferrite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 40,
-          "Name": "Purged Dagonic"
+          "Count": 250,
+          "Name": "Circuits"
         },
         {
           "Type": "Resource",
           "Count": 5,
-          "Name": "Norg Brain"
+          "Name": "Gallium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Nullstones"
+        },
+        {
+          "Type": "Resource",
+          "Count": 75,
+          "Name": "Asterite"
         }
       ],
-      "Result": "Styanax Neuroptics",
+      "Result": "Sirius & Orion Neuroptics",
+      "Credits": 15000
+    },
+    "Nova Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Nova Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Morphics"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1000,
+          "Name": "Ferrite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 300,
+          "Name": "Rubedo"
+        }
+      ],
+      "Result": "Nova Chassis",
       "Credits": 15000
     },
     "Inaros Prime": {
@@ -30198,34 +30317,35 @@
       "Result": "Inaros Prime",
       "Credits": 25000
     },
-    "Limbo Prime": {
-      "ProductCategory": "Suits",
-      "Name": "Limbo Prime Blueprint",
+    "Sirius & Orion": {
       "Time": 259200,
+      "MarketCost": 370,
+      "Name": "Sirius & Orion Blueprint",
       "Rush": 50,
       "Parts": [
         {
           "Type": "Item",
           "Count": 1,
-          "Name": "Prime Neuroptics"
+          "Name": "Neuroptics"
         },
         {
           "Type": "Item",
           "Count": 1,
-          "Name": "Prime Chassis"
+          "Name": "Chassis"
         },
         {
           "Type": "Item",
           "Count": 1,
-          "Name": "Prime Systems"
+          "Name": "Systems"
         },
         {
           "Type": "Resource",
-          "Count": 5,
+          "Count": 3,
           "Name": "Orokin Cell"
         }
       ],
-      "Result": "Limbo Prime",
+      "ProductCategory": "Suits",
+      "Result": "Sirius & Orion",
       "Credits": 25000
     },
     "Garuda Prime": {
@@ -30318,34 +30438,34 @@
       "Result": "Nekros Systems",
       "Credits": 15000
     },
-    "Sirius & Orion Neuroptics": {
+    "Sevagoth Systems": {
       "ProductCategory": "Suits",
-      "Name": "Sirius & Orion Neuroptics Blueprint",
+      "Name": "Sevagoth Systems Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
+          "Count": 2,
+          "Name": "Argon Crystal"
+        },
+        {
+          "Type": "Resource",
           "Count": 250,
-          "Name": "Circuits"
+          "Name": "Oxium"
         },
         {
           "Type": "Resource",
-          "Count": 5,
-          "Name": "Gallium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 5,
-          "Name": "Nullstones"
-        },
-        {
-          "Type": "Resource",
-          "Count": 75,
+          "Count": 15,
           "Name": "Asterite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2950,
+          "Name": "Nano Spores"
         }
       ],
-      "Result": "Sirius & Orion Neuroptics",
+      "Result": "Sevagoth Systems",
       "Credits": 15000
     },
     "Valkyr": {
@@ -30380,35 +30500,34 @@
       "Result": "Valkyr",
       "Credits": 25000
     },
-    "Sirius & Orion": {
+    "Sevagoth Prime": {
+      "ProductCategory": "Suits",
+      "Name": "Sevagoth Prime Blueprint",
       "Time": 259200,
-      "MarketCost": 370,
-      "Name": "Sirius & Orion Blueprint",
       "Rush": 50,
       "Parts": [
         {
           "Type": "Item",
           "Count": 1,
-          "Name": "Neuroptics"
+          "Name": "Prime Neuroptics"
         },
         {
           "Type": "Item",
           "Count": 1,
-          "Name": "Chassis"
+          "Name": "Prime Chassis"
         },
         {
           "Type": "Item",
           "Count": 1,
-          "Name": "Systems"
+          "Name": "Prime Systems"
         },
         {
           "Type": "Resource",
-          "Count": 3,
+          "Count": 1,
           "Name": "Orokin Cell"
         }
       ],
-      "ProductCategory": "Suits",
-      "Result": "Sirius & Orion",
+      "Result": "Sevagoth Prime",
       "Credits": 25000
     },
     "Ember": {
@@ -30473,66 +30592,6 @@
       "Result": "Qorvex Systems",
       "Credits": 15000
     },
-    "Sevagoth Prime": {
-      "ProductCategory": "Suits",
-      "Name": "Sevagoth Prime Blueprint",
-      "Time": 259200,
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Systems"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "Result": "Sevagoth Prime",
-      "Credits": 25000
-    },
-    "Loki Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Loki Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 150,
-          "Name": "Alloy Plate"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Neural Sensors"
-        },
-        {
-          "Type": "Resource",
-          "Count": 150,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Rubedo"
-        }
-      ],
-      "Result": "Loki Neuroptics",
-      "Credits": 15000
-    },
     "Saryn Prime Systems": {
       "ProductCategory": "Suits",
       "Name": "Saryn Prime Systems Blueprint",
@@ -30562,6 +30621,66 @@
       ],
       "Result": "Saryn Prime Systems",
       "Credits": 15000
+    },
+    "Saryn Prime Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Saryn Prime Neuroptics Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 1500,
+          "Name": "Alloy Plate"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3500,
+          "Name": "Salvage"
+        },
+        {
+          "Type": "Resource",
+          "Count": 750,
+          "Name": "Rubedo"
+        }
+      ],
+      "Result": "Saryn Prime Neuroptics",
+      "Credits": 15000
+    },
+    "Saryn Prime": {
+      "ProductCategory": "Suits",
+      "Name": "Saryn Prime Blueprint",
+      "Time": 259200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Systems"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Orokin Cell"
+        }
+      ],
+      "Result": "Saryn Prime",
+      "Credits": 25000
     },
     "Inaros": {
       "Time": 259200,
@@ -30624,34 +30743,34 @@
       "Result": "Nekros Prime",
       "Credits": 25000
     },
-    "Saryn Prime Neuroptics": {
+    "Saryn Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Saryn Prime Neuroptics Blueprint",
+      "Name": "Saryn Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 1500,
-          "Name": "Alloy Plate"
+          "Count": 150,
+          "Name": "Circuits"
         },
         {
           "Type": "Resource",
-          "Count": 2,
+          "Count": 1,
           "Name": "Neural Sensors"
         },
         {
           "Type": "Resource",
-          "Count": 3500,
-          "Name": "Salvage"
+          "Count": 300,
+          "Name": "Polymer Bundle"
         },
         {
           "Type": "Resource",
-          "Count": 750,
-          "Name": "Rubedo"
+          "Count": 400,
+          "Name": "Salvage"
         }
       ],
-      "Result": "Saryn Prime Neuroptics",
+      "Result": "Saryn Neuroptics",
       "Credits": 15000
     },
     "Atlas Prime Systems": {
@@ -30714,64 +30833,59 @@
       "Result": "Mirage Prime Systems",
       "Credits": 15000
     },
-    "Saryn Prime": {
+    "Saryn Chassis": {
       "ProductCategory": "Suits",
-      "Name": "Saryn Prime Blueprint",
-      "Time": 259200,
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Systems"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "Result": "Saryn Prime",
-      "Credits": 25000
-    },
-    "Saryn Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Saryn Neuroptics Blueprint",
+      "Name": "Saryn Chassis Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 150,
-          "Name": "Circuits"
-        },
-        {
-          "Type": "Resource",
           "Count": 1,
-          "Name": "Neural Sensors"
+          "Name": "Morphics"
         },
         {
           "Type": "Resource",
-          "Count": 300,
+          "Count": 1000,
+          "Name": "Ferrite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 50,
+          "Name": "Rubedo"
+        }
+      ],
+      "Result": "Saryn Chassis",
+      "Credits": 15000
+    },
+    "Hildryn Prime Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Hildryn Prime Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Tellurium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 450,
+          "Name": "Plastids"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1425,
           "Name": "Polymer Bundle"
         },
         {
           "Type": "Resource",
-          "Count": 400,
-          "Name": "Salvage"
+          "Count": 5500,
+          "Name": "Alloy Plate"
         }
       ],
-      "Result": "Saryn Neuroptics",
+      "Result": "Hildryn Prime Chassis",
       "Credits": 15000
     },
     "Valkyr Prime Systems": {
@@ -30804,34 +30918,34 @@
       "Result": "Valkyr Prime Systems",
       "Credits": 15000
     },
-    "Hildryn Prime Chassis": {
+    "Hildryn Prime Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Hildryn Prime Chassis Blueprint",
+      "Name": "Hildryn Prime Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
           "Count": 2,
-          "Name": "Tellurium"
+          "Name": "Argon Crystal"
         },
         {
           "Type": "Resource",
-          "Count": 450,
-          "Name": "Plastids"
+          "Count": 600,
+          "Name": "Cryotic"
         },
         {
           "Type": "Resource",
-          "Count": 1425,
-          "Name": "Polymer Bundle"
+          "Count": 1100,
+          "Name": "Circuits"
         },
         {
           "Type": "Resource",
-          "Count": 5500,
-          "Name": "Alloy Plate"
+          "Count": 4975,
+          "Name": "Nano Spores"
         }
       ],
-      "Result": "Hildryn Prime Chassis",
+      "Result": "Hildryn Prime Neuroptics",
       "Credits": 15000
     },
     "Nezha Chassis": {
@@ -30895,34 +31009,34 @@
       "Result": "Atlas Systems",
       "Credits": 15000
     },
-    "Rhino Systems": {
+    "Khora Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Rhino Systems Blueprint",
+      "Name": "Khora Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 500,
-          "Name": "Ferrite"
+          "Count": 2,
+          "Name": "Kavat Genetic Code"
         },
         {
           "Type": "Resource",
-          "Count": 250,
-          "Name": "Circuits"
+          "Count": 35,
+          "Name": "Kuaka Spinal Claw"
         },
         {
           "Type": "Resource",
-          "Count": 100,
+          "Count": 1500,
           "Name": "Polymer Bundle"
         },
         {
           "Type": "Resource",
-          "Count": 400,
-          "Name": "Rubedo"
+          "Count": 16000,
+          "Name": "Salvage"
         }
       ],
-      "Result": "Rhino Systems",
+      "Result": "Khora Neuroptics",
       "Credits": 15000
     },
     "Khora Systems": {
@@ -30955,65 +31069,60 @@
       "Result": "Khora Systems",
       "Credits": 15000
     },
-    "Protea Prime Neuroptics": {
+    "Rhino Prime Chassis": {
       "ProductCategory": "Suits",
-      "Name": "Protea Prime Neuroptics Blueprint",
+      "Name": "Rhino Prime Chassis Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 8,
-          "Name": "Neural Sensors"
+          "Count": 3,
+          "Name": "Morphics"
         },
         {
           "Type": "Resource",
-          "Count": 10,
-          "Name": "Control Module"
+          "Count": 1000,
+          "Name": "Ferrite"
         },
         {
           "Type": "Resource",
-          "Count": 250,
-          "Name": "Oxium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3750,
-          "Name": "Salvage"
+          "Count": 400,
+          "Name": "Plastids"
         }
       ],
-      "Result": "Protea Prime Neuroptics",
+      "Result": "Rhino Prime Chassis",
       "Credits": 15000
     },
-    "Khora Neuroptics": {
+    "Rhino Prime": {
       "ProductCategory": "Suits",
-      "Name": "Khora Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
+      "Name": "Rhino Prime Blueprint",
+      "Time": 259200,
+      "Rush": 50,
       "Parts": [
         {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Kavat Genetic Code"
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Systems"
         },
         {
           "Type": "Resource",
-          "Count": 35,
-          "Name": "Kuaka Spinal Claw"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1500,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 16000,
-          "Name": "Salvage"
+          "Count": 3,
+          "Name": "Orokin Cell"
         }
       ],
-      "Result": "Khora Neuroptics",
-      "Credits": 15000
+      "Result": "Rhino Prime",
+      "Credits": 25000
     },
     "Ember Prime Systems": {
       "ProductCategory": "Suits",
@@ -31071,29 +31180,34 @@
       "Result": "Banshee Chassis",
       "Credits": 15000
     },
-    "Rhino Prime Chassis": {
+    "Rhino Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Rhino Prime Chassis Blueprint",
+      "Name": "Rhino Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 3,
-          "Name": "Morphics"
+          "Count": 150,
+          "Name": "Alloy Plate"
         },
         {
           "Type": "Resource",
-          "Count": 1000,
-          "Name": "Ferrite"
+          "Count": 1,
+          "Name": "Neurodes"
         },
         {
           "Type": "Resource",
-          "Count": 400,
-          "Name": "Plastids"
+          "Count": 150,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Rubedo"
         }
       ],
-      "Result": "Rhino Prime Chassis",
+      "Result": "Rhino Neuroptics",
       "Credits": 15000
     },
     "Gauss Chassis": {
@@ -31126,34 +31240,36 @@
       "Result": "Gauss Chassis",
       "Credits": 15000
     },
-    "Rhino Prime": {
-      "ProductCategory": "Suits",
-      "Name": "Rhino Prime Blueprint",
-      "Time": 259200,
+    "Rhino": {
+      "MarketCost": 375,
+      "BPCost": 35000,
       "Rush": 50,
+      "Name": "Rhino Blueprint",
+      "Time": 86400,
       "Parts": [
         {
           "Type": "Item",
           "Count": 1,
-          "Name": "Prime Neuroptics"
+          "Name": "Neuroptics"
         },
         {
           "Type": "Item",
           "Count": 1,
-          "Name": "Prime Chassis"
+          "Name": "Chassis"
         },
         {
           "Type": "Item",
           "Count": 1,
-          "Name": "Prime Systems"
+          "Name": "Systems"
         },
         {
           "Type": "Resource",
-          "Count": 3,
-          "Name": "Orokin Cell"
+          "Count": 1,
+          "Name": "Neurodes"
         }
       ],
-      "Result": "Rhino Prime",
+      "ProductCategory": "Suits",
+      "Result": "Rhino",
       "Credits": 25000
     },
     "Citrine Neuroptics": {
@@ -31247,37 +31363,35 @@
       "Result": "Hydroid Chassis",
       "Credits": 15000
     },
-    "Rhino": {
-      "MarketCost": 375,
-      "BPCost": 35000,
-      "Rush": 50,
-      "Name": "Rhino Blueprint",
-      "Time": 86400,
+    "Revenant Prime Chassis": {
+      "ProductCategory": "Suits",
+      "Name": "Revenant Prime Chassis Blueprint",
+      "Time": 43200,
+      "Rush": 25,
       "Parts": [
         {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Systems"
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Nitain Extract"
         },
         {
           "Type": "Resource",
-          "Count": 1,
+          "Count": 10,
           "Name": "Neurodes"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1975,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 9250,
+          "Name": "Nano Spores"
         }
       ],
-      "ProductCategory": "Suits",
-      "Result": "Rhino",
-      "Credits": 25000
+      "Result": "Revenant Prime Chassis",
+      "Credits": 15000
     },
     "Octavia Prime Chassis": {
       "ProductCategory": "Suits",
@@ -31309,35 +31423,35 @@
       "Result": "Octavia Prime Chassis",
       "Credits": 15000
     },
-    "Revenant Systems": {
+    "Limbo Prime": {
       "ProductCategory": "Suits",
-      "Name": "Revenant Systems Blueprint",
-      "Time": 43200,
-      "Rush": 25,
+      "Name": "Limbo Prime Blueprint",
+      "Time": 259200,
+      "Rush": 50,
       "Parts": [
         {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Control Module"
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Prime Systems"
         },
         {
           "Type": "Resource",
-          "Count": 3,
-          "Name": "Cetus Wisp"
-        },
-        {
-          "Type": "Resource",
-          "Count": 8000,
-          "Name": "Salvage"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3000,
-          "Name": "Polymer Bundle"
+          "Count": 5,
+          "Name": "Orokin Cell"
         }
       ],
-      "Result": "Revenant Systems",
-      "Credits": 15000
+      "Result": "Limbo Prime",
+      "Credits": 25000
     },
     "Nekros Prime Chassis": {
       "ProductCategory": "Suits",
@@ -31583,64 +31697,64 @@
       "Result": "Styanax Prime Neuroptics",
       "Credits": 15000
     },
-    "Protea Systems": {
+    "Protea Prime Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Protea Systems Blueprint",
+      "Name": "Protea Prime Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 13400,
-          "Name": "Ferrite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1000,
-          "Name": "Cryotic"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1750,
-          "Name": "Titanium"
+          "Count": 8,
+          "Name": "Neural Sensors"
         },
         {
           "Type": "Resource",
           "Count": 10,
           "Name": "Control Module"
+        },
+        {
+          "Type": "Resource",
+          "Count": 250,
+          "Name": "Oxium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3750,
+          "Name": "Salvage"
         }
       ],
-      "Result": "Protea Systems",
+      "Result": "Protea Prime Neuroptics",
       "Credits": 15000
     },
-    "Protea Prime Systems": {
+    "Lavos Systems": {
       "ProductCategory": "Suits",
-      "Name": "Protea Prime Systems Blueprint",
+      "Name": "Lavos Systems Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 2,
-          "Name": "Nitain Extract"
+          "Count": 6,
+          "Name": "Cabochon Embolos"
         },
         {
           "Type": "Resource",
-          "Count": 370,
-          "Name": "Cryotic"
-        },
-        {
-          "Type": "Resource",
-          "Count": 875,
-          "Name": "Circuits"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4800,
+          "Count": 5500,
           "Name": "Nano Spores"
+        },
+        {
+          "Type": "Resource",
+          "Count": 550,
+          "Name": "Hexenon"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3000,
+          "Name": "Circuits"
         }
       ],
-      "Result": "Protea Prime Systems",
+      "Result": "Lavos Systems",
       "Credits": 15000
     },
     "Baruuk Prime": {
@@ -31849,34 +31963,34 @@
       "Result": "Frost Prime Chassis",
       "Credits": 15000
     },
-    "Lavos Systems": {
+    "Lavos Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Lavos Systems Blueprint",
+      "Name": "Lavos Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
           "Count": 6,
-          "Name": "Cabochon Embolos"
+          "Name": "Trapezium Xenorhast"
         },
         {
           "Type": "Resource",
-          "Count": 5500,
-          "Name": "Nano Spores"
+          "Count": 2000,
+          "Name": "Titanium"
         },
         {
           "Type": "Resource",
-          "Count": 550,
-          "Name": "Hexenon"
+          "Count": 750,
+          "Name": "Oxium"
         },
         {
           "Type": "Resource",
-          "Count": 3000,
-          "Name": "Circuits"
+          "Count": 2750,
+          "Name": "Rubedo"
         }
       ],
-      "Result": "Lavos Systems",
+      "Result": "Lavos Neuroptics",
       "Credits": 15000
     },
     "Baruuk Neuroptics": {
@@ -31909,34 +32023,34 @@
       "Result": "Baruuk Neuroptics",
       "Credits": 15000
     },
-    "Hildryn Prime Neuroptics": {
+    "Protea Chassis": {
       "ProductCategory": "Suits",
-      "Name": "Hildryn Prime Neuroptics Blueprint",
+      "Name": "Protea Chassis Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 2,
-          "Name": "Argon Crystal"
+          "Count": 20000,
+          "Name": "Alloy Plate"
         },
         {
           "Type": "Resource",
-          "Count": 600,
-          "Name": "Cryotic"
+          "Count": 2750,
+          "Name": "Carbides"
         },
         {
           "Type": "Resource",
-          "Count": 1100,
-          "Name": "Circuits"
+          "Count": 550,
+          "Name": "Oxium"
         },
         {
           "Type": "Resource",
-          "Count": 4975,
-          "Name": "Nano Spores"
+          "Count": 12,
+          "Name": "Morphics"
         }
       ],
-      "Result": "Hildryn Prime Neuroptics",
+      "Result": "Protea Chassis",
       "Credits": 15000
     },
     "Styanax Systems": {
@@ -32119,64 +32233,64 @@
       "Result": "Inaros Chassis",
       "Credits": 15000
     },
-    "Oraxia Chassis": {
+    "Octavia Prime Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Oraxia Chassis Blueprint",
+      "Name": "Octavia Prime Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 50,
-          "Name": "Temporal Dust"
-        },
-        {
-          "Type": "Resource",
-          "Count": 400,
-          "Name": "Necracoil"
-        },
-        {
-          "Type": "Resource",
-          "Count": 200,
-          "Name": "Aggristone"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Morphics"
-        }
-      ],
-      "Result": "Oraxia Chassis",
-      "Credits": 15000
-    },
-    "Loki Prime Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Loki Prime Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 150,
-          "Name": "Alloy Plate"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2,
+          "Count": 8,
           "Name": "Neural Sensors"
         },
         {
           "Type": "Resource",
-          "Count": 1000,
-          "Name": "Salvage"
+          "Count": 10,
+          "Name": "Control Module"
         },
         {
           "Type": "Resource",
-          "Count": 750,
-          "Name": "Rubedo"
+          "Count": 250,
+          "Name": "Oxium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3750,
+          "Name": "Salvage"
         }
       ],
-      "Result": "Loki Prime Neuroptics",
+      "Result": "Octavia Prime Neuroptics",
+      "Credits": 15000
+    },
+    "Octavia Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Octavia Neuroptics Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 1000,
+          "Name": "Oxium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4800,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2600,
+          "Name": "Plastids"
+        },
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Neural Sensors"
+        }
+      ],
+      "Result": "Octavia Neuroptics",
       "Credits": 15000
     },
     "Wisp Prime": {
@@ -32208,36 +32322,6 @@
       ],
       "Result": "Wisp Prime",
       "Credits": 25000
-    },
-    "Nidus Neuroptics": {
-      "ProductCategory": "Suits",
-      "Name": "Nidus Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 10,
-          "Name": "Mutagen Sample"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2600,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1000,
-          "Name": "Plastids"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Neural Sensors"
-        }
-      ],
-      "Result": "Nidus Neuroptics",
-      "Credits": 15000
     },
     "Oberon Prime Systems": {
       "ProductCategory": "Suits",
@@ -32299,36 +32383,6 @@
       "Result": "Oberon Prime Chassis",
       "Credits": 15000
     },
-    "Mesa Systems": {
-      "ProductCategory": "Suits",
-      "Name": "Mesa Systems Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Argon Crystal"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1600,
-          "Name": "Nano Spores"
-        },
-        {
-          "Type": "Resource",
-          "Count": 300,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Circuits"
-        }
-      ],
-      "Result": "Mesa Systems",
-      "Credits": 15000
-    },
     "Oberon Neuroptics": {
       "ProductCategory": "Suits",
       "Name": "Oberon Neuroptics Blueprint",
@@ -32357,6 +32411,36 @@
         }
       ],
       "Result": "Oberon Neuroptics",
+      "Credits": 15000
+    },
+    "Mesa Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Mesa Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Argon Crystal"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1600,
+          "Name": "Nano Spores"
+        },
+        {
+          "Type": "Resource",
+          "Count": 300,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Circuits"
+        }
+      ],
+      "Result": "Mesa Systems",
       "Credits": 15000
     },
     "Oberon": {
@@ -32390,6 +32474,36 @@
       "ProductCategory": "Suits",
       "Result": "Oberon",
       "Credits": 25000
+    },
+    "Nyx Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Nyx Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Control Module"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Morphics"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Salvage"
+        },
+        {
+          "Type": "Resource",
+          "Count": 220,
+          "Name": "Plastids"
+        }
+      ],
+      "Result": "Nyx Systems",
+      "Credits": 15000
     },
     "Atlas Chassis": {
       "ProductCategory": "Suits",
@@ -32481,36 +32595,6 @@
       "Result": "Equinox Day Systems",
       "Credits": 15000
     },
-    "Nyx Systems": {
-      "ProductCategory": "Suits",
-      "Name": "Nyx Systems Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Control Module"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Morphics"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Salvage"
-        },
-        {
-          "Type": "Resource",
-          "Count": 220,
-          "Name": "Plastids"
-        }
-      ],
-      "Result": "Nyx Systems",
-      "Credits": 15000
-    },
     "Nyx Prime Systems": {
       "ProductCategory": "Suits",
       "Name": "Nyx Prime Systems Blueprint",
@@ -32541,6 +32625,36 @@
       "Result": "Nyx Prime Systems",
       "Credits": 15000
     },
+    "Nyx Prime Neuroptics": {
+      "ProductCategory": "Suits",
+      "Name": "Nyx Prime Neuroptics Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 150,
+          "Name": "Alloy Plate"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1000,
+          "Name": "Salvage"
+        },
+        {
+          "Type": "Resource",
+          "Count": 750,
+          "Name": "Rubedo"
+        }
+      ],
+      "Result": "Nyx Prime Neuroptics",
+      "Credits": 15000
+    },
     "Styanax Prime": {
       "ProductCategory": "Suits",
       "Name": "Styanax Prime Blueprint",
@@ -32569,36 +32683,6 @@
         }
       ],
       "Result": "Styanax Prime",
-      "Credits": 25000
-    },
-    "Nyx Prime": {
-      "ProductCategory": "Suits",
-      "Name": "Nyx Prime Blueprint",
-      "Time": 259200,
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Systems"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "Result": "Nyx Prime",
       "Credits": 25000
     },
     "Nyx": {
@@ -32661,6 +32745,37 @@
         }
       ],
       "Result": "Nova Systems",
+      "Credits": 15000
+    },
+    "Nezha Neuroptics": {
+      "Time": 43200,
+      "ProductCategory": "Suits",
+      "Name": "Nezha Neuroptics Blueprint",
+      "Rush": 25,
+      "BPCost": 15000,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Argon Crystal"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2100,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4500,
+          "Name": "Salvage"
+        }
+      ],
+      "Result": "Nezha Neuroptics",
       "Credits": 15000
     },
     "Gyre Neuroptics": {
@@ -32815,31 +32930,6 @@
       "Result": "Loki Systems",
       "Credits": 15000
     },
-    "Nova Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Nova Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Morphics"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1000,
-          "Name": "Ferrite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 300,
-          "Name": "Rubedo"
-        }
-      ],
-      "Result": "Nova Chassis",
-      "Credits": 15000
-    },
     "Nova": {
       "MarketCost": 375,
       "BPCost": 35000,
@@ -32871,6 +32961,36 @@
       "ProductCategory": "Suits",
       "Result": "Nova",
       "Credits": 25000
+    },
+    "Hildryn Prime Systems": {
+      "ProductCategory": "Suits",
+      "Name": "Hildryn Prime Systems Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Nitain Extract"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Neurodes"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1250,
+          "Name": "Rubedo"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3800,
+          "Name": "Salvage"
+        }
+      ],
+      "Result": "Hildryn Prime Systems",
+      "Credits": 15000
     },
     "Atlas": {
       "Time": 259200,
@@ -32933,16 +33053,21 @@
       "Result": "Ember Prime",
       "Credits": 25000
     },
-    "Hildryn Prime Systems": {
+    "Nokko Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Hildryn Prime Systems Blueprint",
+      "Name": "Nokko Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 2,
-          "Name": "Nitain Extract"
+          "Count": 50,
+          "Name": "Tepa Nodule"
+        },
+        {
+          "Type": "Resource",
+          "Count": 10,
+          "Name": "Echowinder Anoscopic Sensor"
         },
         {
           "Type": "Resource",
@@ -32951,16 +33076,11 @@
         },
         {
           "Type": "Resource",
-          "Count": 1250,
-          "Name": "Rubedo"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3800,
-          "Name": "Salvage"
+          "Count": 500,
+          "Name": "Nano Spores"
         }
       ],
-      "Result": "Hildryn Prime Systems",
+      "Result": "Nokko Neuroptics",
       "Credits": 15000
     },
     "Hydroid": {
@@ -33025,34 +33145,34 @@
       "Result": "Garuda Neuroptics",
       "Credits": 15000
     },
-    "Nokko Neuroptics": {
+    "Ivara Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Nokko Neuroptics Blueprint",
+      "Name": "Ivara Neuroptics Blueprint",
       "Time": 43200,
       "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 50,
-          "Name": "Tepa Nodule"
-        },
-        {
-          "Type": "Resource",
-          "Count": 10,
-          "Name": "Echowinder Anoscopic Sensor"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3,
+          "Count": 5,
           "Name": "Neurodes"
         },
         {
           "Type": "Resource",
-          "Count": 500,
-          "Name": "Nano Spores"
+          "Count": 800,
+          "Name": "Plastids"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2600,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Argon Crystal"
         }
       ],
-      "Result": "Nokko Neuroptics",
+      "Result": "Ivara Neuroptics",
       "Credits": 15000
     },
     "Chroma Prime Chassis": {
@@ -33085,35 +33205,34 @@
       "Result": "Chroma Prime Chassis",
       "Credits": 15000
     },
-    "Ivara Neuroptics": {
+    "Excalibur Umbra": {
       "ProductCategory": "Suits",
-      "Name": "Ivara Neuroptics Blueprint",
-      "Time": 43200,
-      "Rush": 25,
+      "Name": "Excalibur Umbra Blueprint",
+      "Time": 10,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 5,
-          "Name": "Neurodes"
+          "Count": 1,
+          "Name": "Orokin Cell"
         },
         {
           "Type": "Resource",
-          "Count": 800,
-          "Name": "Plastids"
+          "Count": 60,
+          "Name": "Kuva"
         },
         {
           "Type": "Resource",
-          "Count": 2600,
-          "Name": "Polymer Bundle"
+          "Count": 1200,
+          "Name": "Nano Spores"
         },
         {
           "Type": "Resource",
-          "Count": 2,
-          "Name": "Argon Crystal"
+          "Count": 1600,
+          "Name": "Alloy Plate"
         }
       ],
-      "Result": "Ivara Neuroptics",
-      "Credits": 15000
+      "Result": "Excalibur Umbra",
+      "Credits": 10000
     },
     "Excalibur": {
       "MarketCost": 75,
@@ -33324,35 +33443,35 @@
       "Result": "Uriel Systems",
       "Credits": 15000
     },
-    "Nidus Prime": {
+    "Nidus Neuroptics": {
       "ProductCategory": "Suits",
-      "Name": "Nidus Prime Blueprint",
-      "Time": 259200,
-      "Rush": 50,
+      "Name": "Nidus Neuroptics Blueprint",
+      "Time": 43200,
+      "Rush": 25,
       "Parts": [
         {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Neuroptics"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Chassis"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Prime Systems"
+          "Type": "Resource",
+          "Count": 10,
+          "Name": "Mutagen Sample"
         },
         {
           "Type": "Resource",
-          "Count": 5,
-          "Name": "Orokin Cell"
+          "Count": 2600,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1000,
+          "Name": "Plastids"
+        },
+        {
+          "Type": "Resource",
+          "Count": 3,
+          "Name": "Neural Sensors"
         }
       ],
-      "Result": "Nidus Prime",
-      "Credits": 25000
+      "Result": "Nidus Neuroptics",
+      "Credits": 15000
     },
     "Oberon Systems": {
       "ProductCategory": "Suits",
@@ -33384,35 +33503,36 @@
       "Result": "Oberon Systems",
       "Credits": 15000
     },
-    "Nidus Chassis": {
-      "ProductCategory": "Suits",
-      "Name": "Nidus Chassis Blueprint",
-      "Time": 43200,
-      "Rush": 25,
+    "Nidus": {
+      "Time": 259200,
+      "MarketCost": 225,
+      "Name": "Nidus Blueprint",
+      "Rush": 50,
       "Parts": [
         {
-          "Type": "Resource",
-          "Count": 6000,
-          "Name": "Polymer Bundle"
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Neuroptics"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Chassis"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Systems"
         },
         {
           "Type": "Resource",
-          "Count": 5000,
-          "Name": "Nano Spores"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1400,
-          "Name": "Plastids"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Neurodes"
+          "Count": 2000,
+          "Name": "Kuva"
         }
       ],
-      "Result": "Nidus Chassis",
-      "Credits": 15000
+      "ProductCategory": "Suits",
+      "Result": "Nidus",
+      "Credits": 25000
     },
     "Nezha Systems": {
       "Time": 43200,

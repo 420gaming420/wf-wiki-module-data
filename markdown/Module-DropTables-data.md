@@ -1,7 +1,7 @@
 ---
 title: "Module:DropTables/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DropTables/data"
-wiki_timestamp: "2026-12-10T08:35:41Z"
+wiki_timestamp: "2026-12-11T16:15:28Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -19,7 +19,7 @@ Manually updated fork of the public [Drop Tables](/w/Drop_Tables "Drop Tables") 
 
 See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what various things this is being used for right now.
 
-:   *Last updated: Thu, 10 Dec 2026 08:35:41 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
+:   *Last updated: Fri, 11 Dec 2026 16:15:28 +0000 (UTC) by [User:Nial12](/w/User:Nial12?action=edit&redlink=1 "User:Nial12 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
 
 ## Contents
 
@@ -63,7 +63,7 @@ How To Update Drop Tables")]
 | Endless | [Alchemy](/w/Alchemy "Alchemy") • [Defection](/w/Defection "Defection") • [Disruption](/w/Disruption "Disruption") • [Defense](/w/Defense "Defense") ([Mirror](/w/Mirror_Defense "Mirror Defense")) • [Excavation](/w/Excavation "Excavation") • [Infested Salvage](/w/Infested_Salvage "Infested Salvage") • [Interception](/w/Interception "Interception") • [Legacyte Harvest](/w/Legacyte_Harvest "Legacyte Harvest") • [Survival](/w/Survival "Survival") ([Conjunction](/w/Conjunction_Survival "Conjunction Survival"), [Hell-Scrub](/w/Hell-Scrub "Hell-Scrub")) • [Void Armageddon](/w/Void_Armageddon "Void Armageddon") • [Void Cascade](/w/Void_Cascade "Void Cascade") • [Void Flood](/w/Void_Flood "Void Flood") |
 | [Free Roam](/w/Landscape "Landscape") | [Bounty](/w/Bounty "Bounty") ([Isolation Vault](/w/Isolation_Vault "Isolation Vault"), [Heist](/w/Heist "Heist")) |
 | [Arena](/w/Arena "Arena") | [The Index](/w/The_Index "The Index") • [Rathuum](/w/Rathuum "Rathuum") |
-| Special | [Ascension](/w/Ascension "Ascension") • [Faceoff](/w/Faceoff "Faceoff") • [Follie's Hunt](/w/Follie%27s_Hunt "Follie's Hunt") • [Granum Void](/w/Granum_Void "Granum Void") • [Junction](/w/Junction "Junction") • [Netracells](/w/Netracells "Netracells") • [Recovery](/w/Recovery "Recovery") • [Sanctuary Onslaught](/w/Sanctuary_Onslaught "Sanctuary Onslaught") • [Shrine Defense](/w/Shrine_Defense "Shrine Defense") • [The Icebind](/w/The_Icebind "The Icebind") |
+| Special | [Ascension](/w/Ascension "Ascension") • [Faceoff](/w/Faceoff "Faceoff") • [Follie's Hunt](/w/Follie%27s_Hunt "Follie's Hunt") • [Granum Void](/w/Granum_Void "Granum Void") • [Junction](/w/Junction "Junction") • [Netracells](/w/Netracells "Netracells") • [Nightwalk](/w/Nightwalk "Nightwalk") • [Recovery](/w/Recovery "Recovery") • [Sanctuary Onslaught](/w/Sanctuary_Onslaught "Sanctuary Onslaught") • [Shrine Defense](/w/Shrine_Defense "Shrine Defense") • [The Icebind](/w/The_Icebind "The Icebind") |
 | Archimedea | [Deep Archimedea](/w/Deep_Archimedea "Deep Archimedea") • [Temporal Archimedea](/w/Temporal_Archimedea "Temporal Archimedea") |
 | [Dark Refractory](/w/Dark_Refractory "Dark Refractory") | [The Descendia](/w/The_Descendia "The Descendia") • [The Perita Rebellion](/w/The_Perita_Rebellion "The Perita Rebellion") • [The Guilty](/w/The_Guilty "The Guilty") |
 | [Archwing](/w/Archwing "Archwing") | [Exterminate](/w/Exterminate "Exterminate") • [Interception](/w/Interception "Interception") • [Mobile Defense](/w/Mobile_Defense "Mobile Defense") • [Pursuit](/w/Pursuit "Pursuit") • [Rush](/w/Rush_(Archwing) "Rush (Archwing)") • [Sabotage](/w/Sabotage#Archwing_Reactor_Sabotage "Sabotage") |
@@ -23649,6 +23649,179 @@ local DropData = {
 			},
 			Tier = "Final Stage",
 			Type = "Plague Star" 
+		},
+		PeritaAssassination = {
+			Alias = "PeritaAssassination",
+			InternalName = "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauAssassinate",
+			Link = "Assassination",
+			Name = "Perita Assassination",
+			Rewards = {
+				A = {
+					{ "Endo", "Ressource", 12.5, 2500},
+					{ "Blattodea Skitter", "Resource", 12.5, 1},
+					{ "Mantodea Imperatrix", "Resource", 12.5, 1},
+					{"Arcane Glacier", "Arcane", 12.5},
+					{"Arcane Excision", "Arcane", 12.5},
+					{"Primary Darkshot", "Arcane", 12.5},
+					{"Arcane Rapport", "Arcane", 12.5},
+				},	
+			},
+			Tier = "Perita",
+			Type = "Assassination"
+		},
+		PeritaEngineerDefense = {
+			Alias = "PeritaEngineerDefense",
+			InternalName = "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauEngineerDefense",
+			Link = "EngineerDefense",
+			Name = "Perita Engineer Defense",
+			Rewards = {
+				A = {
+					{ "Bits Cache", "Credits", 9.01, 40000}, --4x10000
+					{ "Endo", "Resource", 3.6, 2500},
+					{ "Coleoptera Lashalus", "Resource", 6.31, 1},
+					{ "Coprophage Feaster", "Resource", 9.01, 1},
+					{ "Blattodea Skitter", "Resource", 9.01, 1},
+					{ "Mantodea Imperatrix", "Resource", 9.01, 1},
+					{ "Neo N27", "Relic", 9.01},
+					{ "Neo S23", "Relic", 9.01},
+					{ "Neo S24", "Relic", 9.01},
+					{ "Neo B14", "Relic", 9.01},
+					{ "Neo V20", "Relic", 9.01},
+				},	
+			},
+			Tier = "Perita",
+			Type = "Mobile Defense"
+		},
+		PeritaExterminate = {
+			Alias = "PeritaExterminate",
+			InternalName = "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauExterminate",
+			Link = "Exterminate",
+			Name = "Perita Exterminate",
+			Rewards = {
+				A = {
+					{ "Bits Cache", "Credits", 9.01, 40000}, --4x10000
+					{ "Endo", "Resource", 3.6, 2500},
+					{ "Coleoptera Lashalus", "Resource", 6.31, 1},
+					{ "Coprophage Feaster", "Resource", 9.01, 1},
+					{ "Blattodea Skitter", "Resource", 9.01, 1},
+					{ "Mantodea Imperatrix", "Resource", 9.01, 1},
+					{ "Neo C16", "Relic", 9.01},
+					{ "Neo L9", "Relic", 9.01},
+					{ "Neo R8", "Relic", 9.01},
+					{ "Neo A26", "Relic", 9.01},
+					{ "Neo G16", "Relic", 9.01},
+				},	
+			},
+			Tier = "Perita",
+			Type = "Exterminate"
+		},
+		PeritaHarvest = {
+			Alias = "PeritaHarvest",
+			InternalName = "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauFloraDefense",
+			Link = "Harvest",
+			Name = "Perita Harvest",
+			Rewards = {
+				A = {
+					{ "Bits Cache", "Credits", 11.11, 25000}, --5x5000
+					{ "Endo", "Resource", 11.11, 1500},
+					{ "Coleoptera Lashalus", "Resource", 7.22, 1},
+					{ "Coprophage Feaster", "Resource", 7.22, 1},
+					{ "Blattodea Skitter", "Resource", 7.22, 1},
+					{ "Mantodea Imperatrix", "Resource", 7.22, 1},
+					{ "Neo M11", "Relic", 10.0},
+					{ "Neo N26", "Relic", 10.0},
+					{ "Neo D11", "Relic", 10.0},
+					{ "Neo B13", "Relic", 10.0},
+					{"Arcane Glacier", "Arcane", 2.22},
+					{"Arcane Excision", "Arcane", 2.22},
+					{"Primary Darkshot", "Arcane", 2.22},
+					{"Arcane Rapport", "Arcane", 2.22},
+				},
+				B = {
+					{ "Endo", "Ressource", 9.43, 2500},
+					{ "Blattodea Skitter", "Resource", 7.55, 1},
+					{ "Mantodea Imperatrix", "Resource", 7.55, 1},
+					{ "Apexis Gouger", "Resource", 7.55, 1},
+					{ "Vespidae Lashalus", "Resource", 7.55, 1},
+					{ "Bits Cache", "Credits", 7.55, 40000}, --4x10000
+					{ "Neo E9", "Relic", 5.66},
+					{ "Neo R7", "Relic", 5.66},
+					{ "Neo M12", "Relic", 5.66},
+					{ "Neo B13", "Relic", 5.66},
+					{"Arcane Glacier", "Arcane", 7.55},
+					{"Arcane Excision", "Arcane", 7.55},
+					{"Primary Darkshot", "Arcane", 7.55},
+					{"Arcane Rapport", "Arcane", 7.55},
+				},
+				C = {
+					{ "Endo", "Ressource", 13.33, 3500},
+					{ "Vespidae Lashalus", "Ressource", 6.67, 1},
+					{ "Neo E9", "Relic", 6.67},
+					{ "Neo R7", "Relic", 6.67},
+					{ "Neo M12", "Relic", 6.67},
+					{ "Neo B13", "Relic", 6.67},
+					{"Arcane Glacier", "Arcane", 13.33},
+					{"Arcane Excision", "Arcane", 13.33},
+					{"Primary Darkshot", "Arcane", 13.33},
+					{"Arcane Rapport", "Arcane", 13.33},
+				},	
+			},
+			Tier = "Perita",
+			Type = "Defense" -- As categorized by the official droptable 11/12/2026
+		},
+		PeritaSandstormSurvival = {
+			Alias = "PeritaSandstormSurvival",
+			InternalName = "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauSurvival",
+			Link = "SandstormSurvival",
+			Name = "Perita Sandstorm Survival",
+			Rewards = {
+				A = {
+					{ "Bits Cache", "Credits", 11.11, 25000}, --5x5000
+					{ "Endo", "Resource", 11.11, 1500},
+					{ "Coleoptera Lashalus", "Resource", 7.22, 1},
+					{ "Coprophage Feaster", "Resource", 7.22, 1},
+					{ "Blattodea Skitter", "Resource", 7.22, 1},
+					{ "Mantodea Imperatrix", "Resource", 7.22, 1},
+					{ "Neo E9", "Relic", 10.0},
+					{ "Neo R7", "Relic", 10.0},
+					{ "Neo M12", "Relic", 10.0},
+					{ "Neo A27", "Relic", 10.0},
+					{"Arcane Glacier", "Arcane", 2.22},
+					{"Arcane Excision", "Arcane", 2.22},
+					{"Primary Darkshot", "Arcane", 2.22},
+					{"Arcane Rapport", "Arcane", 2.22},
+				},
+				B = {
+					{ "Endo", "Resource", 9.43, 2500},
+					{ "Blattodea Skitter", "Resource", 7.55, 1},
+					{ "Mantodea Imperatrix", "Resource", 7.55, 1},
+					{ "Apexis Gouger", "Resource", 7.55, 1},
+					{ "Vespidae Lashalus", "Resource", 7.55, 1},
+					{ "Bits Cache", "Credits", 7.55, 40000}, --4x10000
+					{ "Neo E9", "Relic", 5.66},
+					{ "Neo R7", "Relic", 5.66},
+					{ "Neo M12", "Relic", 5.66},
+					{ "Neo A27", "Relic", 5.66},
+					{"Arcane Glacier", "Arcane", 7.55},
+					{"Arcane Excision", "Arcane", 7.55},
+					{"Primary Darkshot", "Arcane", 7.55},
+					{"Arcane Rapport", "Arcane", 7.55},
+				},
+				C = {
+					{ "Endo", "Resource", 13.33, 3500},
+					{ "Vespidae Lashalus", "Resource", 6.67, 1},
+					{ "Neo E9", "Relic", 6.67},
+					{ "Neo R7", "Relic", 6.67},
+					{ "Neo M12", "Relic", 6.67},
+					{ "Neo A27", "Relic", 6.67},
+					{"Arcane Glacier", "Arcane", 13.33},
+					{"Arcane Excision", "Arcane", 13.33},
+					{"Primary Darkshot", "Arcane", 13.33},
+					{"Arcane Rapport", "Arcane", 13.33},
+				},	
+			},
+			Tier = "Perita",
+			Type = "Survival"
 		},
 		PlutoProximaCaches = {
 			Alias = "PlutoProximaCaches",

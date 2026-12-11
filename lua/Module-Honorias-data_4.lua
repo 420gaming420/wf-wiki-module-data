@@ -1894,6 +1894,17 @@ local honoriaData = {
 		ExcludeFromCodex = true,
 		Tags = { "Quest" },
 	},
+	["Hey Kiddo"] = {
+		Name = "Hey Kiddo",
+		Link = "Hey Kiddo",
+		Description = "Awarded for completing the Quest '[[Tau (Quest)|Tau]]'.",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "",
+		CodexSecret = true,
+		ExcludeFromCodex = true,
+		Tags = { "Quest" },
+	},
 	["The Heir of Two Kingdoms"] = {
 		Name = "The Heir of Two Kingdoms",
 		Link = "The Heir of Two Kingdoms",
@@ -2430,7 +2441,7 @@ local honoriaData = {
 		InternalName = "/Lotus/Types/Items/Titles/MoonfleshTitle",
 		CodexSecret = false,
 		ExcludeFromCodex = true,
-		Tags = { "Praghasa", "Event" },
+		Tags = { "Event" },
 	},
 	["The Haunted"] = {
 		Name = "The Haunted",
@@ -2441,7 +2452,7 @@ local honoriaData = {
 		InternalName = "/Lotus/Types/Items/Titles/EvilBaroTitle",
 		CodexSecret = false,
 		ExcludeFromCodex = true,
-		Tags = { "Baro Ki'Teer", "Miscellaneous" },
+		Tags = { "Event" },
 	},
 	--["Conquera"] = {
 	--	_IgnoreEntry = true,

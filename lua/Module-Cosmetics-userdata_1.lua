@@ -1173,6 +1173,7 @@ return {
 			Skin = {
 				"Bow Dryad Skin",
 				"Causta Bow Skin",
+				"Dazannah Bow Skin",
 				"Elfame Bow Skin",
 				"Oscira Bow Skin",
 				"Tau Dax Bow Skin",
@@ -2769,6 +2770,7 @@ return {
 				"Glaives Upper Back Holster",
 			},
 			Skin = {
+				"Dazannah Glaive Skin",
 				"Glaive Boomie Skin",
 				"Glaive Proto Skin",
 				"Traciens Glaive Skin",
@@ -2836,6 +2838,7 @@ return {
 	Grattler = {
 		Equipments = {
 			Skin = {
+				"Dazannah Archgun Skin",
 				"Grattler Obsidian Skin",
 				"Tau Dax Grattler Skin",
 			},
@@ -2981,6 +2984,7 @@ return {
 				"Heavy Weapon Standard Holster",
 			},
 			Skin = {
+				"Dazannah Hammer Skin",
 				"Diode Hammer Skin",
 				"Hammer Axonnak Skin",
 				"Hammer Ogun Skin",
@@ -3893,6 +3897,7 @@ return {
 	Kunai = {
 		Equipments = {
 			Skin = {
+				"Dazannah Kunai Skin",
 				"Kunai Day of the Dead Skin",
 				"Kunai Kintsugi Skin",
 				"Kunai Nocturne Skin",
@@ -4599,6 +4604,7 @@ return {
 	Nikana = {
 		Equipments = {
 			Skin = {
+				"Dazannah Nikana Skin",
 				"Nikana Conclave Skin",
 				"Nikana Day of the Dead Skin",
 				"Nikana Elixis Skin",
@@ -5839,6 +5845,7 @@ return {
 	Rifle = {
 		Equipments = {
 			Skin = {
+				"Dazannah Lever Rifle Skin",
 				"Justice Rifle Skin",
 				"Oscira Rifle Skin",
 				"Soaktron Rifle Skin",

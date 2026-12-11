@@ -12064,6 +12064,8 @@ local ResourceData = {
 		Link = "Distilled Lashali",
 		Name = "Distilled Lashali",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	
 	-- Jade Shadows: Constellations --

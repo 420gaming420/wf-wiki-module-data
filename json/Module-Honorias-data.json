@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-09T09:23:45.574Z"
+    "converted_at": "2026-12-11T17:49:40.092Z"
   },
   "_comments": "--- Honorias data table for [[WARFRAME]] titles.\n-- @module Honorias/data\n-- \n-- Entries from the Public Export currently not implemented or not discovered yet\n-- /Lotus/Types/Items/Titles/IncarnonMasteryTitle\n-- /Lotus/Types/Items/Titles/RailjackAshTitle\n-- /Lotus/Types/Items/Titles/RailjackGarudaTitle\n-- /Lotus/Types/Items/Titles/RememberTogetherTitle\n\t--[\"Conquera\"] = {\n\t--\t_IgnoreEntry = true,\n\t--\tName = \"Conquera\",\n\t--\tLink = \"Conquera\",\n\t--\tDescription = \"?\",\n\t--\tPosition = \"?\",\n\t--\tIntroduced = \"44\", -- currently, 44 is is the version where is was added to the PE\n\t--\tInternalName = \"/Lotus/Types/Items/Titles/ConqueraTitle\",\n\t--\tCodexSecret = false,\n\t--\tExcludeFromCodex = true,\n\t--\tTags = { \"Hidden\" },\n\t--},\n\t--[\"Moon Devourer\"] = {\n\t--\tName = \"Moon Devourer\",\n\t--\tLink = \"Moon Devourer\",\n\t--\tIntroduced = \"44\",-- currently, 44 is is the version where is was added to the PE\n\t--\tInternalName = \"/Lotus/Types/Items/Titles/MoonDevourerTitle\",\n\t--[\"Railmaker\"] = {\n\t--\tName = \"Railmaker\",\n\t--\tLink = \"Railmaker\",\n\t--\tInternalName = \"/Lotus/Types/Items/Titles/RailmakerTitle\",\n\t--[\"Taubound\"] = {\n\t--\tName = \"Taubound\",\n\t--\tLink = \"Taubound\",\n\t--\tInternalName = \"/Lotus/Types/Items/Titles/RoadToTauTitle\",",
   "Queen of Duviri": {
@@ -819,11 +819,25 @@
     "Name": "The Haunted",
     "Position": "Suffix",
     "Tags": [
-      "Baro Ki'Teer",
-      "Miscellaneous"
+      "Event"
     ],
     "Introduced": "44.1.4.1",
     "InternalName": "/Lotus/Types/Items/Titles/EvilBaroTitle",
+    "CodexSecret": false
+  },
+  "The Moon Killer": {
+    "Link": "The Moon Killer",
+    "Price": {
+      "Moonflesh": "175"
+    },
+    "ExcludeFromCodex": true,
+    "Name": "The Moon Killer",
+    "Position": "Suffix",
+    "Tags": [
+      "Event"
+    ],
+    "Introduced": "44.1.2",
+    "InternalName": "/Lotus/Types/Items/Titles/MoonfleshTitle",
     "CodexSecret": false
   },
   "Perigone": {
@@ -854,22 +868,6 @@
     "InternalName": "/Lotus/Types/Items/Titles/MR22Title",
     "CodexSecret": true
   },
-  "The Moon Killer": {
-    "Link": "The Moon Killer",
-    "Price": {
-      "Moonflesh": "175"
-    },
-    "ExcludeFromCodex": true,
-    "Name": "The Moon Killer",
-    "Position": "Suffix",
-    "Tags": [
-      "Praghasa",
-      "Event"
-    ],
-    "Introduced": "44.1.2",
-    "InternalName": "/Lotus/Types/Items/Titles/MoonfleshTitle",
-    "CodexSecret": false
-  },
   "The Legend Of The Void": {
     "Description": "{{text||Prove yourself worthy.|hover=Obtain the Neote Rapier Skin.}}",
     "Link": "The Legend Of The Void",
@@ -896,6 +894,19 @@
     ],
     "Introduced": "44",
     "InternalName": "/Lotus/Types/Items/Titles/NarinTitle",
+    "CodexSecret": true
+  },
+  "The Demolitionist": {
+    "Description": "Kill 10 or more enemies with a single explosion.",
+    "Link": "The Demolitionist",
+    "ExcludeFromCodex": true,
+    "Name": "The Demolitionist",
+    "Position": "Prefix",
+    "Tags": [
+      "Miscellaneous"
+    ],
+    "Introduced": "43.5",
+    "InternalName": "/Lotus/Types/Items/Titles/KaboomTitle",
     "CodexSecret": true
   },
   "Executive Overrider": {
@@ -951,17 +962,19 @@
     "InternalName": "/Lotus/Types/Items/Titles/DateAmirTitle",
     "CodexSecret": true
   },
-  "The Demolitionist": {
-    "Description": "Kill 10 or more enemies with a single explosion.",
-    "Link": "The Demolitionist",
+  "Clionadh": {
+    "Link": "Clionadh",
+    "Price": {
+      "Javlok Capacitor": "50"
+    },
     "ExcludeFromCodex": true,
-    "Name": "The Demolitionist",
+    "Name": "Clionadh",
     "Position": "Prefix",
     "Tags": [
-      "Miscellaneous"
+      "Roathe"
     ],
-    "Introduced": "43.5",
-    "InternalName": "/Lotus/Types/Items/Titles/KaboomTitle",
+    "Introduced": "44",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/BansheeDeluxeTitle",
     "CodexSecret": true
   },
   "Lamenting One": {
@@ -996,19 +1009,18 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleFerrite",
     "CodexSecret": true
   },
-  "Clionadh": {
-    "Link": "Clionadh",
-    "Price": {
-      "Javlok Capacitor": "50"
-    },
+  "Tried and True": {
+    "_IgnoreEntry": true,
+    "Description": "Obtained from having completed both the [[Law of Retribution]] and [[Jordas Verdict]] Trials.",
+    "Link": "Tried and True",
     "ExcludeFromCodex": true,
-    "Name": "Clionadh",
-    "Position": "Prefix",
+    "Name": "Tried and True",
+    "Position": "Suffix",
     "Tags": [
-      "Roathe"
+      "Trials"
     ],
     "Introduced": "44",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/BansheeDeluxeTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/AllLegacyTrialsTitle",
     "CodexSecret": true
   },
   "Head Cracker": {
@@ -1027,18 +1039,18 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/FrumentariusTitle",
     "CodexSecret": true
   },
-  "Tried and True": {
+  "The Final Verdict": {
     "_IgnoreEntry": true,
-    "Description": "Obtained from having completed both the [[Law of Retribution]] and [[Jordas Verdict]] Trials.",
-    "Link": "Tried and True",
+    "Description": "Obtained from having completed the [[Jordas Verdict]] Trial.",
+    "Link": "The Final Verdict",
     "ExcludeFromCodex": true,
-    "Name": "Tried and True",
+    "Name": "The Final Verdict",
     "Position": "Suffix",
     "Tags": [
       "Trials"
     ],
     "Introduced": "44",
-    "InternalName": "/Lotus/Types/Items/Titles/AllLegacyTrialsTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/GolemTrialsTitle",
     "CodexSecret": true
   },
   "Spore Bearer": {
@@ -1070,18 +1082,18 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleHarrowChasisBlueprint",
     "CodexSecret": true
   },
-  "The Final Verdict": {
+  "Vay Hek's Nightmare": {
     "_IgnoreEntry": true,
-    "Description": "Obtained from having completed the [[Jordas Verdict]] Trial.",
-    "Link": "The Final Verdict",
+    "Description": "Obtained from having completed the Nightmare [[Law of Retribution]] Trial.",
+    "Link": "Vay Hek's Nightmare",
     "ExcludeFromCodex": true,
-    "Name": "The Final Verdict",
+    "Name": "Vay Hek's Nightmare",
     "Position": "Suffix",
     "Tags": [
       "Trials"
     ],
     "Introduced": "44",
-    "InternalName": "/Lotus/Types/Items/Titles/GolemTrialsTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/GrineerNightmareTrialsTitle",
     "CodexSecret": true
   },
   "Zenurik Vanguard": {
@@ -1169,18 +1181,18 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleCaliban",
     "CodexSecret": true
   },
-  "Vay Hek's Nightmare": {
+  "Retributor": {
     "_IgnoreEntry": true,
-    "Description": "Obtained from having completed the Nightmare [[Law of Retribution]] Trial.",
-    "Link": "Vay Hek's Nightmare",
+    "Description": "Obtained from having completed the [[Law of Retribution]] Trial.",
+    "Link": "Retributor",
     "ExcludeFromCodex": true,
-    "Name": "Vay Hek's Nightmare",
-    "Position": "Suffix",
+    "Name": "Retributor",
+    "Position": "Prefix",
     "Tags": [
       "Trials"
     ],
     "Introduced": "44",
-    "InternalName": "/Lotus/Types/Items/Titles/GrineerNightmareTrialsTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/GrineerTrialsTitle",
     "CodexSecret": true
   },
   "Madurai Vanguard": {
@@ -1197,20 +1209,6 @@
     ],
     "Introduced": "41",
     "InternalName": "/Lotus/Types/Items/Titles/MaduraiFocusHoarderTitle",
-    "CodexSecret": true
-  },
-  "Retributor": {
-    "_IgnoreEntry": true,
-    "Description": "Obtained from having completed the [[Law of Retribution]] Trial.",
-    "Link": "Retributor",
-    "ExcludeFromCodex": true,
-    "Name": "Retributor",
-    "Position": "Prefix",
-    "Tags": [
-      "Trials"
-    ],
-    "Introduced": "44",
-    "InternalName": "/Lotus/Types/Items/Titles/GrineerTrialsTitle",
     "CodexSecret": true
   },
   "Butterfingers": {
@@ -1239,6 +1237,19 @@
     "InternalName": "/Lotus/Types/Items/Titles/KillPhoridTitle",
     "CodexSecret": true
   },
+  "Busy Monologuing": {
+    "Description": "{{text||Collect a special piece of loot in [[Fables & Frontiers]].|hover=Obtain Commander Nach's Monologuing Head on Day 3.}}",
+    "Link": "Busy Monologuing",
+    "ExcludeFromCodex": true,
+    "Name": "Busy Monologuing",
+    "Position": "Suffix",
+    "Tags": [
+      "KIM"
+    ],
+    "Introduced": "43.5",
+    "InternalName": "/Lotus/Types/Items/Titles/AmirCampaignLootTitle",
+    "CodexSecret": true
+  },
   "Tenens": {
     "Description": "Awarded for completing the Tenens IX Sporoi challenge.",
     "Link": "Tenens",
@@ -1253,17 +1264,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/MedalRank9Title",
     "CodexSecret": true
   },
-  "Busy Monologuing": {
-    "Description": "{{text||Collect a special piece of loot in [[Fables & Frontiers]].|hover=Obtain Commander Nach's Monologuing Head on Day 3.}}",
-    "Link": "Busy Monologuing",
+  "Legally Distinct": {
+    "Description": "{{text||Annoy Amir a great many times.|hover=Ring the bell to summon Amir numerous times. Each ring after the first randomly gives 3, 4, or 5 points, requires 1337 points.}}",
+    "Link": "Legally Distinct",
     "ExcludeFromCodex": true,
-    "Name": "Busy Monologuing",
-    "Position": "Suffix",
+    "Name": "Legally Distinct",
+    "Position": "Prefix",
     "Tags": [
-      "KIM"
+      "Miscellaneous"
     ],
     "Introduced": "43.5",
-    "InternalName": "/Lotus/Types/Items/Titles/AmirCampaignLootTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/AmirCampaignAnnoyTitle",
     "CodexSecret": true
   },
   "Naramon Vanguard": {
@@ -1298,19 +1309,6 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleAscarisPrime",
     "CodexSecret": true
   },
-  "Legally Distinct": {
-    "Description": "{{text||Annoy Amir a great many times.|hover=Ring the bell to summon Amir numerous times. Each ring after the first randomly gives 3, 4, or 5 points, requires 1337 points.}}",
-    "Link": "Legally Distinct",
-    "ExcludeFromCodex": true,
-    "Name": "Legally Distinct",
-    "Position": "Prefix",
-    "Tags": [
-      "Miscellaneous"
-    ],
-    "Introduced": "43.5",
-    "InternalName": "/Lotus/Types/Items/Titles/AmirCampaignAnnoyTitle",
-    "CodexSecret": true
-  },
   "Pas de Deux": {
     "Description": "Awarded for completing all 21 floors of [[The Descendia]] as [[Wisp]].",
     "Link": "Pas de Deux",
@@ -1338,6 +1336,22 @@
     ],
     "Introduced": "41",
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleVoruna",
+    "CodexSecret": true
+  },
+  "Seeker of Truth": {
+    "Description": "Purchased from the [[Arbiters of Hexis]] at Rank 5 for {{sc|5000}}.",
+    "Link": "Seeker of Truth",
+    "Price": {
+      "sc": "5,000"
+    },
+    "ExcludeFromCodex": true,
+    "Name": "Seeker of Truth",
+    "Position": "Prefix",
+    "Tags": [
+      "Syndicate"
+    ],
+    "Introduced": "42",
+    "InternalName": "/Lotus/Types/Items/Titles/ArbitersOfHexisTitle",
     "CodexSecret": true
   },
   "Orb Liquidator": {
@@ -1421,22 +1435,6 @@
     "InternalName": "/Lotus/Types/Items/Titles/DanteDescendiaTitle",
     "CodexSecret": true
   },
-  "The Mad King": {
-    "Description": "",
-    "Link": "The Mad King",
-    "Price": {
-      "Thrax Plasm": "1,000"
-    },
-    "ExcludeFromCodex": true,
-    "Name": "The Mad King",
-    "Position": "Prefix",
-    "Tags": [
-      "Roathe"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleThraxPlasm",
-    "CodexSecret": true
-  },
   "Was Never Here": {
     "Description": "Destroy 150 Security Cameras.",
     "Link": "Was Never Here",
@@ -1448,6 +1446,22 @@
     ],
     "Introduced": "43.5",
     "InternalName": "/Lotus/Types/Items/Titles/TheCameraAdds100Title",
+    "CodexSecret": true
+  },
+  "Voyager": {
+    "Description": "",
+    "Link": "Voyager",
+    "Price": {
+      "Asterite": "5,000"
+    },
+    "ExcludeFromCodex": true,
+    "Name": "Voyager",
+    "Position": "Suffix",
+    "Tags": [
+      "Roathe"
+    ],
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleRailjack",
     "CodexSecret": true
   },
   "Sage": {
@@ -1507,20 +1521,20 @@
     "InternalName": "/Lotus/Types/Items/Titles/DateQuincyTitle",
     "CodexSecret": true
   },
-  "Voyager": {
+  "Vazarin Vanguard": {
     "Description": "",
-    "Link": "Voyager",
+    "Link": "Vazarin Vanguard",
     "Price": {
-      "Asterite": "5,000"
+      "Focus": "5,000,000"
     },
     "ExcludeFromCodex": true,
-    "Name": "Voyager",
-    "Position": "Suffix",
+    "Name": "Vazarin Vanguard",
+    "Position": "Prefix",
     "Tags": [
-      "Roathe"
+      "Focus"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleRailjack",
+    "InternalName": "/Lotus/Types/Items/Titles/VazarinFocusHoarderTitle",
     "CodexSecret": true
   },
   "The God Above Knowledge": {
@@ -1555,22 +1569,6 @@
     "InternalName": "/Lotus/Types/Items/Titles/UnairuFocusHoarderTitle",
     "CodexSecret": true
   },
-  "Vazarin Vanguard": {
-    "Description": "",
-    "Link": "Vazarin Vanguard",
-    "Price": {
-      "Focus": "5,000,000"
-    },
-    "ExcludeFromCodex": true,
-    "Name": "Vazarin Vanguard",
-    "Position": "Prefix",
-    "Tags": [
-      "Focus"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/VazarinFocusHoarderTitle",
-    "CodexSecret": true
-  },
   "Tiger": {
     "Description": "Reach Mastery Rank 19.",
     "Link": "Tiger",
@@ -1583,22 +1581,6 @@
     "Rank": 7,
     "Introduced": "42",
     "InternalName": "/Lotus/Types/Items/Titles/MR19Title",
-    "CodexSecret": true
-  },
-  "Demoness": {
-    "Description": "",
-    "Link": "Demoness",
-    "Price": {
-      "Maphica": 20
-    },
-    "ExcludeFromCodex": true,
-    "Name": "Demoness",
-    "Position": "Prefix",
-    "Tags": [
-      "Roathe"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleMaphica",
     "CodexSecret": true
   },
   "Ticker's Angel": {
@@ -1615,6 +1597,22 @@
     ],
     "Introduced": "41",
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleDebtBond",
+    "CodexSecret": true
+  },
+  "Demoness": {
+    "Description": "",
+    "Link": "Demoness",
+    "Price": {
+      "Maphica": 20
+    },
+    "ExcludeFromCodex": true,
+    "Name": "Demoness",
+    "Position": "Prefix",
+    "Tags": [
+      "Roathe"
+    ],
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleMaphica",
     "CodexSecret": true
   },
   "Conscience Painter": {
@@ -1726,6 +1724,22 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleNavCoordinates",
     "CodexSecret": true
   },
+  "The Mad King": {
+    "Description": "",
+    "Link": "The Mad King",
+    "Price": {
+      "Thrax Plasm": "1,000"
+    },
+    "ExcludeFromCodex": true,
+    "Name": "The Mad King",
+    "Position": "Prefix",
+    "Tags": [
+      "Roathe"
+    ],
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleThraxPlasm",
+    "CodexSecret": true
+  },
   "Wave Rider": {
     "Description": "Complete every [[K-Drive Race]] in Orb Vallis.",
     "Link": "Wave Rider",
@@ -1755,20 +1769,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleArgon",
     "CodexSecret": true
   },
-  "Seeker of Truth": {
-    "Description": "Purchased from the [[Arbiters of Hexis]] at Rank 5 for {{sc|5000}}.",
-    "Link": "Seeker of Truth",
-    "Price": {
-      "sc": "5,000"
-    },
+  "Hey Kiddo": {
+    "Description": "Awarded for completing the Quest '[[Tau (Quest)|Tau]]'.",
+    "Link": "Hey Kiddo",
     "ExcludeFromCodex": true,
-    "Name": "Seeker of Truth",
+    "Name": "Hey Kiddo",
     "Position": "Prefix",
     "Tags": [
-      "Syndicate"
+      "Quest"
     ],
-    "Introduced": "42",
-    "InternalName": "/Lotus/Types/Items/Titles/ArbitersOfHexisTitle",
+    "Introduced": "45",
+    "InternalName": "",
     "CodexSecret": true
   },
   "Doctor": {

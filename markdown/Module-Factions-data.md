@@ -1,7 +1,7 @@
 ---
 title: "Module:Factions/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Factions/data"
-wiki_timestamp: "2026-12-10T03:01:30Z"
+wiki_timestamp: "2026-12-11T16:31:18Z"
 ---
 
 Database for [WARFRAME](/w/WARFRAME "WARFRAME")'s [Factions](/w/Factions "Factions").
@@ -366,7 +366,7 @@ return {
 		Name = "Garuda"
 	},
 	["Cleaving Glaive"] = {
-		Description = "Faction Description",
+		Description = "The last clan of Dazannah to follow the Old Ways. They protect the last surviving World-Seeder and its Oasis from the greed of Fornax and the brutality of the Sump.",
 		Image = "CleavingGlaiveSyndicate(xWhite).png",
 		Introduced = "45",
 		Link = "Cleaving Glaive",
@@ -378,6 +378,20 @@ return {
 		Introduced = "45",
 		Link = "Fornax Alliance",
 		Name = "Fornax Alliance",
+	},
+	["Sump Dazannah"] = {
+		Description = "Determined to lay claim to all of Perita, the brutal clans of Sump Dazannah are known for maintaining the most draconian traditions of their Dax ancestors. They hoard the moon's supply of Lashali — the precursor to Bloom — allowing them to trade with Fornax and feed its addiction.",
+		Image = "SumpIcon.png",
+		Introduced = "45",
+		Link = "Sump Dazannah",
+		Name = "Sump Dazannah",
+	},
+	["Fornax Drowners"] = {
+		Description = "The Hunra's cartel, a motley mishmash of knucklebusters and lackeys with nothing to lose. These aren't the Sentients you're used to back home, so don't get cocky when confronting them. Especially when the black rain begins to fall.",
+		Image = "FornaxDrownersIcon.png",
+		Introduced = "45",
+		Link = "Fornax Drowners",
+		Name = "Fornax Drowners",
 	}
 }
 ```

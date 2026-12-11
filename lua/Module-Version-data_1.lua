@@ -19352,6 +19352,18 @@ local Versions = {
 		ArchiveDate = "[PH]",
 		Timestamp = 1796854049,
 	},
+	{
+		Name = "Hotfix 45.0.2",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.2",
+		Aliases = { "45.0.2" },
+		ShortName = "H45.0.2",
+		Date = "2026-12-10",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1535935-tau-hotfix-4502/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1796940755
+	},
 }
 
 -- Building additional indexes from data

@@ -1,7 +1,7 @@
 ---
 title: "Module:Missions/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Missions/data"
-wiki_timestamp: "2026-11-15T00:35:57Z"
+wiki_timestamp: "2026-12-11T14:39:23Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Some junctions have moved around. Reflect on node progression changes. E.g. Plut
 
 Database of [Star Chart](/w/Star_Chart "Star Chart") mission nodes.
 
-:   *Last updated: Sun, 15 Nov 2026 00:35:57 +0000 (UTC) by [User:Sparrows413](/w/User:Sparrows413 "User:Sparrows413") ([change log](https://wiki.warframe.com/w/Module:Missions/data?diff=0))*
+:   *Last updated: Fri, 11 Dec 2026 14:39:23 +0000 (UTC) by [User:ThetrueOzon](/w/User:ThetrueOzon "User:ThetrueOzon") ([change log](https://wiki.warframe.com/w/Module:Missions/data?diff=0))*
 
 ## Contents
 
@@ -216,7 +216,10 @@ local MissionData = {
 		["The Murmur"] = "MurmurIcon.png",
 		["Scaldra"] = "ScaldraIcon.png",
 		["Techrot"] = "TechrotIcon.png",
-		["Duviri"] = "DuviriIcon.png"
+		["Duviri"] = "DuviriIcon.png",
+		["Fornax Drowners"] = "FornaxDrownersIcon.png",
+		["Sump Dazannah"] = "SumpDazannahIcon.png",
+		
 	},
 	["RegionResources"] = {
 		Mercury = { "Ferrite", "Polymer Bundle", "Morphics", "Detonite Ampule" },
@@ -239,6 +242,8 @@ local MissionData = {
 		['Höllvania'] = { "Höllvanian Pitchweave Fragment", "Experimental Arc-Relay", "Efervon Sample", "Techrot Chitin", "Techrot Motherboard"},
 		["Kuva Fortress"] = { "Salvage", "Circuits", "Neural Sensors", "Detonite Ampule" },
 		["Zariman Ten Zero"] = { "Ferrite", "Alloy Plate", "Voidgel Orb", "Entrati Lanthorn" },
+		["Fornax"] = { "Chimeric Distillate", "Chips", "Hive-Drowned Core", "Hydraulystic Fluid", "Lastbloom Signet", "Sentient Vitalizer", "Universal Amniotika" },
+		["Perita"] = { "Distilled Lashali" },
 	},
 	["MissionTypes"] = {
 		Assassination = {
@@ -730,6 +735,62 @@ local MissionData = {
 			Introduced = "42",
 			InternalName = "MT_PAINT_FLOOD",
 			IsEndless = false
+		},
+		["Racket"] = {
+			Name = "Racket",
+			Link = "Racket",
+			Index = 47,
+			Introduced = "45",
+			InternalName = "MT_RACKET",
+			IsEndless = true
+		},
+		["Mayhem"] = {
+			Name = "Mayhem",
+			Link = "Mayhem",
+			Index = 49,
+			Introduced = "45",
+			InternalName = "MT_MAYHEM",
+			IsEndless = true
+		},
+		["Sandstorm Survival"] = {
+			Name = "Sandstorm Survival",
+			Link = "Sandstorm Survival",
+			Index = 8,
+			Introduced = "45",
+			InternalName = "MT_SURVIVAL",
+			IsEndless = true
+		},
+		["Harvest"] = {
+			Name = "Harvest",
+			Link = "Harvest",
+			Index = 8,
+			Introduced = "45",
+			InternalName = "MT_DEFENSE",
+			IsEndless = true
+		},
+		["Engineer Defense"] = {
+			Name = "Engineer Defense",
+			Link = "Engineer Defense",
+			Index = 9,
+			Introduced = "45",
+			InternalName = "MT_MOBILE_DEFENSE",
+			IsEndless = false
+		},
+		["Convoy"] = {
+			Name = "Convoy",
+			Link = "Convoy",
+			Index = 48,
+			Introduced = "45",
+			InternalName = "MT_CONVOY_DEFENSE",
+			IsEndless = true
+		},
+		["Nightwalk"] = {
+			Name = "Nightwalk",
+			Link = "Nightwalk",
+			Index = 51,
+			Introduced = "45",
+			InternalName = "MT_NIGHT_WALK",
+			IsEndless = true
 		}
 	},
 	-- Gameplay modifiers or unique gameplay objectives within a particular the mission type
@@ -1361,6 +1422,26 @@ local MissionData = {
 		{ Name = "Recall: Dactolyst", Link = "The Perita Rebellion", Image = "Tau12MinOkokin.png", Planet = "Dark Refractory", Type = "The Perita Rebellion", Quotes = "The Perita Rebellion/Quotes", Tileset = "Perita", Enemy = "Anarchs", MinLevel = 65, MaxLevel = 70, DropTableAlias = "Recall: Dactolyst", MasteryExp = 0, InternalName = "SolNode251", Introduced = "41", Requirements = "Must have [[The Old Peace]] completed to access", IsTracked = true, Boss = "Dactolyst", Pic = "Dactolyst.png" },
 		{ Name = "Recall: Prime Vanguard", Link = "The Perita Rebellion", Image = "Tau12MinPeople.png", Planet = "Dark Refractory", Type = "The Perita Rebellion", Quotes = "The Perita Rebellion/Quotes", Tileset = "Perita", Enemy = "Anarchs", MinLevel = 65, MaxLevel = 70, DropTableAlias = "Recall: Prime Vanguard", MasteryExp = 0, InternalName = "SolNode252", Introduced = "41", Requirements = "Must have [[The Old Peace]] completed to access", IsTracked = true, Boss = "Prime Vanguard" },
 		{ Name = "The Guilty", Link = "The Guilty", Image = "PeritaHardModeImageWide.png", Planet = "Dark Refractory", Type = "The Guilty", Quotes = "The Guilty/Quotes", Tileset = "Perita", Enemy = "Anarchs", MinLevel = 165, MaxLevel = 170, DropTableAlias = "The Guilty", MasteryExp = 0, InternalName = "SolNode257", Introduced = "42", Requirements = "", IsTracked = true },
+
+		-- Fornax
+		{ Name = "Spy (Fornax)", Link = "Spy (Fornax)", Planet = "Fornax", Type = "Spy", Quotes = "Spy/Quotes", Tileset = "Fornax", Enemy = "Fornax Drowners", MinLevel = 70, MaxLevel = 75, DropTableAlias = "", MasteryExp = 1000, InternalName = "", Introduced = "45", NextNodes = {}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Racket (Fornax)", Link = "Racket (Fornax)", Planet = "Fornax", Type = "Racket", Quotes = "Racket/Quotes", Tileset = "Fornax", Enemy = "Fornax Drowners", MinLevel = 70, MaxLevel = 75, DropTableAlias = "", MasteryExp = 1000, InternalName = "", Introduced = "45", NextNodes = {}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Assassination (Fornax)", Link = "Assassination (Fornax)", Planet = "Fornax", Type = "Assassination", Quotes = "Assassination/Quotes", Tileset = "Fornax", Enemy = "Fornax Drowners", MinLevel = 70, MaxLevel = 75, DropTableAlias = "", MasteryExp = 1000, InternalName = "", Introduced = "45", NextNodes = {}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Mayhem (Fornax)", Link = "Mayhem (Fornax)", Planet = "Fornax", Type = "Mayhem", Quotes = "Mayhem/Quotes", Tileset = "Fornax", Enemy = "Fornax Drowners", MinLevel = 70, MaxLevel = 75, DropTableAlias = "", MasteryExp = 1000, InternalName = "", Introduced = "45", NextNodes = {}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Void Cascade (Fornax)", Link = "Void Cascade (Fornax)", Planet = "Fornax", Type = "Void Cascade", Quotes = "Void Cascade/Quotes", Tileset = "Fornax", Enemy = "Fornax Drowners", MinLevel = 70, MaxLevel = 75, DropTableAlias = "", MasteryExp = 1000, InternalName = "", Introduced = "45", NextNodes = {}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Survival (Fornax)", Link = "Survival (Fornax)", Planet = "Fornax", Type = "Survival", Quotes = "Survival/Quotes", Tileset = "Fornax", Enemy = "Fornax Drowners", MinLevel = 70, MaxLevel = 75, DropTableAlias = "", MasteryExp = 1000, InternalName = "", Introduced = "45", NextNodes = {}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Lastbloom Lounge", Link = "Lastbloom Lounge", Planet = "Fornax", Type = "Hub", Quotes = "Lastbloom Lounge/Quotes", Tileset = "Fornax", Enemy = "Fornax Alliance", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "", Introduced = "45", Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
+		{ Name = "Manifold 90-BF", Link = "Manifold 90-BF", Planet = "Fornax", Type = "Hub", Quotes = "Manifold 90-BF/Quotes", Tileset = "Fornax", Enemy = "Fornax Alliance", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "", Introduced = "45", Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
+		{ Name = "Elder Rustgarden", Link = "Elder Rustgarden", Planet = "Fornax", Type = "Hub", Quotes = "Elder Rustgarden/Quotes", Tileset = "Fornax", Enemy = "Fornax Alliance", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "", Introduced = "45", Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
+
+		-- Perita
+		{ Name = "Olivine", Link = "Olivine", Planet = "Perita", Type = "Exterminate", Quotes = "Exterminate/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaExterminate", MasteryExp = 1000, InternalName = "TauNode151", Introduced = "45", NextNodes = {"World-Seeder Oasis"}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "World-Seeder Oasis", Link = "World-Seeder Oasis", Planet = "Perita", Type = "Hub", Quotes = "World-Seeder Oasis/Quotes", Tileset = "Perita", Enemy = "Cleaving Glaive", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "PeritaHub", Introduced = "45", NextNodes = {"Ooid"}, PreviousNodes = {"Olivine"}, Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
+		{ Name = "Ooid", Link = "Ooid", Planet = "Perita", Type = "Sandstorm Survival", Quotes = "Sandstorm Survival/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaSandstormSurvival", MasteryExp = 1000, InternalName = "TauNode152", Introduced = "45", NextNodes = {"Coral"}, PreviousNodes = {"World-Seeder Oasis"}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Coral", Link = "Coral", Planet = "Perita", Type = "Harvest", Quotes = "Harvest/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaHarvest", MasteryExp = 1000, InternalName = "TauNode155", Introduced = "45", NextNodes = {"Silica"}, PreviousNodes = {"Ooid"}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Silica", Link = "Silica", Planet = "Perita", Type = "Engineer Defense", Quotes = "Engineer Defense/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaEngineerDefense", MasteryExp = 1000, InternalName = "TauNode154", Introduced = "45", NextNodes = {"Basalt"}, PreviousNodes = {"Coral"}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Basalt", Link = "Basalt", Planet = "Perita", Type = "Convoy", Quotes = "Convoy/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "", MasteryExp = 1000, InternalName = "TauNode156", Introduced = "45", NextNodes = {"Garnet"}, PreviousNodes = {"Silica"}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Garnet", Link = "Garnet", Planet = "Perita", Type = "Assassination", Quotes = "Assassination/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaAssassination", MasteryExp = 1000, InternalName = "TauNode153", Introduced = "45", NextNodes = {}, PreviousNodes = {"Basalt"}, IsTracked = true, CreditsReward = 7900 },
 
 		-- Empyrean
 		{ Name = "Technocyte Coda Concert", Link = "Technocyte Coda", Planet = "Earth Proxima", Type = "Assassination", Quotes = "Assassination/Quotes", Tileset = "Technocyte Coda Stadium", Enemy = "Techrot", MinLevel = 100, MaxLevel = 100, FighterMinLevel = 20, FighterMaxLevel = 30, MaxFighters = 0, MaxCrewships = 0, Objectives = 0, Drops = {}, MasteryExp = 0, InternalName = "CrewBattleNode559", IsHidden = true, Introduced = "38.5", IsRailjack = true, Requirements = "Must complete [[The Hex (Quest)|The Hex]] quest to access and active [[Technocyte Coda]]." },

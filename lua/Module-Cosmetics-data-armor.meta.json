@@ -1,12 +1,12 @@
 {
   "page": "Module:Cosmetics/data/armor",
-  "wiki_timestamp": "2026-12-09T23:30:22Z",
-  "extracted_at": "2026-12-10T16:34:32.846788+00:00",
+  "wiki_timestamp": "2026-12-10T19:05:09Z",
+  "extracted_at": "2026-12-11T17:49:13.577906+00:00",
   "lua_files": [
     "Module-Cosmetics-data-armor_0.lua"
   ],
   "lua_block_count": 1,
-  "file_size": 221007,
+  "file_size": 221004,
   "comment_count": 2,
   "status": "success"
 }
