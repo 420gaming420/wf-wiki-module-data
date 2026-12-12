@@ -1,14 +1,14 @@
 {
   "page": "Module:Maximization/data",
-  "wiki_timestamp": "2026-12-06T22:42:49Z",
-  "extracted_at": "2026-12-07T11:10:39.522189+00:00",
+  "wiki_timestamp": "2026-12-11T17:49:03Z",
+  "extracted_at": "2026-12-12T16:41:04.999714+00:00",
   "lua_files": [
     "Module-Maximization-data_0.lua",
     "Module-Maximization-data_1.lua",
     "Module-Maximization-data_2.lua"
   ],
   "lua_block_count": 3,
-  "file_size": 237299,
-  "comment_count": 80,
+  "file_size": 240251,
+  "comment_count": 81,
   "status": "success"
 }

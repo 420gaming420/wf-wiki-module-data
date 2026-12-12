@@ -1,7 +1,7 @@
 ---
 title: "Module:Arcane/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Arcane/data"
-wiki_timestamp: "2026-11-21T02:03:16Z"
+wiki_timestamp: "2026-12-12T02:11:37Z"
 ---
 
 Database of [Arcane Enhancements](/w/Arcane_Enhancement "Arcane Enhancement").
@@ -13,7 +13,7 @@ Database of [Arcane Enhancements](/w/Arcane_Enhancement "Arcane Enhancement").
   + [2.1 Checking for required keys](#Checking_for_required_keys)
   + [2.2 Validating data types of values](#Validating_data_types_of_values)
 
-:   *Last updated: Sat, 21 Nov 2026 02:03:16 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Arcane/data?diff=0))*
+:   *Last updated: Sat, 12 Dec 2026 02:11:37 +0000 (UTC) by [User:Quettahertz](/w/User:Quettahertz?action=edit&redlink=1 "User:Quettahertz (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Arcane/data?diff=0))*
 
 ## Arcane Entry Schema
 
@@ -196,6 +196,20 @@ return {
 			Rarity = "Uncommon",
 			Type = "Warframe",
 			UpgradeTypes = { "WEAPON_DAMAGE_AMOUNT", "GAMEPLAY_FREE_REVIVE_COUNT" }
+		},
+		["Arcane Barricade"] = {
+			CodexSecret = false,
+			Description = "While Exalted Weapon is equipped: Set Damage Reduction to 70%. Ignores other sources of Damage Reduction.",
+			Dissolution = 24, -- confirmar con BREAK DOWN
+			Icon = "ArcaneBarricade64x.png",
+			Image = "ArcaneBarricade.png",
+			Introduced = "45",
+			IsRefreshable = true,
+			Link = "Arcane Barricade",
+			MaxRank = 5,
+			Name = "Arcane Barricade",
+			Rarity = "Rare",
+			Type = "Warframe",
 		},
 		["Arcane Barrier"] = {
 			CodexSecret = true,
@@ -469,6 +483,20 @@ return {
 			Type = "Warframe",
 			--UpgradeTypes = { "" }
 		},
+		["Arcane Excision"] = {
+			CodexSecret = false,
+			Description = "On Ability Slash Damage: Gain +12% Health Regeneration/s for 6s.",
+			Dissolution = 24, -- confirmar con BREAK DOWN
+			Icon = "ArcaneExcision64x.png",
+			Image = "ArcaneExcision.png",
+			Introduced = "45",
+			IsRefreshable = true,
+			Link = "Arcane Excision",
+			MaxRank = 5,
+			Name = "Arcane Excision",
+			Rarity = "Rare",
+			Type = "Warframe",
+		},
 		["Arcane Expertise"] = {
 			CodexSecret = true,
 			Description = "100% of Ability Strength modifiers are also applied to Max Shields.",
@@ -502,6 +530,20 @@ return {
 			Rarity = "Rare",
 			Type = "Warframe",
 			UpgradeTypes = { "WEAPON_MELEE_DAMAGE", "GAMEPLAY_FREE_REVIVE_COUNT" }
+		},
+		["Arcane Glacier"] = {
+			CodexSecret = false,
+			Description = "On Ability Cold Status: +60% Ability Damage on targets affected by Cold Status for 7s.",
+			Dissolution = 24, -- confirmar en Loid/Codex
+			Icon = "ArcaneGlacier64x.png",
+			Image = "ArcaneGlacier.png",
+			Introduced = "45",
+			IsRefreshable = true,
+			Link = "Arcane Glacier",
+			MaxRank = 5,
+			Name = "Arcane Glacier",
+			Rarity = "Rare", -- confirmar borde en tu captura: dorado = Rare
+			Type = "Warframe",
 		},
 		["Arcane Grace"] = {
 			CodexSecret = true,
@@ -638,6 +680,20 @@ return {
 			Rarity = "Uncommon",
 			Type = "Warframe",
 			UpgradeTypes = { "GAMEPLAY_FREE_REVIVE_COUNT" }
+		},
+		["Arcane Investment"] = {
+			CodexSecret = false,
+			Description = "On Energy Pickup: increases max Energy by 12, max 600.",
+			Dissolution = 24, -- confirmar con BREAK DOWN
+			Icon = "ArcaneInvestment64x.png",
+			Image = "ArcaneInvestment.png",
+			Introduced = "45",
+			IsRefreshable = true,
+			Link = "Arcane Investment",
+			MaxRank = 5,
+			Name = "Arcane Investment",
+			Rarity = "Rare",
+			Type = "Warframe",
 		},
 		["Arcane Momentum"] = {
 			CodexSecret = true,
@@ -807,6 +863,20 @@ return {
 			Type = "Warframe",
 			UpgradeTypes = { "WEAPON_DAMAGE_AMOUNT", "GAMEPLAY_FREE_REVIVE_COUNT" }
 		},
+		["Arcane Rapport"] = {
+			CodexSecret = false,
+			Description = "On Ability Blast Damage: Companion Weapon Damage increased by 300% for 5s.",
+			Dissolution = 24, -- confirmar en Loid/Codex
+			Icon = "ArcaneRapport64x.png",
+			Image = "ArcaneRapport.png",
+			Introduced = "45",
+			IsRefreshable = true,
+			Link = "Arcane Rapport",
+			MaxRank = 5,
+			Name = "Arcane Rapport",
+			Rarity = "Rare", -- confirmar borde en Codex
+			Type = "Warframe",
+		},
 		["Arcane Reaper"] = {
 			CodexSecret = false,
 			Description = "On Melee Kill:\r\n+24 Health Regen/s and +660 Armor for 10s.",
@@ -942,6 +1012,34 @@ return {
 			Rarity = "Common",
 			Type = "Warframe",
 			UpgradeTypes = { "WEAPON_FIRE_RATE", "GAMEPLAY_FREE_REVIVE_COUNT" }
+		},
+		["Arcane Thermodynamic"] = {
+			CodexSecret = false,
+			Description = "On Energy Pickup:\r\n+24% Weapon Cold Damage. Stacks up to 10x. for 20s\r\nOn Health Pickup:\r\n+24% Weapon Heat Damage. Stacks up to 10x. for 20s",
+			Dissolution = 24, -- confirmar con BREAK DOWN
+			Icon = "ArcaneThermodynamic64x.png",
+			Image = "ArcaneThermodynamic.png",
+			Introduced = "45",
+			IsRefreshable = true,
+			Link = "Arcane Thermodynamic",
+			MaxRank = 5,
+			Name = "Arcane Thermodynamic",
+			Rarity = "Rare",
+			Type = "Warframe",
+		},
+		["Arcane Transposition"] = {
+			CodexSecret = false,
+			Description = "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.",
+			Dissolution = 24, -- confirmar en Loid/Codex
+			Icon = "ArcaneTransposition64x.png",
+			Image = "ArcaneTransposition.png",
+			Introduced = "45",
+			IsRefreshable = true,
+			Link = "Arcane Transposition",
+			MaxRank = 5,
+			Name = "Arcane Transposition",
+			Rarity = "Rare",
+			Type = "Warframe",
 		},
 		["Arcane Trickery"] = {
 			CodexSecret = true,
@@ -1629,6 +1727,20 @@ return {
 			Rarity = "Common",
 			Type = "Operator" 
 		},
+		["Magus Phase"] = {
+			CodexSecret = false,
+			Description = "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
+			Dissolution = 24, -- confirmar con BREAK DOWN
+			Icon = "MagusPhase64x.png",
+			Image = "MagusPhase.png",
+			Introduced = "45",
+			IsRefreshable = false,
+			Link = "Magus Phase",
+			MaxRank = 5,
+			Name = "Magus Phase",
+			Rarity = "Rare",
+			Type = "Operator",
+		},
 		["Magus Repair"] = {
 			CodexSecret = true,
 			Description = "On Void Mode:\r\nHeal Warframes within 30m by 25% Health/s.",
@@ -1859,6 +1971,20 @@ return {
 			Rarity = "Uncommon",
 			Type = "Melee",
 		},
+		["Melee Scourge"] = {
+			CodexSecret = false,
+			Description = "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x.",
+			Dissolution = 24, -- confirmar en Loid/Codex
+			Icon = "MeleeScourge64x.png",
+			Image = "MeleeScourge.png",
+			Introduced = "45",
+			IsRefreshable = false,
+			Link = "Melee Scourge",
+			MaxRank = 5,
+			Name = "Melee Scourge",
+			Rarity = "Rare", -- confirmar borde en Codex
+			Type = "Melee",
+		},
 		["Melee Vortex"] = {
 			CodexSecret = false,
 			Description = "Kill an enemy affected by Magnetic Status for a 45% chance to pull in enemies within 18m radius",
@@ -2078,6 +2204,20 @@ return {
 			Rarity = "Rare",
 			Type = "Primary",
 			--UpgradeTypes = {  }
+		},
+		["Primary Darkshot"] = {
+			CodexSecret = false,
+			Description = "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds.",
+			Dissolution = 24, -- confirmar en Loid/Codex
+			Icon = "PrimaryDarkshot64x.png",
+			Image = "PrimaryDarkshot.png",
+			Introduced = "45",
+			IsRefreshable = true,
+			Link = "Primary Darkshot",
+			MaxRank = 5,
+			Name = "Primary Darkshot",
+			Rarity = "Rare", -- confirmar borde en Codex
+			Type = "Primary",
 		},
 		["Primary Deadhead"] = {
 			CodexSecret = true,
@@ -2309,6 +2449,20 @@ return {
 			Rarity = "Rare",
 			Type = "Secondary",
 		},
+		["Secondary Dauntless"] = {
+			CodexSecret = false,
+			Description = "Consume 18 Overguard per hit to increase weapon's base damage by 200% of consumed Overguard.",
+			Dissolution = 24, -- confirmar en Loid/Codex
+			Icon = "SecondaryDauntless64x.png",
+			Image = "SecondaryDauntless.png",
+			Introduced = "45",
+			IsRefreshable = false,
+			Link = "Secondary Dauntless",
+			MaxRank = 5,
+			Name = "Secondary Dauntless",
+			Rarity = "Rare", -- confirmar borde en Codex
+			Type = "Secondary",
+		},
 		["Secondary Deadhead"] = {
 			CodexSecret = true,
 			Description = "On Weak Point Kill:\r\n+120% Damage for 24s. Stacks up to 3x.\r\n+30% to Headshot Multiplier\r\n-50% Weapon Recoil",
@@ -2488,6 +2642,34 @@ return {
 			Name = "Secondary Surge",
 			Rarity = "Rare",
 			Type = "Secondary",
+		},
+		["Secondary Targe"] = {
+			CodexSecret = false,
+			Description = "On Shield Break: For 3s, Weak Point kills restore +48% of max Shields.",
+			Dissolution = 24, -- confirmar en Loid/Codex
+			Icon = "SecondaryTarge64x.png",
+			Image = "SecondaryTarge.png",
+			Introduced = "45",
+			IsRefreshable = true,
+			Link = "Secondary Targe",
+			MaxRank = 5,
+			Name = "Secondary Targe",
+			Rarity = "Rare", -- confirmar borde en Codex
+			Type = "Secondary",
+		},
+		["Shotgun Chipflip"] = {
+			CodexSecret = false,
+			Description = "Weak Point hits with 3 pellets: +200% Non-Weak Point Status Chance for 4s.\r\nNon-Weak Point hits with 3 pellets: +200% Weak Point Damage for 4s.",
+			Dissolution = 24, -- confirmar en Loid/Codex
+			Icon = "ShotgunChipflip64x.png",
+			Image = "ShotgunChipflip.png",
+			Introduced = "45",
+			IsRefreshable = true,
+			Link = "Shotgun Chipflip",
+			MaxRank = 5,
+			Name = "Shotgun Chipflip",
+			Rarity = "Rare", -- confirmar borde en Codex
+			Type = "Primary",
 		},
 		["Shotgun Vendetta"] = {
 			CodexSecret = false,

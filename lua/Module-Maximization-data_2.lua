@@ -431,6 +431,79 @@ local Data = {
 			{Tooltips.full('Energy', 'Stats')..' drain:', {expr='2.5 DRAIN *', suff='/s', fmt='2dec'}}
 		}
 	},
+	-- Brysko
+	["Deadman's Hand"]={
+		outs={
+			{'Card '..Tooltips.full('Electricity', 'DamageTypes')..' damage:', {expr='STR 800 %of'}},
+			{'Lightning '..Tooltips.full('Electricity', 'DamageTypes')..' damage:', {expr='STR 2000 %of'}},
+			{'Lightning '..Tooltips.full('Status Chance', 'Stats')..':', {expr='STR 200 %of', suff='%', fmt='2dec'}},
+			{'Card [[homing]] radius:', {expr='RNG 25 %of', suff='m', fmt='1dec'}},
+			{Tooltips.full('Energy', 'Stats')..' cost:', {expr='15 COST *', fmt='2dec'}}
+		}
+	},
+	['Takedown']={
+		outs={
+			{'Damage shared:', {expr='STR 50 %of 100 min', suff='%', fmt='2dec'}},
+			{'Duration:', {expr='DUR 10 %of', suff='s', fmt='2dec'}},
+			{'Field radius:', {expr='RNG 8 %of', suff='m', fmt='1dec'}},
+			{Tooltips.full('Energy', 'Stats')..' cost:', {expr='25 COST *', fmt='2dec'}}
+		}
+	},
+	['Blood Gambit']={
+		ins={
+			{name='CORECRACKER', cont='Show '..Tooltips.full('Corecracker', 'Weapons')..' values?', type='checkbox'}
+		},
+		outs={
+			{'Damage Distribution:',
+				{name='BLOOD_GAMBIT_DIST', expr='STR 50 %of 90 min', suff='%', fmt='2dec'}
+			},
+			{'[[Multishot]] bonus:', {expr='STR 150 75 CORECRACKER if %of', suff='%', fmt='2dec'}},
+			{Tooltips.full('Health', 'Stats')..' restoration:', {expr='STR 175 %of', suff='/attack'}},
+			{'Buff duration:', {expr='DUR 30 %of', suff='s', fmt='2dec'}},
+			{'Distributed '..Tooltips.full('Bleed', 'DamageTypes')..' duration:',
+				{name='BLOOD_GAMBIT_BLEED_DUR', expr='DUR 6 %of', suff='s', fmt='2dec'}
+			},
+			{Tooltips.full('Energy', 'Stats')..' cost:', {expr='50 COST *', fmt='2dec'}}
+		}
+	},
+	['Corecracker']={
+		ins={
+			{name='WEAPON_DMG_MOD', cont='[[Weapon Damage]] modifier:', type='number', default='100'},
+			{name='ELEMENT_DMG_MOD', cont='[[Elemental damage]] modifier:', type='number', default='0'},
+			{name='FACTION_DMG_MOD', cont='[[Faction damage]] modifier:', type='number', default='100'},
+		},
+		outs={
+			{Tooltips.full('Corecracker', 'Weapons')..' Primary Fire total damage:',
+				{
+					expr=[[
+						FACTION_DMG_MOD WEAPON_DMG_MOD STR 125 %of 100 - + %of 0 max
+						550 %of dupe ELEMENT_DMG_MOD %of +
+						]]
+				}
+			},
+			{'Alternate Fire direct damage:',
+				{
+					expr=[[
+						FACTION_DMG_MOD WEAPON_DMG_MOD STR 125 %of 100 - + %of 0 max
+						75 %of dupe ELEMENT_DMG_MOD %of +
+						]]
+				}
+			},
+			{'Alternate Fire radial damage:',
+				{
+					expr=[[
+						FACTION_DMG_MOD WEAPON_DMG_MOD STR 125 %of 100 - + %of 0 max
+						100 %of dupe ELEMENT_DMG_MOD %of +
+						]]
+				}
+			},
+			{'Beam '..Tooltips.full('Tau', 'DamageTypes')..' damage:', {expr='STR 7500 %of'}},
+			{'Beam targeting radius:', {expr='RNG 30 %of', suff='m', fmt='2dec'}},
+			{Tooltips.full('Energy', 'Stats')..' cost:', {expr='5 COST *', fmt='2dec'}},
+			{'Primary Fire '..Tooltips.full('Energy', 'Stats')..' cost:', {expr='5 COST *', fmt='2dec'}},
+			{'Alternate Fire '..Tooltips.full('Energy', 'Stats')..' cost:', {expr='3 COST *', suff='/shot', fmt='2dec'}}
+		}
+	},
 	-- Caliban
 	['Razor Gyre']={
 		ins={

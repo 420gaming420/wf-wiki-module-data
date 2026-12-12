@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-10T16:35:36.680Z"
+    "converted_at": "2026-12-12T16:41:27.458Z"
   },
   "_comments": "\t\t--Users = { },",
   "Tenet Tetra": {
@@ -6341,6 +6341,87 @@
       "/Lotus/Weapons/Tenno/LongGuns/PrimeZhuge/ZhugePrimeReloadFromEmptyMod"
     ]
   },
+  "Zenith": {
+    "Conclave": false,
+    "_TooltipAttackDisplay": 2,
+    "Class": "Rifle",
+    "MaxRank": 30,
+    "GripType": "",
+    "Mastery": 10,
+    "Introduced": "20.2",
+    "Polarities": [
+      "Naramon",
+      "Madurai"
+    ],
+    "Traits": [
+      "Tenno"
+    ],
+    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/LoginPrimary/SundialRifle",
+    "Slot": "Primary",
+    "Magazine": 90,
+    "Image": "Zenith.png",
+    "_RetiredDisposition": 1.1,
+    "Accuracy": 33.33,
+    "Trigger": "Auto / Semi",
+    "ExilusPolarity": "Madurai",
+    "CompatibilityTags": [
+      "ASSAULT_AMMO"
+    ],
+    "Reload": 1.6,
+    "AmmoPickup": 80,
+    "Link": "Zenith",
+    "Name": "Zenith",
+    "Attacks": [
+      {
+        "CritChance": 0.1,
+        "StatusChance": 0.34,
+        "FireRate": 10.83,
+        "MinSpread": 2,
+        "IsSilent": false,
+        "Range": 300,
+        "AmmoCost": 1,
+        "Multishot": 1,
+        "MaxSpread": 4,
+        "AttackIndex": 1,
+        "AttackName": "Auto Mode",
+        "PunchThrough": 0,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Puncture": 6,
+          "Slash": 19.5,
+          "Impact": 4.5
+        },
+        "CritMultiplier": 2
+      },
+      {
+        "CritChance": 0.35,
+        "Range": 300,
+        "FireRate": 3,
+        "Multishot": 1,
+        "AttackIndex": 2,
+        "AttackName": "Semi-Auto Mode",
+        "ShotType": "Hit-Scan",
+        "CritMultiplier": 2.5,
+        "Trigger": "Semi-Auto",
+        "AmmoCost": 3,
+        "MaxSpread": 4,
+        "Reload": 1.4,
+        "MinSpread": 2,
+        "PunchThrough": 99999,
+        "StatusChance": 0.08,
+        "IsSilent": false,
+        "Damage": {
+          "Puncture": 120,
+          "Slash": 15,
+          "Impact": 15
+        }
+      }
+    ],
+    "Family": "Zenith",
+    "AmmoMax": 540,
+    "Disposition": 1.2,
+    "AmmoType": "Primary"
+  },
   "Boar Prime": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -6589,84 +6670,120 @@
     "Disposition": 1.2,
     "CodexSecret": true
   },
-  "Zenith": {
-    "Conclave": false,
-    "_TooltipAttackDisplay": 2,
-    "Class": "Rifle",
+  "Strun": {
     "MaxRank": 30,
-    "GripType": "",
-    "Mastery": 10,
-    "Introduced": "20.2",
-    "Polarities": [
-      "Naramon",
-      "Madurai"
-    ],
+    "SellPrice": 7500,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Shotgun",
+    "IncarnonChargeGain": 1,
     "Traits": [
       "Tenno"
     ],
-    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/LoginPrimary/SundialRifle",
     "Slot": "Primary",
-    "Magazine": 90,
-    "Image": "Zenith.png",
-    "_RetiredDisposition": 1.1,
-    "Accuracy": 33.33,
-    "Trigger": "Auto / Semi",
-    "ExilusPolarity": "Madurai",
-    "CompatibilityTags": [
-      "ASSAULT_AMMO"
+    "GripType": "",
+    "Users": [
+      "Corrupted Crewman"
     ],
-    "Reload": 1.6,
-    "AmmoPickup": 80,
-    "Link": "Zenith",
-    "Name": "Zenith",
+    "Introduced": "Vanilla",
+    "Polarities": [
+      "Naramon"
+    ],
+    "ReloadStyle": "ByRound",
+    "InternalName": "/Lotus/Weapons/Tenno/Shotgun/Shotgun",
+    "Magazine": 6,
+    "Image": "Strun.png",
+    "IncarnonImage": "StrunIncarnon.png",
+    "_RetiredDisposition": 1.4,
+    "Accuracy": 4,
+    "Trigger": "Semi-Auto",
+    "ExilusPolarity": "Madurai",
+    "Mastery": 1,
+    "Reload": 3.75,
+    "AmmoPickup": 15,
+    "Link": "Strun",
+    "Name": "Strun",
     "Attacks": [
       {
-        "CritChance": 0.1,
-        "StatusChance": 0.34,
-        "FireRate": 10.83,
-        "MinSpread": 2,
+        "StatusChance": 0.05,
+        "CritChance": 0.075,
+        "FireRate": 2.5,
+        "MinSpread": 15,
         "IsSilent": false,
+        "Falloff": {
+          "EndRange": 25,
+          "Reduction": 0.4,
+          "StartRange": 12
+        },
         "Range": 300,
         "AmmoCost": 1,
-        "Multishot": 1,
-        "MaxSpread": 4,
+        "Multishot": 12,
+        "MaxSpread": 35,
         "AttackIndex": 1,
-        "AttackName": "Auto Mode",
+        "AttackName": "Normal Attack",
         "PunchThrough": 0,
         "ShotType": "Hit-Scan",
         "Damage": {
-          "Puncture": 6,
-          "Slash": 19.5,
-          "Impact": 4.5
+          "Puncture": 3.75,
+          "Slash": 7.5,
+          "Impact": 13.75
         },
-        "CritMultiplier": 2
+        "CritMultiplier": 1.5
       },
       {
-        "CritChance": 0.35,
-        "Range": 300,
-        "FireRate": 3,
+        "CritChance": 0.44,
+        "FireRate": 2,
         "Multishot": 1,
         "AttackIndex": 2,
-        "AttackName": "Semi-Auto Mode",
-        "ShotType": "Hit-Scan",
-        "CritMultiplier": 2.5,
-        "Trigger": "Semi-Auto",
-        "AmmoCost": 3,
-        "MaxSpread": 4,
-        "Reload": 1.4,
-        "MinSpread": 2,
-        "PunchThrough": 99999,
-        "StatusChance": 0.08,
+        "AttackName": "Incarnon Form",
+        "ShotType": "Projectile",
+        "CritMultiplier": 2.8,
+        "Accuracy": 100,
+        "IncarnonCharges": 40,
+        "AmmoCost": 1,
+        "ShotSpeed": 200,
         "IsSilent": false,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.4,
+        "ForcedProcs": [
+          "Impact"
+        ],
         "Damage": {
-          "Puncture": 120,
-          "Slash": 15,
-          "Impact": 15
+          "Impact": 100
         }
+      },
+      {
+        "CritChance": 0.44,
+        "StatusChance": 0.4,
+        "Falloff": {
+          "EndRange": 4,
+          "Reduction": 0.2,
+          "StartRange": 0
+        },
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackParentIndex": 2,
+        "Range": 4,
+        "FireRate": 2,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 3,
+        "AttackName": "Incarnon Form AoE",
+        "PunchThrough": 0,
+        "ShotType": "AoE",
+        "Damage": {
+          "Blast": 60,
+          "Slash": 80,
+          "Puncture": 30
+        },
+        "CritMultiplier": 2.8
       }
     ],
-    "Family": "Zenith",
-    "AmmoMax": 540,
+    "Family": "Strun",
+    "AmmoMax": 120,
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
@@ -6843,120 +6960,78 @@
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
-  "Strun": {
-    "MaxRank": 30,
-    "SellPrice": 7500,
-    "Conclave": true,
+  "Vulkar": {
     "_TooltipAttackDisplay": 1,
-    "Class": "Shotgun",
-    "IncarnonChargeGain": 1,
+    "Image": "Vulkar.png",
+    "Conclave": true,
+    "SniperComboReset": 2,
+    "Class": "Sniper Rifle",
+    "MaxRank": 30,
     "Traits": [
-      "Tenno"
+      "Grineer"
     ],
-    "Slot": "Primary",
+    "Mastery": 3,
     "GripType": "",
     "Users": [
-      "Corrupted Crewman"
+      "Ballista",
+      "Grineer Warden",
+      "Harkonar"
     ],
-    "Introduced": "Vanilla",
-    "Polarities": [
-      "Naramon"
-    ],
-    "ReloadStyle": "ByRound",
-    "InternalName": "/Lotus/Weapons/Tenno/Shotgun/Shotgun",
+    "Introduced": "8.0",
+    "Slot": "Primary",
+    "SniperComboMin": 2,
+    "InternalName": "/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/GrnSniperRifle",
+    "SellPrice": 7500,
     "Magazine": 6,
-    "Image": "Strun.png",
-    "IncarnonImage": "StrunIncarnon.png",
-    "_RetiredDisposition": 1.4,
-    "Accuracy": 4,
+    "Zoom": [
+      "2.5x zoom (+35% Headshot Damage)",
+      "4x zoom (+55% Headshot Damage)",
+      "8x zoom (+70% Headshot Damage)"
+    ],
+    "_RetiredDisposition": 1.45,
+    "Accuracy": 13.3,
     "Trigger": "Semi-Auto",
     "ExilusPolarity": "Madurai",
-    "Mastery": 1,
-    "Reload": 3.75,
+    "CompatibilityTags": [
+      "SNIPER_AMMO"
+    ],
+    "Reload": 3,
     "AmmoPickup": 15,
-    "Link": "Strun",
-    "Name": "Strun",
+    "Link": "Vulkar",
+    "Name": "Vulkar",
     "Attacks": [
       {
-        "StatusChance": 0.05,
-        "CritChance": 0.075,
-        "FireRate": 2.5,
-        "MinSpread": 15,
-        "IsSilent": false,
+        "CritChance": 0.2,
         "Falloff": {
-          "EndRange": 25,
-          "Reduction": 0.4,
-          "StartRange": 12
+          "EndRange": 600,
+          "Reduction": 0.5,
+          "StartRange": 400
         },
-        "Range": 300,
-        "AmmoCost": 1,
-        "Multishot": 12,
-        "MaxSpread": 35,
+        "Range": 1000,
+        "FireRate": 1.5,
+        "Multishot": 1,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
-        "Damage": {
-          "Puncture": 3.75,
-          "Slash": 7.5,
-          "Impact": 13.75
-        },
-        "CritMultiplier": 1.5
-      },
-      {
-        "CritChance": 0.44,
-        "FireRate": 2,
-        "Multishot": 1,
-        "AttackIndex": 2,
-        "AttackName": "Incarnon Form",
-        "ShotType": "Projectile",
-        "CritMultiplier": 2.8,
-        "Accuracy": 100,
-        "IncarnonCharges": 40,
+        "CritMultiplier": 2,
         "AmmoCost": 1,
-        "ShotSpeed": 200,
         "IsSilent": false,
-        "MaxSpread": 0,
+        "MaxSpread": 15,
         "MinSpread": 0,
-        "PunchThrough": 0,
-        "StatusChance": 0.4,
+        "PunchThrough": 1,
+        "StatusChance": 0.25,
         "ForcedProcs": [
-          "Impact"
+          "Big Stagger"
         ],
         "Damage": {
-          "Impact": 100
+          "Puncture": 33.8,
+          "Slash": 11.2,
+          "Impact": 180
         }
-      },
-      {
-        "CritChance": 0.44,
-        "StatusChance": 0.4,
-        "Falloff": {
-          "EndRange": 4,
-          "Reduction": 0.2,
-          "StartRange": 0
-        },
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "AttackParentIndex": 2,
-        "Range": 4,
-        "FireRate": 2,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 3,
-        "AttackName": "Incarnon Form AoE",
-        "PunchThrough": 0,
-        "ShotType": "AoE",
-        "Damage": {
-          "Blast": 60,
-          "Slash": 80,
-          "Puncture": 30
-        },
-        "CritMultiplier": 2.8
       }
     ],
-    "Family": "Strun",
-    "AmmoMax": 120,
+    "Family": "Vulkar",
+    "AmmoMax": 72,
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
@@ -7586,78 +7661,70 @@
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },
-  "Vulkar": {
-    "_TooltipAttackDisplay": 1,
-    "Image": "Vulkar.png",
-    "Conclave": true,
-    "SniperComboReset": 2,
-    "Class": "Sniper Rifle",
+  "Vondar": {
+    "Class": "Shotgun",
     "MaxRank": 30,
-    "Traits": [
-      "Grineer"
-    ],
-    "Mastery": 3,
-    "GripType": "",
-    "Users": [
-      "Ballista",
-      "Grineer Warden",
-      "Harkonar"
-    ],
-    "Introduced": "8.0",
-    "Slot": "Primary",
-    "SniperComboMin": 2,
-    "InternalName": "/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/GrnSniperRifle",
-    "SellPrice": 7500,
-    "Magazine": 6,
-    "Zoom": [
-      "2.5x zoom (+35% Headshot Damage)",
-      "4x zoom (+55% Headshot Damage)",
-      "8x zoom (+70% Headshot Damage)"
-    ],
-    "_RetiredDisposition": 1.45,
-    "Accuracy": 13.3,
+    "Image": "Vondar.png",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Weapons/Sentients/SentBryskoShotgun/SentBryskoShotgunPlayer",
+    "Tradable": 0,
+    "Accuracy": 100,
     "Trigger": "Semi-Auto",
-    "ExilusPolarity": "Madurai",
-    "CompatibilityTags": [
-      "SNIPER_AMMO"
-    ],
-    "Reload": 3,
-    "AmmoPickup": 15,
-    "Link": "Vulkar",
-    "Name": "Vulkar",
+    "Magazine": 72,
+    "Slot": "Primary",
+    "Reload": 2.5,
+    "AmmoPickup": 18,
     "Attacks": [
       {
-        "CritChance": 0.2,
-        "Falloff": {
-          "EndRange": 600,
-          "Reduction": 0.5,
-          "StartRange": 400
-        },
-        "Range": 1000,
-        "FireRate": 1.5,
-        "Multishot": 1,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "ShotType": "Hit-Scan",
-        "CritMultiplier": 2,
-        "AmmoCost": 1,
-        "IsSilent": false,
-        "MaxSpread": 15,
+        "StatusChance": 0.11,
+        "CritChance": 0.27,
+        "FireRate": 1.33,
         "MinSpread": 0,
-        "PunchThrough": 1,
-        "StatusChance": 0.25,
-        "ForcedProcs": [
-          "Big Stagger"
-        ],
+        "IsSilent": false,
+        "Falloff": {
+          "EndRange": 30,
+          "Reduction": 0,
+          "StartRange": 20
+        },
+        "Range": 0,
+        "AmmoCost": 1,
+        "Multishot": 6,
+        "MaxSpread": 0,
+        "AttackIndex": 1,
+        "AttackName": "Primary",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
         "Damage": {
-          "Puncture": 33.8,
-          "Slash": 11.2,
-          "Impact": 180
-        }
+          "Puncture": 25.6,
+          "Impact": 102.4
+        },
+        "CritMultiplier": 2.3
+      },
+      {
+        "CritChance": 0.24,
+        "StatusChance": 0.31,
+        "FireRate": 1.33,
+        "MinSpread": 0,
+        "IsSilent": false,
+        "Range": 0,
+        "AmmoCost": 1,
+        "Multishot": 6,
+        "MaxSpread": 0,
+        "AttackIndex": 2,
+        "AttackName": "Alternate Fire",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
+        "Damage": {
+          "Puncture": 48,
+          "Impact": 192
+        },
+        "CritMultiplier": 2.3
       }
     ],
-    "Family": "Vulkar",
-    "AmmoMax": 72,
+    "Name": "Vondar",
+    "Link": "Vondar",
+    "Mastery": 14,
+    "AmmoMax": 360,
     "Disposition": 1.2,
     "AmmoType": "Primary"
   },

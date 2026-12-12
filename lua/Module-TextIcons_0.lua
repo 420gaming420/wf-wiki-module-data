@@ -33,7 +33,7 @@ function p.getIcon(text, options)
 	local class = options.class
 	local size = options.size
 	
-	text = text:gsub('%*', '&#42;'):gsub('\r\n', '<br />')
+	text = text:gsub('%*', '&#42;'):gsub('|', '&#124;'):gsub('\r\n', '<br />')
 	
 	return (text:gsub('<([%w_]+)>', function(key)
 		if whitelist[key] then return whitelist[key] end

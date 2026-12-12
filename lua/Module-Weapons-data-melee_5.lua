@@ -2662,6 +2662,70 @@ return {
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1 
 	},
+	Dabormu = {
+		Attacks = {
+			{
+				AttackIndex = 1,
+				AttackName = "Normal Attack",
+				CritChance = 0.18,
+				CritMultiplier = 2.7,
+				Damage = { Puncture = 53.75, Slash = 161.25 },
+				FireRate = 1.17,
+				IsSilent = true,
+				StatusChance = 0.24
+			},
+			{
+				AttackIndex = 2,
+				AttackName = "Slam Attack",
+				CritChance = 0.18,
+				CritMultiplier = 2.7,
+				Damage = { Impact = 430 },
+				Falloff = { EndRange = 8, Reduction = 0.5, StartRange = 0 },
+				FireRate = 1.17,
+				ForcedProcs = { "Impact" },
+				IsSilent = true,
+				Range = 8,
+				ShotType = "AoE",
+				StatusChance = 0.1
+			},
+			{
+				AttackIndex = 3,
+				AttackName = "Heavy Slam Attack",
+				CritChance = 0.18,
+				CritMultiplier = 2.7,
+				Damage = { Blast = 645 },
+				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
+				FireRate = 1.17,
+				ForcedProcs = { "Lifted" },
+				IsSilent = true,
+				Range = 9,
+				ShotType = "AoE",
+				StatusChance = 0.1
+			}
+		},
+		BlockAngle = 60,
+		Class = "Tonfa",
+		ComboDur = 5,
+		CompatibilityTags = { "TONFA_STANCE" },
+		Conclave = false,
+		Disposition = 1.2,
+		FollowThrough = 0.6,
+		GripType = "MELEE_ONE_HAND",
+		HeavyAttack = 860,
+		Image = "Dabormu.png",
+		InternalName = "/Lotus/Weapons/Sentients/SentEntTonfa/SentEntTonfaWeapon",
+		Introduced = "45",
+		Link = "Dabormu",
+		Mastery = 14,
+		MaxRank = 30,
+		MeleeRange = 3,
+		Name = "Dabormu",
+		SlideAttack = 430,
+		Slot = "Melee",
+		Tradable = 0,
+		WindUp = 0.7,
+		_TooltipAttackDisplay = 1
+	},
 	["Dakra Prime"] = {
 		Attacks = {
 			{
@@ -13510,6 +13574,70 @@ return {
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
 	},
+	["Rain & Shine"] = {
+		Attacks = {
+			{
+				AttackIndex = 1,
+				AttackName = "Normal Attack",
+				CritChance = 0.27,
+				CritMultiplier = 2.5,
+				Damage = { Impact = 157.5, Slash = 67.5 },
+				FireRate = 1.12,
+				IsSilent = true,
+				StatusChance = 0.26
+			},
+			{
+				AttackIndex = 2,
+				AttackName = "Slam Attack",
+				CritChance = 0.27,
+				CritMultiplier = 2.5,
+				Damage = { Impact = 450 },
+				Falloff = { EndRange = 8, Reduction = 0.5, StartRange = 0 },
+				FireRate = 1.12,
+				ForcedProcs = { "Impact" },
+				IsSilent = true,
+				Range = 8,
+				ShotType = "AoE",
+				StatusChance = 0.1
+			},
+			{
+				AttackIndex = 3,
+				AttackName = "Heavy Slam Attack",
+				CritChance = 0.27,
+				CritMultiplier = 2.5,
+				Damage = { Blast = 675 },
+				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
+				FireRate = 1.12,
+				ForcedProcs = { "Lifted" },
+				IsSilent = true,
+				Range = 9,
+				ShotType = "AoE",
+				StatusChance = 0.1
+			}
+		},
+		BlockAngle = 50,
+		Class = "Fist",
+		ComboDur = 5,
+		CompatibilityTags = { "FIST_STANCE" },
+		Conclave = false,
+		Disposition = 1.2,
+		FollowThrough = 0.9,
+		GripType = "MELEE_ONE_HAND",
+		HeavyAttack = 1125,
+		Image = "Rain&Shine.png",
+		InternalName = "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer",
+		Introduced = "45",
+		Link = "Rain & Shine",
+		Mastery = 14,
+		MaxRank = 30,
+		MeleeRange = 1.25,
+		Name = "Rain & Shine",
+		SlideAttack = 675,
+		Slot = "Melee",
+		Tradable = 0,
+		WindUp = 0.6,
+		_TooltipAttackDisplay = 1
+	},
 	["Rakta Dark Dagger"] = {
 		Attacks = {
 			{
@@ -18648,7 +18776,7 @@ return {
 		Mastery = 17,
 		MaxRank = 30,
 		MeleeRange = 2.9,
-		Name = "Vitrica",
+		Name = "Vitrica Prime",
 		Polarities = { "Madurai", "Madurai", "Vazarin" },
 		SellPrice = 5000,
 		SlideAttack = 726,

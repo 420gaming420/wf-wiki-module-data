@@ -1,7 +1,7 @@
 ---
 title: "Module:DropTables/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DropTables/data"
-wiki_timestamp: "2026-12-11T16:15:28Z"
+wiki_timestamp: "2026-12-12T02:49:27Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -19,7 +19,7 @@ Manually updated fork of the public [Drop Tables](/w/Drop_Tables "Drop Tables") 
 
 See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what various things this is being used for right now.
 
-:   *Last updated: Fri, 11 Dec 2026 16:15:28 +0000 (UTC) by [User:Nial12](/w/User:Nial12?action=edit&redlink=1 "User:Nial12 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
+:   *Last updated: Sat, 12 Dec 2026 02:49:27 +0000 (UTC) by [User:Spiderman r m](/w/User:Spiderman_r_m "User:Spiderman r m") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
 
 ## Contents
 
@@ -311,8 +311,6 @@ Official repo
 [[edit](/w/Module:DropTables/data/doc?action=edit&section=T-9 "Edit Section using Source Editor:
 Updating Relic Drop Locations Notes")]
 
-*This section is [transcluded](https://en.wikipedia.org/wiki/Help:Transclusion "wikipedia:Help:Transclusion") from [Module:Void/data/doc § Updating Notes](/w/Module:Void/data/doc#Updating_Notes "Module:Void/data/doc"). To change it, please [edit the transcluded page](https://wiki.warframe.com/w/Module:Void/data/doc?action=edit).*
-
 Every [Prime Access](/w/Prime_Access "Prime Access") (once every ~3 months or financial quarter), DE will release new Void Relics that will contain at least one component/blueprint of the new Primes released. In addition, the oldest available Primes' relics will be removed from the game's [Drop Tables](/w/Drop_Table "Drop Table") to make room for the new relics and to not dilute the drop tables further. In some cases, newer/recent Prime items' parts would be unavailable to farm when DE removes these old relics, so they will add additional relics (separate from the newly released Primes) to make these items farmable.
 
 It takes about 1-3 hours of manually editing to fully update [Module:Void/data](/w/Module:Void/data "Module:Void/data") and Module:DropTables/data with the latest Prime content.
@@ -452,6 +450,8 @@ U31.0 - Harrow Prime")]
 * [![](/images/thumb/AxiRelicIntact.png/32px-AxiRelicIntact.png?6cadf)](/w/Axi_C6 "Axi C6") [Axi C6](/w/Axi_C6 "Axi C6") -> [![](/images/thumb/AxiRelicIntact.png/32px-AxiRelicIntact.png?6cadf)](/w/Axi_P4 "Axi P4") [Axi P4](/w/Axi_P4 "Axi P4")
 * [![](/images/thumb/AxiRelicIntact.png/32px-AxiRelicIntact.png?6cadf)](/w/Axi_G6 "Axi G6") [Axi G6](/w/Axi_G6 "Axi G6") -> [![](/images/thumb/AxiRelicIntact.png/32px-AxiRelicIntact.png?6cadf)](/w/Axi_C7 "Axi C7") [Axi C7](/w/Axi_C7 "Axi C7")
 * [![](/images/thumb/AxiRelicIntact.png/32px-AxiRelicIntact.png?6cadf)](/w/Axi_I2 "Axi I2") [Axi I2](/w/Axi_I2 "Axi I2") -> [![](/images/thumb/AxiRelicIntact.png/32px-AxiRelicIntact.png?6cadf)](/w/Axi_S9 "Axi S9") [Axi S9](/w/Axi_S9 "Axi S9")
+
+  *This section is [transcluded](https://en.wikipedia.org/wiki/Help:Transclusion "wikipedia:Help:Transclusion") from [Module:Void/data/doc § Updating Notes](/w/Module:Void/data/doc#Updating_Notes "Module:Void/data/doc"). To change it, please [edit the transcluded page](https://wiki.warframe.com/w/Module:Void/data/doc?action=edit).*
 
 ## References
 
@@ -19163,34 +19163,34 @@ local DropData = {
 			Rewards = {
 				A = {
 					{ "Neo C7", "Relic", 14.29 },
-					{ "Neo A16", "Relic", 14.29 },
+					{ "Neo C12", "Relic", 14.29 },
 					{ "Neo Y2", "Relic", 14.29 },
-					{ "Neo C11", "Relic", 14.29 },
+					{ "Neo A17", "Relic", 14.29 },
 					{ "Neo K10", "Relic", 14.29 },
-					{ "Neo V13", "Relic", 14.29 },
+					{ "Neo R6", "Relic", 14.29 },
 					{ "Neo C10", "Relic", 14.29 },
 				},
 				B = {
-					{ "Axi S21", "Relic", 12.50 },
-					{ "Axi D6", "Relic", 12.50 },
+					{ "Axi A25", "Relic", 12.50 },
+					{ "Axi K13", "Relic", 12.50 },
 					{ "Axi V14", "Relic", 12.50 },
 					{ "Axi C12", "Relic", 12.50 },
+					{ "Axi A24", "Relic", 12.50 },
 					{ "Axi C13", "Relic", 12.50 },
-					{ "Axi A21", "Relic", 12.50 },
-					{ "Axi A22", "Relic", 12.50 },
-					{ "Axi P10", "Relic", 12.50 },
+					{ "Axi K14", "Relic", 12.50 },
+					{ "Axi C14", "Relic", 12.50 },
 				},
 				C = {
-					{ "Axi S21", "Relic", 11.04 },
-					{ "Axi D6", "Relic", 11.04 },
+					{ "Axi A25", "Relic", 11.04 },
+					{ "Axi K13", "Relic", 11.04 },
 					{ "Axi V14", "Relic", 11.04 },
 					{ "Lua Lens Blueprint", "Blueprint", 7.16 },
 					{ "Universal Medallion", "Resource", 4.48 },
 					{ "Axi C12", "Relic", 11.04 },
+					{ "Axi A24", "Relic", 11.04 },
 					{ "Axi C13", "Relic", 11.04 },
-					{ "Axi A21", "Relic", 11.04 },
-					{ "Axi A22", "Relic", 11.04 },
-					{ "Axi P10", "Relic", 11.04 },
+					{ "Axi K14", "Relic", 11.04 },
+					{ "Axi C14", "Relic", 11.04 },
 				},
 			},
 			Tier = "Lua",
@@ -19198,36 +19198,36 @@ local DropData = {
 		},
 		DisruptionMars = {
 			Alias = "DisruptionMars",
-			InternalName = "/Lotus/Types/Game/MissionDecks/DisruptionMissionRewards/DisruptionSettlementRewards",
+			InternalName = "/Lotus/Types/Game/MissionDecks/DisruptionMissionRewards/DisruptionSettlementRewards", -- Mars/Olympus (Disruption)
 			Link = "Disruption",
 			Name = "Mars Disruption",
 			Rewards = {
 				A = {
-					{ "Lith L8", "Relic", 14.29 },
-					{ "Lith A13", "Relic", 14.29 },
-					{ "Lith C15", "Relic", 14.29 },
+					{ "Lith P10", "Relic", 14.29 },
+					{ "Lith V12", "Relic", 14.29 },
+					{ "Lith G15", "Relic", 14.29 },
 					{ "Lith S19", "Relic", 14.29 },
-					{ "Lith G14", "Relic", 14.29 },
+					{ "Lith A14", "Relic", 14.29 },
 					{ "Lith S18", "Relic", 14.29 },
-					{ "Lith V11", "Relic", 14.29 },
+					{ "Lith R6", "Relic", 14.29 },
 				},
 				B = {
-					{ "Lith L8", "Relic", 14.29 },
-					{ "Lith A13", "Relic", 14.29 },
-					{ "Lith C15", "Relic", 14.29 },
+					{ "Lith P10", "Relic", 14.29 },
+					{ "Lith V12", "Relic", 14.29 },
+					{ "Lith G15", "Relic", 14.29 },
 					{ "Lith S19", "Relic", 14.29 },
-					{ "Lith G14", "Relic", 14.29 },
+					{ "Lith A14", "Relic", 14.29 },
 					{ "Lith S18", "Relic", 14.29 },
-					{ "Lith V11", "Relic", 14.29 },
+					{ "Lith R6", "Relic", 14.29 },
 				},
 				C = {
 					{ "Meso Y2", "Relic", 14.29 },
-					{ "Meso V17", "Relic", 14.29 },
-					{ "Meso D8", "Relic", 14.29 },
+					{ "Meso S16", "Relic", 14.29 },
+					{ "Meso V18", "Relic", 14.29 },
 					{ "Meso V13", "Relic", 14.29 },
 					{ "Meso A12", "Relic", 14.29 },
-					{ "Meso D9", "Relic", 14.29 },
-					{ "Meso C11", "Relic", 14.29 },
+					{ "Meso D10", "Relic", 14.29 },
+					{ "Meso V21", "Relic", 14.29 },
 				},
 			},
 			Tier = "Mars",
@@ -19297,36 +19297,36 @@ local DropData = {
 		},
 		DisruptionUranus = {
 			Alias = "DisruptionUranus",
-			InternalName = "/Lotus/Types/Game/MissionDecks/DisruptionMissionRewards/DisruptionInfestedRewards",
+			InternalName = "/Lotus/Types/Game/MissionDecks/DisruptionMissionRewards/DisruptionInfestedRewards", -- Uranus/Ur (Disruption)
 			Link = "Disruption",
 			Name = "Uranus (Dark Sector) Disruption",
 			Rewards = {
 				A = {
 					{ "Meso Y2", "Relic", 14.29 },
-					{ "Meso V17", "Relic", 14.29 },
-					{ "Meso D8", "Relic", 14.29 },
+					{ "Meso S16", "Relic", 14.29 },
+					{ "Meso V18", "Relic", 14.29 },
 					{ "Meso V13", "Relic", 14.29 },
 					{ "Meso A12", "Relic", 14.29 },
-					{ "Meso D9", "Relic", 14.29 },
-					{ "Meso C11", "Relic", 14.29 },
+					{ "Meso D10", "Relic", 14.29 },
+					{ "Meso V21", "Relic", 14.29 },
 				},
 				B = {
 					{ "Neo C7", "Relic", 14.29 },
-					{ "Neo A16", "Relic", 14.29 },
+					{ "Neo C12", "Relic", 14.29 },
 					{ "Neo Y2", "Relic", 14.29 },
-					{ "Neo C11", "Relic", 14.29 },
+					{ "Neo A17", "Relic", 14.29 },
 					{ "Neo K10", "Relic", 14.29 },
-					{ "Neo V13", "Relic", 14.29 },
+					{ "Neo R6", "Relic", 14.29 },
 					{ "Neo C10", "Relic", 14.29 },
 				},
 				C = {
 					{ "Neo C7", "Relic", 13.56 },
-					{ "Neo A16", "Relic", 13.56 },
+					{ "Neo C12", "Relic", 13.56 },
 					{ "Neo Y2", "Relic", 13.56 },
 					{ "Universal Medallion", "Resource", 5.08 },
-					{ "Neo C11", "Relic", 13.56 },
+					{ "Neo A17", "Relic", 13.56 },
 					{ "Neo K10", "Relic", 13.56 },
-					{ "Neo V13", "Relic", 13.56 },
+					{ "Neo R6", "Relic", 13.56 },
 					{ "Neo C10", "Relic", 13.56 },
 				},
 			},
@@ -23782,10 +23782,10 @@ local DropData = {
 					{ "Coprophage Feaster", "Resource", 7.22, 1},
 					{ "Blattodea Skitter", "Resource", 7.22, 1},
 					{ "Mantodea Imperatrix", "Resource", 7.22, 1},
-					{ "Neo E9", "Relic", 10.0},
+					{ "Meso E9", "Relic", 10.0},
 					{ "Neo R7", "Relic", 10.0},
-					{ "Neo M12", "Relic", 10.0},
-					{ "Neo A27", "Relic", 10.0},
+					{ "Lith M12", "Relic", 10.0},
+					{ "Axi A27", "Relic", 10.0},
 					{"Arcane Glacier", "Arcane", 2.22},
 					{"Arcane Excision", "Arcane", 2.22},
 					{"Primary Darkshot", "Arcane", 2.22},
@@ -23798,10 +23798,10 @@ local DropData = {
 					{ "Apexis Gouger", "Resource", 7.55, 1},
 					{ "Vespidae Lashalus", "Resource", 7.55, 1},
 					{ "Bits Cache", "Credits", 7.55, 40000}, --4x10000
-					{ "Neo E9", "Relic", 5.66},
+					{ "Meso E9", "Relic", 5.66},
 					{ "Neo R7", "Relic", 5.66},
-					{ "Neo M12", "Relic", 5.66},
-					{ "Neo A27", "Relic", 5.66},
+					{ "Lith M12", "Relic", 5.66},
+					{ "Axi A27", "Relic", 5.66},
 					{"Arcane Glacier", "Arcane", 7.55},
 					{"Arcane Excision", "Arcane", 7.55},
 					{"Primary Darkshot", "Arcane", 7.55},
@@ -23810,10 +23810,10 @@ local DropData = {
 				C = {
 					{ "Endo", "Resource", 13.33, 3500},
 					{ "Vespidae Lashalus", "Resource", 6.67, 1},
-					{ "Neo E9", "Relic", 6.67},
+					{ "Meso E9", "Relic", 6.67},
 					{ "Neo R7", "Relic", 6.67},
-					{ "Neo M12", "Relic", 6.67},
-					{ "Neo A27", "Relic", 6.67},
+					{ "Lith M12", "Relic", 6.67},
+					{ "Axi A27", "Relic", 6.67},
 					{"Arcane Glacier", "Arcane", 13.33},
 					{"Arcane Excision", "Arcane", 13.33},
 					{"Primary Darkshot", "Arcane", 13.33},
@@ -26846,13 +26846,13 @@ local DropData = {
 			Name = "Tier 1 Void Capture",
 			Rewards = {
 				A = {
-					{ "Lith L8", "Relic", 13.34 },
-					{ "Lith A13", "Relic", 13.34 },
-					{ "Lith C15", "Relic", 13.34 },
+					{ "Lith P10", "Relic", 13.34 },
+					{ "Lith V12", "Relic", 13.34 },
+					{ "Lith G15", "Relic", 13.34 },
 					{ "Lith S19", "Relic", 13.34 },
-					{ "Lith G14", "Relic", 13.34 },
+					{ "Lith A14", "Relic", 13.34 },
 					{ "Lith S18", "Relic", 13.34 },
-					{ "Lith V11", "Relic", 13.34 },
+					{ "Lith R6", "Relic", 13.34 },
 					{ "Aya", "Resource", 6.67 },
 				},
 			},
@@ -26868,18 +26868,18 @@ local DropData = {
 				A = {
 					{ "Meso Y2", "Relic", 6.25 },
 					{ "Meso K9", "Relic", 6.25 },
-					{ "Meso V17", "Relic", 6.25 },
-					{ "Meso D8", "Relic", 6.25 },
+					{ "Meso S16", "Relic", 6.25 },
+					{ "Meso V18", "Relic", 6.25 },
 					{ "Meso V13", "Relic", 6.25 },
 					{ "Meso A12", "Relic", 6.25 },
-					{ "Meso D9", "Relic", 6.25 },
-					{ "Meso C11", "Relic", 6.25 },
+					{ "Meso D10", "Relic", 6.25 },
+					{ "Meso V21", "Relic", 6.25 },
 					{ "Neo C7", "Relic", 6.25 },
-					{ "Neo A16", "Relic", 6.25 },
+					{ "Neo C12", "Relic", 6.25 },
 					{ "Neo Y2", "Relic", 6.25 },
-					{ "Neo C11", "Relic", 6.25 },
+					{ "Neo A17", "Relic", 6.25 },
 					{ "Neo K10", "Relic", 6.25 },
-					{ "Neo V13", "Relic", 6.25 },
+					{ "Neo R6", "Relic", 6.25 },
 					{ "Neo C10", "Relic", 6.25 },
 					{ "Aya", "Resource", 6.25 },
 				},

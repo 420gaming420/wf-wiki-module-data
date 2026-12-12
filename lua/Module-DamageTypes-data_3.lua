@@ -1357,6 +1357,7 @@ local DamageTypes = {
 			Link = "Damage/Tau Damage",
 			Name = "Tau",
 			Negatives = { "Tenno Shield" },
+			Positives = { "Sump Dazannah" },
 			Status = { "Status Vulnerability" } 
 		},
 		Toxin = {
@@ -1520,9 +1521,9 @@ for k, t in pairs(DamageTypes["Types"]) do--type name, type
 			end
 			if not DamageTypes["Health"][v[1]][n] then DamageTypes["Health"][v[1]][n] = {} end--init modifier
 			table.insert(DamageTypes["Health"][v[1]][n], {k,v[2]})--add attribute {type name, #percent}
-			for ___,doh in ipairs{{k,v[1]},{v[1],k}} do--loop between damage and health names
-				if not DamageTypes["total"][doh[1]] then DamageTypes["total"][doh[1]] = {} end--init modifier listing
-				DamageTypes["total"][doh[1]][doh[2]] = (c-2)*v[2]
+			for ___, dmgOrHealthName in ipairs{{k,v[1]},{v[1],k}} do--loop between damage and health names
+				if not DamageTypes["total"][dmgOrHealthName[1]] then DamageTypes["total"][dmgOrHealthName[1]] = {} end--init modifier listing
+				DamageTypes["total"][dmgOrHealthName[1]][dmgOrHealthName[2]] = (c-2)*v[2]
 				--	  total	  [valname][other one]   +-val
 			end
 		end

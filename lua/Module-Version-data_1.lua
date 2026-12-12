@@ -19354,15 +19354,27 @@ local Versions = {
 	},
 	{
 		Name = "Hotfix 45.0.2",
-		Link = "Update 45: Warframe: Tau#Hotfix 45.0.2",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
 		Aliases = { "45.0.2" },
 		ShortName = "H45.0.2",
 		Date = "2026-12-10",
 		Parent = "45",
-		ForumLink = "https://forums.warframe.com/topic/1535935-tau-hotfix-4502/",
+		ForumLink = "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
 		ArchiveLink = "[PH]",
 		ArchiveDate = "[PH]",
 		Timestamp = 1796940755
+	},
+	{
+		Name = "Hotfix 45.0.2.1",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
+		Aliases = { "45.0.2.1" },
+		ShortName = "H45.0.2.1",
+		Date = "2026-12-11",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1797007762
 	},
 }
 

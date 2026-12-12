@@ -1,12 +1,12 @@
 ---
 title: "Module:Honorias/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Honorias/data"
-wiki_timestamp: "2026-12-11T07:13:12Z"
+wiki_timestamp: "2026-12-11T22:31:02Z"
 ---
 
 Database for all [Honorias](/w/Honoria "Honoria") in [WARFRAME](/w/WARFRAME "WARFRAME"). Preferably put new honorias in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Fri, 11 Dec 2026 07:13:12 +0000 (UTC) by [User:Iamnotmega](/w/User:Iamnotmega?action=edit&redlink=1 "User:Iamnotmega (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Honorias/data?diff=0))*
+:   *Last updated: Fri, 11 Dec 2026 22:31:02 +0000 (UTC) by [User:Takerod](/w/User:Takerod?action=edit&redlink=1 "User:Takerod (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Honorias/data?diff=0))*
 
 ## Contents
 
@@ -59,9 +59,7 @@ Data Validation")]
 Checking for required keys
 ```
 
-**p.checkRequiredKeysExist(frame): There are a total of 1 key-value errors**
-
-1. "[Hey Kiddo](/w/Hey_Kiddo "Hey Kiddo")" is missing required key `InternalName`
+No missing required keys found in Module:Honorias/data!
 
 ---
 
@@ -77,9 +75,7 @@ All data types are valid in Module:Honorias/data!
 Validating data types of values
 ```
 
-**p.validateFieldValues(frame): There are a total of 1 value errors**
-
-1. "[Hey Kiddo](/w/Hey_Kiddo "Hey Kiddo")" has invalid InternalName  (must start with /Lotus/)
+All field values logic are valid in Module:Honorias/data!
 
 ## References
 
@@ -371,6 +367,18 @@ local honoriaData = {
 		ExcludeFromCodex = true,
 		Tags = { "Quest" },
 	},
+	["Clarion of Hope"] = {
+		Name = "Clarion of Hope",
+		Link = "Clarion of Hope",
+		Description = "",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/RoatheTitles/NezhaTitle",
+		CodexSecret = true,
+		ExcludeFromCodex = true,
+		Price = { ["Gyromag Systems"] = 10 },
+		Tags = { "Roathe" },
+	},
 	["Clem"] = {
 		Name = "Clem",
 		Link = "Clem",
@@ -463,6 +471,17 @@ local honoriaData = {
 		ExcludeFromCodex = true,
 		Price = { ["Maphica"] = 20 },
 		Tags = { "Roathe" },
+	},
+	["Demon of the Sump"] = {
+		Name = "Demon of the Sump",
+		Link = "Demon of the Sump",
+		Description = "Awarded for defeating Kigah and the Ancient Thumper on [[Perita]].",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/CompletePeritaThumperAssassinateTitle",
+		CodexSecret = true,
+		ExcludeFromCodex = true,
+		Tags = { "Boss Fight" },
 	},
 	["Devil's Own"] = {
 		Name = "Devil's Own",
@@ -831,6 +850,17 @@ local honoriaData = {
 		CodexSecret = true,
 		ExcludeFromCodex = true,
 		Tags = { "KIM" },
+	},
+	["Hey Kiddo"] = {
+		Name = "Hey Kiddo",
+		Link = "Hey Kiddo",
+		Description = "Awarded for completing the Quest '[[Tau (Quest)|Tau]]'.",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/CompleteTauQuestTitle",
+		CodexSecret = true,
+		ExcludeFromCodex = true,
+		Tags = { "Quest" },
 	},
 	["Hive-kin"] = {
 		Name = "Hive-kin",
@@ -1990,17 +2020,6 @@ local honoriaData = {
 		ExcludeFromCodex = true,
 		Tags = { "Quest" },
 	},
-	["Hey Kiddo"] = {
-		Name = "Hey Kiddo",
-		Link = "Hey Kiddo",
-		Description = "Awarded for completing the Quest '[[Tau (Quest)|Tau]]'.",
-		Position = "Prefix",
-		Introduced = "45",
-		InternalName = "",
-		CodexSecret = true,
-		ExcludeFromCodex = true,
-		Tags = { "Quest" },
-	},
 	["The Heir of Two Kingdoms"] = {
 		Name = "The Heir of Two Kingdoms",
 		Link = "The Heir of Two Kingdoms",
@@ -2147,6 +2166,17 @@ local honoriaData = {
 		Price = { ["Salvage"] = "600,000" },
 		Tags = { "Roathe" },
 	},
+	["The Seven Crimes Of"] = {
+		Name = "The Seven Crimes Of",
+		Link = "The Seven Crimes Of",
+		Description = "Acquire [[Kullervo Prime]].",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/KullervoPrimeTitle",
+		CodexSecret = true,
+		ExcludeFromCodex = true,
+		Tags = { "Prime" },
+	},
 	["The Sunderer"] = {
 		Name = "The Sunderer",
 		Link = "The Sunderer",
@@ -2193,6 +2223,17 @@ local honoriaData = {
 		ExcludeFromCodex = true,
 		Price = { ["sc"] = "5,000" },
 		Tags = { "Syndicate" },
+	},
+	["This Towns Not Big Enough For"] = {
+		Name = "This Towns Not Big Enough For",
+		Link = "This Towns Not Big Enough For",
+		Description = "Awarded for defeating Jeldrin & Zoff on [[Fornax]].",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/CompleteJeldrinZoffFornaxAssassinateTitle",
+		CodexSecret = true,
+		ExcludeFromCodex = true,
+		Tags = { "Boss Fight" },
 	},
 	["Ticker's Angel"] = {
 		Name = "Ticker's Angel",

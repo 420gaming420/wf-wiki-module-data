@@ -1,7 +1,7 @@
 ---
 title: "Module:Version/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Version/data"
-wiki_timestamp: "2026-12-11T01:21:44Z"
+wiki_timestamp: "2026-12-12T05:00:05Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Include official index links in schema like <https://www.warframe.com/patch-note
 
 Database for [Module:Version](/w/Module:Version "Module:Version"). Entries are in order by date in ascending order and are indexed by `Name` and each element in `Aliases` tables.
 
-:   *Last updated: Fri, 11 Dec 2026 01:21:44 +0000 (UTC) by [User:Violyse](/w/User:Violyse?action=edit&redlink=1 "User:Violyse (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
+:   *Last updated: Sat, 12 Dec 2026 05:00:05 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
 
 ## Contents
 
@@ -657,10 +657,11 @@ Full Version List")]
 | [Hotfix 20.4.2](/w/Update_20#Hotfix_20.4.2 "Update 20") | 20.4 | H20.4.2 |  |  | ❌ | 2017-05-05 | <https://forums.warframe.com/topic/793795-octavia%E2%80%99s-anthem-hotfix-2042/> | 1493954801 | <https://web.archive.org/web/20170603141633/https://forums.warframe.com/topic/793795-octavia%E2%80%99s-anthem-hotfix-2042/> | 2017-06-03 |
 | [Hotfix 22.16.3](/w/Update_22#Hotfix_22.16.3 "Update 22") | 22.16 | H22.16.3 |  |  | ❌ | 2018-03-16 | <https://forums.warframe.com/topic/934023-shrine-of-the-eidolon-hotfix-22163/> | 1521235308 | <https://web.archive.org/web/20210305023124/https://forums.warframe.com/topic/934023-shrine-of-the-eidolon-hotfix-22163/> | 2021-03-05 |
 | [Hotfix 19.11.6](/w/Update_19#Hotfix_19.11.6 "Update 19") | 19.5 | H19.11.6 |  |  | ❌ | 2017-02-28 | <https://forums.warframe.com/topic/767736-banshee-prime-hotfix-19115-19116/> | 1488321889 | <https://web.archive.org/web/20170324165819/https://forums.warframe.com/topic/767736-banshee-prime-hotfix-19115-19116/> | 2017-03-24 |
+| [Update 30.1](/w/Update_30#Update_30.1 "Update 30") | 30.1 | U30.1 | TennoGen Round 20 - Part 1 |  | ✔️ | 2021-04-29 | <https://forums.warframe.com/topic/1261802-call-of-the-tempestarii-tennogen-update-3010/> | 1619718568 | <https://web.archive.org/web/20210429193408/https://forums.warframe.com/topic/1261802-call-of-the-tempestarii-tennogen-update-3010/> | 2021-04-29 |
 | [Hotfix 19.7.1](/w/Update_19#Hotfix_19.7.1 "Update 19") | 19.5 | H19.7.1 |  |  | ❌ | 2017-01-19 | <https://forums.warframe.com/topic/751967-the-glast-gambit-hotfix-1971/> | 1484846593 | <https://web.archive.org/web/20191028152844/https://forums.warframe.com/topic/751967-the-glast-gambit-hotfix-1971/> | 2019-10-28 |
 | [Hotfix 24.7.2](/w/Update_24#Hotfix_24.7.2 "Update 24") | 24.7 | H24.7.2 |  |  | ❌ | 2019-04-17 | <https://forums.warframe.com/topic/1085611-plains-of-eidolon-remaster-hotfix-2472/> | 1555530376 | <https://web.archive.org/web/20201124155056/https://forums.warframe.com/topic/1085611-plains-of-eidolon-remaster-hotfix-2472/> | 2020-11-24 |
 | [Hotfix 39.0.2](/w/Update_39#Hotfix_39.0.2 "Update 39") | 39.0 | H39.0.2 |  |  | ❌ | 2025-06-26 | <https://forums.warframe.com/topic/1459568-isleweaver-hotfix-3902/> | 1750970010 | <https://web.archive.org/web/20250626220903/https://forums.warframe.com/topic/1459568-isleweaver-hotfix-3902/> | 2025-06-26 |
-| [Hotfix 45.0.2](/w/Update_45:_Warframe:_Tau#Hotfix_45.0.2 "Update 45: Warframe: Tau") | 45 | H45.0.2 |  |  | ❌ | 2026-12-10 | <https://forums.warframe.com/topic/1535935-tau-hotfix-4502/> | 1796940755 | [PH] | [PH] |
+| [Hotfix 45.0.2](/w/Update_45:_Warframe:_Tau#Hotfix_45.0.2_+_2.1 "Update 45: Warframe: Tau") | 45 | H45.0.2 |  |  | ❌ | 2026-12-10 | <https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/> | 1796940755 | [PH] | [PH] |
 | [Hotfix 19.4.2.1](/w/Update_19#Hotfix_19.4.2.1 "Update 19") | 19.0 | H19.4.2.1 |  |  | ❌ | 2016-12-20 | <https://forums.warframe.com/topic/737306-the-war-within-update-1942-19421/> | 1482277076 | <https://web.archive.org/web/20211125042920/https://forums.warframe.com/topic/737306-the-war-within-update-1942-19421/> | 2021-11-25 |
 | [Update 18.4](/w/Update_18#Update_18.4 "Update 18") | 18.4 | U18.4 | Trinity Deluxe Strega Collection |  | ✔️ | 2016-01-22 | <https://forums.warframe.com/topic/597888-update-1840/> | 1453422263 | <https://web.archive.org/web/20210508075720/https://forums.warframe.com/topic/597888-update-1840/> | 2021-05-08 |
 | [Update 25.8](/w/Update_25#Update_25.8 "Update 25") | 25.8 | U25.8 | Atlas Prime |  | ✔️ | 2019-10-01 | <https://forums.warframe.com/topic/1131643-atlas-prime-update-2580-25801/> | 1569952828 | <https://web.archive.org/web/20211106123848/https://forums.warframe.com/topic/1131643-atlas-prime-update-2580-25801/> | 2021-11-06 |
@@ -1081,7 +1082,7 @@ Full Version List")]
 | [Hotfix 15.5.4](/w/Update_15#Hotfix_15.5.4 "Update 15") | 15.5 | H15.5.4 |  |  | ❌ | 2014-11-29 | <https://forums.warframe.com/topic/354796-hotfix-1554/> | 1417287791 | <https://web.archive.org/web/20200813033540/https://forums.warframe.com/topic/354796-hotfix-1554/> | 2020-08-13 |
 | [Hotfix 22.6.1](/w/Update_22#Hotfix_22.6.1 "Update 22") | 22.6 | H22.6.1 |  |  | ❌ | 2017-12-08 | <https://forums.warframe.com/topic/891922-plains-of-eidolon-hotfix-2261/> | 1512770764 | <https://web.archive.org/web/20210307154303/https://forums.warframe.com/topic/891922-plains-of-eidolon-hotfix-2261/> | 2021-03-07 |
 | [Update 30.2](/w/Update_30#Update_30.2 "Update 30") | 30.2 | U30.2 | TennoGen Round 20 - Part 2 |  | ✔️ | 2021-05-12 | <https://forums.warframe.com/topic/1263575-call-of-the-tempestarii-tennogen-update-3020/> | 1620848298 | <https://web.archive.org/web/20211010031408/https://forums.warframe.com/topic/1263575-call-of-the-tempestarii-tennogen-update-3020/> | 2021-10-10 |
-| [Update 30.1](/w/Update_30#Update_30.1 "Update 30") | 30.1 | U30.1 | TennoGen Round 20 - Part 1 |  | ✔️ | 2021-04-29 | <https://forums.warframe.com/topic/1261802-call-of-the-tempestarii-tennogen-update-3010/> | 1619718568 | <https://web.archive.org/web/20210429193408/https://forums.warframe.com/topic/1261802-call-of-the-tempestarii-tennogen-update-3010/> | 2021-04-29 |
+| [Hotfix 45.0.2.1](/w/Update_45:_Warframe:_Tau#Hotfix_45.0.2_+_2.1 "Update 45: Warframe: Tau") | 45 | H45.0.2.1 |  |  | ❌ | 2026-12-11 | <https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/> | 1797007762 | [PH] | [PH] |
 | [Hotfix 32.3.3](/w/Update_32#Hotfix_32.3.3 "Update 32") | 32.0 | H32.3.3 |  |  | ❌ | 2023-02-17 | <https://forums.warframe.com/topic/1340528-citrine%E2%80%99s-last-wish-hotfix-3233/> | 1676673444 | <https://web.archive.org/web/20230218043803/https://forums.warframe.com/topic/1340528-citrine%E2%80%99s-last-wish-hotfix-3233/> | 2023-02-18 |
 | [Hotfix 27.0.1](/w/Update_27#Hotfix_27.0.1 "Update 27") | 27.0 | H27.0.1 |  |  | ❌ | 2019-12-13 | <https://forums.warframe.com/topic/1151534-empyrean-hotfix-2701/> | 1576217269 | <https://web.archive.org/web/20210224182633/https://forums.warframe.com/topic/1151534-empyrean-hotfix-2701/> | 2021-02-24 |
 | [Hotfix 24.8.2](/w/Update_24#Hotfix_24.8.2 "Update 24") | 24.8 | H24.8.2 |  |  | ❌ | 2019-04-30 | <https://forums.warframe.com/topic/1089501-plains-of-eidolon-remaster-hotfix-2482/> | 1556647163 | <https://web.archive.org/web/20210303020832/https://forums.warframe.com/topic/1089501-plains-of-eidolon-remaster-hotfix-2482/> | 2021-03-03 |
@@ -21043,15 +21044,27 @@ local Versions = {
 	},
 	{
 		Name = "Hotfix 45.0.2",
-		Link = "Update 45: Warframe: Tau#Hotfix 45.0.2",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
 		Aliases = { "45.0.2" },
 		ShortName = "H45.0.2",
 		Date = "2026-12-10",
 		Parent = "45",
-		ForumLink = "https://forums.warframe.com/topic/1535935-tau-hotfix-4502/",
+		ForumLink = "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
 		ArchiveLink = "[PH]",
 		ArchiveDate = "[PH]",
 		Timestamp = 1796940755
+	},
+	{
+		Name = "Hotfix 45.0.2.1",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
+		Aliases = { "45.0.2.1" },
+		ShortName = "H45.0.2.1",
+		Date = "2026-12-11",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1797007762
 	},
 }
 

@@ -2099,6 +2099,47 @@ return {
 			Rush = 35,
 			Time = 43200 
 		},
+		Dabormu = {
+			Credits = 25000,
+			Name = "Dabormu Blueprint",
+			Parts = {
+				{
+					Cost = {
+						Credits = 15000,
+						Parts = {
+							{ Count = 350, Name = "Sentient Vitalizer", Type = "Resource" },
+							{ Count = 90, Name = "Hydraulystic Fluid", Type = "Resource" },
+							{ Count = 60, Name = "Universal Amniotika", Type = "Resource" },
+							{ Count = 350, Name = "Hive-Drowned Core", Type = "Resource" }
+						},
+						Rush = 25,
+						Time = 43200
+					},
+					Count = 2,
+					Name = "Handle",
+					Type = "Item"
+				},
+				{
+					Cost = {
+						Credits = 15000,
+						Parts = {
+							{ Count = 185, Name = "Sentient Vitalizer", Type = "Resource" },
+							{ Count = 35, Name = "Lastbloom Signet", Type = "Resource" },
+							{ Count = 10, Name = "Chimeric Distillate", Type = "Resource" },
+							{ Count = 50, Name = "Distilled Lashali", Type = "Resource" }
+						},
+						Rush = 25,
+						Time = 43200
+					},
+					Count = 2,
+					Name = "Blade",
+					Type = "Item"
+				}
+			},
+			Result = "Dabormu",
+			Rush = 50,
+			Time = 43200
+		},
 		["Daikyu Prime"] = {
 			Credits = 15000,
 			Name = "Daikyu Prime Blueprint",
@@ -7041,6 +7082,47 @@ return {
 			Result = "Quellor",
 			Rush = 35,
 			Time = 86400 
+		},
+		["Rain & Shine"] = {
+			Credits = 25000,
+			Name = "Rain & Shine Blueprint",
+			Parts = {
+				{
+					Cost = {
+						Credits = 15000,
+						Parts = {
+							{ Count = 150, Name = "Sentient Vitalizer", Type = "Resource" },
+							{ Count = 70, Name = "Hydraulystic Fluid", Type = "Resource" },
+							{ Count = 5, Name = "Chimeric Distillate", Type = "Resource" },
+							{ Count = 40, Name = "Distilled Lashali", Type = "Resource" }
+						},
+						Rush = 25,
+						Time = 43200
+					},
+					Count = 1,
+					Name = "Right Gauntlet",
+					Type = "Item"
+				},
+				{
+					Cost = {
+						Credits = 15000,
+						Parts = {
+							{ Count = 750, Name = "Sentient Vitalizer", Type = "Resource" },
+							{ Count = 65, Name = "Lastbloom Signet", Type = "Resource" },
+							{ Count = 30, Name = "Universal Amniotika", Type = "Resource" },
+							{ Count = 150, Name = "Hive-Drowned Core", Type = "Resource" }
+						},
+						Rush = 25,
+						Time = 43200
+					},
+					Count = 1,
+					Name = "Left Gauntlet",
+					Type = "Item"
+				}
+			},
+			Result = "Rain & Shine",
+			Rush = 50,
+			Time = 43200
 		},
 		Rathbone = {
 			BPCost = 35000,

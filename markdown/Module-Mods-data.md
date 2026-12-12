@@ -1,12 +1,12 @@
 ---
 title: "Module:Mods/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/data"
-wiki_timestamp: "2026-12-11T12:31:45Z"
+wiki_timestamp: "2026-12-12T15:28:17Z"
 ---
 
 Database for all [Mods](/w/Mod "Mod") in [WARFRAME](/w/WARFRAME "WARFRAME") (with the exception of unveiled [Riven Mods](/w/Riven_Mods "Riven Mods")). Preferably put new mods in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Fri, 11 Dec 2026 12:31:45 +0000 (UTC) by [User:Anvilvapre](/w/User:Anvilvapre?action=edit&redlink=1 "User:Anvilvapre (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
+:   *Last updated: Sat, 12 Dec 2026 15:28:17 +0000 (UTC) by [User:Ngammer](/w/User:Ngammer?action=edit&redlink=1 "User:Ngammer (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
 
 ## Contents
 
@@ -1165,6 +1165,15 @@ local modData = {
 			Link = "Set Mods#Jugulus Mod Set",
 			Name = "Jugulus Set",
 			NumUpgradesInSet = 3,
+			Type = "Set"
+		},
+		["Kinbound Set"] = {
+			_IgnoreEntry = true,
+			InternalName = "/Lotus/Upgrades/Mods/Sets/Alliance/AllianceSetMod",
+			Description = "Enhance mods in this set.",
+			Link = "Set Mods#Kinbound Mod Set",
+			Name = "Kinbound Set",
+			NumUpgradesInSet = 2,
 			Type = "Set"
 		},
 		["Mecha Set"] = {
@@ -10116,7 +10125,7 @@ local modData = {
 			Description = "+30% Fire Rate",
 			Icon = "Gunslinger.png",
 			Image = "FlawedGunslingerMod.png",
-			Incompatible = { "Gunslinger" },
+			Incompatible = { "Gunslinger", "Kinbound Gunslinger" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponFireRateModBeginner",
 			Introduced = "14",
 			IsFlawed = true,
@@ -10236,7 +10245,7 @@ local modData = {
 			Description = "+40% Damage",
 			Icon = "HornetStrike.png",
 			Image = "FlawedHornetStrikeMod.png",
-			Incompatible = { "Hornet Strike" },
+			Incompatible = { "Hornet Strike", "Kinbound Hornet Strike" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponDamageAmountModBeginner",
 			Introduced = "14",
 			IsFlawed = true,
@@ -13043,7 +13052,7 @@ local modData = {
 			Description = "+72% Fire Rate",
 			Icon = "Gunslinger.png",
 			Image = "GunslingerMod.png",
-			Incompatible = { "Flawed Gunslinger" },
+			Incompatible = { "Flawed Gunslinger", "Kinbound Gunslinger" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponFireRateMod",
 			Introduced = "0",
 			Link = "Gunslinger",
@@ -13745,7 +13754,7 @@ local modData = {
 			Description = "+220% Damage",
 			Icon = "HornetStrike.png",
 			Image = "HornetStrikeMod.png",
-			Incompatible = { "Flawed Hornet Strike" },
+			Incompatible = { "Flawed Hornet Strike", "Kinbound Hornet Strike" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponDamageAmountMod",
 			Introduced = "0",
 			Link = "Hornet Strike",
@@ -15178,6 +15187,44 @@ local modData = {
 			Transmutable = true,
 			Type = "Melee",
 			UpgradeTypes = { "WEAPON_MELEE_DAMAGE", "WEAPON_MELEE_HEAVY_CHARGE_SPEED" }
+		},
+		["Kinbound Gunslinger"] = {
+			BaseDrain = 6,
+			CodexSecret = true,
+			Description = "+132% Fire Rate\r\nx1.33 Damage to Sentients",
+			Icon = "KinboundGunslinger.png",
+			Image = "KinboundGunslingerMod.png",
+			Incompatible = { "Flawed Gunslinger", "Gunslinger" },
+			InternalName = "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModB",
+			Introduced = "45",
+			Link = "Kinbound Gunslinger",
+			MaxRank = 10,
+			Name = "Kinbound Gunslinger",
+			Polarity = "Umbra",
+			Rarity = "Legendary",
+			Tradable = false,
+			Transmutable = false,
+			Type = "Pistol",
+			UpgradeTypes = { "WEAPON_FIRE_RATE", "GAMEPLAY_FACTION_DAMAGE" }
+		},
+		["Kinbound Hornet Strike"] = {
+			BaseDrain = 6,
+			CodexSecret = true,
+			Description = "+220% Damage\r\nx1.33 Damage to Sentients",
+			Icon = "KinboundHornetStrike.png",
+			Image = "KinboundHornetStrikeMod.png",
+			Incompatible = { "Flawed Hornet Strike", "Hornet Strike" },
+			InternalName = "/Lotus/Upgrades/Mods/Sets/Alliance/PistolAllianceModA",
+			Introduced = "45",
+			Link = "Kinbound Hornet Strike",
+			MaxRank = 10,
+			Name = "Kinbound Hornet Strike",
+			Polarity = "Umbra",
+			Rarity = "Legendary",
+			Tradable = false,
+			Transmutable = false,
+			Type = "Pistol",
+			UpgradeTypes = { "WEAPON_DAMAGE_AMOUNT", "GAMEPLAY_FACTION_DAMAGE" }
 		},
 		["Kinetic Collision"] = {
 			BaseDrain = 6,

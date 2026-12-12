@@ -1,7 +1,7 @@
 ---
 title: "Module:Warframes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Warframes/data"
-wiki_timestamp: "2026-12-09T20:42:09Z"
+wiki_timestamp: "2026-12-12T06:04:52Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s playable avatars which includes [Warframes](/w/Warframes "Warframes"), [Necramechs](/w/Necramech "Necramech"), [Archwings](/w/Archwing "Archwing"), and [Operators](/w/Operator "Operator").
@@ -13,7 +13,7 @@ Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s playable avatars which includes
 * [3 Data Sources](#Data_Sources)
 * [4 Warframe/Avatar Data](#Warframe/Avatar_Data)
 
-:   *Last updated: Wed, 09 Dec 2026 20:42:09 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Warframes/data?diff=0))*
+:   *Last updated: Sat, 12 Dec 2026 06:04:52 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Warframes/data?diff=0))*
 
 ## Warframe/Avatar Data Schema
 
@@ -644,34 +644,32 @@ return {
 			Type = "Warframe",
 			Vaulted = true 
 		},
-		-- Please edit the entry below with the correct info once we know more about --
 		Brysko = {
 			Abilities = { "Deadman's Hand","Takedown","Blood Gambit","Corecracker" },
 			Armor = 600,
 			AugmentShop = {},
-			-- AuraPolarity = "Naramon",
+			AuraPolarity = "Vazarin",
 			CodexSecret = false,
 			Conclave = false,
 			Description = "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
 			Energy = 175,
 			EnergyRank30 = 0,
-			-- ExilusPolarity = "Naramon",
 			FullImages = { { TabName = "Full Body", Image = "Brysko.png" } },
 			Health = 675,
 			Helmet = "BryskoHelmet.png",
 			Image = "Brysko_Thumb.png",
-			InitialEnergy = 0,
+			InitialEnergy = 100,
 			InternalName = "/Lotus/Powersuits/Brysko/Brysko",
 			Introduced = "45.0",
 			Link = "Brysko",
 			MaxRank = 30,
 			Name = "Brysko",
 			Passive = "CORE RETRIEVER: Upon receiving fatal damage, take control of Laika to collect the sentient cores needed to revive Brysko.",
-			Playstyle = { }, -- { "Damage", "Crowd Control" },
-			Polarities = { }, -- { "Vazarin", "Vazarin" },
+			Playstyle = { "Damage", "Crowd Control" },
+			Polarities = { "Aura", "Vazarin" },
 			Portrait = "Brysko_Thumb.png",
-			Progenitor = "Impact",
-			SellPrice = 0,
+			Progenitor = "Electricity",
+			SellPrice = 25000,
 			Sex = "Male",
 			Shield = 200,
 			Sprint = 1.1,
@@ -2266,6 +2264,7 @@ return {
 			Conclave = false,
 			Description = "Kullervo answers for his sins and the sins of others. His daggers and melee prowess deal high damage. Seize the power of treachery to slake his thirst for revenge.",
 			Energy = 175,
+			EnergyRank30 = 225,
 			FullImages = { { TabName = "Full Body", Image = "Kullervo.png" } },
 			Health = 1005,
 			HealthRank30 = 1205,
@@ -2295,30 +2294,30 @@ return {
 			Type = "Warframe"
 		},
 		["Kullervo Prime"] = {
-			_IgnoreEntry = true,
 			Abilities = { "Wrathful Advance", "Recompense", "Collective Curse", "Storm of Ukko" },
-			--Armor = 550,
-			--ArmorRank30 = 650,
+			Armor = 625,
+			ArmorRank30 = 725,
 			AugmentShop = { "New Loka", "Steel Meridian" },
-			--AuraPolarity = "Naramon",
+			AuraPolarity = "Naramon",
 			CodexSecret = false,
 			Conclave = false,
-			Description = "",
-			--Energy = 175,
+			Description = "The golden promise of Kullervo's origin was cruelly undercut by his treacherous fate. Restore his dignity, and guide him to a new, better destiny.",
+			Energy = 200,
+			EnergyRank30 = 250,
 			FullImages = { { TabName = "Full Body", Image = "KullervoPrime.png" } },
-			--Health = 1005,
-			--HealthRank30 = 1205,
+			Health = 1005,
+			HealthRank30 = 1205,
 			Helmet = "KullervoPrimeHelmet.png",
 			Image = "KullervoPrime_Thumb.png",
-			--InitialEnergy = 150,
+			InitialEnergy = 150,
 			InternalName = "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
-			--Introduced = "45.0",
+			Introduced = "45.0",
 			Link = "Kullervo/Prime",
 			MaxRank = 30,
 			Name = "Kullervo Prime",
 			Passive = "Kullervo boasts +75% Heavy Attack Efficiency and +100% Heavy Attack Wind Up Speed on all melee weapons.",
 			Playstyle = { "Damage" },
-			--Polarities = { "Madurai", "Madurai" },
+			Polarities = { "Madurai", "Madurai" },
 			Portrait = "KullervoPrime_Thumb.png",
 			Progenitor = "Heat",
 			Mastery = 0,
@@ -2326,7 +2325,7 @@ return {
 			Sex = "Male",
 			Shield = 0,
 			ShieldRank30 = 0,
-			--Sprint = 1.1,
+			Sprint = 1.1,
 			SquadPortrait = "KullervoPrimeLargePortrait.png",
 			Subsumed = "Wrathful Advance",
 			Tactical = "Storm of Ukko",

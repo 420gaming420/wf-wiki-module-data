@@ -1,0 +1,12 @@
+{
+  "page": "Module:DamageTypes/infobox",
+  "wiki_timestamp": "2026-12-12T02:40:15Z",
+  "extracted_at": "2026-12-12T16:41:04.970684+00:00",
+  "lua_files": [
+    "Module-DamageTypes-infobox_0.lua"
+  ],
+  "lua_block_count": 1,
+  "file_size": 2334,
+  "comment_count": 0,
+  "status": "success"
+}

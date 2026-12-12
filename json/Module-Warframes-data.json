@@ -4,9 +4,9 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-10T16:35:31.365Z"
+    "converted_at": "2026-12-12T16:41:22.092Z"
   },
-  "_comments": "\t\t-- Please edit the entry below with the correct info once we know more about --\n\t\t\t-- AuraPolarity = \"Naramon\",\n\t\t\t-- ExilusPolarity = \"Naramon\",\n\t\t\t--Armor = 550,\n\t\t\t--ArmorRank30 = 650,\n\t\t\t--AuraPolarity = \"Naramon\",\n\t\t\t--Energy = 175,\n\t\t\t--Health = 1005,\n\t\t\t--HealthRank30 = 1205,\n\t\t\t--InitialEnergy = 150,\n\t\t\t--Introduced = \"45.0\",\n\t\t\t--Polarities = { \"Madurai\", \"Madurai\" },\n\t\t\t--Sprint = 1.1,\n\t\t    -- Subsumed = \"Jade Stars\",\n\t\t    -- Tactical = \"Light's Sanctuary\",",
+  "_comments": "\t\t    -- Subsumed = \"Jade Stars\",\n\t\t    -- Tactical = \"Light's Sanctuary\",",
   "Archwings": {
     "Amesha": {
       "Sprint": 1.1,
@@ -686,17 +686,17 @@
       "Name": "Styanax Prime"
     },
     "Kullervo Prime": {
-      "Description": "",
-      "Conclave": false,
-      "Helmet": "KullervoPrimeHelmet.png",
+      "EnergyRank30": 250,
+      "ArmorRank30": 725,
       "ShieldRank30": 0,
       "MaxRank": 30,
       "Themes": "Betrayal, Criminal, Daggered Dax, Knife Block",
       "Tactical": "Storm of Ukko",
-      "Image": "KullervoPrime_Thumb.png",
-      "AugmentShop": [
-        "New Loka",
-        "Steel Meridian"
+      "Passive": "Kullervo boasts +75% Heavy Attack Efficiency and +100% Heavy Attack Wind Up Speed on all melee weapons.",
+      "Introduced": "45.0",
+      "Polarities": [
+        "Madurai",
+        "Madurai"
       ],
       "FullImages": [
         {
@@ -705,16 +705,31 @@
         }
       ],
       "InternalName": "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
-      "_IgnoreEntry": true,
-      "SquadPortrait": "KullervoPrimeLargePortrait.png",
       "Type": "Warframe",
       "Link": "Kullervo/Prime",
-      "Mastery": 0,
-      "Shield": 0,
-      "Portrait": "KullervoPrime_Thumb.png",
-      "SellPrice": 25000,
-      "Subsumed": "Wrathful Advance",
+      "Health": 1005,
+      "Playstyle": [
+        "Damage"
+      ],
+      "CodexSecret": false,
+      "Sprint": 1.1,
+      "HealthRank30": 1205,
+      "Description": "The golden promise of Kullervo's origin was cruelly undercut by his treacherous fate. Restore his dignity, and guide him to a new, better destiny.",
+      "Conclave": false,
+      "Helmet": "KullervoPrimeHelmet.png",
+      "Image": "KullervoPrime_Thumb.png",
+      "AugmentShop": [
+        "New Loka",
+        "Steel Meridian"
+      ],
+      "Armor": 625,
       "Progenitor": "Heat",
+      "SquadPortrait": "KullervoPrimeLargePortrait.png",
+      "SellPrice": 25000,
+      "Shield": 0,
+      "InitialEnergy": 150,
+      "Subsumed": "Wrathful Advance",
+      "AuraPolarity": "Naramon",
       "Abilities": [
         "Wrathful Advance",
         "Recompense",
@@ -722,12 +737,10 @@
         "Storm of Ukko"
       ],
       "Sex": "Male",
-      "Playstyle": [
-        "Damage"
-      ],
-      "Passive": "Kullervo boasts +75% Heavy Attack Efficiency and +100% Heavy Attack Wind Up Speed on all melee weapons.",
-      "Name": "Kullervo Prime",
-      "CodexSecret": false
+      "Mastery": 0,
+      "Portrait": "KullervoPrime_Thumb.png",
+      "Energy": 200,
+      "Name": "Kullervo Prime"
     },
     "Caliban Prime": {
       "MaxRank": 30,
@@ -6045,19 +6058,16 @@
       "Name": "Baruuk Prime"
     },
     "Brysko": {
-      "Sprint": 1.1,
       "EnergyRank30": 0,
-      "Description": "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
-      "Conclave": false,
-      "Helmet": "BryskoHelmet.png",
-      "Type": "Warframe",
       "MaxRank": 30,
       "Themes": "Chimera Sentient, Detective Noir, Gambler, Houndmaster",
       "Tactical": "Takedown",
-      "Image": "Brysko_Thumb.png",
-      "AugmentShop": {},
+      "Passive": "CORE RETRIEVER: Upon receiving fatal damage, take control of Laika to collect the sentient cores needed to revive Brysko.",
       "Introduced": "45.0",
-      "Armor": 600,
+      "Polarities": [
+        "Aura",
+        "Vazarin"
+      ],
       "FullImages": [
         {
           "TabName": "Full Body",
@@ -6065,17 +6075,27 @@
         }
       ],
       "InternalName": "/Lotus/Powersuits/Brysko/Brysko",
-      "Polarities": {},
-      "Progenitor": "Impact",
+      "Type": "Warframe",
+      "Link": "Brysko",
+      "Health": 675,
+      "Playstyle": [
+        "Damage",
+        "Crowd Control"
+      ],
+      "CodexSecret": false,
+      "Sprint": 1.1,
+      "Description": "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
+      "Conclave": false,
+      "Helmet": "BryskoHelmet.png",
+      "Image": "Brysko_Thumb.png",
+      "AugmentShop": {},
+      "Armor": 600,
+      "Progenitor": "Electricity",
       "SquadPortrait": "BryskoLargePortrait.png",
       "Shield": 200,
-      "Link": "Brysko",
-      "Passive": "CORE RETRIEVER: Upon receiving fatal damage, take control of Laika to collect the sentient cores needed to revive Brysko.",
-      "SellPrice": 0,
-      "Portrait": "Brysko_Thumb.png",
-      "InitialEnergy": 0,
+      "InitialEnergy": 100,
       "Subsumed": "Deadman's Hand",
-      "Name": "Brysko",
+      "AuraPolarity": "Vazarin",
       "Abilities": [
         "Deadman's Hand",
         "Takedown",
@@ -6083,10 +6103,10 @@
         "Corecracker"
       ],
       "Sex": "Male",
-      "Playstyle": {},
-      "Health": 675,
+      "SellPrice": 25000,
+      "Portrait": "Brysko_Thumb.png",
       "Energy": 175,
-      "CodexSecret": false
+      "Name": "Brysko"
     },
     "Mirage": {
       "Sprint": 1.2,
@@ -7188,6 +7208,7 @@
       "CodexSecret": false
     },
     "Kullervo": {
+      "EnergyRank30": 225,
       "ArmorRank30": 650,
       "ShieldRank30": 0,
       "MaxRank": 30,
