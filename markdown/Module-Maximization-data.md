@@ -1,7 +1,7 @@
 ---
 title: "Module:Maximization/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Maximization/data"
-wiki_timestamp: "2026-12-11T17:49:03Z"
+wiki_timestamp: "2026-12-13T02:04:58Z"
 ---
 
 ## Contents
@@ -580,7 +580,7 @@ local Data = {
 			{'Damage Distribution:',
 				{name='BLOOD_GAMBIT_DIST', expr='STR 50 %of 90 min', suff='%', fmt='2dec'}
 			},
-			{'[[Multishot]] bonus:', {expr='STR 150 75 CORECRACKER if %of', suff='%', fmt='2dec'}},
+			{'[[Multishot]] bonus:', {expr='STR 75 %of 200 min 2 1 CORECRACKER if *', suff='%', fmt='2dec'}},
 			{Tooltips.full('Health', 'Stats')..' restoration:', {expr='STR 175 %of', suff='/attack'}},
 			{'Buff duration:', {expr='DUR 30 %of', suff='s', fmt='2dec'}},
 			{'Distributed '..Tooltips.full('Bleed', 'DamageTypes')..' duration:',

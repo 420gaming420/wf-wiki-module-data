@@ -523,7 +523,7 @@ return {
 			Vaulted = true 
 		},
 		Brysko = {
-			Abilities = { "Deadman's Hand","Takedown","Blood Gambit","Corecracker" },
+			Abilities = { "Deadman's Hand", "Takedown", "Blood Gambit", "Corecracker" },
 			Armor = 600,
 			AugmentShop = {},
 			AuraPolarity = "Vazarin",
@@ -531,7 +531,6 @@ return {
 			Conclave = false,
 			Description = "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
 			Energy = 175,
-			EnergyRank30 = 0,
 			FullImages = { { TabName = "Full Body", Image = "Brysko.png" } },
 			Health = 675,
 			Helmet = "BryskoHelmet.png",

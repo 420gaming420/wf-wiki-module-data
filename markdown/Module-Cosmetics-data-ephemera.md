@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/ephemera"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/ephemera"
-wiki_timestamp: "2026-09-29T10:28:05Z"
+wiki_timestamp: "2026-12-12T20:07:43Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/ephemera/doc](/w/Module:Cosmetics/data/ephemera/doc?action=edit&redlink=1 "Module:Cosmetics/data/ephemera/doc (page does not exist)")*
@@ -1054,6 +1054,16 @@ return {
         Introduced = "26",
         Link = "Vengeful Trickster Ephemera",
         Name = "Vengeful Trickster Ephemera",
+        Type = "Ephemera"
+    },
+    ["Verdant Ephemera"] = {
+        CodexSecret = false,
+        Description = "Leave lush foliage in your wake with this fertile Ephemera.",
+        ExcludeFromCodex = true,
+        Image = "VerdantEphemera.png",
+        InternalName = "/Lotus/Upgrades/Skins/Effects/LushEphemera",
+        Link = "Verdant Ephemera",
+        Name = "Verdant Ephemera",
         Type = "Ephemera"
     },
     ["Verv Ephemera"] = {

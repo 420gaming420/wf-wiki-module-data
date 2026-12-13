@@ -1,13 +1,13 @@
 {
   "page": "Module:Ability/data",
-  "wiki_timestamp": "2026-12-09T21:00:54Z",
-  "extracted_at": "2026-12-10T16:34:32.827400+00:00",
+  "wiki_timestamp": "2026-12-13T09:59:28Z",
+  "extracted_at": "2026-12-13T15:43:55.971420+00:00",
   "lua_files": [
     "Module-Ability-data_0.lua",
     "Module-Ability-data_1.lua"
   ],
   "lua_block_count": 2,
-  "file_size": 206112,
+  "file_size": 206169,
   "comment_count": 15,
   "status": "success"
 }

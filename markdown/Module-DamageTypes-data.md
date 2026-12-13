@@ -1,7 +1,7 @@
 ---
 title: "Module:DamageTypes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DamageTypes/data"
-wiki_timestamp: "2026-12-12T13:57:22Z"
+wiki_timestamp: "2026-12-13T10:12:56Z"
 ---
 
 ## Contents
@@ -1441,8 +1441,8 @@ local DamageTypes = {
 			CSSBorderColorClass = "var(--dt-default-border-color)",
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
-			GlyphImage = "BindGlyph.png",
-			Icon = "IconBind(xWhite).png",
+			GlyphImage = "EssentialBindGlyph.png",
+			Icon = "DmgBindSmall64.png",
 			InternalName = "DT_",
 			Link = "Damage/Bind Damage",
 			Name = "Bind",
@@ -1499,7 +1499,7 @@ local DamageTypes = {
 			Link = "Damage/Cold Damage",
 			Name = "Cold",
 			Negatives = { "Tenno Shield", "Techrot" },
-			Positives = { "Sentient" },
+			Positives = { "Sentient", "Fornax Drowners" },
 			ProcInternalName = "PT_CHILLED",
 			Status = { "Slowdown", "Crit Damage +" } 
 		},
@@ -1536,7 +1536,7 @@ local DamageTypes = {
 			Link = "Damage/Electricity Damage",
 			Name = "Electricity",
 			Negatives = { "Tenno Shield" },
-			Positives = { "Corpus Amalgam", "The Murmur", "Anarchs" },
+			Positives = { "Corpus Amalgam", "The Murmur", "Anarchs", "Fornax Drowners" },
 			ProcInternalName = "PT_ELECTROCUTION",
 			Status = { "Tesla Chain DoT", "Stun" },
 			StatusNotes = { 1, 2 } 
@@ -1617,7 +1617,7 @@ local DamageTypes = {
 			Link = "Damage/Impact Damage",
 			Name = "Impact",
 			Negatives = { "Tenno Shield" },
-			Positives = { "Grineer", "Kuva Grineer", "Scaldra", "Anarchs" },
+			Positives = { "Grineer", "Kuva Grineer", "Scaldra", "Anarchs", "Sump Dazannah" },
 			ProcInternalName = "PT_KNOCKBACK",
 			Status = { "Stagger", "Mercy Kill Threshold +" },
 			StatusNotes = { 1, 2 } 
@@ -1647,8 +1647,8 @@ local DamageTypes = {
 			CSSBorderColorClass = "var(--dt-default-border-color)",
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
-			GlyphImage = "MarrowGlyph.png",
-			Icon = "IconMarrow(xWhite).png",
+			GlyphImage = "EssentialMarrowGlyph.png",
+			Icon = "DmgMarrowSmall64.png",
 			InternalName = "DT_",
 			Link = "Damage/Marrow Damage",
 			Name = "Marrow",
@@ -1689,7 +1689,7 @@ local DamageTypes = {
 			InternalName = "DT_RADIATION",
 			Link = "Damage/Radiation Damage",
 			Name = "Radiation",
-			Negatives = { "Orokin", "Tenno Shield", "Anarchs" },
+			Negatives = { "Orokin", "Tenno Shield", "Anarchs", "Sump Dazannah" },
 			Positives = { "Sentient", "The Murmur" },
 			ProcInternalName = "PT_RAD_TOX",
 			Status = { "Friendly Fire" },
@@ -1702,8 +1702,8 @@ local DamageTypes = {
 			CSSBorderColorClass = "var(--dt-default-border-color)",
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
-			GlyphImage = "RendGlyph.png",
-			Icon = "IconRend(xWhite).png",
+			GlyphImage = "EssentialRendGlyph.png",
+			Icon = "DmgRendSmall64.png",
 			InternalName = "DT_",
 			Link = "Damage/Rend Damage",
 			Name = "Rend",
@@ -1776,7 +1776,7 @@ local DamageTypes = {
 			InternalName = "DT_POISON",
 			Link = "Damage/Toxin Damage",
 			Name = "Toxin",
-			Negatives = { "Tenno Shield" },
+			Negatives = { "Tenno Shield", "Fornax Drowners" },
 			Positives = { "Narmer" },
 			ProcInternalName = "PT_POISONED",
 			Status = { "Poison DoT" } 

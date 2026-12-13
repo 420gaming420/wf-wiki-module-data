@@ -1,12 +1,12 @@
 {
   "page": "Module:Cosmetics/data/signa",
-  "wiki_timestamp": "2026-12-09T23:02:11Z",
-  "extracted_at": "2026-12-10T16:34:32.854067+00:00",
+  "wiki_timestamp": "2026-12-12T19:30:48Z",
+  "extracted_at": "2026-12-13T15:43:56.007341+00:00",
   "lua_files": [
     "Module-Cosmetics-data-signa_0.lua"
   ],
   "lua_block_count": 1,
-  "file_size": 15626,
+  "file_size": 16714,
   "comment_count": 0,
   "status": "success"
 }

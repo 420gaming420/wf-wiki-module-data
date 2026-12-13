@@ -4384,6 +4384,17 @@ return {
         Part = "Leg",
         Type = "Armor"
     },
+    ["Sump Pauldrons"] = {
+        CodexSecret = false,
+        Description = "The brutish armor of a warrior race. Forego subtlety as you march to war in these reinforced pauldrons.",
+        ExcludeFromCodex = false,
+        Image = "SumpPauldrons.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/SumpDaxBruteArmour/SumpDaxBruteArmourA",
+        Link = "Sump Pauldrons",
+        Name = "Sump Pauldrons",
+        Part = "Arm",
+        Type = "Armor"
+    },
     ["Syrinx Chest Plate"] = {
         CodexSecret = false,
         Description = "Styled to match the Baza submachine gun and the Cassowar polearm, this armor gives a regal look to any Warframe.",

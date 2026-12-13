@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-10T16:34:54.131Z"
+    "converted_at": "2026-12-13T15:44:19.938Z"
   },
   "_comments": "",
   "TennoCon 2020 Syandana": {
@@ -175,13 +175,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Dhampyre Syandana": {
+  "Cleaving Glaive Two Tails Syandana": {
     "Type": "Syandana",
-    "Image": "DhampyreSyandana.png",
-    "Description": "Own the night with this sinister syandana.",
-    "Link": "Dhampyre Syandana",
-    "Name": "Dhampyre Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/DraculaCapeSyandana",
+    "Image": "CleavingGlaiveTwoTailsSyandana.png",
+    "Description": "The traditional syandana of those who still honor the Old Ways.",
+    "Link": "Cleaving Glaive Two Tails Syandana",
+    "Name": "Cleaving Glaive Two Tails Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxTwoTailsCape",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -310,6 +310,16 @@
     "Name": "Raiji Syandana",
     "PcPrice": "$5.99",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWRaijiScarf",
+    "CodexSecret": false
+  },
+  "Cleaving Glaive Square Syandana": {
+    "Type": "Syandana",
+    "Image": "CleavingGlaiveSquareSyandana.png",
+    "Description": "A syandana that hangs proudly from the shoulders of those who protect the Old Ways.",
+    "Link": "Cleaving Glaive Square Syandana",
+    "Name": "Cleaving Glaive Square Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxSquareCape",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Alocana Syandana": {
@@ -1869,26 +1879,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Suparna Syandana": {
-    "Type": "Syandana",
-    "Image": "SuparnaSyandana.png",
-    "Description": "Flows like grace. Flows like blood. An asymmetrical, stain-resistant Syandana.",
-    "Link": "Suparna Syandana",
-    "Name": "Suparna Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/GarudaCape",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Obsidian Samia Syandana": {
-    "Type": "Syandana",
-    "Image": "ObsidianSamiaSyandana.png",
-    "Description": "A next-generation syandana.",
-    "Link": "Obsidian Samia Syandana",
-    "Name": "Obsidian Samia Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/ObsidianSamiaScarf",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
   "Zamariu Syandana": {
     "ConsolePrice": "105",
     "Type": "TennoGen Syandana",
@@ -1938,6 +1928,26 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/ArmScarf",
     "CodexSecret": false
   },
+  "Suparna Syandana": {
+    "Type": "Syandana",
+    "Image": "SuparnaSyandana.png",
+    "Description": "Flows like grace. Flows like blood. An asymmetrical, stain-resistant Syandana.",
+    "Link": "Suparna Syandana",
+    "Name": "Suparna Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/GarudaCape",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Obsidian Samia Syandana": {
+    "Type": "Syandana",
+    "Image": "ObsidianSamiaSyandana.png",
+    "Description": "A next-generation syandana.",
+    "Link": "Obsidian Samia Syandana",
+    "Name": "Obsidian Samia Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/ObsidianSamiaScarf",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
   "Yamako Syandana": {
     "Type": "Syandana",
     "Image": "YamakoSyandana.png",
@@ -1945,16 +1955,6 @@
     "Link": "Yamako Syandana",
     "Name": "Yamako Syandana",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/DinoSpikeScarf",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Nosos Syandana": {
-    "Type": "Syandana",
-    "Image": "NososSyandana.png",
-    "Description": "The signature Syandana of Nidus Phryke.",
-    "Link": "Nosos Syandana",
-    "Name": "Nosos Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/NidusDeluxeScarf",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1968,32 +1968,22 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Repala Syandana": {
+  "Reliquia Syandana": {
     "ConsolePrice": "105",
     "Type": "TennoGen Syandana",
-    "Description": "A syandana for your Warframe, designed by Master Noob.",
-    "Link": "Repala Syandana",
+    "Description": "A syandana for your Warframe, designed by lex182 and Therion",
+    "Link": "Reliquia Syandana",
     "ExcludeFromCodex": false,
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=888942789",
-    "Round": "8",
-    "Image": "RepalaSyandana.png",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3654696814",
+    "Image": "ReliquiaSyandana.png",
     "Artists": [
-      "Master Noob"
+      "lex182",
+      "Therion"
     ],
-    "Introduced": "20.5",
-    "Name": "Repala Syandana",
+    "Introduced": "44",
+    "Round": "TennoGen Iceblade",
     "PcPrice": "$5.99",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWRepalaScarf",
-    "CodexSecret": false
-  },
-  "Vistapa Prime Syandana": {
-    "Type": "Syandana",
-    "Image": "VistapaPrimeSyandana.png",
-    "Description": "Twin bands symbolize the balance all Tenno are sworn to uphold.",
-    "Link": "Vistapa Prime Syandana",
-    "Name": "Vistapa Prime Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/PrimeTwitchScarf",
-    "ExcludeFromCodex": false,
+    "Name": "Reliquia Syandana",
     "CodexSecret": false
   },
   "Wintercress Syandana": {
@@ -2003,6 +1993,16 @@
     "Link": "Wintercress Syandana",
     "Name": "Wintercress Syandana",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SolsticeNelumboCape",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Nosos Syandana": {
+    "Type": "Syandana",
+    "Image": "NososSyandana.png",
+    "Description": "The signature Syandana of Nidus Phryke.",
+    "Link": "Nosos Syandana",
+    "Name": "Nosos Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/NidusDeluxeScarf",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2026,13 +2026,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Stezia Sumbha Syandana": {
+  "Vistapa Prime Syandana": {
     "Type": "Syandana",
-    "Image": "SteziaSumbhaSyandana.png",
-    "Description": "Like a carnivorous flower, this alluring Syandana conceals a dangerous predator.",
-    "Link": "Stezia Sumbha Syandana",
-    "Name": "Stezia Sumbha Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/AmazonOniSyandana",
+    "Image": "VistapaPrimeSyandana.png",
+    "Description": "Twin bands symbolize the balance all Tenno are sworn to uphold.",
+    "Link": "Vistapa Prime Syandana",
+    "Name": "Vistapa Prime Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/PrimeTwitchScarf",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2066,22 +2066,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Cryona Syandana": {
-    "ConsolePrice": "105",
-    "Type": "TennoGen Syandana",
-    "Description": "A syandana for your Warframe, designed by led2012.",
-    "Link": "Cryona Syandana",
+  "Stezia Sumbha Syandana": {
+    "Type": "Syandana",
+    "Image": "SteziaSumbhaSyandana.png",
+    "Description": "Like a carnivorous flower, this alluring Syandana conceals a dangerous predator.",
+    "Link": "Stezia Sumbha Syandana",
+    "Name": "Stezia Sumbha Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/AmazonOniSyandana",
     "ExcludeFromCodex": false,
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=860937578",
-    "Round": "11 [Batch 1]",
-    "Image": "CryonaSyandana.png",
-    "Artists": [
-      "led2012"
-    ],
-    "Introduced": "22.9",
-    "Name": "Cryona Syandana",
-    "PcPrice": "$5.99",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWCryonaScarf",
     "CodexSecret": false
   },
   "Vaykor Syandana": {
@@ -2104,6 +2096,54 @@
     "Name": "Valdur's Syandana",
     "Introduced": "41.0",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/ValdurBackCape",
+    "CodexSecret": false
+  },
+  "TennoCon 2017 Syandana": {
+    "Type": "Syandana",
+    "Image": "TennoCon2017Syandana.png",
+    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2017.",
+    "Link": "TennoCon 2017 Syandana",
+    "Name": "TennoCon 2017 Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TennoCon2017Scarf",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Cryona Syandana": {
+    "ConsolePrice": "105",
+    "Type": "TennoGen Syandana",
+    "Description": "A syandana for your Warframe, designed by led2012.",
+    "Link": "Cryona Syandana",
+    "ExcludeFromCodex": false,
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=860937578",
+    "Round": "11 [Batch 1]",
+    "Image": "CryonaSyandana.png",
+    "Artists": [
+      "led2012"
+    ],
+    "Introduced": "22.9",
+    "Name": "Cryona Syandana",
+    "PcPrice": "$5.99",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWCryonaScarf",
+    "CodexSecret": false
+  },
+  "Udyat Syandana": {
+    "Type": "Syandana",
+    "Image": "UdyatSyandana.png",
+    "Description": "A flowing ribbon of silken fabric, crowned with a star.",
+    "Link": "Udyat Syandana",
+    "Name": "Udyat Syandana",
+    "InternalName": "/Lotus/Characters/Tenno/Accessory/Scarves/U17IntermScarf/U17IntermScarfItem",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Udyat Iridos Syandana": {
+    "Type": "Syandana",
+    "Image": "UdyatIridosSyandana.png",
+    "Description": "A unique chrome twist on this flowing ribbon syandana. ",
+    "Link": "Udyat Iridos Syandana",
+    "Name": "Udyat Iridos Syandana",
+    "InternalName": "/Lotus/Characters/Tenno/Accessory/Scarves/U17IntermScarf/IridosUdyatSkin/UdyatPrimeGamingSyandana",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Jotunheim Music Syandana": {
@@ -2142,23 +2182,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWRThreeAquirosScarf",
     "CodexSecret": false
   },
-  "Tenui Syandana": {
-    "ConsolePrice": "105",
-    "Type": "TennoGen Syandana",
-    "Description": "A syandana for your Warframe, designed by led2012 and Justified114.",
-    "Link": "Tenui Syandana",
+  "Thorac Syandana": {
+    "Type": "Syandana",
+    "Image": "ThoracSyandana.png",
+    "Description": "A sinuous spine of Infested anatomy.",
+    "Link": "Thorac Syandana",
+    "Name": "Thorac Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/InfScarfRibCage",
     "ExcludeFromCodex": false,
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1489879938",
-    "Round": "14",
-    "Image": "TenuiSyanana.png",
-    "Artists": [
-      "led2012",
-      "Justified114"
-    ],
-    "Introduced": "24.1",
-    "Name": "Tenui Syandana",
-    "PcPrice": "$5.99",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWTenuiSyandana",
     "CodexSecret": false
   },
   "Jattuk Mantle": {
@@ -2179,35 +2210,52 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWRThreeJattukScarf",
     "CodexSecret": false
   },
-  "Udyat Syandana": {
-    "Type": "Syandana",
-    "Image": "UdyatSyandana.png",
-    "Description": "A flowing ribbon of silken fabric, crowned with a star.",
-    "Link": "Udyat Syandana",
-    "Name": "Udyat Syandana",
-    "InternalName": "/Lotus/Characters/Tenno/Accessory/Scarves/U17IntermScarf/U17IntermScarfItem",
+  "Teplo Syandana": {
+    "ConsolePrice": "105",
+    "Type": "TennoGen Syandana",
+    "Description": "A syandana for your Warframe, designed by FrellingHazmot.",
+    "Link": "Teplo Syandana",
     "ExcludeFromCodex": false,
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=727041133",
+    "Round": "4",
+    "Image": "TeploSyandana.png",
+    "Artists": [
+      "FrellingHazmot"
+    ],
+    "Introduced": "The Silver Grove 1.0",
+    "Name": "Teplo Syandana",
+    "PcPrice": "$5.99",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWTeploScarf",
     "CodexSecret": false
   },
-  "Udyat Iridos Syandana": {
-    "Type": "Syandana",
-    "Image": "UdyatIridosSyandana.png",
-    "Description": "A unique chrome twist on this flowing ribbon syandana. ",
-    "Link": "Udyat Iridos Syandana",
-    "Name": "Udyat Iridos Syandana",
-    "InternalName": "/Lotus/Characters/Tenno/Accessory/Scarves/U17IntermScarf/IridosUdyatSkin/UdyatPrimeGamingSyandana",
-    "ExcludeFromCodex": true,
+  "Tenui Syandana": {
+    "ConsolePrice": "105",
+    "Type": "TennoGen Syandana",
+    "Description": "A syandana for your Warframe, designed by led2012 and Justified114.",
+    "Link": "Tenui Syandana",
+    "ExcludeFromCodex": false,
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1489879938",
+    "Round": "14",
+    "Image": "TenuiSyanana.png",
+    "Artists": [
+      "led2012",
+      "Justified114"
+    ],
+    "Introduced": "24.1",
+    "Name": "Tenui Syandana",
+    "PcPrice": "$5.99",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWTenuiSyandana",
     "CodexSecret": false
   },
-  "Thorac Syandana": {
+  "TennoCon Riftguard Syandana (Void-swept)": {
     "Type": "Syandana",
-    "Image": "ThoracSyandana.png",
-    "Description": "A sinuous spine of Infested anatomy.",
-    "Link": "Thorac Syandana",
-    "Name": "Thorac Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/InfScarfRibCage",
+    "Image": "TennoConRiftguardSyandanaVoid-swept.png",
+    "Description": "Bestowed upon those who joined together in celebration at TennoCon Riftguard.",
+    "Link": "TennoCon Riftguard Syandana (Void-swept)",
+    "Name": "TennoCon Riftguard Syandana (Void-swept)",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TC2025EvolvedScarf",
     "ExcludeFromCodex": false,
-    "CodexSecret": false
+    "CodexSecret": true
   },
   "Armalyst Syandana": {
     "ConsolePrice": "105",
@@ -2228,22 +2276,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWArmalystSyandana",
     "CodexSecret": false
   },
-  "Teplo Syandana": {
-    "ConsolePrice": "105",
-    "Type": "TennoGen Syandana",
-    "Description": "A syandana for your Warframe, designed by FrellingHazmot.",
-    "Link": "Teplo Syandana",
+  "Kuva Braid": {
+    "Type": "Syandana",
+    "Image": "KuvaBraid.png",
+    "Description": "Symbolizing the corrupting power of the Grineer Queens.",
+    "Link": "Kuva Braid",
+    "Name": "Kuva Braid",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/GrnQueenScarf",
     "ExcludeFromCodex": false,
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=727041133",
-    "Round": "4",
-    "Image": "TeploSyandana.png",
-    "Artists": [
-      "FrellingHazmot"
-    ],
-    "Introduced": "The Silver Grove 1.0",
-    "Name": "Teplo Syandana",
-    "PcPrice": "$5.99",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWTeploScarf",
     "CodexSecret": false
   },
   "Culpa Syandana": {
@@ -2324,36 +2364,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "TennoCon Riftguard Syandana (Void-swept)": {
-    "Type": "Syandana",
-    "Image": "TennoConRiftguardSyandanaVoid-swept.png",
-    "Description": "Bestowed upon those who joined together in celebration at TennoCon Riftguard.",
-    "Link": "TennoCon Riftguard Syandana (Void-swept)",
-    "Name": "TennoCon Riftguard Syandana (Void-swept)",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TC2025EvolvedScarf",
-    "ExcludeFromCodex": false,
-    "CodexSecret": true
-  },
-  "Kyroptera Syandana": {
-    "Type": "Syandana",
-    "Image": "KyropteraSyandana.png",
-    "Description": "A Tenno Syandana evocative of winged night creatures.",
-    "Link": "Kyroptera Syandana",
-    "Name": "Kyroptera Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/April2015Scarf",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "TennoCon 2017 Syandana": {
-    "Type": "Syandana",
-    "Image": "TennoCon2017Syandana.png",
-    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2017.",
-    "Link": "TennoCon 2017 Syandana",
-    "Name": "TennoCon 2017 Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TennoCon2017Scarf",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "TennoCon 2016 Syandana": {
     "Type": "Syandana",
     "Image": "TennoCon2016Syandana.png",
@@ -2364,14 +2374,15 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Izvara Solstice Syandana": {
+  "Jade's Victory Syandana": {
     "Type": "Syandana",
-    "Image": "IzvaraSolsticeSyandana.png",
-    "Description": "An Izvara Syandana that has been adorned with a festive design.",
-    "Link": "Izvara Solstice Syandana",
-    "Name": "Izvara Solstice Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SolsticeU17TnoCapeScarf",
+    "Description": "Fury tempered. Pride soothed. This unity was hard-won, and all the more precious for it.",
+    "Link": "Jade's Victory Syandana",
     "ExcludeFromCodex": false,
+    "Image": "Jade'sVictorySyandana.png",
+    "Name": "Jade's Victory Syandana",
+    "Introduced": "43",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SiriusOrionBothSyandana",
     "CodexSecret": false
   },
   "Synkra Syandana": {
@@ -2384,13 +2395,52 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Igaro Day of the Dead Syandana": {
+  "Hecate Syandana": {
     "Type": "Syandana",
-    "Image": "IgaroDayOfTheDeadSyandana.png",
-    "Description": "An Igaro Syandana adorned with a morbidly festive design.",
-    "Link": "Igaro Day of the Dead Syandana",
-    "Name": "Igaro Day of the Dead Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/HalloweenFireFlyScarf",
+    "Image": "HecateSyandana.png",
+    "Description": "Used for festive ceremonies, this Syandana was often worn during social gatherings.",
+    "Link": "Hecate Syandana",
+    "Name": "Hecate Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/HornSkullScarfDefault",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Neurovyre Prime Syandana": {
+    "Type": "Syandana",
+    "Image": "NeurovyrePrimeSyandana.png",
+    "Description": "Painstakingly embellished with scavenged gold as a treaty gift for the Orokin, this Sentient spinal symbiote serves as Caliban Prime’s signature syandana.",
+    "Link": "Neurovyre Prime Syandana",
+    "Name": "Neurovyre Prime Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/NeurovyrePrimeSyandana",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Officium Syandana": {
+    "ConsolePrice": "105",
+    "Type": "TennoGen Syandana",
+    "Description": "A syandana for your Warframe, designed by Hitsu San and Operative Shift.",
+    "Link": "Officium Syandana",
+    "ExcludeFromCodex": false,
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=735750664",
+    "Round": "5",
+    "Image": "OfficiumSyandana.png",
+    "Artists": [
+      "Hitsu San",
+      "Operative Shift"
+    ],
+    "Introduced": "The Index Preview",
+    "Name": "Officium Syandana",
+    "PcPrice": "$5.99",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWOfficiumScarf",
+    "CodexSecret": false
+  },
+  "Sump Shawl Syandana": {
+    "Type": "Syandana",
+    "Image": "SumpShawlSyandana.png",
+    "Description": "A practical and versatile syandana used to protect from the sun and sand of Perita's harsh deserts.",
+    "Link": "Sump Shawl Syandana",
+    "Name": "Sump Shawl Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2404,24 +2454,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Night Hunter Syandana": {
-    "ConsolePrice": "105",
-    "Type": "TennoGen Syandana",
-    "Description": "A syandana for your Warframe, designed by Mz-3.",
-    "Link": "Night Hunter Syandana",
-    "ExcludeFromCodex": false,
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1478716861",
-    "Round": "19 [Batch 1]",
-    "Image": "NightHunterSyandana.png",
-    "Artists": [
-      "Mz-3"
-    ],
-    "Introduced": "29.2.1",
-    "Name": "Night Hunter Syandana",
-    "PcPrice": "$5.99",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWNighthunterSyandana",
-    "CodexSecret": false
-  },
   "Subhuti Syandana": {
     "Type": "Syandana",
     "Image": "SubhutiSyandana.png",
@@ -2430,16 +2462,6 @@
     "Name": "Subhuti Syandana",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/WukongDeluxeSyandana",
     "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Obsidian Sedai Syandana": {
-    "Type": "Syandana",
-    "Image": "ObsidianSedaiSyandana.png",
-    "Description": "Next-generation Tenno design, enviable and cutting-edge.",
-    "Link": "Obsidian Sedai Syandana",
-    "Name": "Obsidian Sedai Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/PS5Syandana",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Styx Syandana": {
@@ -2462,6 +2484,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWStyxSyandana",
     "CodexSecret": false
   },
+  "Obsidian Sedai Syandana": {
+    "Type": "Syandana",
+    "Image": "ObsidianSedaiSyandana.png",
+    "Description": "Next-generation Tenno design, enviable and cutting-edge.",
+    "Link": "Obsidian Sedai Syandana",
+    "Name": "Obsidian Sedai Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/PS5Syandana",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
   "Stratum Syandana": {
     "Type": "Syandana",
     "Image": "StratumSyandana.png",
@@ -2472,13 +2504,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Portcull Syandana": {
+  "Lustratus Conquest Syandana": {
     "Type": "Syandana",
-    "Image": "PortcullSyandana.png",
-    "Description": "Qorvex's signature Syandana looks like stone but remains as light as it is stylish.",
-    "Link": "Portcull Syandana",
-    "Name": "Portcull Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TnConcreteSyandana",
+    "Image": "LustratusConquestSyandana.png",
+    "Description": "Reclaimed from the battlefields of Tau, this battle-worn syandana reflects the cost of war.",
+    "Link": "Lustratus Conquest Syandana",
+    "Name": "Lustratus Conquest Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/DaxSquareCape",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2489,16 +2521,6 @@
     "Link": "Sphatika Prime Syandana",
     "Name": "Sphatika Prime Syandana",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/PrimeCitrineSyandana",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Cremata Syandana": {
-    "Type": "Syandana",
-    "Image": "CremataSyandana.png",
-    "Description": "With time and fire the truth of bone is revealed. The signature Syandana of Ash Shroud.",
-    "Link": "Cremata Syandana",
-    "Name": "Cremata Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TnAshDeluxe2Syandana",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2518,6 +2540,34 @@
     "Name": "Sovereign Syandana",
     "PcPrice": "$5.99",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWSovereignScarf",
+    "CodexSecret": false
+  },
+  "Cremata Syandana": {
+    "Type": "Syandana",
+    "Image": "CremataSyandana.png",
+    "Description": "With time and fire the truth of bone is revealed. The signature Syandana of Ash Shroud.",
+    "Link": "Cremata Syandana",
+    "Name": "Cremata Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TnAshDeluxe2Syandana",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Solida Syandana": {
+    "ConsolePrice": "105",
+    "Type": "TennoGen Syandana",
+    "Description": "A syandana for your Warframe, designed by Hitsu San.",
+    "Link": "Solida Syandana",
+    "ExcludeFromCodex": false,
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1194751657",
+    "Round": "11 [Batch 3]",
+    "Image": "SolidaSyandana.png",
+    "Artists": [
+      "Hitsu San"
+    ],
+    "Introduced": "22.13",
+    "Name": "Solida Syandana",
+    "PcPrice": "$5.99",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWSolidaScarf",
     "CodexSecret": false
   },
   "Apoxys Syandana": {
@@ -2559,24 +2609,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWSetkaScarf",
     "CodexSecret": false
   },
-  "Solida Syandana": {
-    "ConsolePrice": "105",
-    "Type": "TennoGen Syandana",
-    "Description": "A syandana for your Warframe, designed by Hitsu San.",
-    "Link": "Solida Syandana",
-    "ExcludeFromCodex": false,
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1194751657",
-    "Round": "11 [Batch 3]",
-    "Image": "SolidaSyandana.png",
-    "Artists": [
-      "Hitsu San"
-    ],
-    "Introduced": "22.13",
-    "Name": "Solida Syandana",
-    "PcPrice": "$5.99",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWSolidaScarf",
-    "CodexSecret": false
-  },
   "Sirius' Swaddle Syandana": {
     "Type": "Syandana",
     "Description": "Swaddling cloth of the infant Sirius, worn as a ragged badge of honor.",
@@ -2606,16 +2638,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWShirokuSyandana",
     "CodexSecret": false
   },
-  "Kuva Solstice Cloak": {
-    "Type": "Syandana",
-    "Image": "KuvaSolsticeCloak.png",
-    "Description": "A Kuva Cloak that has been adorned with a festive design.",
-    "Link": "Kuva Solstice Cloak",
-    "Name": "Kuva Solstice Cloak",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SolsticeGrnHoodedCape",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
   "Serenidine Prime Syandana": {
     "Type": "Syandana",
     "Image": "SerenidinePrimeSyandana.png",
@@ -2626,24 +2648,24 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Pakal Syandana": {
+  "Kuva Solstice Cloak": {
     "Type": "Syandana",
-    "Image": "PakalSyandana.png",
-    "Description": "Formed from the bones of Sentient fighters and given to the Stalker by Hunhow.",
-    "Link": "Pakal Syandana",
-    "Name": "Pakal Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/StalkerCapeItem",
-    "ExcludeFromCodex": false,
+    "Image": "KuvaSolsticeCloak.png",
+    "Description": "A Kuva Cloak that has been adorned with a festive design.",
+    "Link": "Kuva Solstice Cloak",
+    "Name": "Kuva Solstice Cloak",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SolsticeGrnHoodedCape",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Jade Axa Syandana": {
+  "Oscira Syandana": {
     "Type": "Syandana",
-    "Image": "JadeAxaSyandana.png",
-    "Description": "A next-generation syandana.",
-    "Link": "Jade Axa Syandana",
-    "Name": "Jade Axa Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/JadeSyandana",
-    "ExcludeFromCodex": true,
+    "Image": "OsciraSyandana.png",
+    "Description": "An arcing syandana with refined highlights and distinctive technical elements.",
+    "Link": "Oscira Syandana",
+    "Name": "Oscira Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TnNewPlayerSyandana",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Senvictis Syandana": {
@@ -2662,6 +2684,16 @@
     "Name": "Senvictis Syandana",
     "PcPrice": "$5.99",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWSenvictisSyandana",
+    "CodexSecret": false
+  },
+  "Jade Axa Syandana": {
+    "Type": "Syandana",
+    "Image": "JadeAxaSyandana.png",
+    "Description": "A next-generation syandana.",
+    "Link": "Jade Axa Syandana",
+    "Name": "Jade Axa Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/JadeSyandana",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Secura Syandana": {
@@ -2703,16 +2735,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Prisma Uru Syandana": {
-    "Type": "Syandana",
-    "Image": "PrismaUruSyandana.png",
-    "Description": "Shimmering prisma crystals give this syandana a mesmerizing sheen.",
-    "Link": "Prisma Uru Syandana",
-    "Name": "Prisma Uru Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/PrismaRazorScarf",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Scapulis Syandana": {
     "ConsolePrice": "105",
     "Type": "TennoGen Syandana",
@@ -2731,6 +2753,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWScapulisScarf",
     "CodexSecret": false
   },
+  "Prisma Uru Syandana": {
+    "Type": "Syandana",
+    "Image": "PrismaUruSyandana.png",
+    "Description": "Shimmering prisma crystals give this syandana a mesmerizing sheen.",
+    "Link": "Prisma Uru Syandana",
+    "Name": "Prisma Uru Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/PrismaRazorScarf",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Saturn Six Day of the Dead Syandana": {
     "Type": "Syandana",
     "Image": "SaturnSixDayoftheDeadSyandana.png",
@@ -2738,6 +2770,16 @@
     "Link": "Saturn Six Day of the Dead Syandana",
     "Name": "Saturn Six Day of the Dead Syandana",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/DOTDWolfBackpack",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Saturn Six Syandana": {
+    "Type": "Syandana",
+    "Image": "SaturnSixSyandana.png",
+    "Description": "A syandana inspired by the brutality of life inside the Saturn Six Max-Pen.",
+    "Link": "Saturn Six Syandana",
+    "Name": "Saturn Six Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TennoWolfBackpack",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2761,26 +2803,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Saturn Six Syandana": {
-    "Type": "Syandana",
-    "Image": "SaturnSixSyandana.png",
-    "Description": "A syandana inspired by the brutality of life inside the Saturn Six Max-Pen.",
-    "Link": "Saturn Six Syandana",
-    "Name": "Saturn Six Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TennoWolfBackpack",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Harkonar Wraith Cloak": {
-    "Type": "Syandana",
-    "Image": "HarkonarWraithCloak.png",
-    "Description": "A blood-red variant of this symbolic Grineer cloak.",
-    "Link": "Harkonar Wraith Cloak",
-    "Name": "Harkonar Wraith Cloak",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/WraithTurbinesScarf",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Sari Syandana": {
     "ConsolePrice": "105",
     "Type": "TennoGen Syandana",
@@ -2799,14 +2821,33 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWRSixSariScarf",
     "CodexSecret": false
   },
-  "Khinn Syandana": {
+  "Harkonar Wraith Cloak": {
     "Type": "Syandana",
-    "Image": "KhinnSyandana.png",
-    "Description": "The glow of the Khinn Syandana inspires inward reflection.",
-    "Link": "Khinn Syandana",
-    "Name": "Khinn Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/BaruukDeluxeCape",
+    "Image": "HarkonarWraithCloak.png",
+    "Description": "A blood-red variant of this symbolic Grineer cloak.",
+    "Link": "Harkonar Wraith Cloak",
+    "Name": "Harkonar Wraith Cloak",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/WraithTurbinesScarf",
     "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Rhodora Syandana": {
+    "ConsolePrice": "105",
+    "Type": "TennoGen Syandana",
+    "Description": "A syandana for your Warframe, designed by Xtygian and led2012.",
+    "Link": "Rhodora Syandana",
+    "ExcludeFromCodex": false,
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3140913204",
+    "Round": "TennoGen Shadows",
+    "Image": "RhodoraSyandana.png",
+    "Artists": [
+      "Xtygian",
+      "led2012"
+    ],
+    "Introduced": "36.1",
+    "Name": "Rhodora Syandana",
+    "PcPrice": "$5.99",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWRhodoraSyandana",
     "CodexSecret": false
   },
   "Samia Syandana": {
@@ -2857,6 +2898,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/Tennogen/SWROneSyandanaItem",
     "CodexSecret": false
   },
+  "Imperator Festive Syandana": {
+    "Type": "Syandana",
+    "Image": "ImperatorFestiveSyandana.png",
+    "Description": "A festive variation of the Imperator Syandana.",
+    "Link": "Imperator Festive Syandana",
+    "Name": "Imperator Festive Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/HolidayTurtleNeckScarf",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Sancti Syandana": {
     "Type": "Syandana",
     "Description": "The Sancti Syandana pulses every time the Tenno uses an ability and continues to strengthen with each ability used.",
@@ -2868,23 +2919,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SyndicateNLScarf",
     "CodexSecret": false
   },
-  "Rhodora Syandana": {
-    "ConsolePrice": "105",
-    "Type": "TennoGen Syandana",
-    "Description": "A syandana for your Warframe, designed by Xtygian and led2012.",
-    "Link": "Rhodora Syandana",
-    "ExcludeFromCodex": false,
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3140913204",
-    "Round": "TennoGen Shadows",
-    "Image": "RhodoraSyandana.png",
-    "Artists": [
-      "Xtygian",
-      "led2012"
-    ],
-    "Introduced": "36.1",
-    "Name": "Rhodora Syandana",
-    "PcPrice": "$5.99",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWRhodoraSyandana",
+  "Revenant Mephisto Syandana": {
+    "Type": "Syandana",
+    "Image": "RevenantMephistoSyandana.png",
+    "Description": "Default Syandana for Revenant Mephisto.",
+    "Link": "Revenant Mephisto Syandana",
+    "Name": "Revenant Mephisto Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/RevenantDeluxeCape",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Imperator Syandana": {
@@ -2917,16 +2959,6 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Revenant Mephisto Syandana": {
-    "Type": "Syandana",
-    "Image": "RevenantMephistoSyandana.png",
-    "Description": "Default Syandana for Revenant Mephisto.",
-    "Link": "Revenant Mephisto Syandana",
-    "Name": "Revenant Mephisto Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/RevenantDeluxeCape",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
   "Reshantur Cult Syandana": {
     "Type": "Syandana",
     "Image": "ReshanturCultSyandana.png",
@@ -2935,6 +2967,24 @@
     "Name": "Reshantur Cult Syandana",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/NezhaLeverianCape",
     "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Repala Syandana": {
+    "ConsolePrice": "105",
+    "Type": "TennoGen Syandana",
+    "Description": "A syandana for your Warframe, designed by Master Noob.",
+    "Link": "Repala Syandana",
+    "ExcludeFromCodex": false,
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=888942789",
+    "Round": "8",
+    "Image": "RepalaSyandana.png",
+    "Artists": [
+      "Master Noob"
+    ],
+    "Introduced": "20.5",
+    "Name": "Repala Syandana",
+    "PcPrice": "$5.99",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWRepalaScarf",
     "CodexSecret": false
   },
   "Xikonos Syandana": {
@@ -2986,24 +3036,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Reliquia Syandana": {
-    "ConsolePrice": "105",
-    "Type": "TennoGen Syandana",
-    "Description": "A syandana for your Warframe, designed by lex182 and Therion",
-    "Link": "Reliquia Syandana",
-    "ExcludeFromCodex": false,
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=3654696814",
-    "Image": "ReliquiaSyandana.png",
-    "Artists": [
-      "lex182",
-      "Therion"
-    ],
-    "Introduced": "44",
-    "Round": "TennoGen Iceblade",
-    "PcPrice": "$5.99",
-    "Name": "Reliquia Syandana",
-    "CodexSecret": false
-  },
   "Raya Sigma Syandana": {
     "Type": "Syandana",
     "Image": "RayaSigmaSyandana.png",
@@ -3011,16 +3043,6 @@
     "Link": "Raya Sigma Syandana",
     "Name": "Raya Sigma Syandana",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/TnRailjackCosmosSyandana",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Glacia Syandana": {
-    "Type": "Syandana",
-    "Image": "GlaciaSyandana.png",
-    "Description": "Jagged, crystalline spikes crown a shroud of snowy mist in this ice themed syandana.",
-    "Link": "Glacia Syandana",
-    "Name": "Glacia Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/IceSpikeCape",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3041,6 +3063,16 @@
     "Name": "Rau Syandana",
     "PcPrice": "$5.99",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWRauSyandana",
+    "CodexSecret": false
+  },
+  "Glacia Syandana": {
+    "Type": "Syandana",
+    "Image": "GlaciaSyandana.png",
+    "Description": "Jagged, crystalline spikes crown a shroud of snowy mist in this ice themed syandana.",
+    "Link": "Glacia Syandana",
+    "Name": "Glacia Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/IceSpikeCape",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Rainwalker Syandana": {
@@ -3083,6 +3115,16 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Portcull Syandana": {
+    "Type": "Syandana",
+    "Image": "PortcullSyandana.png",
+    "Description": "Qorvex's signature Syandana looks like stone but remains as light as it is stylish.",
+    "Link": "Portcull Syandana",
+    "Name": "Portcull Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TnConcreteSyandana",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Stelflare Syandana": {
     "Type": "Syandana",
     "Image": "StelflareSyandana.png",
@@ -3093,16 +3135,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Lycanblight Syandana": {
-    "Type": "Syandana",
-    "Image": "LycanblightSyandana.png",
-    "Description": "Pursue your prey with a look that combines beast and Infestation.",
-    "Link": "Lycanblight Syandana",
-    "Name": "Lycanblight Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/InfGrnWolfCape",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Palla Syandana": {
     "Type": "Syandana",
     "Image": "PallaSyandana.png",
@@ -3110,6 +3142,16 @@
     "Link": "Palla Syandana",
     "Name": "Palla Syandana",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/TnLefaucheuxSyandana",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Pakal Syandana": {
+    "Type": "Syandana",
+    "Image": "PakalSyandana.png",
+    "Description": "Formed from the bones of Sentient fighters and given to the Stalker by Hunhow.",
+    "Link": "Pakal Syandana",
+    "Name": "Pakal Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/StalkerCapeItem",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3170,16 +3212,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWDiablilloSyandana",
     "CodexSecret": false
   },
-  "Oscira Syandana": {
-    "Type": "Syandana",
-    "Image": "OsciraSyandana.png",
-    "Description": "An arcing syandana with refined highlights and distinctive technical elements.",
-    "Link": "Oscira Syandana",
-    "Name": "Oscira Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TnNewPlayerSyandana",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Opal Imperator Syandana": {
     "Type": "Syandana",
     "Image": "OpalImperatorSyandana.png",
@@ -3190,23 +3222,14 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Officium Syandana": {
-    "ConsolePrice": "105",
-    "Type": "TennoGen Syandana",
-    "Description": "A syandana for your Warframe, designed by Hitsu San and Operative Shift.",
-    "Link": "Officium Syandana",
+  "Sump Warbanner Syandana": {
+    "Type": "Syandana",
+    "Image": "SumpWarbannerSyandana.png",
+    "Description": "The ceremonial warfans that flank this syandana are a warning to enemy Dazannah: no prisoners shall be taken in this battle.",
+    "Link": "Sump Warbanner Syandana",
+    "Name": "Sump Warbanner Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner",
     "ExcludeFromCodex": false,
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=735750664",
-    "Round": "5",
-    "Image": "OfficiumSyandana.png",
-    "Artists": [
-      "Hitsu San",
-      "Operative Shift"
-    ],
-    "Introduced": "The Index Preview",
-    "Name": "Officium Syandana",
-    "PcPrice": "$5.99",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWOfficiumScarf",
     "CodexSecret": false
   },
   "Obsidian Kyroptera Syandana": {
@@ -3229,14 +3252,32 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Lodestar Syandana": {
+  "Laddak Cloak": {
     "Type": "Syandana",
-    "Image": "LodestarSyandana.png",
-    "Description": "Stay on the true path with this compass inspired Syandana.",
-    "Link": "Lodestar Syandana",
-    "Name": "Lodestar Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TnSundialCape",
+    "Image": "LaddakCloak.png",
+    "Description": "Fashioned with spare field components this cloak is an example of rarely seen creativity within the Grineer ranks.",
+    "Link": "Laddak Cloak",
+    "Name": "Laddak Cloak",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/GrnStrapsScarf",
     "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Night Hunter Syandana": {
+    "ConsolePrice": "105",
+    "Type": "TennoGen Syandana",
+    "Description": "A syandana for your Warframe, designed by Mz-3.",
+    "Link": "Night Hunter Syandana",
+    "ExcludeFromCodex": false,
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=1478716861",
+    "Round": "19 [Batch 1]",
+    "Image": "NightHunterSyandana.png",
+    "Artists": [
+      "Mz-3"
+    ],
+    "Introduced": "29.2.1",
+    "Name": "Night Hunter Syandana",
+    "PcPrice": "$5.99",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWNighthunterSyandana",
     "CodexSecret": false
   },
   "Suparna Day of the Dead Syandana": {
@@ -3249,41 +3290,31 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Neurovyre Prime Syandana": {
-    "Type": "Syandana",
-    "Image": "NeurovyrePrimeSyandana.png",
-    "Description": "Painstakingly embellished with scavenged gold as a treaty gift for the Orokin, this Sentient spinal symbiote serves as Caliban Prime’s signature syandana.",
-    "Link": "Neurovyre Prime Syandana",
-    "Name": "Neurovyre Prime Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/NeurovyrePrimeSyandana",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Draugen Syandana": {
+  "Disconnect Syandana": {
     "ConsolePrice": "105",
     "Type": "TennoGen Syandana",
-    "Description": "A syandana for your Warframe, designed by Goosmo.",
-    "Link": "Draugen Syandana",
+    "Description": "A syandana for your Warframe, designed by Faven.",
+    "Link": "Disconnect Syandana",
     "ExcludeFromCodex": false,
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2396418848",
-    "Round": "21 [Batch 1]",
-    "Image": "DraugenSyandana.png",
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=700564195",
+    "Round": "4",
+    "Image": "DisconnectSyandana.png",
     "Artists": [
-      "Goosmo"
+      "Faven"
     ],
-    "Introduced": "31.1",
-    "Name": "Draugen Syandana",
+    "Introduced": "The Silver Grove 1.0",
+    "Name": "Disconnect Syandana",
     "PcPrice": "$5.99",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWDraugenSyandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWDisconnectScarf",
     "CodexSecret": false
   },
-  "K.O.L. Drippy-Assisted Tactical Syandana": {
+  "Kyroptera Syandana": {
     "Type": "Syandana",
-    "Image": "K.O.L.Drippy-AssistedTacticalSyandana.png",
-    "Description": "Be prepared no matter where with everything you need for the long haul, including Drippy, the K.O.L. virtual assistant. 'No need for waterworks, Drippy is here to help!'",
-    "Link": "K.O.L. Drippy-Assisted Tactical Syandana",
-    "Name": "K.O.L. Drippy-Assisted Tactical Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/LasBackpackMedkitSyandana",
+    "Image": "KyropteraSyandana.png",
+    "Description": "A Tenno Syandana evocative of winged night creatures.",
+    "Link": "Kyroptera Syandana",
+    "Name": "Kyroptera Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/April2015Scarf",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3316,16 +3347,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWNaruScarf",
     "CodexSecret": false
   },
-  "Boolean Syandana": {
-    "Type": "Syandana",
-    "Image": "BooleanSyandana.png",
-    "Description": "A procedurally-designed Syandana possessed of proportions pleasing to 87.8% of Cephalons.",
-    "Link": "Boolean Syandana",
-    "Name": "Boolean Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/CephSyandana",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Mushussu Syandana": {
     "ConsolePrice": "105",
     "Type": "TennoGen Syandana",
@@ -3344,6 +3365,16 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWMushussuScarf",
     "CodexSecret": false
   },
+  "Boolean Syandana": {
+    "Type": "Syandana",
+    "Image": "BooleanSyandana.png",
+    "Description": "A procedurally-designed Syandana possessed of proportions pleasing to 87.8% of Cephalons.",
+    "Link": "Boolean Syandana",
+    "Name": "Boolean Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/CephSyandana",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Misa Prime Syandana": {
     "Type": "Syandana",
     "Image": "MisaPrimeSyandana.png",
@@ -3351,6 +3382,16 @@
     "Link": "Misa Prime Syandana",
     "Name": "Misa Prime Syandana",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/PrimeScarf",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Massif Prime Syandana": {
+    "Type": "Syandana",
+    "Image": "MassifPrimeSyandana.png",
+    "Description": "The signature Syandana of Atlas Prime.",
+    "Link": "Massif Prime Syandana",
+    "Name": "Massif Prime Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/PrimeScarfAtlas",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3383,13 +3424,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWDominusCape",
     "CodexSecret": false
   },
-  "Massif Prime Syandana": {
+  "Igaro Day of the Dead Syandana": {
     "Type": "Syandana",
-    "Image": "MassifPrimeSyandana.png",
-    "Description": "The signature Syandana of Atlas Prime.",
-    "Link": "Massif Prime Syandana",
-    "Name": "Massif Prime Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/PrimeScarfAtlas",
+    "Image": "IgaroDayOfTheDeadSyandana.png",
+    "Description": "An Igaro Syandana adorned with a morbidly festive design.",
+    "Link": "Igaro Day of the Dead Syandana",
+    "Name": "Igaro Day of the Dead Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/HalloweenFireFlyScarf",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3403,13 +3444,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Imperator Festive Syandana": {
+  "Lycanblight Syandana": {
     "Type": "Syandana",
-    "Image": "ImperatorFestiveSyandana.png",
-    "Description": "A festive variation of the Imperator Syandana.",
-    "Link": "Imperator Festive Syandana",
-    "Name": "Imperator Festive Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/HolidayTurtleNeckScarf",
+    "Image": "LycanblightSyandana.png",
+    "Description": "Pursue your prey with a look that combines beast and Infestation.",
+    "Link": "Lycanblight Syandana",
+    "Name": "Lycanblight Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/InfGrnWolfCape",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3442,13 +3483,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWPaxisScarf",
     "CodexSecret": false
   },
-  "Lustratus Conquest Syandana": {
+  "Lucra Syandana": {
     "Type": "Syandana",
-    "Image": "LustratusConquestSyandana.png",
-    "Description": "Reclaimed from the battlefields of Tau, this battle-worn syandana reflects the cost of war.",
-    "Link": "Lustratus Conquest Syandana",
-    "Name": "Lustratus Conquest Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/DaxSquareCape",
+    "Image": "LucraSyandana.png",
+    "Description": "Flaunt wealth and prosperity with a constant stream of financial data.",
+    "Link": "Lucra Syandana",
+    "Name": "Lucra Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/NefSyandanaScarf",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3482,13 +3523,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Lucra Syandana": {
+  "Lodestar Syandana": {
     "Type": "Syandana",
-    "Image": "LucraSyandana.png",
-    "Description": "Flaunt wealth and prosperity with a constant stream of financial data.",
-    "Link": "Lucra Syandana",
-    "Name": "Lucra Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/NefSyandanaScarf",
+    "Image": "LodestarSyandana.png",
+    "Description": "Stay on the true path with this compass inspired Syandana.",
+    "Link": "Lodestar Syandana",
+    "Name": "Lodestar Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/TnSundialCape",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3502,13 +3543,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Laddak Cloak": {
+  "K.O.L. Drippy-Assisted Tactical Syandana": {
     "Type": "Syandana",
-    "Image": "LaddakCloak.png",
-    "Description": "Fashioned with spare field components this cloak is an example of rarely seen creativity within the Grineer ranks.",
-    "Link": "Laddak Cloak",
-    "Name": "Laddak Cloak",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/GrnStrapsScarf",
+    "Image": "K.O.L.Drippy-AssistedTacticalSyandana.png",
+    "Description": "Be prepared no matter where with everything you need for the long haul, including Drippy, the K.O.L. virtual assistant. 'No need for waterworks, Drippy is here to help!'",
+    "Link": "K.O.L. Drippy-Assisted Tactical Syandana",
+    "Name": "K.O.L. Drippy-Assisted Tactical Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/LasBackpackMedkitSyandana",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3532,13 +3573,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Kuva Braid": {
+  "Khinn Syandana": {
     "Type": "Syandana",
-    "Image": "KuvaBraid.png",
-    "Description": "Symbolizing the corrupting power of the Grineer Queens.",
-    "Link": "Kuva Braid",
-    "Name": "Kuva Braid",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/GrnQueenScarf",
+    "Image": "KhinnSyandana.png",
+    "Description": "The glow of the Khinn Syandana inspires inward reflection.",
+    "Link": "Khinn Syandana",
+    "Name": "Khinn Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/BaruukDeluxeCape",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3563,15 +3604,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/GaussDeluxeIISyandana",
     "CodexSecret": false
   },
-  "Jade's Victory Syandana": {
+  "Izvara Solstice Syandana": {
     "Type": "Syandana",
-    "Description": "Fury tempered. Pride soothed. This unity was hard-won, and all the more precious for it.",
-    "Link": "Jade's Victory Syandana",
+    "Image": "IzvaraSolsticeSyandana.png",
+    "Description": "An Izvara Syandana that has been adorned with a festive design.",
+    "Link": "Izvara Solstice Syandana",
+    "Name": "Izvara Solstice Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SolsticeU17TnoCapeScarf",
     "ExcludeFromCodex": false,
-    "Image": "Jade'sVictorySyandana.png",
-    "Name": "Jade's Victory Syandana",
-    "Introduced": "43",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SiriusOrionBothSyandana",
     "CodexSecret": false
   },
   "Kahtuss Prime Syandana": {
@@ -3631,13 +3671,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWSydekoScarf",
     "CodexSecret": false
   },
-  "Hecate Syandana": {
+  "Hanteler Prime Syandana": {
     "Type": "Syandana",
-    "Image": "HecateSyandana.png",
-    "Description": "Used for festive ceremonies, this Syandana was often worn during social gatherings.",
-    "Link": "Hecate Syandana",
-    "Name": "Hecate Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/HornSkullScarfDefault",
+    "Image": "HantelerPrimeSyandana.png",
+    "Description": "Wear the trophy of victories past with Voruna Prime's signature syandana.",
+    "Link": "Hanteler Prime Syandana",
+    "Name": "Hanteler Prime Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/PrimeVorunaSyandana",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3648,16 +3688,6 @@
     "Link": "Cycuta Prime Syandana",
     "Name": "Cycuta Prime Syandana",
     "InternalName": "/Lotus/Characters/Tenno/Accessory/Scarves/PrimeScarfD/Cloth/PrimeScarfDItem",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Hanteler Prime Syandana": {
-    "Type": "Syandana",
-    "Image": "HantelerPrimeSyandana.png",
-    "Description": "Wear the trophy of victories past with Voruna Prime's signature syandana.",
-    "Link": "Hanteler Prime Syandana",
-    "Name": "Hanteler Prime Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/PrimeVorunaSyandana",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -3681,6 +3711,24 @@
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWGothicaSyandana",
     "CodexSecret": false
   },
+  "Draugen Syandana": {
+    "ConsolePrice": "105",
+    "Type": "TennoGen Syandana",
+    "Description": "A syandana for your Warframe, designed by Goosmo.",
+    "Link": "Draugen Syandana",
+    "ExcludeFromCodex": false,
+    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=2396418848",
+    "Round": "21 [Batch 1]",
+    "Image": "DraugenSyandana.png",
+    "Artists": [
+      "Goosmo"
+    ],
+    "Introduced": "31.1",
+    "Name": "Draugen Syandana",
+    "PcPrice": "$5.99",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWDraugenSyandana",
+    "CodexSecret": false
+  },
   "Asa Phased Syandana": {
     "Type": "Syandana",
     "Image": "AsaPhasedSyandana.png",
@@ -3701,22 +3749,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Disconnect Syandana": {
-    "ConsolePrice": "105",
-    "Type": "TennoGen Syandana",
-    "Description": "A syandana for your Warframe, designed by Faven.",
-    "Link": "Disconnect Syandana",
+  "Dhampyre Syandana": {
+    "Type": "Syandana",
+    "Image": "DhampyreSyandana.png",
+    "Description": "Own the night with this sinister syandana.",
+    "Link": "Dhampyre Syandana",
+    "Name": "Dhampyre Syandana",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/DraculaCapeSyandana",
     "ExcludeFromCodex": false,
-    "SteamLink": "https://steamcommunity.com/sharedfiles/filedetails/?id=700564195",
-    "Round": "4",
-    "Image": "DisconnectSyandana.png",
-    "Artists": [
-      "Faven"
-    ],
-    "Introduced": "The Silver Grove 1.0",
-    "Name": "Disconnect Syandana",
-    "PcPrice": "$5.99",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SWDisconnectScarf",
     "CodexSecret": false
   },
   "Despot Cape Syandana": {

@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/signa"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/signa"
-wiki_timestamp: "2026-12-09T23:02:11Z"
+wiki_timestamp: "2026-12-12T19:30:48Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/signa/doc](/w/Module:Cosmetics/data/signa/doc?action=edit&redlink=1 "Module:Cosmetics/data/signa/doc (page does not exist)")*
@@ -213,6 +213,16 @@ return {
     	Name = "Isageum Signa",
     	Type = "Signa",
     },
+    ["Kigah Signa"] = {
+        CodexSecret = false,
+        Description = "The brutal horns of a mad warlord top this battle-tested Signa.",
+        ExcludeFromCodex = true,
+        Image = "KigahSigna.png",
+        InternalName = "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown",
+        Link = "Kigah Signa",
+        Name = "Kigah Signa",
+        Type = "Signa",
+    },
     ["Ki'Teer Nobilis Signa"] = {
         CodexSecret = false,
         Description = "This signa is a Ki'Teer original, the crowning glory of any collection.",
@@ -296,6 +306,16 @@ return {
     	Name = "Mesa Heirloom Signa",
     	Type = "Signa",
     },
+    ["Mistelsprigg Signa"] = {
+    	CodexSecret = false,
+    	Description = "A merry signa invites tokens of celebratory affection.",
+    	ExcludeFromCodex = true,
+    	Image = "MistelspriggSigna.png",
+    	InternalName = "/Lotus/Upgrades/Skins/Crowns/XmasMistletoeSignaCrown",
+    	Link = "Mistelsprigg Signa",
+    	Name = "Mistelsprigg Signa",
+    	Type = "Signa",
+    },
     ["Motetique Signa"] = {
         CodexSecret = false,
         Description = "Much as music enriches the atmosphere, the Motetique Signa enhances your appearance.",
@@ -340,6 +360,16 @@ return {
         InternalName = "/Lotus/Upgrades/Skins/Crowns/TnTempleSignaCrown",
         Link = "Stardust Signa",
         Name = "Stardust Signa",
+        Type = "Signa",
+    },
+    ["Sump Signa"] = {
+        CodexSecret = false,
+        Description = "Conquer the sands with this fearsome Signa.",
+        ExcludeFromCodex = true,
+        Image = "SumpSigna.png",
+        InternalName = "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown",
+        Link = "Sump Signa",
+        Name = "Sump Signa",
         Type = "Signa",
     },
     ["Tomoe Signa"] = {

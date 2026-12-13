@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/transferencesuit"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/transferencesuit"
-wiki_timestamp: "2026-11-13T20:30:33Z"
+wiki_timestamp: "2026-12-12T23:50:47Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/transferencesuit/doc](/w/Module:Cosmetics/data/transferencesuit/doc?action=edit&redlink=1 "Module:Cosmetics/data/transferencesuit/doc (page does not exist)")*
@@ -87,6 +87,26 @@ return {
         Link = "Athletic Sleeves (Operator)",
         Name = "Athletic Sleeves (Operator)",
         Type = "Sleeves"
+    },
+    ["Catulast Operator Sylket"] = {
+        CodexSecret = false,
+        Description = "Although he rejects most trappings of Dazannah warriors, Catulast's sylket is adorned with symbols of his proud family.",
+        ExcludeFromCodex = false,
+        Image = "CatulastOperatorSylket.png",
+        InternalName = "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtOperatorCatulast",
+        Link = "Catulast Operator Sylket",
+        Name = "Catulast Operator Sylket",
+        Type = "Waistband"
+    },
+    ["Catulast Drifter Sylket"] = {
+        CodexSecret = false,
+        Description = "Although he rejects most trappings of Dazannah warriors, Catulast's sylket is adorned with symbols of his proud family.",
+        ExcludeFromCodex = false,
+        Image = "CatulastDrifterSylket.png",
+        InternalName = "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtAdultOperatorCatulast",
+        Link = "Catulast Drifter Sylket",
+        Name = "Catulast Drifter Sylket",
+        Type = "Waistband"
     },
     ["Ceno Apparel (Drifter)"] = {
         CodexSecret = false,

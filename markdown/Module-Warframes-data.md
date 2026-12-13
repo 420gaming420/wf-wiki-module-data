@@ -1,7 +1,7 @@
 ---
 title: "Module:Warframes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Warframes/data"
-wiki_timestamp: "2026-12-12T06:04:52Z"
+wiki_timestamp: "2026-12-13T09:59:22Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s playable avatars which includes [Warframes](/w/Warframes "Warframes"), [Necramechs](/w/Necramech "Necramech"), [Archwings](/w/Archwing "Archwing"), and [Operators](/w/Operator "Operator").
@@ -13,7 +13,7 @@ Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s playable avatars which includes
 * [3 Data Sources](#Data_Sources)
 * [4 Warframe/Avatar Data](#Warframe/Avatar_Data)
 
-:   *Last updated: Sat, 12 Dec 2026 06:04:52 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Warframes/data?diff=0))*
+:   *Last updated: Sun, 13 Dec 2026 09:59:22 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Warframes/data?diff=0))*
 
 ## Warframe/Avatar Data Schema
 
@@ -645,7 +645,7 @@ return {
 			Vaulted = true 
 		},
 		Brysko = {
-			Abilities = { "Deadman's Hand","Takedown","Blood Gambit","Corecracker" },
+			Abilities = { "Deadman's Hand", "Takedown", "Blood Gambit", "Corecracker" },
 			Armor = 600,
 			AugmentShop = {},
 			AuraPolarity = "Vazarin",
@@ -653,7 +653,6 @@ return {
 			Conclave = false,
 			Description = "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
 			Energy = 175,
-			EnergyRank30 = 0,
 			FullImages = { { TabName = "Full Body", Image = "Brysko.png" } },
 			Health = 675,
 			Helmet = "BryskoHelmet.png",

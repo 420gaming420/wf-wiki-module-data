@@ -1,7 +1,7 @@
 ---
 title: "Module:Ability/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Ability/data"
-wiki_timestamp: "2026-12-09T21:00:54Z"
+wiki_timestamp: "2026-12-13T09:59:28Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Add [Railjack](/w/Railjack "Railjack") abilities like [Phoenix Blaze](/w/Phoenix
 
 Database of abilities in [WARFRAME](/w/WARFRAME "WARFRAME").
 
-:   *Last updated: Wed, 09 Dec 2026 21:00:54 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Ability/data?diff=0))*
+:   *Last updated: Sun, 13 Dec 2026 09:59:28 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Ability/data?diff=0))*
 
 ## Contents
 
@@ -626,10 +626,10 @@ local AbilityData = {
 		},
 		["Blood Gambit"] = {
 			Name = "Blood Gambit",
-			CardImage = "BloodGambitx256.png",
+			CardImage = "BloodGambitIcon(xWhite).png",
 			Preview = "BloodGambitPreview.webm",
 			PreviewFallback = "BloodGambitPreview.jpg",
-			Cost = 0,
+			Cost = 50,
 			Description = "Finish the fight at any cost. With Blood Gambit active, upfront damage is reduced and the remainder is distributed as Slash Status Effect over time. Ability Attacks gain Life Steal and a large Multishot bonus. Kills have a chance to clear the Slash Status Effect.",
 			Icon = "BloodGambitIcon(xWhite).png",
 			InternalName = "/Lotus/Powersuits/Brysko/Abilities/BryskoGritAbility",
@@ -917,10 +917,10 @@ local AbilityData = {
 		},
 		["Corecracker"] = {
 			Name = "Corecracker",
-			CardImage = "Corecrackerx256.png",
+			CardImage = "CorecrackerIcon(xWhite).png",
 			Preview = "CorecrackerPreview.webm",
 			PreviewFallback = "CorecrackerPreview.jpg",
-			Cost = 0,
+			Cost = 5,
 			Description = "Brandish the Corecracker, Brysko’s devastating Exalted revolver. Kill shots spawn an oversphere that targets nearby enemies with precision blasts of Tau Damage and Status Effect.",
 			Icon = "CorecrackerIcon(xWhite).png",
 			InternalName = "/Lotus/Powersuits/Brysko/Abilities/BryskoRevolverAbility",
@@ -1055,16 +1055,17 @@ local AbilityData = {
 		},
 		["Deadman's Hand"] = {
 			Name = "Deadman's Hand",
-			CardImage = "Deadman'sHandx256.png",
+			CardImage = "Deadman'sHandIcon(xWhite).png",
 			Preview = "Deadman'sHandPreview.webm",
 			PreviewFallback = "Deadman'sHandPreview.jpg",
-			Cost = 0,
+			Cost = 15,
 			Description = "Throw a volley of kinetic Portau cards, inflicting high Electricity Damage and Status Effect on nearby foes.",
 			Icon = "Deadman'sHandIcon(xWhite).png",
 			InternalName = "/Lotus/Powersuits/Brysko/Abilities/BryskoCardsAbility",
 			Introduced = "45",
 			Key = 1,
-			Powersuit = "Brysko"
+			Powersuit = "Brysko",
+			Subsumable = true
 		},
 		["Death's Harvest"] = {
 			Name = "Death's Harvest",
@@ -4403,10 +4404,10 @@ Dante must compose two other Verses before his Final Verse.\r\n\r\nPAGEFLIGHT: A
 		},
 		["Takedown"] = {
 			Name = "Takedown",
-			CardImage = "Takedownx256.png",
+			CardImage = "TakedownIcon(xWhite).png",
 			Preview = "TakedownPreview.webm",
 			PreviewFallback = "TakedownPreview.jpg",
-			Cost = 0,
+			Cost = 25,
 			Description = "Command Brysko’s trusty hound Laika to round up nearby enemies, slowly drawing them in. Damage to any ensnared foe is distributed to all those afflicted.",
 			Icon = "TakedownIcon(xWhite).png",
 			InternalName = "/Lotus/Powersuits/Brysko/Abilities/BryskoHoundAbility",

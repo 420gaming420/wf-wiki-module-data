@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-14T08:45:24.707Z"
+    "converted_at": "2026-12-13T15:44:22.573Z"
   },
   "_comments": "",
   "Mag Mask": {
@@ -1287,13 +1287,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Kaneshell Atomicycle Leggings (Operator)": {
-    "Type": "Leggings",
-    "Image": "KaneshellAtomicycleLeggings(Operator).png",
-    "Description": "Slide into this biker outfit of the new millenium. Fitted for the Drifter and Operator.",
-    "Link": "Kaneshell Atomicycle Leggings (Operator)",
-    "Name": "Kaneshell Atomicycle Leggings (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/OperatorNightwave1999Leggings",
+  "Catulast Operator Sylket": {
+    "Type": "Waistband",
+    "Image": "CatulastOperatorSylket.png",
+    "Description": "Although he rejects most trappings of Dazannah warriors, Catulast's sylket is adorned with symbols of his proud family.",
+    "Link": "Catulast Operator Sylket",
+    "Name": "Catulast Operator Sylket",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtOperatorCatulast",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1787,6 +1787,26 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Nightwave Sleeves (Operator)": {
+    "Type": "Sleeves",
+    "Image": "NightSuitSleeves.png",
+    "Description": "Sleeves and gloves for all of you Dreamers out there.",
+    "Link": "Nightwave Sleeves (Operator)",
+    "Name": "Nightwave Sleeves (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesNightSuit",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Vahd Pauldrons (Drifter)": {
+    "Type": "Sleeves",
+    "Image": "SleevesAdultF.png",
+    "Description": "Crafted with surety of purpose, and clarity of vision. Fitted for the Drifter.",
+    "Link": "Vahd Pauldrons (Drifter)",
+    "Name": "Vahd Pauldrons (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesAdultF",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Necra Prime Pauldrons (Operator)": {
     "Type": "Sleeves",
     "Image": "NecraPrimePauldrons(Operator).png",
@@ -1807,13 +1827,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nightwave Suit (Operator)": {
-    "Type": "Body Suit",
-    "Image": "NightSuitBody.png",
-    "Description": "A suit for all of you Dreamers out there.",
-    "Link": "Nightwave Suit (Operator)",
-    "Name": "Nightwave Suit (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitNightSuit",
+  "Vahd Mask (Drifter)": {
+    "Type": "Hood",
+    "Image": "HoodAdultF.png",
+    "Description": "Crafted with surety of purpose, and clarity of vision. Fitted for the Drifter.",
+    "Link": "Vahd Mask (Drifter)",
+    "Name": "Vahd Mask (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultF",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1827,53 +1847,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Vent Pobber Ventkid Cuirass": {
+  "Vahd Cuirass (Operator)": {
     "Type": "Body Suit",
-    "Image": "SuitN.png",
-    "Description": "Operator Armor modeled on the workshop gear favored by Roky, leader of the industrious Vent Pobbers.",
-    "Link": "Vent Pobber Ventkid Cuirass",
-    "Name": "Vent Pobber Ventkid Cuirass",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitN",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Vahd Pauldrons (Drifter)": {
-    "Type": "Sleeves",
-    "Image": "SleevesAdultF.png",
-    "Description": "Crafted with surety of purpose, and clarity of vision. Fitted for the Drifter.",
-    "Link": "Vahd Pauldrons (Drifter)",
-    "Name": "Vahd Pauldrons (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesAdultF",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Vahd Mask (Drifter)": {
-    "Type": "Hood",
-    "Image": "HoodAdultF.png",
-    "Description": "Crafted with surety of purpose, and clarity of vision. Fitted for the Drifter.",
-    "Link": "Vahd Mask (Drifter)",
-    "Name": "Vahd Mask (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultF",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Outrider Cuirass": {
-    "Type": "Body Suit",
-    "Image": "SmelterBody.png",
-    "Description": "Operator armor modeled on enviro-gear worn by the surveyors and scouts of the Orb Vallis. Protected by an all-weather cloak they catalogue the wildlife, seek out resources and chart safe routes for patrols and miners.",
-    "Link": "Outrider Cuirass",
-    "Name": "Outrider Cuirass",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Smelter/SmelterArmourBody",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Drifter Dex Sleeves": {
-    "Type": "Sleeves",
-    "Image": "SleevesAdultDex.png",
-    "Description": "A gift from the Lotus to commemorate the tenth anniversary of the first Tenno waking from Cryo stasis. Fitted for the Drifter and the Operator.",
-    "Link": "Drifter Dex Sleeves",
-    "Name": "Drifter Dex Sleeves",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesAdultDexOutfit",
+    "Image": "SeerArmourBody.png",
+    "Description": "Crafted with surety of purpose, and clarity of vision. Fitted for the Operator.",
+    "Link": "Vahd Cuirass (Operator)",
+    "Name": "Vahd Cuirass (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Seer/SeerArmourBody",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1897,13 +1877,23 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Smelter Pauldrons (Drifter)": {
+  "Outrider Cuirass": {
+    "Type": "Body Suit",
+    "Image": "SmelterBody.png",
+    "Description": "Operator armor modeled on enviro-gear worn by the surveyors and scouts of the Orb Vallis. Protected by an all-weather cloak they catalogue the wildlife, seek out resources and chart safe routes for patrols and miners.",
+    "Link": "Outrider Cuirass",
+    "Name": "Outrider Cuirass",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Smelter/SmelterArmourBody",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Drifter Dex Sleeves": {
     "Type": "Sleeves",
-    "Image": "SleevesAdultK.png",
-    "Description": "Drifter armor inspired by those Solaris who must work in searing heat. ",
-    "Link": "Smelter Pauldrons (Drifter)",
-    "Name": "Smelter Pauldrons (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesAdultK",
+    "Image": "SleevesAdultDex.png",
+    "Description": "A gift from the Lotus to commemorate the tenth anniversary of the first Tenno waking from Cryo stasis. Fitted for the Drifter and the Operator.",
+    "Link": "Drifter Dex Sleeves",
+    "Name": "Drifter Dex Sleeves",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesAdultDexOutfit",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -1915,6 +1905,36 @@
     "Name": "Wolf Hood",
     "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/WolfHood",
     "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
+  "Volt Mask": {
+    "Type": "Hood",
+    "Image": "VoltMask.png",
+    "Description": "Bzz-zz-zzt! Fry the baddies with arcs of powerful energy. Volt!",
+    "Link": "Volt Mask",
+    "Name": "Volt Mask",
+    "InternalName": "/Lotus/Upgrades/Skins/Ostron/VoltMask",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Smelter Pauldrons (Drifter)": {
+    "Type": "Sleeves",
+    "Image": "SleevesAdultK.png",
+    "Description": "Drifter armor inspired by those Solaris who must work in searing heat. ",
+    "Link": "Smelter Pauldrons (Drifter)",
+    "Name": "Smelter Pauldrons (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesAdultK",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Smelter Greaves (Operator)": {
+    "Type": "Leggings",
+    "Image": "GreaseLegs.png",
+    "Description": "Operator armor inspired by those Solaris who must work in searing heat. ",
+    "Link": "Smelter Greaves (Operator)",
+    "Name": "Smelter Greaves (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/GreaseWitch/GreaseArmourLegs",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Haztech Pauldrons (Drifter)": {
@@ -1937,25 +1957,25 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Volt Mask": {
-    "Type": "Hood",
-    "Image": "VoltMask.png",
-    "Description": "Bzz-zz-zzt! Fry the baddies with arcs of powerful energy. Volt!",
-    "Link": "Volt Mask",
-    "Name": "Volt Mask",
-    "InternalName": "/Lotus/Upgrades/Skins/Ostron/VoltMask",
+  "Voidshell Sleeves": {
+    "Type": "Sleeves",
+    "Image": "SleevesChameleon.png",
+    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "Link": "Voidshell Sleeves",
+    "Name": "Voidshell Sleeves",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesChameleon",
     "ExcludeFromCodex": false,
-    "CodexSecret": false
+    "CodexSecret": true
   },
-  "Smelter Mask (Operator)": {
-    "Type": "Hood",
-    "Image": "HoodK.png",
-    "Description": "Operator armor inspired by those Solaris who must work in searing heat. ",
-    "Link": "Smelter Mask (Operator)",
-    "Name": "Smelter Mask (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/GreaseWitch/GreaseArmourHead",
+  "Voidshell Leggings": {
+    "Type": "Leggings",
+    "Image": "LeggingsChameleon.png",
+    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "Link": "Voidshell Leggings",
+    "Name": "Voidshell Leggings",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsChameleon",
     "ExcludeFromCodex": false,
-    "CodexSecret": false
+    "CodexSecret": true
   },
   "Smelter Cuirass (Operator)": {
     "Type": "Body Suit",
@@ -1967,13 +1987,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Voidshell Sleeves": {
-    "Type": "Sleeves",
-    "Image": "SleevesChameleon.png",
+  "Voidshell Hood": {
+    "Type": "Hood",
+    "Image": "HoodChameleon.png",
     "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Voidshell Sleeves",
-    "Name": "Voidshell Sleeves",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesChameleon",
+    "Link": "Voidshell Hood",
+    "Name": "Voidshell Hood",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodChameleon",
     "ExcludeFromCodex": false,
     "CodexSecret": true
   },
@@ -1987,15 +2007,15 @@
     "ExcludeFromCodex": false,
     "CodexSecret": true
   },
-  "Voidshell Leggings": {
-    "Type": "Leggings",
-    "Image": "LeggingsChameleon.png",
-    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Voidshell Leggings",
-    "Name": "Voidshell Leggings",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsChameleon",
+  "Vent Rat Mask": {
+    "Type": "Hood",
+    "Image": "HoodL.png",
+    "Description": "Living in Fortuna a lot of repairs need to happen in the vents. Lightweight and practical Operator armor designed for flexibility and tight squeezes.",
+    "Link": "Vent Rat Mask",
+    "Name": "Vent Rat Mask",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Technomancer/TechnomancerArmourHead",
     "ExcludeFromCodex": false,
-    "CodexSecret": true
+    "CodexSecret": false
   },
   "Necra Prime Cuirass (Operator)": {
     "Type": "Body Suit",
@@ -2017,15 +2037,15 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Voidshell Hood": {
-    "Type": "Hood",
-    "Image": "HoodChameleon.png",
-    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Voidshell Hood",
-    "Name": "Voidshell Hood",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodChameleon",
+  "Vent Pobber Ventkid Pauldrons": {
+    "Type": "Sleeves",
+    "Image": "SuitNSleeves.png",
+    "Description": "Operator Armor modeled on the workshop gear favored by Roky, leader of the industrious Vent Pobbers.",
+    "Link": "Vent Pobber Ventkid Pauldrons",
+    "Name": "Vent Pobber Ventkid Pauldrons",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesN",
     "ExcludeFromCodex": false,
-    "CodexSecret": true
+    "CodexSecret": false
   },
   "Necra Prime Greaves (Operator)": {
     "Type": "Leggings",
@@ -2037,33 +2057,33 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Vent Rat Mask": {
-    "Type": "Hood",
-    "Image": "HoodL.png",
-    "Description": "Living in Fortuna a lot of repairs need to happen in the vents. Lightweight and practical Operator armor designed for flexibility and tight squeezes.",
-    "Link": "Vent Rat Mask",
-    "Name": "Vent Rat Mask",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Technomancer/TechnomancerArmourHead",
+  "Hawk Bishamo Cuirass (Drifter)": {
+    "Type": "Body Suit",
+    "Image": "SuitAdultDaxA.png",
+    "Description": "Uphold the elite warrior tradition of Teshin and the Dax in the Bishamo Armor Set.",
+    "Link": "Hawk Bishamo Cuirass (Drifter)",
+    "Name": "Hawk Bishamo Cuirass (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitAdultDaxA",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Vent Pobber Ventkid Pauldrons": {
-    "Type": "Sleeves",
-    "Image": "SuitNSleeves.png",
+  "Vent Pobber Ventkid Cuirass": {
+    "Type": "Body Suit",
+    "Image": "SuitN.png",
     "Description": "Operator Armor modeled on the workshop gear favored by Roky, leader of the industrious Vent Pobbers.",
-    "Link": "Vent Pobber Ventkid Pauldrons",
-    "Name": "Vent Pobber Ventkid Pauldrons",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesN",
+    "Link": "Vent Pobber Ventkid Cuirass",
+    "Name": "Vent Pobber Ventkid Cuirass",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitN",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Haztech Apparel (Operator)": {
-    "Type": "Waistband",
-    "Image": "ApparatistHip.png",
-    "Description": "When coolant offgasses or a fusion-gen gets cracked it's everybody out. Everybody except the haztechs. Operator armor modeled on the daredevils of Fortuna's maintanaince crews.",
-    "Link": "Haztech Apparel (Operator)",
-    "Name": "Haztech Apparel (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtJ",
+  "Saita Prime Leggings (Drifter)": {
+    "Type": "Leggings",
+    "Image": "LeggingsAdultPrimeA.png",
+    "Description": "Leggings for a Drifter outfit.",
+    "Link": "Saita Prime Leggings (Drifter)",
+    "Name": "Saita Prime Leggings (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsAdultPrimeA",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2097,13 +2117,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Hawk Bishamo Cuirass (Drifter)": {
-    "Type": "Body Suit",
-    "Image": "SuitAdultDaxA.png",
-    "Description": "Uphold the elite warrior tradition of Teshin and the Dax in the Bishamo Armor Set.",
-    "Link": "Hawk Bishamo Cuirass (Drifter)",
-    "Name": "Hawk Bishamo Cuirass (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitAdultDaxA",
+  "Vahd Mask (Operator)": {
+    "Type": "Hood",
+    "Image": "HoodF.png",
+    "Description": "Crafted with surety of purpose, and clarity of vision. Fitted for the Operator.",
+    "Link": "Vahd Mask (Operator)",
+    "Name": "Vahd Mask (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Seer/SeerArmourHead",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2127,13 +2147,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Vahd Mask (Operator)": {
-    "Type": "Hood",
-    "Image": "HoodF.png",
+  "Vahd Greaves (Operator)": {
+    "Type": "Leggings",
+    "Image": "SeerArmourLegs.png",
     "Description": "Crafted with surety of purpose, and clarity of vision. Fitted for the Operator.",
-    "Link": "Vahd Mask (Operator)",
-    "Name": "Vahd Mask (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Seer/SeerArmourHead",
+    "Link": "Vahd Greaves (Operator)",
+    "Name": "Vahd Greaves (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Seer/SeerArmourLegs",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2147,23 +2167,23 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Vahd Greaves (Operator)": {
-    "Type": "Leggings",
-    "Image": "SeerArmourLegs.png",
-    "Description": "Crafted with surety of purpose, and clarity of vision. Fitted for the Operator.",
-    "Link": "Vahd Greaves (Operator)",
-    "Name": "Vahd Greaves (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Seer/SeerArmourLegs",
+  "Trinity Mask": {
+    "Type": "Hood",
+    "Image": "TrinityMask.png",
+    "Description": "Heal your friends, push back the Grineer. Never say die. Trinity!",
+    "Link": "Trinity Mask",
+    "Name": "Trinity Mask",
+    "InternalName": "/Lotus/Upgrades/Skins/Ostron/TrinityMask",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Vahd Cuirass (Operator)": {
+  "TennoCon 2022 Suit (Operator)": {
     "Type": "Body Suit",
-    "Image": "SeerArmourBody.png",
-    "Description": "Crafted with surety of purpose, and clarity of vision. Fitted for the Operator.",
-    "Link": "Vahd Cuirass (Operator)",
-    "Name": "Vahd Cuirass (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Seer/SeerArmourBody",
+    "Image": "TennoCon2022Body.png",
+    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2022.",
+    "Link": "TennoCon 2022 Suit (Operator)",
+    "Name": "TennoCon 2022 Suit (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitM2022TennoCon",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2187,46 +2207,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Trinity Mask": {
-    "Type": "Hood",
-    "Image": "TrinityMask.png",
-    "Description": "Heal your friends, push back the Grineer. Never say die. Trinity!",
-    "Link": "Trinity Mask",
-    "Name": "Trinity Mask",
-    "InternalName": "/Lotus/Upgrades/Skins/Ostron/TrinityMask",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Clearvoy Prime Hood (Drifter)": {
-    "Type": "Hood",
-    "Image": "HoodAdultPrimeD.png",
-    "Description": "A look worthy of one who has the power to straddle realities. Fitted for the Drifter.",
-    "Link": "Clearvoy Prime Hood (Drifter)",
-    "Name": "Clearvoy Prime Hood (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultPrimeD",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "TennoCon 2022 Suit (Operator)": {
-    "Type": "Body Suit",
-    "Image": "TennoCon2022Body.png",
-    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2022.",
-    "Link": "TennoCon 2022 Suit (Operator)",
-    "Name": "TennoCon 2022 Suit (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitM2022TennoCon",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Drifter Grineer Gear": {
-    "Type": "Waistband",
-    "Image": "SkirtAdultGrineer.png",
-    "Description": "Sneak behind enemy lines with this scavenged Grineer Lancer gear. Fitted for The Drifter.",
-    "Link": "Drifter Grineer Gear",
-    "Name": "Drifter Grineer Gear",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtDrifterGrineer",
-    "ExcludeFromCodex": false,
-    "CodexSecret": true
-  },
   "TennoCon 2022 Suit (Drifter)": {
     "Type": "Body Suit",
     "Image": "BodySuitAdultTennocon2022.png",
@@ -2237,13 +2217,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Lark Bishamo Helmet (Drifter)": {
-    "Type": "Hood",
-    "Image": "HoodAdultDaxB.png",
-    "Description": "Uphold the elite warrior tradition of Teshin and the Dax in the Bishamo Armor Set.",
-    "Link": "Lark Bishamo Helmet (Drifter)",
-    "Name": "Lark Bishamo Helmet (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultDaxB",
+  "Catulast Drifter Sylket": {
+    "Type": "Waistband",
+    "Image": "CatulastDrifterSylket.png",
+    "Description": "Although he rejects most trappings of Dazannah warriors, Catulast's sylket is adorned with symbols of his proud family.",
+    "Link": "Catulast Drifter Sylket",
+    "Name": "Catulast Drifter Sylket",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtAdultOperatorCatulast",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2257,6 +2237,16 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Drifter Grineer Gear": {
+    "Type": "Waistband",
+    "Image": "SkirtAdultGrineer.png",
+    "Description": "Sneak behind enemy lines with this scavenged Grineer Lancer gear. Fitted for The Drifter.",
+    "Link": "Drifter Grineer Gear",
+    "Name": "Drifter Grineer Gear",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtDrifterGrineer",
+    "ExcludeFromCodex": false,
+    "CodexSecret": true
+  },
   "TennoCon 2022 Hood (Operator)": {
     "Type": "Hood",
     "Image": "TennoCon2022.png",
@@ -2264,6 +2254,16 @@
     "Link": "TennoCon 2022 Hood (Operator)",
     "Name": "TennoCon 2022 Hood (Operator)",
     "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodM2022TennoCon",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Lark Bishamo Helmet (Drifter)": {
+    "Type": "Hood",
+    "Image": "HoodAdultDaxB.png",
+    "Description": "Uphold the elite warrior tradition of Teshin and the Dax in the Bishamo Armor Set.",
+    "Link": "Lark Bishamo Helmet (Drifter)",
+    "Name": "Lark Bishamo Helmet (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultDaxB",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2297,26 +2297,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Harrier Legs (Drifter)": {
-    "Type": "Leggings",
-    "Image": "LeggingsAdultDeluxe.png",
-    "Description": "Leggings for a Drifter outfit.",
-    "Link": "Harrier Legs (Drifter)",
-    "Name": "Harrier Legs (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsAdultDeluxeA",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Haztech Mask (Operator)": {
-    "Type": "Hood",
-    "Image": "HoodJ.png",
-    "Description": "When coolant offgasses or a fusion-gen gets cracked it's everybody out. Everybody except the haztechs. Operator armor modeled on the daredevils of Fortuna's maintanaince crews.",
-    "Link": "Haztech Mask (Operator)",
-    "Name": "Haztech Mask (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Apparatist/ApparatistArmourHead",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Templar Prime Apparel (Drifter)": {
     "Type": "Waistband",
     "Image": "SkirtAdultPrimeC.png",
@@ -2337,6 +2317,46 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Harrier Legs (Drifter)": {
+    "Type": "Leggings",
+    "Image": "LeggingsAdultDeluxe.png",
+    "Description": "Leggings for a Drifter outfit.",
+    "Link": "Harrier Legs (Drifter)",
+    "Name": "Harrier Legs (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsAdultDeluxeA",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Haztech Mask (Operator)": {
+    "Type": "Hood",
+    "Image": "HoodJ.png",
+    "Description": "When coolant offgasses or a fusion-gen gets cracked it's everybody out. Everybody except the haztechs. Operator armor modeled on the daredevils of Fortuna's maintanaince crews.",
+    "Link": "Haztech Mask (Operator)",
+    "Name": "Haztech Mask (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Apparatist/ApparatistArmourHead",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Smelter Mask (Operator)": {
+    "Type": "Hood",
+    "Image": "HoodK.png",
+    "Description": "Operator armor inspired by those Solaris who must work in searing heat. ",
+    "Link": "Smelter Mask (Operator)",
+    "Name": "Smelter Mask (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/GreaseWitch/GreaseArmourHead",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Smelter Mask (Drifter)": {
+    "Type": "Hood",
+    "Image": "HoodAdultK.png",
+    "Description": "Drifter armor inspired by those Solaris who must work in searing heat. ",
+    "Link": "Smelter Mask (Drifter)",
+    "Name": "Smelter Mask (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultK",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Voidshell Suit": {
     "Type": "Body Suit",
     "Image": "SuitChameleon.png",
@@ -2347,13 +2367,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": true
   },
-  "Smelter Mask (Drifter)": {
-    "Type": "Hood",
-    "Image": "HoodAdultK.png",
-    "Description": "Drifter armor inspired by those Solaris who must work in searing heat. ",
-    "Link": "Smelter Mask (Drifter)",
-    "Name": "Smelter Mask (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultK",
+  "Smelter Apparel (Operator)": {
+    "Type": "Waistband",
+    "Image": "GreaseHip.png",
+    "Description": "Operator armor inspired by those Solaris who must work in searing heat. ",
+    "Link": "Smelter Apparel (Operator)",
+    "Name": "Smelter Apparel (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtK",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2397,13 +2417,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Smelter Greaves (Operator)": {
+  "Outrider Greaves": {
     "Type": "Leggings",
-    "Image": "GreaseLegs.png",
-    "Description": "Operator armor inspired by those Solaris who must work in searing heat. ",
-    "Link": "Smelter Greaves (Operator)",
-    "Name": "Smelter Greaves (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/GreaseWitch/GreaseArmourLegs",
+    "Image": "SmelterLegs.png",
+    "Description": "Operator armor modeled on enviro-gear worn by the surveyors and scouts of the Orb Vallis. Protected by an all-weather cloak they catalogue the wildlife, seek out resources and chart safe routes for patrols and miners.",
+    "Link": "Outrider Greaves",
+    "Name": "Outrider Greaves",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Smelter/SmelterArmourLegs",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2417,26 +2437,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Smelter Apparel (Operator)": {
-    "Type": "Waistband",
-    "Image": "GreaseHip.png",
-    "Description": "Operator armor inspired by those Solaris who must work in searing heat. ",
-    "Link": "Smelter Apparel (Operator)",
-    "Name": "Smelter Apparel (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtK",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Saita Prime Leggings (Drifter)": {
-    "Type": "Leggings",
-    "Image": "LeggingsAdultPrimeA.png",
-    "Description": "Leggings for a Drifter outfit.",
-    "Link": "Saita Prime Leggings (Drifter)",
-    "Name": "Saita Prime Leggings (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsAdultPrimeA",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Saturn Six Mask": {
     "Type": "Hood",
     "Image": "WolfStalkerMask.png",
@@ -2444,6 +2444,26 @@
     "Link": "Saturn Six Mask",
     "Name": "Saturn Six Mask",
     "InternalName": "/Lotus/Upgrades/Skins/Events/WolfStalkerMask",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Grunge Skirt (Operator)": {
+    "Type": "Waistband",
+    "Image": "SkirtGrunge.png",
+    "Description": "Keep it real on the streets with thrifty, downbeat clothing inspired by the grunge scene.",
+    "Link": "Grunge Skirt (Operator)",
+    "Name": "Grunge Skirt (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtGrunge",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Saita Prime Sleeves": {
+    "Type": "Sleeves",
+    "Image": "SleevesPrimeA.png",
+    "Description": "Sleeves for an Operator outfit.",
+    "Link": "Saita Prime Sleeves",
+    "Name": "Saita Prime Sleeves",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesPrimeA",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2457,13 +2477,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Saita Prime Sleeves": {
-    "Type": "Sleeves",
-    "Image": "SleevesPrimeA.png",
-    "Description": "Sleeves for an Operator outfit.",
-    "Link": "Saita Prime Sleeves",
-    "Name": "Saita Prime Sleeves",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesPrimeA",
+  "Saita Prime Hood": {
+    "Type": "Hood",
+    "Image": "HoodPrimeA.png",
+    "Description": "A hood belonging to an Operator outfit.",
+    "Link": "Saita Prime Hood",
+    "Name": "Saita Prime Hood",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodPrimeA",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2487,13 +2507,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Saita Prime Hood": {
-    "Type": "Hood",
-    "Image": "HoodPrimeA.png",
-    "Description": "A hood belonging to an Operator outfit.",
-    "Link": "Saita Prime Hood",
-    "Name": "Saita Prime Hood",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodPrimeA",
+  "Drifter Pants": {
+    "Type": "Leggings",
+    "Image": "LeggingsAdultC.png",
+    "Description": "Ragged leather pants and boots worn by The Drifter.",
+    "Link": "Drifter Pants",
+    "Name": "Drifter Pants",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsAdultC",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2507,13 +2527,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Outrider Greaves": {
+  "Operator Orizu Pants": {
     "Type": "Leggings",
-    "Image": "SmelterLegs.png",
-    "Description": "Operator armor modeled on enviro-gear worn by the surveyors and scouts of the Orb Vallis. Protected by an all-weather cloak they catalogue the wildlife, seek out resources and chart safe routes for patrols and miners.",
-    "Link": "Outrider Greaves",
-    "Name": "Outrider Greaves",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Armour/Smelter/SmelterArmourLegs",
+    "Image": "Outfit3ALegs.png",
+    "Description": "Invite longevity and protection with a look inspired by the origami crane. Fitted for the Drifter and the Operator.",
+    "Link": "Operator Orizu Pants",
+    "Name": "Operator Orizu Pants",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsOutfit3A",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2537,34 +2557,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Drifter Voidshell Leggings": {
+  "Kaneshell Atomicycle Leggings (Operator)": {
     "Type": "Leggings",
-    "Image": "LeggingsAdultChameleon.png",
-    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Drifter Voidshell Leggings",
-    "Name": "Drifter Voidshell Leggings",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsAdultChameleon",
+    "Image": "KaneshellAtomicycleLeggings(Operator).png",
+    "Description": "Slide into this biker outfit of the new millenium. Fitted for the Drifter and Operator.",
+    "Link": "Kaneshell Atomicycle Leggings (Operator)",
+    "Name": "Kaneshell Atomicycle Leggings (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/OperatorNightwave1999Leggings",
     "ExcludeFromCodex": false,
-    "CodexSecret": true
-  },
-  "Operator Orizu Pants": {
-    "Type": "Leggings",
-    "Image": "Outfit3ALegs.png",
-    "Description": "Invite longevity and protection with a look inspired by the origami crane. Fitted for the Drifter and the Operator.",
-    "Link": "Operator Orizu Pants",
-    "Name": "Operator Orizu Pants",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsOutfit3A",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Koppra Leggings": {
-    "Type": "Leggings",
-    "Image": "LeggingsB.png",
-    "Description": "Leggings for an Operator outfit.",
-    "Link": "Koppra Leggings",
-    "Name": "Koppra Leggings",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsB",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Operator Keeler Sleeves": {
@@ -2577,23 +2577,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": true
   },
-  "Masker's Theodolite Crewsuit Hood": {
+  "Goth Hood (Drifter)": {
     "Type": "Hood",
-    "Image": "HoodNovaEngineer.png",
-    "Description": "Historian Drusus Leverian recalls that the hostage crew of the passenger vessel, Masker's Theodolite, wore this very crewsuit when they were rescued by Nova.",
-    "Link": "Masker's Theodolite Crewsuit Hood",
-    "Name": "Masker's Theodolite Crewsuit Hood",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodNovaEngineer",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Grunge Skirt (Drifter)": {
-    "Type": "Waistband",
-    "Image": "SkirtAdultGrunge.png",
-    "Description": "Keep it real on the streets with thrifty, downbeat clothing inspired by the grunge scene.",
-    "Link": "Grunge Skirt (Drifter)",
-    "Name": "Grunge Skirt (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtAdultGrunge",
+    "Image": "HoodAdultGoth.png",
+    "Description": "Watch from the shadows or dance with the dead, with these Gothic-inspired garments.",
+    "Link": "Goth Hood (Drifter)",
+    "Name": "Goth Hood (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultOperatorDrifterGoth",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2607,23 +2597,23 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nightwave Suit (Drifter)": {
-    "Type": "Body Suit",
-    "Image": "NightSuitAdultBody.png",
-    "Description": "A suit for all of you Dreamers out there.",
-    "Link": "Nightwave Suit (Drifter)",
-    "Name": "Nightwave Suit (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitAdultNightSuit",
+  "Masker's Theodolite Crewsuit Hood": {
+    "Type": "Hood",
+    "Image": "HoodNovaEngineer.png",
+    "Description": "Historian Drusus Leverian recalls that the hostage crew of the passenger vessel, Masker's Theodolite, wore this very crewsuit when they were rescued by Nova.",
+    "Link": "Masker's Theodolite Crewsuit Hood",
+    "Name": "Masker's Theodolite Crewsuit Hood",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodNovaEngineer",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Harrier Suit": {
-    "Type": "Body Suit",
-    "Image": "ZephyrDeluxeBody.png",
-    "Description": "The suit of an Operator outfit.",
-    "Link": "Harrier Suit",
-    "Name": "Harrier Suit",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitZephyrDeluxe",
+  "Necra Prime Vitalis Hood (Operator)": {
+    "Type": "Hood",
+    "Image": "NecraPrimeVitalisHood(Operator).png",
+    "Description": "Necrotic accents define this testament to the Entrati family’s aesthetic. Perhaps there’s a lesson in how those who gaze into the Void find beauty in the fusion of luxury and oblivion.",
+    "Link": "Necra Prime Vitalis Hood (Operator)",
+    "Name": "Necra Prime Vitalis Hood (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodPrimeEChina",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2637,6 +2627,36 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Norg Mask": {
+    "Type": "Hood",
+    "Image": "NorgHood.png",
+    "Description": "A masterwork of the crafter's art, this exquisite headpiece captures the grace and noble bearing of the majestic Norg. Truly, the prince of fish.",
+    "Link": "Norg Mask",
+    "Name": "Norg Mask",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodNorg",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Harrier Suit": {
+    "Type": "Body Suit",
+    "Image": "ZephyrDeluxeBody.png",
+    "Description": "The suit of an Operator outfit.",
+    "Link": "Harrier Suit",
+    "Name": "Harrier Suit",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitZephyrDeluxe",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Nightwave Suit (Operator)": {
+    "Type": "Body Suit",
+    "Image": "NightSuitBody.png",
+    "Description": "A suit for all of you Dreamers out there.",
+    "Link": "Nightwave Suit (Operator)",
+    "Name": "Nightwave Suit (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitNightSuit",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Lark Bishamo Cuirass (Drifter)": {
     "Type": "Body Suit",
     "Image": "SuitAdultDaxB.png",
@@ -2647,13 +2667,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Norg Mask": {
-    "Type": "Hood",
-    "Image": "NorgHood.png",
-    "Description": "A masterwork of the crafter's art, this exquisite headpiece captures the grace and noble bearing of the majestic Norg. Truly, the prince of fish.",
-    "Link": "Norg Mask",
-    "Name": "Norg Mask",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodNorg",
+  "Nightwave Suit (Drifter)": {
+    "Type": "Body Suit",
+    "Image": "NightSuitAdultBody.png",
+    "Description": "A suit for all of you Dreamers out there.",
+    "Link": "Nightwave Suit (Drifter)",
+    "Name": "Nightwave Suit (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/BodySuits/BodySuitAdultNightSuit",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2677,13 +2697,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Nightwave Sleeves (Operator)": {
-    "Type": "Sleeves",
-    "Image": "NightSuitSleeves.png",
-    "Description": "Sleeves and gloves for all of you Dreamers out there.",
-    "Link": "Nightwave Sleeves (Operator)",
-    "Name": "Nightwave Sleeves (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesNightSuit",
+  "Masker's Theodolite Crewsuit Hood (Drifter)": {
+    "Type": "Hood",
+    "Image": "HoodNovaEngineer.png",
+    "Description": "Historian Drusus Leverian recalls that the hostage crew of the passenger vessel, Masker's Theodolite, wore this very crewsuit when they were rescued by Nova.",
+    "Link": "Masker's Theodolite Crewsuit Hood (Drifter)",
+    "Name": "Masker's Theodolite Crewsuit Hood (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultNovaEngineer",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2704,26 +2724,6 @@
     "Link": "Kubrodon Ventkid Mask",
     "Name": "Kubrodon Ventkid Mask",
     "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodO",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Necra Prime Vitalis Hood (Operator)": {
-    "Type": "Hood",
-    "Image": "NecraPrimeVitalisHood(Operator).png",
-    "Description": "Necrotic accents define this testament to the Entrati family’s aesthetic. Perhaps there’s a lesson in how those who gaze into the Void find beauty in the fusion of luxury and oblivion.",
-    "Link": "Necra Prime Vitalis Hood (Operator)",
-    "Name": "Necra Prime Vitalis Hood (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodPrimeEChina",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Masker's Theodolite Crewsuit Hood (Drifter)": {
-    "Type": "Hood",
-    "Image": "HoodNovaEngineer.png",
-    "Description": "Historian Drusus Leverian recalls that the hostage crew of the passenger vessel, Masker's Theodolite, wore this very crewsuit when they were rescued by Nova.",
-    "Link": "Masker's Theodolite Crewsuit Hood (Drifter)",
-    "Name": "Masker's Theodolite Crewsuit Hood (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultNovaEngineer",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2787,6 +2787,26 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Lark Bishamo Apparel (Operator)": {
+    "Type": "Waistband",
+    "Image": "SkirtDaxB.png",
+    "Description": "Uphold the elite warrior tradition of Teshin and the Dax in the Bishamo Armor Set.",
+    "Link": "Lark Bishamo Apparel (Operator)",
+    "Name": "Lark Bishamo Apparel (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtDaxB",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Koppra Leggings": {
+    "Type": "Leggings",
+    "Image": "LeggingsB.png",
+    "Description": "Leggings for an Operator outfit.",
+    "Link": "Koppra Leggings",
+    "Name": "Koppra Leggings",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsB",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
   "Drifter Loneryder Sleeves": {
     "Type": "Sleeves",
     "Image": "DrifterLoneryderSleeves.png",
@@ -2797,14 +2817,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Lark Bishamo Apparel (Operator)": {
-    "Type": "Waistband",
-    "Image": "SkirtDaxB.png",
-    "Description": "Uphold the elite warrior tradition of Teshin and the Dax in the Bishamo Armor Set.",
-    "Link": "Lark Bishamo Apparel (Operator)",
-    "Name": "Lark Bishamo Apparel (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtDaxB",
-    "ExcludeFromCodex": false,
+  "Koppra Hood": {
+    "Type": "Hood",
+    "Image": "HoodB.png",
+    "Description": "A hood belonging to an Operator outfit.",
+    "Link": "Koppra Hood",
+    "Name": "Koppra Hood",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodB",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Operator Keeler Suit": {
@@ -2827,16 +2847,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Koppra Hood": {
-    "Type": "Hood",
-    "Image": "HoodB.png",
-    "Description": "A hood belonging to an Operator outfit.",
-    "Link": "Koppra Hood",
-    "Name": "Koppra Hood",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodB",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
   "Kaneshell Atomicycle Leggings (Drifter)": {
     "Type": "Leggings",
     "Image": "KaneshellAtomicycleLeggings(Drifter).png",
@@ -2844,6 +2854,16 @@
     "Link": "Kaneshell Atomicycle Leggings (Drifter)",
     "Name": "Kaneshell Atomicycle Leggings (Drifter)",
     "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/DrifterNightwave1999Leggings",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Haztech Apparel (Operator)": {
+    "Type": "Waistband",
+    "Image": "ApparatistHip.png",
+    "Description": "When coolant offgasses or a fusion-gen gets cracked it's everybody out. Everybody except the haztechs. Operator armor modeled on the daredevils of Fortuna's maintanaince crews.",
+    "Link": "Haztech Apparel (Operator)",
+    "Name": "Haztech Apparel (Operator)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtJ",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2887,13 +2907,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Grunge Skirt (Operator)": {
+  "Grunge Skirt (Drifter)": {
     "Type": "Waistband",
-    "Image": "SkirtGrunge.png",
+    "Image": "SkirtAdultGrunge.png",
     "Description": "Keep it real on the streets with thrifty, downbeat clothing inspired by the grunge scene.",
-    "Link": "Grunge Skirt (Operator)",
-    "Name": "Grunge Skirt (Operator)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtGrunge",
+    "Link": "Grunge Skirt (Drifter)",
+    "Name": "Grunge Skirt (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtAdultGrunge",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2914,16 +2934,6 @@
     "Link": "Operator Feldune Sleeves",
     "Name": "Operator Feldune Sleeves",
     "InternalName": "/Lotus/Upgrades/Skins/Operator/Sleeves/SleevesArabic",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Goth Hood (Drifter)": {
-    "Type": "Hood",
-    "Image": "HoodAdultGoth.png",
-    "Description": "Watch from the shadows or dance with the dead, with these Gothic-inspired garments.",
-    "Link": "Goth Hood (Drifter)",
-    "Name": "Goth Hood (Drifter)",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultOperatorDrifterGoth",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -2957,6 +2967,16 @@
     "ExcludeFromCodex": false,
     "CodexSecret": true
   },
+  "Drifter Voidshell Leggings": {
+    "Type": "Leggings",
+    "Image": "LeggingsAdultChameleon.png",
+    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "Link": "Drifter Voidshell Leggings",
+    "Name": "Drifter Voidshell Leggings",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsAdultChameleon",
+    "ExcludeFromCodex": false,
+    "CodexSecret": true
+  },
   "Operator Orizu Sleeves": {
     "Type": "Sleeves",
     "Image": "Outfit3AArms.png",
@@ -2967,16 +2987,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Drifter Pants": {
-    "Type": "Leggings",
-    "Image": "LeggingsAdultC.png",
-    "Description": "Ragged leather pants and boots worn by The Drifter.",
-    "Link": "Drifter Pants",
-    "Name": "Drifter Pants",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsAdultC",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Clearvoy Prime Leggings (Drifter)": {
     "Type": "Leggings",
     "Image": "LeggingsAdultPrimeD.png",
@@ -2984,6 +2994,16 @@
     "Link": "Clearvoy Prime Leggings (Drifter)",
     "Name": "Clearvoy Prime Leggings (Drifter)",
     "InternalName": "/Lotus/Upgrades/Skins/Operator/Leggings/LeggingsAdultPrimeD",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Clearvoy Prime Hood (Drifter)": {
+    "Type": "Hood",
+    "Image": "HoodAdultPrimeD.png",
+    "Description": "A look worthy of one who has the power to straddle realities. Fitted for the Drifter.",
+    "Link": "Clearvoy Prime Hood (Drifter)",
+    "Name": "Clearvoy Prime Hood (Drifter)",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hoods/HoodAdultPrimeD",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   }

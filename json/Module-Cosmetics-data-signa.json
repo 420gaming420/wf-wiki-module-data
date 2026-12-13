@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-10T16:34:51.487Z"
+    "converted_at": "2026-12-13T15:44:17.303Z"
   },
   "_comments": "",
   "Vermis Signa": {
@@ -153,6 +153,16 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
+  "Mistelsprigg Signa": {
+    "Type": "Signa",
+    "Image": "MistelspriggSigna.png",
+    "Description": "A merry signa invites tokens of celebratory affection.",
+    "Link": "Mistelsprigg Signa",
+    "Name": "Mistelsprigg Signa",
+    "InternalName": "/Lotus/Upgrades/Skins/Crowns/XmasMistletoeSignaCrown",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
   "Fumulo Signa": {
     "Type": "Signa",
     "Image": "FumuloSigna.png",
@@ -263,17 +273,6 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Isageum Signa": {
-    "Type": "Signa",
-    "Description": "A circlet from ancient times, its ornamentation signifying wisdom and strength.",
-    "Link": "Isageum Signa",
-    "ExcludeFromCodex": true,
-    "Image": "IsageumSigna.png",
-    "Name": "Isageum Signa",
-    "Introduced": "44",
-    "InternalName": "",
-    "CodexSecret": false
-  },
   "Valkyr Heirloom Signa": {
     "Type": "Signa",
     "Image": "ValkyrHeirloomSigna.png",
@@ -294,6 +293,27 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
+  "Isageum Signa": {
+    "Type": "Signa",
+    "Description": "A circlet from ancient times, its ornamentation signifying wisdom and strength.",
+    "Link": "Isageum Signa",
+    "ExcludeFromCodex": true,
+    "Image": "IsageumSigna.png",
+    "Name": "Isageum Signa",
+    "Introduced": "44",
+    "InternalName": "",
+    "CodexSecret": false
+  },
+  "Sump Signa": {
+    "Type": "Signa",
+    "Image": "SumpSigna.png",
+    "Description": "Conquer the sands with this fearsome Signa.",
+    "Link": "Sump Signa",
+    "Name": "Sump Signa",
+    "InternalName": "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
   "Rhino Heirloom Signa": {
     "Type": "Signa",
     "Image": "RhinoHeirloomSigna.png",
@@ -301,6 +321,16 @@
     "Link": "Rhino Heirloom Signa",
     "Name": "Rhino Heirloom Signa",
     "InternalName": "/Lotus/Upgrades/Skins/Crowns/HeirloomRhinoCrown",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
+  "Erato Signa": {
+    "Type": "Signa",
+    "Image": "EratoSigna.png",
+    "Description": "Citrine Aphrodita inspires epics of undying devotion with this graceful signature signa.",
+    "Link": "Erato Signa",
+    "Name": "Erato Signa",
+    "InternalName": "/Lotus/Upgrades/Skins/Crowns/CitrineDeluxeCrown",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -322,13 +352,13 @@
     "InternalName": "/Lotus/Upgrades/Skins/Crowns/SWCykronoxCrown",
     "CodexSecret": false
   },
-  "Erato Signa": {
+  "Mesa Heirloom Signa": {
     "Type": "Signa",
-    "Image": "EratoSigna.png",
-    "Description": "Citrine Aphrodita inspires epics of undying devotion with this graceful signature signa.",
-    "Link": "Erato Signa",
-    "Name": "Erato Signa",
-    "InternalName": "/Lotus/Upgrades/Skins/Crowns/CitrineDeluxeCrown",
+    "Image": "MesaHeirloomSigna.png",
+    "Description": "Mesa Heirloom's signature signa reveals a dazzling hidden side to the vagabond enforcer.",
+    "Link": "Mesa Heirloom Signa",
+    "Name": "Mesa Heirloom Signa",
+    "InternalName": "/Lotus/Upgrades/Skins/Crowns/HeirloomMesaCrown",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -342,16 +372,6 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Mesa Heirloom Signa": {
-    "Type": "Signa",
-    "Image": "MesaHeirloomSigna.png",
-    "Description": "Mesa Heirloom's signature signa reveals a dazzling hidden side to the vagabond enforcer.",
-    "Link": "Mesa Heirloom Signa",
-    "Name": "Mesa Heirloom Signa",
-    "InternalName": "/Lotus/Upgrades/Skins/Crowns/HeirloomMesaCrown",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
   "Maginav Prime Signa": {
     "Type": "Signa",
     "Image": "MaginavPrimeSigna.png",
@@ -359,6 +379,16 @@
     "Link": "Maginav Prime Signa",
     "Name": "Maginav Prime Signa",
     "InternalName": "/Lotus/Upgrades/Skins/Crowns/PrimeSevagothHaloCrown",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
+  "Kigah Signa": {
+    "Type": "Signa",
+    "Image": "KigahSigna.png",
+    "Description": "The brutal horns of a mad warlord top this battle-tested Signa.",
+    "Link": "Kigah Signa",
+    "Name": "Kigah Signa",
+    "InternalName": "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },

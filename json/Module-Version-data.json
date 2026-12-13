@@ -4,19 +4,19 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-11T17:49:48.849Z"
+    "converted_at": "2026-12-13T15:44:35.275Z"
   },
   "_comments": "-- Building additional indexes from data",
   "LatestVersion": {
-    "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2",
-    "Date": "2026-12-10",
+    "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
+    "Date": "2026-12-11",
     "Aliases": [
-      "45.0.2"
+      "45.0.2.1"
     ],
-    "Timestamp": 1796940755,
-    "Name": "Hotfix 45.0.2",
-    "ShortName": "H45.0.2",
-    "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502/",
+    "Timestamp": 1797007762,
+    "Name": "Hotfix 45.0.2.1",
+    "ShortName": "H45.0.2.1",
+    "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
     "ArchiveDate": "[PH]",
     "ArchiveLink": "[PH]",
     "Parent": "45"
@@ -8177,6 +8177,22 @@
       "ArchiveLink": "https://web.archive.org/web/20170324165819/https://forums.warframe.com/topic/767736-banshee-prime-hotfix-19115-19116/",
       "Parent": "19.5"
     },
+    "Update 30.1": {
+      "Subtitle": "TennoGen Round 20 - Part 1",
+      "Link": "Update 30#Update 30.1",
+      "Date": "2021-04-29",
+      "Aliases": [
+        "30.1",
+        "30.1.0"
+      ],
+      "Timestamp": 1619718568,
+      "Name": "Update 30.1",
+      "ShortName": "U30.1",
+      "ForumLink": "https://forums.warframe.com/topic/1261802-call-of-the-tempestarii-tennogen-update-3010/",
+      "ArchiveDate": "2021-04-29",
+      "ArchiveLink": "https://web.archive.org/web/20210429193408/https://forums.warframe.com/topic/1261802-call-of-the-tempestarii-tennogen-update-3010/",
+      "Parent": "30.1"
+    },
     "Hotfix 19.7.1": {
       "Link": "Update 19#Hotfix 19.7.1",
       "Date": "2017-01-19",
@@ -8221,7 +8237,7 @@
       "Parent": "39.0"
     },
     "Hotfix 45.0.2": {
-      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2",
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
       "Date": "2026-12-10",
       "Aliases": [
         "45.0.2"
@@ -8229,7 +8245,7 @@
       "Timestamp": 1796940755,
       "Name": "Hotfix 45.0.2",
       "ShortName": "H45.0.2",
-      "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502/",
+      "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
       "ArchiveDate": "[PH]",
       "ArchiveLink": "[PH]",
       "Parent": "45"
@@ -14284,21 +14300,19 @@
       "ArchiveLink": "https://web.archive.org/web/20211010031408/https://forums.warframe.com/topic/1263575-call-of-the-tempestarii-tennogen-update-3020/",
       "Parent": "30.2"
     },
-    "Update 30.1": {
-      "Subtitle": "TennoGen Round 20 - Part 1",
-      "Link": "Update 30#Update 30.1",
-      "Date": "2021-04-29",
+    "Hotfix 45.0.2.1": {
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
+      "Date": "2026-12-11",
       "Aliases": [
-        "30.1",
-        "30.1.0"
+        "45.0.2.1"
       ],
-      "Timestamp": 1619718568,
-      "Name": "Update 30.1",
-      "ShortName": "U30.1",
-      "ForumLink": "https://forums.warframe.com/topic/1261802-call-of-the-tempestarii-tennogen-update-3010/",
-      "ArchiveDate": "2021-04-29",
-      "ArchiveLink": "https://web.archive.org/web/20210429193408/https://forums.warframe.com/topic/1261802-call-of-the-tempestarii-tennogen-update-3010/",
-      "Parent": "30.1"
+      "Timestamp": 1797007762,
+      "Name": "Hotfix 45.0.2.1",
+      "ShortName": "H45.0.2.1",
+      "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
+      "ArchiveDate": "[PH]",
+      "ArchiveLink": "[PH]",
+      "Parent": "45"
     },
     "Hotfix 32.3.3": {
       "Link": "Update 32#Hotfix 32.3.3",
@@ -23034,7 +23048,7 @@
         "Parent": "45"
       },
       {
-        "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2",
+        "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
         "Date": "2026-12-10",
         "Aliases": [
           "45.0.2"
@@ -23042,7 +23056,21 @@
         "Timestamp": 1796940755,
         "Name": "Hotfix 45.0.2",
         "ShortName": "H45.0.2",
-        "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502/",
+        "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
+        "ArchiveDate": "[PH]",
+        "ArchiveLink": "[PH]",
+        "Parent": "45"
+      },
+      {
+        "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
+        "Date": "2026-12-11",
+        "Aliases": [
+          "45.0.2.1"
+        ],
+        "Timestamp": 1797007762,
+        "Name": "Hotfix 45.0.2.1",
+        "ShortName": "H45.0.2.1",
+        "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
         "ArchiveDate": "[PH]",
         "ArchiveLink": "[PH]",
         "Parent": "45"
@@ -59664,6 +59692,38 @@
       "ArchiveLink": "https://web.archive.org/web/20220127040131/https://forums.warframe.com/topic/238069-update-1350-edo-armor-nami-solo/",
       "Parent": "13.5"
     },
+    "30.6": {
+      "Subtitle": "Nightwave: Nora's Choice",
+      "Link": "Update 30#Update 30.6",
+      "Date": "2021-08-04",
+      "Aliases": [
+        "30.6"
+      ],
+      "Timestamp": 1628098367,
+      "Name": "Update 30.6",
+      "ShortName": "U30.6",
+      "ForumLink": "https://forums.warframe.com/topic/1275793-nightwave-nora%E2%80%99s-choice-update-3060/",
+      "ArchiveDate": "2021-10-19",
+      "ArchiveLink": "https://web.archive.org/web/20211019091006/https://forums.warframe.com/topic/1275793-nightwave-nora%E2%80%99s-choice-update-3060/",
+      "Parent": "30.6"
+    },
+    "19.2": {
+      "Subtitle": "New Melee and Augment Mods",
+      "Link": "Update 19#Update 19.2",
+      "Date": "2016-12-01",
+      "Aliases": [
+        "19.2.0",
+        "19.2"
+      ],
+      "Timestamp": 1480627328,
+      "ParentName": "The War Within",
+      "Name": "Update 19.2",
+      "ShortName": "U19.2",
+      "ForumLink": "https://forums.warframe.com/topic/728401-the-war-within-update-1920/",
+      "ArchiveDate": "2021-07-21",
+      "ArchiveLink": "https://web.archive.org/web/20210721051303/https://forums.warframe.com/topic/728401-the-war-within-update-1920/",
+      "Parent": "19.0"
+    },
     "32.3": {
       "Subtitle": "Citrine's Last Wish",
       "Link": "Update 32#Update 32.3",
@@ -59751,7 +59811,7 @@
       "Parent": "18.2"
     },
     "H45.0.2": {
-      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2",
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
       "Date": "2026-12-10",
       "Aliases": [
         "45.0.2"
@@ -59759,7 +59819,7 @@
       "Timestamp": 1796940755,
       "Name": "Hotfix 45.0.2",
       "ShortName": "H45.0.2",
-      "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502/",
+      "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
       "ArchiveDate": "[PH]",
       "ArchiveLink": "[PH]",
       "Parent": "45"
@@ -62641,22 +62701,19 @@
       "ArchiveLink": "",
       "Parent": "43.0"
     },
-    "19.2": {
-      "Subtitle": "New Melee and Augment Mods",
-      "Link": "Update 19#Update 19.2",
-      "Date": "2016-12-01",
+    "H45.0.2.1": {
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
+      "Date": "2026-12-11",
       "Aliases": [
-        "19.2.0",
-        "19.2"
+        "45.0.2.1"
       ],
-      "Timestamp": 1480627328,
-      "ParentName": "The War Within",
-      "Name": "Update 19.2",
-      "ShortName": "U19.2",
-      "ForumLink": "https://forums.warframe.com/topic/728401-the-war-within-update-1920/",
-      "ArchiveDate": "2021-07-21",
-      "ArchiveLink": "https://web.archive.org/web/20210721051303/https://forums.warframe.com/topic/728401-the-war-within-update-1920/",
-      "Parent": "19.0"
+      "Timestamp": 1797007762,
+      "Name": "Hotfix 45.0.2.1",
+      "ShortName": "H45.0.2.1",
+      "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
+      "ArchiveDate": "[PH]",
+      "ArchiveLink": "[PH]",
+      "Parent": "45"
     },
     "38.5.8": {
       "Link": "Update 38#Hotfix 38.5.8",
@@ -71354,7 +71411,7 @@
       "Parent": "30.3"
     },
     "45.0.2": {
-      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2",
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
       "Date": "2026-12-10",
       "Aliases": [
         "45.0.2"
@@ -71362,7 +71419,7 @@
       "Timestamp": 1796940755,
       "Name": "Hotfix 45.0.2",
       "ShortName": "H45.0.2",
-      "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502/",
+      "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
       "ArchiveDate": "[PH]",
       "ArchiveLink": "[PH]",
       "Parent": "45"
@@ -74718,20 +74775,19 @@
       "ArchiveLink": "https://web.archive.org/web/20210810203018/https://forums.warframe.com/topic/1276639-nightwave-prime-vault-hotfix-3061",
       "Parent": "30.6"
     },
-    "30.6": {
-      "Subtitle": "Nightwave: Nora's Choice",
-      "Link": "Update 30#Update 30.6",
-      "Date": "2021-08-04",
+    "45.0.2.1": {
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.2 + 2.1",
+      "Date": "2026-12-11",
       "Aliases": [
-        "30.6"
+        "45.0.2.1"
       ],
-      "Timestamp": 1628098367,
-      "Name": "Update 30.6",
-      "ShortName": "U30.6",
-      "ForumLink": "https://forums.warframe.com/topic/1275793-nightwave-nora%E2%80%99s-choice-update-3060/",
-      "ArchiveDate": "2021-10-19",
-      "ArchiveLink": "https://web.archive.org/web/20211019091006/https://forums.warframe.com/topic/1275793-nightwave-nora%E2%80%99s-choice-update-3060/",
-      "Parent": "30.6"
+      "Timestamp": 1797007762,
+      "Name": "Hotfix 45.0.2.1",
+      "ShortName": "H45.0.2.1",
+      "ForumLink": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502-45021/",
+      "ArchiveDate": "[PH]",
+      "ArchiveLink": "[PH]",
+      "Parent": "45"
     },
     "U30.6": {
       "Subtitle": "Nightwave: Nora's Choice",

@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-11T17:49:22.511Z"
+    "converted_at": "2026-12-13T15:44:06.759Z"
   },
   "_comments": "\t\t\t--BPCost = ,\n\t\t-- [Warframe Name Here] = {\n\t\t-- \tCredits = 25000,\n\t\t-- \tMarketCost = 0,\n\t\t-- \tName = \"[Warframe Name Here] Blueprint\",\n\t\t-- \tParts = {\n\t\t-- \t\t{ Count = 1, Name = \"Neuroptics\", Type = \"Item\" },\n\t\t-- \t\t{ Count = 1, Name = \"Chassis\", Type = \"Item\" },\n\t\t-- \t\t{ Count = 1, Name = \"Systems\", Type = \"Item\" },\n\t\t-- \t\t{ Count = 1, Name = \"[PH]\", Type = \"Resource\" }\n\t\t-- \t},\n\t\t-- \tProductCategory = \"Suits\",\n\t\t-- \tResult = \"[Warframe Name Here]\",\n\t\t-- \tRush = 50,\n\t\t-- \tTime = 259200\n\t\t-- },\n\t\t-- [\"[Warframe Name Here] Chassis\"] = {\n\t\t-- \tCredits = 15000,\n\t\t-- \tName = \"[Warframe Name Here] Chassis Blueprint\",\n\t\t-- \t\t{ Count = 3, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 3250, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 100, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 5, Name = \"[PH]\", Type = \"Resource\" }\n\t\t-- \tResult = \"[Warframe Name Here] Chassis\",\n\t\t-- \tRush = 25,\n\t\t-- \tTime = 43200\n\t\t-- [\"[Warframe Name Here] Neuroptics\"] = {\n\t\t-- \tName = \"[Warframe Name Here] Neuroptics Blueprint\",\n\t\t-- \t\t{ Count = 2850, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 50, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \tResult = \"[Warframe Name Here] Neuroptics\",\n\t\t-- [\"[Warframe Name Here] Systems\"] = {\n\t\t-- \tName = \"[Warframe Name Here] Systems Blueprint\",\n\t\t-- \t\t{ Count = 2500, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 10, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \tResult = \"[Warframe Name Here] Systems\",\n\t\t--please add the correct infos when we know more\n\t\t--added requirements :) --",
   "Blueprints": {
@@ -3494,6 +3494,111 @@
       ],
       "Result": "Glazio Mk III",
       "Credits": 10000
+    },
+    "Vondar": {
+      "Name": "Vondar Blueprint",
+      "Time": 86400,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Name": "Barrel",
+          "Type": "Item",
+          "Count": 1,
+          "Cost": {
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 540,
+                "Name": "Sentient Vitalizer"
+              },
+              {
+                "Type": "Resource",
+                "Count": 70,
+                "Name": "Lastbloom Signet"
+              },
+              {
+                "Type": "Resource",
+                "Count": 300,
+                "Name": "Hive-Drowned Core"
+              },
+              {
+                "Type": "Resource",
+                "Count": 40,
+                "Name": "Distilled Lashali"
+              }
+            ],
+            "Rush": 25,
+            "Time": 43200,
+            "Credits": 20000
+          }
+        },
+        {
+          "Name": "Receiver",
+          "Type": "Item",
+          "Count": 1,
+          "Cost": {
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 120,
+                "Name": "Hydraulystic Fluid"
+              },
+              {
+                "Type": "Resource",
+                "Count": 70,
+                "Name": "Lastbloom Signet"
+              },
+              {
+                "Type": "Resource",
+                "Count": 15,
+                "Name": "Chimeric Distillate"
+              },
+              {
+                "Type": "Resource",
+                "Count": 150,
+                "Name": "Hive-Drowned Core"
+              }
+            ],
+            "Rush": 25,
+            "Time": 43200,
+            "Credits": 20000
+          }
+        },
+        {
+          "Name": "Stock",
+          "Type": "Item",
+          "Count": 1,
+          "Cost": {
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 670,
+                "Name": "Sentient Vitalizer"
+              },
+              {
+                "Type": "Resource",
+                "Count": 75,
+                "Name": "Lastbloom Signet"
+              },
+              {
+                "Type": "Resource",
+                "Count": 70,
+                "Name": "Universal Amniotika"
+              },
+              {
+                "Type": "Resource",
+                "Count": 250,
+                "Name": "Hive-Drowned Core"
+              }
+            ],
+            "Rush": 25,
+            "Time": 43200,
+            "Credits": 20000
+          }
+        }
+      ],
+      "Result": "Vondar",
+      "Credits": 25000
     },
     "Epitaph": {
       "Time": 43200,
@@ -8274,6 +8379,79 @@
       "Result": "Photor Mk III",
       "Credits": 10000
     },
+    "Rain & Shine": {
+      "Name": "Rain & Shine Blueprint",
+      "Time": 43200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Name": "Right Gauntlet",
+          "Type": "Item",
+          "Count": 1,
+          "Cost": {
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 150,
+                "Name": "Sentient Vitalizer"
+              },
+              {
+                "Type": "Resource",
+                "Count": 70,
+                "Name": "Hydraulystic Fluid"
+              },
+              {
+                "Type": "Resource",
+                "Count": 5,
+                "Name": "Chimeric Distillate"
+              },
+              {
+                "Type": "Resource",
+                "Count": 40,
+                "Name": "Distilled Lashali"
+              }
+            ],
+            "Rush": 25,
+            "Time": 43200,
+            "Credits": 15000
+          }
+        },
+        {
+          "Name": "Left Gauntlet",
+          "Type": "Item",
+          "Count": 1,
+          "Cost": {
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 750,
+                "Name": "Sentient Vitalizer"
+              },
+              {
+                "Type": "Resource",
+                "Count": 65,
+                "Name": "Lastbloom Signet"
+              },
+              {
+                "Type": "Resource",
+                "Count": 30,
+                "Name": "Universal Amniotika"
+              },
+              {
+                "Type": "Resource",
+                "Count": 150,
+                "Name": "Hive-Drowned Core"
+              }
+            ],
+            "Rush": 25,
+            "Time": 43200,
+            "Credits": 15000
+          }
+        }
+      ],
+      "Result": "Rain & Shine",
+      "Credits": 25000
+    },
     "Aklato": {
       "Result": "Aklato",
       "Name": "Aklato",
@@ -9835,6 +10013,30 @@
       "Result": "Akzani",
       "Credits": 20000
     },
+    "Zylok Prime": {
+      "Name": "Zylok Prime Blueprint",
+      "Time": 43200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Barrel"
+        },
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Receiver"
+        },
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Orokin Cell"
+        }
+      ],
+      "Result": "Zylok Prime",
+      "Credits": 15000
+    },
     "Gram": {
       "Time": 43200,
       "MarketCost": 150,
@@ -9921,28 +10123,33 @@
       "Result": "Brakk",
       "Credits": 15000
     },
-    "Zylok Prime": {
-      "Name": "Zylok Prime Blueprint",
-      "Time": 43200,
-      "Rush": 50,
+    "Zetki Glazio Mk II": {
+      "Name": "Zetki Glazio Mk II",
+      "Time": 7200,
+      "Rush": 20,
       "Parts": [
         {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Barrel"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Receiver"
+          "Type": "Resource",
+          "Count": 4,
+          "Name": "Komms"
         },
         {
           "Type": "Resource",
-          "Count": 5,
-          "Name": "Orokin Cell"
+          "Count": 30,
+          "Name": "Gallos Rods"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1500,
+          "Name": "Carbides"
+        },
+        {
+          "Type": "Resource",
+          "Count": 450,
+          "Name": "Titanium"
         }
       ],
-      "Result": "Zylok Prime",
+      "Result": "Zetki Glazio Mk II",
       "Credits": 15000
     },
     "Jaw Sword": {
@@ -9974,33 +10181,33 @@
       "Result": "Jaw Sword",
       "Credits": 15000
     },
-    "Zetki Glazio Mk III": {
-      "Name": "Zetki Glazio Mk III",
-      "Time": 7200,
-      "Rush": 20,
+    "Vadarya Prime": {
+      "Name": "Vadarya Prime Blueprint",
+      "Time": 43200,
+      "Rush": 50,
       "Parts": [
         {
-          "Type": "Resource",
-          "Count": 5,
-          "Name": "Komms"
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Barrel"
+        },
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Receiver"
+        },
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Stock"
         },
         {
           "Type": "Resource",
-          "Count": 40,
-          "Name": "Gallos Rods"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2000,
-          "Name": "Carbides"
-        },
-        {
-          "Type": "Resource",
-          "Count": 600,
-          "Name": "Titanium"
+          "Count": 10,
+          "Name": "Orokin Cell"
         }
       ],
-      "Result": "Zetki Glazio Mk III",
+      "Result": "Vadarya Prime",
       "Credits": 15000
     },
     "Bo Prime": {
@@ -10027,36 +10234,34 @@
       "Result": "Bo Prime",
       "Credits": 15000
     },
-    "Vasto": {
+    "Zetki Shield Array Mk I": {
+      "Name": "Zetki Shield Array Mk I",
       "Time": 43200,
-      "MarketCost": 190,
-      "Name": "Vasto Blueprint",
-      "Rush": 25,
-      "BPCost": 30000,
+      "Rush": 20,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 4,
-          "Name": "Neurodes"
+          "Count": 3,
+          "Name": "Nullstones"
         },
         {
           "Type": "Resource",
-          "Count": 1200,
-          "Name": "Alloy Plate"
+          "Count": 25,
+          "Name": "Gallos Rods"
         },
         {
           "Type": "Resource",
-          "Count": 700,
-          "Name": "Ferrite"
+          "Count": 500,
+          "Name": "Titanium"
         },
         {
           "Type": "Resource",
-          "Count": 1000,
-          "Name": "Polymer Bundle"
+          "Count": 250,
+          "Name": "Cubic Diodes"
         }
       ],
-      "Result": "Vasto",
-      "Credits": 30000
+      "Result": "Zetki Shield Array Mk I",
+      "Credits": 15000
     },
     "Nagantaka Prime": {
       "Name": "Nagantaka Prime Blueprint",
@@ -10167,35 +10372,6 @@
       "InternalName": "/Lotus/Types/Recipes/Weapons/CorpusHandcannonBlueprint",
       "Credits": 15000
     },
-    "Zetki Shield Array Mk II": {
-      "Name": "Zetki Shield Array Mk II",
-      "Time": 43200,
-      "Rush": 20,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 4,
-          "Name": "Nullstones"
-        },
-        {
-          "Type": "Resource",
-          "Count": 50,
-          "Name": "Gallos Rods"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1000,
-          "Name": "Titanium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Cubic Diodes"
-        }
-      ],
-      "Result": "Zetki Shield Array Mk II",
-      "Credits": 15000
-    },
     "Zetki Vort Mk II": {
       "Name": "Zetki Vort Mk II",
       "Time": 7200,
@@ -10252,6 +10428,35 @@
         }
       ],
       "Result": "Zetki Vort Mk I",
+      "Credits": 15000
+    },
+    "Zetki Talyn Mk III": {
+      "Name": "Zetki Talyn Mk III",
+      "Time": 7200,
+      "Rush": 20,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Komms"
+        },
+        {
+          "Type": "Resource",
+          "Count": 40,
+          "Name": "Gallos Rods"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2000,
+          "Name": "Carbides"
+        },
+        {
+          "Type": "Resource",
+          "Count": 600,
+          "Name": "Titanium"
+        }
+      ],
+      "Result": "Zetki Talyn Mk III",
       "Credits": 15000
     },
     "Marelok": {
@@ -10316,35 +10521,6 @@
       "Result": "Akstiletto",
       "Credits": 20000
     },
-    "Zetki Talyn Mk III": {
-      "Name": "Zetki Talyn Mk III",
-      "Time": 7200,
-      "Rush": 20,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 5,
-          "Name": "Komms"
-        },
-        {
-          "Type": "Resource",
-          "Count": 40,
-          "Name": "Gallos Rods"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2000,
-          "Name": "Carbides"
-        },
-        {
-          "Type": "Resource",
-          "Count": 600,
-          "Name": "Titanium"
-        }
-      ],
-      "Result": "Zetki Talyn Mk III",
-      "Credits": 15000
-    },
     "Zetki Talyn Mk I": {
       "Name": "Zetki Talyn Mk I",
       "Time": 7200,
@@ -10372,6 +10548,35 @@
         }
       ],
       "Result": "Zetki Talyn Mk I",
+      "Credits": 15000
+    },
+    "Zetki Shield Array Mk III": {
+      "Name": "Zetki Shield Array Mk III",
+      "Time": 43200,
+      "Rush": 20,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Nullstones"
+        },
+        {
+          "Type": "Resource",
+          "Count": 75,
+          "Name": "Gallos Rods"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1500,
+          "Name": "Titanium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 750,
+          "Name": "Cubic Diodes"
+        }
+      ],
+      "Result": "Zetki Shield Array Mk III",
       "Credits": 15000
     },
     "Bo": {
@@ -10405,33 +10610,33 @@
       "Result": "Bo",
       "Credits": 15000
     },
-    "Zetki Shield Array Mk III": {
-      "Name": "Zetki Shield Array Mk III",
+    "Zetki Shield Array Mk II": {
+      "Name": "Zetki Shield Array Mk II",
       "Time": 43200,
       "Rush": 20,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 5,
+          "Count": 4,
           "Name": "Nullstones"
         },
         {
           "Type": "Resource",
-          "Count": 75,
+          "Count": 50,
           "Name": "Gallos Rods"
         },
         {
           "Type": "Resource",
-          "Count": 1500,
+          "Count": 1000,
           "Name": "Titanium"
         },
         {
           "Type": "Resource",
-          "Count": 750,
+          "Count": 500,
           "Name": "Cubic Diodes"
         }
       ],
-      "Result": "Zetki Shield Array Mk III",
+      "Result": "Zetki Shield Array Mk II",
       "Credits": 15000
     },
     "Ninkondi Prime": {
@@ -10550,35 +10755,6 @@
       "Result": "Zetki Vort Mk III",
       "Credits": 15000
     },
-    "Zetki Shield Array Mk I": {
-      "Name": "Zetki Shield Array Mk I",
-      "Time": 43200,
-      "Rush": 20,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Nullstones"
-        },
-        {
-          "Type": "Resource",
-          "Count": 25,
-          "Name": "Gallos Rods"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Titanium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 250,
-          "Name": "Cubic Diodes"
-        }
-      ],
-      "Result": "Zetki Shield Array Mk I",
-      "Credits": 15000
-    },
     "Redeemer": {
       "Time": 43200,
       "MarketCost": 175,
@@ -10604,6 +10780,30 @@
       ],
       "Result": "Redeemer",
       "Credits": 20000
+    },
+    "Tycho Seeker Mk II": {
+      "Name": "Tycho Seeker Mk II",
+      "Time": 0,
+      "Rush": 0,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 30,
+          "Name": "Asterite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1500,
+          "Name": "Titanium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 450,
+          "Name": "Cubic Diodes"
+        }
+      ],
+      "Result": "Tycho Seeker Mk II",
+      "Credits": 10000
     },
     "Penta": {
       "Time": 86400,
@@ -10636,34 +10836,34 @@
       "Result": "Penta",
       "Credits": 25000
     },
-    "Zenistar": {
-      "BPStanding": 100000,
-      "Name": "Zenistar Blueprint",
-      "Time": 86400,
+    "Zetki Plating Mk III": {
+      "Name": "Zetki Plating Mk III",
+      "Time": 43200,
+      "Rush": 20,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 4,
-          "Name": "Morphics"
+          "Count": 5,
+          "Name": "Nullstones"
         },
         {
           "Type": "Resource",
-          "Count": 450,
-          "Name": "Circuits"
+          "Count": 75,
+          "Name": "Isos"
         },
         {
           "Type": "Resource",
-          "Count": 500,
-          "Name": "Polymer Bundle"
+          "Count": 1500,
+          "Name": "Ticor Plate"
         },
         {
           "Type": "Resource",
-          "Count": 2750,
-          "Name": "Salvage"
+          "Count": 750,
+          "Name": "Titanium"
         }
       ],
-      "Result": "Zenistar",
-      "Credits": 30000
+      "Result": "Zetki Plating Mk III",
+      "Credits": 15000
     },
     "Vidar Reactor Mk I": {
       "Name": "Vidar Reactor Mk I",
@@ -10694,34 +10894,35 @@
       "Result": "Vidar Reactor Mk I",
       "Credits": 15000
     },
-    "Zetki Plating Mk III": {
-      "Name": "Zetki Plating Mk III",
-      "Time": 43200,
-      "Rush": 20,
+    "Ignis Wraith": {
+      "Time": 86400,
+      "Name": "Ignis Wraith Blueprint",
+      "Rush": 35,
+      "BPCost": 20000,
       "Parts": [
         {
           "Type": "Resource",
           "Count": 5,
-          "Name": "Nullstones"
+          "Name": "Detonite Injector"
         },
         {
           "Type": "Resource",
-          "Count": 75,
-          "Name": "Isos"
+          "Count": 10000,
+          "Name": "Ferrite"
         },
         {
           "Type": "Resource",
-          "Count": 1500,
-          "Name": "Ticor Plate"
+          "Count": 5000,
+          "Name": "Rubedo"
         },
         {
           "Type": "Resource",
-          "Count": 750,
-          "Name": "Titanium"
+          "Count": 3,
+          "Name": "Argon Crystal"
         }
       ],
-      "Result": "Zetki Plating Mk III",
-      "Credits": 15000
+      "Result": "Ignis Wraith",
+      "Credits": 30000
     },
     "Epitaph Prime": {
       "Time": 43200,
@@ -10777,15 +10978,20 @@
       "Result": "Dethcube Prime",
       "Credits": 15000
     },
-    "Tycho Seeker Mk II": {
-      "Name": "Tycho Seeker Mk II",
-      "Time": 0,
-      "Rush": 0,
+    "Lavan Apoc Mk II": {
+      "Name": "Lavan Apoc Mk II",
+      "Time": 7200,
+      "Rush": 20,
       "Parts": [
         {
           "Type": "Resource",
+          "Count": 4,
+          "Name": "Komms"
+        },
+        {
+          "Type": "Resource",
           "Count": 30,
-          "Name": "Asterite"
+          "Name": "Gallos Rods"
         },
         {
           "Type": "Resource",
@@ -10795,11 +11001,11 @@
         {
           "Type": "Resource",
           "Count": 450,
-          "Name": "Cubic Diodes"
+          "Name": "Carbides"
         }
       ],
-      "Result": "Tycho Seeker Mk II",
-      "Credits": 10000
+      "Result": "Lavan Apoc Mk II",
+      "Credits": 15000
     },
     "Afuris": {
       "Time": 43200,
@@ -10826,35 +11032,6 @@
       ],
       "Result": "Afuris",
       "Credits": 20000
-    },
-    "Fulmin Prime": {
-      "Name": "Fulmin Prime Blueprint",
-      "Time": 43200,
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Barrel"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Receiver"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Stock"
-        },
-        {
-          "Type": "Resource",
-          "Count": 10,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "Result": "Fulmin Prime",
-      "Credits": 45000
     },
     "Zetki Photor Mk I": {
       "Name": "Zetki Photor Mk I",
@@ -10945,6 +11122,35 @@
       "Result": "Mire",
       "Credits": 20000
     },
+    "Zetki Glazio Mk III": {
+      "Name": "Zetki Glazio Mk III",
+      "Time": 7200,
+      "Rush": 20,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Komms"
+        },
+        {
+          "Type": "Resource",
+          "Count": 40,
+          "Name": "Gallos Rods"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2000,
+          "Name": "Carbides"
+        },
+        {
+          "Type": "Resource",
+          "Count": 600,
+          "Name": "Titanium"
+        }
+      ],
+      "Result": "Zetki Glazio Mk III",
+      "Credits": 15000
+    },
     "Zhuge Prime": {
       "Name": "Zhuge Prime Blueprint",
       "Time": 43200,
@@ -10972,64 +11178,6 @@
         }
       ],
       "Result": "Zhuge Prime",
-      "Credits": 15000
-    },
-    "Zetki Glazio Mk II": {
-      "Name": "Zetki Glazio Mk II",
-      "Time": 7200,
-      "Rush": 20,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 4,
-          "Name": "Komms"
-        },
-        {
-          "Type": "Resource",
-          "Count": 30,
-          "Name": "Gallos Rods"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1500,
-          "Name": "Carbides"
-        },
-        {
-          "Type": "Resource",
-          "Count": 450,
-          "Name": "Titanium"
-        }
-      ],
-      "Result": "Zetki Glazio Mk II",
-      "Credits": 15000
-    },
-    "Lavan Talyn Mk II": {
-      "Name": "Lavan Talyn Mk II",
-      "Time": 7200,
-      "Rush": 20,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 4,
-          "Name": "Nullstones"
-        },
-        {
-          "Type": "Resource",
-          "Count": 30,
-          "Name": "Gallos Rods"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1500,
-          "Name": "Carbides"
-        },
-        {
-          "Type": "Resource",
-          "Count": 450,
-          "Name": "Titanium"
-        }
-      ],
-      "Result": "Lavan Talyn Mk II",
       "Credits": 15000
     },
     "Zetki Glazio Mk I": {
@@ -11061,28 +11209,33 @@
       "Result": "Zetki Glazio Mk I",
       "Credits": 15000
     },
-    "Nikana Prime": {
-      "Name": "Nikana Prime Blueprint",
-      "Time": 43200,
-      "Rush": 50,
+    "Lavan Talyn Mk II": {
+      "Name": "Lavan Talyn Mk II",
+      "Time": 7200,
+      "Rush": 20,
       "Parts": [
         {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Blade"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Hilt"
+          "Type": "Resource",
+          "Count": 4,
+          "Name": "Nullstones"
         },
         {
           "Type": "Resource",
-          "Count": 15,
-          "Name": "Orokin Cell"
+          "Count": 30,
+          "Name": "Gallos Rods"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1500,
+          "Name": "Carbides"
+        },
+        {
+          "Type": "Resource",
+          "Count": 450,
+          "Name": "Titanium"
         }
       ],
-      "Result": "Nikana Prime",
+      "Result": "Lavan Talyn Mk II",
       "Credits": 15000
     },
     "Zetki Engines Mk III": {
@@ -11112,6 +11265,30 @@
         }
       ],
       "Result": "Zetki Engines Mk III",
+      "Credits": 15000
+    },
+    "Nikana Prime": {
+      "Name": "Nikana Prime Blueprint",
+      "Time": 43200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Blade"
+        },
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Hilt"
+        },
+        {
+          "Type": "Resource",
+          "Count": 15,
+          "Name": "Orokin Cell"
+        }
+      ],
+      "Result": "Nikana Prime",
       "Credits": 15000
     },
     "Zetki Engines Mk II": {
@@ -11230,37 +11407,6 @@
       "Result": "Zetki Cryophon Mk II",
       "Credits": 15000
     },
-    "Sonicor": {
-      "Time": 43200,
-      "MarketCost": 200,
-      "Name": "Sonicor Blueprint",
-      "Rush": 35,
-      "BPCost": 20000,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 6500,
-          "Name": "Alloy Plate"
-        },
-        {
-          "Type": "Resource",
-          "Count": 600,
-          "Name": "Oxium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2600,
-          "Name": "Plastids"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Argon Crystal"
-        }
-      ],
-      "Result": "Sonicor",
-      "Credits": 20000
-    },
     "Zetki Carcinnox Mk II": {
       "Name": "Zetki Carcinnox Mk II",
       "Time": 7200,
@@ -11289,6 +11435,79 @@
       ],
       "Result": "Zetki Carcinnox Mk II",
       "Credits": 15000
+    },
+    "Dabormu": {
+      "Name": "Dabormu Blueprint",
+      "Time": 43200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Name": "Handle",
+          "Type": "Item",
+          "Count": 2,
+          "Cost": {
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 350,
+                "Name": "Sentient Vitalizer"
+              },
+              {
+                "Type": "Resource",
+                "Count": 90,
+                "Name": "Hydraulystic Fluid"
+              },
+              {
+                "Type": "Resource",
+                "Count": 60,
+                "Name": "Universal Amniotika"
+              },
+              {
+                "Type": "Resource",
+                "Count": 350,
+                "Name": "Hive-Drowned Core"
+              }
+            ],
+            "Rush": 25,
+            "Time": 43200,
+            "Credits": 15000
+          }
+        },
+        {
+          "Name": "Blade",
+          "Type": "Item",
+          "Count": 2,
+          "Cost": {
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 185,
+                "Name": "Sentient Vitalizer"
+              },
+              {
+                "Type": "Resource",
+                "Count": 35,
+                "Name": "Lastbloom Signet"
+              },
+              {
+                "Type": "Resource",
+                "Count": 10,
+                "Name": "Chimeric Distillate"
+              },
+              {
+                "Type": "Resource",
+                "Count": 50,
+                "Name": "Distilled Lashali"
+              }
+            ],
+            "Rush": 25,
+            "Time": 43200,
+            "Credits": 15000
+          }
+        }
+      ],
+      "Result": "Dabormu",
+      "Credits": 25000
     },
     "Phaedra": {
       "Time": 43200,
@@ -11320,6 +11539,35 @@
       ],
       "Result": "Phaedra",
       "Credits": 45000
+    },
+    "Zetki Apoc Mk II": {
+      "Name": "Zetki Apoc Mk II",
+      "Time": 7200,
+      "Rush": 20,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 4,
+          "Name": "Aucrux Capacitors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 30,
+          "Name": "Gallos Rods"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1500,
+          "Name": "Titanium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 450,
+          "Name": "Carbides"
+        }
+      ],
+      "Result": "Zetki Apoc Mk II",
+      "Credits": 15000
     },
     "Arbucep": {
       "MarketCost": 240,
@@ -11461,34 +11709,34 @@
       "Result": "Zetki Apoc Mk I",
       "Credits": 15000
     },
-    "Zetki Apoc Mk II": {
-      "Name": "Zetki Apoc Mk II",
-      "Time": 7200,
-      "Rush": 20,
+    "Zenith": {
+      "BPStanding": 100000,
+      "Name": "Zenith Blueprint",
+      "Time": 86400,
       "Parts": [
         {
           "Type": "Resource",
           "Count": 4,
-          "Name": "Aucrux Capacitors"
-        },
-        {
-          "Type": "Resource",
-          "Count": 30,
-          "Name": "Gallos Rods"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1500,
-          "Name": "Titanium"
+          "Name": "Morphics"
         },
         {
           "Type": "Resource",
           "Count": 450,
-          "Name": "Carbides"
+          "Name": "Circuits"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2750,
+          "Name": "Salvage"
         }
       ],
-      "Result": "Zetki Apoc Mk II",
-      "Credits": 15000
+      "Result": "Zenith",
+      "Credits": 30000
     },
     "Hystrix": {
       "Time": 43200,
@@ -11551,9 +11799,9 @@
       "Result": "Felarx",
       "Credits": 30000
     },
-    "Zenith": {
+    "Zenistar": {
       "BPStanding": 100000,
-      "Name": "Zenith Blueprint",
+      "Name": "Zenistar Blueprint",
       "Time": 86400,
       "Parts": [
         {
@@ -11577,7 +11825,7 @@
           "Name": "Salvage"
         }
       ],
-      "Result": "Zenith",
+      "Result": "Zenistar",
       "Credits": 30000
     },
     "Zetki Pulsar Mk III": {
@@ -11638,8 +11886,8 @@
       "Result": "Heat Sword",
       "Credits": 20000
     },
-    "Vadarya Prime": {
-      "Name": "Vadarya Prime Blueprint",
+    "Zakti Prime": {
+      "Name": "Zakti Prime Blueprint",
       "Time": 43200,
       "Rush": 50,
       "Parts": [
@@ -11654,18 +11902,13 @@
           "Name": "Receiver"
         },
         {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Stock"
-        },
-        {
           "Type": "Resource",
           "Count": 10,
           "Name": "Orokin Cell"
         }
       ],
-      "Result": "Vadarya Prime",
-      "Credits": 15000
+      "Result": "Zakti Prime",
+      "Credits": 20000
     },
     "Astilla": {
       "Time": 43200,
@@ -11752,30 +11995,6 @@
         }
       ],
       "Result": "Furis",
-      "Credits": 20000
-    },
-    "Zakti Prime": {
-      "Name": "Zakti Prime Blueprint",
-      "Time": 43200,
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Barrel"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Receiver"
-        },
-        {
-          "Type": "Resource",
-          "Count": 10,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "Result": "Zakti Prime",
       "Credits": 20000
     },
     "Xoris": {
@@ -11953,30 +12172,6 @@
       "Result": "Vitrica Prime",
       "Credits": 15000
     },
-    "Snipetron Vandal": {
-      "Name": "Snipetron Vandal Blueprint",
-      "Time": 43200,
-      "Rush": 35,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Barrel"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Receiver"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Stock"
-        }
-      ],
-      "Result": "Snipetron Vandal",
-      "Credits": 25000
-    },
     "Viper": {
       "Time": 43200,
       "MarketCost": 75,
@@ -12007,6 +12202,30 @@
       ],
       "Result": "Viper",
       "Credits": 20000
+    },
+    "Snipetron Vandal": {
+      "Name": "Snipetron Vandal Blueprint",
+      "Time": 43200,
+      "Rush": 35,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Barrel"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Receiver"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Stock"
+        }
+      ],
+      "Result": "Snipetron Vandal",
+      "Credits": 25000
     },
     "Vidar Vort Mk I": {
       "Name": "Vidar Vort Mk I",
@@ -12118,6 +12337,35 @@
       ],
       "Result": "Gorgon Wraith",
       "Credits": 25000
+    },
+    "Vidar Shield Array Mk II": {
+      "Name": "Vidar Shield Array Mk II",
+      "Time": 43200,
+      "Rush": 20,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 4,
+          "Name": "Komms"
+        },
+        {
+          "Type": "Resource",
+          "Count": 50,
+          "Name": "Gallos Rods"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1000,
+          "Name": "Titanium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 500,
+          "Name": "Cubic Diodes"
+        }
+      ],
+      "Result": "Vidar Shield Array Mk II",
+      "Credits": 15000
     },
     "Riot-848": {
       "MarketCost": 190,
@@ -12257,35 +12505,6 @@
         }
       ],
       "Result": "Baza Prime",
-      "Credits": 15000
-    },
-    "Vidar Shield Array Mk II": {
-      "Name": "Vidar Shield Array Mk II",
-      "Time": 43200,
-      "Rush": 20,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 4,
-          "Name": "Komms"
-        },
-        {
-          "Type": "Resource",
-          "Count": 50,
-          "Name": "Gallos Rods"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1000,
-          "Name": "Titanium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 500,
-          "Name": "Cubic Diodes"
-        }
-      ],
-      "Result": "Vidar Shield Array Mk II",
       "Credits": 15000
     },
     "Vidar Shield Array Mk I": {
@@ -12546,6 +12765,35 @@
       "Result": "Vidar Engines Mk I",
       "Credits": 15000
     },
+    "Vidar Cryophon Mk III": {
+      "Name": "Vidar Cryophon Mk III",
+      "Time": 7200,
+      "Rush": 20,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Nullstones"
+        },
+        {
+          "Type": "Resource",
+          "Count": 40,
+          "Name": "Gallos Rods"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2000,
+          "Name": "Titanium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 600,
+          "Name": "Carbides"
+        }
+      ],
+      "Result": "Vidar Cryophon Mk III",
+      "Credits": 15000
+    },
     "Spectra": {
       "Time": 86400,
       "Name": "Spectra Blueprint",
@@ -12581,35 +12829,6 @@
       "Name": "Sicarus",
       "Credits": 20000
     },
-    "Vidar Cryophon Mk III": {
-      "Name": "Vidar Cryophon Mk III",
-      "Time": 7200,
-      "Rush": 20,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 5,
-          "Name": "Nullstones"
-        },
-        {
-          "Type": "Resource",
-          "Count": 40,
-          "Name": "Gallos Rods"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2000,
-          "Name": "Titanium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 600,
-          "Name": "Carbides"
-        }
-      ],
-      "Result": "Vidar Cryophon Mk III",
-      "Credits": 15000
-    },
     "Vidar Cryophon Mk I": {
       "Name": "Vidar Cryophon Mk I",
       "Time": 7200,
@@ -12637,6 +12856,35 @@
         }
       ],
       "Result": "Vidar Cryophon Mk I",
+      "Credits": 15000
+    },
+    "Vidar Carcinnox Mk III": {
+      "Name": "Vidar Carcinnox Mk III",
+      "Time": 7200,
+      "Rush": 20,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Komms"
+        },
+        {
+          "Type": "Resource",
+          "Count": 40,
+          "Name": "Isos"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2000,
+          "Name": "Carbides"
+        },
+        {
+          "Type": "Resource",
+          "Count": 600,
+          "Name": "Cubic Diodes"
+        }
+      ],
+      "Result": "Vidar Carcinnox Mk III",
       "Credits": 15000
     },
     "Lenz": {
@@ -12670,33 +12918,33 @@
       "Result": "Lenz",
       "Credits": 25000
     },
-    "Vidar Carcinnox Mk III": {
-      "Name": "Vidar Carcinnox Mk III",
+    "Vidar Carcinnox Mk I": {
+      "Name": "Vidar Carcinnox Mk I",
       "Time": 7200,
       "Rush": 20,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 5,
+          "Count": 3,
           "Name": "Komms"
         },
         {
           "Type": "Resource",
-          "Count": 40,
+          "Count": 20,
           "Name": "Isos"
         },
         {
           "Type": "Resource",
-          "Count": 2000,
+          "Count": 1000,
           "Name": "Carbides"
         },
         {
           "Type": "Resource",
-          "Count": 600,
+          "Count": 300,
           "Name": "Cubic Diodes"
         }
       ],
-      "Result": "Vidar Carcinnox Mk III",
+      "Result": "Vidar Carcinnox Mk I",
       "Credits": 15000
     },
     "Odonata Prime Systems": {
@@ -12753,35 +13001,6 @@
       ],
       "Result": "Aksomati",
       "Credits": 20000
-    },
-    "Vidar Carcinnox Mk I": {
-      "Name": "Vidar Carcinnox Mk I",
-      "Time": 7200,
-      "Rush": 20,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Komms"
-        },
-        {
-          "Type": "Resource",
-          "Count": 20,
-          "Name": "Isos"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1000,
-          "Name": "Carbides"
-        },
-        {
-          "Type": "Resource",
-          "Count": 300,
-          "Name": "Cubic Diodes"
-        }
-      ],
-      "Result": "Vidar Carcinnox Mk I",
-      "Credits": 15000
     },
     "Vidar Apoc Mk I": {
       "Name": "Vidar Apoc Mk I",
@@ -12977,37 +13196,6 @@
       "Result": "Pulmonars",
       "Credits": 15000
     },
-    "Phaedra (Atmosphere)": {
-      "Time": 43200,
-      "MarketCost": 220,
-      "Name": "Phaedra (Atmosphere) Blueprint",
-      "Rush": 50,
-      "BPCost": 35000,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Barrel"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Receiver"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Stock"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Tellurium"
-        }
-      ],
-      "Result": "Phaedra (Atmosphere)",
-      "Credits": 45000
-    },
     "Venka": {
       "Time": 43200,
       "MarketCost": 175,
@@ -13038,6 +13226,37 @@
       ],
       "Result": "Venka",
       "Credits": 20000
+    },
+    "Phaedra (Atmosphere)": {
+      "Time": 43200,
+      "MarketCost": 220,
+      "Name": "Phaedra (Atmosphere) Blueprint",
+      "Rush": 50,
+      "BPCost": 35000,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Barrel"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Receiver"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Stock"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Tellurium"
+        }
+      ],
+      "Result": "Phaedra (Atmosphere)",
+      "Credits": 45000
     },
     "Venato Prime": {
       "Name": "Venato Prime Blueprint",
@@ -13093,6 +13312,30 @@
       ],
       "Result": "Venato",
       "Credits": 20000
+    },
+    "Odonata Prime Harness": {
+      "Name": "Odonata Prime Harness Blueprint",
+      "Time": 21600,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Morphics"
+        },
+        {
+          "Type": "Resource",
+          "Count": 300,
+          "Name": "Rubedo"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1000,
+          "Name": "Salvage"
+        }
+      ],
+      "Result": "Odonata Prime Harness",
+      "Credits": 15000
     },
     "Dera": {
       "Time": 86400,
@@ -13156,29 +13399,36 @@
       "Result": "Cestra",
       "Credits": 25000
     },
-    "Odonata Prime Harness": {
-      "Name": "Odonata Prime Harness Blueprint",
-      "Time": 21600,
-      "Rush": 25,
+    "Velocitus (Atmosphere)": {
+      "Time": 43200,
+      "MarketCost": 200,
+      "Name": "Velocitus (Atmosphere) Blueprint",
+      "Rush": 50,
+      "BPCost": 15000,
       "Parts": [
         {
-          "Type": "Resource",
+          "Type": "Item",
           "Count": 1,
-          "Name": "Morphics"
+          "Name": "Barrel"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Receiver"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Stock"
         },
         {
           "Type": "Resource",
-          "Count": 300,
-          "Name": "Rubedo"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1000,
-          "Name": "Salvage"
+          "Count": 2,
+          "Name": "Control Module"
         }
       ],
-      "Result": "Odonata Prime Harness",
-      "Credits": 15000
+      "Result": "Velocitus (Atmosphere)",
+      "Credits": 30000
     },
     "Acceltra": {
       "MarketCost": 240,
@@ -13210,36 +13460,29 @@
       "Result": "Acceltra",
       "Credits": 25000
     },
-    "Velocitus (Atmosphere)": {
-      "Time": 43200,
-      "MarketCost": 200,
-      "Name": "Velocitus (Atmosphere) Blueprint",
-      "Rush": 50,
-      "BPCost": 15000,
+    "Galvarc Mk III": {
+      "Name": "Galvarc Mk III",
+      "Time": 0,
+      "Rush": 0,
       "Parts": [
         {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Barrel"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Receiver"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Stock"
+          "Type": "Resource",
+          "Count": 40,
+          "Name": "Isos"
         },
         {
           "Type": "Resource",
-          "Count": 2,
-          "Name": "Control Module"
+          "Count": 2000,
+          "Name": "Titanium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 600,
+          "Name": "Carbides"
         }
       ],
-      "Result": "Velocitus (Atmosphere)",
-      "Credits": 30000
+      "Result": "Galvarc Mk III",
+      "Credits": 10000
     },
     "Pyrana": {
       "Time": 43200,
@@ -13328,29 +13571,36 @@
       "Result": "Laith Mk III",
       "Credits": 10000
     },
-    "Galvarc Mk III": {
-      "Name": "Galvarc Mk III",
-      "Time": 0,
-      "Rush": 0,
+    "Ninkondi": {
+      "Time": 43200,
+      "MarketCost": 175,
+      "Name": "Ninkondi Blueprint",
+      "Rush": 35,
+      "BPCost": 20000,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 40,
-          "Name": "Isos"
+          "Count": 4000,
+          "Name": "Ferrite"
         },
         {
           "Type": "Resource",
-          "Count": 2000,
-          "Name": "Titanium"
+          "Count": 1200,
+          "Name": "Polymer Bundle"
         },
         {
           "Type": "Resource",
-          "Count": 600,
-          "Name": "Carbides"
+          "Count": 800,
+          "Name": "Plastids"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Argon Crystal"
         }
       ],
-      "Result": "Galvarc Mk III",
-      "Credits": 10000
+      "Result": "Ninkondi",
+      "Credits": 20000
     },
     "Dakra Prime": {
       "Time": 43200,
@@ -13408,37 +13658,6 @@
       "Result": "Gunsen",
       "Credits": 20000
     },
-    "Ninkondi": {
-      "Time": 43200,
-      "MarketCost": 175,
-      "Name": "Ninkondi Blueprint",
-      "Rush": 35,
-      "BPCost": 20000,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 4000,
-          "Name": "Ferrite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1200,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Resource",
-          "Count": 800,
-          "Name": "Plastids"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Argon Crystal"
-        }
-      ],
-      "Result": "Ninkondi",
-      "Credits": 20000
-    },
     "Mutalist Quanta": {
       "Time": 86400,
       "MarketCost": 225,
@@ -13470,6 +13689,35 @@
       "Result": "Mutalist Quanta",
       "Credits": 30000
     },
+    "Fulmin Prime": {
+      "Name": "Fulmin Prime Blueprint",
+      "Time": 43200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Barrel"
+        },
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Receiver"
+        },
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Stock"
+        },
+        {
+          "Type": "Resource",
+          "Count": 10,
+          "Name": "Orokin Cell"
+        }
+      ],
+      "Result": "Fulmin Prime",
+      "Credits": 45000
+    },
     "Zetki Photor Mk III": {
       "Name": "Zetki Photor Mk III",
       "Time": 7200,
@@ -13499,34 +13747,36 @@
       "Result": "Zetki Photor Mk III",
       "Credits": 15000
     },
-    "Lavan Apoc Mk II": {
-      "Name": "Lavan Apoc Mk II",
-      "Time": 7200,
-      "Rush": 20,
+    "Vasto": {
+      "Time": 43200,
+      "MarketCost": 190,
+      "Name": "Vasto Blueprint",
+      "Rush": 25,
+      "BPCost": 30000,
       "Parts": [
         {
           "Type": "Resource",
           "Count": 4,
-          "Name": "Komms"
+          "Name": "Neurodes"
         },
         {
           "Type": "Resource",
-          "Count": 30,
-          "Name": "Gallos Rods"
+          "Count": 1200,
+          "Name": "Alloy Plate"
         },
         {
           "Type": "Resource",
-          "Count": 1500,
-          "Name": "Titanium"
+          "Count": 700,
+          "Name": "Ferrite"
         },
         {
           "Type": "Resource",
-          "Count": 450,
-          "Name": "Carbides"
+          "Count": 1000,
+          "Name": "Polymer Bundle"
         }
       ],
-      "Result": "Lavan Apoc Mk II",
-      "Credits": 15000
+      "Result": "Vasto",
+      "Credits": 30000
     },
     "Masseter Prime": {
       "Name": "Masseter Prime Blueprint",
@@ -13840,36 +14090,6 @@
       "Result": "Zetki Plating Mk I",
       "Credits": 15000
     },
-    "Ignis Wraith": {
-      "Time": 86400,
-      "Name": "Ignis Wraith Blueprint",
-      "Rush": 35,
-      "BPCost": 20000,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 5,
-          "Name": "Detonite Injector"
-        },
-        {
-          "Type": "Resource",
-          "Count": 10000,
-          "Name": "Ferrite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 5000,
-          "Name": "Rubedo"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3,
-          "Name": "Argon Crystal"
-        }
-      ],
-      "Result": "Ignis Wraith",
-      "Credits": 30000
-    },
     "Twin Gremlins": {
       "MarketCost": 190,
       "Name": "Twin Gremlins Blueprint",
@@ -14032,6 +14252,120 @@
       "Result": "Reconifex",
       "Credits": 30000
     },
+    "Trumna": {
+      "BPStanding": 5000,
+      "Name": "Trumna Blueprint",
+      "Time": 43200,
+      "Rush": 25,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 1,
+          "Name": "Seriglass Shard"
+        },
+        {
+          "Name": "Barrel",
+          "Type": "Item",
+          "Count": 1,
+          "Cost": {
+            "BPStanding": 2500,
+            "Time": 43200,
+            "Rush": 25,
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 45,
+                "Name": "Adramal Alloy"
+              },
+              {
+                "Type": "Resource",
+                "Count": 15,
+                "Name": "Marquise Veridos"
+              },
+              {
+                "Type": "Resource",
+                "Count": 20,
+                "Name": "Sporulate Sac"
+              },
+              {
+                "Type": "Resource",
+                "Count": 5,
+                "Name": "Orokin Cell"
+              }
+            ],
+            "Credits": 20000
+          }
+        },
+        {
+          "Name": "Receiver",
+          "Type": "Item",
+          "Count": 1,
+          "Cost": {
+            "BPStanding": 2500,
+            "Time": 43200,
+            "Rush": 25,
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 30,
+                "Name": "Tempered Bapholite"
+              },
+              {
+                "Type": "Resource",
+                "Count": 15,
+                "Name": "Purified Heciphron"
+              },
+              {
+                "Type": "Resource",
+                "Count": 10,
+                "Name": "Waxen Sebum Deposit"
+              },
+              {
+                "Type": "Resource",
+                "Count": 1,
+                "Name": "Argon Crystal"
+              }
+            ],
+            "Credits": 20000
+          }
+        },
+        {
+          "Name": "Stock",
+          "Type": "Item",
+          "Count": 1,
+          "Cost": {
+            "BPStanding": 2500,
+            "Time": 43200,
+            "Rush": 25,
+            "Parts": [
+              {
+                "Type": "Resource",
+                "Count": 45,
+                "Name": "Auroxium Alloy"
+              },
+              {
+                "Type": "Resource",
+                "Count": 30,
+                "Name": "Lucent Teroglobe"
+              },
+              {
+                "Type": "Resource",
+                "Count": 20,
+                "Name": "Saturated Muscle Mass"
+              },
+              {
+                "Type": "Resource",
+                "Count": 2,
+                "Name": "Cabochon Embolos"
+              }
+            ],
+            "Credits": 20000
+          }
+        }
+      ],
+      "Result": "Trumna",
+      "Credits": 20000
+    },
     "Shedu": {
       "Name": "Shedu Blueprint",
       "Time": 86400,
@@ -14179,120 +14513,6 @@
       "Result": "Milati",
       "Credits": 10000
     },
-    "Trumna": {
-      "BPStanding": 5000,
-      "Name": "Trumna Blueprint",
-      "Time": 43200,
-      "Rush": 25,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 1,
-          "Name": "Seriglass Shard"
-        },
-        {
-          "Name": "Barrel",
-          "Type": "Item",
-          "Count": 1,
-          "Cost": {
-            "BPStanding": 2500,
-            "Time": 43200,
-            "Rush": 25,
-            "Parts": [
-              {
-                "Type": "Resource",
-                "Count": 45,
-                "Name": "Adramal Alloy"
-              },
-              {
-                "Type": "Resource",
-                "Count": 15,
-                "Name": "Marquise Veridos"
-              },
-              {
-                "Type": "Resource",
-                "Count": 20,
-                "Name": "Sporulate Sac"
-              },
-              {
-                "Type": "Resource",
-                "Count": 5,
-                "Name": "Orokin Cell"
-              }
-            ],
-            "Credits": 20000
-          }
-        },
-        {
-          "Name": "Receiver",
-          "Type": "Item",
-          "Count": 1,
-          "Cost": {
-            "BPStanding": 2500,
-            "Time": 43200,
-            "Rush": 25,
-            "Parts": [
-              {
-                "Type": "Resource",
-                "Count": 30,
-                "Name": "Tempered Bapholite"
-              },
-              {
-                "Type": "Resource",
-                "Count": 15,
-                "Name": "Purified Heciphron"
-              },
-              {
-                "Type": "Resource",
-                "Count": 10,
-                "Name": "Waxen Sebum Deposit"
-              },
-              {
-                "Type": "Resource",
-                "Count": 1,
-                "Name": "Argon Crystal"
-              }
-            ],
-            "Credits": 20000
-          }
-        },
-        {
-          "Name": "Stock",
-          "Type": "Item",
-          "Count": 1,
-          "Cost": {
-            "BPStanding": 2500,
-            "Time": 43200,
-            "Rush": 25,
-            "Parts": [
-              {
-                "Type": "Resource",
-                "Count": 45,
-                "Name": "Auroxium Alloy"
-              },
-              {
-                "Type": "Resource",
-                "Count": 30,
-                "Name": "Lucent Teroglobe"
-              },
-              {
-                "Type": "Resource",
-                "Count": 20,
-                "Name": "Saturated Muscle Mass"
-              },
-              {
-                "Type": "Resource",
-                "Count": 2,
-                "Name": "Cabochon Embolos"
-              }
-            ],
-            "Credits": 20000
-          }
-        }
-      ],
-      "Result": "Trumna",
-      "Credits": 20000
-    },
     "Tonkor": {
       "Time": 86400,
       "MarketCost": 200,
@@ -14324,10 +14544,9 @@
       "Result": "Tonkor",
       "Credits": 60000
     },
-    "Stahlta": {
-      "MarketCost": 225,
-      "Name": "Stahlta Blueprint",
-      "Time": 86400,
+    "Sporothrix": {
+      "Name": "Sporothrix Blueprint",
+      "Time": 43200,
       "Rush": 35,
       "Parts": [
         {
@@ -14344,10 +14563,15 @@
           "Type": "Item",
           "Count": 1,
           "Name": "Stock"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Cranial Foremount"
         }
       ],
-      "Result": "Stahlta",
-      "Credits": 30000
+      "Result": "Sporothrix",
+      "Credits": 20000
     },
     "Tipedo Prime": {
       "Name": "Tipedo Prime Blueprint",
@@ -14371,6 +14595,37 @@
         }
       ],
       "Result": "Tipedo Prime",
+      "Credits": 20000
+    },
+    "Tipedo": {
+      "Time": 43200,
+      "MarketCost": 125,
+      "Name": "Tipedo Blueprint",
+      "Rush": 30,
+      "BPCost": 20000,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Neural Sensors"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1600,
+          "Name": "Polymer Bundle"
+        },
+        {
+          "Type": "Weapon",
+          "Count": 1,
+          "Name": "Kunai"
+        },
+        {
+          "Type": "Weapon",
+          "Count": 1,
+          "Name": "Bo"
+        }
+      ],
+      "Result": "Tipedo",
       "Credits": 20000
     },
     "Simulor": {
@@ -14496,36 +14751,34 @@
       "Result": "Forma",
       "Credits": 35000
     },
-    "Tipedo": {
+    "Tigris Prime": {
+      "Name": "Tigris Prime Blueprint",
       "Time": 43200,
-      "MarketCost": 125,
-      "Name": "Tipedo Blueprint",
-      "Rush": 30,
-      "BPCost": 20000,
+      "Rush": 50,
       "Parts": [
         {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Neural Sensors"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1600,
-          "Name": "Polymer Bundle"
-        },
-        {
-          "Type": "Weapon",
+          "Type": "PrimePart",
           "Count": 1,
-          "Name": "Kunai"
+          "Name": "Barrel"
         },
         {
-          "Type": "Weapon",
+          "Type": "PrimePart",
           "Count": 1,
-          "Name": "Bo"
+          "Name": "Receiver"
+        },
+        {
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Stock"
+        },
+        {
+          "Type": "Resource",
+          "Count": 10,
+          "Name": "Orokin Cell"
         }
       ],
-      "Result": "Tipedo",
-      "Credits": 20000
+      "Result": "Tigris Prime",
+      "Credits": 15000
     },
     "Bronco": {
       "Time": 43200,
@@ -14589,59 +14842,6 @@
       "Result": "Hek",
       "Credits": 25000
     },
-    "Tigris Prime": {
-      "Name": "Tigris Prime Blueprint",
-      "Time": 43200,
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Barrel"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Receiver"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Stock"
-        },
-        {
-          "Type": "Resource",
-          "Count": 10,
-          "Name": "Orokin Cell"
-        }
-      ],
-      "Result": "Tigris Prime",
-      "Credits": 15000
-    },
-    "Akarius Prime": {
-      "Name": "Akarius Prime Blueprint",
-      "Time": 43200,
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "PrimePart",
-          "Count": 2,
-          "Name": "Barrel"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 2,
-          "Name": "Receiver"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 1,
-          "Name": "Link"
-        }
-      ],
-      "Result": "Akarius Prime",
-      "Credits": 15000
-    },
     "Tigris": {
       "Time": 86400,
       "MarketCost": 150,
@@ -14673,30 +14873,29 @@
       "Result": "Tigris",
       "Credits": 25000
     },
-    "Sarofang": {
-      "MarketCost": 150,
-      "Name": "Sarofang Blueprint",
+    "Akarius Prime": {
+      "Name": "Akarius Prime Blueprint",
       "Time": 43200,
       "Rush": 50,
       "Parts": [
         {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Blade"
+          "Type": "PrimePart",
+          "Count": 2,
+          "Name": "Barrel"
         },
         {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Handle"
+          "Type": "PrimePart",
+          "Count": 2,
+          "Name": "Receiver"
         },
         {
-          "Type": "Resource",
-          "Count": 50,
-          "Name": "Lua Thrax Plasm"
+          "Type": "PrimePart",
+          "Count": 1,
+          "Name": "Link"
         }
       ],
-      "Result": "Sarofang",
-      "Credits": 20000
+      "Result": "Akarius Prime",
+      "Credits": 15000
     },
     "Tiberon": {
       "Time": 43200,
@@ -14729,34 +14928,30 @@
       "Result": "Tiberon",
       "Credits": 20000
     },
-    "Lavan Talyn Mk III": {
-      "Name": "Lavan Talyn Mk III",
-      "Time": 7200,
-      "Rush": 20,
+    "Sarofang": {
+      "MarketCost": 150,
+      "Name": "Sarofang Blueprint",
+      "Time": 43200,
+      "Rush": 50,
       "Parts": [
         {
-          "Type": "Resource",
-          "Count": 5,
-          "Name": "Nullstones"
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Blade"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Handle"
         },
         {
           "Type": "Resource",
-          "Count": 40,
-          "Name": "Gallos Rods"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2000,
-          "Name": "Carbides"
-        },
-        {
-          "Type": "Resource",
-          "Count": 600,
-          "Name": "Titanium"
+          "Count": 50,
+          "Name": "Lua Thrax Plasm"
         }
       ],
-      "Result": "Lavan Talyn Mk III",
-      "Credits": 15000
+      "Result": "Sarofang",
+      "Credits": 20000
     },
     "Tetra": {
       "Time": 86400,
@@ -14788,6 +14983,35 @@
       ],
       "Result": "Tetra",
       "Credits": 30000
+    },
+    "Lavan Talyn Mk III": {
+      "Name": "Lavan Talyn Mk III",
+      "Time": 7200,
+      "Rush": 20,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 5,
+          "Name": "Nullstones"
+        },
+        {
+          "Type": "Resource",
+          "Count": 40,
+          "Name": "Gallos Rods"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2000,
+          "Name": "Carbides"
+        },
+        {
+          "Type": "Resource",
+          "Count": 600,
+          "Name": "Titanium"
+        }
+      ],
+      "Result": "Lavan Talyn Mk III",
+      "Credits": 15000
     },
     "Tenora Prime": {
       "Name": "Tenora Prime Blueprint",
@@ -14898,6 +15122,30 @@
       "Result": "Tak & Lug",
       "Credits": 15000
     },
+    "Talyn Mk III": {
+      "Name": "Talyn Mk III",
+      "Time": 0,
+      "Rush": 0,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 40,
+          "Name": "Gallos Rods"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2000,
+          "Name": "Carbides"
+        },
+        {
+          "Type": "Resource",
+          "Count": 600,
+          "Name": "Titanium"
+        }
+      ],
+      "Result": "Talyn Mk III",
+      "Credits": 10000
+    },
     "Lavan Laith Mk II": {
       "Name": "Lavan Laith Mk II",
       "Time": 7200,
@@ -14956,28 +15204,28 @@
       "Result": "Paris Prime",
       "Credits": 15000
     },
-    "Talyn Mk III": {
-      "Name": "Talyn Mk III",
+    "Talyn Mk II": {
+      "Name": "Talyn Mk II",
       "Time": 0,
       "Rush": 0,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 40,
+          "Count": 30,
           "Name": "Gallos Rods"
         },
         {
           "Type": "Resource",
-          "Count": 2000,
+          "Count": 1500,
           "Name": "Carbides"
         },
         {
           "Type": "Resource",
-          "Count": 600,
+          "Count": 450,
           "Name": "Titanium"
         }
       ],
-      "Result": "Talyn Mk III",
+      "Result": "Talyn Mk II",
       "Credits": 10000
     },
     "Dual Keres": {
@@ -15011,30 +15259,6 @@
       ],
       "InternalName": "/Lotus/Types/Recipes/Weapons/QuillDualSwordBlueprint",
       "Credits": 20000
-    },
-    "Talyn Mk II": {
-      "Name": "Talyn Mk II",
-      "Time": 0,
-      "Rush": 0,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 30,
-          "Name": "Gallos Rods"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1500,
-          "Name": "Carbides"
-        },
-        {
-          "Type": "Resource",
-          "Count": 450,
-          "Name": "Titanium"
-        }
-      ],
-      "Result": "Talyn Mk II",
-      "Credits": 10000
     },
     "Talons": {
       "Time": 43200,
@@ -15129,6 +15353,37 @@
       "Result": "Sybaris",
       "Credits": 20000
     },
+    "Kestrel": {
+      "Time": 43200,
+      "MarketCost": 150,
+      "Name": "Kestrel Blueprint",
+      "Rush": 50,
+      "BPCost": 20000,
+      "Parts": [
+        {
+          "Type": "Resource",
+          "Count": 8,
+          "Name": "Morphics"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4800,
+          "Name": "Ferrite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 5000,
+          "Name": "Nano Spores"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4000,
+          "Name": "Salvage"
+        }
+      ],
+      "Result": "Kestrel",
+      "Credits": 15000
+    },
     "Dual Cestra": {
       "MarketCost": 225,
       "BPCost": 15000,
@@ -15161,36 +15416,36 @@
       "InternalName": "/Lotus/Types/Recipes/Weapons/DualCorpusMinigunBlueprint",
       "Credits": 25000
     },
-    "Kestrel": {
-      "Time": 43200,
-      "MarketCost": 150,
-      "Name": "Kestrel Blueprint",
-      "Rush": 50,
+    "Stug": {
+      "Time": 86400,
+      "MarketCost": 120,
+      "Name": "Stug Blueprint",
+      "Rush": 25,
       "BPCost": 20000,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 8,
-          "Name": "Morphics"
+          "Count": 3,
+          "Name": "Neurodes"
         },
         {
           "Type": "Resource",
-          "Count": 4800,
-          "Name": "Ferrite"
+          "Count": 4,
+          "Name": "Gallium"
         },
         {
           "Type": "Resource",
-          "Count": 5000,
-          "Name": "Nano Spores"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4000,
+          "Count": 3000,
           "Name": "Salvage"
+        },
+        {
+          "Type": "Resource",
+          "Count": 1200,
+          "Name": "Alloy Plate"
         }
       ],
-      "Result": "Kestrel",
-      "Credits": 15000
+      "Result": "Stug",
+      "Credits": 20000
     },
     "Corinth Prime": {
       "Name": "Corinth Prime Blueprint",
@@ -15221,35 +15476,34 @@
       "Result": "Corinth Prime",
       "Credits": 15000
     },
-    "Stug": {
+    "Stubba": {
+      "MarketCost": 190,
+      "Name": "Stubba Blueprint",
       "Time": 86400,
-      "MarketCost": 120,
-      "Name": "Stug Blueprint",
-      "Rush": 25,
-      "BPCost": 20000,
+      "Rush": 35,
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 3,
+          "Count": 45,
+          "Name": "Grokdrul"
+        },
+        {
+          "Type": "Resource",
+          "Count": 25,
+          "Name": "Coprite Alloy"
+        },
+        {
+          "Type": "Resource",
+          "Count": 4485,
+          "Name": "Ferrite"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
           "Name": "Neurodes"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4,
-          "Name": "Gallium"
-        },
-        {
-          "Type": "Resource",
-          "Count": 3000,
-          "Name": "Salvage"
-        },
-        {
-          "Type": "Resource",
-          "Count": 1200,
-          "Name": "Alloy Plate"
         }
       ],
-      "Result": "Stug",
+      "Result": "Stubba",
       "Credits": 20000
     },
     "Boltor Prime": {
@@ -15310,36 +15564,6 @@
       ],
       "Result": "Acrid",
       "Credits": 30000
-    },
-    "Stubba": {
-      "MarketCost": 190,
-      "Name": "Stubba Blueprint",
-      "Time": 86400,
-      "Rush": 35,
-      "Parts": [
-        {
-          "Type": "Resource",
-          "Count": 45,
-          "Name": "Grokdrul"
-        },
-        {
-          "Type": "Resource",
-          "Count": 25,
-          "Name": "Coprite Alloy"
-        },
-        {
-          "Type": "Resource",
-          "Count": 4485,
-          "Name": "Ferrite"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Neurodes"
-        }
-      ],
-      "Result": "Stubba",
-      "Credits": 20000
     },
     "Strun Wraith": {
       "Name": "Strun Wraith Blueprint",
@@ -15455,6 +15679,31 @@
       "Result": "Steflos",
       "Credits": 20000
     },
+    "Stahlta": {
+      "MarketCost": 225,
+      "Name": "Stahlta Blueprint",
+      "Time": 86400,
+      "Rush": 35,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Barrel"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Receiver"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Stock"
+        }
+      ],
+      "Result": "Stahlta",
+      "Credits": 30000
+    },
     "Tonbo": {
       "Time": 43200,
       "MarketCost": 180,
@@ -15510,59 +15759,6 @@
         }
       ],
       "Result": "Centaur",
-      "Credits": 25000
-    },
-    "Sporothrix": {
-      "Name": "Sporothrix Blueprint",
-      "Time": 43200,
-      "Rush": 35,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Barrel"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Receiver"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Stock"
-        },
-        {
-          "Type": "Resource",
-          "Count": 2,
-          "Name": "Cranial Foremount"
-        }
-      ],
-      "Result": "Sporothrix",
-      "Credits": 20000
-    },
-    "Braton Vandal": {
-      "Name": "Braton Vandal Blueprint",
-      "Time": 43200,
-      "Rush": 50,
-      "Parts": [
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Barrel"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Receiver"
-        },
-        {
-          "Type": "Item",
-          "Count": 1,
-          "Name": "Stock"
-        }
-      ],
-      "Result": "Braton Vandal",
       "Credits": 25000
     },
     "Spinnerex": {
@@ -15670,6 +15866,54 @@
       "Result": "Spinnerex",
       "Credits": 20000
     },
+    "Braton Vandal": {
+      "Name": "Braton Vandal Blueprint",
+      "Time": 43200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Barrel"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Receiver"
+        },
+        {
+          "Type": "Item",
+          "Count": 1,
+          "Name": "Stock"
+        }
+      ],
+      "Result": "Braton Vandal",
+      "Credits": 25000
+    },
+    "Spira Prime": {
+      "Name": "Spira Prime Blueprint",
+      "Time": 43200,
+      "Rush": 50,
+      "Parts": [
+        {
+          "Type": "PrimePart",
+          "Count": 2,
+          "Name": "Pouch"
+        },
+        {
+          "Type": "PrimePart",
+          "Count": 2,
+          "Name": "Blade"
+        },
+        {
+          "Type": "Resource",
+          "Count": 8,
+          "Name": "Orokin Cell"
+        }
+      ],
+      "Result": "Spira Prime",
+      "Credits": 15000
+    },
     "Akjagara": {
       "Time": 43200,
       "MarketCost": 235,
@@ -15696,29 +15940,36 @@
       "Result": "Akjagara",
       "Credits": 20000
     },
-    "Spira Prime": {
-      "Name": "Spira Prime Blueprint",
+    "Sonicor": {
       "Time": 43200,
-      "Rush": 50,
+      "MarketCost": 200,
+      "Name": "Sonicor Blueprint",
+      "Rush": 35,
+      "BPCost": 20000,
       "Parts": [
         {
-          "Type": "PrimePart",
-          "Count": 2,
-          "Name": "Pouch"
-        },
-        {
-          "Type": "PrimePart",
-          "Count": 2,
-          "Name": "Blade"
+          "Type": "Resource",
+          "Count": 6500,
+          "Name": "Alloy Plate"
         },
         {
           "Type": "Resource",
-          "Count": 8,
-          "Name": "Orokin Cell"
+          "Count": 600,
+          "Name": "Oxium"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2600,
+          "Name": "Plastids"
+        },
+        {
+          "Type": "Resource",
+          "Count": 2,
+          "Name": "Argon Crystal"
         }
       ],
-      "Result": "Spira Prime",
-      "Credits": 15000
+      "Result": "Sonicor",
+      "Credits": 20000
     },
     "Morgha": {
       "BPStanding": 8000,

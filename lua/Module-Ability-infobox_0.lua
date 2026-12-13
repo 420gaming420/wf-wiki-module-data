@@ -173,6 +173,7 @@ buildInfobox = function(frame)
 				['/ChoirEruptAbility']=true,
 				['/TempleGuitarAbility']=true,
 				['/FrumentariusSniperAbility']=true,
+				['/BryskoRevolverAbility']=true,
 				['/NinjaStormAbility']=true,--Pseudo-Exalted
 				['/BrawlerPunchAbility']=true,--Pseudo-Exalted
 				['/GlassShankAbility']=true,--Pseudo-Exalted

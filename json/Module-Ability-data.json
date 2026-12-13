@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-10T16:34:40.895Z"
+    "converted_at": "2026-12-13T15:44:04.108Z"
   },
   "_comments": "-- CTRL + F \"Warframe Name\" to immediately go to the location of that \n-- Warframe/Necramech/Helminth's abilities\n-- Note that [\"Warframe\"] subtable indexes ability by the Warframe they belong to\n-- You can define alternate cost ( ex shields , health , mutation etc using CostType = , its defined in Module:Ability/infobox)\n\t\t\t--Augments = { \"\" },\n\t\t\t-- Weapon = {\"Dex Pixia\", \"Diwata\"}\n\t\t\t-- Weapon = \"Exalted Blade\"\n--AbilityData.Powersuit = AbilityData[\"Warframe\"] -- TODO does this impact memory use behind mw.loadData? TODO rename all uses in other modules\n-- make lists of abilities for each Powersuit, sorted by Key if applicable\n    -- v.Name, v.Link = v.Name or k, v.Link or k -- unrelated\n            --mw.log('Module:Ability/data: canceling keyed table for', v.Powersuit, k)\n-- Collapse any gaps for powersuits whose abilities are keyed but not continuously\n        --local hadgap\n            --if not hadgap then hadgap=true; mw.log('Module:Ability/data: collapsing gaps for', k); mw.logObject(t) end\n        --if hadgap then mw.logObject(t) end",
   "Archived": {
@@ -2540,10 +2540,10 @@
     },
     "Takedown": {
       "Description": "Command Brysko’s trusty hound Laika to round up nearby enemies, slowly drawing them in. Damage to any ensnared foe is distributed to all those afflicted.",
-      "Cost": 0,
+      "Cost": 25,
       "Powersuit": "Brysko",
       "Key": 2,
-      "CardImage": "Takedownx256.png",
+      "CardImage": "TakedownIcon(xWhite).png",
       "Name": "Takedown",
       "Introduced": "45",
       "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoHoundAbility",
@@ -3036,12 +3036,12 @@
     },
     "Corecracker": {
       "Description": "Brandish the Corecracker, Brysko’s devastating Exalted revolver. Kill shots spawn an oversphere that targets nearby enemies with precision blasts of <DT_SENTIENT_COLOR>Tau Damage and Status Effect.",
-      "Cost": 0,
+      "Cost": 5,
       "Icon": "CorecrackerIcon(xWhite).png",
       "Powersuit": "Brysko",
       "Key": 4,
       "IsChanneled": true,
-      "CardImage": "Corecrackerx256.png",
+      "CardImage": "CorecrackerIcon(xWhite).png",
       "Name": "Corecracker",
       "Introduced": "45",
       "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoRevolverAbility",
@@ -4402,10 +4402,10 @@
     },
     "Blood Gambit": {
       "Description": "Finish the fight at any cost. With Blood Gambit active, upfront damage is reduced and the remainder is distributed as <DT_SLASH_COLOR>Slash Status Effect over time. Ability Attacks gain Life Steal and a large Multishot bonus. Kills have a chance to clear the <DT_SLASH_COLOR>Slash Status Effect.",
-      "Cost": 0,
+      "Cost": 50,
       "Powersuit": "Brysko",
       "Key": 3,
-      "CardImage": "BloodGambitx256.png",
+      "CardImage": "BloodGambitIcon(xWhite).png",
       "Name": "Blood Gambit",
       "Introduced": "45",
       "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoGritAbility",
@@ -4704,10 +4704,11 @@
     },
     "Deadman's Hand": {
       "Description": "Throw a volley of kinetic Portau cards, inflicting high <DT_ELECTRICITY_COLOR>Electricity Damage and Status Effect on nearby foes.",
-      "Cost": 0,
+      "Cost": 15,
+      "Subsumable": true,
       "Powersuit": "Brysko",
       "Key": 1,
-      "CardImage": "Deadman'sHandx256.png",
+      "CardImage": "Deadman'sHandIcon(xWhite).png",
       "Name": "Deadman's Hand",
       "Introduced": "45",
       "InternalName": "/Lotus/Powersuits/Brysko/Abilities/BryskoCardsAbility",

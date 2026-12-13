@@ -1,7 +1,7 @@
 {
   "page": "Module:DropTables/data",
-  "wiki_timestamp": "2026-12-12T02:49:27Z",
-  "extracted_at": "2026-12-12T16:41:04.985092+00:00",
+  "wiki_timestamp": "2026-12-13T15:13:42Z",
+  "extracted_at": "2026-12-13T15:43:56.038241+00:00",
   "lua_files": [
     "Module-DropTables-data_0.lua",
     "Module-DropTables-data_1.lua",
@@ -15,7 +15,7 @@
     "Module-DropTables-data_9.lua"
   ],
   "lua_block_count": 10,
-  "file_size": 884806,
+  "file_size": 898594,
   "comment_count": 12,
   "status": "success"
 }

@@ -9969,6 +9969,63 @@ return {
 			Rush = 45,
 			Time = 43200 
 		},
+		Vondar = {
+			Credits = 25000,
+			Name = "Vondar Blueprint",
+			Parts = {
+				{
+					Cost = {
+						Credits = 20000,
+						Parts = {
+							{ Count = 540, Name = "Sentient Vitalizer", Type = "Resource" },
+							{ Count = 70, Name = "Lastbloom Signet", Type = "Resource" },
+							{ Count = 300, Name = "Hive-Drowned Core", Type = "Resource" },
+							{ Count = 40, Name = "Distilled Lashali", Type = "Resource" }
+						},
+						Rush = 25,
+						Time = 43200
+					},
+					Count = 1,
+					Name = "Barrel",
+					Type = "Item"
+				},
+				{
+					Cost = {
+						Credits = 20000,
+						Parts = {
+							{ Count = 120, Name = "Hydraulystic Fluid", Type = "Resource" },
+							{ Count = 70, Name = "Lastbloom Signet", Type = "Resource" },
+							{ Count = 15, Name = "Chimeric Distillate", Type = "Resource" },
+							{ Count = 150, Name = "Hive-Drowned Core", Type = "Resource" }
+						},
+						Rush = 25,
+						Time = 43200
+					},
+					Count = 1,
+					Name = "Receiver",
+					Type = "Item"
+				},
+				{
+					Cost = {
+						Credits = 20000,
+						Parts = {
+							{ Count = 670, Name = "Sentient Vitalizer", Type = "Resource" },
+							{ Count = 75, Name = "Lastbloom Signet", Type = "Resource" },
+							{ Count = 70, Name = "Universal Amniotika", Type = "Resource" },
+							{ Count = 250, Name = "Hive-Drowned Core", Type = "Resource" }
+						},
+						Rush = 25,
+						Time = 43200
+					},
+					Count = 1,
+					Name = "Stock",
+					Type = "Item"
+				}
+			},
+			Result = "Vondar",
+			Rush = 25,
+			Time = 86400
+		},
 		Vort = {
 			Credits = 10000,
 			Name = "Vort",

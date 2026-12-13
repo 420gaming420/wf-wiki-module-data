@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-10-23T07:11:40.524Z"
+    "converted_at": "2026-12-13T15:44:40.561Z"
   },
   "_comments": "\t------------------------------------Robotic-------------------------------------\n\t------------------------------------Hound---------------------------------------\n\t------------------------------------Beasts---------------------------------------",
   "Sunika Claws": {
@@ -994,7 +994,7 @@
     "Mastery": 0,
     "BlockAngle": 90
   },
-  "Pharaoh Claws": {
+  "Panzer Claws": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Claws (Beast)",
@@ -1002,14 +1002,56 @@
     "Image": "BeastClaws.png",
     "_IgnoreInMasteryCount": true,
     "Introduced": "37",
-    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/PharaohPredasitePetWeapon",
-    "Link": "Pharaoh Predasite",
+    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/PanzerVulpaphylaPetWeapon",
+    "Link": "Panzer Vulpaphyla",
+    "CompatibilityTags": [
+      "BEAST_WEAPON",
+      "KAVAT_WEAPON"
+    ],
+    "Users": [
+      "Panzer Vulpaphyla"
+    ],
+    "Attacks": [
+      {
+        "CritChance": 0.25,
+        "FireRate": 1,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "StatusChance": 0.125,
+        "Damage": {
+          "Slash": 45,
+          "Toxin": 45
+        },
+        "CritMultiplier": 2
+      }
+    ],
+    "Tradable": 5,
+    "Name": "Panzer Claws",
+    "Slot": "Beast",
+    "Family": "Panzer Claws",
+    "SellPrice": 0,
+    "Mastery": 0,
+    "BlockAngle": 90
+  },
+  "Raksa Claws": {
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Claws (Beast)",
+    "MaxRank": 30,
+    "Image": "BeastClaws.png",
+    "_IgnoreInMasteryCount": true,
+    "Introduced": "37",
+    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/RaksaPetWeapon",
+    "Link": "Raksa Kubrow",
     "CompatibilityTags": [
       "BEAST_WEAPON",
       "KUBROW_WEAPON"
     ],
     "Users": [
-      "Pharaoh Predasite"
+      "Raksa Kubrow"
     ],
     "Attacks": [
       {
@@ -1020,59 +1062,17 @@
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "PunchThrough": 0,
-        "StatusChance": 0.25,
+        "StatusChance": 0.2,
         "Damage": {
-          "Puncture": 162,
-          "Gas": 162
+          "Puncture": 250
         },
         "CritMultiplier": 2.5
       }
     ],
     "Tradable": 5,
-    "Name": "Pharaoh Claws",
+    "Name": "Raksa Claws",
     "Slot": "Beast",
-    "Family": "Pharaoh Claws",
-    "SellPrice": 0,
-    "Mastery": 0,
-    "BlockAngle": 90
-  },
-  "Sahasa Claws": {
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Claws (Beast)",
-    "MaxRank": 30,
-    "Image": "BeastClaws.png",
-    "_IgnoreInMasteryCount": true,
-    "Introduced": "37",
-    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/SahasaPetWeapon",
-    "Link": "Sahasa Kubrow",
-    "CompatibilityTags": [
-      "BEAST_WEAPON",
-      "KUBROW_WEAPON"
-    ],
-    "Users": [
-      "Sahasa Kubrow"
-    ],
-    "Attacks": [
-      {
-        "CritChance": 0.1,
-        "FireRate": 1,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "StatusChance": 0.05,
-        "Damage": {
-          "Impact": 300
-        },
-        "CritMultiplier": 3
-      }
-    ],
-    "Tradable": 5,
-    "Name": "Sahasa Claws",
-    "Slot": "Beast",
-    "Family": "Sahasa Claws",
+    "Family": "Raksa Claws",
     "SellPrice": 0,
     "Mastery": 0,
     "BlockAngle": 90
@@ -1144,6 +1144,47 @@
     "AmmoMax": null,
     "Disposition": 1.2,
     "AmmoType": "None"
+  },
+  "Sahasa Claws": {
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Claws (Beast)",
+    "MaxRank": 30,
+    "Image": "BeastClaws.png",
+    "_IgnoreInMasteryCount": true,
+    "Introduced": "37",
+    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/SahasaPetWeapon",
+    "Link": "Sahasa Kubrow",
+    "CompatibilityTags": [
+      "BEAST_WEAPON",
+      "KUBROW_WEAPON"
+    ],
+    "Users": [
+      "Sahasa Kubrow"
+    ],
+    "Attacks": [
+      {
+        "CritChance": 0.1,
+        "FireRate": 1,
+        "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "StatusChance": 0.05,
+        "Damage": {
+          "Impact": 300
+        },
+        "CritMultiplier": 3
+      }
+    ],
+    "Tradable": 5,
+    "Name": "Sahasa Claws",
+    "Slot": "Beast",
+    "Family": "Sahasa Claws",
+    "SellPrice": 0,
+    "Mastery": 0,
+    "BlockAngle": 90
   },
   "Venari Claws": {
     "Conclave": false,
@@ -1346,7 +1387,7 @@
     "Disposition": 1.2,
     "AmmoType": "None"
   },
-  "Raksa Claws": {
+  "Pharaoh Claws": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Claws (Beast)",
@@ -1354,14 +1395,14 @@
     "Image": "BeastClaws.png",
     "_IgnoreInMasteryCount": true,
     "Introduced": "37",
-    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/RaksaPetWeapon",
-    "Link": "Raksa Kubrow",
+    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/PharaohPredasitePetWeapon",
+    "Link": "Pharaoh Predasite",
     "CompatibilityTags": [
       "BEAST_WEAPON",
       "KUBROW_WEAPON"
     ],
     "Users": [
-      "Raksa Kubrow"
+      "Pharaoh Predasite"
     ],
     "Attacks": [
       {
@@ -1372,17 +1413,18 @@
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "PunchThrough": 0,
-        "StatusChance": 0.2,
+        "StatusChance": 0.25,
         "Damage": {
-          "Puncture": 250
+          "Puncture": 162,
+          "Gas": 162
         },
         "CritMultiplier": 2.5
       }
     ],
     "Tradable": 5,
-    "Name": "Raksa Claws",
+    "Name": "Pharaoh Claws",
     "Slot": "Beast",
-    "Family": "Raksa Claws",
+    "Family": "Pharaoh Claws",
     "SellPrice": 0,
     "Mastery": 0,
     "BlockAngle": 90
@@ -1692,44 +1734,49 @@
     "Mastery": 0,
     "BlockAngle": 90
   },
-  "Panzer Claws": {
+  "Stena-Zix": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
-    "Class": "Claws (Beast)",
+    "Class": "Melee",
     "MaxRank": 30,
-    "Image": "BeastClaws.png",
+    "Image": "Stena-Zix.png",
     "_IgnoreInMasteryCount": true,
-    "Introduced": "37",
-    "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/PanzerVulpaphylaPetWeapon",
-    "Link": "Panzer Vulpaphyla",
+    "Introduced": "45",
+    "Polarities": [
+      "Naramon",
+      "Onmi"
+    ],
+    "InternalName": "/Lotus/Powersuits/Brysko/Hound/BryskoHoundWeapon",
+    "Link": "Laika",
     "CompatibilityTags": [
-      "BEAST_WEAPON",
-      "KAVAT_WEAPON"
+      "HOUND_WEAPON",
+      "NO_HEAVY_ATTACK"
     ],
     "Users": [
-      "Panzer Vulpaphyla"
+      "Laika"
     ],
     "Attacks": [
       {
-        "CritChance": 0.25,
+        "CritChance": 0.3,
         "FireRate": 1,
         "Multishot": 1,
         "IsSilent": false,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "PunchThrough": 0,
-        "StatusChance": 0.125,
+        "StatusChance": 0.25,
         "Damage": {
-          "Slash": 45,
-          "Toxin": 45
+          "Puncture": 75,
+          "Slash": 225,
+          "Impact": 75
         },
-        "CritMultiplier": 2
+        "CritMultiplier": 3
       }
     ],
     "Tradable": 5,
-    "Name": "Panzer Claws",
-    "Slot": "Beast",
-    "Family": "Panzer Claws",
+    "Name": "Stena-Zix",
+    "Slot": "Hound",
+    "Family": "Stena-Zix",
     "SellPrice": 0,
     "Mastery": 0,
     "BlockAngle": 90

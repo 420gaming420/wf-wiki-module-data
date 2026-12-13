@@ -1,12 +1,12 @@
 ---
 title: "Module:Mods/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/data"
-wiki_timestamp: "2026-12-12T15:28:17Z"
+wiki_timestamp: "2026-12-12T18:24:02Z"
 ---
 
 Database for all [Mods](/w/Mod "Mod") in [WARFRAME](/w/WARFRAME "WARFRAME") (with the exception of unveiled [Riven Mods](/w/Riven_Mods "Riven Mods")). Preferably put new mods in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Sat, 12 Dec 2026 15:28:17 +0000 (UTC) by [User:Ngammer](/w/User:Ngammer?action=edit&redlink=1 "User:Ngammer (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
+:   *Last updated: Sat, 12 Dec 2026 18:24:02 +0000 (UTC) by [User:An.Alarming.Alarm](/w/User:An.Alarming.Alarm?action=edit&redlink=1 "User:An.Alarming.Alarm (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
 
 ## Contents
 
@@ -2630,7 +2630,7 @@ local modData = {
 			Description = "+100% Health\r\nStatus Effects from abilities that deal Heat Damage will be applied twice.",
 			Image = "ArchonVitalityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/Kahl/KahlAvatarHealthMaxMod",
-			Incompatible = { "Vitality" , "Umbral Vitality", "Flawed Vitality", "Parasitic Vitality" },
+			Incompatible = { "Vitality" , "Umbral Vitality", "Flawed Vitality", "Parasitic Vitality", "Regenerating Vitality" },
 			Introduced = "32.0.2",
 			Link = "Archon Vitality",
 			MaxRank = 10,
@@ -3739,6 +3739,23 @@ local modData = {
 			Transmutable = false,
 			Type = "Shotgun",
 			UpgradeTypes = { "WEAPON_DAMAGE_AMOUNT", "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
+		},
+		["Blazing Glory"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "Glory On High Augment: Glory on High kills add 10% Melee Heat Damage for 25s after Glory ends, using Melee ends it immediately. While Blazing Glory is active Melee kills while buffed increase Glory's Fire Rate by 10%.",
+			Icon = "BlazingGlory.jpg",
+			Image = "BlazingGloryMod.png",
+			InternalName = "/Lotus/Powersuits/Choir/ChoirEruptAugmentCard",
+			Introduced = "45",
+			Link = "Blazing Glory",
+			MaxRank = 3,
+			Name = "Blazing Glory",
+			Polarity = "Zenurik",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Jade"
 		},
 		["Blazing Pillage"] = {
 			BaseDrain = 6,
@@ -6240,6 +6257,24 @@ local modData = {
 			Type = "Melee",
 			UpgradeTypes = { "WEAPON_MELEE_COMBO_INITIAL_BONUS", "WEAPON_MELEE_FINISHER_DAMAGE" }
 		},
+		["Crack Shot"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "+180% Weak Point Damage\r\n+60% Cold",
+			Icon = "CrackShot.jpg",
+			Image = "CrackShotMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponPistolWeakpointDamageMod",
+			Introduced = "45",
+			Link = "Crack Shot",
+			MaxRank = 5,
+			Name = "Crack Shot",
+			Polarity = "Naramon",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Rifle",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
+		},
 		["Crash Course"] = {
 			BaseDrain = 6,
 			Description = "+120% Impact",
@@ -6936,6 +6971,23 @@ local modData = {
 			Transmutable = false,
 			Type = "Railjack (Tactical, Slot 2)" 
 		},
+		["Death Sender"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "+300% Weakpoint Damage to enemies open to Mercy Kills",
+			Icon = "DeathSender.jpg",
+			Image = "DeathSenderMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponWeakpointMercyKillShotgunMod",
+			Introduced = "45",
+			Link = "Death Sender",
+			MaxRank = 3,
+			Name = "Death Sender",
+			Polarity = "Naramon",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Shotgun"
+		},
 		["Deceptive Bond"] = {
 			BaseDrain = 6,
 			Conclave = true,
@@ -7137,6 +7189,23 @@ local modData = {
 			Tradable = true,
 			Transmutable = false,
 			Type = "Helios" 
+		},
+		["Detonation Injector"] = {
+			BaseDrain = 0,
+			CodexSecret = false,
+			Description = "Enemies dispatched with Mercy Kills explode in a 9m radius for 45% of their remaining health dealing Blast Damage.",
+			Icon = "DetonationInjector.jpg",
+			Image = "DetonationInjectorMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/ExplodeOnExecutionMod",
+			Introduced = "45",
+			Link = "Detonation Injector",
+			MaxRank = 0,
+			Name = "Detonation Injector",
+			Polarity = "Universal",
+			Rarity = "Common",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Parazon"
 		},
 		["Diamond Skin"] = {
 			BaseDrain = 4,
@@ -7836,6 +7905,24 @@ local modData = {
 			Transmutable = false,
 			Type = "Ack & Brunt" 
 		},
+		["Elemental Focus"] = {
+			BaseDrain = -2,
+			CodexSecret = false,
+			Description = "Squad Receives +12% Status Chance",
+			Icon = "ElementalFocus.jpg",
+			Image = "ElementalFocusMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Aura/PlayerStatusChanceAuraMod",
+			Introduced = "45",
+			Link = "Elemental Focus",
+			MaxRank = 5,
+			Name = "Elemental Focus",
+			Polarity = "Madurai",
+			Rarity = "Uncommon",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Aura",
+			UpgradeTypes = { "WEAPON_PROC_CHANCE" }
+		},
 		["Elemental Sandstorm"] = {
 			BaseDrain = 6,
 			Description = "Sandstorm Augment: Sandstorm gains 50% Ability Range and has a 100% chance of inflicting Status Effects based on the Damage Types on the equipped Melee Weapon.",
@@ -8520,6 +8607,23 @@ local modData = {
 			Transmutable = false,
 			Type = "Nova" 
 		},
+		["Essence Siphon"] = {
+			BaseDrain = 0,
+			CodexSecret = false,
+			Description = "Eximus Mercy Kills refill Primary and Secondary magazines with randomly selected Elemental Ammo for 10s",
+			Icon = "EssenceSiphon.jpg",
+			Image = "EssenceSiphonMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/ElementalAmmoOnEximusExecutionMod",
+			Introduced = "45",
+			Link = "Essence Siphon",
+			MaxRank = 0,
+			Name = "Essence Siphon",
+			Polarity = "Universal",
+			Rarity = "Common",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Parazon"
+		},
 		["Esti Vel-Ikha"] = {
 			BaseDrain = 0,
 			Class = "Zenurik",
@@ -8577,6 +8681,24 @@ local modData = {
 			Tradable = true,
 			Transmutable = false,
 			Type = "Hound" 
+		},
+		["Evasive Recovery"] = {
+			BaseDrain = 2,
+			CodexSecret = false,
+			Description = "+450 Armor and +30 Health Regen for 5s after parkour move",
+			Icon = "EvasiveRecovery.jpg",
+			Image = "EvasiveRecoveryMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarParkourArmorRegenMod",
+			Introduced = "45",
+			Link = "Evasive Recovery",
+			MaxRank = 5,
+			Name = "Evasive Recovery",
+			Polarity = "Vazarin",
+			Rarity = "Uncommon",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Warframe",
+			UpgradeTypes = { "AVATAR_ARMOUR", "AVATAR_HEAL_RATE" }
 		},
 		["Everlasting Ward"] = {
 			BaseDrain = 6,
@@ -8763,6 +8885,23 @@ local modData = {
 			Transmutable = false,
 			Type = "Pistol",
 			UpgradeTypes = { "GAMEPLAY_FACTION_DAMAGE" }
+		},
+		["Exploitation"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "+300% Weakpoint Damage to enemies open to Mercy Kills",
+			Icon = "Exploitation.jpg",
+			Image = "ExploitationMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponWeakpointMercyKillRifleMod",
+			Introduced = "45",
+			Link = "Exploitation",
+			MaxRank = 3,
+			Name = "Exploitation",
+			Polarity = "Naramon",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Rifle"
 		},
 		["Explosive Demise"] = {
 			BaseDrain = 4,
@@ -9191,6 +9330,23 @@ local modData = {
 			Tradable = true,
 			Transmutable = false,
 			Type = "Sword And Shield" 
+		},
+		["Final Mercy"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "+300% Weakpoint Damage to enemies open to Mercy Kills",
+			Icon = "FinalMercy.jpg",
+			Image = "FinalMercyMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponWeakpointMercyKillPistolMod",
+			Introduced = "45",
+			Link = "Final Mercy",
+			MaxRank = 3,
+			Name = "Final Mercy",
+			Polarity = "Naramon",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Pistol"
 		},
 		["Final Tap"] = {
 			BaseDrain = 10,
@@ -11491,7 +11647,7 @@ local modData = {
 			Description = "+25% Health",
 			Icon = "Vitality.png",
 			Image = "FlawedVitalityMod.png",
-			Incompatible = { "Vitality", "Archon Vitality", "Umbral Vitality", "Parasitic Vitality" },
+			Incompatible = { "Vitality", "Archon Vitality", "Umbral Vitality", "Parasitic Vitality", "Regenerating Vitality" },
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/Beginner/AvatarHealthMaxModBeginner",
 			Introduced = "14",
 			IsFlawed = true,
@@ -11635,6 +11791,24 @@ local modData = {
 			Transmutable = false,
 			Type = "Melee",
 			UpgradeTypes = { "WEAPON_MELEE_COMBO_USAGE_EFFICIENCY", "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
+		},
+		["Focus Fire"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "+180% Weak Point Damage\r\n+60% Electricity",
+			Icon = "FocusFire.jpg",
+			Image = "FocusFireMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponRifleWeakpointDamageMod",
+			Introduced = "45",
+			Link = "Focus Fire",
+			MaxRank = 5,
+			Name = "Focus Fire",
+			Polarity = "Naramon",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Rifle",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
 		},
 		["Focus Radon"] = {
 			BaseDrain = 4,
@@ -18781,6 +18955,24 @@ local modData = {
 			Type = "Warframe",
 			UpgradeTypes = { "AVATAR_ABILITY_RANGE", "AVATAR_ABILITY_STRENGTH" }
 		},
+		["Overkill"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "+180% Weak Point Damage\r\n+60% Toxin",
+			Icon = "Overkill.jpg",
+			Image = "OverkillMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunWeakpointDamageMod",
+			Introduced = "45",
+			Link = "Overkill",
+			MaxRank = 5,
+			Name = "Overkill",
+			Polarity = "Naramon",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Rifle",
+			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
+		},
 		Overloader = {
 			BaseDrain = 2,
 			CodexSecret = false,
@@ -18966,7 +19158,7 @@ local modData = {
 			BaseDrain = 6,
 			Description = "Parasitic Link Augment: Nidus and any ally he's bound to gain 4% Max Health per Mutation during Parasitic Link.",
 			Image = "ParasiticVitalityMod.png",
-			Incompatible = { "Vitality", "Archon Vitality", "Umbral Vitality", "Flawed Vitality" },
+			Incompatible = { "Vitality", "Archon Vitality", "Umbral Vitality", "Flawed Vitality", "Regenerating Vitality" },
 			InternalName = "/Lotus/Powersuits/Infestation/InfestLinkAugmentCard",
 			Introduced = "35.5",
 			CodexSecret = false,
@@ -19668,6 +19860,23 @@ local modData = {
 			Transmutable = false,
 			Type = "Bow",
 			UpgradeTypes = { "WEAPON_FIRE_RATE" }
+		},
+		["Point Attraction"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "Weak Point hits apply Void Status effect with a duration of 2 sec.",
+			Icon = "PointAttraction.jpg",
+			Image = "PointAttractionMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponWeakpointVoidStatusShotgunMod",
+			Introduced = "45",
+			Link = "Point Attraction",
+			MaxRank = 3,
+			Name = "Point Attraction",
+			Polarity = "Naramon",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Shotgun"
 		},
 		["Point Blank"] = {
 			BaseDrain = 4,
@@ -22541,6 +22750,23 @@ local modData = {
 			Type = "Warframe",
 			UpgradeTypes = { "AVATAR_SHIELD_MAX" }
 		},
+		["Redline Barrage"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "Redline Augment: Accumulate up to 35 energy bolts, 1/s and 2 per enemy run over. TAP to launch a quarter of bolts at enemies. HOLD to launch them all, ending Redline.",
+			Icon = "RedlineBarrage.jpg",
+			Image = "RedlineBarrageMod.png",
+			InternalName = "/Lotus/Powersuits/Runner/RunnerRedlineAugmentCard",
+			Introduced = "45",
+			Link = "Redline Barrage",
+			MaxRank = 3,
+			Name = "Redline Barrage",
+			Polarity = "Zenurik",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Gauss"
+		},
 		Reflect = {
 			BaseDrain = 0,
 			CodexSecret = false,
@@ -22673,6 +22899,25 @@ local modData = {
 			Tradable = true,
 			Transmutable = true,
 			Type = "Sentinel" 
+		},
+		["Regenerating Vitality"] = {
+			BaseDrain = 2,
+			CodexSecret = false,
+			Description = "+75% Health\r\n+25 Health Regen/s",
+			Icon = "RegeneratingVitality.jpg",
+			Image = "RegeneratingVitalityMod.png",
+			Incompatible = { "Vitality", "Archon Vitality", "Flawed Vitality", "Parasitic Vitality", "Umbral Vitality" },
+			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarHealthRegenMaxMod",
+			Introduced = "45",
+			Link = "Regenerating Vitality",
+			MaxRank = 10,
+			Name = "Regenerating Vitality",
+			Polarity = "Vazarin",
+			Rarity = "Uncommon",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Warframe",
+			UpgradeTypes = { "AVATAR_HEALTH_MAX", "AVATAR_HEAL_RATE" }
 		},
 		["Regenerative Molt"] = {
 			BaseDrain = 6,
@@ -24627,6 +24872,23 @@ local modData = {
 			Tradable = true,
 			Transmutable = false,
 			Type = "Ocucor",
+		},
+		["Sentient Training"] = {
+			BaseDrain = -2,
+			CodexSecret = false,
+			Description = "Squad Receives +60% Overshield Capacity",
+			Icon = "SentientTraining.jpg",
+			Image = "SentientTrainingMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Aura/PlayerOvershieldMaxAuraMod",
+			Introduced = "45",
+			Link = "Sentient Training",
+			MaxRank = 5,
+			Name = "Sentient Training",
+			Polarity = "Vazarin",
+			Rarity = "Uncommon",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Aura"
 		},
 		["Sepsis Claws"] = {
 			BaseDrain = 4,
@@ -28887,7 +29149,7 @@ local modData = {
 			Description = "+100% Health\r\n+11% Tau Resistance",
 			Icon = "UmbralVitality.png",
 			Image = "UmbralVitalityMod.png",
-			Incompatible = { "Vitality", "Archon Vitality", "Flawed Vitality", "Parasitic Vitality" },
+			Incompatible = { "Vitality", "Archon Vitality", "Flawed Vitality", "Parasitic Vitality", "Regenerating Vitality" },
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Umbra/WarframeUmbraModA",
 			Introduced = "23",
 			Link = "Umbral Vitality",
@@ -28900,6 +29162,23 @@ local modData = {
 			Transmutable = false,
 			Type = "Warframe",
 			UpgradeTypes = { "AVATAR_HEALTH_MAX", "AVATAR_DAMAGE_TAKEN" }
+		},
+		["Undying Rampage"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "Passive Augment: on Melee Kill, Inaros sacrifices 2% Max Health to gain 20% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed.",
+			Icon = "UndyingRampage.jpg",
+			Image = "UndyingRampageMod.png",
+			InternalName = "/Lotus/Powersuits/Sandman/SandmanPassiveAugmentCard",
+			Introduced = "45",
+			Link = "Undying Rampage",
+			MaxRank = 3,
+			Name = "Undying Rampage",
+			Polarity = "Zenurik",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Inaros"
 		},
 		["Undying Will"] = {
 			BaseDrain = 2,
@@ -29969,7 +30248,7 @@ local modData = {
 			Description = "+100% Health",
 			Icon = "Vitality.png",
 			Image = "VitalityMod.png",
-			Incompatible = { "Archon Vitality", "Umbral Vitality", "Flawed Vitality", "Parasitic Vitality" },
+			Incompatible = { "Archon Vitality", "Umbral Vitality", "Flawed Vitality", "Parasitic Vitality", "Regenerating Vitality" },
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarHealthMaxMod",
 			Introduced = "0",
 			Link = "Vitality",

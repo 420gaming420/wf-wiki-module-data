@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/armor"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/armor"
-wiki_timestamp: "2026-12-10T19:05:09Z"
+wiki_timestamp: "2026-12-12T23:38:59Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/armor/doc](/w/Module:Cosmetics/data/armor/doc?action=edit&redlink=1 "Module:Cosmetics/data/armor/doc (page does not exist)")*
@@ -4390,6 +4390,17 @@ return {
         Link = "Suda Leg Spurs",
         Name = "Suda Leg Spurs",
         Part = "Leg",
+        Type = "Armor"
+    },
+    ["Sump Pauldrons"] = {
+        CodexSecret = false,
+        Description = "The brutish armor of a warrior race. Forego subtlety as you march to war in these reinforced pauldrons.",
+        ExcludeFromCodex = false,
+        Image = "SumpPauldrons.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/SumpDaxBruteArmour/SumpDaxBruteArmourA",
+        Link = "Sump Pauldrons",
+        Name = "Sump Pauldrons",
+        Part = "Arm",
         Type = "Armor"
     },
     ["Syrinx Chest Plate"] = {

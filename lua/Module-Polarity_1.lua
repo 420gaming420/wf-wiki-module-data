@@ -44,7 +44,7 @@ p.POLARITY_NICKNAME_MAP = {
 	O = 'Koneksi', Core = 'Koneksi', Fusion = 'Koneksi', Pengetikan = 'Koneksi', AP_FUSION = 'Koneksi',
 	U = 'Umbra', Q = 'Umbra', AP_UMBRA = 'Umbra',
 	Ward = 'Unairu', R = 'Unairu', AP_WARD = 'Unairu',
-	Aura = 'Any', AP_ANY = 'Any',
+	Aura = 'Any', AP_ANY = 'Any', Omni = 'Any',
 	None = 'Universal', [''] = 'Universal', AP_UNIVERSAL = 'Universal'
 }
 

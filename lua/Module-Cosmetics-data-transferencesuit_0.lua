@@ -80,6 +80,26 @@ return {
         Name = "Athletic Sleeves (Operator)",
         Type = "Sleeves"
     },
+    ["Catulast Operator Sylket"] = {
+        CodexSecret = false,
+        Description = "Although he rejects most trappings of Dazannah warriors, Catulast's sylket is adorned with symbols of his proud family.",
+        ExcludeFromCodex = false,
+        Image = "CatulastOperatorSylket.png",
+        InternalName = "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtOperatorCatulast",
+        Link = "Catulast Operator Sylket",
+        Name = "Catulast Operator Sylket",
+        Type = "Waistband"
+    },
+    ["Catulast Drifter Sylket"] = {
+        CodexSecret = false,
+        Description = "Although he rejects most trappings of Dazannah warriors, Catulast's sylket is adorned with symbols of his proud family.",
+        ExcludeFromCodex = false,
+        Image = "CatulastDrifterSylket.png",
+        InternalName = "/Lotus/Upgrades/Skins/Operator/Skirts/SkirtAdultOperatorCatulast",
+        Link = "Catulast Drifter Sylket",
+        Name = "Catulast Drifter Sylket",
+        Type = "Waistband"
+    },
     ["Ceno Apparel (Drifter)"] = {
         CodexSecret = false,
         Description = "An armor design honoring the monastic legacy of the Quills. Fitted for the Drifter.",

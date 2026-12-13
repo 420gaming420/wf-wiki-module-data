@@ -1,16 +1,17 @@
 ---
 title: "Module:Companions/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Companions/data"
-wiki_timestamp: "2026-02-15T16:16:27Z"
+wiki_timestamp: "2026-12-13T11:57:13Z"
 ---
 
 Database for [WARFRAME](/w/WARFRAME "WARFRAME")'s [companions](/w/Companions "Companions") (pets).
 
-:   *Last updated: Sun, 15 Feb 2026 16:16:27 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Companions/data?diff=0))*
+:   *Last updated: Sun, 13 Dec 2026 11:57:13 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Companions/data?diff=0))*
 
 ## Companion Entry Schema
 
-[[edit source](/w/Module:Companions/data/doc?action=edit&section=T-1 "Edit section's source code: Companion Entry Schema")]
+[[edit](/w/Module:Companions/data/doc?action=edit&section=T-1 "Edit Section using Source Editor:
+Companion Entry Schema")]
 
 ```lua
 	["Companion Name"] = {
@@ -51,7 +52,8 @@ Database for [WARFRAME](/w/WARFRAME "WARFRAME")'s [companions](/w/Companions "Co
 
 ## Companion Data
 
-[[edit source](/w/Module:Companions/data/doc?action=edit&section=T-2 "Edit section's source code: Companion Data")]
+[[edit](/w/Module:Companions/data/doc?action=edit&section=T-2 "Edit Section using Source Editor:
+Companion Data")]
 
 ---
 
@@ -989,6 +991,40 @@ return {
 			Stamina = 8,
 			Tradable = false,
 			Type = "Kubrow" 
+		},
+		Laika = {
+			Armor = 500,
+			Attacks = {
+				{
+					AttackName = "Stena-Zix",
+					CritChance = 0.3,
+					CritMultiplier = 3,
+					Damage = { Impact = 75, Puncture = 75, Slash = 225 },
+					StatusChance = 0.25,
+					TotalDamage = 375
+				}
+			},
+			Category = "Pets",
+			CodexSecret = false,
+			Energy = 100,
+			Health = 750,
+			ExcludeFromCodex = true,
+			Description = "Brysko rescued her from the trash heap where Entrati had consigned her; a fellow experiment, discarded and left for dead. Laika knows who saved her, and her Stena-Zix claws will tear through anything to protect him.",
+			--Icon = "",
+			Image = "Laika.png",
+			InternalName = "/Lotus/Powersuits/Brysko/Hound/BryskoHoundSuit",
+			Introduced = "45",
+			Link = "Laika",
+			Mastery = 0,
+			Name = "Laika",
+			Polarities = { "Penjaga", "Penjaga", "Omni", "Penjaga" },
+			ProductCategory = "SpecialItems",
+			SellPrice = 0,
+			Shield = 275,
+			SquadPortrait = "LaikaLargePortrait.png",
+			Stamina = 8,
+			Tradable = false,
+			Type = "Hound" 
 		},
 		["Lambeo Moa"] = {
 			BuildPrice = 50000,

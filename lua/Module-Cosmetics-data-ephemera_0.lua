@@ -1047,6 +1047,16 @@ return {
         Name = "Vengeful Trickster Ephemera",
         Type = "Ephemera"
     },
+    ["Verdant Ephemera"] = {
+        CodexSecret = false,
+        Description = "Leave lush foliage in your wake with this fertile Ephemera.",
+        ExcludeFromCodex = true,
+        Image = "VerdantEphemera.png",
+        InternalName = "/Lotus/Upgrades/Skins/Effects/LushEphemera",
+        Link = "Verdant Ephemera",
+        Name = "Verdant Ephemera",
+        Type = "Ephemera"
+    },
     ["Verv Ephemera"] = {
         CodexSecret = false,
         Description = "Broadcast your presence with every move.",

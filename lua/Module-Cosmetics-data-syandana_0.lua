@@ -564,6 +564,26 @@ return {
         Name = "Citadella Prime Syandana",
         Type = "Syandana"
     },
+    ["Cleaving Glaive Square Syandana"] = {
+        CodexSecret = false,
+        Description = "A syandana that hangs proudly from the shoulders of those who protect the Old Ways.",
+        ExcludeFromCodex = false,
+        Image = "CleavingGlaiveSquareSyandana.png",
+        InternalName = "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxSquareCape",
+        Link = "Cleaving Glaive Square Syandana",
+        Name = "Cleaving Glaive Square Syandana",
+        Type = "Syandana"
+    },
+    ["Cleaving Glaive Two Tails Syandana"] = {
+        CodexSecret = false,
+        Description = "The traditional syandana of those who still honor the Old Ways.",
+        ExcludeFromCodex = false,
+        Image = "CleavingGlaiveTwoTailsSyandana.png",
+        InternalName = "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxTwoTailsCape",
+        Link = "Cleaving Glaive Two Tails Syandana",
+        Name = "Cleaving Glaive Two Tails Syandana",
+        Type = "Syandana"
+    },
     ["Conquera Syandana"] = {
         CodexSecret = false,
         Description = "Wear this ribbon Syandana as a symbol of support in the Quest to Conquer Cancer.",
@@ -3048,6 +3068,26 @@ return {
         InternalName = "/Lotus/Upgrades/Skins/Scarves/TnOniSyandana",
         Link = "Sumbha Syandana",
         Name = "Sumbha Syandana",
+        Type = "Syandana"
+    },
+    ["Sump Shawl Syandana"] = {
+        CodexSecret = false,
+        Description = "A practical and versatile syandana used to protect from the sun and sand of Perita's harsh deserts.",
+        ExcludeFromCodex = false,
+        Image = "SumpShawlSyandana.png",
+        InternalName = "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
+        Link = "Sump Shawl Syandana",
+        Name = "Sump Shawl Syandana",
+        Type = "Syandana"
+    },
+    ["Sump Warbanner Syandana"] = {
+        CodexSecret = false,
+        Description = "The ceremonial warfans that flank this syandana are a warning to enemy Dazannah: no prisoners shall be taken in this battle.",
+        ExcludeFromCodex = false,
+        Image = "SumpWarbannerSyandana.png",
+        InternalName = "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner",
+        Link = "Sump Warbanner Syandana",
+        Name = "Sump Warbanner Syandana",
         Type = "Syandana"
     },
     ["Suparna Day of the Dead Syandana"] = {

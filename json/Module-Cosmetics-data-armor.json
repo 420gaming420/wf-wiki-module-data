@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-11T17:49:25.148Z"
+    "converted_at": "2026-12-13T15:44:12.042Z"
   },
   "_comments": "    -- Insign Bundle Start Here\n    -- Insign Bundle End Here",
   "Pakal Shoulder Plates": {
@@ -524,6 +524,17 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/VTEos/VTEosALArmor",
     "CodexSecret": false
   },
+  "Grandis XX Perigone": {
+    "Type": "Armor",
+    "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
+    "Link": "Grandis XX Perigone",
+    "Part": "Chest",
+    "ExcludeFromCodex": false,
+    "Image": "GrandisXXPerigone.png",
+    "Name": "Grandis XX Perigone",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal20C",
+    "CodexSecret": false
+  },
   "Oranist Chest Plate": {
     "Type": "Armor",
     "Description": "Armor reminiscent of gilded vellum pages.",
@@ -546,15 +557,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWLavosKuvaelArmArmor",
     "CodexSecret": false
   },
-  "Grandis XX Perigone": {
+  "Ki'Teer Greth Chest Plate": {
     "Type": "Armor",
-    "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
-    "Link": "Grandis XX Perigone",
+    "Description": "Become the very picture of regard with this Ki'Teer original armor.",
+    "Link": "Ki'Teer Greth Chest Plate",
     "Part": "Chest",
-    "ExcludeFromCodex": false,
-    "Image": "GrandisXXPerigone.png",
-    "Name": "Grandis XX Perigone",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal20C",
+    "ExcludeFromCodex": true,
+    "Image": "Ki'TeerGrethChestPlate.png",
+    "Name": "Ki'Teer Greth Chest Plate",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/BaroArmourThree/BaroArmourThreeC",
     "CodexSecret": false
   },
   "Harmony Ribbon": {
@@ -568,15 +579,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TnoCharityRibbon/TnoCharityRibbon",
     "CodexSecret": false
   },
-  "Ki'Teer Greth Chest Plate": {
+  "Spritsail Prime Shoulder Guard": {
     "Type": "Armor",
-    "Description": "Become the very picture of regard with this Ki'Teer original armor.",
-    "Link": "Ki'Teer Greth Chest Plate",
-    "Part": "Chest",
-    "ExcludeFromCodex": true,
-    "Image": "Ki'TeerGrethChestPlate.png",
-    "Name": "Ki'Teer Greth Chest Plate",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/BaroArmourThree/BaroArmourThreeC",
+    "Description": "The swooping lines of this prime armor evoke a ship at sea.",
+    "Link": "Spritsail Prime Shoulder Guard",
+    "Part": "Arm",
+    "ExcludeFromCodex": false,
+    "Image": "SpritsailPrimeShoulderGuard.png",
+    "Name": "Spritsail Prime Shoulder Guard",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeSetFour/PrimeSetFourA",
     "CodexSecret": false
   },
   "Daybreak Shoulder Plates": {
@@ -601,17 +612,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/DagathImmortalArmArmor",
     "CodexSecret": false
   },
-  "Riv Comp-Guard Chest": {
-    "Type": "Armor",
-    "Description": "Decorative Lunaro padding.",
-    "Link": "Riv Comp-Guard Chest",
-    "Part": "Chest",
-    "ExcludeFromCodex": true,
-    "Image": "RivComp-GuardChest.png",
-    "Name": "Riv Comp-Guard Chest",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/LunaroSetB/LunaroSetBC",
-    "CodexSecret": false
-  },
   "Grandis XVII Sporoi": {
     "Type": "Armor",
     "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
@@ -634,17 +634,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeArmorEquinox/PrimeArmorEquinoxL",
     "CodexSecret": false
   },
-  "Broken Veil Shoulder Armor": {
-    "Type": "Armor",
-    "Description": "Declare that your vision will not be clouded when you wear this armor.",
-    "Link": "Broken Veil Shoulder Armor",
-    "Part": "Arm",
-    "ExcludeFromCodex": false,
-    "Image": "BrokenVeilShoulderArmor.png",
-    "Name": "Broken Veil Shoulder Armor",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/VeilShoulderArmor/VeilShoulderArmorA",
-    "CodexSecret": false
-  },
   "Capit XV Phloios": {
     "Type": "Armor",
     "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
@@ -654,6 +643,17 @@
     "Image": "CapitXVPhloios.png",
     "Name": "Capit XV Phloios",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal15C",
+    "CodexSecret": false
+  },
+  "Broken Veil Shoulder Armor": {
+    "Type": "Armor",
+    "Description": "Declare that your vision will not be clouded when you wear this armor.",
+    "Link": "Broken Veil Shoulder Armor",
+    "Part": "Arm",
+    "ExcludeFromCodex": false,
+    "Image": "BrokenVeilShoulderArmor.png",
+    "Name": "Broken Veil Shoulder Armor",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/VeilShoulderArmor/VeilShoulderArmorA",
     "CodexSecret": false
   },
   "Capit XIV Kalika": {
@@ -678,6 +678,17 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal13C",
     "CodexSecret": false
   },
+  "Tenens XII Perigone": {
+    "Type": "Armor",
+    "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
+    "Link": "Tenens XII Perigone",
+    "Part": "Chest",
+    "ExcludeFromCodex": false,
+    "Image": "TenensXIIPerigone.png",
+    "Name": "Tenens XII Perigone",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal12C",
+    "CodexSecret": false
+  },
   "Dendra Leg Guard": {
     "Type": "Armor",
     "Description": "Decorative leg armor for your Warframe.",
@@ -689,15 +700,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/CorpusFencer/CrpFncLArmor",
     "CodexSecret": false
   },
-  "Tenens XII Perigone": {
+  "Tidon Leg Medallion": {
     "Type": "Armor",
-    "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
-    "Link": "Tenens XII Perigone",
-    "Part": "Chest",
+    "Description": "With tassels that dance like snowflakes in the wind, these elegant clasps are worn by the people of Tethys to promote balance and harmony.",
+    "Link": "Tidon Leg Medallion",
+    "Part": "Leg",
     "ExcludeFromCodex": false,
-    "Image": "TenensXIIPerigone.png",
-    "Name": "Tenens XII Perigone",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal12C",
+    "Image": "TidonLegMedallion.png",
+    "Name": "Tidon Leg Medallion",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/DuelistArmour/DuelistArmourL",
     "CodexSecret": false
   },
   "Kukri Prime Shoulder Guards": {
@@ -733,15 +744,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SentEvoArmor/SentEvoArmor2C",
     "CodexSecret": false
   },
-  "Tidon Shoulder Medallion": {
+  "Tenens X Kalika": {
     "Type": "Armor",
-    "Description": "With tassels that dance like snowflakes in the wind, these elegant clasps are worn by the people of Tethys to promote balance and harmony.",
-    "Link": "Tidon Shoulder Medallion",
-    "Part": "Arm",
+    "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
+    "Link": "Tenens X Kalika",
+    "Part": "Chest",
     "ExcludeFromCodex": false,
-    "Image": "TidonShoulderMedallion.png",
-    "Name": "Tidon Shoulder Medallion",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/DuelistArmour/DuelistArmourA",
+    "Image": "TenensXKalika.png",
+    "Name": "Tenens X Kalika",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal10C",
     "CodexSecret": false
   },
   "Lodestar Chest Plate": {
@@ -788,15 +799,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeGyreArmor/PrimeGyreArmorA",
     "CodexSecret": false
   },
-  "Tenens X Kalika": {
+  "Tenens IX Sporoi": {
     "Type": "Armor",
     "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
-    "Link": "Tenens X Kalika",
+    "Link": "Tenens IX Sporoi",
     "Part": "Chest",
     "ExcludeFromCodex": false,
-    "Image": "TenensXKalika.png",
-    "Name": "Tenens X Kalika",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal10C",
+    "Image": "TenensIXSporoi.png",
+    "Name": "Tenens IX Sporoi",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal9C",
     "CodexSecret": false
   },
   "Ki'Teer Leg Plates": {
@@ -821,15 +832,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TnCeramicArmor/TnCeramicArmorL",
     "CodexSecret": false
   },
-  "Tenens IX Sporoi": {
+  "Servio VIII Perigone": {
     "Type": "Armor",
     "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
-    "Link": "Tenens IX Sporoi",
+    "Link": "Servio VIII Perigone",
     "Part": "Chest",
     "ExcludeFromCodex": false,
-    "Image": "TenensIXSporoi.png",
-    "Name": "Tenens IX Sporoi",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal9C",
+    "Image": "ServioVIIIPerigone.png",
+    "Name": "Servio VIII Perigone",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal8C",
     "CodexSecret": false
   },
   "Hildryn Prime Chest Plate": {
@@ -876,15 +887,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TnLatronArmor/TnLatronChestArmorPrisma",
     "CodexSecret": false
   },
-  "Servio VIII Perigone": {
+  "Syrinx Leg Plates": {
     "Type": "Armor",
-    "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
-    "Link": "Servio VIII Perigone",
-    "Part": "Chest",
-    "ExcludeFromCodex": false,
-    "Image": "ServioVIIIPerigone.png",
-    "Name": "Servio VIII Perigone",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal8C",
+    "Description": "Styled to match the Baza submachine gun and the Cassowar polearm, this armor gives a regal look to any Warframe.",
+    "Link": "Syrinx Leg Plates",
+    "Part": "Leg",
+    "ExcludeFromCodex": true,
+    "Image": "SyrinxLegPlates.png",
+    "Name": "Syrinx Leg Plates",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TnHvArmour/TnHvArmourL",
     "CodexSecret": false
   },
   "Kullervo Apostate Shoulder Spikes": {
@@ -931,17 +942,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauPurpleHeartMedalC",
     "CodexSecret": false
   },
-  "Spritsail Prime Shoulder Guard": {
-    "Type": "Armor",
-    "Description": "The swooping lines of this prime armor evoke a ship at sea.",
-    "Link": "Spritsail Prime Shoulder Guard",
-    "Part": "Arm",
-    "ExcludeFromCodex": false,
-    "Image": "SpritsailPrimeShoulderGuard.png",
-    "Name": "Spritsail Prime Shoulder Guard",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeSetFour/PrimeSetFourA",
-    "CodexSecret": false
-  },
   "Krtrima Shoulder Armor": {
     "Type": "Armor",
     "Description": "A unique shoulder armor for your Warframe, designed by kakarrot2812.",
@@ -951,6 +951,17 @@
     "Image": "KrtrimaShoulderArmor.png",
     "Name": "Krtrima Shoulder Armor",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SWKrtrimaArmor/SWKrtrimaArmorA",
+    "CodexSecret": false
+  },
+  "Mittahk Prime Leg Plates": {
+    "Type": "Armor",
+    "Description": "A resplendent armor set and a ward against death.",
+    "Link": "Mittahk Prime Leg Plates",
+    "Part": "Leg",
+    "ExcludeFromCodex": false,
+    "Image": "MittahkPrimeLegPlates.png",
+    "Name": "Mittahk Prime Leg Plates",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeInarosArmor/PrimeInarosArmorL",
     "CodexSecret": false
   },
   "Volt Prime Armor": {
@@ -986,15 +997,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/FurisArmor/FurisCArmor",
     "CodexSecret": false
   },
-  "Mittahk Prime Leg Plates": {
+  "Insign IV Perigone": {
     "Type": "Armor",
-    "Description": "A resplendent armor set and a ward against death.",
-    "Link": "Mittahk Prime Leg Plates",
-    "Part": "Leg",
+    "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
+    "Link": "Insign IV Perigone",
+    "Part": "Chest",
     "ExcludeFromCodex": false,
-    "Image": "MittahkPrimeLegPlates.png",
-    "Name": "Mittahk Prime Leg Plates",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeInarosArmor/PrimeInarosArmorL",
+    "Image": "InsignIVPerigone.png",
+    "Name": "Insign IV Perigone",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal4C",
     "CodexSecret": false
   },
   "Dex Raksaka Chest Guard": {
@@ -1030,17 +1041,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/CrpHighArmor/EvilBaroArcaArmorC",
     "CodexSecret": false
   },
-  "Insign IV Perigone": {
-    "Type": "Armor",
-    "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
-    "Link": "Insign IV Perigone",
-    "Part": "Chest",
-    "ExcludeFromCodex": false,
-    "Image": "InsignIVPerigone.png",
-    "Name": "Insign IV Perigone",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal4C",
-    "CodexSecret": false
-  },
   "Insign II Kalika": {
     "Type": "Armor",
     "Description": "Orokin military title, awarded to recognize acts of exceptional heroism in battle.",
@@ -1050,6 +1050,17 @@
     "Image": "InsignIIKalika.png",
     "Name": "Insign II Kalika",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TauRankMedal/TauRankMedal2C",
+    "CodexSecret": false
+  },
+  "Porta Day Of The Dead Chest Plate": {
+    "Type": "Armor",
+    "Description": "A morbidly festive breastplate for your Warframe.",
+    "Link": "Porta Day Of The Dead Chest Plate",
+    "Part": "Chest",
+    "ExcludeFromCodex": false,
+    "Image": "PortaDayOfTheDeadChestPlate.png",
+    "Name": "Porta Day Of The Dead Chest Plate",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/CrpCircleArmour/HalloweenCrpCircC",
     "CodexSecret": false
   },
   "Dendra Obsidian Shoulder Guard": {
@@ -1097,17 +1108,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeSetTwo/PrimeSetTwoChestArmor",
     "CodexSecret": false
   },
-  "Porta Day Of The Dead Chest Plate": {
-    "Type": "Armor",
-    "Description": "A morbidly festive breastplate for your Warframe.",
-    "Link": "Porta Day Of The Dead Chest Plate",
-    "Part": "Chest",
-    "ExcludeFromCodex": false,
-    "Image": "PortaDayOfTheDeadChestPlate.png",
-    "Name": "Porta Day Of The Dead Chest Plate",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/CrpCircleArmour/HalloweenCrpCircC",
-    "CodexSecret": false
-  },
   "Zhivira Shoulder Armor": {
     "Type": "Armor",
     "Description": "A unique shoulder armor for your Warframe, designed by blazingcobalt.",
@@ -1117,6 +1117,17 @@
     "Image": "ZhiviraShoulderArmor.png",
     "Name": "Zhivira Shoulder Armor",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SWZhiviraShoulderArmor/SWZhiviraShoulderArmorA",
+    "CodexSecret": false
+  },
+  "Zato Shoulder Plate": {
+    "Type": "Armor",
+    "Description": "The skull of a monstrous Kubrodon Incarnadine was made into this, Excalibur Zato's prize shoulder plate. The story behind the taking of this particular trophy remains a mystery.",
+    "Link": "Zato Shoulder Plate",
+    "Part": "Arm",
+    "ExcludeFromCodex": true,
+    "Image": "ZatoShoulderPlate.png",
+    "Name": "Zato Shoulder Plate",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/ExcaliburDeluxeArmArmor",
     "CodexSecret": false
   },
   "Hydroid Prime Armor": {
@@ -1152,17 +1163,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SWVikasaPlatingShoulderArmor/SWVikasaPlatingShoulderArmor",
     "CodexSecret": false
   },
-  "Zato Shoulder Plate": {
-    "Type": "Armor",
-    "Description": "The skull of a monstrous Kubrodon Incarnadine was made into this, Excalibur Zato's prize shoulder plate. The story behind the taking of this particular trophy remains a mystery.",
-    "Link": "Zato Shoulder Plate",
-    "Part": "Arm",
-    "ExcludeFromCodex": true,
-    "Image": "ZatoShoulderPlate.png",
-    "Name": "Zato Shoulder Plate",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/ExcaliburDeluxeArmArmor",
-    "CodexSecret": false
-  },
   "Xulatu Chest Armor": {
     "Type": "Armor",
     "Description": "A unique chest armor for your Warframe, designed by led2012.",
@@ -1172,6 +1172,17 @@
     "Image": "XulatuChestArmor.png",
     "Name": "Xulatu Chest Armor",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SWXulatuChest/SWXulatuChestArmor",
+    "CodexSecret": false
+  },
+  "Voruna Voidshell Armor": {
+    "Type": "Armor",
+    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
+    "Link": "Voruna Voidshell Armor",
+    "Part": "Arm",
+    "ExcludeFromCodex": true,
+    "Image": "VorunaVoidshellArmor.png",
+    "Name": "Voruna Voidshell Armor",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/WerewolfVoidshellArmArmor",
     "CodexSecret": false
   },
   "Glissanda Prime Chest Plate": {
@@ -1196,15 +1207,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SentEvoArmor/SentEvoArmor1A",
     "CodexSecret": false
   },
-  "Voruna Voidshell Armor": {
+  "Voruna Prime Armor": {
     "Type": "Armor",
-    "Description": "Don the morphic material created in the Zariman Void Jump. The material manifests chemical structures from liquid to stone.",
-    "Link": "Voruna Voidshell Armor",
+    "Description": "Default armor set for the Voruna Prime Warframe.",
+    "Link": "Voruna Prime Armor",
     "Part": "Arm",
     "ExcludeFromCodex": true,
-    "Image": "VorunaVoidshellArmor.png",
-    "Name": "Voruna Voidshell Armor",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/WerewolfVoidshellArmArmor",
+    "Image": "VorunaPrimeArmor.png",
+    "Name": "Voruna Prime Armor",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaPrimeArmArmor",
     "CodexSecret": false
   },
   "Galvanik Leg Plates": {
@@ -1262,15 +1273,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/KuvaLichSetD/KuvaLichArmourDChest",
     "CodexSecret": false
   },
-  "Voruna Prime Armor": {
+  "TennoCon 2019 Shoulder Plates": {
     "Type": "Armor",
-    "Description": "Default armor set for the Voruna Prime Warframe.",
-    "Link": "Voruna Prime Armor",
+    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2019.",
+    "Link": "TennoCon 2019 Shoulder Plates",
     "Part": "Arm",
     "ExcludeFromCodex": true,
-    "Image": "VorunaPrimeArmor.png",
-    "Name": "Voruna Prime Armor",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaPrimeArmArmor",
+    "Image": "TennoCon2019ShoulderPlates.png",
+    "Name": "TennoCon 2019 Shoulder Plates",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2019Armor/TennoCon2019AArmor",
     "CodexSecret": false
   },
   "Maggor Chest Armor": {
@@ -1284,15 +1295,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/GrineerVHArmour/GrineerVHC",
     "CodexSecret": false
   },
-  "TennoCon 2021 Chest Plate": {
+  "Voruna Medeina Armor": {
     "Type": "Armor",
-    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2021.",
-    "Link": "TennoCon 2021 Chest Plate",
-    "Part": "Chest",
+    "Description": "Default armor set for the Voruna Medeina Skin.",
+    "Link": "Voruna Medeina Armor",
+    "Part": "Arm",
     "ExcludeFromCodex": true,
-    "Image": "TennoCon2021ChestPlate.png",
-    "Name": "TennoCon 2021 Chest Plate",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2021Armor/TennoCon2021CArmor",
+    "Image": "VorunaMedeinaArmor.png",
+    "Name": "Voruna Medeina Armor",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeArmArmor",
     "CodexSecret": false
   },
   "Fussami Leg Tassel": {
@@ -1328,15 +1339,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Decree/BansheeVoidShellArmLeftArmor",
     "CodexSecret": false
   },
-  "Voruna Medeina Armor": {
+  "Voruna Kuvael Drahkaanis Armor": {
     "Type": "Armor",
-    "Description": "Default armor set for the Voruna Medeina Skin.",
-    "Link": "Voruna Medeina Armor",
+    "Description": "A unique armor for the Voruna Warframe, designed by Erneix.",
+    "Link": "Voruna Kuvael Drahkaanis Armor",
     "Part": "Arm",
     "ExcludeFromCodex": true,
-    "Image": "VorunaMedeinaArmor.png",
-    "Name": "Voruna Medeina Armor",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VorunaDeluxeArmArmor",
+    "Image": "VorunaKuvaelDrahkaanisArmor.png",
+    "Name": "Voruna Kuvael Drahkaanis Armor",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWKuvaelArmArmor",
     "CodexSecret": false
   },
   "Dante Tytonis Feathered Pauldron": {
@@ -1384,15 +1395,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SentEvoArmor/SentEvoArmor2A",
     "CodexSecret": false
   },
-  "Voruna Kuvael Drahkaanis Armor": {
+  "Voruna Demionna Armor": {
     "Type": "Armor",
-    "Description": "A unique armor for the Voruna Warframe, designed by Erneix.",
-    "Link": "Voruna Kuvael Drahkaanis Armor",
+    "Description": "A unique armor for the Voruna Warframe, designed by kakarrot2812.",
+    "Link": "Voruna Demionna Armor",
     "Part": "Arm",
     "ExcludeFromCodex": true,
-    "Image": "VorunaKuvaelDrahkaanisArmor.png",
-    "Name": "Voruna Kuvael Drahkaanis Armor",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWKuvaelArmArmor",
+    "Image": "VorunaDemionnaArmor.png",
+    "Name": "Voruna Demionna Armor",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWWerewolfDemionnaArmArmor",
     "CodexSecret": false
   },
   "Gillychap Shoulder Plate": {
@@ -1406,17 +1417,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SevagothDlxFishArmour/SevagothDlxFishArmourA",
     "CodexSecret": false
   },
-  "Voruna Demionna Armor": {
-    "Type": "Armor",
-    "Description": "A unique armor for the Voruna Warframe, designed by kakarrot2812.",
-    "Link": "Voruna Demionna Armor",
-    "Part": "Arm",
-    "ExcludeFromCodex": true,
-    "Image": "VorunaDemionnaArmor.png",
-    "Name": "Voruna Demionna Armor",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/SWWerewolfDemionnaArmArmor",
-    "CodexSecret": false
-  },
   "Voruna Armor": {
     "Type": "Armor",
     "Description": "Default armor set for the Voruna Warframe.",
@@ -1426,6 +1426,17 @@
     "Image": "VorunaArmor.png",
     "Name": "Voruna Armor",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/WerewolfArmArmor",
+    "CodexSecret": false
+  },
+  "Volt Voidshell Armor": {
+    "Type": "Armor",
+    "Description": "Default armor set for the Volt Voidshell Skin.",
+    "Link": "Volt Voidshell Armor",
+    "Part": "Arm",
+    "ExcludeFromCodex": true,
+    "Image": "VoltVoidshellArmor.png",
+    "Name": "Volt Voidshell Armor",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VoltChameleonArmArmor",
     "CodexSecret": false
   },
   "Daybreak Leg Plates": {
@@ -1439,15 +1450,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/Daybreak/DaybreakArmourL",
     "CodexSecret": false
   },
-  "Volt Voidshell Armor": {
+  "Volt Armor": {
     "Type": "Armor",
-    "Description": "Default armor set for the Volt Voidshell Skin.",
-    "Link": "Volt Voidshell Armor",
+    "Description": "Default armor set for the Volt Warframe.",
+    "Link": "Volt Armor",
     "Part": "Arm",
     "ExcludeFromCodex": true,
-    "Image": "VoltVoidshellArmor.png",
-    "Name": "Volt Voidshell Armor",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VoltChameleonArmArmor",
+    "Image": "VoltArmor.png",
+    "Name": "Volt Armor",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VoltArmArmor",
     "CodexSecret": false
   },
   "Kukri Prime Leg Guards": {
@@ -1470,17 +1481,6 @@
     "Image": "FrostEmperorArmor.png",
     "Name": "Frost Emperor Armor",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/FrostEmperorArmArmor",
-    "CodexSecret": false
-  },
-  "Volt Armor": {
-    "Type": "Armor",
-    "Description": "Default armor set for the Volt Warframe.",
-    "Link": "Volt Armor",
-    "Part": "Arm",
-    "ExcludeFromCodex": true,
-    "Image": "VoltArmor.png",
-    "Name": "Volt Armor",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/VoltArmArmor",
     "CodexSecret": false
   },
   "Sorex Leg Guards": {
@@ -1516,6 +1516,17 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeRevenantArmour/PrimeRevenantArmourA",
     "CodexSecret": false
   },
+  "Vetala Prime Leg Plate": {
+    "Type": "Armor",
+    "Description": "Revenant Prime's signature armor invokes the Unum's grace.",
+    "Link": "Vetala Prime Leg Plate",
+    "Part": "Leg",
+    "ExcludeFromCodex": false,
+    "Image": "VetalaPrimeLegPlate.png",
+    "Name": "Vetala Prime Leg Plate",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeRevenantArmour/PrimeRevenantArmourL",
+    "CodexSecret": false
+  },
   "Edo Shoulder Plates": {
     "Type": "Armor",
     "Description": "Decorative shoulder plates for your Warframe.",
@@ -1538,26 +1549,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/StalkArmour/StalkC",
     "CodexSecret": false
   },
-  "Vetala Prime Leg Plate": {
-    "Type": "Armor",
-    "Description": "Revenant Prime's signature armor invokes the Unum's grace.",
-    "Link": "Vetala Prime Leg Plate",
-    "Part": "Leg",
-    "ExcludeFromCodex": false,
-    "Image": "VetalaPrimeLegPlate.png",
-    "Name": "Vetala Prime Leg Plate",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeRevenantArmour/PrimeRevenantArmourL",
-    "CodexSecret": false
-  },
-  "TennoCon 2018 Shoulder Plates": {
+  "TennoCon 2018 Chest Plate": {
     "Type": "Armor",
     "Description": "Bestowed upon those who joined together in celebration at TennoCon 2018.",
-    "Link": "TennoCon 2018 Shoulder Plates",
-    "Part": "Arm",
+    "Link": "TennoCon 2018 Chest Plate",
+    "Part": "Chest",
     "ExcludeFromCodex": false,
-    "Image": "TennoCon2018ShoulderPlates.png",
-    "Name": "TennoCon 2018 Shoulder Plates",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2018Armor/TennoCon2018ArmorA",
+    "Image": "TennoCon2018ChestPlate.png",
+    "Name": "TennoCon 2018 Chest Plate",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2018Armor/TennoCon2018ArmorC",
     "CodexSecret": false
   },
   "Provvok Shoulder Guard": {
@@ -1593,6 +1593,17 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/RevenantArmor/RevenantArmorC",
     "CodexSecret": false
   },
+  "Verv Shoulder Plates": {
+    "Type": "Armor",
+    "Description": "Fight in impenetrable style.",
+    "Link": "Verv Shoulder Plates",
+    "Part": "Arm",
+    "ExcludeFromCodex": false,
+    "Image": "VervShoulderPlates.png",
+    "Name": "Verv Shoulder Plates",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/Twitch2021Armor/TwitchArmor2021A",
+    "CodexSecret": false
+  },
   "Prisma Edo Chest Plate": {
     "Type": "Armor",
     "Description": "A decorative breastplate for your Warframe.",
@@ -1615,15 +1626,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/NWIIIBossArmor/NWIIIBossAArmor",
     "CodexSecret": false
   },
-  "Verv Shoulder Plates": {
+  "Verv Leg Plates": {
     "Type": "Armor",
     "Description": "Fight in impenetrable style.",
-    "Link": "Verv Shoulder Plates",
-    "Part": "Arm",
+    "Link": "Verv Leg Plates",
+    "Part": "Leg",
     "ExcludeFromCodex": false,
-    "Image": "VervShoulderPlates.png",
-    "Name": "Verv Shoulder Plates",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/Twitch2021Armor/TwitchArmor2021A",
+    "Image": "VervLegPlates.png",
+    "Name": "Verv Leg Plates",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/Twitch2021Armor/TwitchArmor2021L",
     "CodexSecret": false
   },
   "Gazal Shoulder Guard": {
@@ -1648,15 +1659,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/CrpHighArmor/CrpHighArmorA",
     "CodexSecret": false
   },
-  "Verv Leg Plates": {
+  "Vanda Prime Leg Armor": {
     "Type": "Armor",
-    "Description": "Fight in impenetrable style.",
-    "Link": "Verv Leg Plates",
+    "Description": "Gleaming with galvanic crystals, Gyre Prime's signature armor crackles with elegance.",
+    "Link": "Vanda Prime Leg Armor",
     "Part": "Leg",
     "ExcludeFromCodex": false,
-    "Image": "VervLegPlates.png",
-    "Name": "Verv Leg Plates",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/Twitch2021Armor/TwitchArmor2021L",
+    "Image": "VandaPrimeLegArmor.png",
+    "Name": "Vanda Prime Leg Armor",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeGyreArmor/PrimeGyreArmorL",
     "CodexSecret": false
   },
   "Right Eos Prime Spurs": {
@@ -1681,17 +1692,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TnPagemasterArmor/TnPagemasterArmorA",
     "CodexSecret": false
   },
-  "Vanda Prime Leg Armor": {
-    "Type": "Armor",
-    "Description": "Gleaming with galvanic crystals, Gyre Prime's signature armor crackles with elegance.",
-    "Link": "Vanda Prime Leg Armor",
-    "Part": "Leg",
-    "ExcludeFromCodex": false,
-    "Image": "VandaPrimeLegArmor.png",
-    "Name": "Vanda Prime Leg Armor",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeGyreArmor/PrimeGyreArmorL",
-    "CodexSecret": false
-  },
   "Vanda Prime Chest Armor": {
     "Type": "Armor",
     "Description": "Gleaming with galvanic crystals, Gyre Prime's signature armor crackles with elegance.",
@@ -1701,6 +1701,17 @@
     "Image": "VandaPrimeChestArmor.png",
     "Name": "Vanda Prime Chest Armor",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeGyreArmor/PrimeGyreArmorC",
+    "CodexSecret": false
+  },
+  "Umbra Leg Armor": {
+    "Type": "Armor",
+    "Description": "The signature armor of Excalibur Umbra.",
+    "Link": "Umbra Leg Armor",
+    "Part": "Leg",
+    "ExcludeFromCodex": true,
+    "Image": "UmbraLegArmor.png",
+    "Name": "Umbra Leg Armor",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/UmbraArmour/UmbraLArmor",
     "CodexSecret": false
   },
   "Alastorn Shoulder Plates": {
@@ -1725,17 +1736,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/CrpHighArmor/WinterSolsticeArcaArmourL",
     "CodexSecret": false
   },
-  "Umbra Leg Armor": {
-    "Type": "Armor",
-    "Description": "The signature armor of Excalibur Umbra.",
-    "Link": "Umbra Leg Armor",
-    "Part": "Leg",
-    "ExcludeFromCodex": true,
-    "Image": "UmbraLegArmor.png",
-    "Name": "Umbra Leg Armor",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/UmbraArmour/UmbraLArmor",
-    "CodexSecret": false
-  },
   "Umbra Chest Armor": {
     "Type": "Armor",
     "Description": "The signature armor of Excalibur Umbra.",
@@ -1758,15 +1758,26 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/UmbraArmour/UmbraAArmor",
     "CodexSecret": false
   },
-  "Opula Chest Armor": {
+  "Glissanda Prime Shoulder Plates": {
     "Type": "Armor",
-    "Description": "Dazzle the eye with the iridescent flames of this armor set.",
-    "Link": "Opula Chest Armor",
-    "Part": "Chest",
-    "ExcludeFromCodex": true,
-    "Image": "OpulaChestArmor.png",
-    "Name": "Opula Chest Armor",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/Opula/OpulaArmorC",
+    "Description": "Raise the curtain on Octavia's full glory, in armor that embodies her living music.",
+    "Link": "Glissanda Prime Shoulder Plates",
+    "Part": "Arm",
+    "ExcludeFromCodex": false,
+    "Image": "GlissandaPrimeShoulderPlates.png",
+    "Name": "Glissanda Prime Shoulder Plates",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeOctaviaArmour/PrimeOctaviaArmourA",
+    "CodexSecret": false
+  },
+  "Tidon Shoulder Medallion": {
+    "Type": "Armor",
+    "Description": "With tassels that dance like snowflakes in the wind, these elegant clasps are worn by the people of Tethys to promote balance and harmony.",
+    "Link": "Tidon Shoulder Medallion",
+    "Part": "Arm",
+    "ExcludeFromCodex": false,
+    "Image": "TidonShoulderMedallion.png",
+    "Name": "Tidon Shoulder Medallion",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/DuelistArmour/DuelistArmourA",
     "CodexSecret": false
   },
   "Suda Chest Piece": {
@@ -1802,17 +1813,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/FurisArmor/SolsticeFurisCArmor",
     "CodexSecret": false
   },
-  "Tidon Leg Medallion": {
-    "Type": "Armor",
-    "Description": "With tassels that dance like snowflakes in the wind, these elegant clasps are worn by the people of Tethys to promote balance and harmony.",
-    "Link": "Tidon Leg Medallion",
-    "Part": "Leg",
-    "ExcludeFromCodex": false,
-    "Image": "TidonLegMedallion.png",
-    "Name": "Tidon Leg Medallion",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/DuelistArmour/DuelistArmourL",
-    "CodexSecret": false
-  },
   "Tidon Chest Medallion": {
     "Type": "Armor",
     "Description": "With tassels that dance like snowflakes in the wind, these elegant clasps are worn by the people of Tethys to promote balance and harmony.",
@@ -1822,17 +1822,6 @@
     "Image": "TidonChestMedallion.png",
     "Name": "Tidon Chest Medallion",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/DuelistArmour/DuelistArmourC",
-    "CodexSecret": false
-  },
-  "Killian Shoulder Pad": {
-    "Type": "Armor",
-    "Description": "Protect your shoulders with Killian approved gear.",
-    "Link": "Killian Shoulder Pad",
-    "Part": "Arm",
-    "ExcludeFromCodex": false,
-    "Image": "KillianShoulderPad.png",
-    "Name": "Killian Shoulder Pad",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/CaliberChicksArmour/CaliberChicksArmourA",
     "CodexSecret": false
   },
   "Lamassu Shoulder Armor": {
@@ -1846,15 +1835,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SWLamassuShoulderArmor/SWLamassuShoulderArmorA",
     "CodexSecret": false
   },
-  "Dex Raksaka Knee Guards": {
+  "Killian Shoulder Pad": {
     "Type": "Armor",
-    "Description": "A celebratory armor set presented by Ordis to commemorate the anniversary of the first Tenno awakening from Cryo stasis.",
-    "Link": "Dex Raksaka Knee Guards",
-    "Part": "Leg",
-    "ExcludeFromCodex": true,
-    "Image": "DexRaksakaKneeGuards.png",
-    "Name": "Dex Raksaka Knee Guards",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/Dex2020Armor/Dex2020ArmorLArmor",
+    "Description": "Protect your shoulders with Killian approved gear.",
+    "Link": "Killian Shoulder Pad",
+    "Part": "Arm",
+    "ExcludeFromCodex": false,
+    "Image": "KillianShoulderPad.png",
+    "Name": "Killian Shoulder Pad",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/CaliberChicksArmour/CaliberChicksArmourA",
     "CodexSecret": false
   },
   "TennoCon 2022 Leg Plates": {
@@ -1866,6 +1855,17 @@
     "Image": "TennoCon2022LegPlates.png",
     "Name": "TennoCon 2022 Leg Plates",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2022Armor/TennoCon2022LArmor",
+    "CodexSecret": false
+  },
+  "Dex Raksaka Knee Guards": {
+    "Type": "Armor",
+    "Description": "A celebratory armor set presented by Ordis to commemorate the anniversary of the first Tenno awakening from Cryo stasis.",
+    "Link": "Dex Raksaka Knee Guards",
+    "Part": "Leg",
+    "ExcludeFromCodex": true,
+    "Image": "DexRaksakaKneeGuards.png",
+    "Name": "Dex Raksaka Knee Guards",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/Dex2020Armor/Dex2020ArmorLArmor",
     "CodexSecret": false
   },
   "TennoCon 2022 Chest Plate": {
@@ -1899,6 +1899,17 @@
     "Image": "TennoCon2021LegPlates.png",
     "Name": "TennoCon 2021 Leg Plates",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2021Armor/TennoCon2021LArmor",
+    "CodexSecret": false
+  },
+  "TennoCon 2021 Chest Plate": {
+    "Type": "Armor",
+    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2021.",
+    "Link": "TennoCon 2021 Chest Plate",
+    "Part": "Chest",
+    "ExcludeFromCodex": true,
+    "Image": "TennoCon2021ChestPlate.png",
+    "Name": "TennoCon 2021 Chest Plate",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2021Armor/TennoCon2021CArmor",
     "CodexSecret": false
   },
   "Voruna Niou Armor": {
@@ -1956,15 +1967,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TnHvArmour/TnHvArmourA",
     "CodexSecret": false
   },
-  "TennoCon 2019 Shoulder Plates": {
+  "TennoCon 2019 Leg Plates": {
     "Type": "Armor",
     "Description": "Bestowed upon those who joined together in celebration at TennoCon 2019.",
-    "Link": "TennoCon 2019 Shoulder Plates",
-    "Part": "Arm",
+    "Link": "TennoCon 2019 Leg Plates",
+    "Part": "Leg",
     "ExcludeFromCodex": true,
-    "Image": "TennoCon2019ShoulderPlates.png",
-    "Name": "TennoCon 2019 Shoulder Plates",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2019Armor/TennoCon2019AArmor",
+    "Image": "TennoCon2019LegPlates.png",
+    "Name": "TennoCon 2019 Leg Plates",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2019Armor/TennoCon2019LArmor",
     "CodexSecret": false
   },
   "Meridian Chest Plate": {
@@ -1989,15 +2000,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TnShinaiArmor/TnShinaiArmorL",
     "CodexSecret": false
   },
-  "TennoCon 2019 Leg Plates": {
+  "Meridian Leg Spurs": {
     "Type": "Armor",
-    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2019.",
-    "Link": "TennoCon 2019 Leg Plates",
+    "Description": "Pieced together from salvage, this ad hoc armor set is signature to the Grineer renegades of Steel Meridian.",
+    "Link": "Meridian Leg Spurs",
     "Part": "Leg",
-    "ExcludeFromCodex": true,
-    "Image": "TennoCon2019LegPlates.png",
-    "Name": "TennoCon 2019 Leg Plates",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2019Armor/TennoCon2019LArmor",
+    "ExcludeFromCodex": false,
+    "Image": "MeridianLegSpurs.png",
+    "Name": "Meridian Leg Spurs",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/GrnSteelMeridianArmor/GrnSteelMeridianLArmor",
     "CodexSecret": false
   },
   "Perrin Arm Guards": {
@@ -2046,15 +2057,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeSetTwo/PrimeSetTwoArmArmor",
     "CodexSecret": false
   },
-  "Meridian Leg Spurs": {
+  "TennoCon 2018 Shoulder Plates": {
     "Type": "Armor",
-    "Description": "Pieced together from salvage, this ad hoc armor set is signature to the Grineer renegades of Steel Meridian.",
-    "Link": "Meridian Leg Spurs",
-    "Part": "Leg",
+    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2018.",
+    "Link": "TennoCon 2018 Shoulder Plates",
+    "Part": "Arm",
     "ExcludeFromCodex": false,
-    "Image": "MeridianLegSpurs.png",
-    "Name": "Meridian Leg Spurs",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/GrnSteelMeridianArmor/GrnSteelMeridianLArmor",
+    "Image": "TennoCon2018ShoulderPlates.png",
+    "Name": "TennoCon 2018 Shoulder Plates",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2018Armor/TennoCon2018ArmorA",
     "CodexSecret": false
   },
   "Vetala Prime Chest Plate": {
@@ -2079,15 +2090,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeSetMirage/PrimeSetMirageC",
     "CodexSecret": false
   },
-  "TennoCon 2018 Chest Plate": {
+  "Techrot Shoulder Plates": {
     "Type": "Armor",
-    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2018.",
-    "Link": "TennoCon 2018 Chest Plate",
-    "Part": "Chest",
+    "Description": "Get the look of Techrot without catching a nasty, life-destroying infection.",
+    "Link": "Techrot Shoulder Plates",
+    "Part": "Arm",
     "ExcludeFromCodex": false,
-    "Image": "TennoCon2018ChestPlate.png",
-    "Name": "TennoCon 2018 Chest Plate",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TennoCon2018Armor/TennoCon2018ArmorC",
+    "Image": "TechrotShoulderPlates.png",
+    "Name": "Techrot Shoulder Plates",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/Inf1999Armor/Inf1999ArmorA",
     "CodexSecret": false
   },
   "Edo Shin Plates": {
@@ -2112,15 +2123,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Decree/BansheeDeluxeArmLeftArmor",
     "CodexSecret": false
   },
-  "Techrot Shoulder Plates": {
+  "Techrot Leg Plates": {
     "Type": "Armor",
     "Description": "Get the look of Techrot without catching a nasty, life-destroying infection.",
-    "Link": "Techrot Shoulder Plates",
-    "Part": "Arm",
+    "Link": "Techrot Leg Plates",
+    "Part": "Leg",
     "ExcludeFromCodex": false,
-    "Image": "TechrotShoulderPlates.png",
-    "Name": "Techrot Shoulder Plates",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/Inf1999Armor/Inf1999ArmorA",
+    "Image": "TechrotLegPlates.png",
+    "Name": "Techrot Leg Plates",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/Inf1999Armor/Inf1999ArmorL",
     "CodexSecret": false
   },
   "Itzal Armor Leg Plate": {
@@ -2134,15 +2145,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/RailjackArmor/ItzalArmourL",
     "CodexSecret": false
   },
-  "Techrot Leg Plates": {
+  "Techrot Chest Plate": {
     "Type": "Armor",
     "Description": "Get the look of Techrot without catching a nasty, life-destroying infection.",
-    "Link": "Techrot Leg Plates",
-    "Part": "Leg",
+    "Link": "Techrot Chest Plate",
+    "Part": "Chest",
     "ExcludeFromCodex": false,
-    "Image": "TechrotLegPlates.png",
-    "Name": "Techrot Leg Plates",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/Inf1999Armor/Inf1999ArmorL",
+    "Image": "TechrotChestPlate.png",
+    "Name": "Techrot Chest Plate",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/Inf1999Armor/Inf1999ArmorC",
     "CodexSecret": false
   },
   "Paxis Chest Plate": {
@@ -2288,17 +2299,6 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/Sony/OAArmorL",
     "CodexSecret": false
   },
-  "Techrot Chest Plate": {
-    "Type": "Armor",
-    "Description": "Get the look of Techrot without catching a nasty, life-destroying infection.",
-    "Link": "Techrot Chest Plate",
-    "Part": "Chest",
-    "ExcludeFromCodex": false,
-    "Image": "TechrotChestPlate.png",
-    "Name": "Techrot Chest Plate",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/Inf1999Armor/Inf1999ArmorC",
-    "CodexSecret": false
-  },
   "Targis Prime Shoulder Plates": {
     "Type": "Armor",
     "Description": "Decorative shoulder plates for your Warframe.",
@@ -2308,6 +2308,17 @@
     "Image": "TargisPrimeShoulderPlates.png",
     "Name": "Targis Prime Shoulder Plates",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeSetOne/PrimeSetOneArmArmor",
+    "CodexSecret": false
+  },
+  "Opula Chest Armor": {
+    "Type": "Armor",
+    "Description": "Dazzle the eye with the iridescent flames of this armor set.",
+    "Link": "Opula Chest Armor",
+    "Part": "Chest",
+    "ExcludeFromCodex": true,
+    "Image": "OpulaChestArmor.png",
+    "Name": "Opula Chest Armor",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/Opula/OpulaArmorC",
     "CodexSecret": false
   },
   "Frost Ion Armor": {
@@ -2365,15 +2376,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/WarframeDefaults/FrostArmArmor",
     "CodexSecret": false
   },
-  "Glissanda Prime Shoulder Plates": {
+  "Riv Comp-Guard Chest": {
     "Type": "Armor",
-    "Description": "Raise the curtain on Octavia's full glory, in armor that embodies her living music.",
-    "Link": "Glissanda Prime Shoulder Plates",
-    "Part": "Arm",
-    "ExcludeFromCodex": false,
-    "Image": "GlissandaPrimeShoulderPlates.png",
-    "Name": "Glissanda Prime Shoulder Plates",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeOctaviaArmour/PrimeOctaviaArmourA",
+    "Description": "Decorative Lunaro padding.",
+    "Link": "Riv Comp-Guard Chest",
+    "Part": "Chest",
+    "ExcludeFromCodex": true,
+    "Image": "RivComp-GuardChest.png",
+    "Name": "Riv Comp-Guard Chest",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/LunaroSetB/LunaroSetBC",
     "CodexSecret": false
   },
   "Grandis XVIII Kalika": {
@@ -2409,15 +2420,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/TnBayonettaArmor/TnDeimosSupporterArmorC",
     "CodexSecret": false
   },
-  "Syrinx Leg Plates": {
+  "Syrinx Chest Plate": {
     "Type": "Armor",
     "Description": "Styled to match the Baza submachine gun and the Cassowar polearm, this armor gives a regal look to any Warframe.",
-    "Link": "Syrinx Leg Plates",
-    "Part": "Leg",
+    "Link": "Syrinx Chest Plate",
+    "Part": "Chest",
     "ExcludeFromCodex": true,
-    "Image": "SyrinxLegPlates.png",
-    "Name": "Syrinx Leg Plates",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TnHvArmour/TnHvArmourL",
+    "Image": "SyrinxChestPlate.png",
+    "Name": "Syrinx Chest Plate",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/TnHvArmour/TnHvArmourC",
     "CodexSecret": false
   },
   "Diva Chest Plate": {
@@ -2442,15 +2453,15 @@
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SWEucyonArmor/SWEucyonChestArmor",
     "CodexSecret": false
   },
-  "Syrinx Chest Plate": {
+  "Sump Pauldrons": {
     "Type": "Armor",
-    "Description": "Styled to match the Baza submachine gun and the Cassowar polearm, this armor gives a regal look to any Warframe.",
-    "Link": "Syrinx Chest Plate",
-    "Part": "Chest",
-    "ExcludeFromCodex": true,
-    "Image": "SyrinxChestPlate.png",
-    "Name": "Syrinx Chest Plate",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/TnHvArmour/TnHvArmourC",
+    "Description": "The brutish armor of a warrior race. Forego subtlety as you march to war in these reinforced pauldrons.",
+    "Link": "Sump Pauldrons",
+    "Part": "Arm",
+    "ExcludeFromCodex": false,
+    "Image": "SumpPauldrons.png",
+    "Name": "Sump Pauldrons",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/SumpDaxBruteArmour/SumpDaxBruteArmourA",
     "CodexSecret": false
   },
   "Suda Leg Spurs": {

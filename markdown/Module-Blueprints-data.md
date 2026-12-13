@@ -1,7 +1,7 @@
 ---
 title: "Module:Blueprints/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Blueprints/data"
-wiki_timestamp: "2026-12-12T13:11:38Z"
+wiki_timestamp: "2026-12-12T20:51:46Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Database for blueprint recipes. Includes crafting requirements for [Railjack](/w
 
 Costs for Dojo [Decorations](/w/Decorations "Decorations") can be found in [Module:Decorations/data](/w/Module:Decorations/data "Module:Decorations/data") instead.
 
-:   *Last updated: Sat, 12 Dec 2026 13:11:38 +0000 (UTC) by [User:-BH-Queen](/w/User:-BH-Queen?action=edit&redlink=1 "User:-BH-Queen (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Blueprints/data?diff=0))*
+:   *Last updated: Sat, 12 Dec 2026 20:51:46 +0000 (UTC) by [User:-BH-Queen](/w/User:-BH-Queen?action=edit&redlink=1 "User:-BH-Queen (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Blueprints/data?diff=0))*
 
 ## Contents
 
@@ -10209,6 +10209,63 @@ return {
 			Result = "Volnus Prime",
 			Rush = 45,
 			Time = 43200 
+		},
+		Vondar = {
+			Credits = 25000,
+			Name = "Vondar Blueprint",
+			Parts = {
+				{
+					Cost = {
+						Credits = 20000,
+						Parts = {
+							{ Count = 540, Name = "Sentient Vitalizer", Type = "Resource" },
+							{ Count = 70, Name = "Lastbloom Signet", Type = "Resource" },
+							{ Count = 300, Name = "Hive-Drowned Core", Type = "Resource" },
+							{ Count = 40, Name = "Distilled Lashali", Type = "Resource" }
+						},
+						Rush = 25,
+						Time = 43200
+					},
+					Count = 1,
+					Name = "Barrel",
+					Type = "Item"
+				},
+				{
+					Cost = {
+						Credits = 20000,
+						Parts = {
+							{ Count = 120, Name = "Hydraulystic Fluid", Type = "Resource" },
+							{ Count = 70, Name = "Lastbloom Signet", Type = "Resource" },
+							{ Count = 15, Name = "Chimeric Distillate", Type = "Resource" },
+							{ Count = 150, Name = "Hive-Drowned Core", Type = "Resource" }
+						},
+						Rush = 25,
+						Time = 43200
+					},
+					Count = 1,
+					Name = "Receiver",
+					Type = "Item"
+				},
+				{
+					Cost = {
+						Credits = 20000,
+						Parts = {
+							{ Count = 670, Name = "Sentient Vitalizer", Type = "Resource" },
+							{ Count = 75, Name = "Lastbloom Signet", Type = "Resource" },
+							{ Count = 70, Name = "Universal Amniotika", Type = "Resource" },
+							{ Count = 250, Name = "Hive-Drowned Core", Type = "Resource" }
+						},
+						Rush = 25,
+						Time = 43200
+					},
+					Count = 1,
+					Name = "Stock",
+					Type = "Item"
+				}
+			},
+			Result = "Vondar",
+			Rush = 25,
+			Time = 86400
 		},
 		Vort = {
 			Credits = 10000,
