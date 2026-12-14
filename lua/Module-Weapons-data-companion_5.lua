@@ -1332,7 +1332,7 @@ return {
 		Mastery = 0,
 		MaxRank = 30,
 		Name = "Stena-Zix",
-		Polarities = { "Naramon", "Onmi" },
+		Polarities = { "Naramon", "Omni" },
 		SellPrice = 0,
 		Slot = "Hound",
 		Tradable = 5,

@@ -1,0 +1,66 @@
+{
+  "_attribution": {
+    "source_url": "https://wiki.warframe.com/w/Module:Enemies/data/fornaxdrowners",
+    "license": "CC BY-NC-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
+    "converted_at": "2026-12-14T17:01:34.710Z"
+  },
+  "_comments": "",
+  "Drowner Soldato": {
+    "General": {
+      "TileSets": [
+        "Fornax"
+      ],
+      "Description": "Launching plasma attacks directly from their forward appendages, Soldato brings new meaning to the word handgun. As cocky as they are ambitious, they would kill their own if it meant they could get even a second of attention from The Hunra.",
+      "Link": "Drowner Soldato",
+      "Scans": 20,
+      "Type": "Ranged",
+      "Image": "DrownerSoldato.png",
+      "Name": "Drowner Soldato",
+      "Faction": "Fornax Drowners",
+      "Planets": [
+        "Fornax"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauFornax/Sentients/TscSoldato/TscSoldatoAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 25,
+      "BaseLevel": 1,
+      "Health": 175,
+      "Affinity": -1
+    }
+  },
+  "Drowner Aeroglabe": {
+    "General": {
+      "TileSets": [
+        "Fornax"
+      ],
+      "Description": "This Drowner has adapted what was once a protective globe of plasma into an offensive weapon that fires smaller tracking projectiles. The Hunra believes anything that can be a weapon is a weapon, and he commands the Aeroglabe accordingly.",
+      "Link": "Drowner Aeroglabe",
+      "Scans": 5,
+      "Type": "",
+      "Image": "DrownerAeroglabe.png",
+      "Name": "Drowner Aeroglabe",
+      "Faction": "Fornax Drowners",
+      "Planets": [
+        "Fornax"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/TscAerolystAgentB",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 50,
+      "BaseLevel": 1,
+      "Health": 325,
+      "Affinity": -1
+    }
+  }
+}

@@ -1,7 +1,7 @@
 ---
 title: "Module:DropTables/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DropTables/data"
-wiki_timestamp: "2026-12-13T15:13:42Z"
+wiki_timestamp: "2026-12-14T16:56:33Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -19,7 +19,7 @@ Manually updated fork of the public [Drop Tables](/w/Drop_Tables "Drop Tables") 
 
 See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what various things this is being used for right now.
 
-:   *Last updated: Sun, 13 Dec 2026 15:13:42 +0000 (UTC) by [User:Oswary](/w/User:Oswary?action=edit&redlink=1 "User:Oswary (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
+:   *Last updated: Mon, 14 Dec 2026 16:56:33 +0000 (UTC) by [User:Oswary](/w/User:Oswary?action=edit&redlink=1 "User:Oswary (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
 
 ## Contents
 
@@ -63,7 +63,7 @@ How To Update Drop Tables")]
 | Endless | [Alchemy](/w/Alchemy "Alchemy") • [Defection](/w/Defection "Defection") • [Disruption](/w/Disruption "Disruption") • [Defense](/w/Defense "Defense") ([Mirror](/w/Mirror_Defense "Mirror Defense")) • [Excavation](/w/Excavation "Excavation") • [Infested Salvage](/w/Infested_Salvage "Infested Salvage") • [Interception](/w/Interception "Interception") • [Legacyte Harvest](/w/Legacyte_Harvest "Legacyte Harvest") • [Survival](/w/Survival "Survival") ([Conjunction](/w/Conjunction_Survival "Conjunction Survival"), [Hell-Scrub](/w/Hell-Scrub "Hell-Scrub")) • [Void Armageddon](/w/Void_Armageddon "Void Armageddon") • [Void Cascade](/w/Void_Cascade "Void Cascade") • [Void Flood](/w/Void_Flood "Void Flood") |
 | [Free Roam](/w/Landscape "Landscape") | [Bounty](/w/Bounty "Bounty") ([Isolation Vault](/w/Isolation_Vault "Isolation Vault"), [Heist](/w/Heist "Heist")) |
 | [Arena](/w/Arena "Arena") | [The Index](/w/The_Index "The Index") • [Rathuum](/w/Rathuum "Rathuum") |
-| Special | [Ascension](/w/Ascension "Ascension") • [Faceoff](/w/Faceoff "Faceoff") • [Follie's Hunt](/w/Follie%27s_Hunt "Follie's Hunt") • [Granum Void](/w/Granum_Void "Granum Void") • [Junction](/w/Junction "Junction") • [Netracells](/w/Netracells "Netracells") • [Nightwalk](/w/Nightwalk "Nightwalk") • [Recovery](/w/Recovery "Recovery") • [Sanctuary Onslaught](/w/Sanctuary_Onslaught "Sanctuary Onslaught") • [Shrine Defense](/w/Shrine_Defense "Shrine Defense") • [The Icebind](/w/The_Icebind "The Icebind") |
+| Special | [Ascension](/w/Ascension "Ascension") • [Faceoff](/w/Faceoff "Faceoff") • [Follie's Hunt](/w/Follie%27s_Hunt "Follie's Hunt") • [Granum Void](/w/Granum_Void "Granum Void") • [Junction](/w/Junction "Junction") • [Netracells](/w/Netracells "Netracells") • [Nightwalk](/w/Nightwalk "Nightwalk") • [Recovery](/w/Recovery "Recovery") • [Sanctuary Onslaught](/w/Sanctuary_Onslaught "Sanctuary Onslaught") • [Shrine Defense](/w/Shrine_Defense "Shrine Defense") • [The Icebind](/w/The_Icebind "The Icebind") • [The Ringway](/w/The_Ringway "The Ringway") |
 | Archimedea | [Deep Archimedea](/w/Deep_Archimedea "Deep Archimedea") • [Temporal Archimedea](/w/Temporal_Archimedea "Temporal Archimedea") |
 | [Dark Refractory](/w/Dark_Refractory "Dark Refractory") | [The Descendia](/w/The_Descendia "The Descendia") • [The Perita Rebellion](/w/The_Perita_Rebellion "The Perita Rebellion") • [The Guilty](/w/The_Guilty "The Guilty") |
 | [Archwing](/w/Archwing "Archwing") | [Exterminate](/w/Exterminate "Exterminate") • [Interception](/w/Interception "Interception") • [Mobile Defense](/w/Mobile_Defense "Mobile Defense") • [Pursuit](/w/Pursuit "Pursuit") • [Rush](/w/Rush_(Archwing) "Rush (Archwing)") • [Sabotage](/w/Sabotage#Archwing_Reactor_Sabotage "Sabotage") |
@@ -1566,6 +1566,14 @@ local DropData = {
 			Name = "Ancient Infested",
 			ResourceChance = 7,
 			Resources = { { "Region Resource", "Resource", 100 } } 
+		},
+		["Ancient Thumper"] = {
+			ResourceChance = 100,
+			Resources = {
+				{ "Blattodea Skitter", "Resource", 50 },
+				{ "Mantodea Imperatrix", "Resource", 50 }
+			},
+			Name = "Ancient Thumper"
 		},
 		Angst = {
 			ModChance = 100,
@@ -24052,6 +24060,60 @@ local DropData = {
 			},
 			Tier = "Perita",
 			Type = "Assassination"
+		},
+		PeritaConvoy = {
+			Alias = "PeritaConvoy",
+			InternalName = "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy",
+			Link = "Convoy",
+			Name = "Perita Convoy",
+			Rewards = {
+				A = {
+					{"Bits Cache", "Credits", 11.11, 25000}, --5x5000
+					{"Endo", "Resource", 11.11, 1500},
+					{"Coleoptera Lashalus", "Resource", 7.22, 1},
+					{"Coprophage Feaster", "Resource", 7.22, 1},
+					{"Blattodea Skitter", "Resource", 7.22, 1},
+					{"Mantodea Imperatrix", "Resource", 7.22, 1},
+					{"Lith O8", "Relic", 10.0},
+					{"Meso V19", "Relic", 10.0},
+					{"Axi F6", "Relic", 10.0},
+					{"Axi S22", "Relic", 10.0},
+					{"Arcane Glacier", "Arcane", 2.22},
+					{"Arcane Excision", "Arcane", 2.22},
+					{"Primary Darkshot", "Arcane", 2.22},
+					{"Arcane Rapport", "Arcane", 2.22},
+				},
+				B = {
+					{"Endo", "Resource", 9.43, 2500},
+					{"Blattodea Skitter", "Resource", 7.55, 1},
+					{"Mantodea Imperatrix", "Resource", 7.55, 1},
+					{"Apexis Gouger", "Resource", 7.55, 1},
+					{"Vespidae Lashalus", "Resource", 7.55, 1},
+					{"Bits Cache", "Credits", 7.55, 40000}, --4x10000
+					{"Lith O8", "Relic", 5.66},
+					{"Meso V19", "Relic", 5.66},
+					{"Axi F6", "Relic", 5.66},
+					{"Axi S22", "Relic", 5.66},
+					{"Arcane Glacier", "Arcane", 7.55},
+					{"Arcane Excision", "Arcane", 7.55},
+					{"Primary Darkshot", "Arcane", 7.55},
+					{"Arcane Rapport", "Arcane", 7.55},
+				},
+				C = {
+					{"Endo", "Resource", 13.33, 3500},
+					{"Vespidae Lashalus", "Resource", 6.67, 1},
+					{"Lith O8", "Relic", 6.67},
+					{"Meso V19", "Relic", 6.67},
+					{"Neo F6", "Relic", 6.67},
+					{"Axi S22", "Relic", 6.67},
+					{"Arcane Glacier", "Arcane", 13.33},
+					{"Arcane Excision", "Arcane", 13.33},
+					{"Primary Darkshot", "Arcane", 13.33},
+					{"Arcane Rapport", "Arcane", 13.33},
+				},	
+			},
+			Tier = "Perita",
+			Type = "Convoy"
 		},
 		PeritaEngineerDefense = {
 			Alias = "PeritaEngineerDefense",

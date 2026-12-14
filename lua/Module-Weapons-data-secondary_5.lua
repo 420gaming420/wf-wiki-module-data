@@ -2852,14 +2852,15 @@ return {
 				Multishot = 1,
 				PunchThrough = 0,
 				--Range = 50,
+				ShotSpeed = 5000,
 				ShotType = "Projectile",
-				StatusChance = 0.35 
+				StatusChance = 0.35,
+				Trigger = "Semi-Auto"
 			},
 			{
-				AmmoCost = 0,
+				AmmoCost = 1,
 				AttackIndex = 1,
 				AttackName = "Alt-Fire",
-				BurstCount = 3,
 				BurstDelay = 0.1,
 				BurstReloadDelay = 1,
 				CritChance = 0.2,
@@ -2872,8 +2873,10 @@ return {
 				Multishot = 1,
 				PunchThrough = 0,
 				--Range = 50,
+				ShotSpeed = 60,
 				ShotType = "Projectile",
-				StatusChance = 0.4 
+				StatusChance = 0.4,
+				Trigger = "Mag Burst"
 			},
 			{
 				AmmoCost = 0,
@@ -2909,7 +2912,7 @@ return {
 		Reload = 2,
 		Slot = "Secondary",
 		Traits = { "Tenno" },
-		Trigger = "Auto",
+		Trigger = "Semi-Auto / Mag Burst",
 		Users = { "Brysko" },
 		_IgnoreInMasteryCount = true,
 		_TooltipAttackDisplay = 1 

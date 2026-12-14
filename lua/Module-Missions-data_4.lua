@@ -626,6 +626,12 @@ local MissionData = {
 			Link = "Survival#Conjunction Survival",
 			LocationNote = "[[Yuvarium]], [[Lua]] or [[Circulus]], [[Lua]]"
 		},
+		["Convoy"] = {
+			Introduced = "45",
+			Name = "Convoy",
+			Link = "Convoy",
+			LocationNote = "*[[Basalt]], [[Perita]]"
+		},
 		["Corpus Veil Proxima Point of Interest"] = {
 			Name = "Corpus Veil Proxima Point of Interest",
 			Link = "Veil Proxima",
@@ -1238,13 +1244,13 @@ local MissionData = {
 		{ Name = "Elder Rustgarden", Link = "Elder Rustgarden", Planet = "Fornax", Type = "Hub", Quotes = "Elder Rustgarden/Quotes", Tileset = "Fornax", Enemy = "Fornax Alliance", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "", Introduced = "45", Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
 
 		-- Perita
-		{ Name = "Olivine", Link = "Olivine", Planet = "Perita", Type = "Exterminate", Quotes = "Exterminate/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaExterminate", MasteryExp = 1000, InternalName = "TauNode151", Introduced = "45", NextNodes = {"World-Seeder Oasis"}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Olivine", Link = "Olivine", Planet = "Perita", Type = "Exterminate", Quotes = "Exterminate/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaExterminate", MasteryExp = 150, InternalName = "TauNode151", Introduced = "45", NextNodes = {"World-Seeder Oasis"}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },
 		{ Name = "World-Seeder Oasis", Link = "World-Seeder Oasis", Planet = "Perita", Type = "Hub", Quotes = "World-Seeder Oasis/Quotes", Tileset = "Perita", Enemy = "Cleaving Glaive", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "PeritaHub", Introduced = "45", NextNodes = {"Ooid"}, PreviousNodes = {"Olivine"}, Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
-		{ Name = "Ooid", Link = "Ooid", Planet = "Perita", Type = "Sandstorm Survival", Quotes = "Sandstorm Survival/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaSandstormSurvival", MasteryExp = 1000, InternalName = "TauNode152", Introduced = "45", NextNodes = {"Coral"}, PreviousNodes = {"World-Seeder Oasis"}, IsTracked = true, CreditsReward = 7900 },
-		{ Name = "Coral", Link = "Coral", Planet = "Perita", Type = "Harvest", Quotes = "Harvest/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaHarvest", MasteryExp = 1000, InternalName = "TauNode155", Introduced = "45", NextNodes = {"Silica"}, PreviousNodes = {"Ooid"}, IsTracked = true, CreditsReward = 7900 },
-		{ Name = "Silica", Link = "Silica", Planet = "Perita", Type = "Engineer Defense", Quotes = "Engineer Defense/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaEngineerDefense", MasteryExp = 1000, InternalName = "TauNode154", Introduced = "45", NextNodes = {"Basalt"}, PreviousNodes = {"Coral"}, IsTracked = true, CreditsReward = 7900 },
-		{ Name = "Basalt", Link = "Basalt", Planet = "Perita", Type = "Convoy", Quotes = "Convoy/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "", MasteryExp = 1000, InternalName = "TauNode156", Introduced = "45", NextNodes = {"Garnet"}, PreviousNodes = {"Silica"}, IsTracked = true, CreditsReward = 7900 },
-		{ Name = "Garnet", Link = "Garnet", Planet = "Perita", Type = "Assassination", Quotes = "Assassination/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaAssassination", MasteryExp = 1000, InternalName = "TauNode153", Introduced = "45", NextNodes = {}, PreviousNodes = {"Basalt"}, IsTracked = true, CreditsReward = 7900, Drops = {} },
+		{ Name = "Ooid", Link = "Ooid", Planet = "Perita", Type = "Sandstorm Survival", Quotes = "Sandstorm Survival/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaSandstormSurvival", MasteryExp = 150, InternalName = "TauNode152", Introduced = "45", NextNodes = {"Coral"}, PreviousNodes = {"World-Seeder Oasis"}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Coral", Link = "Coral", Planet = "Perita", Type = "Harvest", Quotes = "Harvest/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaHarvest", MasteryExp = 150, InternalName = "TauNode155", Introduced = "45", NextNodes = {"Silica"}, PreviousNodes = {"Ooid"}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Silica", Link = "Silica", Planet = "Perita", Type = "Engineer Defense", Quotes = "Engineer Defense/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaEngineerDefense", MasteryExp = 150, InternalName = "TauNode154", Introduced = "45", NextNodes = {"Basalt"}, PreviousNodes = {"Coral"}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Basalt", Link = "Basalt", Planet = "Perita", Type = "Convoy", Quotes = "Convoy/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "", MasteryExp = 150, InternalName = "TauNode156", Introduced = "45", NextNodes = {"Garnet"}, PreviousNodes = {"Silica"}, IsTracked = true, CreditsReward = 7900 },
+		{ Name = "Garnet", Link = "Garnet", Planet = "Perita", Type = "Assassination", Quotes = "Assassination/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaAssassination", MasteryExp = 250, InternalName = "TauNode153", Introduced = "45", NextNodes = {}, PreviousNodes = {"Basalt"}, IsTracked = true, CreditsReward = 7900, Drops = {} },
 
 		-- Empyrean
 		{ Name = "Technocyte Coda Concert", Link = "Technocyte Coda", Planet = "Earth Proxima", Type = "Assassination", Quotes = "Assassination/Quotes", Tileset = "Technocyte Coda Stadium", Enemy = "Techrot", MinLevel = 100, MaxLevel = 100, FighterMinLevel = 20, FighterMaxLevel = 30, MaxFighters = 0, MaxCrewships = 0, Objectives = 0, Drops = {}, MasteryExp = 0, InternalName = "CrewBattleNode559", IsHidden = true, Introduced = "38.5", IsRailjack = true, Requirements = "Must complete [[The Hex (Quest)|The Hex]] quest to access and active [[Technocyte Coda]]." },

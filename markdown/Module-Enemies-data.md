@@ -1,7 +1,7 @@
 ---
 title: "Module:Enemies/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Enemies/data"
-wiki_timestamp: "2026-04-09T01:56:45Z"
+wiki_timestamp: "2026-12-13T20:19:48Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -16,7 +16,7 @@ Database for all [enemies](/w/Enemy "Enemy") in [WARFRAME](/w/WARFRAME "WARFRAME
 
 Enemy damage data based on <https://docs.google.com/spreadsheets/d/1sS0OYvBXBkAsUGnlnBzyCA6GSTvLYfQzXka1plH7kxg/edit?usp=sharing> credit to [User:ArbitraryMary](/w/User:ArbitraryMary "User:ArbitraryMary").
 
-:   *Last updated: Thu, 09 Apr 2026 01:56:45 +0000 (UTC) by [User:Gigamicro](/w/User:Gigamicro "User:Gigamicro") ([change log](https://wiki.warframe.com/w/Module:Enemies/data?diff=0))*
+:   *Last updated: Sun, 13 Dec 2026 20:19:48 +0000 (UTC) by [User:Oswary](/w/User:Oswary?action=edit&redlink=1 "User:Oswary (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Enemies/data?diff=0))*
 
 ## Contents
 
@@ -28,7 +28,8 @@ Enemy damage data based on <https://docs.google.com/spreadsheets/d/1sS0OYvBXBkAs
 
 ## Horizontal Partitions (and where to update data)
 
-[[edit source](/w/Module:Enemies/data/doc?action=edit&section=T-1 "Edit section's source code: Horizontal Partitions (and where to update data)")]
+[[edit](/w/Module:Enemies/data/doc?action=edit&section=T-1 "Edit Section using Source Editor:
+Horizontal Partitions (and where to update data)")]
 
 * [Module:Enemies/data/grineer](/w/Module:Enemies/data/grineer "Module:Enemies/data/grineer") - [![](/images/thumb/IconGrineerOn%28xWhite%29.png/32px-IconGrineerOn%28xWhite%29.png?28616)](/w/Grineer "Grineer") [Grineer](/w/Grineer "Grineer") enemies
 * [Module:Enemies/data/corpus](/w/Module:Enemies/data/corpus "Module:Enemies/data/corpus") - [![](/images/thumb/IconCorpusOn%28xWhite%29.png/32px-IconCorpusOn%28xWhite%29.png?9a680)](/w/Corpus "Corpus") [Corpus](/w/Corpus "Corpus") enemies
@@ -40,14 +41,17 @@ Enemy damage data based on <https://docs.google.com/spreadsheets/d/1sS0OYvBXBkAs
 * [Module:Enemies/data/themurmur](/w/Module:Enemies/data/themurmur "Module:Enemies/data/themurmur") - [![](/images/thumb/MurmurIcon%28xWhite%29.png/32px-MurmurIcon%28xWhite%29.png?e4daf)](/w/The_Murmur "The Murmur") [The Murmur](/w/The_Murmur "The Murmur") enemies
 * [Module:Enemies/data/scaldra](/w/Module:Enemies/data/scaldra "Module:Enemies/data/scaldra") - [![](/images/thumb/ScaldraIcon%28xWhite%29.png/32px-ScaldraIcon%28xWhite%29.png?55f29)](/w/Scaldra "Scaldra") [Scaldra](/w/Scaldra "Scaldra") enemies
 * [Module:Enemies/data/techrot](/w/Module:Enemies/data/techrot "Module:Enemies/data/techrot") - [![](/images/thumb/TechrotIcon%28xWhite%29.png/32px-TechrotIcon%28xWhite%29.png?5b58e)](/w/Techrot "Techrot") [Techrot](/w/Techrot "Techrot") enemies
-* [module:Enemies/data/anarchs](/w/Module:Enemies/data/anarchs "Module:Enemies/data/anarchs") - [![](/images/thumb/IconAnarchs%28xWhite%29.png/32px-IconAnarchs%28xWhite%29.png?f3538)](/w/Anarchs "Anarchs") [Anarchs](/w/Anarchs "Anarchs") enemies
+* [Module:Enemies/data/anarchs](/w/Module:Enemies/data/anarchs "Module:Enemies/data/anarchs") - [![](/images/thumb/IconAnarchs%28xWhite%29.png/32px-IconAnarchs%28xWhite%29.png?f3538)](/w/Anarchs "Anarchs") [Anarchs](/w/Anarchs "Anarchs") enemies
+* [Module:Enemies/data/sumpdazannah](/w/Module:Enemies/data/sumpdazannah "Module:Enemies/data/sumpdazannah") - [File:SumpIcon.png](/w/Special:Upload?wpDestFile=SumpIcon.png "File:SumpIcon.png") [Sump Dazannah](/w/Sump_Dazannah "Sump Dazannah") enemies
+* [Module:Enemies/data/fornaxdrowners](/w/Module:Enemies/data/fornaxdrowners "Module:Enemies/data/fornaxdrowners") - [File:FornaxDrownersIcon.png](/w/Special:Upload?wpDestFile=FornaxDrownersIcon.png "File:FornaxDrownersIcon.png") [Fornax Drowners](/w/Fornax_Drowners "Fornax Drowners") enemies
 * [Module:Enemies/data/unaffiliated](/w/Module:Enemies/data/unaffiliated "Module:Enemies/data/unaffiliated") - Enemies that don't fit into any of the previous partitions (e.g. [![](/images/thumb/IconWild%28xWhite%29.png/32px-IconWild%28xWhite%29.png?e17ff)](/w/Wild "Wild") [Wild](/w/Wild "Wild"), [![](/images/thumb/DuviriIcon.png/32px-DuviriIcon.png?f714f)](/w/Duviri "Duviri") [Duviri](/w/Duviri "Duviri"))
 
 Please also update the corresponding [Codex](/w/Codex "Codex") entry for enemy units on [Module:Codex/data](/w/Module:Codex/data "Module:Codex/data").
 
 ## Enemy Entry Schema
 
-[[edit source](/w/Module:Enemies/data/doc?action=edit&section=T-2 "Edit section's source code: Enemy Entry Schema")]
+[[edit](/w/Module:Enemies/data/doc?action=edit&section=T-2 "Edit Section using Source Editor:
+Enemy Entry Schema")]
 
 ```lua
 		["Heavy Gunner"] = {
@@ -82,7 +86,8 @@ Please also update the corresponding [Codex](/w/Codex "Codex") entry for enemy u
 
 ### General Subtable Schema
 
-[[edit source](/w/Module:Enemies/data/doc?action=edit&section=T-3 "Edit section's source code: General Subtable Schema")]
+[[edit](/w/Module:Enemies/data/doc?action=edit&section=T-3 "Edit Section using Source Editor:
+General Subtable Schema")]
 
 ```lua
 			General = {
@@ -126,7 +131,8 @@ Please also update the corresponding [Codex](/w/Codex "Codex") entry for enemy u
 
 ### Stats Subtable Schema
 
-[[edit source](/w/Module:Enemies/data/doc?action=edit&section=T-4 "Edit section's source code: Stats Subtable Schema")]
+[[edit](/w/Module:Enemies/data/doc?action=edit&section=T-4 "Edit Section using Source Editor:
+Stats Subtable Schema")]
 
 ```lua
 			Stats = {
@@ -159,7 +165,8 @@ Please also update the corresponding [Codex](/w/Codex "Codex") entry for enemy u
 
 #### Attacks Subtable Schema
 
-[[edit source](/w/Module:Enemies/data/doc?action=edit&section=T-5 "Edit section's source code: Attacks Subtable Schema")]
+[[edit](/w/Module:Enemies/data/doc?action=edit&section=T-5 "Edit Section using Source Editor:
+Attacks Subtable Schema")]
 
 ```lua
 				Attacks = {
@@ -225,7 +232,7 @@ local data = {}
 
 local MODULE_LOCALIZATION = mw.site.namespaces[828].name
 
-local COOP_FACTIONS = { 'grineer', 'corpus', 'infestation', 'orokin', 'sentient', 'stalker', 'narmer', 'themurmur', 'techrot', 'scaldra', 'anarchs', 'unaffiliated' }
+local COOP_FACTIONS = { 'grineer', 'corpus', 'infestation', 'orokin', 'sentient', 'stalker', 'narmer', 'themurmur', 'techrot', 'scaldra', 'anarchs', 'sumpdazannah', 'fornaxdrowners', 'unaffiliated' }
 
 local FACTIONS_MAP = {
 	grineer = 'grineer',
@@ -252,6 +259,11 @@ local FACTIONS_MAP = {
 	scaldra = 'scaldra',
 	
 	anarchs = 'anarchs',
+	
+	sumpdazannah = 'sumpdazannah',
+	['Sump Dazannah'] = 'sumpdazannah',
+	fornaxdrowners = 'fornaxdrowners',
+	['Fornax Drowners'] = 'fornaxdrowners',
 	
 	unaffiliated = 'unaffiliated',
 	['duviri'] = 'unaffiliated',

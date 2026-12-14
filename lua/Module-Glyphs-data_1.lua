@@ -1,7 +1,7 @@
 
 -- Search "-- (Letter)" to jump to the start of sections
 -- TODO:
---- Run through Types; 624 are "Uncategorized"
+--- Run through Types; 563 are "Uncategorized"
 --- Add MarketPrice and remaining PromoCode keys
 return {
 	["-Chroma- Prime Partner Glyph"] = {
@@ -461,7 +461,7 @@ return {
 		Image = "AshKogaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageAshDeluxe",
 		Name = "Ash Koga Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Ash Locust Glyph - Bright"] = {
 		CodexSecret = true,
@@ -517,7 +517,7 @@ return {
 		Image = "AshShroudGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageAshDeluxeII",
 		Name = "Ash Shroud Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Ashi Glyph"] = {
 		CodexSecret = true,
@@ -592,7 +592,7 @@ return {
 		Image = "AtlasKarstGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageAtlasDeluxe",
 		Name = "Atlas Karst Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Atlas Poly Glyph"] = {
 		CodexSecret = true,
@@ -837,7 +837,7 @@ return {
 		Image = "BansheeSopranaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageBansheeDeluxe",
 		Name = "Banshee Soprana Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Banshee Threnodia Glyph"] = {
 		CodexSecret = true,
@@ -845,7 +845,7 @@ return {
 		Image = "BansheeThrenodiaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageBansheeDeluxeTwo",
 		Name = "Banshee Threnodia Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Baro Ki'Teer Glyph"] = {
 		CodexSecret = true,
@@ -861,7 +861,7 @@ return {
 		Image = "BaruukDoanGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBaruukDeluxe",
 		Name = "Baruuk Doan Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Baruuk Doan Silhouette Glyph"] = {
 		CodexSecret = true,
@@ -1157,6 +1157,38 @@ return {
 		PromoCode = "Brozime",
 		Type = "Creator Promo"
 	},
+	["Brysko Glyph - Bright"] = {
+		CodexSecret = true,
+		Description = "A glyph depicting Brysko on a bright background.",
+		Image = "BryskoGlyph-Bright.png",
+		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoBright",
+		Name = "Brysko Glyph - Bright",
+		Type = "Warframe - Bright"
+	},
+	["Brysko Glyph - Dark"] = {
+		CodexSecret = true,
+		Description = "A glyph depicting Brysko on a dark background.",
+		Image = "BryskoGlyph-Dark.png",
+		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoDark",
+		Name = "Brysko Glyph - Dark",
+		Type = "Warframe - Dark"
+	},
+	["Brysko Quarryhunter Glyph - Bright"] = {
+		CodexSecret = true,
+		Description = "A glyph depicting Brysko Quarryhunter on a bright background.",
+		Image = "BryskoMeroeGlyph-Bright.png",
+		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoAltBright",
+		Name = "Brysko Quarryhunter Glyph - Bright",
+		Type = "Warframe - Bright"
+	},
+	["Brysko Quarryhunter Glyph - Dark"] = {
+		CodexSecret = true,
+		Description = "A glyph depicting Brysko Quarryhunter on a dark background.",
+		Image = "BryskoQuarryhunterGlyph-Dark.png",
+		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoAltDark",
+		Name = "Brysko Quarryhunter Glyph - Dark",
+		Type = "Warframe - Dark"
+	},
 	["Buddies in Gaming Glyph"] = {
 		CodexSecret = true,
 		Description = "A glyph for your profile featuring two best buds playing games together.",
@@ -1326,7 +1358,7 @@ return {
 		Image = "CalibanOrfeoGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageCalibanDeluxe",
 		Name = "Caliban Orfeo Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Caliban Orfeo in Action Glyph"] = {
 		CodexSecret = true,
@@ -1634,7 +1666,7 @@ return {
 		Image = "ChromaDynastyGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageChromaDeluxe",
 		Name = "Chroma Dynasty Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Chroma Glyph - Bright"] = {
 		CodexSecret = true,
@@ -1682,7 +1714,7 @@ return {
 		Image = "CitrineAphroditaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageCitrineDeluxe",
 		Name = "Citrine Aphrodita Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Citrine Glyph - Bright"] = {
 		CodexSecret = true,
@@ -2956,7 +2988,7 @@ return {
 		Image = "DanteTytonisGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageDanteDeluxe",
 		Name = "Dante Tytonis Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Dante's Delight Glyph"] = {
 		CodexSecret = true,
@@ -3689,7 +3721,7 @@ return {
 		Image = "EmberPyraxisGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageEmberDeluxeII",
 		Name = "Ember Pyraxis Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Ember Vermillion Glyph"] = {
 		CodexSecret = true,
@@ -3697,7 +3729,7 @@ return {
 		Image = "EmberVermillionGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageEmberDeluxe",
 		Name = "Ember Vermillion Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Emovj Glyph"] = {
 		CodexSecret = true,
@@ -3767,7 +3799,7 @@ return {
 		Image = "EquinoxAntonymGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageEquinoxDeluxe",
 		Name = "Equinox Antonym Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Equinox Glyph - Bright"] = {
 		CodexSecret = true,
@@ -4156,7 +4188,7 @@ return {
 		Image = "ExcaliburZatoGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageExcaliburDeluxe",
 		Name = "Excalibur Zato Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Executioner Dok Thul Glyph"] = {
 		CodexSecret = true,
@@ -4556,7 +4588,7 @@ return {
 		Image = "FrostHarkaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageFrostDeluxe",
 		Name = "Frost Harka Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Frost in Action Glyph"] = {
 		CodexSecret = true,
@@ -4673,7 +4705,7 @@ return {
 		Image = "GaraKaleidaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageGaraDeluxe",
 		Name = "Gara Kaleida Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Gara Prime Community Glyph"] = {
 		CodexSecret = true,
@@ -4754,7 +4786,7 @@ return {
 		Image = "GarudaHinsaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageGarudaDeluxe",
 		Name = "Garuda Hinsa Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Garuda Prime Glyph - Bright"] = {
 		CodexSecret = false,
@@ -4818,7 +4850,7 @@ return {
 		Image = "GaussKresnikGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageGaussDeluxe",
 		Name = "Gauss Kresnik Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Gauss Mag Glyph - Bright"] = {
 		CodexSecret = true,
@@ -4842,7 +4874,7 @@ return {
 		Image = "GaussMotoGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageGaussDeluxeII",
 		Name = "Gauss Moto Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Gauss Prime Glyph - Bright"] = {
 		CodexSecret = false,
@@ -5116,7 +5148,7 @@ return {
 		Image = "GrendelTurbisGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageGrendelDeluxeII",
 		Name = "Grendel Turbis Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Grey Kubrow Varna Glyph"] = {
 		CodexSecret = true,
@@ -5286,7 +5318,7 @@ return {
 		Image = "GyreVortengeistGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageGyreDeluxe",
 		Name = "Gyre Vortengeist Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	-- H
 	["H3dsh0t Glyph"] = {
@@ -5380,7 +5412,7 @@ return {
 		Image = "HarrowReliquaryGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageHarrowDeluxe",
 		Name = "Harrow Reliquary Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Harrow Suffragan Glyph - Bright"] = {
 		CodexSecret = true,
@@ -5444,7 +5476,7 @@ return {
 		Image = "HildrynEinheriGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageHildrynDeluxe",
 		Name = "Hildryn Einheri Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Hildryn Glyph - Bright"] = {
 		CodexSecret = true,
@@ -5585,7 +5617,7 @@ return {
 		Image = "HydroidRakkamGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageHydroidDeluxe",
 		Name = "Hydroid Rakkam Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Hydroid Submerged Glyph"] = {
 		CodexSecret = true,
@@ -5734,7 +5766,7 @@ return {
 		Image = "InarosRamsesGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageInarosDeluxe",
 		Name = "Inaros Ramses Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["InexpensiveGamer Glyph"] = {
 		CodexSecret = true,
@@ -5915,7 +5947,7 @@ return {
 		Image = "IvaraSkathiGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageIvaraDeluxe",
 		Name = "Ivara Skathi Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Ivara Zirastra Glyph - Bright"] = {
 		CodexSecret = true,
@@ -6359,7 +6391,7 @@ return {
 		Image = "KhoraUrushuGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageKhoraDeluxe",
 		Name = "Khora Urushu Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Khra Glyph"] = {
 		CodexSecret = false,
@@ -6454,6 +6486,15 @@ return {
 		Name = "Koumei Dice Glyph",
 		Type = "Uncategorized"
 	},
+	["Koumei Enshoujo Glyph"] = {
+		CodexSecret = true,
+		Description = "A glyph depicting Koumei Enshoujo.",
+		ExcludeFromCodex = true,
+		Image = "KoumeiEnshoujoGlyph.png",
+		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageKoumeiDeluxe",
+		Name = "Koumei Enshoujo Glyph",
+		Type = "Deluxe"
+	},
 	["Koumei Glyph - Bright"] = {
 		CodexSecret = true,
 		Description = "A glyph depicting Koumei on a bright background.",
@@ -6543,7 +6584,7 @@ return {
 		Image = "KullervoApostateGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageKullervoDeluxe",
 		Name = "Kullervo Apostate Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Kullervo Glyph - Bright"] = {
 		CodexSecret = true,
@@ -6568,6 +6609,22 @@ return {
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/KullervoActionGlyph",
 		Name = "Kullervo In Action Glyph",
 		Type = "Uncategorized"
+	},
+	["Kullervo Prime Glyph - Bright"] = {
+		CodexSecret = true,
+		Description = "A glyph depicting Kullervo Prime on a bright background.",
+		Image = "KullervoPrimeGlyph-Bright.png",
+		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Primes/ImageKullervoPrimeBright",
+		Name = "Kullervo Prime Glyph - Bright",
+		Type = "Prime - Bright"
+	},
+	["Kullervo Prime Glyph - Dark"] = {
+		CodexSecret = true,
+		Description = "A glyph depicting Kullervo Prime on a dark background.",
+		Image = "KullervoPrimeGlyph-Dark.png",
+		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Primes/ImageKullervoPrimeDark",
+		Name = "Kullervo Prime Glyph - Dark",
+		Type = "Prime - Dark"
 	},
 	["Kullervo Usvah Glyph - Bright"] = {
 		CodexSecret = true,
@@ -6734,7 +6791,7 @@ return {
 		Image = "LavosKhymiaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageLavosDeluxe",
 		Name = "Lavos Khymia Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Lavos Prime Glyph - Bright"] = {
 		CodexSecret = false,
@@ -6971,7 +7028,7 @@ return {
 		Image = "LimboLiminaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageLimboDeluxe",
 		Name = "Limbo Limina Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Limbo Magrite Glyph - Bright"] = {
 		CodexSecret = true,
@@ -7117,7 +7174,7 @@ return {
 		Image = "LokiKnaveGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageLokiDeluxe",
 		Name = "Loki Knave Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Loki Noggle Glyph"] = {
 		CodexSecret = true,
@@ -7413,7 +7470,7 @@ return {
 		Image = "MagPneumaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageMagDeluxe",
 		Name = "Mag Pneuma Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Mag Prime Glyph - Bright"] = {
 		CodexSecret = true,
@@ -7633,7 +7690,7 @@ return {
 		Image = "MesaPresidioGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageGunslingerDeluxe",
 		Name = "Mesa Presidio Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Mesa Prime Glyph - Bright"] = {
 		CodexSecret = false,
@@ -7782,7 +7839,7 @@ return {
 		Image = "MirageOneiroGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageMirageDeluxe",
 		Name = "Mirage Oneiro Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Mirage Prime Glyph - Bright"] = {
 		CodexSecret = false,
@@ -8249,7 +8306,7 @@ return {
 		Image = "NekrosIrkallaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageNekrosDeluxe",
 		Name = "Nekros Irkalla Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Nekros Prime Glyph - Bright"] = {
 		CodexSecret = true,
@@ -8362,7 +8419,7 @@ return {
 		Image = "NezhaEmpyreanGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageNezhaDeluxe",
 		Name = "Nezha Empyrean Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Nezha Glyph - Bright"] = {
 		CodexSecret = true,
@@ -8442,7 +8499,7 @@ return {
 		Image = "NidusPhrykeGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageNidusDeluxe",
 		Name = "Nidus Phryke Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Nidus Phryke Mutation Glyph"] = {
 		CodexSecret = true,
@@ -8589,7 +8646,7 @@ return {
 		Image = "NovaAsuriGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageNovaDeluxe",
 		Name = "Nova Asuri Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Nova Atomica Glyph"] = {
 		CodexSecret = true,
@@ -8598,7 +8655,7 @@ return {
 		Image = "NovaAtomicaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageNovaDeluxeII",
 		Name = "Nova Atomica Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Nova Flux Glyph - Bright"] = {
 		CodexSecret = true,
@@ -8769,7 +8826,7 @@ return {
 		Image = "NyxPasitheaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageNyxDeluxe",
 		Name = "Nyx Pasithea Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Nyx Prime Glyph - Bright"] = {
 		CodexSecret = true,
@@ -8834,7 +8891,7 @@ return {
 		Image = "OberonFeyarchGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageOberonDeluxe",
 		Name = "Oberon Feyarch Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Oberon Glyph - Bright"] = {
 		CodexSecret = true,
@@ -8970,7 +9027,7 @@ return {
 		Image = "OctaviaMaestraGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageOctaviaDeluxe",
 		Name = "Octavia Maestra Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Octavia Prime Glyph - Bright"] = {
 		CodexSecret = true,
@@ -9452,7 +9509,7 @@ return {
 		Image = "ProteaCaladriusGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageProteaDeluxe",
 		Name = "Protea Caladrius Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Protea Caladrius in Action Glyph"] = {
 		CodexSecret = true,
@@ -9603,7 +9660,7 @@ return {
 		Image = "QorvexBasilicaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageQorvexDeluxe",
 		Name = "Qorvex Basilica Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Qorvex Glyph - Bright"] = {
 		CodexSecret = true,
@@ -9882,7 +9939,7 @@ return {
 		Image = "RevenantMephistoGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageRevenantDeluxe",
 		Name = "Revenant Mephisto Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Revenant Prime Glyph - Bright"] = {
 		CodexSecret = false,
@@ -9995,7 +10052,7 @@ return {
 		Image = "RhinoPalatineGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageRhinoDeluxe",
 		Name = "Rhino Palatine Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Rhino Prime Glyph - Bright"] = {
 		CodexSecret = true,
@@ -10314,7 +10371,7 @@ return {
 		Image = "SarynOrphidGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageSarynDeluxe",
 		Name = "Saryn Orphid Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Saryn Prime Glyph - Bright"] = {
 		CodexSecret = true,
@@ -10569,7 +10626,7 @@ return {
 		Image = "SevagothGlaukusGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageSevagothDeluxe",
 		Name = "Sevagoth Glaukus Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Sevagoth Glyph - Bright"] = {
 		CodexSecret = true,
@@ -11397,7 +11454,7 @@ return {
 		Image = "StyanaxTonatiuhGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageStyanaxDeluxe",
 		Name = "Styanax Tonatiuh Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["SummerYuko Glyph"] = {
 		CodexSecret = false,
@@ -12160,7 +12217,7 @@ return {
 		Image = "TitaniaDonannGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageTitaniaDeluxeII",
 		Name = "Titania Donann Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Titania Empress Glyph"] = {
 		CodexSecret = true,
@@ -12169,7 +12226,7 @@ return {
 		Image = "TitaniaEmpressGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageTitaniaDeluxe",
 		Name = "Titania Empress Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Titania Glyph - Bright"] = {
 		CodexSecret = true,
@@ -12373,7 +12430,7 @@ return {
 		Image = "TrinityStregaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageTrinityDeluxe",
 		Name = "Trinity Strega Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Trys_mj Glyph"] = {
 		CodexSecret = true,
@@ -12542,7 +12599,7 @@ return {
 		Image = "ValkyrGersemiGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageValkyrDeluxe",
 		Name = "Valkyr Gersemi Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Valkyr Glyph - Bright"] = {
 		CodexSecret = true,
@@ -12692,7 +12749,7 @@ return {
 		Image = "VaubanCitadelGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageVaubanDeluxe",
 		Name = "Vauban Citadel Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Vauban Esprit Glyph - Bright"] = {
 		CodexSecret = true,
@@ -13050,7 +13107,7 @@ return {
 		Image = "VoltProtoGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageVoltDeluxe",
 		Name = "Volt Proto Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Volt Pulse Glyph - Bright"] = {
 		CodexSecret = true,
@@ -13182,7 +13239,7 @@ return {
 		Image = "VorunaMedeinaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageVorunaDeluxe",
 		Name = "Voruna Medeina Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Voruna Prime Glyph - Bright"] = {
 		CodexSecret = true,
@@ -13595,7 +13652,7 @@ return {
 		Image = "WispSomniumGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageWispDeluxe",
 		Name = "Wisp Somnium Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Wobbzie Glyph"] = {
 		CodexSecret = true,
@@ -13709,7 +13766,7 @@ return {
 		Image = "WukongSamadhiGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageWukongDeluxe",
 		Name = "Wukong Samadhi Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Wukong Samadhi In Action Glyph"] = {
 		CodexSecret = true,
@@ -13769,7 +13826,7 @@ return {
 		Image = "XakuKaguraGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageXakuDeluxe",
 		Name = "Xaku Kagura Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Xaku Kintsu Glyph - Bright"] = {
 		CodexSecret = true,
@@ -13939,7 +13996,7 @@ return {
 		Image = "YareliPandeaGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageYareliDeluxe",
 		Name = "Yareli Pandea Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Yareli Physalia Glyph - Bright"] = {
 		CodexSecret = true,
@@ -14129,7 +14186,7 @@ return {
 		Image = "ZephyrHarrierGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageZephyrDeluxe",
 		Name = "Zephyr Harrier Glyph",
-		Type = "Uncategorized"
+		Type = "Deluxe"
 	},
 	["Zephyr Prime Glyph - Bright"] = {
 		CodexSecret = true,

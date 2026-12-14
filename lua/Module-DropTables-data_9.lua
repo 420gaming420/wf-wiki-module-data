@@ -1096,6 +1096,14 @@ local DropData = {
 			ResourceChance = 7,
 			Resources = { { "Region Resource", "Resource", 100 } } 
 		},
+		["Ancient Thumper"] = {
+			ResourceChance = 100,
+			Resources = {
+				{ "Blattodea Skitter", "Resource", 50 },
+				{ "Mantodea Imperatrix", "Resource", 50 }
+			},
+			Name = "Ancient Thumper"
+		},
 		Angst = {
 			ModChance = 100,
 			Mods = {
@@ -23581,6 +23589,60 @@ local DropData = {
 			},
 			Tier = "Perita",
 			Type = "Assassination"
+		},
+		PeritaConvoy = {
+			Alias = "PeritaConvoy",
+			InternalName = "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy",
+			Link = "Convoy",
+			Name = "Perita Convoy",
+			Rewards = {
+				A = {
+					{"Bits Cache", "Credits", 11.11, 25000}, --5x5000
+					{"Endo", "Resource", 11.11, 1500},
+					{"Coleoptera Lashalus", "Resource", 7.22, 1},
+					{"Coprophage Feaster", "Resource", 7.22, 1},
+					{"Blattodea Skitter", "Resource", 7.22, 1},
+					{"Mantodea Imperatrix", "Resource", 7.22, 1},
+					{"Lith O8", "Relic", 10.0},
+					{"Meso V19", "Relic", 10.0},
+					{"Axi F6", "Relic", 10.0},
+					{"Axi S22", "Relic", 10.0},
+					{"Arcane Glacier", "Arcane", 2.22},
+					{"Arcane Excision", "Arcane", 2.22},
+					{"Primary Darkshot", "Arcane", 2.22},
+					{"Arcane Rapport", "Arcane", 2.22},
+				},
+				B = {
+					{"Endo", "Resource", 9.43, 2500},
+					{"Blattodea Skitter", "Resource", 7.55, 1},
+					{"Mantodea Imperatrix", "Resource", 7.55, 1},
+					{"Apexis Gouger", "Resource", 7.55, 1},
+					{"Vespidae Lashalus", "Resource", 7.55, 1},
+					{"Bits Cache", "Credits", 7.55, 40000}, --4x10000
+					{"Lith O8", "Relic", 5.66},
+					{"Meso V19", "Relic", 5.66},
+					{"Axi F6", "Relic", 5.66},
+					{"Axi S22", "Relic", 5.66},
+					{"Arcane Glacier", "Arcane", 7.55},
+					{"Arcane Excision", "Arcane", 7.55},
+					{"Primary Darkshot", "Arcane", 7.55},
+					{"Arcane Rapport", "Arcane", 7.55},
+				},
+				C = {
+					{"Endo", "Resource", 13.33, 3500},
+					{"Vespidae Lashalus", "Resource", 6.67, 1},
+					{"Lith O8", "Relic", 6.67},
+					{"Meso V19", "Relic", 6.67},
+					{"Neo F6", "Relic", 6.67},
+					{"Axi S22", "Relic", 6.67},
+					{"Arcane Glacier", "Arcane", 13.33},
+					{"Arcane Excision", "Arcane", 13.33},
+					{"Primary Darkshot", "Arcane", 13.33},
+					{"Arcane Rapport", "Arcane", 13.33},
+				},	
+			},
+			Tier = "Perita",
+			Type = "Convoy"
 		},
 		PeritaEngineerDefense = {
 			Alias = "PeritaEngineerDefense",

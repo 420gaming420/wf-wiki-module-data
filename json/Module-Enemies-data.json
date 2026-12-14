@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-08-30T18:56:53.652Z"
+    "converted_at": "2026-12-14T17:01:32.079Z"
   },
   "_comments": "---\tWARFRAME enemy database to be used on the wiki.\n--\t\n--\t@module\t\t\tEnemies/data\n--\t@alias\t\t\tdata\n--\t@attribution\t[[User:FINNER|FINNER]]\n--\t@attribution\t[[User:Cephalon Scientia|Cephalon Scientia]]\n--\t@attribution\tEveryone who contributes to adding new data or updating existing values in database\n---\t@require\t\t[[Module:LuaSerializer]]\n--\t@release\t\tstable\n-- TODO: Since horizontal partitions are accessed programmatically, this means\n-- that this module can be tailored to serve specific user localizations.\n-- All we need to do is to add a locale flag in here set to mw.getCurrentFrame():preprocess('{{int:Custom-lang}}'), \n-- a separate translation table (likely JSON) for mapping canonical internal names to localized names, \n-- and replace the Name key/Trigger key/index key with the localized counterpart.\n-- In theory, any database access by requiring this module should contain the \n-- proper localization based on user's interface language setting.\n-- Defining default metatable values\n\t-- Page title of database\n---\tDefining custom looping behavior with pairs() to iterate over multiple \n--\tpartitions while acting as one database table.\n--\t@function\t\tdata.__pairs\n--\t@param\t\t\t{table} self Table self-reference\n--\t@return\t\t\t{function} Iterator function\n--\t@return\t\t\t{table} Iterator state\n\t\t\t--index = nil,\n\t\t\t--next = nil,\n\t\t\t--inner = nil,\n---\tSupporting indexing by faction name (returns array of enemy entries) or enemy name\n--\t(returns a enemy entry).\n--\t@function\t\tdata.__index\n--\t@param\t\t\t{string} key Index key\n--\t@return\t\t\t{table}\n\t\t-- Indexing by faction\n\t\t-- Indexing by enemy name\n---\tFor changing which type of database to pull data from.\n--\tIf you want to switch to a different database in the same script, must require()\n--\ta new instance of M:Enemies/data.\n--\t@function\t\t__call\n--\t@usage\t\t\trequire('Module:Enemies/data')(true)\n--\t@param\t\t\t{table} args Argument table\n--\t@return\t\t\t{table} Database table\n\t\t-- Define logic for additional named arguments before the return statement\n\t\t-- TODO: We can take advantage of calling a database table by adding additional arguments\n\t\t-- for filtering out content.\n---\tSerializes database tables into a single string with no functions and metatables.\n--\t@function\t\t__tostring\n--\t@return\t\t\t{string} Serialized database",
   "Propaganda Drone": {
@@ -30747,7 +30747,7 @@
       ],
       "Health": 3000,
       "BaseLevel": 1,
-      "SpawnLevel": 50,
+      "SpawnLevel": 30,
       "Affinity": 3500
     }
   },
@@ -31028,7 +31028,7 @@
       ],
       "Health": 1200,
       "BaseLevel": 1,
-      "SpawnLevel": 50,
+      "SpawnLevel": 30,
       "Affinity": 1000
     }
   },
@@ -32268,7 +32268,7 @@
       ],
       "Health": 1200,
       "BaseLevel": 1,
-      "SpawnLevel": 50,
+      "SpawnLevel": 30,
       "Affinity": 1000
     }
   },
@@ -32321,7 +32321,7 @@
       ],
       "Health": 1200,
       "BaseLevel": 1,
-      "SpawnLevel": 50,
+      "SpawnLevel": 30,
       "Affinity": 1000
     }
   },
@@ -33336,7 +33336,7 @@
       "Scans": 1,
       "Image": "Volt_Thumb.png",
       "Name": "Volt Specter",
-      "Faction": "Anarch",
+      "Faction": "Anarchs",
       "Planets": [
         "Earth"
       ],
@@ -33665,7 +33665,7 @@
       "Scans": 1,
       "Image": "Ember_Thumb.png",
       "Name": "Ember Specter",
-      "Faction": "Anarch",
+      "Faction": "Anarchs",
       "Planets": [
         "Jupiter"
       ],
@@ -33988,7 +33988,7 @@
       "Scans": 1,
       "Image": "Mesa_Thumb.png",
       "Name": "Mesa Specter",
-      "Faction": "Anarch",
+      "Faction": "Anarchs",
       "Planets": [
         "Pluto"
       ],
@@ -34287,7 +34287,7 @@
       "Type": "Boss",
       "Scans": 1,
       "Image": "Hunhullus.png",
-      "Name": "Dactolyst",
+      "Name": "Hunhullus",
       "Faction": "Sentient",
       "Planets": [
         "Perita"
@@ -38855,10 +38855,34 @@
   },
   "H-04 Efervon Tank": {
     "General": {
+      "Actor": "",
+      "Description": "",
+      "Missions": [
+        "Assassination",
+        "Victory Plaza"
+      ],
+      "Introduced": "38",
+      "Type": "Boss",
+      "Scans": 3,
+      "Link": "H-04 Efervon Tank",
+      "Name": "H-04 Efervon Tank",
       "Image": "LasrianTank.png",
-      "Faction": "Scaldra"
+      "Abilities": {},
+      "Faction": "Scaldra",
+      "Planets": [
+        "Höllvania"
+      ],
+      "Weapons": {},
+      "InternalName": "/Lotus/Types/Enemies/WF1999Lasrian/LasrianTank/LasrianTankQuestAgent",
+      "CodexSecret": false
     },
-    "Stats": {}
+    "Stats": {
+      "ProcResists": {},
+      "Health": 18000,
+      "BaseLevel": 1,
+      "Armor": 100,
+      "Affinity": 1000
+    }
   },
   "Scaldra Jaeger": {
     "General": {
@@ -39923,6 +39947,375 @@
       "Health": 175,
       "BaseLevel": 1,
       "Armor": 125,
+      "Affinity": -1
+    }
+  },
+  "Ancient Thumper": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "An ancient and powerful machine originally used to crush Lashali-rich sediment. Kigah believes he can control it, but the centuries of lonely toil have made it unpredictable.",
+      "Link": "Ancient Thumper",
+      "Scans": 3,
+      "Type": "Boss",
+      "Image": "AncientThumper.png",
+      "Name": "Ancient Thumper",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/PrimeThumperBoss/HMPrimeThumperBossAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 100,
+      "BaseLevel": 1,
+      "Health": 12500,
+      "Affinity": 0
+    }
+  },
+  "Sump Marauder": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. Shockingly mobile for a heavy-weapons unit, these dangerous berserkers leap into the fray and swing wildly.",
+      "Link": "Sump Marauder",
+      "Scans": 20,
+      "Type": "Melee",
+      "Image": "SumpMarauder.png",
+      "Name": "Sump Marauder",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxHammerLeap/HMTauDaxHammerLeapAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 325,
+      "BaseLevel": 1,
+      "Armor": 150,
+      "EximusHealth": 357,
+      "Affinity": 1500
+    }
+  },
+  "Sump Bushi": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. They are trained in Dax sword technique modified to fit Dazannah devolution and brutality.",
+      "Link": "Sump Bushi",
+      "Scans": 20,
+      "Type": "Melee",
+      "Image": "SumpBushi.png",
+      "Name": "Sump Bushi",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxSwordsman/HMTauDaxSwordsmanAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 175,
+      "BaseLevel": 1,
+      "Armor": 125,
+      "EximusHealth": 268,
+      "Affinity": 50
+    }
+  },
+  "Support Drone": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Link": "Support Drone",
+      "Scans": 20,
+      "Type": "",
+      "Image": "SupportDrone.png",
+      "Name": "Support Drone",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxDrone/HMTauDaxDroneAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 150,
+      "BaseLevel": 1,
+      "Health": 250,
+      "Affinity": 50
+    }
+  },
+  "Sump Arcus": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Link": "Sump Arcus",
+      "Scans": 20,
+      "Type": "Ranged",
+      "Image": "SumpArcus.png",
+      "Name": "Sump Arcus",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxArcherLustratus/HMTauDaxArcherLustratusAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 150,
+      "BaseLevel": 1,
+      "Armor": 35,
+      "EximusHealth": 262,
+      "Affinity": 50
+    }
+  },
+  "Sump Feldsher": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. These field medic warriors are skilled in bloodletting, both to relieve pressure on wounds and to relieve enemies of their lives.",
+      "Link": "Sump Feldsher",
+      "Scans": 15,
+      "Type": "",
+      "Image": "SumpFeldsher.png",
+      "Name": "Sump Feldsher",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxMedic/HMTauDaxMedicAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 20,
+      "BaseLevel": 1,
+      "Health": 75,
+      "Affinity": 75
+    }
+  },
+  "Sump Sandstalker": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. These assassins are specially trained to flank and vulnerable targets and then vanish without a trace.",
+      "Link": "Sump Sandstalker",
+      "Scans": 15,
+      "Type": "",
+      "Image": "SumpSandstalker.png",
+      "Name": "Sump Sandstalker",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxNinja/HMTauDaxNinjaAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 100,
+      "BaseLevel": 1,
+      "Armor": 50,
+      "EximusHealth": 250,
+      "Affinity": 75
+    }
+  },
+  "Salvaged Bolkor": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "Based on the Anarch Bolkor but built, rebuilt, upgraded, and cobbled together into a fittingly brutal craft for the Sump.",
+      "Link": "Salvaged Bolkor",
+      "Scans": 3,
+      "Type": "",
+      "Image": "SalvagedBolkor.png",
+      "Name": "Salvaged Bolkor",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDropship/HMTauDropshipAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 600,
+      "BaseLevel": 1,
+      "Health": 1000,
+      "Affinity": 500
+    }
+  },
+  "Sump Fusilier": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump.",
+      "Link": "Sump Fusilier",
+      "Scans": 20,
+      "Type": "Ranged",
+      "Image": "SumpFusilier.png",
+      "Name": "Sump Fusilier",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxArcher/HMTauDaxArcherAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 100,
+      "BaseLevel": 1,
+      "Armor": 35,
+      "EximusHealth": 250,
+      "Affinity": 50
+    }
+  },
+  "Sump Captor": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Link": "Sump Captor",
+      "Scans": 20,
+      "Type": "Ranged",
+      "Image": "SumpCaptor.png",
+      "Name": "Sump Captor",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/Abductor/HMAbductorAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 150,
+      "BaseLevel": 1,
+      "Health": 5000,
+      "Affinity": 50
+    }
+  },
+  "Sump Breachgunner": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. Shock troopers with overwhelming firepower, these gunners represent some of the most destructive power of the Sump.",
+      "Link": "Sump Breachgunner",
+      "Scans": 5,
+      "Type": "Heavy",
+      "Image": "SumpBreachgunner.png",
+      "Name": "Sump Breachgunner",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxHeavyArchgun/HMTauDaxHeavyArchgunAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 325,
+      "BaseLevel": 1,
+      "Armor": 150,
+      "EximusHealth": 357,
+      "Affinity": 150
+    }
+  },
+  "Drowner Soldato": {
+    "General": {
+      "TileSets": [
+        "Fornax"
+      ],
+      "Description": "Launching plasma attacks directly from their forward appendages, Soldato brings new meaning to the word handgun. As cocky as they are ambitious, they would kill their own if it meant they could get even a second of attention from The Hunra.",
+      "Link": "Drowner Soldato",
+      "Scans": 20,
+      "Type": "Ranged",
+      "Image": "DrownerSoldato.png",
+      "Name": "Drowner Soldato",
+      "Faction": "Fornax Drowners",
+      "Planets": [
+        "Fornax"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauFornax/Sentients/TscSoldato/TscSoldatoAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 25,
+      "BaseLevel": 1,
+      "Health": 175,
+      "Affinity": -1
+    }
+  },
+  "Drowner Aeroglabe": {
+    "General": {
+      "TileSets": [
+        "Fornax"
+      ],
+      "Description": "This Drowner has adapted what was once a protective globe of plasma into an offensive weapon that fires smaller tracking projectiles. The Hunra believes anything that can be a weapon is a weapon, and he commands the Aeroglabe accordingly.",
+      "Link": "Drowner Aeroglabe",
+      "Scans": 5,
+      "Type": "",
+      "Image": "DrownerAeroglabe.png",
+      "Name": "Drowner Aeroglabe",
+      "Faction": "Fornax Drowners",
+      "Planets": [
+        "Fornax"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/TscAerolystAgentB",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 50,
+      "BaseLevel": 1,
+      "Health": 325,
       "Affinity": -1
     }
   },
@@ -42912,7 +43305,7 @@
       "Weapons": [
         ""
       ],
-      "InternalName": "",
+      "InternalName": "/Lotus/Types/NeutralCreatures/Catbrow/CatbrowAgent",
       "Introduced": "18.5"
     },
     "Stats": {

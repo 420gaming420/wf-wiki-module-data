@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons/data/secondary"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons/data/secondary"
-wiki_timestamp: "2026-12-13T11:09:05Z"
+wiki_timestamp: "2026-12-13T20:21:49Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [Secondary Weapons](/w/Secondary_Weapon "Secondary Weapon").
@@ -52,7 +52,7 @@ Thanks, you're awesome!
 * [11 Weapon Data](#Weapon_Data)
 * [12 References](#References)
 
-:   *Last updated: Sun, 13 Dec 2026 11:09:05 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/secondary?diff=0))*
+:   *Last updated: Sun, 13 Dec 2026 20:21:49 +0000 (UTC) by [User:-BH-Queen](/w/User:-BH-Queen?action=edit&redlink=1 "User:-BH-Queen (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/secondary?diff=0))*
 
 ## Horizontal Partitions (and where to update data)
 
@@ -4270,14 +4270,15 @@ return {
 				Multishot = 1,
 				PunchThrough = 0,
 				--Range = 50,
+				ShotSpeed = 5000,
 				ShotType = "Projectile",
-				StatusChance = 0.35 
+				StatusChance = 0.35,
+				Trigger = "Semi-Auto"
 			},
 			{
-				AmmoCost = 0,
+				AmmoCost = 1,
 				AttackIndex = 1,
 				AttackName = "Alt-Fire",
-				BurstCount = 3,
 				BurstDelay = 0.1,
 				BurstReloadDelay = 1,
 				CritChance = 0.2,
@@ -4290,8 +4291,10 @@ return {
 				Multishot = 1,
 				PunchThrough = 0,
 				--Range = 50,
+				ShotSpeed = 60,
 				ShotType = "Projectile",
-				StatusChance = 0.4 
+				StatusChance = 0.4,
+				Trigger = "Mag Burst"
 			},
 			{
 				AmmoCost = 0,
@@ -4327,7 +4330,7 @@ return {
 		Reload = 2,
 		Slot = "Secondary",
 		Traits = { "Tenno" },
-		Trigger = "Auto",
+		Trigger = "Semi-Auto / Mag Burst",
 		Users = { "Brysko" },
 		_IgnoreInMasteryCount = true,
 		_TooltipAttackDisplay = 1 

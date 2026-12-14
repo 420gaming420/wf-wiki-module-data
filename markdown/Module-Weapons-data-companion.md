@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons/data/companion"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons/data/companion"
-wiki_timestamp: "2026-12-13T12:02:55Z"
+wiki_timestamp: "2026-12-13T18:19:54Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [companion](/w/Companion "Companion") [weapons](/w/Weapons "Weapons").
@@ -52,7 +52,7 @@ Thanks, you're awesome!
 * [11 Weapon Data](#Weapon_Data)
 * [12 References](#References)
 
-:   *Last updated: Sun, 13 Dec 2026 12:02:55 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/companion?diff=0))*
+:   *Last updated: Sun, 13 Dec 2026 18:19:54 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/companion?diff=0))*
 
 ## Horizontal Partitions (and where to update data)
 
@@ -2751,7 +2751,7 @@ return {
 		Mastery = 0,
 		MaxRank = 30,
 		Name = "Stena-Zix",
-		Polarities = { "Naramon", "Onmi" },
+		Polarities = { "Naramon", "Omni" },
 		SellPrice = 0,
 		Slot = "Hound",
 		Tradable = 5,

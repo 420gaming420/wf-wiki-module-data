@@ -1,12 +1,12 @@
 ---
 title: "Module:Resources/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Resources/data"
-wiki_timestamp: "2026-12-11T15:02:44Z"
+wiki_timestamp: "2026-12-14T09:50:14Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME") [Resources](/w/Resources "Resources"), items, and components. For blueprints which require resources to be crafted, see [Module:Blueprints/data](/w/Module:Blueprints/data "Module:Blueprints/data").
 
-:   *Last updated: Fri, 11 Dec 2026 15:02:44 +0000 (UTC) by [User:Vetuli](/w/User:Vetuli?action=edit&redlink=1 "User:Vetuli (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Resources/data?diff=0))*
+:   *Last updated: Mon, 14 Dec 2026 09:50:14 +0000 (UTC) by [User:Twilight053](/w/User:Twilight053 "User:Twilight053") ([change log](https://wiki.warframe.com/w/Module:Resources/data?diff=0))*
 
 ## Contents
 
@@ -120,11 +120,11 @@ Checking naming scheme of image names")]
 44. "[Equinox Night Aspect](/w/Equinox_Night_Aspect?action=edit&redlink=1 "Equinox Night Aspect (page does not exist)")": "[AnimaAspect.png](/w/File:AnimaAspect.png "File:AnimaAspect.png")"
 45. "[False Orange Pigment](/w/False_Orange_Pigment "False Orange Pigment")": "[PigmentFalseOrange.png](/w/File:PigmentFalseOrange.png "File:PigmentFalseOrange.png")"
 46. "[Focus](/w/Focus "Focus")": "[FocusLensFocus.png](/w/File:FocusLensFocus.png "File:FocusLensFocus.png")"
-47. "[Fornax Alliance Ace Card](/w/Fornax_Alliance_Ace_Card?action=edit&redlink=1 "Fornax Alliance Ace Card (page does not exist)")": "[FornaxAlliancePortauAce.png](/w/File:FornaxAlliancePortauAce.png "File:FornaxAlliancePortauAce.png")"
-48. "[Fornax Alliance Jack Card](/w/Fornax_Alliance_Jack_Card?action=edit&redlink=1 "Fornax Alliance Jack Card (page does not exist)")": "[FornaxAlliancePortauJack.png](/w/File:FornaxAlliancePortauJack.png "File:FornaxAlliancePortauJack.png")"
-49. "[Fornax Alliance Joker Card](/w/Fornax_Alliance_Joker_Card?action=edit&redlink=1 "Fornax Alliance Joker Card (page does not exist)")": "[FornaxAlliancePortauJoker.png](/w/File:FornaxAlliancePortauJoker.png "File:FornaxAlliancePortauJoker.png")"
-50. "[Fornax Alliance King Card](/w/Fornax_Alliance_King_Card?action=edit&redlink=1 "Fornax Alliance King Card (page does not exist)")": "[FornaxAlliancePortauKing.png](/w/File:FornaxAlliancePortauKing.png "File:FornaxAlliancePortauKing.png")"
-51. "[Fornax Alliance Queen Card](/w/Fornax_Alliance_Queen_Card?action=edit&redlink=1 "Fornax Alliance Queen Card (page does not exist)")": "[FornaxAlliancePortauQueen.png](/w/File:FornaxAlliancePortauQueen.png "File:FornaxAlliancePortauQueen.png")"
+47. "[Fornax Alliance Ace Card](/w/Fornax_Alliance_Ace_Card "Fornax Alliance Ace Card")": "[FornaxAlliancePortauAce.png](/w/File:FornaxAlliancePortauAce.png "File:FornaxAlliancePortauAce.png")"
+48. "[Fornax Alliance Jack Card](/w/Fornax_Alliance_Jack_Card "Fornax Alliance Jack Card")": "[FornaxAlliancePortauJack.png](/w/File:FornaxAlliancePortauJack.png "File:FornaxAlliancePortauJack.png")"
+49. "[Fornax Alliance Joker Card](/w/Fornax_Alliance_Joker_Card "Fornax Alliance Joker Card")": "[FornaxAlliancePortauJoker.png](/w/File:FornaxAlliancePortauJoker.png "File:FornaxAlliancePortauJoker.png")"
+50. "[Fornax Alliance King Card](/w/Fornax_Alliance_King_Card "Fornax Alliance King Card")": "[FornaxAlliancePortauKing.png](/w/File:FornaxAlliancePortauKing.png "File:FornaxAlliancePortauKing.png")"
+51. "[Fornax Alliance Queen Card](/w/Fornax_Alliance_Queen_Card "Fornax Alliance Queen Card")": "[FornaxAlliancePortauQueen.png](/w/File:FornaxAlliancePortauQueen.png "File:FornaxAlliancePortauQueen.png")"
 52. "[Frost Systems](/w/Frost_Systems "Frost Systems")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
 53. "[Gamma Beacon](/w/Gamma_Beacon "Gamma Beacon")": "[NavCodeVayHekB.png](/w/File:NavCodeVayHekB.png "File:NavCodeVayHekB.png")"
 54. "[Garuda Systems](/w/Garuda_Systems "Garuda Systems")": "[Systems.png](/w/File:Systems.png "File:Systems.png")"
@@ -138,7 +138,7 @@ Checking naming scheme of image names")]
 62. "[Harmony Green Pigment](/w/Harmony_Green_Pigment "Harmony Green Pigment")": "[PigmentHarmonyGreen.png](/w/File:PigmentHarmonyGreen.png "File:PigmentHarmonyGreen.png")"
 63. "[Health Restore](/w/Health_Restore "Health Restore")": "[HealthRestore(Large).png](/w/File:HealthRestore(Large).png "File:HealthRestore(Large).png")"
 64. "[Hesperia Brown Pigment](/w/Hesperia_Brown_Pigment "Hesperia Brown Pigment")": "[PigmentHesperiaBrown.png](/w/File:PigmentHesperiaBrown.png "File:PigmentHesperiaBrown.png")"
-65. "[Hive-Drowned Core](/w/Hive-Drowned_Core?action=edit&redlink=1 "Hive-Drowned Core (page does not exist)")": "[HiveDrownedCore.png](/w/File:HiveDrownedCore.png "File:HiveDrownedCore.png")"
+65. "[Hive-Drowned Core](/w/Hive-Drowned_Core "Hive-Drowned Core")": "[HiveDrownedCore.png](/w/File:HiveDrownedCore.png "File:HiveDrownedCore.png")"
 66. "[Höllars](/w/H%C3%B6llars "Höllars")": "[Hollars.png](/w/File:Hollars.png "File:Hollars.png")"
 67. "[Höllvanian Pitchweave Fragment](/w/H%C3%B6llvanian_Pitchweave_Fragment "Höllvanian Pitchweave Fragment")": "[HollvanianPitchweaveFragment.png](/w/File:HollvanianPitchweaveFragment.png "File:HollvanianPitchweaveFragment.png")"
 68. "[Intermission I Cred](/w/Intermission_I_Cred?action=edit&redlink=1 "Intermission I Cred (page does not exist)")": "[NoraCred64.png](/w/File:NoraCred64.png "File:NoraCred64.png")"
@@ -12134,6 +12134,9 @@ local ResourceData = {
 		Link = "Fornax Alliance Ace Card",
 		Name = "Fornax Alliance Ace Card",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Fornax Alliance Joker Card"] = { 
 		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Ballas, known for his inconsistent loyalties, is depicted as the Joker, his face scratched off in scorn.\r\n\r\nLocation: Tau (Fornax)",
@@ -12143,6 +12146,9 @@ local ResourceData = {
 		Link = "Fornax Alliance Joker Card",
 		Name = "Fornax Alliance Joker Card",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Fornax Alliance Jack Card"] = { 
 		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThe first Portau cards were looted from the Dax and defaced, a tradition that continues to this day. Executor Tormis, the first Orokin pioneer to enter Tau, is depicted as the Jack. \r\n\r\nLocation: Tau (Fornax)",
@@ -12152,6 +12158,9 @@ local ResourceData = {
 		Link = "Fornax Alliance Jack Card",
 		Name = "Fornax Alliance Jack Card",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Fornax Alliance Queen Card"] = { 
 		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Nitokh, who aspired to govern Tau as her own, is pictured here as the queen but her visage has long since been scratched away. \r\n\r\nLocation: Tau (Fornax)",
@@ -12161,6 +12170,9 @@ local ResourceData = {
 		Link = "Fornax Alliance Queen Card",
 		Name = "Fornax Alliance Queen Card",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Fornax Alliance King Card"] = { 
 		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThis card features Executor Tuvul, patron of the ill-fated Zariman program, is depicted as the King. \r\n\r\nLocation: Tau (Fornax)",
@@ -12170,6 +12182,9 @@ local ResourceData = {
 		Link = "Fornax Alliance King Card",
 		Name = "Fornax Alliance King Card",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Chips"] = { 
 		Description = "Chips are the most commonly accepted tender in Fornax, proving that The Lastbloom Lounge has cornered the market on trade.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -12179,6 +12194,9 @@ local ResourceData = {
 		Link = "Chips",
 		Name = "Chips",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Chimeric Distillate"] = { 
 		Description = "A rare and sought-after compound that promotes the growth of Sentient neural connections, increasing profundity of thought and individual volition.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -12188,6 +12206,9 @@ local ResourceData = {
 		Link = "Chimeric Distillate",
 		Name = "Chimeric Distillate",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Hive-Drowned Core"] = { 
 		Description = "All that remains of a Sentient who has been lost to the black rain. Visually similar to a regular Sentient core but showing signs of black rain corruption.\r\n\r\nAcquired from Vulchies and Hive-Drowned enemies on Fornax (Tau).",
@@ -12197,6 +12218,9 @@ local ResourceData = {
 		Link = "Hive-Drowned Core",
 		Name = "Hive-Drowned Core",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = true,
 	},
 	["Hydraulystic Fluid"] = { 
 		Description = "Essential for Vehiculyst health, this smooth liquid is prized among the Junkyard denizens. Can be harvested from willing donors or salvaged from the remains of the fallen.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -12206,6 +12230,9 @@ local ResourceData = {
 		Link = "Hydraulystic Fluid",
 		Name = "Hydraulystic Fluid",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Lastbloom Signet"] = { 
 		Description = "An ornamental token issued by the Lastbloom Lounge in commemoration of legendary wins or exceptional performances. Highly prized among the casino elite.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -12215,6 +12242,9 @@ local ResourceData = {
 		Link = "Lastbloom Signet",
 		Name = "Lastbloom Signet",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Sentient Vitalizer"] = { 
 		Description = "The perfect vitality source for the Sentient on the go. Provides a top-up to flagging energy cells. Can easily be jury-rigged into a power source for other projects.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -12224,6 +12254,9 @@ local ResourceData = {
 		Link = "Sentient Vitalizer",
 		Name = "Sentient Vitalizer",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Universal Amniotika"] = { 
 		Description = "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -12233,6 +12266,9 @@ local ResourceData = {
 		Link = "Universal Amniotika",
 		Name = "Universal Amniotika",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Coleoptera Lashalus"] = { 
 		Description = "Once numerous in the oases around Perita’s World-Seeders, these pollinating beetles have all but died out.",
@@ -12242,6 +12278,9 @@ local ResourceData = {
 		Link = "Coleoptera Lashalus",
 		Name = "Coleoptera Lashalus",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Coprophage Feaster"] = { 
 		Description = "These fragrant insects serve a necessary, if disgusting, role in Perita’s ecosystem.",
@@ -12251,6 +12290,9 @@ local ResourceData = {
 		Link = "Coprophage Feaster",
 		Name = "Coprophage Feaster",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Blattodea Skitter"] = { 
 		Description = "Foragers and opportunistic parasites, these pests can survive even the worst Peritan conditions.",
@@ -12260,6 +12302,9 @@ local ResourceData = {
 		Link = "Blattodea Skitter",
 		Name = "Blattodea Skitter",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Mantodea Imperatrix"] = { 
 		Description = "Beautiful but deadly, these monarchs of the Oasis use their raptorial forelegs to disembowel prey and eat it alive.",
@@ -12269,6 +12314,9 @@ local ResourceData = {
 		Link = "Mantodea Imperatrix",
 		Name = "Mantodea Imperatrix",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Apexis Gouger"] = { 
 		Description = "A predatory insect with a disturbing propensity to cut and burrow its way beneath its victim’s skin.",
@@ -12278,6 +12326,9 @@ local ResourceData = {
 		Link = "Apexis Gouger",
 		Name = "Apexis Gouger",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Vespidae Lashalus"] = { 
 		Description = "While territorial and predatory towards most species, these aggressive insects exist in a symbiotic relationship with Perita’s pollinators.",
@@ -12287,6 +12338,9 @@ local ResourceData = {
 		Link = "Vespidae Lashalus",
 		Name = "Vespidae Lashalus",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Anarch Inductor"] = { 
 		Description = "Powerful, if crude, energy filters used in cobbled-together Dazannah technology.",
@@ -12306,6 +12360,7 @@ local ResourceData = {
 		Name = "Distilled Lashali",
 		Type = "Resource",
 		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
 		RetrieverModAble = true,
 	},
 	

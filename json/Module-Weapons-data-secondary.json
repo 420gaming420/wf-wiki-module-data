@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-13T15:44:43.198Z"
+    "converted_at": "2026-12-14T17:01:53.193Z"
   },
   "_comments": "\t\t\t\t--Range = 50,",
   "Castanas": {
@@ -2149,7 +2149,7 @@
       "Tenno"
     ],
     "Accuracy": 16,
-    "Trigger": "Auto",
+    "Trigger": "Semi-Auto / Mag Burst",
     "Magazine": 8,
     "CompatibilityTags": [
       "POWER_WEAPON",
@@ -2164,9 +2164,11 @@
     "AmmoMax": 0,
     "Attacks": [
       {
+        "ShotSpeed": 5000,
         "CritChance": 0.4,
         "StatusChance": 0.35,
         "FireRate": 1.8333,
+        "Trigger": "Semi-Auto",
         "IsSilent": false,
         "MinSpread": 12,
         "AmmoCost": 1,
@@ -2185,16 +2187,17 @@
       },
       {
         "CritChance": 0.2,
-        "BurstCount": 3,
         "FireRate": 4.1667,
         "BurstReloadDelay": 1,
         "AttackIndex": 1,
         "AttackName": "Alt-Fire",
         "ShotType": "Projectile",
         "CritMultiplier": 1.8,
+        "Trigger": "Mag Burst",
         "BurstDelay": 0.1,
-        "AmmoCost": 0,
+        "AmmoCost": 1,
         "MaxSpread": 0.5,
+        "ShotSpeed": 60,
         "Multishot": 1,
         "MinSpread": 12,
         "PunchThrough": 0,

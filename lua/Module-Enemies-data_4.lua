@@ -21,7 +21,7 @@ local data = {}
 
 local MODULE_LOCALIZATION = mw.site.namespaces[828].name
 
-local COOP_FACTIONS = { 'grineer', 'corpus', 'infestation', 'orokin', 'sentient', 'stalker', 'narmer', 'themurmur', 'techrot', 'scaldra', 'anarchs', 'unaffiliated' }
+local COOP_FACTIONS = { 'grineer', 'corpus', 'infestation', 'orokin', 'sentient', 'stalker', 'narmer', 'themurmur', 'techrot', 'scaldra', 'anarchs', 'sumpdazannah', 'fornaxdrowners', 'unaffiliated' }
 
 local FACTIONS_MAP = {
 	grineer = 'grineer',
@@ -48,6 +48,11 @@ local FACTIONS_MAP = {
 	scaldra = 'scaldra',
 	
 	anarchs = 'anarchs',
+	
+	sumpdazannah = 'sumpdazannah',
+	['Sump Dazannah'] = 'sumpdazannah',
+	fornaxdrowners = 'fornaxdrowners',
+	['Fornax Drowners'] = 'fornaxdrowners',
 	
 	unaffiliated = 'unaffiliated',
 	['duviri'] = 'unaffiliated',

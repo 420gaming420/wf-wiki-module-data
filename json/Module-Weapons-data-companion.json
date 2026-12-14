@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-13T15:44:40.561Z"
+    "converted_at": "2026-12-14T17:01:50.556Z"
   },
   "_comments": "\t------------------------------------Robotic-------------------------------------\n\t------------------------------------Hound---------------------------------------\n\t------------------------------------Beasts---------------------------------------",
   "Sunika Claws": {
@@ -1744,7 +1744,7 @@
     "Introduced": "45",
     "Polarities": [
       "Naramon",
-      "Onmi"
+      "Omni"
     ],
     "InternalName": "/Lotus/Powersuits/Brysko/Hound/BryskoHoundWeapon",
     "Link": "Laika",

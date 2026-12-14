@@ -766,12 +766,45 @@ local Data = {
 		}
 	},
 	["Rakhali's Cavalry"]={
+		ins={
+			{name='RAKHALIS_CHARGE', cont=Tooltips.full("Rakhali's Charge", 'Mods')..'?', type='checkbox'}
+		},
 		outs={
 			{Tooltips.full('Viral', 'DamageTypes')..' damage:', {expr='STR 30000 %of', suff='/0.15s'}},
 			{'Defense Reduction to Doomed enemies:', {expr='STR 35 %of 100 min', suff='%/0.15s', fmt='2dec'}},
-			{'Charge duration:', {name='RAKHALIS_CAVALRY_DUR', expr='DUR 3 %of', suff='s', fmt='2dec'}},
+			{'Charge duration:',
+				{name='RAKHALIS_CAVALRY_DUR', expr='0 DUR 3 %of RAKHALIS_CHARGE if', suff='s', fmt='2dec'}
+			},
 			{'Charge length:', {expr='RAKHALIS_CAVALRY_DUR 15 *', suff='m', fmt='1dec'}},
-			{Tooltips.full('Energy', 'Stats')..' cost:', {expr='100 COST *', fmt='2dec'}}
+			{Tooltips.full('Health', 'Stats')..' bonus:',
+				{
+					name='RAKHALIS_CHARGE_HEALTH',
+					expr='STR 15 %of 0 RAKHALIS_CHARGE if',
+					suff='%/kill',
+					fmt='2dec'
+				}
+			},
+			{'Maximum '..Tooltips.full('Health', 'Stats')..' bonus:',
+				{expr='15 RAKHALIS_CHARGE_HEALTH *', suff='%/15 kills', fmt='2dec'}
+			},
+			{'[[Life Steal]] bonus:',
+				{
+					name='RAKHALIS_CHARGE_LIFESTEAL',
+					expr='STR 0.5 %of 0 RAKHALIS_CHARGE if',
+					suff='%/kill',
+					fmt='3dec'
+				}
+			},
+			{'Maximum [[Life Steal]] bonus:',
+				{expr='15 RAKHALIS_CHARGE_LIFESTEAL *', suff='%/15 kills', fmt='2dec'}
+			},
+			{"Rakhali's Charge stack duration:",
+				{expr='DUR 30 %of 0 RAKHALIS_CHARGE if', suff='s', fmt='2dec'}
+			},
+			{Tooltips.full('Energy', 'Stats')..' cost:', {expr='100 COST *', fmt='2dec'}},
+			{Tooltips.full('Energy', 'Stats')..' drain:',
+				{expr='3 DRAIN * 0 RAKHALIS_CHARGE if', suff='/s', fmt='2dec'}
+			}
 		}
 	},
 	-- Dante
@@ -1438,6 +1471,7 @@ local Data = {
 	['Redline']={
 		ins={
 			{name='GAUSS_BATTERY', cont='[[Gauss/Abilities/Passive|Battery]] level:', type='range-R', min='0', max='100', value='0'},
+			{name='REDLINE_BARRAGE', cont=Tooltips.full('Redline Barrage', 'Mods')..'?', type='checkbox'}
 		},
 		outs={
 			{'Bolt '..Tooltips.full('Impact', 'DamageTypes')..' and '..Tooltips.full('Puncture', 'DamageTypes')..' damage:', {expr='STR 400 %of'}},
@@ -1467,7 +1501,19 @@ local Data = {
 					suff='%', fmt='2dec'
 				}
 			},
-			{Tooltips.full('Energy', 'Stats')..' cost:', {expr='100 COST *', fmt='2dec'}}
+			{'Missile '..Tooltips.full('Electricity', 'DamageTypes')..' damage:',
+				{expr='STR 400 %of 0 REDLINE_BARRAGE if'}
+			},
+			{'Missile '..Tooltips.full('Status Chance', 'Stats')..':',
+				{expr='STR 100 %of 0 REDLINE_BARRAGE if', suff='%', fmt='2dec'}
+			},
+			{'Maximum missile count:', {expr='STR 35 %of floor 0 REDLINE_BARRAGE if'}},
+			{'Missiles gained passively:', {expr='STR 1 %of 0 REDLINE_BARRAGE if', suff='/s', fmt='2dec'}},
+			{'Missiles gained via '..Tooltips.full('Mach Rush', 'Ability')..':',
+				{expr='STR 2 %of 0 REDLINE_BARRAGE if', suff='/enemy', fmt='2dec'}
+			},
+			{Tooltips.full('Energy', 'Stats')..' cost:', {expr='100 COST *', fmt='2dec'}},
+			{'Missile tap-launch '..Tooltips.full('Energy', 'Stats')..' cost:', {expr='10 COST *', fmt='2dec'}}
 		}
 	},
 	-- Grendel
@@ -2008,18 +2054,48 @@ local Data = {
 			{name='FACTION_DMG_MOD', cont='[[Faction damage]] modifier:', type='number', default='100'},
 			{name='BLAST_RADIUS_MOD', cont='[[Blast Radius]] modifier:', default='0'},
 			{name='JUDGMENT_DEBUFF', cont='Enemy has [[Jade/Abilities/Passive|Judgment]]?', type='checkbox'},
+			{name='BLAZING_GLORY', cont=Tooltips.full('Blazing Glory', 'Mods')..'?', type='checkbox'}
 		},
 		outs={
-			{'Primary fire base '..Tooltips.full('Heat', 'DamageTypes')..' damage:', {name='GLORY_BASE_DMG', expr='FACTION_DMG_MOD WEAPON_DMG_MOD STR 150 %of %of %of'}},
-			{'Primary fire elemental damage:', {name='GLORY_ELEMENT_DMG', expr='ELEMENT_DMG_MOD GLORY_BASE_DMG %of'}},
-			{'Primary fire total damage:', {expr='GLORY_BASE_DMG GLORY_ELEMENT_DMG + 1.5 1 JUDGMENT_DEBUFF if *'}},
-			{'Detonation base '..Tooltips.full('Heat', 'DamageTypes')..' damage:', {name='GLORY_DETONATION_BASE_DMG', expr='FACTION_DMG_MOD STR 1500 %of %of'}},
-			{'Detonation elemental damage:', {name='GLORY_DETONATION_ELEMENT_DMG', expr='ELEMENT_DMG_MOD GLORY_DETONATION_BASE_DMG %of'}},
-			{'Detonation total damage:', {expr='GLORY_DETONATION_BASE_DMG GLORY_DETONATION_ELEMENT_DMG + 1.5 1 JUDGMENT_DEBUFF if *'}},
-			{Tooltips.full('Damage Reduction', 'Stats')..':', {expr='STR 35 %of 50 min', suff='%'}},
-			{'Glory blast radius:', {expr='RNG BLAST_RADIUS_MOD + 2 %of', suff='m', fmt='1dec'}},
+			{Tooltips.full('Glory', 'Weapons')..' Primary Fire damage:',
+				{
+					expr=[[
+						FACTION_DMG_MOD WEAPON_DMG_MOD STR
+						150 %of %of %of
+						dupe ELEMENT_DMG_MOD %of +
+						1.5 1 JUDGMENT_DEBUFF if *
+						]]
+				}
+			},
+			{'Detonation damage:',
+				{
+					expr=[[
+						FACTION_DMG_MOD STR
+						1500 %of %of
+						dupe ELEMENT_DMG_MOD +
+						1.5 1 JUDGMENT_DEBUFF if *
+						]]
+				}
+			},
+			{Tooltips.full('Damage Reduction', 'Stats')..':', {expr='STR 35 %of 50 min', suff='%', fmt='2dec'}},
+			{'Primary fire blast radius:', {expr='RNG BLAST_RADIUS_MOD + 2 %of', suff='m', fmt='1dec'}},
 			{'Detonation radius:', {expr='RNG 4 %of', suff='m', fmt='1dec'}},
 			{'Empowered detonation radius:', {expr='RNG 6 %of', suff='m', fmt='1dec'}},
+			{'Melee '..Tooltips.full('Heat', 'DamageTypes')..' bonus:',
+				{
+					expr='STR 10 %of 250 min 0 BLAZING_GLORY if',
+					suff='%/'..Tooltips.full('Glory', 'Weapons')..' kill',
+					fmt='2dec'
+				}
+			},
+			{Tooltips.full('Glory', 'Weapons')..' '..Tooltips.full('Fire Rate', 'Stats')..' bonus:',
+				{
+					expr='STR 10 %of 250 min 0 BLAZING_GLORY if',
+					suff='%/Melee kill',
+					fmt='2dec'
+				}
+			},
+			{'Blazing Glory duration:', {expr='DUR 25 %of 0 BLAZING_GLORY if', suff='s', fmt='2dec'}},
 			{'Cast '..Tooltips.full('Energy', 'Stats')..' cost:', {expr='25 COST *', fmt='2dec'}},
 			{'Detonation '..Tooltips.full('Energy', 'Stats')..' cost:', {expr='25 COST *', fmt='2dec'}},
 			{Tooltips.full('Energy', 'Stats')..' drain:', {expr='5 DRAIN *', suff='/s', fmt='2dec'}}

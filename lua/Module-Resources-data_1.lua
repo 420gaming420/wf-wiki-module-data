@@ -11893,6 +11893,9 @@ local ResourceData = {
 		Link = "Fornax Alliance Ace Card",
 		Name = "Fornax Alliance Ace Card",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Fornax Alliance Joker Card"] = { 
 		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Ballas, known for his inconsistent loyalties, is depicted as the Joker, his face scratched off in scorn.\r\n\r\nLocation: Tau (Fornax)",
@@ -11902,6 +11905,9 @@ local ResourceData = {
 		Link = "Fornax Alliance Joker Card",
 		Name = "Fornax Alliance Joker Card",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Fornax Alliance Jack Card"] = { 
 		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThe first Portau cards were looted from the Dax and defaced, a tradition that continues to this day. Executor Tormis, the first Orokin pioneer to enter Tau, is depicted as the Jack. \r\n\r\nLocation: Tau (Fornax)",
@@ -11911,6 +11917,9 @@ local ResourceData = {
 		Link = "Fornax Alliance Jack Card",
 		Name = "Fornax Alliance Jack Card",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Fornax Alliance Queen Card"] = { 
 		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Nitokh, who aspired to govern Tau as her own, is pictured here as the queen but her visage has long since been scratched away. \r\n\r\nLocation: Tau (Fornax)",
@@ -11920,6 +11929,9 @@ local ResourceData = {
 		Link = "Fornax Alliance Queen Card",
 		Name = "Fornax Alliance Queen Card",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Fornax Alliance King Card"] = { 
 		Description = "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThis card features Executor Tuvul, patron of the ill-fated Zariman program, is depicted as the King. \r\n\r\nLocation: Tau (Fornax)",
@@ -11929,6 +11941,9 @@ local ResourceData = {
 		Link = "Fornax Alliance King Card",
 		Name = "Fornax Alliance King Card",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Chips"] = { 
 		Description = "Chips are the most commonly accepted tender in Fornax, proving that The Lastbloom Lounge has cornered the market on trade.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -11938,6 +11953,9 @@ local ResourceData = {
 		Link = "Chips",
 		Name = "Chips",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Chimeric Distillate"] = { 
 		Description = "A rare and sought-after compound that promotes the growth of Sentient neural connections, increasing profundity of thought and individual volition.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -11947,6 +11965,9 @@ local ResourceData = {
 		Link = "Chimeric Distillate",
 		Name = "Chimeric Distillate",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Hive-Drowned Core"] = { 
 		Description = "All that remains of a Sentient who has been lost to the black rain. Visually similar to a regular Sentient core but showing signs of black rain corruption.\r\n\r\nAcquired from Vulchies and Hive-Drowned enemies on Fornax (Tau).",
@@ -11956,6 +11977,9 @@ local ResourceData = {
 		Link = "Hive-Drowned Core",
 		Name = "Hive-Drowned Core",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = true,
 	},
 	["Hydraulystic Fluid"] = { 
 		Description = "Essential for Vehiculyst health, this smooth liquid is prized among the Junkyard denizens. Can be harvested from willing donors or salvaged from the remains of the fallen.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -11965,6 +11989,9 @@ local ResourceData = {
 		Link = "Hydraulystic Fluid",
 		Name = "Hydraulystic Fluid",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Lastbloom Signet"] = { 
 		Description = "An ornamental token issued by the Lastbloom Lounge in commemoration of legendary wins or exceptional performances. Highly prized among the casino elite.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -11974,6 +12001,9 @@ local ResourceData = {
 		Link = "Lastbloom Signet",
 		Name = "Lastbloom Signet",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Sentient Vitalizer"] = { 
 		Description = "The perfect vitality source for the Sentient on the go. Provides a top-up to flagging energy cells. Can easily be jury-rigged into a power source for other projects.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -11983,6 +12013,9 @@ local ResourceData = {
 		Link = "Sentient Vitalizer",
 		Name = "Sentient Vitalizer",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Universal Amniotika"] = { 
 		Description = "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
@@ -11992,6 +12025,9 @@ local ResourceData = {
 		Link = "Universal Amniotika",
 		Name = "Universal Amniotika",
 		Type = "Resource",
+		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Coleoptera Lashalus"] = { 
 		Description = "Once numerous in the oases around Perita’s World-Seeders, these pollinating beetles have all but died out.",
@@ -12001,6 +12037,9 @@ local ResourceData = {
 		Link = "Coleoptera Lashalus",
 		Name = "Coleoptera Lashalus",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Coprophage Feaster"] = { 
 		Description = "These fragrant insects serve a necessary, if disgusting, role in Perita’s ecosystem.",
@@ -12010,6 +12049,9 @@ local ResourceData = {
 		Link = "Coprophage Feaster",
 		Name = "Coprophage Feaster",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Blattodea Skitter"] = { 
 		Description = "Foragers and opportunistic parasites, these pests can survive even the worst Peritan conditions.",
@@ -12019,6 +12061,9 @@ local ResourceData = {
 		Link = "Blattodea Skitter",
 		Name = "Blattodea Skitter",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Mantodea Imperatrix"] = { 
 		Description = "Beautiful but deadly, these monarchs of the Oasis use their raptorial forelegs to disembowel prey and eat it alive.",
@@ -12028,6 +12073,9 @@ local ResourceData = {
 		Link = "Mantodea Imperatrix",
 		Name = "Mantodea Imperatrix",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Apexis Gouger"] = { 
 		Description = "A predatory insect with a disturbing propensity to cut and burrow its way beneath its victim’s skin.",
@@ -12037,6 +12085,9 @@ local ResourceData = {
 		Link = "Apexis Gouger",
 		Name = "Apexis Gouger",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Vespidae Lashalus"] = { 
 		Description = "While territorial and predatory towards most species, these aggressive insects exist in a symbiotic relationship with Perita’s pollinators.",
@@ -12046,6 +12097,9 @@ local ResourceData = {
 		Link = "Vespidae Lashalus",
 		Name = "Vespidae Lashalus",
 		Type = "Resource",
+		ResourceBoostAble = false,
+		ResourceDropChanceBoostAble = false,
+		RetrieverModAble = false,
 	},
 	["Anarch Inductor"] = { 
 		Description = "Powerful, if crude, energy filters used in cobbled-together Dazannah technology.",
@@ -12065,6 +12119,7 @@ local ResourceData = {
 		Name = "Distilled Lashali",
 		Type = "Resource",
 		ResourceBoostAble = true,
+		ResourceDropChanceBoostAble = true,
 		RetrieverModAble = true,
 	},
 	

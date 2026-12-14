@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-11T17:49:45.422Z"
+    "converted_at": "2026-12-14T17:01:45.287Z"
   },
   "_comments": "-- For images that are shared between multiple resources; these would not have\n-- their own article on the wiki and will be used in crafting requirement tables.\n-- Generic blueprints will be ignored for now as their images are not used in crafting \n-- requirement tables.\n\t-- first used by Xoris\n\t-- trick for Miter and Shedu\n\t-- trick for Miter\n\t-- a resource in crafting the weapon Pathocyst\n\t\t--InternalName = \"/Lotus/Types/Restoratives/Consumable/XXX\",\n\t\t--Amount = { 1, 1 },\n\t\t-- Rarity = \"Common\",\n\t\t-- Rarity = \"Uncommon\",\n\t\t--Rarity = \"Rare\"\n\t---1999 start\n\t--- 1999 end\n\t-- Jade Shadows: Constellations --\n\t-- Epoch Operation: Taubound --\n\t-- Redirecting o to ö",
   "GenericComponents": {
@@ -837,13 +837,16 @@
       "Link": "Eidolon Lens"
     },
     "Coprophage Feaster": {
-      "Image": "CoprophageFeaster.png",
-      "Description": "These fragrant insects serve a necessary, if disgusting, role in Perita’s ecosystem.",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "These fragrant insects serve a necessary, if disgusting, role in Perita’s ecosystem.",
+      "Link": "Coprophage Feaster",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "CoprophageFeaster.png",
       "Name": "Coprophage Feaster",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionB",
-      "Link": "Coprophage Feaster"
+      "ResourceBoostAble": false
     },
     "Vega Toroid": {
       "RetrieverModAble": true,
@@ -1872,13 +1875,16 @@
       "Link": "Archwing Launcher"
     },
     "Hydraulystic Fluid": {
-      "Image": "HydraulysticFluid.png",
-      "Description": "Essential for Vehiculyst health, this smooth liquid is prized among the Junkyard denizens. Can be harvested from willing donors or salvaged from the remains of the fallen.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
-      "Introduced": "45",
+      "RetrieverModAble": true,
       "Type": "Resource",
+      "Description": "Essential for Vehiculyst health, this smooth liquid is prized among the Junkyard denizens. Can be harvested from willing donors or salvaged from the remains of the fallen.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Link": "Hydraulystic Fluid",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "HydraulysticFluid.png",
       "Name": "Hydraulystic Fluid",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
-      "Link": "Hydraulystic Fluid"
+      "ResourceBoostAble": true
     },
     "Potent Pherliac Pods": {
       "Image": "PherliacPods.png",
@@ -1912,13 +1918,16 @@
       "Link": "Mirewinder Bait"
     },
     "Hive-Drowned Core": {
-      "Image": "HiveDrownedCore.png",
-      "Description": "All that remains of a Sentient who has been lost to the black rain. Visually similar to a regular Sentient core but showing signs of black rain corruption.\r\n\r\nAcquired from Vulchies and Hive-Drowned enemies on Fornax (Tau).",
-      "Introduced": "45",
+      "RetrieverModAble": true,
       "Type": "Resource",
+      "Description": "All that remains of a Sentient who has been lost to the black rain. Visually similar to a regular Sentient core but showing signs of black rain corruption.\r\n\r\nAcquired from Vulchies and Hive-Drowned enemies on Fornax (Tau).",
+      "Link": "Hive-Drowned Core",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "HiveDrownedCore.png",
       "Name": "Hive-Drowned Core",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
-      "Link": "Hive-Drowned Core"
+      "ResourceBoostAble": true
     },
     "Sentirum": {
       "RetrieverModAble": true,
@@ -2419,6 +2428,7 @@
       "Type": "Resource",
       "Description": "Nutrient-rich sediment from Perita dissolved into a concentrated solution.\r\n\r\nLocation: Perita Missions (Tau)",
       "Link": "Distilled Lashali",
+      "ResourceDropChanceBoostAble": true,
       "Image": "DistilledLashali.png",
       "Name": "Distilled Lashali",
       "Introduced": "45",
@@ -2444,22 +2454,28 @@
       "Link": "Specter Regiment"
     },
     "Vespidae Lashalus": {
-      "Image": "VespidaeLashalus.png",
-      "Description": "While territorial and predatory towards most species, these aggressive insects exist in a symbiotic relationship with Perita’s pollinators.",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "While territorial and predatory towards most species, these aggressive insects exist in a symbiotic relationship with Perita’s pollinators.",
+      "Link": "Vespidae Lashalus",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "VespidaeLashalus.png",
       "Name": "Vespidae Lashalus",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionF",
-      "Link": "Vespidae Lashalus"
+      "ResourceBoostAble": false
     },
     "Apexis Gouger": {
-      "Image": "ApexisGouger.png",
-      "Description": "A predatory insect with a disturbing propensity to cut and burrow its way beneath its victim’s skin.",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "A predatory insect with a disturbing propensity to cut and burrow its way beneath its victim’s skin.",
+      "Link": "Apexis Gouger",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "ApexisGouger.png",
       "Name": "Apexis Gouger",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionE",
-      "Link": "Apexis Gouger"
+      "ResourceBoostAble": false
     },
     "Haav": {
       "RetrieverModAble": false,
@@ -2537,13 +2553,16 @@
       "Link": "Credit Booster"
     },
     "Coleoptera Lashalus": {
-      "Image": "ColeopteraLashalus.png",
-      "Description": "Once numerous in the oases around Perita’s World-Seeders, these pollinating beetles have all but died out.",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "Once numerous in the oases around Perita’s World-Seeders, these pollinating beetles have all but died out.",
+      "Link": "Coleoptera Lashalus",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "ColeopteraLashalus.png",
       "Name": "Coleoptera Lashalus",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionA",
-      "Link": "Coleoptera Lashalus"
+      "ResourceBoostAble": false
     },
     "Amethyst Antitoxin": {
       "Type": "Gear",
@@ -2556,22 +2575,28 @@
       "Link": "Antitoxin (Gear)#Amethyst"
     },
     "Universal Amniotika": {
-      "Image": "UniversalAmniotika.png",
-      "Description": "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
-      "Introduced": "45",
+      "RetrieverModAble": true,
       "Type": "Resource",
+      "Description": "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Link": "Universal Amniotika",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "UniversalAmniotika.png",
       "Name": "Universal Amniotika",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
-      "Link": "Universal Amniotika"
+      "ResourceBoostAble": true
     },
     "Sentient Vitalizer": {
-      "Image": "SentientVitalizer.png",
-      "Description": "The perfect vitality source for the Sentient on the go. Provides a top-up to flagging energy cells. Can easily be jury-rigged into a power source for other projects.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
-      "Introduced": "45",
+      "RetrieverModAble": true,
       "Type": "Resource",
+      "Description": "The perfect vitality source for the Sentient on the go. Provides a top-up to flagging energy cells. Can easily be jury-rigged into a power source for other projects.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Link": "Sentient Vitalizer",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "SentientVitalizer.png",
       "Name": "Sentient Vitalizer",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
-      "Link": "Sentient Vitalizer"
+      "ResourceBoostAble": true
     },
     "Kubrow Egg": {
       "Image": "KubrowEgg.png",
@@ -2717,13 +2742,16 @@
       "Link": "Umbra Forma"
     },
     "Chimeric Distillate": {
-      "Image": "ChimericDistillate.png",
-      "Description": "A rare and sought-after compound that promotes the growth of Sentient neural connections, increasing profundity of thought and individual volition.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
-      "Introduced": "45",
+      "RetrieverModAble": true,
       "Type": "Resource",
+      "Description": "A rare and sought-after compound that promotes the growth of Sentient neural connections, increasing profundity of thought and individual volition.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Link": "Chimeric Distillate",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "ChimericDistillate.png",
       "Name": "Chimeric Distillate",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
-      "Link": "Chimeric Distillate"
+      "ResourceBoostAble": true
     },
     "Severed Bile Sac": {
       "RetrieverModAble": false,
@@ -2820,13 +2848,16 @@
       "HelminthCost": 250
     },
     "Fornax Alliance King Card": {
-      "Image": "FornaxAlliancePortauKing.png",
-      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThis card features Executor Tuvul, patron of the ill-fated Zariman program, is depicted as the King. \r\n\r\nLocation: Tau (Fornax)",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThis card features Executor Tuvul, patron of the ill-fated Zariman program, is depicted as the King. \r\n\r\nLocation: Tau (Fornax)",
+      "Link": "Fornax Alliance King Card",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "FornaxAlliancePortauKing.png",
       "Name": "Fornax Alliance King Card",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagKing",
-      "Link": "Fornax Alliance King Card"
+      "ResourceBoostAble": false
     },
     "7 Day Mod Drop Chance Booster": {
       "Type": "Booster",
@@ -2882,13 +2913,16 @@
       "BuildPrice": 1000
     },
     "Fornax Alliance Queen Card": {
-      "Image": "FornaxAlliancePortauQueen.png",
-      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Nitokh, who aspired to govern Tau as her own, is pictured here as the queen but her visage has long since been scratched away. \r\n\r\nLocation: Tau (Fornax)",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Nitokh, who aspired to govern Tau as her own, is pictured here as the queen but her visage has long since been scratched away. \r\n\r\nLocation: Tau (Fornax)",
+      "Link": "Fornax Alliance Queen Card",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "FornaxAlliancePortauQueen.png",
       "Name": "Fornax Alliance Queen Card",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagQueen",
-      "Link": "Fornax Alliance Queen Card"
+      "ResourceBoostAble": false
     },
     "Neural Sensors": {
       "RetrieverModAble": true,
@@ -2951,22 +2985,28 @@
       "Link": "Lua Lens"
     },
     "Fornax Alliance Jack Card": {
-      "Image": "FornaxAlliancePortauJack.png",
-      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThe first Portau cards were looted from the Dax and defaced, a tradition that continues to this day. Executor Tormis, the first Orokin pioneer to enter Tau, is depicted as the Jack. \r\n\r\nLocation: Tau (Fornax)",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nThe first Portau cards were looted from the Dax and defaced, a tradition that continues to this day. Executor Tormis, the first Orokin pioneer to enter Tau, is depicted as the Jack. \r\n\r\nLocation: Tau (Fornax)",
+      "Link": "Fornax Alliance Jack Card",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "FornaxAlliancePortauJack.png",
       "Name": "Fornax Alliance Jack Card",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJack",
-      "Link": "Fornax Alliance Jack Card"
+      "ResourceBoostAble": false
     },
     "Fornax Alliance Joker Card": {
-      "Image": "FornaxAlliancePortauJoker.png",
-      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Ballas, known for his inconsistent loyalties, is depicted as the Joker, his face scratched off in scorn.\r\n\r\nLocation: Tau (Fornax)",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nExecutor Ballas, known for his inconsistent loyalties, is depicted as the Joker, his face scratched off in scorn.\r\n\r\nLocation: Tau (Fornax)",
+      "Link": "Fornax Alliance Joker Card",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "FornaxAlliancePortauJoker.png",
       "Name": "Fornax Alliance Joker Card",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagJoker",
-      "Link": "Fornax Alliance Joker Card"
+      "ResourceBoostAble": false
     },
     "Spring Popper": {
       "RetrieverModAble": false,
@@ -6333,13 +6373,16 @@
       "Link": "Synthula"
     },
     "Fornax Alliance Ace Card": {
-      "Image": "FornaxAlliancePortauAce.png",
-      "Description": "The Ace of Moons. Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nLocation: Tau (Fornax)",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "The Ace of Moons. Members of the Fornax Alliance will flash a Portau card bearing their mark to show they can be trusted. Trade with Garvon to earn Fornax Alliance Standing.\r\n\r\nLocation: Tau (Fornax)",
+      "Link": "Fornax Alliance Ace Card",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "FornaxAlliancePortauAce.png",
       "Name": "Fornax Alliance Ace Card",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagAce",
-      "Link": "Fornax Alliance Ace Card"
+      "ResourceBoostAble": false
     },
     "Mawfish": {
       "RetrieverModAble": true,
@@ -6957,13 +7000,16 @@
       "Link": "Gammacor Incarnon Genesis"
     },
     "Blattodea Skitter": {
-      "Image": "BlattodeaSkitter.png",
-      "Description": "Foragers and opportunistic parasites, these pests can survive even the worst Peritan conditions.",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "Foragers and opportunistic parasites, these pests can survive even the worst Peritan conditions.",
+      "Link": "Blattodea Skitter",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "BlattodeaSkitter.png",
       "Name": "Blattodea Skitter",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionC",
-      "Link": "Blattodea Skitter"
+      "ResourceBoostAble": false
     },
     "Brickie": {
       "RetrieverModAble": true,
@@ -8753,13 +8799,16 @@
       "ResourceBoostAble": true
     },
     "Lastbloom Signet": {
-      "Image": "LastbloomSignet.png",
-      "Description": "An ornamental token issued by the Lastbloom Lounge in commemoration of legendary wins or exceptional performances. Highly prized among the casino elite.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
-      "Introduced": "45",
+      "RetrieverModAble": true,
       "Type": "Resource",
+      "Description": "An ornamental token issued by the Lastbloom Lounge in commemoration of legendary wins or exceptional performances. Highly prized among the casino elite.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Link": "Lastbloom Signet",
+      "ResourceDropChanceBoostAble": true,
+      "Image": "LastbloomSignet.png",
       "Name": "Lastbloom Signet",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
-      "Link": "Lastbloom Signet"
+      "ResourceBoostAble": true
     },
     "Morning Yellow Pigment": {
       "Type": "Pigment",
@@ -9156,13 +9205,16 @@
       "ResourceBoostAble": true
     },
     "Mantodea Imperatrix": {
-      "Image": "MantodeaImperatrix.png",
-      "Description": "Beautiful but deadly, these monarchs of the Oasis use their raptorial forelegs to disembowel prey and eat it alive.",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "Beautiful but deadly, these monarchs of the Oasis use their raptorial forelegs to disembowel prey and eat it alive.",
+      "Link": "Mantodea Imperatrix",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "MantodeaImperatrix.png",
       "Name": "Mantodea Imperatrix",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauHighMoon/Pickups/HMSyndicateMedallionD",
-      "Link": "Mantodea Imperatrix"
+      "ResourceBoostAble": false
     },
     "Lazulite Toroid": {
       "RetrieverModAble": true,
@@ -10658,13 +10710,16 @@
       "Link": "Clan Key"
     },
     "Chips": {
-      "Image": "Chips.png",
-      "Description": "Chips are the most commonly accepted tender in Fornax, proving that The Lastbloom Lounge has cornered the market on trade.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
-      "Introduced": "45",
+      "RetrieverModAble": false,
       "Type": "Resource",
+      "Description": "Chips are the most commonly accepted tender in Fornax, proving that The Lastbloom Lounge has cornered the market on trade.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
+      "Link": "Chips",
+      "ResourceDropChanceBoostAble": false,
+      "Image": "Chips.png",
       "Name": "Chips",
+      "Introduced": "45",
       "InternalName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
-      "Link": "Chips"
+      "ResourceBoostAble": false
     },
     "Animo Nav Beacon": {
       "Image": "AnimoNavBeacon.png",

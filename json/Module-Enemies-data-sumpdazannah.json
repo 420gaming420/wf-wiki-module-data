@@ -1,0 +1,323 @@
+{
+  "_attribution": {
+    "source_url": "https://wiki.warframe.com/w/Module:Enemies/data/sumpdazannah",
+    "license": "CC BY-NC-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
+    "converted_at": "2026-12-14T17:01:37.339Z"
+  },
+  "_comments": "",
+  "Ancient Thumper": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "An ancient and powerful machine originally used to crush Lashali-rich sediment. Kigah believes he can control it, but the centuries of lonely toil have made it unpredictable.",
+      "Link": "Ancient Thumper",
+      "Scans": 3,
+      "Type": "Boss",
+      "Image": "AncientThumper.png",
+      "Name": "Ancient Thumper",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/PrimeThumperBoss/HMPrimeThumperBossAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 100,
+      "BaseLevel": 1,
+      "Health": 12500,
+      "Affinity": 0
+    }
+  },
+  "Sump Marauder": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. Shockingly mobile for a heavy-weapons unit, these dangerous berserkers leap into the fray and swing wildly.",
+      "Link": "Sump Marauder",
+      "Scans": 20,
+      "Type": "Melee",
+      "Image": "SumpMarauder.png",
+      "Name": "Sump Marauder",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxHammerLeap/HMTauDaxHammerLeapAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 325,
+      "BaseLevel": 1,
+      "Armor": 150,
+      "EximusHealth": 357,
+      "Affinity": 1500
+    }
+  },
+  "Sump Bushi": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. They are trained in Dax sword technique modified to fit Dazannah devolution and brutality.",
+      "Link": "Sump Bushi",
+      "Scans": 20,
+      "Type": "Melee",
+      "Image": "SumpBushi.png",
+      "Name": "Sump Bushi",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxSwordsman/HMTauDaxSwordsmanAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 175,
+      "BaseLevel": 1,
+      "Armor": 125,
+      "EximusHealth": 268,
+      "Affinity": 50
+    }
+  },
+  "Support Drone": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Link": "Support Drone",
+      "Scans": 20,
+      "Type": "",
+      "Image": "SupportDrone.png",
+      "Name": "Support Drone",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxDrone/HMTauDaxDroneAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 150,
+      "BaseLevel": 1,
+      "Health": 250,
+      "Affinity": 50
+    }
+  },
+  "Sump Arcus": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Link": "Sump Arcus",
+      "Scans": 20,
+      "Type": "Ranged",
+      "Image": "SumpArcus.png",
+      "Name": "Sump Arcus",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxArcherLustratus/HMTauDaxArcherLustratusAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 150,
+      "BaseLevel": 1,
+      "Armor": 35,
+      "EximusHealth": 262,
+      "Affinity": 50
+    }
+  },
+  "Sump Feldsher": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. These field medic warriors are skilled in bloodletting, both to relieve pressure on wounds and to relieve enemies of their lives.",
+      "Link": "Sump Feldsher",
+      "Scans": 15,
+      "Type": "",
+      "Image": "SumpFeldsher.png",
+      "Name": "Sump Feldsher",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxMedic/HMTauDaxMedicAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 20,
+      "BaseLevel": 1,
+      "Health": 75,
+      "Affinity": 75
+    }
+  },
+  "Sump Sandstalker": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. These assassins are specially trained to flank and vulnerable targets and then vanish without a trace.",
+      "Link": "Sump Sandstalker",
+      "Scans": 15,
+      "Type": "",
+      "Image": "SumpSandstalker.png",
+      "Name": "Sump Sandstalker",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxNinja/HMTauDaxNinjaAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 100,
+      "BaseLevel": 1,
+      "Armor": 50,
+      "EximusHealth": 250,
+      "Affinity": 75
+    }
+  },
+  "Salvaged Bolkor": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "Based on the Anarch Bolkor but built, rebuilt, upgraded, and cobbled together into a fittingly brutal craft for the Sump.",
+      "Link": "Salvaged Bolkor",
+      "Scans": 3,
+      "Type": "",
+      "Image": "SalvagedBolkor.png",
+      "Name": "Salvaged Bolkor",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDropship/HMTauDropshipAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 600,
+      "BaseLevel": 1,
+      "Health": 1000,
+      "Affinity": 500
+    }
+  },
+  "Sump Fusilier": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump.",
+      "Link": "Sump Fusilier",
+      "Scans": 20,
+      "Type": "Ranged",
+      "Image": "SumpFusilier.png",
+      "Name": "Sump Fusilier",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxArcher/HMTauDaxArcherAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 100,
+      "BaseLevel": 1,
+      "Armor": 35,
+      "EximusHealth": 250,
+      "Affinity": 50
+    }
+  },
+  "Sump Captor": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Link": "Sump Captor",
+      "Scans": 20,
+      "Type": "Ranged",
+      "Image": "SumpCaptor.png",
+      "Name": "Sump Captor",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/Abductor/HMAbductorAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 150,
+      "BaseLevel": 1,
+      "Health": 5000,
+      "Affinity": 50
+    }
+  },
+  "Sump Breachgunner": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. Shock troopers with overwhelming firepower, these gunners represent some of the most destructive power of the Sump.",
+      "Link": "Sump Breachgunner",
+      "Scans": 5,
+      "Type": "Heavy",
+      "Image": "SumpBreachgunner.png",
+      "Name": "Sump Breachgunner",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxHeavyArchgun/HMTauDaxHeavyArchgunAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 325,
+      "BaseLevel": 1,
+      "Armor": 150,
+      "EximusHealth": 357,
+      "Affinity": 150
+    }
+  }
+}

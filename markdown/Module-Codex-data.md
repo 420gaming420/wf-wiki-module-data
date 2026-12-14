@@ -1,7 +1,7 @@
 ---
 title: "Module:Codex/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Codex/data"
-wiki_timestamp: "2026-08-05T10:03:33Z"
+wiki_timestamp: "2026-12-13T20:55:52Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -17,7 +17,8 @@ Database for [Codex](/w/Codex "Codex") entries. There are 2 lists (Enemy and Obj
 
 ## Codex Entry Schema
 
-[[edit source](/w/Module:Codex/data/doc?action=edit&section=T-1 "Edit section's source code: Codex Entry Schema")]
+[[edit](/w/Module:Codex/data/doc?action=edit&section=T-1 "Edit Section using Source Editor:
+Codex Entry Schema")]
 
 ```lua
 		["Codex Entry Name"] = {
@@ -37,7 +38,8 @@ Database for [Codex](/w/Codex "Codex") entries. There are 2 lists (Enemy and Obj
 
 ## Codex Data
 
-[[edit source](/w/Module:Codex/data/doc?action=edit&section=T-2 "Edit section's source code: Codex Data")]
+[[edit](/w/Module:Codex/data/doc?action=edit&section=T-2 "Edit Section using Source Editor:
+Codex Data")]
 
 ---
 
@@ -283,6 +285,11 @@ local CodexData = {
             Name = "Ancient Protector Eximus",
             Section = "Infestation" 
         },
+		["Ancient Thumper"] = {
+			Image = "AncientThumper.png",
+			Name = "Ancient Thumper",
+			Section = "Sump Dazannah" 
+		},
         ["Angst"] = { 
          	Image = "StrikerAcolyte.png", 
          	Name = "Angst", 
@@ -4104,6 +4111,11 @@ local CodexData = {
             Name = "Rupturing Fragment",
             Section = "The Murmur" 
         },
+		["Salvaged Bolkor"] = {
+			Image = "SalvagedBolkor.png",
+			Name = "Salvaged Bolkor",
+			Section = "Sump Dazannah" 
+		},
         ["Sap Comba"] = {
             Image = "SapComba.png",
             Name = "Sap Comba",
@@ -4686,12 +4698,92 @@ local CodexData = {
          	Name = "Summulyst", 
          	Section = "Sentient" 
         },
+		["Sump Arcus"] = {
+			Image = "SumpArcus.png",
+			Name = "Sump Arcus",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Arcus Eximus"] = {
+			Image = "SumpArcus.png",
+			Name = "Sump Arcus Eximus",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Bushi"] = {
+			Image = "SumpBushi.png",
+			Name = "Sump Bushi",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Bushi Eximus"] = {
+			Image = "SumpBushi.png",
+			Name = "Sump Bushi Eximus",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Breachgunner"] = {
+			Image = "SumpBreachgunner.png",
+			Name = "Sump Breachgunner",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Breachgunner Eximus"] = {
+			Image = "SumpBreachgunner.png",
+			Name = "Sump Breachgunner Eximus",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Captor"] = {
+			Image = "SumpCaptor.png",
+			Name = "Sump Captor",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Feldsher"] = {
+			Image = "SumpFeldsher.png",
+			Name = "Sump Feldsher",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Feldsher Eximus"] = {
+			Image = "SumpFeldsher.png",
+			Name = "Sump Feldsher Eximus",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Fusilier"] = {
+			Image = "SumpFusilier.png",
+			Name = "Sump Fusilier",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Fusilier Eximus"] = {
+			Image = "SumpFusilier.png",
+			Name = "Sump Fusilier Eximus",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Sandstalker"] = {
+			Image = "SumpSandstalker.png",
+			Name = "Sump Sandstalker",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Sandstalker Eximus"] = {
+			Image = "SumpSandstalker.png",
+			Name = "Sump Sandstalker Eximus",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Marauder"] = {
+			Image = "SumpMarauder.png",
+			Name = "Sump Marauder",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Marauder Eximus"] = {
+			Image = "SumpMarauder.png",
+			Name = "Sump Marauder Eximus",
+			Section = "Sump Dazannah" 
+		},
         ["Sunny Pobber"] = {
             Image = "PobberCommon.png",
             Link = "Conservation",
             Name = "Sunny Pobber",
             Section = "Unaffiliated" 
         },
+		["Support Drone"] = {
+			Image = "SupportDrone.png",
+			Name = "Support Drone",
+			Section = "Sump Dazannah" 
+		},
         ["Swarm Mutalist MOA"] = {
             Image = "NaniteInfestedMoa.png",
             Name = "Swarm Mutalist MOA",

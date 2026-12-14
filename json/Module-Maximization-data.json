@@ -4,60 +4,33 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-12T16:41:19.456Z"
+    "converted_at": "2026-12-14T17:01:42.639Z"
   },
   "_comments": "--- takes multiple tables and returns a combined one, used to merge GenericIns with specific ability ins\n-- this contains mappings for what we couldn't pull from preexisting modules\n\t-- Amesha\n\t-- Ash\n\t-- Atlas\n\t-- Banshee\n\t-- Baruuk\n\t-- Bonewidow\n\t-- Brysko\n\t-- Caliban\n\t-- Chroma\n\t-- Citrine\n\t-- Cyte-09\n\t-- Dagath\n\t-- Dante\n\t-- Elytron\n\t-- Ember\n\t-- Equinox\n\t-- Excalibur\n\t-- Excalibur Umbra\n\t-- Follie\n\t-- Frost\n\t-- Gara\n\t-- Garuda\n\t-- Gauss\n\t-- Grendel\n\t-- Gyre\n\t-- Harrow\n\t-- Hildryn\n\t-- Hydroid\n\t-- Inaros\n\t-- Itzal\n\t-- Ivara\n\t-- Jade\n\t\t\t-- Epsilon represents the 1 frame delay\n\t-- Khora\n\t-- Koumei\n\t-- Kullervo\n\t-- Lavos\n\t-- Limbo\n\t-- Loki\n\t-- Mag\n\t-- Mesa\n\t-- Mirage\n\t-- Narin\n\t-- Nekros\n\t-- Nezha\n\t-- Nidus\n\t-- Nokko\n\t-- Nova\n\t-- Nyx\n\t-- Oberon\n\t-- Octavia\n\t-- Odonata\n\t-- Oraxia\n\t-- Protea\n\t-- Qorvex\n\t-- Revenant\n\t-- Rhino\n\t-- Saryn\n\t-- Sevagoth\n\t-- Sevagoth's Shadow\n\t-- Sirius & Orion\n\t-- Stalker\n\t-- Styanax\n\t-- Temple\n\t-- Titania\n\t-- Trinity\n\t-- Uriel\n\t-- Valkyr\n\t-- Vauban\n\t-- Voidrig\n\t-- Volt\n\t-- Voruna\n\t-- Wisp\n\t-- Wukong\n\t-- Xaku\n\t-- Yareli\n\t-- Zephyr\n\t-- Helminth\n\t-- Railjack",
   "Glory on High": {
     "outs": [
       [
-        "Primary fire base {{#invoke:Tooltip|full|Heat|DamageTypes}} damage:",
+        "{{#invoke:Tooltip|full|Glory|Weapons}} Primary Fire damage:",
         {
-          "name": "GLORY_BASE_DMG",
-          "expr": "FACTION_DMG_MOD WEAPON_DMG_MOD STR 150 %of %of %of"
+          "expr": "\t\t\t\t\t\tFACTION_DMG_MOD WEAPON_DMG_MOD STR\n\t\t\t\t\t\t150 %of %of %of\n\t\t\t\t\t\tdupe ELEMENT_DMG_MOD %of +\n\t\t\t\t\t\t1.5 1 JUDGMENT_DEBUFF if *\n\t\t\t\t\t\t"
         }
       ],
       [
-        "Primary fire elemental damage:",
+        "Detonation damage:",
         {
-          "name": "GLORY_ELEMENT_DMG",
-          "expr": "ELEMENT_DMG_MOD GLORY_BASE_DMG %of"
-        }
-      ],
-      [
-        "Primary fire total damage:",
-        {
-          "expr": "GLORY_BASE_DMG GLORY_ELEMENT_DMG + 1.5 1 JUDGMENT_DEBUFF if *"
-        }
-      ],
-      [
-        "Detonation base {{#invoke:Tooltip|full|Heat|DamageTypes}} damage:",
-        {
-          "name": "GLORY_DETONATION_BASE_DMG",
-          "expr": "FACTION_DMG_MOD STR 1500 %of %of"
-        }
-      ],
-      [
-        "Detonation elemental damage:",
-        {
-          "name": "GLORY_DETONATION_ELEMENT_DMG",
-          "expr": "ELEMENT_DMG_MOD GLORY_DETONATION_BASE_DMG %of"
-        }
-      ],
-      [
-        "Detonation total damage:",
-        {
-          "expr": "GLORY_DETONATION_BASE_DMG GLORY_DETONATION_ELEMENT_DMG + 1.5 1 JUDGMENT_DEBUFF if *"
+          "expr": "\t\t\t\t\t\tFACTION_DMG_MOD STR\n\t\t\t\t\t\t1500 %of %of\n\t\t\t\t\t\tdupe ELEMENT_DMG_MOD +\n\t\t\t\t\t\t1.5 1 JUDGMENT_DEBUFF if *\n\t\t\t\t\t\t"
         }
       ],
       [
         "{{#invoke:Tooltip|full|Damage Reduction|Stats}}:",
         {
           "expr": "STR 35 %of 50 min",
-          "suff": "%"
+          "suff": "%",
+          "fmt": "2dec"
         }
       ],
       [
-        "Glory blast radius:",
+        "Primary fire blast radius:",
         {
           "expr": "RNG BLAST_RADIUS_MOD + 2 %of",
           "suff": "m",
@@ -78,6 +51,30 @@
           "expr": "RNG 6 %of",
           "suff": "m",
           "fmt": "1dec"
+        }
+      ],
+      [
+        "Melee {{#invoke:Tooltip|full|Heat|DamageTypes}} bonus:",
+        {
+          "expr": "STR 10 %of 250 min 0 BLAZING_GLORY if",
+          "suff": "%/{{#invoke:Tooltip|full|Glory|Weapons}} kill",
+          "fmt": "2dec"
+        }
+      ],
+      [
+        "{{#invoke:Tooltip|full|Glory|Weapons}} {{#invoke:Tooltip|full|Fire Rate|Stats}} bonus:",
+        {
+          "expr": "STR 10 %of 250 min 0 BLAZING_GLORY if",
+          "suff": "%/Melee kill",
+          "fmt": "2dec"
+        }
+      ],
+      [
+        "Blazing Glory duration:",
+        {
+          "expr": "DUR 25 %of 0 BLAZING_GLORY if",
+          "suff": "s",
+          "fmt": "2dec"
         }
       ],
       [
@@ -131,6 +128,11 @@
         "type": "checkbox",
         "name": "JUDGMENT_DEBUFF",
         "cont": "Enemy has [[Jade/Abilities/Passive|Judgment]]?"
+      },
+      {
+        "type": "checkbox",
+        "name": "BLAZING_GLORY",
+        "cont": "{{#invoke:Tooltip|full|Blazing Glory|Mods}}?"
       }
     ]
   },
@@ -11645,9 +11647,52 @@
         }
       ],
       [
+        "Missile {{#invoke:Tooltip|full|Electricity|DamageTypes}} damage:",
+        {
+          "expr": "STR 400 %of 0 REDLINE_BARRAGE if"
+        }
+      ],
+      [
+        "Missile {{#invoke:Tooltip|full|Status Chance|Stats}}:",
+        {
+          "expr": "STR 100 %of 0 REDLINE_BARRAGE if",
+          "suff": "%",
+          "fmt": "2dec"
+        }
+      ],
+      [
+        "Maximum missile count:",
+        {
+          "expr": "STR 35 %of floor 0 REDLINE_BARRAGE if"
+        }
+      ],
+      [
+        "Missiles gained passively:",
+        {
+          "expr": "STR 1 %of 0 REDLINE_BARRAGE if",
+          "suff": "/s",
+          "fmt": "2dec"
+        }
+      ],
+      [
+        "Missiles gained via {{#invoke:Tooltip|full|Mach Rush|Ability}}:",
+        {
+          "expr": "STR 2 %of 0 REDLINE_BARRAGE if",
+          "suff": "/enemy",
+          "fmt": "2dec"
+        }
+      ],
+      [
         "{{#invoke:Tooltip|full|Energy|Stats}} cost:",
         {
           "expr": "100 COST *",
+          "fmt": "2dec"
+        }
+      ],
+      [
+        "Missile tap-launch {{#invoke:Tooltip|full|Energy|Stats}} cost:",
+        {
+          "expr": "10 COST *",
           "fmt": "2dec"
         }
       ]
@@ -11660,6 +11705,11 @@
         "max": "100",
         "value": "0",
         "cont": "[[Gauss/Abilities/Passive|Battery]] level:"
+      },
+      {
+        "type": "checkbox",
+        "name": "REDLINE_BARRAGE",
+        "cont": "{{#invoke:Tooltip|full|Redline Barrage|Mods}}?"
       }
     ]
   },
@@ -13312,7 +13362,7 @@
       [
         "[[Multishot]] bonus:",
         {
-          "expr": "STR 150 75 CORECRACKER if %of",
+          "expr": "STR 75 %of 200 min 2 1 CORECRACKER if *",
           "suff": "%",
           "fmt": "2dec"
         }
@@ -17741,7 +17791,7 @@
       [
         "Charge duration:",
         {
-          "expr": "DUR 3 %of",
+          "expr": "0 DUR 3 %of RAKHALIS_CHARGE if",
           "fmt": "2dec",
           "name": "RAKHALIS_CAVALRY_DUR",
           "suff": "s"
@@ -17756,12 +17806,69 @@
         }
       ],
       [
+        "{{#invoke:Tooltip|full|Health|Stats}} bonus:",
+        {
+          "expr": "STR 15 %of 0 RAKHALIS_CHARGE if",
+          "fmt": "2dec",
+          "name": "RAKHALIS_CHARGE_HEALTH",
+          "suff": "%/kill"
+        }
+      ],
+      [
+        "Maximum {{#invoke:Tooltip|full|Health|Stats}} bonus:",
+        {
+          "expr": "15 RAKHALIS_CHARGE_HEALTH *",
+          "suff": "%/15 kills",
+          "fmt": "2dec"
+        }
+      ],
+      [
+        "[[Life Steal]] bonus:",
+        {
+          "expr": "STR 0.5 %of 0 RAKHALIS_CHARGE if",
+          "fmt": "3dec",
+          "name": "RAKHALIS_CHARGE_LIFESTEAL",
+          "suff": "%/kill"
+        }
+      ],
+      [
+        "Maximum [[Life Steal]] bonus:",
+        {
+          "expr": "15 RAKHALIS_CHARGE_LIFESTEAL *",
+          "suff": "%/15 kills",
+          "fmt": "2dec"
+        }
+      ],
+      [
+        "Rakhali's Charge stack duration:",
+        {
+          "expr": "DUR 30 %of 0 RAKHALIS_CHARGE if",
+          "suff": "s",
+          "fmt": "2dec"
+        }
+      ],
+      [
         "{{#invoke:Tooltip|full|Energy|Stats}} cost:",
         {
           "expr": "100 COST *",
           "fmt": "2dec"
         }
+      ],
+      [
+        "{{#invoke:Tooltip|full|Energy|Stats}} drain:",
+        {
+          "expr": "3 DRAIN * 0 RAKHALIS_CHARGE if",
+          "suff": "/s",
+          "fmt": "2dec"
+        }
       ]
+    ],
+    "ins": [
+      {
+        "type": "checkbox",
+        "name": "RAKHALIS_CHARGE",
+        "cont": "{{#invoke:Tooltip|full|Rakhali's Charge|Mods}}?"
+      }
     ]
   },
   "Penumbra": {
