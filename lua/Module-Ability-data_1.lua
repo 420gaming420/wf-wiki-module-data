@@ -1681,6 +1681,7 @@ local AbilityData = {
 		},
 		["Glory on High"] = {
 			Name = "Glory on High",
+			Augments = { "Blazing Glory" },
 			CardImage = "GloryOnHighModx256.png",
 			Preview = "GloryonHighPreview.webm",
 			PreviewFallback = "GloryonHighPreview.jpg",
@@ -3122,6 +3123,7 @@ local AbilityData = {
 		},
 		["Rakhali's Cavalry"] = {
 			Name = "Rakhali's Cavalry",
+			Augments = { "Rakhali's Charge" },
 			CardImage = "RakhalisCavalry.png",
 			Preview = "Rakhali'sCavalryPreview.webm",
 			PreviewFallback = "Rakhali'sCavalryPreview.jpg",
@@ -3250,6 +3252,7 @@ local AbilityData = {
 		},
 		["Redline"] = {
 			Name = "Redline",
+			Augments = { "Redline Barrage" },
 			CardImage = "RedlineModx256.png",
 			Preview = "RedlinePreview.webm",
 			PreviewFallback = "RedlinePreview.jpg",

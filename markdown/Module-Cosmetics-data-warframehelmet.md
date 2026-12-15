@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/warframehelmet"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/warframehelmet"
-wiki_timestamp: "2026-12-09T23:39:45Z"
+wiki_timestamp: "2026-12-14T17:32:39Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/warframehelmet/doc](/w/Module:Cosmetics/data/warframehelmet/doc?action=edit&redlink=1 "Module:Cosmetics/data/warframehelmet/doc (page does not exist)")*
@@ -751,6 +751,7 @@ return {
         ExcludeFromCodex = false,
         Image = "BryskoHelmet.png",
         InternalName = "/Lotus/Upgrades/Skins/Brysko/BryskoHelmet",
+        Introduced = "45",
         Link = "Brysko Helmet",
         Name = "Brysko Helmet",
         Type = "Helmet"
@@ -761,6 +762,7 @@ return {
         ExcludeFromCodex = false,
         Image = "BryskoQuarryhunterHelmet.png",
         InternalName = "/Lotus/Upgrades/Skins/Brysko/BryskoAltHelmet",
+        Introduced = "45",
         Link = "Brysko Quarryhunter Helmet",
         Name = "Brysko Quarryhunter Helmet",
         Type = "Helmet"
@@ -771,6 +773,7 @@ return {
         ExcludeFromCodex = false,
         Image = "BryskoChimeraHelmet.png",
         InternalName = "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraHelmet",
+        Introduced = "45",
         Link = "Brysko Chimera Helmet",
         Name = "Brysko Chimera Helmet",
         Type = "Helmet"
@@ -2763,6 +2766,7 @@ return {
         ExcludeFromCodex = false,
         Image = "KoumeiEnshoujoHelmet.png",
         InternalName = "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeHelmet",
+        Introduced = "45",
         Link = "Koumei Enshoujo Helmet",
         Name = "Koumei Enshoujo Helmet",
         Type = "Helmet"
@@ -2793,6 +2797,7 @@ return {
         ExcludeFromCodex = false,
         Image = "KullervoPrimeHelmet.png",
         InternalName = "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeHelmet",
+        Introduced = "45",
         Link = "Kullervo Prime Helmet",
         Name = "Kullervo Prime Helmet",
         Type = "Helmet"
@@ -6055,6 +6060,7 @@ return {
         ExcludeFromCodex = false,
         Image = "VorunaNiouHelmet.png",
         InternalName = "/Lotus/Upgrades/Skins/Werewolf/SWShinwaVorunaHelmet",
+        Introduced = "45",
         Link = "Voruna Niou Helmet",
         Name = "Voruna Niou Helmet",
         Type = "Helmet"

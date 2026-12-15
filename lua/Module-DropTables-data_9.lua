@@ -11147,46 +11147,59 @@ local DropData = {
 			ResourceChance = 50,
 			Resources = { { "Region Resource", "Resource", 97.42 }, { "Orokin Cell", "Resource", 2.58 } } 
 		},
+		["Sump Arcus"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Arcus"
+		},
+		["Sump Bloodeye"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Bloodeye"
+		},
+		["Sump Breachgunner"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Breachgunner"
+		},
+		["Sump Bushi"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Bushi"
+		},
 		["Sump Captor"] = {
 			ModChance = 3,
 			Mods = {
-				{ "Caustic Edge", "Mod", 14.29 },
-				{ "Caustic Ammo Chain", "Mod", 14.29 },
-				{ "Caustic Reach", "Mod", 14.29 },
-				{ "Caustic Scope", "Mod", 14.29 },
-				{ "Caustic Trigger", "Mod", 14.29 },
-				{ "Caustic Furor", "Mod", 14.29 },
-				{ "Caustic Ravage", "Mod", 14.29 } 
+				{ "Caustic Severity", "Mod", 14.29 },
+				{ "Caustic Barillet", "Mod", 14.29 },
+				{ "Caustic Span", "Mod", 14.29 },
+				{ "Caustic Fortuity", "Mod", 14.29 },
+				{ "Caustic Induction", "Mod", 14.29 },
+				{ "Caustic Bloodlust", "Mod", 14.29 },
+				{ "Caustic Ruinate", "Mod", 14.29 } 
 			},
 			Name = "Sump Captor",
-			ResourceChance = 100,
-			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
-		},
-		["Sump Grenadier"] = {
-			ModChance = 3,
-			Mods = {
-				{ "Caustic Edge", "Mod", 14.29 },
-				{ "Caustic Ammo Chain", "Mod", 14.29 },
-				{ "Caustic Reach", "Mod", 14.29 },
-				{ "Caustic Scope", "Mod", 14.29 },
-				{ "Caustic Trigger", "Mod", 14.29 },
-				{ "Caustic Furor", "Mod", 14.29 },
-				{ "Caustic Ravage", "Mod", 14.29 } 
-			},
-			Name = "Sump Grenadier",
 			ResourceChance = 100,
 			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
 		},
 		["Sump Cataphract"] = {
 			ModChance = 3,
 			Mods = {
-				{ "Caustic Edge", "Mod", 14.29 },
-				{ "Caustic Ammo Chain", "Mod", 14.29 },
-				{ "Caustic Reach", "Mod", 14.29 },
-				{ "Caustic Scope", "Mod", 14.29 },
-				{ "Caustic Trigger", "Mod", 14.29 },
-				{ "Caustic Furor", "Mod", 14.29 },
-				{ "Caustic Ravage", "Mod", 14.29 } 
+				{ "Caustic Severity", "Mod", 14.29 },
+				{ "Caustic Barillet", "Mod", 14.29 },
+				{ "Caustic Span", "Mod", 14.29 },
+				{ "Caustic Fortuity", "Mod", 14.29 },
+				{ "Caustic Induction", "Mod", 14.29 },
+				{ "Caustic Bloodlust", "Mod", 14.29 },
+				{ "Caustic Ruinate", "Mod", 14.29 } 
 			},
 			Name = "Sump Cataphract",
 			ResourceChance = 100,
@@ -11197,6 +11210,63 @@ local DropData = {
 				{ "Blattodea Skitter", "Resource", 24.01 },
 				{ "Mantodea Imperatrix", "Resource", 20.04 }
 			}
+		},
+		["Sump Feldsher"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Feldsher"
+		},
+		["Sump Fusilier"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Fusilier"
+		},
+		["Sump Grenadier"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Caustic Severity", "Mod", 14.29 },
+				{ "Caustic Barillet", "Mod", 14.29 },
+				{ "Caustic Span", "Mod", 14.29 },
+				{ "Caustic Fortuity", "Mod", 14.29 },
+				{ "Caustic Induction", "Mod", 14.29 },
+				{ "Caustic Bloodlust", "Mod", 14.29 },
+				{ "Caustic Ruinate", "Mod", 14.29 } 
+			},
+			Name = "Sump Grenadier",
+			ResourceChance = 100,
+			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
+		},
+		["Sump Marauder"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Marauder"
+		},
+		["Sump Sandstalker"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Sandstalker"
+		},
+		["Sump Yabusame"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Yabusame"
+		},
+		["Support Drone"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Support Drone"
 		},
 		["Swarm Mutalist MOA"] = {
 			ModChance = 3,
@@ -23578,9 +23648,10 @@ local DropData = {
 			Name = "Perita Assassination",
 			Rewards = {
 				A = {
-					{ "Endo", "Ressource", 12.5, 2500},
-					{ "Blattodea Skitter", "Resource", 12.5, 1},
-					{ "Mantodea Imperatrix", "Resource", 12.5, 1},
+					{"Endo", "Resource", 12.5, 2500},
+					{"Blattodea Skitter", "Resource", 12.5, 1},
+					{"Mantodea Imperatrix", "Resource", 12.5, 1},
+					{"Bits Cache", "Credits", 12.5, 40000}, --4x10000
 					{"Arcane Glacier", "Arcane", 12.5},
 					{"Arcane Excision", "Arcane", 12.5},
 					{"Primary Darkshot", "Arcane", 12.5},

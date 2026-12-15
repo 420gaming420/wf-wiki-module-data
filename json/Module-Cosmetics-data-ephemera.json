@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-13T15:44:14.674Z"
+    "converted_at": "2026-12-15T21:23:08.872Z"
   },
   "_comments": "",
   "Eskhatos Ki'Teer Ephemera": {
@@ -422,12 +422,13 @@
   },
   "Verdant Ephemera": {
     "Type": "Ephemera",
-    "Image": "VerdantEphemera.png",
     "Description": "Leave lush foliage in your wake with this fertile Ephemera.",
     "Link": "Verdant Ephemera",
-    "Name": "Verdant Ephemera",
-    "InternalName": "/Lotus/Upgrades/Skins/Effects/LushEphemera",
     "ExcludeFromCodex": true,
+    "Image": "VerdantEphemera.png",
+    "Name": "Verdant Ephemera",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Effects/LushEphemera",
     "CodexSecret": false
   },
   "Sands Of Mars Ephemera": {

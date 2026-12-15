@@ -46,6 +46,7 @@ local DUCAT_EXCEPTIONS = {
 		["Netra"] = { [""] = 0 },
 		["Khra"] = { [""] = 0 },
 		["Nautilus Prime"] = {["Blueprint"] = 100 },
+		["Vadarya Prime"] = {["Blueprint"] = 100 },
 	}
 
 local RelicData = {}
@@ -23433,6 +23434,7 @@ RelicData = {
 		Introduced = "45.0",
 		Name = "Meso V20",
 		Tier = "Meso",
+		Vaulted = "45.0.2",
 	},
 	["Meso V21"] = {
 		Drops = {

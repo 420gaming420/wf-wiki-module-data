@@ -1,12 +1,12 @@
 ---
 title: "Module:Vendors/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Vendors/data"
-wiki_timestamp: "2026-12-07T02:19:30Z"
+wiki_timestamp: "2026-12-15T21:12:01Z"
 ---
 
 Database of NPC vendor offerings. Items sold through the [Market](/w/Market "Market") not included.
 
-:   *Last updated: Mon, 07 Dec 2026 02:19:30 +0000 (UTC) by [User:Haloskull](/w/User:Haloskull?action=edit&redlink=1 "User:Haloskull (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
+:   *Last updated: Tue, 15 Dec 2026 21:12:01 +0000 (UTC) by [User:Violyse](/w/User:Violyse?action=edit&redlink=1 "User:Violyse (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
 
 ## General Offerings Schema
 
@@ -248,6 +248,7 @@ return {
 				{ "Spectrosiphon", "Mod", 25000, 1, Prereq = 5 },
 				{ "Mach Crash", "Mod", 25000, 1, Prereq = 5 },
 				{ "Thermal Transfer", "Mod", 25000, 1, Prereq = 5 },
+				{ "Redline Barrage", "Mod", 25000, 1, Prereq = 5 },
 				{ "Conductive Sphere", "Mod", 25000, 1, Prereq = 5 },
 				{ "Coil Recharge", "Mod", 25000, 1, Prereq = 5 },
 				{ "Cathode Current", "Mod", 25000, 1, Prereq = 5 },
@@ -258,7 +259,9 @@ return {
 				{ "Desiccation's Curse", "Mod", 25000, 1, Prereq = 5 },
 				{ "Elemental Sandstorm", "Mod", 25000, 1, Prereq = 5 },
 				{ "Negation Armor", "Mod", 25000, 1, Prereq = 5 },
+				{ "Undying Rampage", "Mod", 25000, 1, Prereq = 5 },
 				{ "Jade's Judgment", "Mod", 25000, 1, Prereq = 5 },
+				{ "Blazing Glory", "Mod", 25000, 1, Prereq = 5 },
 				{ "Omikuji's Fortune", "Mod", 25000, 1, Prereq = 5 },
 				{ "Rift Haven", "Mod", 25000, 1, Prereq = 5 },
 				{ "Rift Torrent", "Mod", 25000, 1, Prereq = 5 },
@@ -775,6 +778,50 @@ return {
 			},
 			Ranks = { [0] = "Initiation", "Competent", "Intriguing", "Intelligent", "Wise", "Genius" },
 			Type = "Syndicate" 
+		},
+	    ["Chief Neressh"] = {
+			Currency = "Standing",
+			Link = "Chief Neressh",
+			Name = "Chief Neressh",
+			Offerings = {
+				{ "Catulast Operator Sylket", "Cosmetic", 7500, 1, Prereq = 1 },
+				{ "Dazannah Lever Rifle Skin", "Cosmetic", 10000, 1, Prereq = 1 },
+				{ "Dazannah Nikana Skin", "Cosmetic", 7500, 1, Prereq = 1 },
+				{ "Dazannah Staff Skin", "Cosmetic", 7500, 1, Prereq = 1 },
+				{ "Sump Kigah Stencil", "Decoration", 5000, 1, Prereq = 1 },
+				{ "Cleaving Glaive Scrawl Stencil", "Decoration", 5000, 1, Prereq = 1 },
+				{ "Dazannah Saddle", "Cosmetic", 10000, 1, Prereq = 2 },
+				{ "Cleaving Glaive Square Syandana", "Cosmetic", 15000, 1, Prereq = 2 },
+				{ "Sump Shawl Syandana", "Cosmetic", 25000, 1, Prereq = 2 },
+				{ "Dazannah Kunai Skin", "Cosmetic", 7500, 1, Prereq = 2 },
+				{ "Uriel Mural", "Decoration", 7500, 1, Prereq = 2 },
+				{ "Sump War Scrawl Stencil", "Decoration", 5000, 1, Prereq = 2 },
+				{ "Cleaving Glaive The Old Ways Stencil", "Decoration", 5000, 1, Prereq = 2 },
+				{ "Cleaving Glaive Two Tails Syandana", "Cosmetic", 15000, 1, Prereq = 3 },
+				{ "Dazannah Bow Skin", "Cosmetic", 10000, 1, Prereq = 3 },
+				{ "Wartorn Perita Scene", "Captura", 50000, 1, Prereq = 3 },
+				{ "Keepers of the Old Ways Scene", "Captura", 50000, 1, Prereq = 3 },
+				{ "Adis Floof Bloom", "Decoration", 15000, 1, Prereq = 3 },
+				{ "Excalibur Mural", "Decoration", 7500, 1, Prereq = 3 },
+				{ "Sump Raid Stencil", "Decoration", 5000, 1, Prereq = 3 },
+				{ "Cleaving Glaive Blazon Stencil", "Decoration", 5000, 1, Prereq = 3 },
+				{ "Sump Kaithe Skin", "Cosmetic", 50000, 1, Prereq = 4 },
+				{ "Dazannah Chamfron", "Cosmetic", 25000, 1, Prereq = 4 },
+				{ "Sump Signa", "Cosmetic", 50000, 1, Prereq = 4 },
+				{ "Dazannah Hammer Skin", "Cosmetic", 25000, 1, Prereq = 4 },
+				{ "Thumper Graveyard Scene", "Captura", 50000, 1, Prereq = 4 },
+				{ "Oasis of Hope Scene", "Captura", 50000, 1, Prereq = 4 },
+				{ "Sump Pauldrons", "Cosmetic", 15000, 1, Prereq = 4 },
+				{ "Kigah Signa", "Cosmetic", 75000, 1, Prereq = 5 },
+				{ "Sump Warbanner Syandana", "Cosmetic", 75000, 1, Prereq = 5 },
+				{ "Dazannah Archgun Skin", "Cosmetic", 15000, 1, Prereq = 5 },
+				{ "Dazannah Glaive Skin", "Cosmetic", 15000, 1, Prereq = 5 },
+				{ "Sclera Tint Eyedrops", "Cosmetic", 100000, 1, Prereq = 5 },
+				{ "Skaut Prime Skin", "Cosmetic", 100000, 1, Prereq = 5 },
+				{ "Verdant Ephemera", "Cosmetic", 75000, 1, Prereq = 5 },
+			},
+			Ranks = { [0] = "Neutral", "Ancient Foe", "Distrusted", "Tolerated", "Sump-Killer", "Glaive-Friend" },
+			Type = "Store" 
 		},
 		Conclave = {
 			Currency = "Standing",
@@ -2540,6 +2587,7 @@ return {
 				{ "Prismatic Companion", "Mod", 25000, 1, Prereq = 5 },
 				{ "Recrystalize", "Mod", 25000, 1, Prereq = 5 },
 				{ "Spectral Spirit", "Mod", 25000, 1, Prereq = 5 },
+				{ "Rakhali's Charge", "Mod", 25000, 1, Prereq = 5 },
 				{ "Fireball Frenzy", "Mod", 25000, 1, Prereq = 5 },
 				{ "Immolated Radiance", "Mod", 25000, 1, Prereq = 5 },
 				{ "Healing Flame", "Mod", 25000, 1, Prereq = 5 },
@@ -2556,6 +2604,7 @@ return {
 				{ "Warding Thurible", "Mod", 25000, 1, Prereq = 5 },
 				{ "Lasting Covenant", "Mod", 25000, 1, Prereq = 5 },
 				{ "Jade's Judgment", "Mod", 25000, 1, Prereq = 5 },
+				{ "Blazing Glory", "Mod", 25000, 1, Prereq = 5 },
 				{ "Accumulating Whipclaw", "Mod", 25000, 1, Prereq = 5 },
 				{ "Venari Bodyguard", "Mod", 25000, 1, Prereq = 5 },
 				{ "Pilfering Strangledome", "Mod", 25000, 1, Prereq = 5 },
@@ -3296,8 +3345,10 @@ return {
 				{ "Guardian Armor", "Mod", 25000, 1, Prereq = 5 },
 				{ "Guided Effigy", "Mod", 25000, 1, Prereq = 5 },
 				{ "Spectral Spirit", "Mod", 25000, 1, Prereq = 5 },
+				{ "Rakhali's Charge", "Mod", 25000, 1, Prereq = 5 },
 				{ "Mach Crash", "Mod", 25000, 1, Prereq = 5 },
 				{ "Thermal Transfer", "Mod", 25000, 1, Prereq = 5 },
+				{ "Redline Barrage", "Mod", 25000, 1, Prereq = 5 },
 				{ "Conductive Sphere", "Mod", 25000, 1, Prereq = 5 },
 				{ "Coil Recharge", "Mod", 25000, 1, Prereq = 5 },
 				{ "Cathode Current", "Mod", 25000, 1, Prereq = 5 },
@@ -3308,6 +3359,7 @@ return {
 				{ "Desiccation's Curse", "Mod", 25000, 1, Prereq = 5 },
 				{ "Elemental Sandstorm", "Mod", 25000, 1, Prereq = 5 },
 				{ "Negation Armor", "Mod", 25000, 1, Prereq = 5 },
+				{ "Undying Rampage", "Mod", 25000, 1, Prereq = 5 },
 				{ "Empowered Quiver", "Mod", 25000, 1, Prereq = 5 },
 				{ "Piercing Navigator", "Mod", 25000, 1, Prereq = 5 },
 				{ "Infiltrate", "Mod", 25000, 1, Prereq = 5 },

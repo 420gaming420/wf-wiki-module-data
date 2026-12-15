@@ -4,9 +4,9 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-14T17:01:37.339Z"
+    "converted_at": "2026-12-15T21:23:31.626Z"
   },
-  "_comments": "",
+  "_comments": "\t\t\t--Scans = 20,\n\t\t\t--Health = 150,\n\t\t\t--EximusHealth = 262,\n\t\t\t--Armor = 35,\n\t\t\t-- Health = 150,\n\t\t\t-- EximusHealth = 262,\n\t\t\t-- Armor = 35,\n\t\t\t-- Scans = 20,\n\t\t\t-- Affinity = 50,",
   "Ancient Thumper": {
     "General": {
       "ExcludedFromSimulacrum": true,
@@ -36,6 +36,33 @@
       "Affinity": 0
     }
   },
+  "Sump Cataphract": {
+    "ExcludedFromSimulacrum": true,
+    "Stats": {
+      "BaseLevel": 1,
+      "Affinity": 1500
+    },
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Link": "Sump Cataphract",
+      "Scans": 20,
+      "Type": "",
+      "Image": "SumpCataphract.png",
+      "Name": "Sump Cataphract",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauDaxMountedKnockB/HMTauDaxMountedKnockbackAgent",
+      "Introduced": "45"
+    },
+    "CodexSecret": true
+  },
   "Sump Marauder": {
     "General": {
       "TileSets": [
@@ -63,6 +90,87 @@
       "Armor": 150,
       "EximusHealth": 357,
       "Affinity": 1500
+    }
+  },
+  "Sump Yabusame": {
+    "ExcludedFromSimulacrum": true,
+    "Stats": {
+      "BaseLevel": 1,
+      "Affinity": 1500
+    },
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Link": "Sump Yabusame",
+      "Type": "",
+      "Image": "SumpYabusame.png",
+      "Name": "Sump Yabusame",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauDaxMountedRangedAgent",
+      "Introduced": "45"
+    },
+    "CodexSecret": true
+  },
+  "Sump Interdictor": {
+    "ExcludedFromSimulacrum": true,
+    "Stats": {
+      "BaseLevel": 1,
+      "Affinity": 50
+    },
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Link": "Sump Interdictor",
+      "Type": "",
+      "Image": "SumpInterdictor.png",
+      "Name": "Sump Interdictor",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauInterdictor/HMTauDaxInterdictorAgent",
+      "Introduced": "45"
+    },
+    "CodexSecret": true
+  },
+  "Sump Sandstalker": {
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. These assassins are specially trained to flank and vulnerable targets and then vanish without a trace.",
+      "Link": "Sump Sandstalker",
+      "Scans": 15,
+      "Type": "",
+      "Image": "SumpSandstalker.png",
+      "Name": "Sump Sandstalker",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxNinja/HMTauDaxNinjaAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 100,
+      "BaseLevel": 1,
+      "Armor": 50,
+      "EximusHealth": 250,
+      "Affinity": 75
     }
   },
   "Sump Bushi": {
@@ -99,6 +207,7 @@
       "TileSets": [
         "Perita"
       ],
+      "Description": "A mobile support drone programmed to shield and protect. It is mostly reliable",
       "Link": "Support Drone",
       "Scans": 20,
       "Type": "",
@@ -126,6 +235,7 @@
       "TileSets": [
         "Perita"
       ],
+      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. These warriors can hit their targets even through the Peritan sandstorm.",
       "Link": "Sump Arcus",
       "Scans": 20,
       "Type": "Ranged",
@@ -148,6 +258,31 @@
       "EximusHealth": 262,
       "Affinity": 50
     }
+  },
+  "Sump Grenadier": {
+    "ExcludedFromSimulacrum": true,
+    "Stats": {
+      "BaseLevel": 1
+    },
+    "General": {
+      "TileSets": [
+        "Perita"
+      ],
+      "Link": "Sump Grenadier",
+      "Type": "",
+      "Image": "SumpGrenadier.png",
+      "Name": "Sump Grenadier",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauMountedBomber/HMTauDaxMountedBomberAgent",
+      "Introduced": "45"
+    },
+    "CodexSecret": true
   },
   "Sump Feldsher": {
     "General": {
@@ -177,17 +312,16 @@
       "Affinity": 75
     }
   },
-  "Sump Sandstalker": {
+  "Sump Captor": {
     "General": {
       "TileSets": [
         "Perita"
       ],
-      "Description": "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. These assassins are specially trained to flank and vulnerable targets and then vanish without a trace.",
-      "Link": "Sump Sandstalker",
-      "Scans": 15,
-      "Type": "",
-      "Image": "SumpSandstalker.png",
-      "Name": "Sump Sandstalker",
+      "Link": "Sump Captor",
+      "Scans": 20,
+      "Type": "Ranged",
+      "Image": "SumpCaptor.png",
+      "Name": "Sump Captor",
       "Faction": "Sump Dazannah",
       "Planets": [
         "Perita"
@@ -195,15 +329,14 @@
       "Weapons": [
         ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxNinja/HMTauDaxNinjaAgent",
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/Abductor/HMAbductorAgent",
       "Introduced": "45"
     },
     "Stats": {
-      "Health": 100,
+      "Armor": 150,
       "BaseLevel": 1,
-      "Armor": 50,
-      "EximusHealth": 250,
-      "Affinity": 75
+      "Health": 5000,
+      "Affinity": 50
     }
   },
   "Salvaged Bolkor": {
@@ -264,33 +397,6 @@
       "Affinity": 50
     }
   },
-  "Sump Captor": {
-    "General": {
-      "TileSets": [
-        "Perita"
-      ],
-      "Link": "Sump Captor",
-      "Scans": 20,
-      "Type": "Ranged",
-      "Image": "SumpCaptor.png",
-      "Name": "Sump Captor",
-      "Faction": "Sump Dazannah",
-      "Planets": [
-        "Perita"
-      ],
-      "Weapons": [
-        ""
-      ],
-      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/Abductor/HMAbductorAgent",
-      "Introduced": "45"
-    },
-    "Stats": {
-      "Armor": 150,
-      "BaseLevel": 1,
-      "Health": 5000,
-      "Affinity": 50
-    }
-  },
   "Sump Breachgunner": {
     "General": {
       "TileSets": [
@@ -318,6 +424,32 @@
       "Armor": 150,
       "EximusHealth": 357,
       "Affinity": 150
+    }
+  },
+  "Sump Bloodeye": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "TileSets": [
+        "Perita"
+      ],
+      "Link": "Sump Bloodeye",
+      "Introduced": "45",
+      "Type": "Ranged",
+      "Image": "SumpBloodeye.png",
+      "Name": "Sump Bloodeye",
+      "Faction": "Sump Dazannah",
+      "Planets": [
+        "Perita"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxSwordsmanFemale/HMTauDaxSwordsmanFemaleAgent",
+      "CodexSecret": true
+    },
+    "Stats": {
+      "BaseLevel": 1,
+      "Affinity": 50
     }
   }
 }

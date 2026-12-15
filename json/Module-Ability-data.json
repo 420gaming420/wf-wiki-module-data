@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-13T15:44:04.108Z"
+    "converted_at": "2026-12-15T21:22:58.176Z"
   },
   "_comments": "-- CTRL + F \"Warframe Name\" to immediately go to the location of that \n-- Warframe/Necramech/Helminth's abilities\n-- Note that [\"Warframe\"] subtable indexes ability by the Warframe they belong to\n-- You can define alternate cost ( ex shields , health , mutation etc using CostType = , its defined in Module:Ability/infobox)\n\t\t\t--Augments = { \"\" },\n\t\t\t-- Weapon = {\"Dex Pixia\", \"Diwata\"}\n\t\t\t-- Weapon = \"Exalted Blade\"\n--AbilityData.Powersuit = AbilityData[\"Warframe\"] -- TODO does this impact memory use behind mw.loadData? TODO rename all uses in other modules\n-- make lists of abilities for each Powersuit, sorted by Key if applicable\n    -- v.Name, v.Link = v.Name or k, v.Link or k -- unrelated\n            --mw.log('Module:Ability/data: canceling keyed table for', v.Powersuit, k)\n-- Collapse any gaps for powersuits whose abilities are keyed but not continuously\n        --local hadgap\n            --if not hadgap then hadgap=true; mw.log('Module:Ability/data: collapsing gaps for', k); mw.logObject(t) end\n        --if hadgap then mw.logObject(t) end",
   "Archived": {
@@ -690,6 +690,9 @@
     "Glory on High": {
       "Description": "Soar with destructive power. Use alternate-fire to detonate Judgments, causing an explosion of Jade Light. Enemies inside the Light's Judgment radius empower the explosion.",
       "Cost": 25,
+      "Augments": [
+        "Blazing Glory"
+      ],
       "Icon": "GloryOnHighIcon(xWhite).png",
       "Powersuit": "Jade",
       "Key": 4,
@@ -3939,6 +3942,9 @@
     "Redline": {
       "Description": "Push Gauss' battery beyond the redline, supercharging his Abilities and setting Fire Rate, Attack Speed, Reload Speed, and Casting Speed into overdrive. When past the redline, bolts of arcing electricity dance periodically from Gauss, exploding en masse when the ability is deactivated.",
       "Cost": 100,
+      "Augments": [
+        "Redline Barrage"
+      ],
       "Powersuit": "Gauss",
       "Key": 4,
       "CardImage": "RedlineModx256.png",
@@ -5651,6 +5657,9 @@
     "Rakhali's Cavalry": {
       "Description": "Phantom Kaithes charge forth, inflicting Viral Damage upon all in their path. Their attack strips the defenses of Doomed enemies.",
       "Cost": 100,
+      "Augments": [
+        "Rakhali's Charge"
+      ],
       "Powersuit": "Dagath",
       "Key": 4,
       "CardImage": "RakhalisCavalry.png",

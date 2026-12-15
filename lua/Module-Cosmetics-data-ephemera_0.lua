@@ -1053,6 +1053,7 @@ return {
         ExcludeFromCodex = true,
         Image = "VerdantEphemera.png",
         InternalName = "/Lotus/Upgrades/Skins/Effects/LushEphemera",
+        Introduced = "45",
         Link = "Verdant Ephemera",
         Name = "Verdant Ephemera",
         Type = "Ephemera"

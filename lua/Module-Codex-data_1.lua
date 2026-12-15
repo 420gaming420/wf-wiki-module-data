@@ -4467,13 +4467,19 @@ local CodexData = {
             Name = "Sensor Regulator Eximus",
             Section = "Grineer" 
         },
-        ["Senta Turret"] = {
+        ["Senta Turret A"] = {
             Image = "FortressAutoTurret.png",
             Link = "Turret#Senta Turret",
             Name = "Senta Turret",
             Section = "Corpus" 
         },
-        ["Senta Turret (Orb Vallis)"] = {
+        ["Senta Turret B"] = {
+            Image = "CorpusTurret.png",
+            Link = "Turret#Senta Turret",
+            Name = "Senta Turret",
+            Section = "Corpus" 
+        },
+        ["Senta Turret C"] = {
             Caption = "Orb Vallis",
             Image = "CodexObjTurret.png",
             Link = "Turret#Senta Turret (Orb Vallis)",

@@ -235,6 +235,7 @@ return {
 		ExcludeFromCodex = true,
 		Image = "KullervoPrimeBanefulBlades.png",
 		InternalName = "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeBodyBlades",
+		Introduced = "45",
 		Link = "Kullervo Prime Baneful Blades",
 		Name = "Kullervo Prime Baneful Blades",
 		Type = "Auxiliary"

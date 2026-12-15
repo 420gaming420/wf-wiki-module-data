@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-07T11:10:59.787Z"
+    "converted_at": "2026-12-15T21:23:34.345Z"
   },
   "_comments": "-- TODO: Since we do not want to store image data here, updating this database is blocked\n-- by creation of new databases for Sigils, Captura Scenes, Decorations, and other items (relic packs, specters, emotes)\n-- unless we standardize how we name image files on the wiki so we can construct image file names just by using\n-- item's name\n\t\t\t\t-- Capturas' currencies change everyday\n\t\t\t\t-- { \"Amphitheater Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Archarbor Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Castle Town Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Mainland Hamlets Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Netherbarrow Region Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Orowyrm Arena Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Teshin's Cave Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Undercroft Opera Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Undercroft Park Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Upperhaven Scene\", \"Captura\", 0, 1, Timer = 86400 } \n\t\t\t\t--Clan Contributions\n\t\t\t\t-- Coda Weapons\n\t\t\t\t-- Wares below change after 24 hours and an unknown amount of them appears\n\t\t\t\t-- Retrieve Tektolyst Artifacts\n\t\t\t\t-- Browse Items\n\t\t\t\t-- { \"Lyroic Bridge\", \"Resource\", 0, 15, Timer = 86400 },\n\t\t\t\t-- { \"Ren Hypercore\", \"Resource\", 0, 15, Timer = 86400 },\n\t\t\t\t-- { \"Ascaris Prime\", \"Resource\", 0, 15, Timer = 86400 },\n\t\t\t\t-- { \"Evir-Ti\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Hayan-Dabor\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Hok-Kaal\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Lorun-Tash\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Sey-Taph\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Talsek-An\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Ulashta-Shol\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Vikla-Safor\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Yar Dal\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Da-Ren\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Kaal-zidi\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Omn-Evi\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Sil-Tabol\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Vik-Anam\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Empazu-Shol\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Esti Vel-Ikha\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Lashta-Vak\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Metem-Erun\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Metem-Hakh\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Ubri-Kaneph\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Zid-An Asheir\", \"Arcane\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Zid-An Haras\", \"Arcane\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Zid-An Osbok\", \"Arcane\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Zid-An Sek-Eel\", \"Arcane\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Zid-An Uskos\", \"Arcane\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Maphica\", \"Resource\", 0, 10, Timer = 86400 },\n\t\t\t\t-- { \"Ignia\", \"Resource\", 0, 100, Timer = 86400 }\n\t\t\t\t-- Ephemeras\n\t\t\t\t-- Sigils\n\t\t\t\t-- Signas\n\t\t\t\t-- Sugatras\n\t\t\t\t-- Syandanas\n\t\t\t\t--Browse Wares\n\t\t\t\t--Trade Tags\n\t\t\t\t-- Browse Surplus\n\t\t\t\t-- Browse Honoria\n\t\t\t\t-- End-of-year Prime Resurgence\n\t\t\t\t--{ \"Vanguard C1 Relic\", \"Relic\", 1, Limit = 100 },\n\t\t\t\t--{ \"Vanguard E1 Relic\", \"Relic\", 1, Limit = 100 },\n\t\t\t\t--{ \"Vanguard M1 Relic\", \"Relic\", 1, Limit = 100 },\n\t\t\t\t--{ \"Vanguard P1 Relic\", \"Relic\", 1, Limit = 100 },\n\t\t\t\t-- Hydroid/Sevagoth\n\t\t\t\t-- Evergreen Items",
   "Vendors": {
@@ -6182,6 +6182,13 @@
           "Prereq": 5
         },
         {
+          "1": "Rakhali's Charge",
+          "2": "Mod",
+          "3": 25000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
           "1": "Mach Crash",
           "2": "Mod",
           "3": 25000,
@@ -6190,6 +6197,13 @@
         },
         {
           "1": "Thermal Transfer",
+          "2": "Mod",
+          "3": 25000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
+          "1": "Redline Barrage",
           "2": "Mod",
           "3": 25000,
           "4": 1,
@@ -6260,6 +6274,13 @@
         },
         {
           "1": "Negation Armor",
+          "2": "Mod",
+          "3": 25000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
+          "1": "Undying Rampage",
           "2": "Mod",
           "3": 25000,
           "4": 1,
@@ -10368,6 +10389,267 @@
       ],
       "Type": "Store"
     },
+    "Chief Neressh": {
+      "Currency": "Standing",
+      "Name": "Chief Neressh",
+      "Link": "Chief Neressh",
+      "Type": "Store",
+      "Offerings": [
+        {
+          "1": "Catulast Operator Sylket",
+          "2": "Cosmetic",
+          "3": 7500,
+          "4": 1,
+          "Prereq": 1
+        },
+        {
+          "1": "Dazannah Lever Rifle Skin",
+          "2": "Cosmetic",
+          "3": 10000,
+          "4": 1,
+          "Prereq": 1
+        },
+        {
+          "1": "Dazannah Nikana Skin",
+          "2": "Cosmetic",
+          "3": 7500,
+          "4": 1,
+          "Prereq": 1
+        },
+        {
+          "1": "Dazannah Staff Skin",
+          "2": "Cosmetic",
+          "3": 7500,
+          "4": 1,
+          "Prereq": 1
+        },
+        {
+          "1": "Sump Kigah Stencil",
+          "2": "Decoration",
+          "3": 5000,
+          "4": 1,
+          "Prereq": 1
+        },
+        {
+          "1": "Cleaving Glaive Scrawl Stencil",
+          "2": "Decoration",
+          "3": 5000,
+          "4": 1,
+          "Prereq": 1
+        },
+        {
+          "1": "Dazannah Saddle",
+          "2": "Cosmetic",
+          "3": 10000,
+          "4": 1,
+          "Prereq": 2
+        },
+        {
+          "1": "Cleaving Glaive Square Syandana",
+          "2": "Cosmetic",
+          "3": 15000,
+          "4": 1,
+          "Prereq": 2
+        },
+        {
+          "1": "Sump Shawl Syandana",
+          "2": "Cosmetic",
+          "3": 25000,
+          "4": 1,
+          "Prereq": 2
+        },
+        {
+          "1": "Dazannah Kunai Skin",
+          "2": "Cosmetic",
+          "3": 7500,
+          "4": 1,
+          "Prereq": 2
+        },
+        {
+          "1": "Uriel Mural",
+          "2": "Decoration",
+          "3": 7500,
+          "4": 1,
+          "Prereq": 2
+        },
+        {
+          "1": "Sump War Scrawl Stencil",
+          "2": "Decoration",
+          "3": 5000,
+          "4": 1,
+          "Prereq": 2
+        },
+        {
+          "1": "Cleaving Glaive The Old Ways Stencil",
+          "2": "Decoration",
+          "3": 5000,
+          "4": 1,
+          "Prereq": 2
+        },
+        {
+          "1": "Cleaving Glaive Two Tails Syandana",
+          "2": "Cosmetic",
+          "3": 15000,
+          "4": 1,
+          "Prereq": 3
+        },
+        {
+          "1": "Dazannah Bow Skin",
+          "2": "Cosmetic",
+          "3": 10000,
+          "4": 1,
+          "Prereq": 3
+        },
+        {
+          "1": "Wartorn Perita Scene",
+          "2": "Captura",
+          "3": 50000,
+          "4": 1,
+          "Prereq": 3
+        },
+        {
+          "1": "Keepers of the Old Ways Scene",
+          "2": "Captura",
+          "3": 50000,
+          "4": 1,
+          "Prereq": 3
+        },
+        {
+          "1": "Adis Floof Bloom",
+          "2": "Decoration",
+          "3": 15000,
+          "4": 1,
+          "Prereq": 3
+        },
+        {
+          "1": "Excalibur Mural",
+          "2": "Decoration",
+          "3": 7500,
+          "4": 1,
+          "Prereq": 3
+        },
+        {
+          "1": "Sump Raid Stencil",
+          "2": "Decoration",
+          "3": 5000,
+          "4": 1,
+          "Prereq": 3
+        },
+        {
+          "1": "Cleaving Glaive Blazon Stencil",
+          "2": "Decoration",
+          "3": 5000,
+          "4": 1,
+          "Prereq": 3
+        },
+        {
+          "1": "Sump Kaithe Skin",
+          "2": "Cosmetic",
+          "3": 50000,
+          "4": 1,
+          "Prereq": 4
+        },
+        {
+          "1": "Dazannah Chamfron",
+          "2": "Cosmetic",
+          "3": 25000,
+          "4": 1,
+          "Prereq": 4
+        },
+        {
+          "1": "Sump Signa",
+          "2": "Cosmetic",
+          "3": 50000,
+          "4": 1,
+          "Prereq": 4
+        },
+        {
+          "1": "Dazannah Hammer Skin",
+          "2": "Cosmetic",
+          "3": 25000,
+          "4": 1,
+          "Prereq": 4
+        },
+        {
+          "1": "Thumper Graveyard Scene",
+          "2": "Captura",
+          "3": 50000,
+          "4": 1,
+          "Prereq": 4
+        },
+        {
+          "1": "Oasis of Hope Scene",
+          "2": "Captura",
+          "3": 50000,
+          "4": 1,
+          "Prereq": 4
+        },
+        {
+          "1": "Sump Pauldrons",
+          "2": "Cosmetic",
+          "3": 15000,
+          "4": 1,
+          "Prereq": 4
+        },
+        {
+          "1": "Kigah Signa",
+          "2": "Cosmetic",
+          "3": 75000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
+          "1": "Sump Warbanner Syandana",
+          "2": "Cosmetic",
+          "3": 75000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
+          "1": "Dazannah Archgun Skin",
+          "2": "Cosmetic",
+          "3": 15000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
+          "1": "Dazannah Glaive Skin",
+          "2": "Cosmetic",
+          "3": 15000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
+          "1": "Sclera Tint Eyedrops",
+          "2": "Cosmetic",
+          "3": 100000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
+          "1": "Skaut Prime Skin",
+          "2": "Cosmetic",
+          "3": 100000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
+          "1": "Verdant Ephemera",
+          "2": "Cosmetic",
+          "3": 75000,
+          "4": 1,
+          "Prereq": 5
+        }
+      ],
+      "Ranks": {
+        "0": "Neutral",
+        "1": "Ancient Foe",
+        "2": "Distrusted",
+        "3": "Tolerated",
+        "4": "Sump-Killer",
+        "5": "Glaive-Friend"
+      }
+    },
     "Arbiters of Hexis": {
       "Currency": "Standing",
       "Name": "Arbiters of Hexis",
@@ -10690,6 +10972,13 @@
           "Prereq": 5
         },
         {
+          "1": "Redline Barrage",
+          "2": "Mod",
+          "3": 25000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
           "1": "Conductive Sphere",
           "2": "Mod",
           "3": 25000,
@@ -10760,7 +11049,21 @@
           "Prereq": 5
         },
         {
+          "1": "Undying Rampage",
+          "2": "Mod",
+          "3": 25000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
           "1": "Jade's Judgment",
+          "2": "Mod",
+          "3": 25000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
+          "1": "Blazing Glory",
           "2": "Mod",
           "3": 25000,
           "4": 1,
@@ -11378,6 +11681,13 @@
           "Prereq": 5
         },
         {
+          "1": "Rakhali's Charge",
+          "2": "Mod",
+          "3": 25000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
           "1": "Fireball Frenzy",
           "2": "Mod",
           "3": 25000,
@@ -11484,6 +11794,13 @@
         },
         {
           "1": "Jade's Judgment",
+          "2": "Mod",
+          "3": 25000,
+          "4": 1,
+          "Prereq": 5
+        },
+        {
+          "1": "Blazing Glory",
           "2": "Mod",
           "3": 25000,
           "4": 1,

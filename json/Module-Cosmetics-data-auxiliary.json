@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-10T16:34:48.849Z"
+    "converted_at": "2026-12-15T21:23:06.240Z"
   },
   "_comments": "\t-- [\"Glow-Cloak\"] = {\n\t-- \tCodexSecret = false,\n\t-- \tDescription = \"An alternate, opaque glow, for when this Warframe is cloaked. Does not alter enemy perception.\",\n\t-- \tExcludeFromCodex = true,\n\t-- \tImage = \"InvisOverrideAshB.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Ninja/NinjaAltCloakB\",\n\t-- \tLink = \"Glow-Cloak\",\n\t-- \tName = \"Glow-Cloak\",\n\t-- \tType = \"Auxiliary\"\n\t-- },\n\t-- \tImage = \"InvisOverrideFrumentariusB.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Frumentarius/FrumentariusAltCloakB\",\n\t-- \tImage = \"InvisOverrideIvaraB.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Ranger/RangerAltCloakB\",\n\t-- \tImage = \"InvisOverrideLokiB.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Loki/LokiAltCloakB\",\n\t-- \tImage = \"InvisOverrideOctaviaB.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Bard/BardAltCloakB\",\n\t-- \tImage = \"InvisOverrideVorunaB.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Werewolf/WerewolfAltCloakB\",\n\t-- [\"Semi-Cloak\"] = {\n\t-- \tDescription = \"A semi-transparent look when this Warframe is cloaked. Does not alter enemy perception.\",\n\t-- \tImage = \"InvisOverrideAshA.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Ninja/NinjaAltCloakA\",\n\t-- \tLink = \"Semi-Cloak\",\n\t-- \tName = \"Semi-Cloak\",\n\t-- \tImage = \"InvisOverrideFrumentariusA.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Frumentarius/FrumentariusAltCloakA\",\n\t-- \tImage = \"InvisOverrideIvaraA.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Ranger/RangerAltCloakA\",\n\t-- \tImage = \"InvisOverrideLokiA.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Loki/LokiAltCloakA\",\n\t-- \tImage = \"InvisOverrideOctaviaA.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Bard/BardAltCloakA\",\n\t-- \tImage = \"InvisOverrideVorunaA.png\",\n\t-- \tInternalName = \"/Lotus/Upgrades/Skins/Werewolf/WerewolfAltCloakA\",",
   "Skeletal": {
@@ -29,12 +29,13 @@
   },
   "Kullervo Prime Baneful Blades": {
     "Type": "Auxiliary",
-    "Image": "KullervoPrimeBanefulBlades.png",
     "Description": "Kullervo Prime's signature adornment.",
     "Link": "Kullervo Prime Baneful Blades",
-    "Name": "Kullervo Prime Baneful Blades",
-    "InternalName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeBodyBlades",
     "ExcludeFromCodex": true,
+    "Image": "KullervoPrimeBanefulBlades.png",
+    "Name": "Kullervo Prime Baneful Blades",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeBodyBlades",
     "CodexSecret": false
   },
   "Ryoku's Cowl": {

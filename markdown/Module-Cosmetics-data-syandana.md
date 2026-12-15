@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/syandana"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/syandana"
-wiki_timestamp: "2026-12-12T19:53:26Z"
+wiki_timestamp: "2026-12-14T17:25:24Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/syandana/doc](/w/Module:Cosmetics/data/syandana/doc?action=edit&redlink=1 "Module:Cosmetics/data/syandana/doc (page does not exist)")*
@@ -578,6 +578,7 @@ return {
         ExcludeFromCodex = false,
         Image = "CleavingGlaiveSquareSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxSquareCape",
+        Introduced = "45",
         Link = "Cleaving Glaive Square Syandana",
         Name = "Cleaving Glaive Square Syandana",
         Type = "Syandana"
@@ -588,6 +589,7 @@ return {
         ExcludeFromCodex = false,
         Image = "CleavingGlaiveTwoTailsSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxTwoTailsCape",
+        Introduced = "45",
         Link = "Cleaving Glaive Two Tails Syandana",
         Name = "Cleaving Glaive Two Tails Syandana",
         Type = "Syandana"
@@ -1626,6 +1628,7 @@ return {
         ExcludeFromCodex = false,
         Image = "LaentaPrimeSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/KullervoPrimeSyandana",
+        Introduced = "45",
         Link = "Laenta Prime Syandana",
         Name = "Laenta Prime Syandana",
         Type = "Syandana"
@@ -1785,6 +1788,7 @@ return {
         ExcludeFromCodex = false,
         Image = "MalabouSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/KoumeiDeluxeSyandana",
+        Introduced = "45",
         Link = "Malabou Syandana",
         Name = "Malabou Syandana",
         Type = "Syandana"
@@ -2370,6 +2374,7 @@ return {
         ExcludeFromCodex = false,
         Image = "RainwalkerSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/SentBryskoShoulderCape",
+        Introduced = "45",
         Link = "Rainwalker Syandana",
         Name = "Rainwalker Syandana",
         Type = "Syandana"
@@ -3084,6 +3089,7 @@ return {
         ExcludeFromCodex = false,
         Image = "SumpShawlSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
+        Introduced = "45",
         Link = "Sump Shawl Syandana",
         Name = "Sump Shawl Syandana",
         Type = "Syandana"
@@ -3094,6 +3100,7 @@ return {
         ExcludeFromCodex = false,
         Image = "SumpWarbannerSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner",
+        Introduced = "45",
         Link = "Sump Warbanner Syandana",
         Name = "Sump Warbanner Syandana",
         Type = "Syandana"

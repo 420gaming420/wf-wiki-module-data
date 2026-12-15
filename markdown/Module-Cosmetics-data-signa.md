@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/signa"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/signa"
-wiki_timestamp: "2026-12-12T19:30:48Z"
+wiki_timestamp: "2026-12-14T17:30:54Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/signa/doc](/w/Module:Cosmetics/data/signa/doc?action=edit&redlink=1 "Module:Cosmetics/data/signa/doc (page does not exist)")*
@@ -219,6 +219,7 @@ return {
         ExcludeFromCodex = true,
         Image = "KigahSigna.png",
         InternalName = "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown",
+        Introduced = "45",
         Link = "Kigah Signa",
         Name = "Kigah Signa",
         Type = "Signa",
@@ -368,6 +369,7 @@ return {
         ExcludeFromCodex = true,
         Image = "SumpSigna.png",
         InternalName = "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown",
+        Introduced = "45",
         Link = "Sump Signa",
         Name = "Sump Signa",
         Type = "Signa",

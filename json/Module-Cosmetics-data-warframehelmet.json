@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-10T16:34:56.781Z"
+    "converted_at": "2026-12-15T21:23:19.402Z"
   },
   "_comments": "",
   "Hildryn Sigrun Helmet": {
@@ -2304,12 +2304,13 @@
   },
   "Brysko Helmet": {
     "Type": "Helmet",
-    "Image": "BryskoHelmet.png",
     "Description": "The standard issue helmet for the Brysko Warframe.",
     "Link": "Brysko Helmet",
-    "Name": "Brysko Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoHelmet",
     "ExcludeFromCodex": false,
+    "Image": "BryskoHelmet.png",
+    "Name": "Brysko Helmet",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoHelmet",
     "CodexSecret": false
   },
   "Saryn Belladonna Helmet": {
@@ -2394,12 +2395,13 @@
   },
   "Brysko Quarryhunter Helmet": {
     "Type": "Helmet",
-    "Image": "BryskoQuarryhunterHelmet.png",
     "Description": "In the dark alleys of Fornax, Brysko's alternate helmet casts a notorious silhouette.",
     "Link": "Brysko Quarryhunter Helmet",
-    "Name": "Brysko Quarryhunter Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoAltHelmet",
     "ExcludeFromCodex": false,
+    "Image": "BryskoQuarryhunterHelmet.png",
+    "Name": "Brysko Quarryhunter Helmet",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoAltHelmet",
     "CodexSecret": false
   },
   "Baruuk Helmet": {
@@ -2807,12 +2809,13 @@
   },
   "Brysko Chimera Helmet": {
     "Type": "Helmet",
-    "Image": "BryskoChimeraHelmet.png",
     "Description": "Brysko Chimera's signature helmet.",
     "Link": "Brysko Chimera Helmet",
-    "Name": "Brysko Chimera Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraHelmet",
     "ExcludeFromCodex": false,
+    "Image": "BryskoChimeraHelmet.png",
+    "Name": "Brysko Chimera Helmet",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraHelmet",
     "CodexSecret": false
   },
   "Nova Mithra Helmet": {
@@ -4768,12 +4771,13 @@
   },
   "Voruna Niou Helmet": {
     "Type": "Helmet",
-    "Image": "VorunaNiouHelmet.png",
     "Description": "A helmet for the Voruna Warframe, designed by Goosmo.",
     "Link": "Voruna Niou Helmet",
-    "Name": "Voruna Niou Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Werewolf/SWShinwaVorunaHelmet",
     "ExcludeFromCodex": false,
+    "Image": "VorunaNiouHelmet.png",
+    "Name": "Voruna Niou Helmet",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Werewolf/SWShinwaVorunaHelmet",
     "CodexSecret": false
   },
   "Saryn Night Hunter Helmet": {
@@ -5248,12 +5252,13 @@
   },
   "Kullervo Prime Helmet": {
     "Type": "Helmet",
-    "Image": "KullervoPrimeHelmet.png",
     "Description": "The standard issue helmet for the Kullervo Prime Warframe.",
     "Link": "Kullervo Prime Helmet",
-    "Name": "Kullervo Prime Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeHelmet",
     "ExcludeFromCodex": false,
+    "Image": "KullervoPrimeHelmet.png",
+    "Name": "Kullervo Prime Helmet",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeHelmet",
     "CodexSecret": false
   },
   "Zephyr Blade Of The Lotus Helmet": {
@@ -6070,12 +6075,13 @@
   },
   "Koumei Enshoujo Helmet": {
     "Type": "Helmet",
-    "Image": "KoumeiEnshoujoHelmet.png",
     "Description": "Koumei Enshoujo's signature helmet.",
     "Link": "Koumei Enshoujo Helmet",
-    "Name": "Koumei Enshoujo Helmet",
-    "InternalName": "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeHelmet",
     "ExcludeFromCodex": false,
+    "Image": "KoumeiEnshoujoHelmet.png",
+    "Name": "Koumei Enshoujo Helmet",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeHelmet",
     "CodexSecret": false
   },
   "Koumei Helmet": {

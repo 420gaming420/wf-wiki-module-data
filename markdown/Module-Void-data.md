@@ -1,7 +1,7 @@
 ---
 title: "Module:Void/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Void/data"
-wiki_timestamp: "2026-12-12T03:08:52Z"
+wiki_timestamp: "2026-12-14T20:45:37Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -16,7 +16,7 @@ Note that no drop chances are stored here since all relics of the same refinemen
 
 Also the place to update if a Prime part's [![](/images/thumb/OrokinDucats.png/32px-OrokinDucats.png?23930)](/w/Orokin_Ducats "Orokin Ducats") [Orokin Ducats](/w/Orokin_Ducats "Orokin Ducats") trade-in value is an anomaly for their rarity. See [#Prime Item Ducat Sell Price](#Prime_Item_Ducat_Sell_Price).
 
-:   *Last updated: Sat, 12 Dec 2026 03:08:52 +0000 (UTC) by [User:Spiderman r m](/w/User:Spiderman_r_m "User:Spiderman r m") ([change log](https://wiki.warframe.com/w/Module:Void/data?diff=0))*
+:   *Last updated: Mon, 14 Dec 2026 20:45:37 +0000 (UTC) by [User:Degaz3000](/w/User:Degaz3000?action=edit&redlink=1 "User:Degaz3000 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Void/data?diff=0))*
 
 ## Contents
 
@@ -346,6 +346,7 @@ local DUCAT_EXCEPTIONS = {
 		["Netra"] = { [""] = 0 },
 		["Khra"] = { [""] = 0 },
 		["Nautilus Prime"] = {["Blueprint"] = 100 },
+		["Vadarya Prime"] = {["Blueprint"] = 100 },
 	}
 
 local RelicData = {}
@@ -23733,6 +23734,7 @@ RelicData = {
 		Introduced = "45.0",
 		Name = "Meso V20",
 		Tier = "Meso",
+		Vaulted = "45.0.2",
 	},
 	["Meso V21"] = {
 		Drops = {

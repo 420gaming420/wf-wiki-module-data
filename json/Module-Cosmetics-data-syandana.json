@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-13T15:44:19.938Z"
+    "converted_at": "2026-12-15T21:23:16.765Z"
   },
   "_comments": "",
   "TennoCon 2020 Syandana": {
@@ -177,12 +177,13 @@
   },
   "Cleaving Glaive Two Tails Syandana": {
     "Type": "Syandana",
-    "Image": "CleavingGlaiveTwoTailsSyandana.png",
     "Description": "The traditional syandana of those who still honor the Old Ways.",
     "Link": "Cleaving Glaive Two Tails Syandana",
-    "Name": "Cleaving Glaive Two Tails Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxTwoTailsCape",
     "ExcludeFromCodex": false,
+    "Image": "CleavingGlaiveTwoTailsSyandana.png",
+    "Name": "Cleaving Glaive Two Tails Syandana",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxTwoTailsCape",
     "CodexSecret": false
   },
   "Pyra Opula Syandana": {
@@ -314,12 +315,13 @@
   },
   "Cleaving Glaive Square Syandana": {
     "Type": "Syandana",
-    "Image": "CleavingGlaiveSquareSyandana.png",
     "Description": "A syandana that hangs proudly from the shoulders of those who protect the Old Ways.",
     "Link": "Cleaving Glaive Square Syandana",
-    "Name": "Cleaving Glaive Square Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxSquareCape",
     "ExcludeFromCodex": false,
+    "Image": "CleavingGlaiveSquareSyandana.png",
+    "Name": "Cleaving Glaive Square Syandana",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxSquareCape",
     "CodexSecret": false
   },
   "Alocana Syandana": {
@@ -559,12 +561,13 @@
   },
   "Malabou Syandana": {
     "Type": "Syandana",
-    "Image": "MalabouSyandana.png",
     "Description": "In vogue and in charge. Koumei Enshoujo's signature syandana makes a sweeping statement, whether on the floor of the Lastbloom Lounge or on the battlefield.",
     "Link": "Malabou Syandana",
-    "Name": "Malabou Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/KoumeiDeluxeSyandana",
     "ExcludeFromCodex": false,
+    "Image": "MalabouSyandana.png",
+    "Name": "Malabou Syandana",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/KoumeiDeluxeSyandana",
     "CodexSecret": false
   },
   "Entheor Prime Syandana": {
@@ -2356,12 +2359,13 @@
   },
   "Laenta Prime Syandana": {
     "Type": "Syandana",
-    "Image": "LaentaPrimeSyandana.png",
     "Description": "The heavy weight of Kullervo Prime's signature syandana is a constant reminder of the price of atonement.",
     "Link": "Laenta Prime Syandana",
-    "Name": "Laenta Prime Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/KullervoPrimeSyandana",
     "ExcludeFromCodex": false,
+    "Image": "LaentaPrimeSyandana.png",
+    "Name": "Laenta Prime Syandana",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/KullervoPrimeSyandana",
     "CodexSecret": false
   },
   "TennoCon 2016 Syandana": {
@@ -2436,12 +2440,13 @@
   },
   "Sump Shawl Syandana": {
     "Type": "Syandana",
-    "Image": "SumpShawlSyandana.png",
     "Description": "A practical and versatile syandana used to protect from the sun and sand of Perita's harsh deserts.",
     "Link": "Sump Shawl Syandana",
-    "Name": "Sump Shawl Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
     "ExcludeFromCodex": false,
+    "Image": "SumpShawlSyandana.png",
+    "Name": "Sump Shawl Syandana",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
     "CodexSecret": false
   },
   "Rhoptron Prime Syandana": {
@@ -3077,12 +3082,13 @@
   },
   "Rainwalker Syandana": {
     "Type": "Syandana",
-    "Image": "RainwalkerSyandana.png",
     "Description": "Prowl the rain slicked streets of Fornax with this Brysko's signature syandana.",
     "Link": "Rainwalker Syandana",
-    "Name": "Rainwalker Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SentBryskoShoulderCape",
     "ExcludeFromCodex": false,
+    "Image": "RainwalkerSyandana.png",
+    "Name": "Rainwalker Syandana",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SentBryskoShoulderCape",
     "CodexSecret": false
   },
   "Pyra Syandana": {
@@ -3224,12 +3230,13 @@
   },
   "Sump Warbanner Syandana": {
     "Type": "Syandana",
-    "Image": "SumpWarbannerSyandana.png",
     "Description": "The ceremonial warfans that flank this syandana are a warning to enemy Dazannah: no prisoners shall be taken in this battle.",
     "Link": "Sump Warbanner Syandana",
-    "Name": "Sump Warbanner Syandana",
-    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner",
     "ExcludeFromCodex": false,
+    "Image": "SumpWarbannerSyandana.png",
+    "Name": "Sump Warbanner Syandana",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner",
     "CodexSecret": false
   },
   "Obsidian Kyroptera Syandana": {

@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/kaithe"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/kaithe"
-wiki_timestamp: "2026-04-15T15:53:29Z"
+wiki_timestamp: "2026-12-14T18:35:18Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/kaithe/doc](/w/Module:Cosmetics/data/kaithe/doc?action=edit&redlink=1 "Module:Cosmetics/data/kaithe/doc (page does not exist)")*
@@ -107,6 +107,28 @@ return {
         Link = "Caersid Tail",
         Name = "Caersid Tail",
         Type = "Tail"
+    },
+    ["Dazannah Saddle"] = {
+        CodexSecret = false,
+        Description = "Peritan-style saddle with curving fenders and an armored double-canticle. Made for war, not comfort.",
+        ExcludeFromCodex = false,
+        Image = "DazannahSaddle.png",
+        InternalName = "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseSaddle",
+        Introduced = "45",
+        Link = "Dazannah Saddle",
+        Name = "Dazannah Saddle",
+        Type = "Saddle"
+    },
+    ["Dazannah Chamfron"] = {
+        CodexSecret = false,
+        Description = "Kaithe armor in the Peritan style. Protect your steed from blowing sand while riding down your enemies.",
+        ExcludeFromCodex = false,
+        Image = "DazannahChamfron.png",
+        InternalName = "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseHelmet",
+        Introduced = "45",
+        Link = "Dazannah Chamfron",
+        Name = "Dazannah Chamfron",
+        Type = "Chamfron"
     },
     ["Dauntair Coronet"] = {
         CodexSecret = false,
@@ -247,6 +269,17 @@ return {
         Link = "Sohseki Saddle",
         Name = "Sohseki Saddle",
         Type = "Saddle"
+    },
+    ["Sump Kaithe Skin"] = {
+        CodexSecret = false,
+        Description = "Sump beasts of war that are bred for strength, stamina, and aggression.",
+        ExcludeFromCodex = false,
+        Image = "SumpKaitheSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Horse/SumpOrokinHorseBodySkin",
+        Introduced = "45",
+        Link = "Sump Kaithe Skin",
+        Name = "Sump Kaithe Skin",
+        Type = "Pedigree"
     },
     ["Sviari Chamfron"] = {
         CodexSecret = false,

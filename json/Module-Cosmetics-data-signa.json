@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-13T15:44:17.303Z"
+    "converted_at": "2026-12-15T21:23:14.131Z"
   },
   "_comments": "",
   "Vermis Signa": {
@@ -306,12 +306,13 @@
   },
   "Sump Signa": {
     "Type": "Signa",
-    "Image": "SumpSigna.png",
     "Description": "Conquer the sands with this fearsome Signa.",
     "Link": "Sump Signa",
-    "Name": "Sump Signa",
-    "InternalName": "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown",
     "ExcludeFromCodex": true,
+    "Image": "SumpSigna.png",
+    "Name": "Sump Signa",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Crowns/SumpDaxCrown",
     "CodexSecret": false
   },
   "Rhino Heirloom Signa": {
@@ -384,12 +385,13 @@
   },
   "Kigah Signa": {
     "Type": "Signa",
-    "Image": "KigahSigna.png",
     "Description": "The brutal horns of a mad warlord top this battle-tested Signa.",
     "Link": "Kigah Signa",
-    "Name": "Kigah Signa",
-    "InternalName": "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown",
     "ExcludeFromCodex": true,
+    "Image": "KigahSigna.png",
+    "Name": "Kigah Signa",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Crowns/SumpKigahCrown",
     "CodexSecret": false
   },
   "Karotic Signa": {

@@ -413,6 +413,7 @@ return {
 		ExcludeFromCodex = true,
 		Image = "Brysko_Thumb.png",
 		InternalName = "/Lotus/Upgrades/Skins/Brysko/BryskoSkin",
+		Introduced = "45",
 		Link = "Brysko Skin",
 		Name = "Brysko Skin",
 		Type = "Skin"
@@ -423,6 +424,7 @@ return {
 		ExcludeFromCodex = true,
 		Image = "BryskoChimeraSkin.png",
 		InternalName = "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraSkin",
+		Introduced = "45",
 		Link = "Brysko Chimera Skin",
 		Name = "Brysko Chimera Skin",
 		Type = "Skin"
@@ -2123,6 +2125,7 @@ return {
 		ExcludeFromCodex = true,
 		Image = "KoumeiEnshoujoSkin.png",
 		InternalName = "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeSkin",
+		Introduced = "45",
 		Link = "Koumei Enshoujo Skin",
 		Name = "Koumei Enshoujo Skin",
 		Type = "Skin"
@@ -2163,6 +2166,7 @@ return {
 		ExcludeFromCodex = true,
 		Image = "KullervoPrime_Thumb.png",
 		InternalName = "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeSkin",
+		Introduced = "45",
 		Link = "Kullervo Prime Skin",
 		Name = "Kullervo Prime Skin",
 		Type = "Skin"

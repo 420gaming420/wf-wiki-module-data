@@ -1,7 +1,7 @@
 ---
 title: "Module:DropTables/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DropTables/data"
-wiki_timestamp: "2026-12-14T16:56:33Z"
+wiki_timestamp: "2026-12-15T01:14:37Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -19,7 +19,7 @@ Manually updated fork of the public [Drop Tables](/w/Drop_Tables "Drop Tables") 
 
 See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what various things this is being used for right now.
 
-:   *Last updated: Mon, 14 Dec 2026 16:56:33 +0000 (UTC) by [User:Oswary](/w/User:Oswary?action=edit&redlink=1 "User:Oswary (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
+:   *Last updated: Tue, 15 Dec 2026 01:14:37 +0000 (UTC) by [User:Smettbonia](/w/User:Smettbonia?action=edit&redlink=1 "User:Smettbonia (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
 
 ## Contents
 
@@ -60,7 +60,7 @@ How To Update Drop Tables")]
 | [Missions](/w/Mission "Mission") [Edit](https://wiki.warframe.com/w/Template:MissionsNav?action=edit) | | | |
 | --- | --- | --- | --- |
 | PvE | [Star Chart](/w/Star_Chart "Star Chart") | Standard | [Assassination](/w/Assassination "Assassination") • [Capture](/w/Capture "Capture") • [Exterminate](/w/Exterminate "Exterminate") ([Abyssal Zone](/w/Abyssal_Zone "Abyssal Zone")) • [Hijack](/w/Hijack "Hijack") • [Mobile Defense](/w/Mobile_Defense "Mobile Defense") • [Rescue](/w/Rescue "Rescue") • [Sabotage](/w/Sabotage "Sabotage") ([Assault](/w/Assault "Assault") • [Hive](/w/Hive_Sabotage "Hive Sabotage") • [Orokin](/w/Orokin_Sabotage "Orokin Sabotage") • [Reactor](/w/Reactor_Sabotage "Reactor Sabotage") • [Sealab](/w/Sealab_Sabotage "Sealab Sabotage")) • [Spy](/w/Spy "Spy") |
-| Endless | [Alchemy](/w/Alchemy "Alchemy") • [Defection](/w/Defection "Defection") • [Disruption](/w/Disruption "Disruption") • [Defense](/w/Defense "Defense") ([Mirror](/w/Mirror_Defense "Mirror Defense")) • [Excavation](/w/Excavation "Excavation") • [Infested Salvage](/w/Infested_Salvage "Infested Salvage") • [Interception](/w/Interception "Interception") • [Legacyte Harvest](/w/Legacyte_Harvest "Legacyte Harvest") • [Survival](/w/Survival "Survival") ([Conjunction](/w/Conjunction_Survival "Conjunction Survival"), [Hell-Scrub](/w/Hell-Scrub "Hell-Scrub")) • [Void Armageddon](/w/Void_Armageddon "Void Armageddon") • [Void Cascade](/w/Void_Cascade "Void Cascade") • [Void Flood](/w/Void_Flood "Void Flood") |
+| Endless | [Alchemy](/w/Alchemy "Alchemy") • [Defection](/w/Defection "Defection") • [Disruption](/w/Disruption "Disruption") • [Defense](/w/Defense "Defense") ([Mirror](/w/Mirror_Defense "Mirror Defense")) • [Excavation](/w/Excavation "Excavation") • [Infested Salvage](/w/Infested_Salvage "Infested Salvage") • [Interception](/w/Interception "Interception") • [Legacyte Harvest](/w/Legacyte_Harvest "Legacyte Harvest") • [Mayhem](/w/Mayhem "Mayhem") • [Racket](/w/Racket "Racket") • [Survival](/w/Survival "Survival") ([Conjunction](/w/Conjunction_Survival "Conjunction Survival"), [Hell-Scrub](/w/Hell-Scrub "Hell-Scrub")) • [Void Armageddon](/w/Void_Armageddon "Void Armageddon") • [Void Cascade](/w/Void_Cascade "Void Cascade") • [Void Flood](/w/Void_Flood "Void Flood") |
 | [Free Roam](/w/Landscape "Landscape") | [Bounty](/w/Bounty "Bounty") ([Isolation Vault](/w/Isolation_Vault "Isolation Vault"), [Heist](/w/Heist "Heist")) |
 | [Arena](/w/Arena "Arena") | [The Index](/w/The_Index "The Index") • [Rathuum](/w/Rathuum "Rathuum") |
 | Special | [Ascension](/w/Ascension "Ascension") • [Faceoff](/w/Faceoff "Faceoff") • [Follie's Hunt](/w/Follie%27s_Hunt "Follie's Hunt") • [Granum Void](/w/Granum_Void "Granum Void") • [Junction](/w/Junction "Junction") • [Netracells](/w/Netracells "Netracells") • [Nightwalk](/w/Nightwalk "Nightwalk") • [Recovery](/w/Recovery "Recovery") • [Sanctuary Onslaught](/w/Sanctuary_Onslaught "Sanctuary Onslaught") • [Shrine Defense](/w/Shrine_Defense "Shrine Defense") • [The Icebind](/w/The_Icebind "The Icebind") • [The Ringway](/w/The_Ringway "The Ringway") |
@@ -11618,46 +11618,59 @@ local DropData = {
 			ResourceChance = 50,
 			Resources = { { "Region Resource", "Resource", 97.42 }, { "Orokin Cell", "Resource", 2.58 } } 
 		},
+		["Sump Arcus"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Arcus"
+		},
+		["Sump Bloodeye"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Bloodeye"
+		},
+		["Sump Breachgunner"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Breachgunner"
+		},
+		["Sump Bushi"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Bushi"
+		},
 		["Sump Captor"] = {
 			ModChance = 3,
 			Mods = {
-				{ "Caustic Edge", "Mod", 14.29 },
-				{ "Caustic Ammo Chain", "Mod", 14.29 },
-				{ "Caustic Reach", "Mod", 14.29 },
-				{ "Caustic Scope", "Mod", 14.29 },
-				{ "Caustic Trigger", "Mod", 14.29 },
-				{ "Caustic Furor", "Mod", 14.29 },
-				{ "Caustic Ravage", "Mod", 14.29 } 
+				{ "Caustic Severity", "Mod", 14.29 },
+				{ "Caustic Barillet", "Mod", 14.29 },
+				{ "Caustic Span", "Mod", 14.29 },
+				{ "Caustic Fortuity", "Mod", 14.29 },
+				{ "Caustic Induction", "Mod", 14.29 },
+				{ "Caustic Bloodlust", "Mod", 14.29 },
+				{ "Caustic Ruinate", "Mod", 14.29 } 
 			},
 			Name = "Sump Captor",
-			ResourceChance = 100,
-			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
-		},
-		["Sump Grenadier"] = {
-			ModChance = 3,
-			Mods = {
-				{ "Caustic Edge", "Mod", 14.29 },
-				{ "Caustic Ammo Chain", "Mod", 14.29 },
-				{ "Caustic Reach", "Mod", 14.29 },
-				{ "Caustic Scope", "Mod", 14.29 },
-				{ "Caustic Trigger", "Mod", 14.29 },
-				{ "Caustic Furor", "Mod", 14.29 },
-				{ "Caustic Ravage", "Mod", 14.29 } 
-			},
-			Name = "Sump Grenadier",
 			ResourceChance = 100,
 			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
 		},
 		["Sump Cataphract"] = {
 			ModChance = 3,
 			Mods = {
-				{ "Caustic Edge", "Mod", 14.29 },
-				{ "Caustic Ammo Chain", "Mod", 14.29 },
-				{ "Caustic Reach", "Mod", 14.29 },
-				{ "Caustic Scope", "Mod", 14.29 },
-				{ "Caustic Trigger", "Mod", 14.29 },
-				{ "Caustic Furor", "Mod", 14.29 },
-				{ "Caustic Ravage", "Mod", 14.29 } 
+				{ "Caustic Severity", "Mod", 14.29 },
+				{ "Caustic Barillet", "Mod", 14.29 },
+				{ "Caustic Span", "Mod", 14.29 },
+				{ "Caustic Fortuity", "Mod", 14.29 },
+				{ "Caustic Induction", "Mod", 14.29 },
+				{ "Caustic Bloodlust", "Mod", 14.29 },
+				{ "Caustic Ruinate", "Mod", 14.29 } 
 			},
 			Name = "Sump Cataphract",
 			ResourceChance = 100,
@@ -11668,6 +11681,63 @@ local DropData = {
 				{ "Blattodea Skitter", "Resource", 24.01 },
 				{ "Mantodea Imperatrix", "Resource", 20.04 }
 			}
+		},
+		["Sump Feldsher"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Feldsher"
+		},
+		["Sump Fusilier"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Fusilier"
+		},
+		["Sump Grenadier"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Caustic Severity", "Mod", 14.29 },
+				{ "Caustic Barillet", "Mod", 14.29 },
+				{ "Caustic Span", "Mod", 14.29 },
+				{ "Caustic Fortuity", "Mod", 14.29 },
+				{ "Caustic Induction", "Mod", 14.29 },
+				{ "Caustic Bloodlust", "Mod", 14.29 },
+				{ "Caustic Ruinate", "Mod", 14.29 } 
+			},
+			Name = "Sump Grenadier",
+			ResourceChance = 100,
+			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
+		},
+		["Sump Marauder"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Marauder"
+		},
+		["Sump Sandstalker"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Sandstalker"
+		},
+		["Sump Yabusame"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Sump Yabusame"
+		},
+		["Support Drone"] = {
+			ResourceChance = 0.15,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100 }
+			},
+			Name = "Support Drone"
 		},
 		["Swarm Mutalist MOA"] = {
 			ModChance = 3,
@@ -24049,9 +24119,10 @@ local DropData = {
 			Name = "Perita Assassination",
 			Rewards = {
 				A = {
-					{ "Endo", "Ressource", 12.5, 2500},
-					{ "Blattodea Skitter", "Resource", 12.5, 1},
-					{ "Mantodea Imperatrix", "Resource", 12.5, 1},
+					{"Endo", "Resource", 12.5, 2500},
+					{"Blattodea Skitter", "Resource", 12.5, 1},
+					{"Mantodea Imperatrix", "Resource", 12.5, 1},
+					{"Bits Cache", "Credits", 12.5, 40000}, --4x10000
 					{"Arcane Glacier", "Arcane", 12.5},
 					{"Arcane Excision", "Arcane", 12.5},
 					{"Primary Darkshot", "Arcane", 12.5},

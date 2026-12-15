@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/ephemera"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/ephemera"
-wiki_timestamp: "2026-12-12T20:07:43Z"
+wiki_timestamp: "2026-12-14T17:27:23Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/ephemera/doc](/w/Module:Cosmetics/data/ephemera/doc?action=edit&redlink=1 "Module:Cosmetics/data/ephemera/doc (page does not exist)")*
@@ -1062,6 +1062,7 @@ return {
         ExcludeFromCodex = true,
         Image = "VerdantEphemera.png",
         InternalName = "/Lotus/Upgrades/Skins/Effects/LushEphemera",
+        Introduced = "45",
         Link = "Verdant Ephemera",
         Name = "Verdant Ephemera",
         Type = "Ephemera"

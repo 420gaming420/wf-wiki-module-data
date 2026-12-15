@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/auxiliary"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/auxiliary"
-wiki_timestamp: "2026-12-10T01:15:58Z"
+wiki_timestamp: "2026-12-14T17:29:56Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/auxiliary/doc](/w/Module:Cosmetics/data/auxiliary/doc?action=edit&redlink=1 "Module:Cosmetics/data/auxiliary/doc (page does not exist)")*
@@ -244,6 +244,7 @@ return {
 		ExcludeFromCodex = true,
 		Image = "KullervoPrimeBanefulBlades.png",
 		InternalName = "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeBodyBlades",
+		Introduced = "45",
 		Link = "Kullervo Prime Baneful Blades",
 		Name = "Kullervo Prime Baneful Blades",
 		Type = "Auxiliary"

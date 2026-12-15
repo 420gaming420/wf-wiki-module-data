@@ -13632,8 +13632,10 @@ return {
 		MaxRank = 30,
 		MeleeRange = 1.25,
 		Name = "Rain & Shine",
+		Polarities = { "Madurai" },
 		SlideAttack = 675,
 		Slot = "Melee",
+		StancePolarity = "Vazarin",
 		Tradable = 0,
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1

@@ -1,7 +1,7 @@
 ---
 title: "Module:Ability/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Ability/data"
-wiki_timestamp: "2026-12-13T09:59:28Z"
+wiki_timestamp: "2026-12-15T13:28:15Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Add [Railjack](/w/Railjack "Railjack") abilities like [Phoenix Blaze](/w/Phoenix
 
 Database of abilities in [WARFRAME](/w/WARFRAME "WARFRAME").
 
-:   *Last updated: Sun, 13 Dec 2026 09:59:28 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Ability/data?diff=0))*
+:   *Last updated: Tue, 15 Dec 2026 13:28:15 +0000 (UTC) by [User:Violyse](/w/User:Violyse?action=edit&redlink=1 "User:Violyse (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Ability/data?diff=0))*
 
 ## Contents
 
@@ -1758,6 +1758,7 @@ Dante must compose two other Verses before his Final Verse.\r\n\r\nPAGEFLIGHT: A
 		},
 		["Glory on High"] = {
 			Name = "Glory on High",
+			Augments = { "Blazing Glory" },
 			CardImage = "GloryOnHighModx256.png",
 			Preview = "GloryonHighPreview.webm",
 			PreviewFallback = "GloryonHighPreview.jpg",
@@ -3199,6 +3200,7 @@ Dante must compose two other Verses before his Final Verse.\r\n\r\nPAGEFLIGHT: A
 		},
 		["Rakhali's Cavalry"] = {
 			Name = "Rakhali's Cavalry",
+			Augments = { "Rakhali's Charge" },
 			CardImage = "RakhalisCavalry.png",
 			Preview = "Rakhali'sCavalryPreview.webm",
 			PreviewFallback = "Rakhali'sCavalryPreview.jpg",
@@ -3327,6 +3329,7 @@ Dante must compose two other Verses before his Final Verse.\r\n\r\nPAGEFLIGHT: A
 		},
 		["Redline"] = {
 			Name = "Redline",
+			Augments = { "Redline Barrage" },
 			CardImage = "RedlineModx256.png",
 			Preview = "RedlinePreview.webm",
 			PreviewFallback = "RedlinePreview.jpg",

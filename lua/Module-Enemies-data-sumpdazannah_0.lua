@@ -47,6 +47,7 @@ return {
 	},
 	["Sump Arcus"] = {
 		General = {
+			Description = "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. These warriors can hit their targets even through the Peritan sandstorm.",
 			Faction = "Sump Dazannah",
 			Image = "SumpArcus.png",
 			InternalName = "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxArcherLustratus/HMTauDaxArcherLustratusAgent",
@@ -63,6 +64,30 @@ return {
 			Health = 150,
 			EximusHealth = 262,
 			Armor = 35,
+			Affinity = 50,
+			BaseLevel = 1,
+		}
+	},
+	["Sump Bloodeye"] = {
+		General = {
+            CodexSecret = true,
+            ExcludedFromSimulacrum = true,
+			Faction = "Sump Dazannah",
+			Image = "SumpBloodeye.png",
+			InternalName = "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxSwordsmanFemale/HMTauDaxSwordsmanFemaleAgent",
+			Introduced = "45",
+			Link = "Sump Bloodeye",
+			Name = "Sump Bloodeye",
+			Planets = { "Perita" },
+			TileSets = { "Perita" },
+			--Scans = 20,
+			Type = "Ranged",
+			Weapons = { "" },
+		},
+		Stats = {
+			--Health = 150,
+			--EximusHealth = 262,
+			--Armor = 35,
 			Affinity = 50,
 			BaseLevel = 1,
 		}
@@ -134,6 +159,30 @@ return {
 			BaseLevel = 1,
 		}
 	},
+    ["Sump Cataphract"] = {
+        CodexSecret = true,
+        ExcludedFromSimulacrum = true,
+		General = {
+			Faction = "Sump Dazannah",
+			Image = "SumpCataphract.png",
+			InternalName = "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauDaxMountedKnockB/HMTauDaxMountedKnockbackAgent",
+			Introduced = "45",
+			Link = "Sump Cataphract",
+			Name = "Sump Cataphract",
+			Planets = { "Perita" },
+			TileSets = { "Perita" },
+			Scans = 20,
+			Type = "",
+			Weapons = { "" },
+		},
+		Stats = {
+			-- Health = 150,
+			-- EximusHealth = 262,
+			-- Armor = 35,
+			Affinity = 1500,
+			BaseLevel = 1,
+		}
+	},
 	["Sump Feldsher"] = {
 		General = {
 			Description = "A Dazannah - a Peritan Dax Anarch descendant - who serves the Sump. These field medic warriors are skilled in bloodletting, both to relieve pressure on wounds and to relieve enemies of their lives.",
@@ -175,6 +224,54 @@ return {
 			Health = 100,
 			EximusHealth = 250,
 			Armor = 35,
+			Affinity = 50,
+			BaseLevel = 1,
+		}
+	},
+    ["Sump Grenadier"] = {
+        CodexSecret = true,
+        ExcludedFromSimulacrum = true,
+		General = {
+			Faction = "Sump Dazannah",
+			Image = "SumpGrenadier.png",
+			InternalName = "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauMountedBomber/HMTauDaxMountedBomberAgent",
+			Introduced = "45",
+			Link = "Sump Grenadier",
+			Name = "Sump Grenadier",
+			Planets = { "Perita" },
+			TileSets = { "Perita" },
+			-- Scans = 20,
+			Type = "",
+			Weapons = { "" },
+		},
+		Stats = {
+			-- Health = 150,
+			-- EximusHealth = 262,
+			-- Armor = 35,
+			-- Affinity = 50,
+			BaseLevel = 1,
+		}
+	},
+    ["Sump Interdictor"] = {
+        CodexSecret = true,
+        ExcludedFromSimulacrum = true,
+		General = {
+			Faction = "Sump Dazannah",
+			Image = "SumpInterdictor.png",
+			InternalName = "/Lotus/Types/Enemies/TauHighMoon/HMTauInterdictor/HMTauDaxInterdictorAgent",
+			Introduced = "45",
+			Link = "Sump Interdictor",
+			Name = "Sump Interdictor",
+			Planets = { "Perita" },
+			TileSets = { "Perita" },
+			-- Scans = 20,
+			Type = "",
+			Weapons = { "" },
+		},
+		Stats = {
+			-- Health = 150,
+			-- EximusHealth = 262,
+			-- Armor = 35,
 			Affinity = 50,
 			BaseLevel = 1,
 		}
@@ -225,8 +322,33 @@ return {
 			BaseLevel = 1,
 		}
 	},
+    ["Sump Yabusame"] = {
+        CodexSecret = true,
+        ExcludedFromSimulacrum = true,
+		General = {
+			Faction = "Sump Dazannah",
+			Image = "SumpYabusame.png",
+			InternalName = "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauDaxMountedRangedAgent",
+			Introduced = "45",
+			Link = "Sump Yabusame",
+			Name = "Sump Yabusame",
+			Planets = { "Perita" },
+			TileSets = { "Perita" },
+			-- Scans = 20,
+			Type = "",
+			Weapons = { "" },
+		},
+		Stats = {
+			-- Health = 150,
+			-- EximusHealth = 262,
+			-- Armor = 35,
+			Affinity = 1500,
+			BaseLevel = 1,
+		}
+	},
 	["Support Drone"] = {
 		General = {
+			Description = "A mobile support drone programmed to shield and protect. It is mostly reliable",
 			Faction = "Sump Dazannah",
 			Image = "SupportDrone.png",
 			InternalName = "/Lotus/Types/Enemies/TauHighMoon/HMTauDaxDrone/HMTauDaxDroneAgent",

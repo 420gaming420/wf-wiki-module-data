@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-10T16:34:59.429Z"
+    "converted_at": "2026-12-15T21:23:22.038Z"
   },
   "_comments": "",
   "Nyx Athena Skin": {
@@ -1420,12 +1420,13 @@
   },
   "Brysko Skin": {
     "Type": "Skin",
-    "Image": "Brysko_Thumb.png",
     "Description": "The standard issue skin for the Brysko Warframe.",
     "Link": "Brysko Skin",
-    "Name": "Brysko Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoSkin",
     "ExcludeFromCodex": true,
+    "Image": "Brysko_Thumb.png",
+    "Name": "Brysko Skin",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoSkin",
     "CodexSecret": false
   },
   "Volt Voidshell Skin": {
@@ -4012,12 +4013,13 @@
   },
   "Koumei Enshoujo Skin": {
     "Type": "Skin",
-    "Image": "KoumeiEnshoujoSkin.png",
     "Description": "Dance with chaos and pluck the strings of fortune. Koumei Enshoujo navigates the vagaries of fate with impeccable flair.",
     "Link": "Koumei Enshoujo Skin",
-    "Name": "Koumei Enshoujo Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeSkin",
     "ExcludeFromCodex": true,
+    "Image": "KoumeiEnshoujoSkin.png",
+    "Name": "Koumei Enshoujo Skin",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Koumei/KoumeiDeluxeSkin",
     "CodexSecret": false
   },
   "Xaku Raya Skin": {
@@ -4836,12 +4838,13 @@
   },
   "Brysko Chimera Skin": {
     "Type": "Skin",
-    "Image": "BryskoChimeraSkin.png",
     "Description": "Albrecht Entrati's sentient hybrid Warframe Brysko has a lot on his mind. Grant the Tau-weary detective an inner-voice of his own with this Chimera Skin.",
     "Link": "Brysko Chimera Skin",
-    "Name": "Brysko Chimera Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraSkin",
     "ExcludeFromCodex": true,
+    "Image": "BryskoChimeraSkin.png",
+    "Name": "Brysko Chimera Skin",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Brysko/BryskoChimeraSkin",
     "CodexSecret": false
   },
   "Kullervo Apostate Skin": {
@@ -5075,12 +5078,13 @@
   },
   "Kullervo Prime Skin": {
     "Type": "Skin",
-    "Image": "KullervoPrime_Thumb.png",
     "Description": "The standard issue skin for the Kullervo Prime Warframe.",
     "Link": "Kullervo Prime Skin",
-    "Name": "Kullervo Prime Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeSkin",
     "ExcludeFromCodex": true,
+    "Image": "KullervoPrime_Thumb.png",
+    "Name": "Kullervo Prime Skin",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeSkin",
     "CodexSecret": false
   },
   "Saryn Velenosa Skin": {

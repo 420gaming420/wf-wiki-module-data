@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/armor"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/armor"
-wiki_timestamp: "2026-12-12T23:38:59Z"
+wiki_timestamp: "2026-12-14T17:29:03Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/armor/doc](/w/Module:Cosmetics/data/armor/doc?action=edit&redlink=1 "Module:Cosmetics/data/armor/doc (page does not exist)")*
@@ -1426,6 +1426,7 @@ return {
         ExcludeFromCodex = true,
         Image = "FussamiArmTassel.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourA",
+        Introduced = "45",
         Link = "Fussami Arm Tassel",
         Name = "Fussami Arm Tassel",
         Part = "Arm",
@@ -1437,6 +1438,7 @@ return {
         ExcludeFromCodex = true,
         Image = "FussamiChestPendant.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourC",
+        Introduced = "45",
         Link = "Fussami Chest Pendant",
         Name = "Fussami Chest Pendant",
         Part = "Chest",
@@ -1448,6 +1450,7 @@ return {
         ExcludeFromCodex = true,
         Image = "FussamiLegTassel.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourL",
+        Introduced = "45",
         Link = "Fussami Leg Tassel",
         Name = "Fussami Leg Tassel",
         Part = "Leg",
@@ -2152,6 +2155,7 @@ return {
         ExcludeFromCodex = true,
         Image = "KotinosPrimePauldron.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorA",
+        Introduced = "45",
         Link = "Kotinos Prime Pauldron",
         Name = "Kotinos Prime Pauldron",
         Part = "Arm",
@@ -2163,6 +2167,7 @@ return {
         ExcludeFromCodex = true,
         Image = "KotinosPrimeChestArmor.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorC",
+        Introduced = "45",
         Link = "Kotinos Prime Chest Armor",
         Name = "Kotinos Prime Chest Armor",
         Part = "Chest",
@@ -2174,6 +2179,7 @@ return {
         ExcludeFromCodex = true,
         Image = "KotinosPrimeLegArmor.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorL",
+        Introduced = "45",
         Link = "Kotinos Prime Leg Armor",
         Name = "Kotinos Prime Leg Armor",
         Part = "Leg",
@@ -3815,6 +3821,7 @@ return {
         ExcludeFromCodex = true,
         Image = "RainwalkerShoulderpads.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/SentBryskoShoulderCape/SentBryskoShoulderCapeAArmor",
+        Introduced = "45",
         Link = "Rainwalker Shoulderpads",
         Name = "Rainwalker Shoulderpads",
         Part = "Arm",
@@ -4398,6 +4405,7 @@ return {
         ExcludeFromCodex = false,
         Image = "SumpPauldrons.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/SumpDaxBruteArmour/SumpDaxBruteArmourA",
+        Introduced = "45",
         Link = "Sump Pauldrons",
         Name = "Sump Pauldrons",
         Part = "Arm",

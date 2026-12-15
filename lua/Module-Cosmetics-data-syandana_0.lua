@@ -570,6 +570,7 @@ return {
         ExcludeFromCodex = false,
         Image = "CleavingGlaiveSquareSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxSquareCape",
+        Introduced = "45",
         Link = "Cleaving Glaive Square Syandana",
         Name = "Cleaving Glaive Square Syandana",
         Type = "Syandana"
@@ -580,6 +581,7 @@ return {
         ExcludeFromCodex = false,
         Image = "CleavingGlaiveTwoTailsSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/CGlaiveDaxTwoTailsCape",
+        Introduced = "45",
         Link = "Cleaving Glaive Two Tails Syandana",
         Name = "Cleaving Glaive Two Tails Syandana",
         Type = "Syandana"
@@ -1618,6 +1620,7 @@ return {
         ExcludeFromCodex = false,
         Image = "LaentaPrimeSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/KullervoPrimeSyandana",
+        Introduced = "45",
         Link = "Laenta Prime Syandana",
         Name = "Laenta Prime Syandana",
         Type = "Syandana"
@@ -1777,6 +1780,7 @@ return {
         ExcludeFromCodex = false,
         Image = "MalabouSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/KoumeiDeluxeSyandana",
+        Introduced = "45",
         Link = "Malabou Syandana",
         Name = "Malabou Syandana",
         Type = "Syandana"
@@ -2362,6 +2366,7 @@ return {
         ExcludeFromCodex = false,
         Image = "RainwalkerSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/SentBryskoShoulderCape",
+        Introduced = "45",
         Link = "Rainwalker Syandana",
         Name = "Rainwalker Syandana",
         Type = "Syandana"
@@ -3076,6 +3081,7 @@ return {
         ExcludeFromCodex = false,
         Image = "SumpShawlSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Armor/SumpDaxSet/SumpDaxShawlArmourC",
+        Introduced = "45",
         Link = "Sump Shawl Syandana",
         Name = "Sump Shawl Syandana",
         Type = "Syandana"
@@ -3086,6 +3092,7 @@ return {
         ExcludeFromCodex = false,
         Image = "SumpWarbannerSyandana.png",
         InternalName = "/Lotus/Upgrades/Skins/Scarves/SumpDaxDoubleWarbanner",
+        Introduced = "45",
         Link = "Sump Warbanner Syandana",
         Name = "Sump Warbanner Syandana",
         Type = "Syandana"

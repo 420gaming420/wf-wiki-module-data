@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-13T15:44:12.042Z"
+    "converted_at": "2026-12-15T21:23:03.446Z"
   },
   "_comments": "    -- Insign Bundle Start Here\n    -- Insign Bundle End Here",
   "Pakal Shoulder Plates": {
@@ -1314,6 +1314,7 @@
     "ExcludeFromCodex": true,
     "Image": "FussamiLegTassel.png",
     "Name": "Fussami Leg Tassel",
+    "Introduced": "45",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourL",
     "CodexSecret": false
   },
@@ -2219,6 +2220,7 @@
     "ExcludeFromCodex": true,
     "Image": "KotinosPrimePauldron.png",
     "Name": "Kotinos Prime Pauldron",
+    "Introduced": "45",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorA",
     "CodexSecret": false
   },
@@ -2461,6 +2463,7 @@
     "ExcludeFromCodex": false,
     "Image": "SumpPauldrons.png",
     "Name": "Sump Pauldrons",
+    "Introduced": "45",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SumpDaxBruteArmour/SumpDaxBruteArmourA",
     "CodexSecret": false
   },
@@ -2483,6 +2486,7 @@
     "ExcludeFromCodex": true,
     "Image": "FussamiChestPendant.png",
     "Name": "Fussami Chest Pendant",
+    "Introduced": "45",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourC",
     "CodexSecret": false
   },
@@ -2538,6 +2542,7 @@
     "ExcludeFromCodex": true,
     "Image": "KotinosPrimeLegArmor.png",
     "Name": "Kotinos Prime Leg Armor",
+    "Introduced": "45",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorL",
     "CodexSecret": false
   },
@@ -2582,6 +2587,7 @@
     "ExcludeFromCodex": true,
     "Image": "FussamiArmTassel.png",
     "Name": "Fussami Arm Tassel",
+    "Introduced": "45",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/KoumeiDeluxeArmour/KoumeiDeluxeArmourA",
     "CodexSecret": false
   },
@@ -2879,6 +2885,7 @@
     "ExcludeFromCodex": true,
     "Image": "KotinosPrimeChestArmor.png",
     "Name": "Kotinos Prime Chest Armor",
+    "Introduced": "45",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/PrimeKullervoArmor/PrimeKullervoArmorC",
     "CodexSecret": false
   },
@@ -4068,6 +4075,7 @@
     "ExcludeFromCodex": true,
     "Image": "RainwalkerShoulderpads.png",
     "Name": "Rainwalker Shoulderpads",
+    "Introduced": "45",
     "InternalName": "/Lotus/Upgrades/Skins/Armor/SentBryskoShoulderCape/SentBryskoShoulderCapeAArmor",
     "CodexSecret": false
   },

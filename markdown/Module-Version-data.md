@@ -1,7 +1,7 @@
 ---
 title: "Module:Version/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Version/data"
-wiki_timestamp: "2026-12-12T05:00:05Z"
+wiki_timestamp: "2026-12-15T21:20:32Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Include official index links in schema like <https://www.warframe.com/patch-note
 
 Database for [Module:Version](/w/Module:Version "Module:Version"). Entries are in order by date in ascending order and are indexed by `Name` and each element in `Aliases` tables.
 
-:   *Last updated: Sat, 12 Dec 2026 05:00:05 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
+:   *Last updated: Tue, 15 Dec 2026 21:20:32 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
 
 ## Contents
 
@@ -656,6 +656,7 @@ Full Version List")]
 | [Update: Specters of the Rail 1](/w/Update_19#Update:_Specters_of_the_Rail_1.0 "Update 19") | 18.16 | U18.16.1 | Tenno Reinforcements: Heliocor |  | ✔️ | 2016-07-28 | <https://forums.warframe.com/topic/680396-specters-of-the-rail-update-1/> | 1469719050 | <https://web.archive.org/web/20211107000822/https://forums.warframe.com/topic/680396-specters-of-the-rail-update-1/> | 2021-11-07 |
 | [Hotfix 20.4.2](/w/Update_20#Hotfix_20.4.2 "Update 20") | 20.4 | H20.4.2 |  |  | ❌ | 2017-05-05 | <https://forums.warframe.com/topic/793795-octavia%E2%80%99s-anthem-hotfix-2042/> | 1493954801 | <https://web.archive.org/web/20170603141633/https://forums.warframe.com/topic/793795-octavia%E2%80%99s-anthem-hotfix-2042/> | 2017-06-03 |
 | [Hotfix 22.16.3](/w/Update_22#Hotfix_22.16.3 "Update 22") | 22.16 | H22.16.3 |  |  | ❌ | 2018-03-16 | <https://forums.warframe.com/topic/934023-shrine-of-the-eidolon-hotfix-22163/> | 1521235308 | <https://web.archive.org/web/20210305023124/https://forums.warframe.com/topic/934023-shrine-of-the-eidolon-hotfix-22163/> | 2021-03-05 |
+| [Hotfix 14.5.2](/w/Update_14#Hotfix_14.5.2 "Update 14") | 14.5 | H14.5.2 |  |  | ❌ | 2014-09-03 | <https://forums.warframe.com/topic/303889-hotfix-1452/> | 1409783516 | <https://web.archive.org/web/20191028160248/https://forums.warframe.com/topic/303889-hotfix-1452/> | 2019-10-28 |
 | [Hotfix 19.11.6](/w/Update_19#Hotfix_19.11.6 "Update 19") | 19.5 | H19.11.6 |  |  | ❌ | 2017-02-28 | <https://forums.warframe.com/topic/767736-banshee-prime-hotfix-19115-19116/> | 1488321889 | <https://web.archive.org/web/20170324165819/https://forums.warframe.com/topic/767736-banshee-prime-hotfix-19115-19116/> | 2017-03-24 |
 | [Update 30.1](/w/Update_30#Update_30.1 "Update 30") | 30.1 | U30.1 | TennoGen Round 20 - Part 1 |  | ✔️ | 2021-04-29 | <https://forums.warframe.com/topic/1261802-call-of-the-tempestarii-tennogen-update-3010/> | 1619718568 | <https://web.archive.org/web/20210429193408/https://forums.warframe.com/topic/1261802-call-of-the-tempestarii-tennogen-update-3010/> | 2021-04-29 |
 | [Hotfix 19.7.1](/w/Update_19#Hotfix_19.7.1 "Update 19") | 19.5 | H19.7.1 |  |  | ❌ | 2017-01-19 | <https://forums.warframe.com/topic/751967-the-glast-gambit-hotfix-1971/> | 1484846593 | <https://web.archive.org/web/20191028152844/https://forums.warframe.com/topic/751967-the-glast-gambit-hotfix-1971/> | 2019-10-28 |
@@ -1460,7 +1461,7 @@ Full Version List")]
 | [Hotfix 40.0.3](/w/Update_40#Hotfix_40.0.3 "Update 40") | 40.0 | H40.0.3 |  |  | ❌ | 2025-10-21 | <https://forums.warframe.com/topic/1473145-the-vallis-undermind-hotfix-4003/> | 1761070042 | <http://web.archive.org/web/20251021/https000000://forums.warframe.com/topic/1473145-the-vallis-undermind-hotfix-4003/> | 2025-10-21 |
 | [Hotfix 22.20.5](/w/Update_22#Hotfix_22.20.5 "Update 22") | 22.20 | H22.20.5 |  |  | ❌ | 2018-05-24 | <https://forums.warframe.com/topic/960082-beasts-of-the-sanctuary-hotfix-22205/> | 1527190399 | <https://web.archive.org/web/20220107224411/https://forums.warframe.com/topic/960082-beasts-of-the-sanctuary-hotfix-22205/> | 2022-01-07 |
 | [Update 5.4](/w/Closed_Beta_Updates#Update_5.4 "Closed Beta Updates") | 5.0 | U5.4 | Hammer Time |  | ✔️ | 2013-01-14 | <https://forums.warframe.com/topic/4030-update-54-hammer-time-preview/> | 1358204707 | <https://web.archive.org/web/20210824205640/https://forums.warframe.com/topic/4030-update-54-hammer-time-preview/> | 2021-08-24 |
-| [Hotfix 14.5.2](/w/Update_14#Hotfix_14.5.2 "Update 14") | 14.5 | H14.5.2 |  |  | ❌ | 2014-09-03 | <https://forums.warframe.com/topic/303889-hotfix-1452/> | 1409783516 | <https://web.archive.org/web/20191028160248/https://forums.warframe.com/topic/303889-hotfix-1452/> | 2019-10-28 |
+| [Hotfix 45.0.3](/w/Update_45:_Warframe:_Tau#Hotfix_45.0.3 "Update 45: Warframe: Tau") | 45 | H45.0.3 |  |  | ❌ | 2026-12-15 | <https://forums.warframe.com/topic/1538517-tau-hotfix-4503/> | 1797368174 | [PH] | [PH] |
 | [Hotfix 22.18.7](/w/Update_22#Hotfix_22.18.7 "Update 22") | 22.18 | H22.18.7 |  |  | ❌ | 2018-04-25 | <https://forums.warframe.com/topic/950089-beasts-of-the-sanctuary-hotfix-22187/> | 1524690732 | <https://web.archive.org/web/20220107225132/https://forums.warframe.com/topic/950089-beasts-of-the-sanctuary-hotfix-22187/> | 2022-01-07 |
 | [Hotfix 19.3.1](/w/Update_19#Hotfix_19.3.1 "Update 19") | 19.0 | H19.3.1 |  |  | ❌ | 2016-12-08 | <https://forums.warframe.com/topic/731292-the-war-within-hotfix-1931/> | 1481155104 | <https://web.archive.org/web/20191028153341/https://forums.warframe.com/topic/731292-the-war-within-hotfix-1931/> | 2019-10-28 |
 | [Hotfix 13.1.1](/w/Update_13#Hotfix_13.1.1 "Update 13") | 13.1 | H13.1.1 |  |  | ❌ | 2014-04-23 | <https://forums.warframe.com/topic/220915-hotfix-1311/> | 1398293582 | <https://web.archive.org/web/20220127041045/https://forums.warframe.com/topic/220915-hotfix-1311/> | 2022-01-27 |
@@ -21065,6 +21066,18 @@ local Versions = {
 		ArchiveLink = "[PH]",
 		ArchiveDate = "[PH]",
 		Timestamp = 1797007762
+	},
+	{
+		Name = "Hotfix 45.0.3",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.3",
+		Aliases = { "45.0.3" },
+		ShortName = "H45.0.3",
+		Date = "2026-12-15",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1538517-tau-hotfix-4503/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1797368174
 	},
 }
 

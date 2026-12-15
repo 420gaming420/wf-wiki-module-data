@@ -1,7 +1,7 @@
 ---
 title: "Module:Codex/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Codex/data"
-wiki_timestamp: "2026-12-13T20:55:52Z"
+wiki_timestamp: "2026-12-15T13:56:16Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -4512,13 +4512,19 @@ local CodexData = {
             Name = "Sensor Regulator Eximus",
             Section = "Grineer" 
         },
-        ["Senta Turret"] = {
+        ["Senta Turret A"] = {
             Image = "FortressAutoTurret.png",
             Link = "Turret#Senta Turret",
             Name = "Senta Turret",
             Section = "Corpus" 
         },
-        ["Senta Turret (Orb Vallis)"] = {
+        ["Senta Turret B"] = {
+            Image = "CorpusTurret.png",
+            Link = "Turret#Senta Turret",
+            Name = "Senta Turret",
+            Section = "Corpus" 
+        },
+        ["Senta Turret C"] = {
             Caption = "Orb Vallis",
             Image = "CodexObjTurret.png",
             Link = "Turret#Senta Turret (Orb Vallis)",

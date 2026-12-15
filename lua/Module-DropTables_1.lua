@@ -361,6 +361,10 @@ local function formatDropString(drop)
 		else
 			iconText = Icon._Item("Blueprint", nil, nil)
 		end
+		-- page link fix for weapons named "X & Y" (Rain & Shine, Tak & Lug)
+		if (pieces[2] == "&" and pieces[3] ~= nil) then
+			linkString = pieces[1].." & "..pieces[3]
+		end
 		result = result.."[["..linkString.."|"..drop.ItemName.."]]"
 		
 	elseif (dropType == "Fragments") then
