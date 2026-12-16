@@ -15,7 +15,7 @@ local MissionData = {
 		["Techrot"] = "TechrotIcon.png",
 		["Duviri"] = "DuviriIcon.png",
 		["Fornax Drowners"] = "FornaxDrownersIcon.png",
-		["Sump Dazannah"] = "SumpDazannahIcon.png",
+		["Sump Dazannah"] = "SumpDazannah(xBlack).svg",
 		
 	},
 	["RegionResources"] = {
@@ -556,7 +556,8 @@ local MissionData = {
 			Index = 8,
 			Introduced = "45",
 			InternalName = "MT_SURVIVAL",
-			IsEndless = true
+			IsEndless = true,
+			RewardRotation = "AABC"
 		},
 		["Harvest"] = {
 			Name = "Harvest",
@@ -564,7 +565,8 @@ local MissionData = {
 			Index = 8,
 			Introduced = "45",
 			InternalName = "MT_DEFENSE",
-			IsEndless = true
+			IsEndless = true,
+			RewardRotation = "AABC"
 		},
 		["Engineer Defense"] = {
 			Name = "Engineer Defense",
@@ -1246,7 +1248,7 @@ local MissionData = {
 
 		-- Perita
 		{ Name = "Olivine", Link = "Olivine", Planet = "Perita", Type = "Exterminate", Quotes = "Exterminate/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaExterminate", MasteryExp = 150, InternalName = "TauNode151", Introduced = "45", NextNodes = {"World-Seeder Oasis"}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },
-		{ Name = "World-Seeder Oasis", Link = "World-Seeder Oasis", Planet = "Perita", Type = "Hub", Quotes = "World-Seeder Oasis/Quotes", Tileset = "Perita", Enemy = "Cleaving Glaive", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "PeritaHub", Introduced = "45", NextNodes = {"Ooid"}, PreviousNodes = {"Olivine"}, Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
+		{ Name = "World-Seeder Oasis", Link = "World-Seeder Oasis", Planet = "Perita", Type = "Hub", Quotes = "World-Seeder Oasis/Quotes", Tileset = "Perita", Enemy = "Tenno", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "PeritaHub", Introduced = "45", NextNodes = {"Ooid"}, PreviousNodes = {"Olivine"}, Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
 		{ Name = "Ooid", Link = "Ooid", Planet = "Perita", Type = "Sandstorm Survival", Quotes = "Sandstorm Survival/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaSandstormSurvival", MasteryExp = 150, InternalName = "TauNode152", Introduced = "45", NextNodes = {"Coral"}, PreviousNodes = {"World-Seeder Oasis"}, IsTracked = true, CreditsReward = 7900 },
 		{ Name = "Coral", Link = "Coral", Planet = "Perita", Type = "Harvest", Quotes = "Harvest/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaHarvest", MasteryExp = 150, InternalName = "TauNode155", Introduced = "45", NextNodes = {"Silica"}, PreviousNodes = {"Ooid"}, IsTracked = true, CreditsReward = 7900 },
 		{ Name = "Silica", Link = "Silica", Planet = "Perita", Type = "Engineer Defense", Quotes = "Engineer Defense/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaEngineerDefense", MasteryExp = 150, InternalName = "TauNode154", Introduced = "45", NextNodes = {"Basalt"}, PreviousNodes = {"Coral"}, IsTracked = true, CreditsReward = 7900 },

@@ -1,7 +1,7 @@
 ---
 title: "Module:Enemies/data/fornaxdrowners"
 wiki_url: "https://wiki.warframe.com/w/Module/Enemies/data/fornaxdrowners"
-wiki_timestamp: "2026-12-15T19:47:55Z"
+wiki_timestamp: "2026-12-16T11:32:11Z"
 ---
 
 *Documentation for this module may be created at [Module:Enemies/data/fornaxdrowners/doc](/w/Module:Enemies/data/fornaxdrowners/doc?action=edit&redlink=1 "Module:Enemies/data/fornaxdrowners/doc (page does not exist)")*
@@ -10,7 +10,7 @@ wiki_timestamp: "2026-12-15T19:47:55Z"
 return{
     ["Drowner Aerofolis"] = {
         General = {
-            Description = "In the Origin System, Aerolysts were healers. The Aerofolis has contorted that healing energy into lethal, slashing, aerial blades.\n\n Nothing that the Hunra controls remains benevolent for long.",
+            Description = "In the Origin System, Aerolysts were healers. The Aerofolis has contorted that healing energy into lethal, slashing, aerial blades.\n\n Nothing that the Hunra controls remains benevolent for long. Noted to prefer the bustling energy near Manifold 90-BF.",
             Faction = "Fornax Drowners",
             Image = "DrownerAerofolis.png",
             InternalName = "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/TscAerolystAgentA",
@@ -121,7 +121,7 @@ return{
     },
     ["Drowner Clotholyst"] = {
         General = {
-            Description = "Originally evolved to perform scrap disposal, this Sentient has been corrupted by the Hunra and turned into an indiscriminate brute. They now delight in slamming their fists into whichever Fornax kin has the misfortune of raising the Hunra's ire.",
+            Description = "Originally evolved to perform scrap disposal, this Sentient has been corrupted by the Hunra and turned into an indiscriminate brute. They now delight in slamming their fists into whichever Fornax kin has the misfortune of raising the Hunra's ire. Can often be found lurking in the streets near the Lastbloom Lounge.",
             Faction = "Fornax Drowners",
             Image = "DrownerClotholyst.png",
             InternalName = "/Lotus/Types/Enemies/TauFornax/Sentients/TscClotholyst/TscClotholystAgent",
@@ -167,7 +167,7 @@ return{
     },
     ["Drowner Raknolyst"] = {
         General = {
-            Description = "Reluctant servants of the Hunra, the Raknolysts prefer to fight from a distance, giving way before enemies and creating a localized shockwave when threatened. Their wide tails launch healing pulses to restore weakened fighters, giving them a second chance to inflict suffering on their fellow kin.\n\n Their archaic speech patterns and fixation upon the Black Rain may indicate deeper, stranger loyalties.",
+            Description = "Reluctant servants of the Hunra, the Raknolysts prefer to fight from a distance, giving way before enemies and creating a localized shockwave when threatened. Their wide tails launch healing pulses to restore weakened fighters, giving them a second chance to inflict suffering on their fellow kin.\n\n Their archaic speech patterns and fixation upon the Black Rain may indicate deeper, stranger loyalties. They tend to congregate in areas around the Elder Rustgarden.",
             Faction = "Fornax Drowners",
             Image = "DrownerRaknolyst.png",
             InternalName = "/Lotus/Types/Enemies/TauFornax/Sentients/TscRaknolyst/TscRaknolystAgent",

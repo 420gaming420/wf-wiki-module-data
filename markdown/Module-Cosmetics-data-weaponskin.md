@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/weaponskin"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/weaponskin"
-wiki_timestamp: "2026-12-10T19:57:14Z"
+wiki_timestamp: "2026-12-16T03:54:13Z"
 ---
 
 ## Weapon Skin Schema
@@ -1483,7 +1483,7 @@ return {
         CodexSecret = false,
         Description = "Recreate the look of a Peritan desert raider with this barbaric rifle skin.",
         ExcludeFromCodex = false,
-        Image = "DazannahHammerSkin.png",
+        Image = "DazannahLeverRifleSkin.png",
         InternalName = "/Lotus/Upgrades/Skins/Dax/SumpDaxLeverRifleSkin",
         Introduced = "45",
         Link = "Dazannah Lever Rifle Skin",

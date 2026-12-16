@@ -1456,7 +1456,7 @@ return {
         CodexSecret = false,
         Description = "Recreate the look of a Peritan desert raider with this barbaric rifle skin.",
         ExcludeFromCodex = false,
-        Image = "DazannahHammerSkin.png",
+        Image = "DazannahLeverRifleSkin.png",
         InternalName = "/Lotus/Upgrades/Skins/Dax/SumpDaxLeverRifleSkin",
         Introduced = "45",
         Link = "Dazannah Lever Rifle Skin",

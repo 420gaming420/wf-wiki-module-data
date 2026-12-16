@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-11T17:49:37.460Z"
+    "converted_at": "2026-12-16T13:17:28.087Z"
   },
   "_comments": "",
   "The Murmur": {
@@ -185,7 +185,7 @@
     "Link": "Fornax Drowners"
   },
   "Sump Dazannah": {
-    "Image": "SumpIcon.png",
+    "Image": "SumpDazannahIcon.png",
     "Description": "Determined to lay claim to all of Perita, the brutal clans of Sump Dazannah are known for maintaining the most draconian traditions of their Dax ancestors. They hoard the moon's supply of Lashali — the precursor to Bloom — allowing them to trade with Fornax and feed its addiction.",
     "Introduced": "45",
     "Name": "Sump Dazannah",

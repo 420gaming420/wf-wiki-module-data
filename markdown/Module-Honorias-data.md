@@ -1,12 +1,12 @@
 ---
 title: "Module:Honorias/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Honorias/data"
-wiki_timestamp: "2026-12-13T00:26:06Z"
+wiki_timestamp: "2026-12-16T00:32:06Z"
 ---
 
 Database for all [Honorias](/w/Honoria "Honoria") in [WARFRAME](/w/WARFRAME "WARFRAME"). Preferably put new honorias in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Sun, 13 Dec 2026 00:26:06 +0000 (UTC) by [User:Broccoli](/w/User:Broccoli?action=edit&redlink=1 "User:Broccoli (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Honorias/data?diff=0))*
+:   *Last updated: Wed, 16 Dec 2026 00:32:06 +0000 (UTC) by [User:Broccoli](/w/User:Broccoli?action=edit&redlink=1 "User:Broccoli (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Honorias/data?diff=0))*
 
 ## Contents
 
@@ -332,6 +332,17 @@ local honoriaData = {
 		ExcludeFromCodex = true,
 		Price = { ["Beating Heartstrings"] = 150 },
 		Tags = { "Roathe" },
+	},
+	["Blood in the Sand"] = {
+		Name = "Blood in the Sand",
+		Link = "Blood in the Sand",
+		Description = "Awarded for reaching the Rank of Glaive-Friend with the Cleaving Glaive.",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/CleavingGlaiveRank5Title",
+		CodexSecret = true,
+		ExcludeFromCodex = true,
+		Tags = { "Miscellaneous" },
 	},
 	["Capit"] = {
 		Name = "Capit",
@@ -1595,6 +1606,17 @@ local honoriaData = {
 		ExcludeFromCodex = true,
 		Rank = 6,
 		Tags = { "Insign" },
+	},
+	["Perita's Entomologist"] = {
+		Name = "Perita's Entomologist",
+		Link = "Perita's Entomologist",
+		Description = "Purchased from [[Catulast]] at Rank 5 [[Cleaving Glaive]] for {{sc|5000}}",
+		Position = "Suffix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/GlaiveBugsTitle",
+		CodexSecret = true,
+		ExcludeFromCodex = true,
+		Tags = { "Miscellaneous" },
 	},
 	["Pizza Time for"] = {
 		Name = "Pizza Time for",

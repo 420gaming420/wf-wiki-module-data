@@ -1,7 +1,7 @@
 ---
 title: "Module:Missions/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Missions/data"
-wiki_timestamp: "2026-12-14T23:48:54Z"
+wiki_timestamp: "2026-12-16T03:35:45Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Some junctions have moved around. Reflect on node progression changes. E.g. Plut
 
 Database of [Star Chart](/w/Star_Chart "Star Chart") mission nodes.
 
-:   *Last updated: Mon, 14 Dec 2026 23:48:54 +0000 (UTC) by [User:-BH-Queen](/w/User:-BH-Queen?action=edit&redlink=1 "User:-BH-Queen (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Missions/data?diff=0))*
+:   *Last updated: Wed, 16 Dec 2026 03:35:45 +0000 (UTC) by [User:Caliber2006](/w/User:Caliber2006 "User:Caliber2006") ([change log](https://wiki.warframe.com/w/Module:Missions/data?diff=0))*
 
 ## Contents
 
@@ -218,7 +218,7 @@ local MissionData = {
 		["Techrot"] = "TechrotIcon.png",
 		["Duviri"] = "DuviriIcon.png",
 		["Fornax Drowners"] = "FornaxDrownersIcon.png",
-		["Sump Dazannah"] = "SumpDazannahIcon.png",
+		["Sump Dazannah"] = "SumpDazannah(xBlack).svg",
 		
 	},
 	["RegionResources"] = {
@@ -759,7 +759,8 @@ local MissionData = {
 			Index = 8,
 			Introduced = "45",
 			InternalName = "MT_SURVIVAL",
-			IsEndless = true
+			IsEndless = true,
+			RewardRotation = "AABC"
 		},
 		["Harvest"] = {
 			Name = "Harvest",
@@ -767,7 +768,8 @@ local MissionData = {
 			Index = 8,
 			Introduced = "45",
 			InternalName = "MT_DEFENSE",
-			IsEndless = true
+			IsEndless = true,
+			RewardRotation = "AABC"
 		},
 		["Engineer Defense"] = {
 			Name = "Engineer Defense",
@@ -1449,7 +1451,7 @@ local MissionData = {
 
 		-- Perita
 		{ Name = "Olivine", Link = "Olivine", Planet = "Perita", Type = "Exterminate", Quotes = "Exterminate/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaExterminate", MasteryExp = 150, InternalName = "TauNode151", Introduced = "45", NextNodes = {"World-Seeder Oasis"}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },
-		{ Name = "World-Seeder Oasis", Link = "World-Seeder Oasis", Planet = "Perita", Type = "Hub", Quotes = "World-Seeder Oasis/Quotes", Tileset = "Perita", Enemy = "Cleaving Glaive", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "PeritaHub", Introduced = "45", NextNodes = {"Ooid"}, PreviousNodes = {"Olivine"}, Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
+		{ Name = "World-Seeder Oasis", Link = "World-Seeder Oasis", Planet = "Perita", Type = "Hub", Quotes = "World-Seeder Oasis/Quotes", Tileset = "Perita", Enemy = "Tenno", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "PeritaHub", Introduced = "45", NextNodes = {"Ooid"}, PreviousNodes = {"Olivine"}, Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
 		{ Name = "Ooid", Link = "Ooid", Planet = "Perita", Type = "Sandstorm Survival", Quotes = "Sandstorm Survival/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaSandstormSurvival", MasteryExp = 150, InternalName = "TauNode152", Introduced = "45", NextNodes = {"Coral"}, PreviousNodes = {"World-Seeder Oasis"}, IsTracked = true, CreditsReward = 7900 },
 		{ Name = "Coral", Link = "Coral", Planet = "Perita", Type = "Harvest", Quotes = "Harvest/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaHarvest", MasteryExp = 150, InternalName = "TauNode155", Introduced = "45", NextNodes = {"Silica"}, PreviousNodes = {"Ooid"}, IsTracked = true, CreditsReward = 7900 },
 		{ Name = "Silica", Link = "Silica", Planet = "Perita", Type = "Engineer Defense", Quotes = "Engineer Defense/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaEngineerDefense", MasteryExp = 150, InternalName = "TauNode154", Introduced = "45", NextNodes = {"Basalt"}, PreviousNodes = {"Coral"}, IsTracked = true, CreditsReward = 7900 },

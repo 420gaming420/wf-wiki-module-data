@@ -1,7 +1,7 @@
 ---
 title: "Module:DropTables/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DropTables/data"
-wiki_timestamp: "2026-12-15T01:14:37Z"
+wiki_timestamp: "2026-12-15T23:56:01Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -19,7 +19,7 @@ Manually updated fork of the public [Drop Tables](/w/Drop_Tables "Drop Tables") 
 
 See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what various things this is being used for right now.
 
-:   *Last updated: Tue, 15 Dec 2026 01:14:37 +0000 (UTC) by [User:Smettbonia](/w/User:Smettbonia?action=edit&redlink=1 "User:Smettbonia (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
+:   *Last updated: Tue, 15 Dec 2026 23:56:01 +0000 (UTC) by [User:Queen](/w/User:Queen "User:Queen") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
 
 ## Contents
 
@@ -24175,7 +24175,7 @@ local DropData = {
 					{"Vespidae Lashalus", "Resource", 6.67, 1},
 					{"Lith O8", "Relic", 6.67},
 					{"Meso V19", "Relic", 6.67},
-					{"Neo F6", "Relic", 6.67},
+					{"Axi F6", "Relic", 6.67},
 					{"Axi S22", "Relic", 6.67},
 					{"Arcane Glacier", "Arcane", 13.33},
 					{"Arcane Excision", "Arcane", 13.33},
@@ -24189,13 +24189,14 @@ local DropData = {
 		PeritaEngineerDefense = {
 			Alias = "PeritaEngineerDefense",
 			InternalName = "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauEngineerDefense",
-			Link = "EngineerDefense",
+			Link = "Engineer Defense",
 			Name = "Perita Engineer Defense",
 			Rewards = {
 				A = {
 					{ "Bits Cache", "Credits", 9.01, 40000}, --4x10000
 					{ "Endo", "Resource", 3.6, 2500},
-					{ "Coleoptera Lashalus", "Resource", 6.31, 1},
+					{ "Endo", "Resource", 6.31, 1500},
+					{ "Coleoptera Lashalus", "Resource", 9.01, 1},
 					{ "Coprophage Feaster", "Resource", 9.01, 1},
 					{ "Blattodea Skitter", "Resource", 9.01, 1},
 					{ "Mantodea Imperatrix", "Resource", 9.01, 1},

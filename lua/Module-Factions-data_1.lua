@@ -347,7 +347,7 @@ return {
 	},
 	["Sump Dazannah"] = {
 		Description = "Determined to lay claim to all of Perita, the brutal clans of Sump Dazannah are known for maintaining the most draconian traditions of their Dax ancestors. They hoard the moon's supply of Lashali — the precursor to Bloom — allowing them to trade with Fornax and feed its addiction.",
-		Image = "SumpIcon.png",
+		Image = "SumpDazannahIcon.png",
 		Introduced = "45",
 		Link = "Sump Dazannah",
 		Name = "Sump Dazannah",

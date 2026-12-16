@@ -23704,7 +23704,7 @@ local DropData = {
 					{"Vespidae Lashalus", "Resource", 6.67, 1},
 					{"Lith O8", "Relic", 6.67},
 					{"Meso V19", "Relic", 6.67},
-					{"Neo F6", "Relic", 6.67},
+					{"Axi F6", "Relic", 6.67},
 					{"Axi S22", "Relic", 6.67},
 					{"Arcane Glacier", "Arcane", 13.33},
 					{"Arcane Excision", "Arcane", 13.33},
@@ -23718,13 +23718,14 @@ local DropData = {
 		PeritaEngineerDefense = {
 			Alias = "PeritaEngineerDefense",
 			InternalName = "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauEngineerDefense",
-			Link = "EngineerDefense",
+			Link = "Engineer Defense",
 			Name = "Perita Engineer Defense",
 			Rewards = {
 				A = {
 					{ "Bits Cache", "Credits", 9.01, 40000}, --4x10000
 					{ "Endo", "Resource", 3.6, 2500},
-					{ "Coleoptera Lashalus", "Resource", 6.31, 1},
+					{ "Endo", "Resource", 6.31, 1500},
+					{ "Coleoptera Lashalus", "Resource", 9.01, 1},
 					{ "Coprophage Feaster", "Resource", 9.01, 1},
 					{ "Blattodea Skitter", "Resource", 9.01, 1},
 					{ "Mantodea Imperatrix", "Resource", 9.01, 1},
