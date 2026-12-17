@@ -1,13 +1,13 @@
 {
   "page": "Module:Arcane/data",
-  "wiki_timestamp": "2026-12-12T02:11:37Z",
-  "extracted_at": "2026-12-12T16:41:04.950820+00:00",
+  "wiki_timestamp": "2026-12-16T22:42:05Z",
+  "extracted_at": "2026-12-17T08:11:53.569668+00:00",
   "lua_files": [
     "Module-Arcane-data_0.lua",
     "Module-Arcane-data_1.lua"
   ],
   "lua_block_count": 2,
-  "file_size": 102880,
+  "file_size": 102816,
   "comment_count": 5,
   "status": "success"
 }

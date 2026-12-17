@@ -1,7 +1,7 @@
 ---
 title: "Module:Version/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Version/data"
-wiki_timestamp: "2026-12-15T21:20:32Z"
+wiki_timestamp: "2026-12-16T22:11:02Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Include official index links in schema like <https://www.warframe.com/patch-note
 
 Database for [Module:Version](/w/Module:Version "Module:Version"). Entries are in order by date in ascending order and are indexed by `Name` and each element in `Aliases` tables.
 
-:   *Last updated: Tue, 15 Dec 2026 21:20:32 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
+:   *Last updated: Wed, 16 Dec 2026 22:11:02 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
 
 ## Contents
 
@@ -655,6 +655,7 @@ Full Version List")]
 | [Hotfix 43.0.6](/w/Update_43#Hotfix_43.0.6 "Update 43") | 43.0 | H43.0.6 |  |  | ❌ | 2026-06-30 | <https://forums.warframe.com/topic/1514654-jade-shadows-constellations-hotfix-4306/> | 1782833480 |  |  |
 | [Update: Specters of the Rail 1](/w/Update_19#Update:_Specters_of_the_Rail_1.0 "Update 19") | 18.16 | U18.16.1 | Tenno Reinforcements: Heliocor |  | ✔️ | 2016-07-28 | <https://forums.warframe.com/topic/680396-specters-of-the-rail-update-1/> | 1469719050 | <https://web.archive.org/web/20211107000822/https://forums.warframe.com/topic/680396-specters-of-the-rail-update-1/> | 2021-11-07 |
 | [Hotfix 20.4.2](/w/Update_20#Hotfix_20.4.2 "Update 20") | 20.4 | H20.4.2 |  |  | ❌ | 2017-05-05 | <https://forums.warframe.com/topic/793795-octavia%E2%80%99s-anthem-hotfix-2042/> | 1493954801 | <https://web.archive.org/web/20170603141633/https://forums.warframe.com/topic/793795-octavia%E2%80%99s-anthem-hotfix-2042/> | 2017-06-03 |
+| [Hotfix 45.0.4](/w/Update_45:_Warframe:_Tau#Hotfix_45.0.4 "Update 45: Warframe: Tau") | 45 | H45.0.4 |  |  | ❌ | 2026-12-16 | <https://forums.warframe.com/topic/1538947-tau-hotfix-4504/> | 1797457249 | [PH] | [PH] |
 | [Hotfix 22.16.3](/w/Update_22#Hotfix_22.16.3 "Update 22") | 22.16 | H22.16.3 |  |  | ❌ | 2018-03-16 | <https://forums.warframe.com/topic/934023-shrine-of-the-eidolon-hotfix-22163/> | 1521235308 | <https://web.archive.org/web/20210305023124/https://forums.warframe.com/topic/934023-shrine-of-the-eidolon-hotfix-22163/> | 2021-03-05 |
 | [Hotfix 14.5.2](/w/Update_14#Hotfix_14.5.2 "Update 14") | 14.5 | H14.5.2 |  |  | ❌ | 2014-09-03 | <https://forums.warframe.com/topic/303889-hotfix-1452/> | 1409783516 | <https://web.archive.org/web/20191028160248/https://forums.warframe.com/topic/303889-hotfix-1452/> | 2019-10-28 |
 | [Hotfix 19.11.6](/w/Update_19#Hotfix_19.11.6 "Update 19") | 19.5 | H19.11.6 |  |  | ❌ | 2017-02-28 | <https://forums.warframe.com/topic/767736-banshee-prime-hotfix-19115-19116/> | 1488321889 | <https://web.archive.org/web/20170324165819/https://forums.warframe.com/topic/767736-banshee-prime-hotfix-19115-19116/> | 2017-03-24 |
@@ -21078,6 +21079,18 @@ local Versions = {
 		ArchiveLink = "[PH]",
 		ArchiveDate = "[PH]",
 		Timestamp = 1797368174
+	},
+	{
+		Name = "Hotfix 45.0.4",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.4",
+		Aliases = { "45.0.4" },
+		ShortName = "H45.0.4",
+		Date = "2026-12-16",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1538947-tau-hotfix-4504/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1797457249
 	},
 }
 

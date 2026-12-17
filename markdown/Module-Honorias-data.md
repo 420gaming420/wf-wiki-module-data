@@ -1,12 +1,12 @@
 ---
 title: "Module:Honorias/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Honorias/data"
-wiki_timestamp: "2026-12-16T00:32:06Z"
+wiki_timestamp: "2026-12-17T00:59:33Z"
 ---
 
 Database for all [Honorias](/w/Honoria "Honoria") in [WARFRAME](/w/WARFRAME "WARFRAME"). Preferably put new honorias in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Wed, 16 Dec 2026 00:32:06 +0000 (UTC) by [User:Broccoli](/w/User:Broccoli?action=edit&redlink=1 "User:Broccoli (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Honorias/data?diff=0))*
+:   *Last updated: Thu, 17 Dec 2026 00:59:33 +0000 (UTC) by [User:Broccoli](/w/User:Broccoli?action=edit&redlink=1 "User:Broccoli (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Honorias/data?diff=0))*
 
 ## Contents
 
@@ -412,6 +412,18 @@ local honoriaData = {
 		ExcludeFromCodex = true,
 		Tags = { "Quest" },
 	},
+	["Clocked In"] = {
+		Name = "Clocked In",
+		Link = "Clocked In",
+		Description = "Purchased from [[Vyathan]] at Rank 5 [[Fornax Alliance]] for {{sc|50000}}.",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/HaulersTitle",
+		CodexSecret = false,
+		ExcludeFromCodex = true,
+		Price = { ["Standing"] = 50000 },
+		Tags = { "Miscellaneous" },
+	},
 	["Cœur Enflammé"] = {
 		Name = "Cœur Enflammé",
 		Link = "Cœur Enflammé",
@@ -781,6 +793,17 @@ local honoriaData = {
 		ExcludeFromCodex = true,
 		Tags = { "Perita" },
 	},
+	["Front Page News"] = {
+		Name = "Front Page News",
+		Link = "Front Page News",
+		Description = "Awarded for reaching the rank of Blockbuster with the [[Fornax Alliance]].",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/FornaxRank5Title",
+		CodexSecret = true,
+		ExcludeFromCodex = true,
+		Tags = { "Miscellaneous" },
+	},
 	["Giant Slayer"] = {
 		Name = "Giant Slayer",
 		Link = "Giant Slayer",
@@ -1125,6 +1148,18 @@ local honoriaData = {
 		ExcludeFromCodex = true,
 		Price = { ["Lamentus"] = 200 },
 		Tags = { "Roathe" },
+	},
+	["Larynde's Front Row"] = {
+		Name = "Larynde's Front Row",
+		Link = "Larynde's Front Row",
+		Description = "Purchased from [[Takkatamma]] at Rank 5 [[Fornax Alliance]] for {{sc|50000}}.",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/LoungeTitle",
+		CodexSecret = false,
+		ExcludeFromCodex = true,
+		Price = { ["Standing"] = 50000 },
+		Tags = { "Miscellaneous" },
 	},
 	["Leaves No Witnesses"] = {
 		Name = "Leaves No Witnesses",
@@ -2147,6 +2182,18 @@ local honoriaData = {
 			["Severed Bile Sac"] = 50
 		},
 		Tags = { "Roathe" },
+	},
+	["The Last 'Frame of Fornax"] = {
+		Name = "The Last 'Frame of Fornax",
+		Link = "The Last 'Frame of Fornax",
+		Description = "Purchased from [[Takkatamma]] at Rank 5 [[Fornax Alliance]] for {{sc|50000}}.",
+		Position = "Suffix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/BryskoTitle",
+		CodexSecret = false,
+		ExcludeFromCodex = true,
+		Price = { ["Standing"] = 50000 },
+		Tags = { "Miscellaneous" },
 	},
 	["The Learned"] = {
 		Name = "The Learned",

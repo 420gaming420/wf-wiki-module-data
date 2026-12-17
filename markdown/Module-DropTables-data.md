@@ -1,7 +1,7 @@
 ---
 title: "Module:DropTables/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DropTables/data"
-wiki_timestamp: "2026-12-15T23:56:01Z"
+wiki_timestamp: "2026-12-16T22:31:10Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -19,7 +19,7 @@ Manually updated fork of the public [Drop Tables](/w/Drop_Tables "Drop Tables") 
 
 See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what various things this is being used for right now.
 
-:   *Last updated: Tue, 15 Dec 2026 23:56:01 +0000 (UTC) by [User:Queen](/w/User:Queen "User:Queen") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
+:   *Last updated: Wed, 16 Dec 2026 22:31:10 +0000 (UTC) by [User:Queen](/w/User:Queen "User:Queen") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
 
 ## Contents
 
@@ -4373,6 +4373,127 @@ local DropData = {
 			Name = "Drover Bursa",
 			ResourceChance = 7,
 			Resources = { { "Region Resource", "Resource", 100 } } 
+		},
+		["Drowner Aerofolis"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Endo", "Resource", 81.33, 15 },
+				{ "Endo", "Resource", 7.9, 50 },
+				{ "Sensate Edge", "Mod", 4.31 },
+				{ "Sensate Shell", "Mod", 4.31 },
+				{ "Sensate Claws", "Mod", 0.72 },
+				{ "Overkill", "Mod", 0.72 },
+				{ "Point Attraction", "Mod", 0.72 } 
+			},
+			Name = "Drowner Aerofolis"
+		},
+		["Drowner Aeroglabe"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Endo", "Resource", 81.33, 15 },
+				{ "Endo", "Resource", 7.9, 50 },
+				{ "Sensate Edge", "Mod", 4.31 },
+				{ "Sensate Shell", "Mod", 4.31 },
+				{ "Sensate Claws", "Mod", 0.72 },
+				{ "Overkill", "Mod", 0.72 },
+				{ "Point Attraction", "Mod", 0.72 } 
+			},
+			Name = "Drowner Aeroglabe"
+		},
+		["Drowner Aerospira"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Endo", "Resource", 81.33, 15 },
+				{ "Endo", "Resource", 7.9, 50 },
+				{ "Sensate Edge", "Mod", 4.31 },
+				{ "Sensate Shell", "Mod", 4.31 },
+				{ "Sensate Claws", "Mod", 0.72 },
+				{ "Overkill", "Mod", 0.72 },
+				{ "Point Attraction", "Mod", 0.72 } 
+			},
+			Name = "Drowner Aerospira"
+		},
+		["Drowner Alkonost"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Endo", "Resource", 29.9, 15 },
+				{ "Essence Siphon", "Mod", 21.98 },
+				{ "Detonation Injector", "Mod", 21.98 },
+				{ "Sentient Training", "Mod", 5.23 },
+				{ "Elemental Focus", "Mod", 5.23 },
+				{ "Regenerating Vitality", "Mod", 5.23 },
+				{ "Evasive Recovery", "Mod", 5.23 },
+				{ "Endo", "Resource", 5.23, 50 } 
+			},
+			Name = "Drowner Alkonost"
+		},
+		["Drowner Brachiolyst"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Endo", "Resource", 29.9, 15 },
+				{ "Essence Siphon", "Mod", 21.98 },
+				{ "Detonation Injector", "Mod", 21.98 },
+				{ "Sentient Training", "Mod", 5.23 },
+				{ "Elemental Focus", "Mod", 5.23 },
+				{ "Regenerating Vitality", "Mod", 5.23 },
+				{ "Evasive Recovery", "Mod", 5.23 },
+				{ "Endo", "Resource", 5.23, 50 } 
+			},
+			Name = "Drowner Brachiolyst"
+		},
+		["Drowner Clotholyst"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Endo", "Resource", 81.33, 15 },
+				{ "Endo", "Resource", 7.9, 50 },
+				{ "Sensate Strike", "Mod", 4.31 },
+				{ "Sensate Rounds", "Mod", 4.31 },
+				{ "Final Mercy", "Mod", 0.54 },
+				{ "Focus Fire", "Mod", 0.54 },
+				{ "Exploitation", "Mod", 0.54 },
+				{ "Sensate Claws", "Mod", 0.54 } 
+			},
+			Name = "Drowner Clotholyst"
+		},
+		["Drowner Raknolyst"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Endo", "Resource", 81.33, 15 },
+				{ "Endo", "Resource", 7.9, 50 },
+				{ "Sensate Barrel", "Mod", 4.31 },
+				{ "Sensate Shot", "Mod", 4.31 },
+				{ "Crack Shot", "Mod", 0.72 },
+				{ "Sensate Claws", "Mod", 0.72 },
+				{ "Death Sender", "Mod", 0.72 } 
+			},
+			Name = "Drowner Raknolyst"
+		},
+		["Drowner Soldato"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Endo", "Resource", 29.9, 15 },
+				{ "Essence Siphon", "Mod", 21.98 },
+				{ "Detonation Injector", "Mod", 21.98 },
+				{ "Sentient Training", "Mod", 5.23 },
+				{ "Elemental Focus", "Mod", 5.23 },
+				{ "Regenerating Vitality", "Mod", 5.23 },
+				{ "Evasive Recovery", "Mod", 5.23 },
+				{ "Endo", "Resource", 5.23, 50 } 
+			},
+			Name = "Drowner Soldato"
+		},
+		["Drowner Stevidact"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Endo", "Resource", 81.33, 15 },
+				{ "Endo", "Resource", 7.9, 50 },
+				{ "Sensate Edge", "Mod", 4.31 },
+				{ "Sensate Shell", "Mod", 4.31 },
+				{ "Sensate Claws", "Mod", 0.72 },
+				{ "Overkill", "Mod", 0.72 },
+				{ "Point Attraction", "Mod", 0.72 } 
+			},
+			Name = "Drowner Stevidact"
 		},
 		["Dru Pesfor"] = {
 			ModChance = 10,
@@ -11647,7 +11768,7 @@ local DropData = {
 			Name = "Sump Bushi"
 		},
 		["Sump Captor"] = {
-			ModChance = 3,
+			ModChance = 6,
 			Mods = {
 				{ "Caustic Severity", "Mod", 14.29 },
 				{ "Caustic Barillet", "Mod", 14.29 },
@@ -11662,7 +11783,7 @@ local DropData = {
 			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
 		},
 		["Sump Cataphract"] = {
-			ModChance = 3,
+			ModChance = 6,
 			Mods = {
 				{ "Caustic Severity", "Mod", 14.29 },
 				{ "Caustic Barillet", "Mod", 14.29 },
@@ -11674,13 +11795,7 @@ local DropData = {
 			},
 			Name = "Sump Cataphract",
 			ResourceChance = 100,
-			Resources = {
-				{ "Distilled Lashali", "Resource", 100.0 },
-				{ "Coleoptera Lashalus", "Resource", 29.96 },
-				{ "Coprophage Feaster", "Resource", 25.99 },
-				{ "Blattodea Skitter", "Resource", 24.01 },
-				{ "Mantodea Imperatrix", "Resource", 20.04 }
-			}
+			Resources = { { "Distilled Lashali", "Resource", 100.0 } }
 		},
 		["Sump Feldsher"] = {
 			ResourceChance = 0.15,
@@ -11697,7 +11812,7 @@ local DropData = {
 			Name = "Sump Fusilier"
 		},
 		["Sump Grenadier"] = {
-			ModChance = 3,
+			ModChance = 6,
 			Mods = {
 				{ "Caustic Severity", "Mod", 14.29 },
 				{ "Caustic Barillet", "Mod", 14.29 },
@@ -24219,7 +24334,8 @@ local DropData = {
 				A = {
 					{ "Bits Cache", "Credits", 9.01, 40000}, --4x10000
 					{ "Endo", "Resource", 3.6, 2500},
-					{ "Coleoptera Lashalus", "Resource", 6.31, 1},
+					{ "Endo", "Resource", 6.31, 1500},
+					{ "Coleoptera Lashalus", "Resource", 9.01, 1},
 					{ "Coprophage Feaster", "Resource", 9.01, 1},
 					{ "Blattodea Skitter", "Resource", 9.01, 1},
 					{ "Mantodea Imperatrix", "Resource", 9.01, 1},
@@ -25581,6 +25697,7 @@ local DropData = {
 					{ "Arcane Escapist", "Arcane", 8.51 },
 					{ "Arcane Hot Shot", "Arcane", 8.51 },
 					{ "Arcane Universal Fallout", "Arcane", 8.51 },
+					{ "Elemental Vice", "Resource", 2.84 },
 					{ "Crimson Archon Shard", "Resource", 7.45 },
 					{ "Azure Archon Shard", "Resource", 7.45 },
 					{ "Amber Archon Shard", "Resource", 7.45 },

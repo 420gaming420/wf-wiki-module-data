@@ -1,4 +1,3 @@
-
 local CodexData = {
     Enemy = {
         ["002-ER"] = { 
@@ -230,6 +229,16 @@ local CodexData = {
             Name = "Ancient Healer Eximus",
             Section = "Infestation" 
         },
+        ["Ancient Maggot"] = {
+            Image = "AncientMaggot.png",
+            Name = "Ancient Maggot",
+            Section = "Infestation"
+        },
+        ["Ancient Mutalist"] = {
+            Image = "AncientMutalist.png",
+            Name = "Ancient Mutalist",
+            Section = "Infestation"
+        },
         ["Ancient Protector"] = {
             Image = "AncientProtector.png",
             Name = "Ancient Protector",
@@ -245,6 +254,16 @@ local CodexData = {
 			Name = "Ancient Thumper",
 			Section = "Sump Dazannah" 
 		},
+        ["Ancient Undying Flyer"] = {
+            Image = "UndyingFlyer.png",
+            Name = "Ancient Undying Flyer",
+            Section = "Infestation"
+        },
+        ["Ancient Undying Flyer Eximus"] = {
+            Image = "UndyingFlyer.png",
+            Name = "Ancient Undying Flyer Eximus",
+            Section = "Infestation"
+        },
         ["Angst"] = { 
          	Image = "StrikerAcolyte.png", 
          	Name = "Angst", 
@@ -368,6 +387,17 @@ local CodexData = {
             Name = "Attack Drone Eximus",
             Section = "Corpus" 
         },
+        ["Attack Mutalist"] = {
+            Image = "AttackMutalist.png",
+            Name = "Attack Mutalist",
+            Section = "Infestation"
+        },
+        ["Attack Mutalist (2)"] = {
+            Caption = "Duplicate entry",
+            Image = "AttackMutalist.png",
+            Name = "Attack Mutalist",
+            Section = "Infestation"
+        },
         ["Auditor"] = { 
          	Image = "CCTeamBRiotMoaAgent.png", 
          	Name = "Auditor", 
@@ -378,30 +408,60 @@ local CodexData = {
          	Name = "Aurax Actinic", 
          	Section = "Corpus" 
         },
+        ["Aurax Actinic Eximus"] = {
+            Image = "AuraxActinic.png",
+            Name = "Aurax Actinic Eximus",
+            Section = "Corpus"
+        },
         ["Aurax Atloc Raknoid"] = {
             Image = "AuraxAtlocRaknoid.png",
             Name = "Aurax Atloc Raknoid",
             Section = "Corpus" 
+        },
+        ["Aurax Atloc Raknoid Eximus"] = {
+            Image = "AuraxAtlocRaknoid.png",
+            Name = "Aurax Atloc Raknoid Eximus",
+            Section = "Corpus"
         },
         ["Aurax Baculus"] = { 
          	Image = "AuraxBaculus.png", 
          	Name = "Aurax Baculus", 
          	Section = "Corpus" 
         },
+        ["Aurax Baculus Eximus"] = {
+            Image = "AuraxBaculus.png",
+            Name = "Aurax Baculus Eximus",
+            Section = "Corpus"
+        },
         ["Aurax Culveri MOA"] = { 
          	Image = "AuraxCulveriMOA.png", 
          	Name = "Aurax Culveri MOA", 
          	Section = "Corpus" 
+        },
+        ["Aurax Culveri MOA Eximus"] = {
+            Image = "AuraxCulveriMOA.png",
+            Name = "Aurax Culveri MOA Eximus",
+            Section = "Corpus"
         },
         ["Aurax Polaris MOA"] = { 
          	Image = "AuraxPolarisMOA.png", 
          	Name = "Aurax Polaris MOA", 
          	Section = "Corpus" 
         },
+        ["Aurax Polaris MOA Eximus"] = {
+            Image = "AuraxPolarisMOA.png",
+            Name = "Aurax Polaris MOA Eximus",
+            Section = "Corpus"
+        },
         ["Aurax Vertec"] = { 
          	Image = "AuraxVertec.png", 
          	Name = "Aurax Vertec", 
          	Section = "Corpus" 
+        },
+        ["Aurax Vertec Eximus"] = {
+            Image = "AuraxVertec.png",
+            Name = "Aurax Vertec Eximus",
+            Section = "Corpus"
         },
         ["Axio Basilisk"] = { 
          	Image = "AxioBasilisk.png", 
@@ -413,6 +473,11 @@ local CodexData = {
          	Name = "Axio Crewman", 
          	Section = "Corpus" 
         },
+        ["Axio Crewman Eximus"] = {
+            Image = "AxioCrewman.png",
+            Name = "Axio Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Axio Crewship"] = { 
          	Image = "AxioCrewship.png", 
          	Name = "Axio Crewship", 
@@ -423,20 +488,40 @@ local CodexData = {
             Name = "Axio Detron Crewman",
             Section = "Corpus" 
         },
+        ["Axio Detron Crewman Eximus"] = {
+            Image = "AxioDetronCrewman.png",
+            Name = "Axio Detron Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Axio Disc MOA"] = { 
           	Image = "AxioDiscMOA.png", 
           	Name = "Axio Disc MOA", 
           	Section = "Corpus" 
+        },
+        ["Axio Disc MOA Eximus"] = {
+            Image = "AxioDiscMOA.png",
+            Name = "Axio Disc MOA Eximus",
+            Section = "Corpus"
         },
         ["Axio Elite Crewman"] = {
             Image = "AxioEliteCrewman.png",
             Name = "Axio Elite Crewman",
             Section = "Corpus" 
         },
+        ["Axio Elite Crewman Eximus"] = {
+            Image = "AxioEliteCrewman.png",
+            Name = "Axio Elite Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Axio Engineer"] = { 
          	Image = "AxioEngineer.png", 
          	Name = "Axio Engineer", 
          	Section = "Corpus" 
+        },
+        ["Axio Engineer Eximus"] = {
+            Image = "AxioEngineer.png",
+            Name = "Axio Engineer Eximus",
+            Section = "Corpus"
         },
         ["Axio Gox"] = { 
          	Image = "AxioGox.png", 
@@ -453,20 +538,40 @@ local CodexData = {
          	Name = "Axio MOA", 
          	Section = "Corpus" 
         },
+        ["Axio MOA Eximus"] = {
+            Image = "AxioMOA.png",
+            Name = "Axio MOA Eximus",
+            Section = "Corpus"
+        },
         ["Axio Nullifier Crewman"] = {
             Image = "AxioNullifierCrewman.png",
             Name = "Axio Nullifier Crewman",
             Section = "Corpus" 
+        },
+        ["Axio Nullifier Crewman Eximus"] = {
+            Image = "AxioNullifierCrewman.png",
+            Name = "Axio Nullifier Crewman Eximus",
+            Section = "Corpus"
         },
         ["Axio Numon"] = { 
          	Image = "AxioNumon.png", 
          	Name = "Axio Numon", 
          	Section = "Corpus" 
         },
+        ["Axio Numon Eximus"] = {
+            Image = "AxioNumon.png",
+            Name = "Axio Numon Eximus",
+            Section = "Corpus"
+        },
         ["Axio Pilot"] = { 
          	Image = "AxioPilot.png", 
          	Name = "Axio Pilot", 
          	Section = "Corpus" 
+        },
+        ["Axio Pilot Eximus"] = {
+            Image = "AxioPilot.png",
+            Name = "Axio Pilot Eximus",
+            Section = "Corpus"
         },
         ["Axio Railgun MOA"] = { 
           	Image = "AxioRailgunMOA.png", 
@@ -478,30 +583,60 @@ local CodexData = {
             Name = "Axio Ranger Crewman",
             Section = "Corpus" 
         },
+        ["Axio Ranger Crewman Eximus"] = {
+            Image = "AxioRangerCrewman.png",
+            Name = "Axio Ranger Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Axio Shield Osprey"] = {
             Image = "AxioShieldOsprey.png",
             Name = "Axio Shield Osprey",
             Section = "Corpus" 
+        },
+        ["Axio Shield Osprey Eximus"] = {
+            Image = "AxioShieldOsprey.png",
+            Name = "Axio Shield Osprey Eximus",
+            Section = "Corpus"
         },
         ["Axio Shockwave MOA"] = {
             Image = "AxioShockwaveMOA.png",
             Name = "Axio Shockwave MOA",
             Section = "Corpus" 
         },
+        ["Axio Shockwave MOA Eximus"] = {
+            Image = "AxioShockwaveMOA.png",
+            Name = "Axio Shockwave MOA Eximus",
+            Section = "Corpus"
+        },
         ["Axio Stropha Crewman"] = {
             Image = "AxioStrophaCrewman.png",
             Name = "Axio Stropha Crewman",
             Section = "Corpus" 
+        },
+        ["Axio Stropha Crewman Eximus"] = {
+            Image = "AxioStrophaCrewman.png",
+            Name = "Axio Stropha Crewman Eximus",
+            Section = "Corpus"
         },
         ["Axio Tech"] = { 
          	Image = "AxioTech.png", 
          	Name = "Axio Tech", 
          	Section = "Corpus" 
         },
+        ["Axio Tech Eximus"] = {
+            Image = "AxioTech.png",
+            Name = "Axio Tech Eximus",
+            Section = "Corpus"
+        },
         ["Axio Vambac"] = { 
          	Image = "AxioVambac.png", 
          	Name = "Axio Vambac", 
          	Section = "Corpus" 
+        },
+        ["Axio Vambac Eximus"] = {
+            Image = "AxioVambac.png",
+            Name = "Axio Vambac Eximus",
+            Section = "Corpus"
         },
         ["Axio Weaver"] = {
             Image = "AxioWeaverElite.png",
@@ -512,6 +647,11 @@ local CodexData = {
          	Image = "AxioZerca.png", 
          	Name = "Axio Zerca", 
          	Section = "Corpus" 
+        },
+        ["Axio Zerca Eximus"] = {
+            Image = "AxioZerca.png",
+            Name = "Axio Zerca Eximus",
+            Section = "Corpus"
         },
         ["Azoth"] = { 
          	Image = "CCTeamBHyenaAgent.png", 
@@ -570,10 +710,258 @@ local CodexData = {
             Name = "Black-Banded Bolarola",
             Section = "Unaffiliated" 
         },
+        ["Bladeswarm Bailiff"] = {
+            Image = "BladeswarmBailiff.png",
+            Name = "Bladeswarm Bailiff",
+            Section = "Other"
+        },
+        ["Bladeswarm Bailiff Eximus"] = {
+            Image = "BladeswarmBailiff.png",
+            Name = "Bladeswarm Bailiff Eximus",
+            Section = "Other"
+        },
+        ["Bladeswarm Basilisk"] = {
+            Image = "BladeswarmBasilisk.png",
+            Name = "Bladeswarm Basilisk",
+            Section = "Other"
+        },
+        ["Bladeswarm Basilisk (2)"] = {
+            Caption = "Duplicate entry",
+            Image = "BladeswarmBasilisk.png",
+            Name = "Bladeswarm Basilisk",
+            Section = "Other"
+        },
+        ["Bladeswarm Crewship"] = {
+            Image = "BladeswarmCrewship.png",
+            Name = "Bladeswarm Crewship",
+            Section = "Other"
+        },
+        ["Bladeswarm Derivator"] = {
+            Image = "BladeswarmDerivator.png",
+            Name = "Bladeswarm Derivator",
+            Section = "Other"
+        },
+        ["Bladeswarm Dreg"] = {
+            Image = "BladeswarmDreg.png",
+            Name = "Bladeswarm Dreg",
+            Section = "Other"
+        },
+        ["Bladeswarm Eviscerator"] = {
+            Image = "BladeswarmEviscerator.png",
+            Name = "Bladeswarm Eviscerator",
+            Section = "Other"
+        },
+        ["Bladeswarm Eviscerator Eximus"] = {
+            Image = "BladeswarmEviscerator.png",
+            Name = "Bladeswarm Eviscerator Eximus",
+            Section = "Other"
+        },
+        ["Bladeswarm Gox"] = {
+            Image = "BladeswarmGox.png",
+            Name = "Bladeswarm Gox",
+            Section = "Other"
+        },
+        ["Bladeswarm Lich"] = {
+            Image = "BladeswarmLich.png",
+            Name = "Bladeswarm Lich",
+            Section = "Other"
+        },
+        ["Bladeswarm Nullifier Crewman"] = {
+            Image = "BladeswarmNullifierCrewman.png",
+            Name = "Bladeswarm Nullifier Crewman",
+            Section = "Other"
+        },
+        ["Bladeswarm Outrider"] = {
+            Image = "BladeswarmOutrider.png",
+            Name = "Bladeswarm Outrider",
+            Section = "Other"
+        },
+        ["Bladeswarm Ramsled"] = {
+            Image = "BladeswarmRamsled.png",
+            Name = "Bladeswarm Ramsled",
+            Section = "Other"
+        },
+        ["Bladeswarm Roller"] = {
+            Image = "BladeswarmRoller.png",
+            Name = "Bladeswarm Roller",
+            Section = "Other"
+        },
+        ["Bladeswarm Roller Sentry"] = {
+            Image = "BladeswarmRollerSentry.png",
+            Name = "Bladeswarm Roller Sentry",
+            Section = "Other"
+        },
+        ["Bladeswarm Roller Sentry Eximus"] = {
+            Image = "BladeswarmRollerSentry.png",
+            Name = "Bladeswarm Roller Sentry Eximus",
+            Section = "Other"
+        },
+        ["Bladeswarm Scrambus"] = {
+            Image = "BladeswarmScrambus.png",
+            Name = "Bladeswarm Scrambus",
+            Section = "Other"
+        },
+        ["Bladeswarm Scrambus Eximus"] = {
+            Image = "BladeswarmScrambus.png",
+            Name = "Bladeswarm Scrambus Eximus",
+            Section = "Other"
+        },
+        ["Bladeswarm Shield Osprey"] = {
+            Image = "BladeswarmShieldOsprey.png",
+            Name = "Bladeswarm Shield Osprey",
+            Section = "Other"
+        },
+        ["Bladeswarm Shield Osprey Eximus"] = {
+            Image = "BladeswarmShieldOsprey.png",
+            Name = "Bladeswarm Shield Osprey Eximus",
+            Section = "Other"
+        },
+        ["Bladeswarm Shockwave Moa"] = {
+            Image = "BladeswarmShockwaveMoa.png",
+            Name = "Bladeswarm Shockwave Moa",
+            Section = "Other"
+        },
+        ["Bladeswarm Sniper Crewman"] = {
+            Image = "BladeswarmSniperCrewman.png",
+            Name = "Bladeswarm Sniper Crewman",
+            Section = "Other"
+        },
+        ["Bladeswarm Sniper Crewman Eximus"] = {
+            Image = "BladeswarmSniperCrewman.png",
+            Name = "Bladeswarm Sniper Crewman Eximus",
+            Section = "Other"
+        },
+        ["Bladeswarm Weaver"] = {
+            Image = "BladeswarmWeaver.png",
+            Name = "Bladeswarm Weaver",
+            Section = "Other"
+        },
         ["Blite Captain"] = { 
          	Image = "BliteCaptain.png", 
          	Name = "Blite Captain", 
          	Section = "Grineer" 
+        },
+        ["Bloodfrenzy Bailiff"] = {
+            Image = "BloodfrenzyBailiff.png",
+            Name = "Bloodfrenzy Bailiff",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Bailiff Eximus"] = {
+            Image = "BloodfrenzyBailiff.png",
+            Name = "Bloodfrenzy Bailiff Eximus",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Dreg"] = {
+            Image = "BloodfrenzyDreg.png",
+            Name = "Bloodfrenzy Dreg",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Elite Outrider"] = {
+            Image = "BloodfrenzyEliteOutrider.png",
+            Name = "Bloodfrenzy Elite Outrider",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Exo Cutter"] = {
+            Image = "BloodfrenzyExoCutter.png",
+            Name = "Bloodfrenzy Exo Cutter",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Expired"] = {
+            Image = "BloodfrenzyExpired.png",
+            Name = "Bloodfrenzy Expired",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Expired Eximus"] = {
+            Image = "BloodfrenzyExpired.png",
+            Name = "Bloodfrenzy Expired Eximus",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Gox"] = {
+            Image = "BloodfrenzyGox.png",
+            Name = "Bloodfrenzy Gox",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Harpi"] = {
+            Image = "BloodfrenzyHarpi.png",
+            Name = "Bloodfrenzy Harpi",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Harpi (2)"] = {
+            Caption = "Duplicate entry",
+            Image = "BloodfrenzyHarpi.png",
+            Name = "Bloodfrenzy Harpi",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Hyena"] = {
+            Image = "BloodfrenzyHyena.png",
+            Name = "Bloodfrenzy Hyena",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Hyena Eximus"] = {
+            Image = "BloodfrenzyHyena.png",
+            Name = "Bloodfrenzy Hyena Eximus",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Latcher"] = {
+            Image = "BloodfrenzyLatcher.png",
+            Name = "Bloodfrenzy Latcher",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Machinist"] = {
+            Image = "BloodfrenzyMachinist.png",
+            Name = "Bloodfrenzy Machinist",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Optio"] = {
+            Image = "BloodfrenzyOptio.png",
+            Name = "Bloodfrenzy Optio",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Optio Eximus"] = {
+            Image = "BloodfrenzyOptio.png",
+            Name = "Bloodfrenzy Optio Eximus",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Orm Gox"] = {
+            Image = "BloodfrenzyOrmGox.png",
+            Name = "Bloodfrenzy Orm Gox",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Powerclaw"] = {
+            Image = "BloodfrenzyPowerclaw.png",
+            Name = "Bloodfrenzy Powerclaw",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Raptor"] = {
+            Image = "BloodfrenzyRaptor.png",
+            Name = "Bloodfrenzy Raptor",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Sister"] = {
+            Image = "BloodfrenzySister.png",
+            Name = "Bloodfrenzy Sister",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Trencher"] = {
+            Image = "BloodfrenzyTrencher.png",
+            Name = "Bloodfrenzy Trencher",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Trencher (2)"] = {
+            Caption = "Duplicate entry",
+            Image = "BloodfrenzyTrencherEntry2.png",
+            Name = "Bloodfrenzy Trencher",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Trencher Eximus"] = {
+            Image = "BloodfrenzyTrencher.png",
+            Name = "Bloodfrenzy Trencher Eximus",
+            Section = "Other"
+        },
+        ["Bloodfrenzy Vertec"] = {
+            Image = "BloodfrenzyVertec.png",
+            Name = "Bloodfrenzy Vertec",
+            Section = "Other"
         },
         ["Boiler"] = { 
          	Image = "PussAncient.png", 
@@ -723,6 +1111,11 @@ local CodexData = {
          	Name = "Comet Shard", 
          	Section = "Corpus" 
         },
+        ["Comet Shredder Captain"] = {
+            Image = "CometShredderCaptain.png",
+            Name = "Comet Shredder Captain",
+            Section = "Corpus"
+        },
         ["Commandeered Ash Prime"] = {
             Image = "AshPrime_Thumb.png",
             Name = "Commandeered Ash Prime",
@@ -800,6 +1193,11 @@ local CodexData = {
          	Name = "Coolant Raknoid", 
          	Section = "Corpus" 
         },
+        ["Corpus Cargo Ship"] = {
+            Image = "CorpusCargoShip.png",
+            Name = "Corpus Cargo Ship",
+            Section = "Corpus"
+        },
         ["Corpus Cestra Target"] = {
             Image = "CorpusCestraTarget.png",
             Name = "Corpus Cestra Target",
@@ -822,6 +1220,12 @@ local CodexData = {
          	Image = "CorpusRamsled.png", 
          	Name = "Corpus Ramsled", 
          	Section = "Corpus" 
+        },
+        ["Corpus Ramsled (2)"] = {
+            Caption = "Uranus",
+            Image = "CorpusRamsled.png",
+            Name = "Corpus Ramsled",
+            Section = "Corpus"
         },
         ["Corpus Sniper Target"] = {
             Image = "CorpusSniperTarget.png",
@@ -1385,10 +1789,22 @@ local CodexData = {
          	Name = "Dreg", 
          	Section = "Grineer" 
         },
+        ["Dreg (2)"] = {
+            Caption = "Uranus",
+            Image = "GrnDrone.png",
+            Name = "Dreg",
+            Section = "Grineer"
+        },
         ["Dreg Eximus"] = { 
          	Image = "GrnDrone.png", 
          	Name = "Dreg Eximus", 
          	Section = "Grineer" 
+        },
+        ["Dreg Eximus (2)"] = {
+            Caption = "Uranus",
+            Image = "GrnDrone.png",
+            Name = "Dreg Eximus",
+            Section = "Grineer"
         },
         ["Drekar Ballista"] = { 
          	Image = "SeaLabBallista.png", 
@@ -1505,6 +1921,116 @@ local CodexData = {
          	Name = "Drover Bursa", 
          	Section = "Corpus" 
         },
+        ["Drowner Aerofolis"] = {
+            Image = "DrownerAerofolis.png",
+            Name = "Drowner Aerofolis",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Aerofolis Eximus"] = {
+            Image = "DrownerAerofolis.png",
+            Name = "Drowner Aerofolis Eximus",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Aeroglabe"] = {
+            Image = "DrownerAeroglabe.png",
+            Name = "Drowner Aeroglabe",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Aeroglabe Eximus"] = {
+            Image = "DrownerAeroglabe.png",
+            Name = "Drowner Aeroglabe Eximus",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Aerospira"] = {
+            Image = "DrownerAerospira.png",
+            Name = "Drowner Aerospira",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Aerospira Eximus"] = {
+            Image = "DrownerAerospira.png",
+            Name = "Drowner Aerospira Eximus",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Alkonost"] = {
+            Image = "DrownerAlkonost.png",
+            Name = "Drowner Alkonost",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Alkonost Eximus"] = {
+            Image = "DrownerAlkonost.png",
+            Name = "Drowner Alkonost Eximus",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Brachiolyst"] = {
+            Image = "DrownerBrachiolyst.png",
+            Name = "Drowner Brachiolyst",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Clotholyst"] = {
+            Image = "DrownerClotholyst.png",
+            Name = "Drowner Clotholyst",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Clotholyst Eximus"] = {
+            Image = "DrownerClotholyst.png",
+            Name = "Drowner Clotholyst Eximus",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Dowager"] = {
+            Image = "DrownerDowager.png",
+            Name = "Drowner Dowager",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Raknolyst"] = {
+            Image = "DrownerRaknolyst.png",
+            Name = "Drowner Raknolyst",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Raknolyst Eximus"] = {
+            Image = "DrownerRaknolyst.png",
+            Name = "Drowner Raknolyst Eximus",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Soldato"] = {
+            Image = "DrownerSoldato.png",
+            Name = "Drowner Soldato",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Soldato Eximus"] = {
+            Image = "DrownerSoldato.png",
+            Name = "Drowner Soldato Eximus",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Stevidact"] = {
+            Image = "DrownerStevidact.png",
+            Name = "Drowner Stevidact",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Stevidact Eximus"] = {
+            Image = "DrownerStevidact.png",
+            Name = "Drowner Stevidact Eximus",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Summulyst"] = {
+            Image = "DrownerSummulyst.png",
+            Name = "Drowner Summulyst",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Summulyst Eximus"] = {
+            Image = "DrownerSummulyst.png",
+            Name = "Drowner Summulyst Eximus",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Vomvalyst"] = {
+            Image = "DrownerVomvalyst.png",
+            Name = "Drowner Vomvalyst",
+            Section = "Fornax Drowners"
+        },
+        ["Drowner Vomvalyst Eximus"] = {
+            Image = "DrownerVomvalyst.png",
+            Name = "Drowner Vomvalyst Eximus",
+            Section = "Fornax Drowners"
+        },
         ["Dru Pesfor"] = { 
          	Image = "DruPesfor.png", 
          	Name = "Dru Pesfor", 
@@ -1601,6 +2127,21 @@ local CodexData = {
             Name = "Elite Axio Weaver",
             Section = "Corpus"
             },
+        ["Elite Bladeswarm Basilisk"] = {
+            Image = "EliteBladeswarmBasilisk.png",
+            Name = "Elite Bladeswarm Basilisk",
+            Section = "Other"
+        },
+        ["Elite Bladeswarm Weaver"] = {
+            Image = "EliteBladeswarmWeaver.png",
+            Name = "Elite Bladeswarm Weaver",
+            Section = "Other"
+        },
+        ["Elite Bursa"] = {
+            Image = "DemolisherBursa.png",
+            Name = "Elite Bursa",
+            Section = "Corpus"
+        },
         ["Elite Crewman"] = { 
          	Image = "CrewmanElite.png", 
          	Name = "Elite Crewman", 
@@ -1616,10 +2157,22 @@ local CodexData = {
          	Name = "Elite Exo Cutter", 
          	Section = "Grineer" 
         },
+        ["Elite Exo Cutter (2)"] = {
+            Caption = "Uranus",
+            Image = "ExoCutterElite.png",
+            Name = "Elite Exo Cutter",
+            Section = "Grineer"
+        },
         ["Elite Exo Flak"] = { 
          	Image = "ExoFlakElite.png", 
          	Name = "Elite Exo Flak", 
          	Section = "Grineer" 
+        },
+        ["Elite Exo Flak (2)"] = {
+            Caption = "Uranus",
+            Image = "ExoFlakElite.png",
+            Name = "Elite Exo Flak",
+            Section = "Grineer"
         },
         ["Elite Exo Outrider"] = {
             Image = "ExoOutriderElite.png",
@@ -1630,6 +2183,12 @@ local CodexData = {
          	Image = "ExoTaktisElite.png", 
          	Name = "Elite Exo Taktis", 
          	Section = "Grineer" 
+        },
+        ["Elite Exo Taktis (2)"] = {
+            Caption = "Uranus",
+            Image = "ExoTaktisElite.png",
+            Name = "Elite Exo Taktis",
+            Section = "Grineer"
         },
         ["Elite Frontier Lancer"] = {
             Image = "ForestEliteLancer.png",
@@ -1701,9 +2260,21 @@ local CodexData = {
             Name = "Elite Orm Harpi", 
             Section = "Corpus"
         },
+        ["Elite Orm Harpi (2)"] = {
+            Caption = "Uranus",
+            Image = "OrmHarpiElite.png",
+            Name = "Elite Orm Harpi",
+            Section = "Corpus"
+        },
         ["Elite Orm Weaver"] = { 
             Image = "OrmWeaverElite.png", 
             Name = "Elite Orm Weaver", 
+            Section = "Corpus"
+        },
+        ["Elite Orm Weaver (2)"] = {
+            Caption = "Uranus",
+            Image = "OrmWeaverElite.png",
+            Name = "Elite Orm Weaver",
             Section = "Corpus"
         },
         ["Elite Shield Lancer"] = {
@@ -1832,25 +2403,57 @@ local CodexData = {
             Name = "Exo Butcher",
             Section = "Grineer" 
         },
+        ["Exo Butcher Eximus"] = {
+            Image = "ExoButcher.png",
+            Name = "Exo Butcher Eximus",
+            Section = "Grineer"
+        },
+        ["Exo Carabus"] = {
+            Image = "ExoCarabus.png",
+            Name = "Exo Carabus",
+            Section = "Grineer"
+        },
         ["Exo Cutter"] = { 
           	Image = "ExoCutter.png", 
           	Name = "Exo Cutter", 
           	Section = "Grineer" 
+        },
+        ["Exo Cutter (2)"] = {
+            Caption = "Uranus",
+            Image = "ExoCutter.png",
+            Name = "Exo Cutter",
+            Section = "Grineer"
         },
         ["Exo Elite Lancer"] = { 
          	Image = "ExoEliteLancer.png", 
          	Name = "Exo Elite Lancer", 
          	Section = "Grineer" 
         },
+        ["Exo Elite Lancer Eximus"] = {
+            Image = "ExoEliteLancer.png",
+            Name = "Exo Elite Lancer Eximus",
+            Section = "Grineer"
+        },
         ["Exo Eviscerator"] = { 
          	Image = "ExoEviscerator.png", 
          	Name = "Exo Eviscerator", 
          	Section = "Grineer" 
         },
+        ["Exo Eviscerator Eximus"] = {
+            Image = "ExoEviscerator.png",
+            Name = "Exo Eviscerator Eximus",
+            Section = "Grineer"
+        },
         ["Exo Flak"] = { 
          	Image = "ExoFlak.png", 
          	Name = "Exo Flak", 
          	Section = "Grineer"
+        },
+        ["Exo Flak (2)"] = {
+            Caption = "Uranus",
+            Image = "ExoFlak.png",
+            Name = "Exo Flak",
+            Section = "Grineer"
         },
         ["Exo Gokstad Crewship"] = {
             Image = "ExoGokstadCrewship.png",
@@ -1862,15 +2465,31 @@ local CodexData = {
             Name = "Exo Gokstad Officer",
             Section = "Grineer" 
         },
+        ["Exo Gokstad Officer Eximus"] = {
+            Image = "ExoGokstadOfficer.png",
+            Name = "Exo Gokstad Officer Eximus",
+            Section = "Grineer"
+        },
         ["Exo Gokstad Pilot"] = { 
          	Image = "ExoGokstadPilot.png", 
          	Name = "Exo Gokstad Pilot", 
          	Section = "Grineer" 
         },
+        ["Exo Gokstad Pilot Eximus"] = {
+            Image = "ExoGokstadPilot.png",
+            Name = "Exo Gokstad Pilot Eximus",
+            Section = "Grineer"
+        },
         ["Exo Outrider"] = { 
          	Image = "ExoOutrider.png", 
          	Name = "Exo Outrider", 
          	Section = "Grineer" 
+        },
+        ["Exo Outrider (2)"] = {
+            Caption = "Uranus",
+            Image = "ExoOutrider.png",
+            Name = "Exo Outrider",
+            Section = "Grineer"
         },
         ["Exo Raider"] = { 
          	Image = "ExoRaider.png", 
@@ -1882,10 +2501,25 @@ local CodexData = {
          	Name = "Exo Raider Carver", 
          	Section = "Grineer" 
         },
+        ["Exo Raider Carver Eximus"] = {
+            Image = "ExoRaiderCarver.png",
+            Name = "Exo Raider Carver Eximus",
+            Section = "Grineer"
+        },
         ["Exo Raider Eviscerator"] = {
             Image = "ExoRaiderEviscerator.png",
             Name = "Exo Raider Eviscerator",
             Section = "Grineer" 
+        },
+        ["Exo Raider Eviscerator Eximus"] = {
+            Image = "ExoRaiderEviscerator.png",
+            Name = "Exo Raider Eviscerator Eximus",
+            Section = "Grineer"
+        },
+        ["Exo Raider Eximus"] = {
+            Image = "ExoRaider.png",
+            Name = "Exo Raider Eximus",
+            Section = "Grineer"
         },
         ["Exo Ramsled"] = { 
          	Image = "Ramsled.png", 
@@ -1897,10 +2531,20 @@ local CodexData = {
          	Name = "Exo Roller Sentry", 
          	Section = "Grineer" 
         },
+        ["Exo Roller Sentry Eximus"] = {
+            Image = "ExoRollerSentry.png",
+            Name = "Exo Roller Sentry Eximus",
+            Section = "Grineer"
+        },
         ["Exo Supressor"] = { 
          	Image = "ExoSupressor.png", 
          	Name = "Exo Supressor", 
          	Section = "Grineer" 
+        },
+        ["Exo Supressor Eximus"] = {
+            Image = "ExoSupressor.png",
+            Name = "Exo Supressor Eximus",
+            Section = "Grineer"
         },
         ["Exo Taktis"] = { 
          	Image = "ExoTaktis.png", 
@@ -1958,6 +2602,11 @@ local CodexData = {
             Image = "FogScrambus.png",
             Name = "Fog Scrambus",
             Section = "Corpus" 
+        },
+        ["Fornax Vulchie"] = {
+            Image = "FornaxVulchie.png",
+            Name = "Fornax Vulchie",
+            Section = "Fornax Drowners"
         },
         ["Fortress Scanner"] = { 
          	Image = "FortressScanner.png", 
@@ -2214,6 +2863,11 @@ local CodexData = {
             Name = "Gyre Butcher",
             Section = "Grineer" 
         },
+        ["Gyre Butcher Eximus"] = {
+            Image = "GyreButcher.png",
+            Name = "Gyre Butcher Eximus",
+            Section = "Grineer"
+        },
         ["Gyre Cutter"] = { 
          	Image = "GyreCutter.png", 
          	Name = "Gyre Cutter", 
@@ -2224,10 +2878,20 @@ local CodexData = {
             Name = "Gyre Elite Lancer",
             Section = "Grineer" 
         },
+        ["Gyre Elite Lancer Eximus"] = {
+            Image = "GyreEliteLancer.png",
+            Name = "Gyre Elite Lancer Eximus",
+            Section = "Grineer"
+        },
         ["Gyre Eviscerator"] = { 
          	Image = "GyreEviscerator.png", 
          	Name = "Gyre Eviscerator", 
          	Section = "Grineer" 
+        },
+        ["Gyre Eviscerator Eximus"] = {
+            Image = "GyreEviscerator.png",
+            Name = "Gyre Eviscerator Eximus",
+            Section = "Grineer"
         },
         ["Gyre Flak"] = { 
          	Image = "GyreFlak.png", 
@@ -2244,10 +2908,20 @@ local CodexData = {
             Name = "Gyre Gokstad Officer",
             Section = "Grineer" 
         },
+        ["Gyre Gokstad Officer Eximus"] = {
+            Image = "GyreGokstadOfficer.png",
+            Name = "Gyre Gokstad Officer Eximus",
+            Section = "Grineer"
+        },
         ["Gyre Gokstad Pilot"] = {
             Image = "GyreGokstadPilot.png",
             Name = "Gyre Gokstad Pilot",
             Section = "Grineer" 
+        },
+        ["Gyre Gokstad Pilot Eximus"] = {
+            Image = "GyreGokstadPilot.png",
+            Name = "Gyre Gokstad Pilot Eximus",
+            Section = "Grineer"
         },
         ["Gyre Hyena"] = {
             Image = "GyreHyena.png",
@@ -2269,10 +2943,31 @@ local CodexData = {
             Name = "Gyre Raider Carver",
             Section = "Grineer" 
         },
+        ["Gyre Raider Carver Eximus"] = {
+            Image = "GyreRaiderCarver.png",
+            Name = "Gyre Raider Carver Eximus",
+            Section = "Grineer"
+        },
         ["Gyre Raider Eviscerator"] = {
             Image = "GyreRaiderEviscerator.png",
             Name = "Gyre Raider Eviscerator",
             Section = "Grineer" 
+        },
+        ["Gyre Raider Eviscerator (2)"] = {
+            Caption = "Saturn",
+            Image = "GyreRaiderEviscerator.png",
+            Name = "Gyre Raider Eviscerator",
+            Section = "Grineer"
+        },
+        ["Gyre Raider Eviscerator Eximus"] = {
+            Image = "GyreRaiderEviscerator.png",
+            Name = "Gyre Raider Eviscerator Eximus",
+            Section = "Grineer"
+        },
+        ["Gyre Raider Eximus"] = {
+            Image = "GyreRaider.png",
+            Name = "Gyre Raider Eximus",
+            Section = "Grineer"
         },
         ["Gyre Ramsled"] = { 
           	Image = "Ramsled.png", 
@@ -2284,10 +2979,20 @@ local CodexData = {
             Name = "Gyre Roller Sentry", 
             Section = "Grineer" 
         },
+        ["Gyre Roller Sentry Eximus"] = {
+            Image = "GyreRollerSentry.png",
+            Name = "Gyre Roller Sentry Eximus",
+            Section = "Grineer"
+        },
         ["Gyre Supressor"] = { 
          	Image = "GyreSupressor.png", 
          	Name = "Gyre Supressor", 
          	Section = "Grineer" 
+        },
+        ["Gyre Supressor Eximus"] = {
+            Image = "GyreSupressor.png",
+            Name = "Gyre Supressor Eximus",
+            Section = "Grineer"
         },
         ["Gyre Taktis"] = { 
          	Image = "GyreTaktis.png", 
@@ -2324,10 +3029,22 @@ local CodexData = {
          	Name = "Hellion Dargyn", 
          	Section = "Grineer" 
         },
+        ["Hellion Dargyn (2)"] = {
+            Caption = "Kuva Wytch",
+            Image = "GrnSkiffMissile.png",
+            Name = "Hellion Dargyn",
+            Section = "Grineer"
+        },
         ["Hellion Dargyn Eximus"] = {
             Image = "GrnSkiffMissile.png",
             Name = "Hellion Dargyn Eximus",
             Section = "Grineer" 
+        },
+        ["Hellion Dargyn Eximus (2)"] = {
+            Caption = "Kuva Wytch",
+            Image = "GrnSkiffMissile.png",
+            Name = "Hellion Dargyn Eximus",
+            Section = "Grineer"
         },
         ["Hellion Power Carrier"] = {
             Image = "HellionDE.png",
@@ -2338,6 +3055,31 @@ local CodexData = {
           	Image = "EidolonLephantis.png", 
           	Name = "Hemocyte", 
           	Section = "Infestation" 
+        },
+        ["Hokra-Ruuv"] = {
+            Image = "HokraRuuv.png",
+            Name = "Hokra-Ruuv",
+            Section = "Fornax Drowners"
+        },
+        ["Hokra-Skoth"] = {
+            Image = "HokraSkoth.png",
+            Name = "Hokra-Skoth",
+            Section = "Fornax Drowners"
+        },
+        ["Hokra-Sten"] = {
+            Image = "HokraSten.png",
+            Name = "Hokra-Sten",
+            Section = "Fornax Drowners"
+        },
+        ["Hokra-Vekk"] = {
+            Image = "HokraVekk.png",
+            Name = "Hokra-Vekk",
+            Section = "Fornax Drowners"
+        },
+        ["Hokra-Zef"] = {
+            Image = "HokraZef.png",
+            Name = "Hokra-Zef",
+            Section = "Fornax Drowners"
         },
 --        ["Hollow Thrax Centurion"] = {
 --            Image = "EclipseThraxCenturion.png",
@@ -2417,6 +3159,11 @@ local CodexData = {
          	Name = "Infested Oni", 
          	Section = "Infestation" 
         },
+        ["Infested Ramsled"] = {
+            Image = "CorpusRamsled.png",
+            Name = "Infested Ramsled",
+            Section = "Infestation"
+        },
         ["Ionyx"] = { 
          	Image = "Ionyx.png", 
          	Name = "Ionyx", 
@@ -2448,6 +3195,16 @@ local CodexData = {
          	Image = "CCTeamBDisruptorAgent.png", 
          	Name = "Jad Teran", 
          	Section = "Corpus" 
+        },
+        ["Jeldrin"] = {
+            Image = "Jeldrin.png",
+            Name = "Jeldrin",
+            Section = "Fornax Drowners"
+        },
+        ["Jeldrin & Zoff"] = {
+            Image = "Jeldrin&Zoff.png",
+            Name = "Jeldrin & Zoff",
+            Section = "Fornax Drowners"
         },
         ["Jen Dro"] = { 
           	Image = "CCTeamCDeceptionAgent.png", 
@@ -2686,6 +3443,11 @@ local CodexData = {
             Name = "Kosma Butcher",
             Section = "Grineer" 
         },
+        ["Kosma Butcher Eximus"] = {
+            Image = "KosmaButcher.png",
+            Name = "Kosma Butcher Eximus",
+            Section = "Grineer"
+        },
         ["Kosma Cutter"] = { 
          	Image = "KosmaCutter.png",
          	Name = "Kosma Cutter", 
@@ -2697,10 +3459,20 @@ local CodexData = {
             Name = "Kosma Elite Lancer",
             Section = "Grineer" 
         },
+        ["Kosma Elite Lancer Eximus"] = {
+            Image = "KosmaEliteLancer.png",
+            Name = "Kosma Elite Lancer Eximus",
+            Section = "Grineer"
+        },
         ["Kosma Eviscerator"] = {
             Image = "KosmaEviscerator.png",
             Name = "Kosma Eviscerator",
             Section = "Grineer" 
+        },
+        ["Kosma Eviscerator Eximus"] = {
+            Image = "KosmaEviscerator.png",
+            Name = "Kosma Eviscerator Eximus",
+            Section = "Grineer"
         },
         ["Kosma Flak"] = { 
          	Image = "KosmaFlak.png", 
@@ -2712,15 +3484,31 @@ local CodexData = {
             Name = "Kosma Gokstad Crewship",
             Section = "Grineer" 
         },
+        ["Kosma Gokstad Crewship (2)"] = {
+            Caption = "Uranus",
+            Image = "KosmaGokstadCrewship.png",
+            Name = "Kosma Gokstad Crewship",
+            Section = "Grineer"
+        },
         ["Kosma Gokstad Officer"] = {
             Image = "KosmaGokstadOfficer.png",
             Name = "Kosma Gokstad Officer",
             Section = "Grineer" 
         },
+        ["Kosma Gokstad Officer Eximus"] = {
+            Image = "KosmaGokstadOfficer.png",
+            Name = "Kosma Gokstad Officer Eximus",
+            Section = "Grineer"
+        },
         ["Kosma Gokstad Pilot"] = {
             Image = "KosmaGokstadPilot.png",
             Name = "Kosma Gokstad Pilot",
             Section = "Grineer" 
+        },
+        ["Kosma Gokstad Pilot Eximus"] = {
+            Image = "KosmaGokstadPilot.png",
+            Name = "Kosma Gokstad Pilot Eximus",
+            Section = "Grineer"
         },
         ["Kosma Outrider"] = { 
          	Image = "KosmaOutrider.png", 
@@ -2737,25 +3525,56 @@ local CodexData = {
             Name = "Kosma Raider Carver",
             Section = "Grineer" 
         },
+        ["Kosma Raider Carver Eximus"] = {
+            Image = "KosmaRaiderCarver.png",
+            Name = "Kosma Raider Carver Eximus",
+            Section = "Grineer"
+        },
         ["Kosma Raider Eviscerator"] = {
             Image = "KosmaRaiderEviscerator.png",
             Name = "Kosma Raider Eviscerator",
             Section = "Grineer" 
+        },
+        ["Kosma Raider Eviscerator Eximus"] = {
+            Image = "KosmaRaiderEviscerator.png",
+            Name = "Kosma Raider Eviscerator Eximus",
+            Section = "Grineer"
+        },
+        ["Kosma Raider Eximus"] = {
+            Image = "KosmaRaider.png",
+            Name = "Kosma Raider Eximus",
+            Section = "Grineer"
         },
         ["Kosma Ramsled"] = { 
          	Image = "Ramsled.png", 
          	Name = "Kosma Ramsled", 
          	Section = "Grineer" 
         },
+        ["Kosma Ramsled (2)"] = {
+            Caption = "Uranus",
+            Image = "Ramsled.png",
+            Name = "Kosma Ramsled",
+            Section = "Grineer"
+        },
         ["Kosma Roller Sentry"] = { 
          	Image = "KosmaRoller.png", 
          	Name = "Kosma Roller Sentry", 
          	Section = "Grineer" 
         },
+        ["Kosma Roller Sentry Eximus"] = {
+            Image = "KosmaRoller.png",
+            Name = "Kosma Roller Sentry Eximus",
+            Section = "Grineer"
+        },
         ["Kosma Supressor"] = { 
          	Image = "KosmaSupressor.png", 
          	Name = "Kosma Supressor", 
          	Section = "Grineer" 
+        },
+        ["Kosma Supressor Eximus"] = {
+            Image = "KosmaSupressor.png",
+            Name = "Kosma Supressor Eximus",
+            Section = "Grineer"
         },
         ["Kosma Taktis"] = { 
          	Image = "KosmaTaktis.png", 
@@ -3055,6 +3874,12 @@ local CodexData = {
          	Name = "Latrox Une", 
          	Section = "Corpus" 
         },
+        ["Latrox Une (2)"] = {
+            Caption = "Uranus",
+            Image = "CrewmanTech.png",
+            Name = "Latrox Une",
+            Section = "Corpus"
+        },
         ["Leaper"] = { 
          	Image = "LeapingRunnerAvatar.png", 
          	Name = "Leaper", 
@@ -3186,6 +4011,11 @@ local CodexData = {
             Name = "Manic Bombard Eximus",
             Section = "Grineer" 
         },
+        ["Mawbound Director"] = {
+            Image = "MawboundDirector.png",
+            Name = "Mawbound Director",
+            Section = "Corpus"
+        },
         ["Medjay Predasite"] = {
             Image = "InfestedPredatorA.png",
             Link = "Conservation",
@@ -3264,6 +4094,11 @@ local CodexData = {
          	Name = "Mutalist Alad V", 
          	Section = "Infestation" 
         },
+        ["Mutalist Lightning Carrier"] = {
+            Image = "MutalistLightningCarrier.png",
+            Name = "Mutalist Lightning Carrier",
+            Section = "Infestation"
+        },
         ["Mutalist Osprey"] = {
             Image = "InfestedOsprey.png",
             Name = "Mutalist Osprey",
@@ -3273,6 +4108,17 @@ local CodexData = {
             Image = "InfestedOsprey.png",
             Name = "Mutalist Osprey Carrier",
             Section = "Infestation" 
+        },
+        ["Mutalist Toxic Carrier"] = {
+            Image = "MutalistToxicCarrier.png",
+            Name = "Mutalist Toxic Carrier",
+            Section = "Infestation"
+        },
+        ["Mutalist Toxic Carrier (2)"] = {
+            Caption = "Duplicate entry",
+            Image = "MutalistToxicCarrier.png",
+            Name = "Mutalist Toxic Carrier",
+            Section = "Infestation"
         },
         ["Nako Xol"] = { 
          	Image = "CCTeamARifleAgent.png", 
@@ -3464,6 +4310,12 @@ local CodexData = {
             Name = "Nauseous Crawler",
             Section = "Infestation" 
         },
+        ["Nauseous Crawler (2)"] = {
+            Caption = "Uranus",
+            Image = "GraspingCrawlerAvatar.png",
+            Name = "Nauseous Crawler",
+            Section = "Infestation"
+        },
         ["Nauseous Crawler Eximus"] = {
             Image = "GraspingCrawlerAvatar.png",
             Name = "Nauseous Crawler Eximus",
@@ -3607,6 +4459,11 @@ local CodexData = {
          	Name = "Optio", 
          	Section = "Corpus" 
         },
+        ["Optio Eximus"] = {
+            Image = "Optio.png",
+            Name = "Optio Eximus",
+            Section = "Corpus"
+        },
         ["Orbital Strike Drone"] = {
             Image = "VayHekStrikeDrone.png",
             Name = "Orbital Strike Drone",
@@ -3617,10 +4474,21 @@ local CodexData = {
          	Name = "Orm Basilisk", 
          	Section = "Corpus" 
         },
+        ["Orm Basilisk (2)"] = {
+            Caption = "Uranus",
+            Image = "OrmBasilisk.png",
+            Name = "Orm Basilisk",
+            Section = "Corpus"
+        },
         ["Orm Crewman"] = { 
          	Image = "OrmCrewman.png", 
          	Name = "Orm Crewman", 
          	Section = "Corpus" 
+        },
+        ["Orm Crewman Eximus"] = {
+            Image = "OrmCrewman.png",
+            Name = "Orm Crewman Eximus",
+            Section = "Corpus"
         },
         ["Orm Crewship"] = { 
           	Image = "OrmCrewship.png", 
@@ -3632,20 +4500,40 @@ local CodexData = {
             Name = "Orm Detron Crewman",
             Section = "Corpus" 
         },
+        ["Orm Detron Crewman Eximus"] = {
+            Image = "OrmDetronCrewman.png",
+            Name = "Orm Detron Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Orm Disc MOA"] = { 
          	Image = "OrmDiscMOA.png", 
          	Name = "Orm Disc MOA", 
          	Section = "Corpus" 
+        },
+        ["Orm Disc MOA Eximus"] = {
+            Image = "OrmDiscMOA.png",
+            Name = "Orm Disc MOA Eximus",
+            Section = "Corpus"
         },
         ["Orm Elite Crewman"] = { 
          	Image = "OrmEliteCrewman.png", 
          	Name = "Orm Elite Crewman", 
          	Section = "Corpus" 
         },
+        ["Orm Elite Crewman Eximus"] = {
+            Image = "OrmEliteCrewman.png",
+            Name = "Orm Elite Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Orm Engineer"] = { 
          	Image = "OrmEngineer.png", 
          	Name = "Orm Engineer", 
          	Section = "Corpus" 
+        },
+        ["Orm Engineer Eximus"] = {
+            Image = "OrmEngineer.png",
+            Name = "Orm Engineer Eximus",
+            Section = "Corpus"
         },
         ["Orm Gox"] = { 
          	Image = "OrmGox.png", 
@@ -3657,70 +4545,164 @@ local CodexData = {
          	Name = "Orm Harpi", 
          	Section = "Corpus" 
         },
+        ["Orm Harpi (2)"] = {
+            Caption = "Uranus",
+            Image = "OrmHarpi.png",
+            Name = "Orm Harpi",
+            Section = "Corpus"
+        },
         ["Orm MOA"] = { 
           	Image = "OrmMOA.png", 
           	Name = "Orm MOA", 
           	Section = "Corpus" 
+        },
+        ["Orm MOA Eximus"] = {
+            Image = "OrmMOA.png",
+            Name = "Orm MOA Eximus",
+            Section = "Corpus"
+        },
+        ["Orm Nemes"] = {
+            Image = "OrmNemes.png",
+            Name = "Orm Nemes",
+            Section = "Corpus"
         },
         ["Orm Nullifier Crewman"] = {
             Image = "OrmNullifierCrewman.png",
             Name = "Orm Nullifier Crewman",
             Section = "Corpus" 
         },
+        ["Orm Nullifier Crewman (2)"] = {
+            Caption = "Uranus",
+            Image = "OrmNullifierCrewman.png",
+            Name = "Orm Nullifier Crewman",
+            Section = "Corpus"
+        },
+        ["Orm Nullifier Crewman Eximus"] = {
+            Image = "OrmNullifierCrewman.png",
+            Name = "Orm Nullifier Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Orm Numon"] = { 
          	Image = "OrmNumon.png", 
          	Name = "Orm Numon", 
          	Section = "Corpus" 
+        },
+        ["Orm Numon Eximus"] = {
+            Image = "OrmNumon.png",
+            Name = "Orm Numon Eximus",
+            Section = "Corpus"
         },
         ["Orm Pilot"] = { 
          	Image = "OrmPilot.png", 
          	Name = "Orm Pilot", 
          	Section = "Corpus" 
         },
+        ["Orm Pilot Eximus"] = {
+            Image = "OrmPilot.png",
+            Name = "Orm Pilot Eximus",
+            Section = "Corpus"
+        },
         ["Orm Railgun MOA"] = { 
          	Image = "OrmRailgunMOA.png", 
          	Name = "Orm Railgun MOA", 
          	Section = "Corpus" 
+        },
+        ["Orm Railgun MOA Eximus"] = {
+            Image = "OrmRailgunMOA.png",
+            Name = "Orm Railgun MOA Eximus",
+            Section = "Corpus"
+        },
+        ["Orm Ranger"] = {
+            Image = "OrmRanger.png",
+            Name = "Orm Ranger",
+            Section = "Corpus"
         },
         ["Orm Ranger Crewman"] = {
             Image = "OrmRangerCrewman.png",
             Name = "Orm Ranger Crewman",
             Section = "Corpus" 
         },
+        ["Orm Ranger Crewman Eximus"] = {
+            Image = "OrmRangerCrewman.png",
+            Name = "Orm Ranger Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Orm Shield Osprey"] = { 
          	Image = "OrmShieldOsprey.png", 
          	Name = "Orm Shield Osprey", 
          	Section = "Corpus" 
+        },
+        ["Orm Shield Osprey Eximus"] = {
+            Image = "OrmShieldOsprey.png",
+            Name = "Orm Shield Osprey Eximus",
+            Section = "Corpus"
         },
         ["Orm Shockwave MOA"] = { 
          	Image = "OrmShockwaveMOA.png", 
          	Name = "Orm Shockwave MOA", 
          	Section = "Corpus" 
         },
+        ["Orm Shockwave MOA Eximus"] = {
+            Image = "OrmShockwaveMOA.png",
+            Name = "Orm Shockwave MOA Eximus",
+            Section = "Corpus"
+        },
         ["Orm Stropha Crewman"] = {
             Image = "OrmStrophaCrewman.png",
             Name = "Orm Stropha Crewman",
             Section = "Corpus" 
+        },
+        ["Orm Stropha Crewman Eximus"] = {
+            Image = "OrmStrophaCrewman.png",
+            Name = "Orm Stropha Crewman Eximus",
+            Section = "Corpus"
         },
         ["Orm Tech"] = { 
          	Image = "OrmTech.png", 
          	Name = "Orm Tech", 
          	Section = "Corpus" 
         },
+        ["Orm Tech Eximus"] = {
+            Image = "OrmTech.png",
+            Name = "Orm Tech Eximus",
+            Section = "Corpus"
+        },
         ["Orm Vambac"] = { 
           	Image = "OrmVambac.png", 
           	Name = "Orm Vambac", 
           	Section = "Corpus" 
+        },
+        ["Orm Vambac Eximus"] = {
+            Image = "OrmVambac.png",
+            Name = "Orm Vambac Eximus",
+            Section = "Corpus"
         },
         ["Orm Weaver"] = { 
          	Image = "OrmWeaver.png", 
          	Name = "Orm Weaver", 
          	Section = "Corpus" 
         },
+        ["Orm Weaver (2)"] = {
+            Caption = "Uranus",
+            Image = "OrmWeaver.png",
+            Name = "Orm Weaver",
+            Section = "Corpus"
+        },
+        ["Orm Weaver (3)"] = {
+            Caption = "Uranus duplicate",
+            Image = "OrmWeaver.png",
+            Name = "Orm Weaver",
+            Section = "Corpus"
+        },
         ["Orm Zerca"] = { 
          	Image = "OrmZerca.png", 
          	Name = "Orm Zerca", 
          	Section = "Corpus" 
+        },
+        ["Orm Zerca Eximus"] = {
+            Image = "OrmZerca.png",
+            Name = "Orm Zerca Eximus",
+            Section = "Corpus"
         },
         ["Orokin Drone"] = {
             Image = "OrokinShieldDroneAvatar.png",
@@ -3952,6 +4934,17 @@ local CodexData = {
          	Image = "CodexRatel.png", 
          	Name = "Ratel", 
          	Section = "Corpus" 
+        },
+        ["Ratel (2)"] = {
+            Caption = "Uranus",
+            Image = "CodexRatel.png",
+            Name = "Ratel",
+            Section = "Corpus"
+        },
+        ["Ravenous Golden Maw"] = {
+            Image = "RavenousGoldenMaw.png",
+            Name = "Ravenous Golden Maw",
+            Section = "The Murmur"
         },
         ["Razorback"] = { 
          	Image = "ArmoredJackal.png", 
@@ -4382,6 +5375,16 @@ local CodexData = {
             Name = "Scrofa Plasmor Crewman Eximus",
             Section = "Corpus" 
         },
+        ["Scrofa Provisor"] = {
+            Image = "ScrofaProvisor.png",
+            Name = "Scrofa Provisor",
+            Section = "Corpus"
+        },
+        ["Scrofa Provisor Eximus"] = {
+            Image = "ScrofaProvisor.png",
+            Name = "Scrofa Provisor Eximus",
+            Section = "Corpus"
+        },
         ["Scrofa Railgun Moa"] = {
             Image = "NokkoRailgunBiped.png",
             Name = "Scrofa Railgun Moa",
@@ -4694,6 +5697,21 @@ local CodexData = {
 			Name = "Sump Captor",
 			Section = "Sump Dazannah" 
 		},
+		["Sump Cataphract Eximus A"] = {
+			Image = "SumpCataphract.png",
+			Name = "Sump Cataphract Eximus",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Cataphract Eximus B"] = {
+			Image = "SumpCataphract.png",
+			Name = "Sump Cataphract Eximus",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Cataphract Eximus C"] = {
+			Image = "SumpCataphract.png",
+			Name = "Sump Cataphract Eximus",
+			Section = "Sump Dazannah" 
+		},
 		["Sump Feldsher"] = {
 			Image = "SumpFeldsher.png",
 			Name = "Sump Feldsher",
@@ -4712,6 +5730,16 @@ local CodexData = {
 		["Sump Fusilier Eximus"] = {
 			Image = "SumpFusilier.png",
 			Name = "Sump Fusilier Eximus",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Grenadier A"] = {
+			Image = "SumpGrenadier.png",
+			Name = "Sump Grenadier",
+			Section = "Sump Dazannah" 
+		},
+		["Sump Grenadier B"] = {
+			Image = "SumpGrenadier.png",
+			Name = "Sump Grenadier",
 			Section = "Sump Dazannah" 
 		},
 		["Sump Sandstalker"] = {
@@ -4749,6 +5777,12 @@ local CodexData = {
             Image = "NaniteInfestedMoa.png",
             Name = "Swarm Mutalist MOA",
             Section = "Infestation" 
+        },
+        ["Swarm Mutalist MOA (2)"] = {
+            Caption = "Duplicate entry",
+            Image = "NaniteInfestedMoa.png",
+            Name = "Swarm Mutalist MOA",
+            Section = "Infestation"
         },
         ["Swarm Mutalist MOA Eximus"] = {
             Image = "NaniteInfestedMoa.png",
@@ -4836,6 +5870,11 @@ local CodexData = {
          	Name = "Tarask Bursa", 
          	Section = "Corpus" 
         },
+        ["Tarask Bursa Eximus"] = {
+            Image = "TaraskBursa.png",
+            Name = "Tarask Bursa Eximus",
+            Section = "Corpus"
+        },
         ["Taro Basilisk"] = {
          	Image = "TaroBasilisk.png", 
          	Name = "Taro Basilisk", 
@@ -4845,6 +5884,11 @@ local CodexData = {
          	Image = "TaroCrewman.png", 
          	Name = "Taro Crewman", 
          	Section = "Corpus" 
+        },
+        ["Taro Crewman Eximus"] = {
+            Image = "TaroCrewman.png",
+            Name = "Taro Crewman Eximus",
+            Section = "Corpus"
         },
         ["Taro Crewship"] = { 
          	Image = "TaroCrewship.png", 
@@ -4856,20 +5900,40 @@ local CodexData = {
             Name = "Taro Detron Crewman",
             Section = "Corpus" 
         },
+        ["Taro Detron Crewman Eximus"] = {
+            Image = "TaroDetronCrewman.png",
+            Name = "Taro Detron Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Taro Disc MOA"] = { 
          	Image = "TaroDiscMOA.png", 
          	Name = "Taro Disc MOA", 
          	Section = "Corpus" 
+        },
+        ["Taro Disc MOA Eximus"] = {
+            Image = "TaroDiscMOA.png",
+            Name = "Taro Disc MOA Eximus",
+            Section = "Corpus"
         },
         ["Taro Elite Crewman"] = {
             Image = "TaroEliteCrewman.png",
             Name = "Taro Elite Crewman",
             Section = "Corpus" 
         },
+        ["Taro Elite Crewman Eximus"] = {
+            Image = "TaroEliteCrewman.png",
+            Name = "Taro Elite Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Taro Engineer"] = { 
          	Image = "TaroEngineer.png", 
          	Name = "Taro Engineer", 
          	Section = "Corpus" 
+        },
+        ["Taro Engineer Eximus"] = {
+            Image = "TaroEngineer.png",
+            Name = "Taro Engineer Eximus",
+            Section = "Corpus"
         },
         ["Taro Gox"] = { 
          	Image = "TaroGox.png", 
@@ -4886,20 +5950,40 @@ local CodexData = {
          	Name = "Taro MOA", 
          	Section = "Corpus" 
         },
+        ["Taro MOA Eximus"] = {
+            Image = "TaroMOA.png",
+            Name = "Taro MOA Eximus",
+            Section = "Corpus"
+        },
         ["Taro Nullifier Crewman"] = {
             Image = "TaroNullifierCrewman.png",
             Name = "Taro Nullifier Crewman",
             Section = "Corpus" 
+        },
+        ["Taro Nullifier Crewman Eximus"] = {
+            Image = "TaroNullifierCrewman.png",
+            Name = "Taro Nullifier Crewman Eximus",
+            Section = "Corpus"
         },
         ["Taro Numon"] = { 
          	Image = "TaroNumon.png", 
          	Name = "Taro Numon", 
          	Section = "Corpus" 
         },
+        ["Taro Numon Eximus"] = {
+            Image = "TaroNumon.png",
+            Name = "Taro Numon Eximus",
+            Section = "Corpus"
+        },
         ["Taro Pilot"] = { 
          	Image = "TaroPilot.png", 
          	Name = "Taro Pilot", 
          	Section = "Corpus" 
+        },
+        ["Taro Pilot Eximus"] = {
+            Image = "TaroPilot.png",
+            Name = "Taro Pilot Eximus",
+            Section = "Corpus"
         },
         ["Taro Railgun MOA"] = { 
          	Image = "TaroRailgunMOA.png", 
@@ -4911,6 +5995,11 @@ local CodexData = {
             Name = "Taro Ranger Crewman",
             Section = "Corpus" 
         },
+        ["Taro Ranger Crewman Eximus"] = {
+            Image = "TaroRangerCrewman.png",
+            Name = "Taro Ranger Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Taro Secura Osprey"] = {
             Image = "TaroSecuraOsprey.png",
             Name = "Taro Secura Osprey",
@@ -4921,25 +6010,50 @@ local CodexData = {
             Name = "Taro Shield Osprey",
             Section = "Corpus" 
         },
+        ["Taro Shield Osprey Eximus"] = {
+            Image = "TaroSecuraOsprey.png",
+            Name = "Taro Shield Osprey Eximus",
+            Section = "Corpus"
+        },
         ["Taro Shockwave MOA"] = {
             Image = "TaroShockwaveMOA.png",
             Name = "Taro Shockwave MOA",
             Section = "Corpus" 
+        },
+        ["Taro Shockwave MOA Eximus"] = {
+            Image = "TaroShockwaveMOA.png",
+            Name = "Taro Shockwave MOA Eximus",
+            Section = "Corpus"
         },
         ["Taro Stropha Crewman"] = {
             Image = "TaroStrophaCrewman.png",
             Name = "Taro Stropha Crewman",
             Section = "Corpus" 
         },
+        ["Taro Stropha Crewman Eximus"] = {
+            Image = "TaroStrophaCrewman.png",
+            Name = "Taro Stropha Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Taro Tech"] = { 
          	Image = "TaroTech.png", 
          	Name = "Taro Tech", 
          	Section = "Corpus" 
         },
+        ["Taro Tech Eximus"] = {
+            Image = "TaroTech.png",
+            Name = "Taro Tech Eximus",
+            Section = "Corpus"
+        },
         ["Taro Vambac"] = { 
          	Image = "TaroVambac.png", 
          	Name = "Taro Vambac", 
          	Section = "Corpus" 
+        },
+        ["Taro Vambac Eximus"] = {
+            Image = "TaroVambac.png",
+            Name = "Taro Vambac Eximus",
+            Section = "Corpus"
         },
         ["Taro Weaver"] = {
             Image = "TaroWeaverElite.png",
@@ -4950,6 +6064,11 @@ local CodexData = {
          	Image = "TaroZerca.png", 
          	Name = "Taro Zerca", 
          	Section = "Corpus" 
+        },
+        ["Taro Zerca Eximus"] = {
+            Image = "TaroZerca.png",
+            Name = "Taro Zerca Eximus",
+            Section = "Corpus"
         },
         ["Temporal Dreg"] = { 
          	Image = "GrnStasisDrone.png", 
@@ -5036,10 +6155,16 @@ local CodexData = {
             Name = "Terra Crewman",
             Section = "Corpus" 
         },
-        ["Terra Crewman Eximus"] = {
+        ["Terra Crewman Eximus A"] = {
             Image = "TerraCrewman.png",
             Name = "Terra Crewman Eximus",
             Section = "Corpus" 
+        },
+        ["Terra Crewman Eximus B"] = {
+            Caption = "Deepmines",
+            Image = "TerraCrewmandeepmines.png",
+            Name = "Terra Crewman Eximus",
+            Section = "Corpus"
         },
         ["Terra Elite Crewman"] = {
             Image = "TerraEliteCrewman.png",
@@ -5912,6 +7037,11 @@ local CodexData = {
          	Name = "Vorac Crewman", 
          	Section = "Corpus" 
         },
+        ["Vorac Crewman Eximus"] = {
+            Image = "VoracCrewman.png",
+            Name = "Vorac Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Vorac Crewship"] = { 
          	Image = "VoracCrewship.png", 
          	Name = "Vorac Crewship", 
@@ -5922,20 +7052,40 @@ local CodexData = {
             Name = "Vorac Detron Crewman",
             Section = "Corpus" 
         },
+        ["Vorac Detron Crewman Eximus"] = {
+            Image = "VoracDetronCrewman.png",
+            Name = "Vorac Detron Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Vorac Disc MOA"] = { 
           	Image = "VoracDiscMOA.png", 
           	Name = "Vorac Disc MOA", 
           	Section = "Corpus" 
+        },
+        ["Vorac Disc MOA Eximus"] = {
+            Image = "VoracDiscMOA.png",
+            Name = "Vorac Disc MOA Eximus",
+            Section = "Corpus"
         },
         ["Vorac Elite Crewman"] = {
             Image = "VoracEliteCrewman.png",
             Name = "Vorac Elite Crewman",
             Section = "Corpus" 
         },
+        ["Vorac Elite Crewman Eximus"] = {
+            Image = "VoracEliteCrewman.png",
+            Name = "Vorac Elite Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Vorac Engineer"] = { 
          	Image = "VoracEngineer.png", 
          	Name = "Vorac Engineer", 
          	Section = "Corpus" 
+        },
+        ["Vorac Engineer Eximus"] = {
+            Image = "VoracEngineer.png",
+            Name = "Vorac Engineer Eximus",
+            Section = "Corpus"
         },
         ["Vorac Gox"] = { 
          	Image = "VoracGox.png", 
@@ -5957,20 +7107,40 @@ local CodexData = {
          	Name = "Vorac MOA", 
          	Section = "Corpus" 
         },
+        ["Vorac MOA Eximus"] = {
+            Image = "VoracMOA.png",
+            Name = "Vorac MOA Eximus",
+            Section = "Corpus"
+        },
         ["Vorac Nullifier Crewman"] = {
             Image = "VoracNullifierCrewman.png",
             Name = "Vorac Nullifier Crewman",
             Section = "Corpus" 
+        },
+        ["Vorac Nullifier Crewman Eximus"] = {
+            Image = "VoracNullifierCrewman.png",
+            Name = "Vorac Nullifier Crewman Eximus",
+            Section = "Corpus"
         },
         ["Vorac Numon"] = { 
          	Image = "VoracNumon.png", 
          	Name = "Vorac Numon", 
          	Section = "Corpus" 
         },
+        ["Vorac Numon Eximus"] = {
+            Image = "VoracNumon.png",
+            Name = "Vorac Numon Eximus",
+            Section = "Corpus"
+        },
         ["Vorac Pilot"] = { 
          	Image = "VoracPilot.png", 
          	Name = "Vorac Pilot", 
          	Section = "Corpus" 
+        },
+        ["Vorac Pilot Eximus"] = {
+            Image = "VoracPilot.png",
+            Name = "Vorac Pilot Eximus",
+            Section = "Corpus"
         },
         ["Vorac Railgun MOA"] = { 
          	Image = "VoracRailgunMOA.png", 
@@ -5982,30 +7152,60 @@ local CodexData = {
             Name = "Vorac Ranger Crewman",
             Section = "Corpus" 
         },
+        ["Vorac Ranger Crewman Eximus"] = {
+            Image = "VoracRangerCrewman.png",
+            Name = "Vorac Ranger Crewman Eximus",
+            Section = "Corpus"
+        },
         ["Vorac Shield Osprey"] = {
             Image = "VoracShieldOsprey.png",
             Name = "Vorac Shield Osprey",
             Section = "Corpus" 
+        },
+        ["Vorac Shield Osprey Eximus"] = {
+            Image = "VoracShieldOsprey.png",
+            Name = "Vorac Shield Osprey Eximus",
+            Section = "Corpus"
         },
         ["Vorac Shockwave MOA"] = {
             Image = "VoracShockwaveMOA.png",
             Name = "Vorac Shockwave MOA",
             Section = "Corpus" 
         },
+        ["Vorac Shockwave MOA Eximus"] = {
+            Image = "VoracShockwaveMOA.png",
+            Name = "Vorac Shockwave MOA Eximus",
+            Section = "Corpus"
+        },
         ["Vorac Stropha Crewman"] = {
             Image = "VoracStrophaCrewman.png",
             Name = "Vorac Stropha Crewman",
             Section = "Corpus" 
+        },
+        ["Vorac Stropha Crewman Eximus"] = {
+            Image = "VoracStrophaCrewman.png",
+            Name = "Vorac Stropha Crewman Eximus",
+            Section = "Corpus"
         },
         ["Vorac Tech"] = { 
          	Image = "VoracTech.png", 
          	Name = "Vorac Tech", 
          	Section = "Corpus" 
         },
+        ["Vorac Tech Eximus"] = {
+            Image = "VoracTech.png",
+            Name = "Vorac Tech Eximus",
+            Section = "Corpus"
+        },
         ["Vorac Vambac"] = { 
          	Image = "VoracVambac.png", 
          	Name = "Vorac Vambac", 
          	Section = "Corpus" 
+        },
+        ["Vorac Vambac Eximus"] = {
+            Image = "VoracVambac.png",
+            Name = "Vorac Vambac Eximus",
+            Section = "Corpus"
         },
         ["Vorac Weaver"] = {
             Image = "VoracWeaver.png",
@@ -6016,6 +7216,11 @@ local CodexData = {
          	Image = "VoracZerca.png", 
          	Name = "Vorac Zerca", 
          	Section = "Corpus" 
+        },
+        ["Vorac Zerca Eximus"] = {
+            Image = "VoracZerca.png",
+            Name = "Vorac Zerca Eximus",
+            Section = "Corpus"
         },
         ["Vruush Turret"] = {
             Image = "EidolonAutoRocketTurret.png",
@@ -6084,6 +7289,17 @@ local CodexData = {
             Image = "GrnMissilePlatform.png",
             Name = "Zeplen", 
             Section = "Grineer"
+        },
+        ["Zeplen (2)"] = {
+            Caption = "Duplicate entry",
+            Image = "GrnMissilePlatform.png",
+            Name = "Zeplen",
+            Section = "Grineer"
+        },
+        ["Zoff"] = {
+            Image = "Zoff.png",
+            Name = "Zoff",
+            Section = "Fornax Drowners"
         },
     },
     Object = {

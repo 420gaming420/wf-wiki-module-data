@@ -1,7 +1,7 @@
 ---
 title: "Module:Arcane/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Arcane/data"
-wiki_timestamp: "2026-12-12T02:11:37Z"
+wiki_timestamp: "2026-12-16T22:42:05Z"
 ---
 
 Database of [Arcane Enhancements](/w/Arcane_Enhancement "Arcane Enhancement").
@@ -13,7 +13,7 @@ Database of [Arcane Enhancements](/w/Arcane_Enhancement "Arcane Enhancement").
   + [2.1 Checking for required keys](#Checking_for_required_keys)
   + [2.2 Validating data types of values](#Validating_data_types_of_values)
 
-:   *Last updated: Sat, 12 Dec 2026 02:11:37 +0000 (UTC) by [User:Quettahertz](/w/User:Quettahertz?action=edit&redlink=1 "User:Quettahertz (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Arcane/data?diff=0))*
+:   *Last updated: Wed, 16 Dec 2026 22:42:05 +0000 (UTC) by [User:Queen](/w/User:Queen "User:Queen") ([change log](https://wiki.warframe.com/w/Module:Arcane/data?diff=0))*
 
 ## Arcane Entry Schema
 
@@ -2659,8 +2659,8 @@ return {
 		},
 		["Shotgun Chipflip"] = {
 			CodexSecret = false,
-			Description = "Weak Point hits with 3 pellets: +200% Non-Weak Point Status Chance for 4s.\r\nNon-Weak Point hits with 3 pellets: +200% Weak Point Damage for 4s.",
-			Dissolution = 24, -- confirmar en Loid/Codex
+			Description = "Weak Point hits with 3 pellets: +150% Critical Hit Chance for 5s.\r\nNon-Weak Point hits with 3 pellets: +150% Critical Hit Damage for 5s.",
+			Dissolution = 12,
 			Icon = "ShotgunChipflip64x.png",
 			Image = "ShotgunChipflip.png",
 			Introduced = "45",
@@ -2668,7 +2668,7 @@ return {
 			Link = "Shotgun Chipflip",
 			MaxRank = 5,
 			Name = "Shotgun Chipflip",
-			Rarity = "Rare", -- confirmar borde en Codex
+			Rarity = "Rare",
 			Type = "Primary",
 		},
 		["Shotgun Vendetta"] = {

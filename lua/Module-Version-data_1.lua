@@ -1,4 +1,3 @@
-
 local Versions = {
 	{
 		Name = "TBA",
@@ -19387,6 +19386,18 @@ local Versions = {
 		ArchiveLink = "[PH]",
 		ArchiveDate = "[PH]",
 		Timestamp = 1797368174
+	},
+	{
+		Name = "Hotfix 45.0.4",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.4",
+		Aliases = { "45.0.4" },
+		ShortName = "H45.0.4",
+		Date = "2026-12-16",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1538947-tau-hotfix-4504/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1797457249
 	},
 }
 

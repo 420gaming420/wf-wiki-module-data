@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-15T21:23:28.952Z"
+    "converted_at": "2026-12-17T08:12:11.092Z"
   },
   "_comments": "            -- Affinity = -1,\n            --Scans = 3,\n            -- Health = 10000,\n            -- Armor = 1000,\n            -- InternalName = \"\",\n            -- Health = -1,\n            -- Armor = -1,",
   "Drowner Vomvalyst": {
@@ -40,7 +40,7 @@
       "TileSets": [
         "Fornax"
       ],
-      "Description": "Reluctant servants of the Hunra, the Raknolysts prefer to fight from a distance, giving way before enemies and creating a localized shockwave when threatened. Their wide tails launch healing pulses to restore weakened fighters, giving them a second chance to inflict suffering on their fellow kin.\n\n Their archaic speech patterns and fixation upon the Black Rain may indicate deeper, stranger loyalties.",
+      "Description": "Reluctant servants of the Hunra, the Raknolysts prefer to fight from a distance, giving way before enemies and creating a localized shockwave when threatened. Their wide tails launch healing pulses to restore weakened fighters, giving them a second chance to inflict suffering on their fellow kin.\n\n Their archaic speech patterns and fixation upon the Black Rain may indicate deeper, stranger loyalties. They tend to congregate in areas around the Elder Rustgarden.",
       "Link": "Drowner Raknolyst",
       "Scans": 5,
       "Type": "",
@@ -69,7 +69,7 @@
       "TileSets": [
         "Fornax"
       ],
-      "Description": "In the Origin System, Aerolysts were healers. The Aerofolis has contorted that healing energy into lethal, slashing, aerial blades.\n\n Nothing that the Hunra controls remains benevolent for long.",
+      "Description": "In the Origin System, Aerolysts were healers. The Aerofolis has contorted that healing energy into lethal, slashing, aerial blades.\n\n Nothing that the Hunra controls remains benevolent for long. Noted to prefer the bustling energy near Manifold 90-BF.",
       "Link": "Drowner Aerofolis",
       "Scans": 5,
       "Type": "Ranged",
@@ -459,7 +459,7 @@
       "TileSets": [
         "Fornax"
       ],
-      "Description": "Originally evolved to perform scrap disposal, this Sentient has been corrupted by the Hunra and turned into an indiscriminate brute. They now delight in slamming their fists into whichever Fornax kin has the misfortune of raising the Hunra's ire.",
+      "Description": "Originally evolved to perform scrap disposal, this Sentient has been corrupted by the Hunra and turned into an indiscriminate brute. They now delight in slamming their fists into whichever Fornax kin has the misfortune of raising the Hunra's ire. Can often be found lurking in the streets near the Lastbloom Lounge.",
       "Link": "Drowner Clotholyst",
       "Scans": 5,
       "Type": "Melee",

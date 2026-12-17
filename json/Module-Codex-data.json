@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-15T21:23:00.809Z"
+    "converted_at": "2026-12-17T08:12:04.107Z"
   },
   "_comments": "--        [\"Captive Virmink\"] = {\n--            Image = \"NokkoCritterRescueTarget.png\",\n--            Name = \"Captive Virmink\",\n--            Section = \"Other\" \n--        },\n--       [\"Corrupted Ancient\"] = {\n--\t        Image = \"OrokinHealingAncientAvatar.png\",\n--          Name = \"Corrupted Ancient\",\n--          Section = \"Orokin\" \n--      },\n--       [\"Deimos Brood Mother\"] = {\n--           Image = \"DiseasedAncient.png\",\n--           Name = \"Deimos Brood Mother\",\n--           Section = \"Infestation\" \n--       },\n--        [\"Hollow Thrax Centurion\"] = {\n--            Image = \"EclipseThraxCenturion.png\",\n--            Name = \"Hollow Thrax Centurion\",\n--            Section = \"Unaffiliated\" \n--        [\"Hostage\"] = {\n--            Image = \"NokkoBaseCitizenRescueTarget.png\",\n--            Name = \"Hostage\",\n--        [\"Juno Geminex MOA (2)\"] = {\n--            Image = \"JunoGeminexMOA.png\",\n--            Caption = \"Duplicate entry\",\n--            Name = \"Juno Geminex MOA\",\n--            Section = \"Corpus\" \n--        [\"Narmer Militant\"] = {\n--            Image = \"NarmerOstronMilitant.png\",\n--            Name = \"Narmer Militant\",\n--            Section = \"Narmer\" \n--        [\"Scrofa Drone\"] = {\n--            Image = \"NokkoDroneDefenseTarget.png\",\n--            Name = \"Scrofa Drone\",\n--        [\"Scrofa Obviator Eximus\"] = {\n--            Image = \"NokkoFlyingNullify.png\",\n--            Name = \"Scrofa Obviator Eximus\",\n--        [\"Trapper Drone\"] = {\n--            Image = \"TrapperDrone.png\",\n--            Name = \"Trapper Drone\",\n--            Section = \"Anarch\" \n--        [\"Trapper Drone Eximus\"] = {\n--            Name = \"Trapper Drone Eximus\",\n--        [\"Miseria Vessel\"] = {\n--            Image = \"MiseriaVessel.png\",\n--            Link = \"Lockers\",\n--            Name = \"Miseria Vessel\",\n--            Section = \"Miscellaneous\" ",
   "Object": {
@@ -1128,15 +1128,20 @@
       "Name": "Amalgam Alkonost Eximus",
       "Section": "Corpus"
     },
-    "Coolant Raknoid": {
-      "Image": "CoolantRaknoid.png",
-      "Name": "Coolant Raknoid",
-      "Section": "Corpus"
+    "Bloodfrenzy Expired Eximus": {
+      "Image": "BloodfrenzyExpired.png",
+      "Name": "Bloodfrenzy Expired Eximus",
+      "Section": "Other"
     },
     "Polyp-Hog Juggernaut": {
       "Image": "JuggernautMicroPlanetAvatar.png",
       "Name": "Polyp-Hog Juggernaut",
       "Section": "Infestation"
+    },
+    "Drowner Vomvalyst Eximus": {
+      "Image": "DrownerVomvalyst.png",
+      "Name": "Drowner Vomvalyst Eximus",
+      "Section": "Fornax Drowners"
     },
     "Corrupted Butcher Eximus": {
       "Image": "OrokinBladeSawman.png",
@@ -1153,10 +1158,25 @@
       "Name": "Anarch Grineer Lancer",
       "Section": "Anarchs"
     },
+    "Drowner Vomvalyst": {
+      "Image": "DrownerVomvalyst.png",
+      "Name": "Drowner Vomvalyst",
+      "Section": "Fornax Drowners"
+    },
+    "Bladeswarm Bailiff Eximus": {
+      "Image": "BladeswarmBailiff.png",
+      "Name": "Bladeswarm Bailiff Eximus",
+      "Section": "Other"
+    },
     "Scorpion": {
       "Image": "ScorpionDE.png",
       "Name": "Scorpion",
       "Section": "Grineer"
+    },
+    "Axio Crewman Eximus": {
+      "Image": "AxioCrewman.png",
+      "Name": "Axio Crewman Eximus",
+      "Section": "Corpus"
     },
     "Raptor RX": {
       "Image": "CCTeamBRaptorAgent.png",
@@ -1181,6 +1201,11 @@
     "Arid Butcher": {
       "Image": "DesertBladeSawmanAvatar.png",
       "Name": "Arid Butcher",
+      "Section": "Grineer"
+    },
+    "Gyre Elite Lancer Eximus": {
+      "Image": "GyreEliteLancer.png",
+      "Name": "Gyre Elite Lancer Eximus",
       "Section": "Grineer"
     },
     "Kosma Supressor": {
@@ -1224,6 +1249,11 @@
       "Image": "SnowBirdUncommon.png",
       "Name": "Alpine Monitor Sawgaw",
       "Link": "Conservation"
+    },
+    "Bladeswarm Dreg": {
+      "Image": "BladeswarmDreg.png",
+      "Name": "Bladeswarm Dreg",
+      "Section": "Other"
     },
     "Amalgam Swarm Satyr": {
       "Image": "AmalgamSwarmSatyr.png",
@@ -1288,6 +1318,16 @@
       "Name": "Cannon Battery",
       "Section": "Corpus"
     },
+    "Drowner Alkonost Eximus": {
+      "Image": "DrownerAlkonost.png",
+      "Name": "Drowner Alkonost Eximus",
+      "Section": "Fornax Drowners"
+    },
+    "Bloodfrenzy Raptor": {
+      "Image": "BloodfrenzyRaptor.png",
+      "Name": "Bloodfrenzy Raptor",
+      "Section": "Other"
+    },
     "Taro Nullifier Crewman": {
       "Image": "TaroNullifierCrewman.png",
       "Name": "Taro Nullifier Crewman",
@@ -1333,6 +1373,11 @@
       "Name": "Mordda Turret",
       "Section": "Grineer"
     },
+    "Bloodfrenzy Trencher Eximus": {
+      "Image": "BloodfrenzyTrencher.png",
+      "Name": "Bloodfrenzy Trencher Eximus",
+      "Section": "Other"
+    },
     "Scaldra Jaeger": {
       "Image": "LasrianLancer.png",
       "Name": "Scaldra Jaeger",
@@ -1347,6 +1392,12 @@
       "Caption": "Deepmines",
       "Image": "IcemireHyena.png",
       "Name": "Icemire Hyena",
+      "Section": "Corpus"
+    },
+    "Orm Weaver (3)": {
+      "Caption": "Uranus duplicate",
+      "Image": "OrmWeaver.png",
+      "Name": "Orm Weaver",
       "Section": "Corpus"
     },
     "Bailiff": {
@@ -1390,16 +1441,21 @@
       "Name": "Vapos Prod Crewman",
       "Section": "Corpus"
     },
+    "Zoff": {
+      "Image": "Zoff.png",
+      "Name": "Zoff",
+      "Section": "Fornax Drowners"
+    },
     "Vaporous Undazoa": {
       "Section": "Unaffiliated",
       "Image": "VaporousUndazoa.png",
       "Name": "Vaporous Undazoa",
       "Link": "Conservation"
     },
-    "Tusk Dargyn": {
-      "Image": "GrnSkiff.png",
-      "Name": "Tusk Dargyn",
-      "Section": "Grineer"
+    "Bloodfrenzy Dreg": {
+      "Image": "BloodfrenzyDreg.png",
+      "Name": "Bloodfrenzy Dreg",
+      "Section": "Other"
     },
     "Sapping Osprey": {
       "Image": "DiscOsprey.png",
@@ -1410,6 +1466,12 @@
       "Image": "EliteShotgunLancerAvatar.png",
       "Name": "Eviscerator",
       "Section": "Grineer"
+    },
+    "Attack Mutalist (2)": {
+      "Caption": "Duplicate entry",
+      "Image": "AttackMutalist.png",
+      "Name": "Attack Mutalist",
+      "Section": "Infestation"
     },
     "Anarch Libritor Eximus": {
       "Image": "AnarchLibritor.png",
@@ -1446,6 +1508,11 @@
       "Name": "Exo Flak",
       "Section": "Grineer"
     },
+    "Orm Shield Osprey Eximus": {
+      "Image": "OrmShieldOsprey.png",
+      "Name": "Orm Shield Osprey Eximus",
+      "Section": "Corpus"
+    },
     "Scaldra Harbinger": {
       "Image": "LasrianDrone.png",
       "Name": "Scaldra Harbinger",
@@ -1462,9 +1529,19 @@
       "Name": "Corpus Warden Eximus",
       "Section": "Corpus"
     },
+    "Axio Stropha Crewman Eximus": {
+      "Image": "AxioStrophaCrewman.png",
+      "Name": "Axio Stropha Crewman Eximus",
+      "Section": "Corpus"
+    },
     "Executioner Vay Molta": {
       "Image": "GrineerHellion.png",
       "Name": "Executioner Vay Molta",
+      "Section": "Grineer"
+    },
+    "Exo Raider Eviscerator Eximus": {
+      "Image": "ExoRaiderEviscerator.png",
+      "Name": "Exo Raider Eviscerator Eximus",
       "Section": "Grineer"
     },
     "Corrupted MOA": {
@@ -1490,6 +1567,12 @@
     "Exo Outrider": {
       "Image": "ExoOutrider.png",
       "Name": "Exo Outrider",
+      "Section": "Grineer"
+    },
+    "Elite Exo Cutter (2)": {
+      "Caption": "Uranus",
+      "Image": "ExoCutterElite.png",
+      "Name": "Elite Exo Cutter",
       "Section": "Grineer"
     },
     "Flossy Sawgaw": {
@@ -1568,6 +1651,12 @@
       "Name": "Shield Lancer Eximus",
       "Section": "Grineer"
     },
+    "Latrox Une (2)": {
+      "Caption": "Uranus",
+      "Image": "CrewmanTech.png",
+      "Name": "Latrox Une",
+      "Section": "Corpus"
+    },
     "Nullifier Crewman Eximus": {
       "Image": "CrpNullRanger.png",
       "Name": "Nullifier Crewman Eximus",
@@ -1578,15 +1667,36 @@
       "Name": "Juno Malleus Machinist Eximus",
       "Section": "Corpus"
     },
+    "Bladeswarm Roller": {
+      "Image": "BladeswarmRoller.png",
+      "Name": "Bladeswarm Roller",
+      "Section": "Other"
+    },
     "Scrofa Research Chief": {
       "Image": "NokkoLabVIPAvatar.png",
       "Name": "Scrofa Research Chief",
       "Section": "Corpus"
     },
+    "Exo Cutter (2)": {
+      "Caption": "Uranus",
+      "Image": "ExoCutter.png",
+      "Name": "Exo Cutter",
+      "Section": "Grineer"
+    },
+    "Bloodfrenzy Optio Eximus": {
+      "Image": "BloodfrenzyOptio.png",
+      "Name": "Bloodfrenzy Optio Eximus",
+      "Section": "Other"
+    },
     "Toxic Ancient": {
       "Image": "ToxicAncientAvatar.png",
       "Name": "Toxic Ancient",
       "Section": "Infestation"
+    },
+    "Gyre Raider Eviscerator Eximus": {
+      "Image": "GyreRaiderEviscerator.png",
+      "Name": "Gyre Raider Eviscerator Eximus",
+      "Section": "Grineer"
     },
     "Prod Crewman Eximus": {
       "Image": "CrewmanProd.png",
@@ -1603,10 +1713,10 @@
       "Name": "Amalgam Machinist Eximus",
       "Section": "Corpus"
     },
-    "Kuva Hellion": {
-      "Image": "FortressJetpackMarine.png",
-      "Name": "Kuva Hellion",
-      "Section": "Grineer"
+    "Drowner Clotholyst": {
+      "Image": "DrownerClotholyst.png",
+      "Name": "Drowner Clotholyst",
+      "Section": "Fornax Drowners"
     },
     "Sump Feldsher": {
       "Image": "SumpFeldsher.png",
@@ -1654,9 +1764,20 @@
       "Name": "Plains Commander",
       "Section": "Grineer"
     },
+    "Vorac Engineer Eximus": {
+      "Image": "VoracEngineer.png",
+      "Name": "Vorac Engineer Eximus",
+      "Section": "Corpus"
+    },
     "Taro Basilisk": {
       "Image": "TaroBasilisk.png",
       "Name": "Taro Basilisk",
+      "Section": "Corpus"
+    },
+    "Ratel (2)": {
+      "Caption": "Uranus",
+      "Image": "CodexRatel.png",
+      "Name": "Ratel",
       "Section": "Corpus"
     },
     "Detron Crewman": {
@@ -1709,15 +1830,15 @@
       "Name": "Vorac Disc MOA",
       "Section": "Corpus"
     },
-    "Scrofa Elite Crewman": {
-      "Image": "NokkoHeavyEliteSpaceman.png",
-      "Name": "Scrofa Elite Crewman",
-      "Section": "Corpus"
+    "Drowner Raknolyst": {
+      "Image": "DrownerRaknolyst.png",
+      "Name": "Drowner Raknolyst",
+      "Section": "Fornax Drowners"
     },
-    "Recon Commander": {
-      "Image": "EidolonVipSniper.png",
-      "Name": "Recon Commander",
-      "Section": "Grineer"
+    "Aurax Actinic Eximus": {
+      "Image": "AuraxActinic.png",
+      "Name": "Aurax Actinic Eximus",
+      "Section": "Corpus"
     },
     "Leech Osprey Eximus": {
       "Image": "OspreyLeech.png",
@@ -1737,6 +1858,11 @@
     "Exo Gokstad Officer": {
       "Image": "ExoGokstadOfficer.png",
       "Name": "Exo Gokstad Officer",
+      "Section": "Grineer"
+    },
+    "Exo Gokstad Officer Eximus": {
+      "Image": "ExoGokstadOfficer.png",
+      "Name": "Exo Gokstad Officer Eximus",
       "Section": "Grineer"
     },
     "Ancient Protector": {
@@ -1789,10 +1915,10 @@
       "Name": "Bailiff Eximus",
       "Section": "Grineer"
     },
-    "Vorac MOA": {
-      "Image": "VoracMOA.png",
-      "Name": "Vorac MOA",
-      "Section": "Corpus"
+    "Bladeswarm Lich": {
+      "Image": "BladeswarmLich.png",
+      "Name": "Bladeswarm Lich",
+      "Section": "Other"
     },
     "Axio Basilisk": {
       "Image": "AxioBasilisk.png",
@@ -1810,10 +1936,16 @@
       "Name": "Crescent Vulpaphyla",
       "Link": "Conservation"
     },
-    "Shield Dargyn Eximus": {
-      "Image": "GrnSkiffShield.png",
-      "Name": "Shield Dargyn Eximus",
-      "Section": "Grineer"
+    "Orm Nullifier Crewman (2)": {
+      "Caption": "Uranus",
+      "Image": "OrmNullifierCrewman.png",
+      "Name": "Orm Nullifier Crewman",
+      "Section": "Corpus"
+    },
+    "Axio Nullifier Crewman Eximus": {
+      "Image": "AxioNullifierCrewman.png",
+      "Name": "Axio Nullifier Crewman Eximus",
+      "Section": "Corpus"
     },
     "Amethyst Nexifera": {
       "Section": "Unaffiliated",
@@ -1821,9 +1953,9 @@
       "Name": "Amethyst Nexifera",
       "Link": "Conservation"
     },
-    "Terra Provisor Eximus": {
-      "Image": "TerraProvisor.png",
-      "Name": "Terra Provisor Eximus",
+    "Taro Elite Crewman Eximus": {
+      "Image": "TaroEliteCrewman.png",
+      "Name": "Taro Elite Crewman Eximus",
       "Section": "Corpus"
     },
     "Corpus Trencher Target": {
@@ -1836,9 +1968,19 @@
       "Name": "Lockjaw & Sol",
       "Section": "Corpus"
     },
+    "Drowner Brachiolyst": {
+      "Image": "DrownerBrachiolyst.png",
+      "Name": "Drowner Brachiolyst",
+      "Section": "Fornax Drowners"
+    },
     "Blite Captain": {
       "Image": "BliteCaptain.png",
       "Name": "Blite Captain",
+      "Section": "Grineer"
+    },
+    "Exo Raider Carver Eximus": {
+      "Image": "ExoRaiderCarver.png",
+      "Name": "Exo Raider Carver Eximus",
       "Section": "Grineer"
     },
     "Lancer Dreg Eximus": {
@@ -1901,6 +2043,11 @@
       "Name": "Electric Crawler Eximus",
       "Section": "Infestation"
     },
+    "Drowner Aerospira": {
+      "Image": "DrownerAerospira.png",
+      "Name": "Drowner Aerospira",
+      "Section": "Fornax Drowners"
+    },
     "Scrofa Decoy MOA": {
       "Image": "NokkoSuicideBiped.png",
       "Name": "Scrofa Decoy MOA",
@@ -1936,6 +2083,11 @@
       "Image": "VaposNullifierRanger.png",
       "Name": "Vapos Nullifier Ranger",
       "Section": "Corpus"
+    },
+    "Bladeswarm Shield Osprey": {
+      "Image": "BladeswarmShieldOsprey.png",
+      "Name": "Bladeswarm Shield Osprey",
+      "Section": "Other"
     },
     "Juno Nul Comba": {
       "Image": "JunoNulComba.png",
@@ -2013,11 +2165,15 @@
       "Name": "Kosma Raider Eviscerator",
       "Section": "Grineer"
     },
-    "Green Velocipod": {
-      "Section": "Unaffiliated",
-      "Image": "GreenVelocipod.png",
-      "Name": "Green Velocipod",
-      "Link": "Conservation"
+    "Drowner Alkonost": {
+      "Image": "DrownerAlkonost.png",
+      "Name": "Drowner Alkonost",
+      "Section": "Fornax Drowners"
+    },
+    "Bladeswarm Scrambus": {
+      "Image": "BladeswarmScrambus.png",
+      "Name": "Bladeswarm Scrambus",
+      "Section": "Other"
     },
     "Deimos Charger": {
       "Image": "QuadrupedMicroPlanetAvatar.png",
@@ -2027,6 +2183,11 @@
     "Juno Slo Comba Eximus": {
       "Image": "JunoSloComba.png",
       "Name": "Juno Slo Comba Eximus",
+      "Section": "Corpus"
+    },
+    "Aurax Culveri MOA Eximus": {
+      "Image": "AuraxCulveriMOA.png",
+      "Name": "Aurax Culveri MOA Eximus",
       "Section": "Corpus"
     },
     "Errant Specter": {
@@ -2100,6 +2261,11 @@
       "Name": "Frontier Bailiff Eximus",
       "Section": "Grineer"
     },
+    "Bloodfrenzy Expired": {
+      "Image": "BloodfrenzyExpired.png",
+      "Name": "Bloodfrenzy Expired",
+      "Section": "Other"
+    },
     "Elite Taro Harpi": {
       "Image": "TaroHarpiElite.png",
       "Name": "Elite Taro Harpi",
@@ -2152,6 +2318,11 @@
       "Name": "Vorac Numon",
       "Section": "Corpus"
     },
+    "Gyre Butcher Eximus": {
+      "Image": "GyreButcher.png",
+      "Name": "Gyre Butcher Eximus",
+      "Section": "Grineer"
+    },
     "Dreg Eximus": {
       "Image": "GrnDrone.png",
       "Name": "Dreg Eximus",
@@ -2177,10 +2348,10 @@
       "Name": "Gyre Gokstad Officer",
       "Section": "Grineer"
     },
-    "Regulator": {
-      "Image": "RegulatorDE.png",
-      "Name": "Regulator",
-      "Section": "Grineer"
+    "Drowner Aeroglabe Eximus": {
+      "Image": "DrownerAeroglabe.png",
+      "Name": "Drowner Aeroglabe Eximus",
+      "Section": "Fornax Drowners"
     },
     "Clem": {
       "Image": "ClemAvatar.png",
@@ -2369,10 +2540,10 @@
       "Name": "Amalgam Heqet Eximus",
       "Section": "Corpus"
     },
-    "Syzygy Shockwave Moa": {
-      "Image": "NokkoInfRangedLight.png",
-      "Name": "Syzygy Shockwave Moa",
-      "Section": "Other"
+    "Sump Grenadier B": {
+      "Image": "SumpGrenadier.png",
+      "Name": "Sump Grenadier",
+      "Section": "Sump Dazannah"
     },
     "Shockwave MOA Eximus": {
       "Image": "MoaShockwave.png",
@@ -2397,6 +2568,11 @@
     "Taro Crewship": {
       "Image": "TaroCrewship.png",
       "Name": "Taro Crewship",
+      "Section": "Corpus"
+    },
+    "Axio Ranger Crewman Eximus": {
+      "Image": "AxioRangerCrewman.png",
+      "Name": "Axio Ranger Crewman Eximus",
       "Section": "Corpus"
     },
     "Narmer Prod Crewman": {
@@ -2462,6 +2638,11 @@
       "Name": "Vapos Oxium Osprey",
       "Section": "Corpus"
     },
+    "Exo Supressor Eximus": {
+      "Image": "ExoSupressor.png",
+      "Name": "Exo Supressor Eximus",
+      "Section": "Grineer"
+    },
     "Narmer Sniper Crewman": {
       "Image": "NarmerCorpusSniper.png",
       "Name": "Narmer Sniper Crewman",
@@ -2483,9 +2664,16 @@
       "Name": "Tusk Shield Lancer Eximus",
       "Section": "Grineer"
     },
-    "Scrofa Mite Raknoid": {
-      "Image": "NokkoArachnoidMicro.png",
-      "Name": "Scrofa Mite Raknoid",
+    "Dreg (2)": {
+      "Caption": "Uranus",
+      "Image": "GrnDrone.png",
+      "Name": "Dreg",
+      "Section": "Grineer"
+    },
+    "Elite Orm Weaver (2)": {
+      "Caption": "Uranus",
+      "Image": "OrmWeaverElite.png",
+      "Name": "Elite Orm Weaver",
       "Section": "Corpus"
     },
     "Quanta Ranger": {
@@ -2498,6 +2686,12 @@
       "Image": "BolarolaRare.png",
       "Name": "Thorny Bolarola",
       "Link": "Conservation"
+    },
+    "Elite Orm Harpi (2)": {
+      "Caption": "Uranus",
+      "Image": "OrmHarpiElite.png",
+      "Name": "Elite Orm Harpi",
+      "Section": "Corpus"
     },
     "Darek Draga": {
       "Image": "SquidFrogLancer.png",
@@ -2540,6 +2734,11 @@
       "Image": "NarmerVenusDropship.png",
       "Name": "Narmer Condor Dropship",
       "Section": "Narmer"
+    },
+    "Orm Shockwave MOA Eximus": {
+      "Image": "OrmShockwaveMOA.png",
+      "Name": "Orm Shockwave MOA Eximus",
+      "Section": "Corpus"
     },
     "Charger Eximus": {
       "Image": "QuadrupedAvatar.png",
@@ -2593,14 +2792,20 @@
       "Name": "Red-Crested Virmink",
       "Link": "Conservation"
     },
-    "Frontier Hellion": {
-      "Image": "ForestHellion.png",
-      "Name": "Frontier Hellion",
-      "Section": "Grineer"
+    "Swarm Mutalist MOA (2)": {
+      "Caption": "Duplicate entry",
+      "Image": "NaniteInfestedMoa.png",
+      "Name": "Swarm Mutalist MOA",
+      "Section": "Infestation"
     },
-    "Sniper Crewman Eximus": {
-      "Image": "CrewmanSniper.png",
-      "Name": "Sniper Crewman Eximus",
+    "Bloodfrenzy Bailiff": {
+      "Image": "BloodfrenzyBailiff.png",
+      "Name": "Bloodfrenzy Bailiff",
+      "Section": "Other"
+    },
+    "Orm Ranger Crewman Eximus": {
+      "Image": "OrmRangerCrewman.png",
+      "Name": "Orm Ranger Crewman Eximus",
       "Section": "Corpus"
     },
     "Frontier Regulator": {
@@ -2628,10 +2833,10 @@
       "Name": "Specter Particles",
       "Section": "Corpus"
     },
-    "Valkyr Specter": {
-      "Image": "ValkyrHelmet.png",
-      "Name": "Valkyr Specter",
-      "Section": "Orokin"
+    "Bloodfrenzy Harpi": {
+      "Image": "BloodfrenzyHarpi.png",
+      "Name": "Bloodfrenzy Harpi",
+      "Section": "Other"
     },
     "Anti MOA": {
       "Image": "DEAntiMoa.png",
@@ -2647,6 +2852,11 @@
       "Image": "FortressBladeSawman.png",
       "Name": "Kuva Butcher Eximus",
       "Section": "Grineer"
+    },
+    "Orm Elite Crewman Eximus": {
+      "Image": "OrmEliteCrewman.png",
+      "Name": "Orm Elite Crewman Eximus",
+      "Section": "Corpus"
     },
     "Narmer Scorpion": {
       "Image": "NarmerMacheteWoman.png",
@@ -2686,6 +2896,11 @@
     "Vorac Shockwave MOA": {
       "Image": "VoracShockwaveMOA.png",
       "Name": "Vorac Shockwave MOA",
+      "Section": "Corpus"
+    },
+    "Taro Shield Osprey Eximus": {
+      "Image": "TaroSecuraOsprey.png",
+      "Name": "Taro Shield Osprey Eximus",
       "Section": "Corpus"
     },
     "Deimos Jugulus": {
@@ -2743,10 +2958,15 @@
       "Name": "Aurax Polaris MOA",
       "Section": "Corpus"
     },
-    "Nauseous Crawler": {
-      "Image": "GraspingCrawlerAvatar.png",
-      "Name": "Nauseous Crawler",
-      "Section": "Infestation"
+    "Kosma Raider Carver Eximus": {
+      "Image": "KosmaRaiderCarver.png",
+      "Name": "Kosma Raider Carver Eximus",
+      "Section": "Grineer"
+    },
+    "Bloodfrenzy Hyena Eximus": {
+      "Image": "BloodfrenzyHyena.png",
+      "Name": "Bloodfrenzy Hyena Eximus",
+      "Section": "Other"
     },
     "Anarch Grineer Lancer Eximus": {
       "Image": "AnarchGrineerLancer.png",
@@ -2759,6 +2979,11 @@
       "Name": "Splendid Mergoo",
       "Link": "Conservation"
     },
+    "Bladeswarm Nullifier Crewman": {
+      "Image": "BladeswarmNullifierCrewman.png",
+      "Name": "Bladeswarm Nullifier Crewman",
+      "Section": "Other"
+    },
     "Deimos Saxum Eximus": {
       "Image": "InfestedFemurAvatar.png",
       "Name": "Deimos Saxum Eximus",
@@ -2769,11 +2994,10 @@
       "Name": "Kuva Hellion Eximus",
       "Section": "Grineer"
     },
-    "Cinderthresh Hyena (2)": {
-      "Caption": "Deepmines",
-      "Image": "CinderthreshHyena.png",
-      "Name": "Cinderthresh Hyena",
-      "Section": "Corpus"
+    "Bladeswarm Outrider": {
+      "Image": "BladeswarmOutrider.png",
+      "Name": "Bladeswarm Outrider",
+      "Section": "Other"
     },
     "Elite Crewman": {
       "Image": "CrewmanElite.png",
@@ -2856,9 +3080,19 @@
       "Name": "Amalgam Phase Moa",
       "Section": "Corpus"
     },
-    "Juno Sniper Crewman": {
-      "Image": "JunoSniperCrewman.png",
-      "Name": "Juno Sniper Crewman",
+    "Corpus Cargo Ship": {
+      "Image": "CorpusCargoShip.png",
+      "Name": "Corpus Cargo Ship",
+      "Section": "Corpus"
+    },
+    "Bladeswarm Weaver": {
+      "Image": "BladeswarmWeaver.png",
+      "Name": "Bladeswarm Weaver",
+      "Section": "Other"
+    },
+    "Taro Vambac Eximus": {
+      "Image": "TaroVambac.png",
+      "Name": "Taro Vambac Eximus",
       "Section": "Corpus"
     },
     "Elite Vorac Harpi": {
@@ -2871,10 +3105,15 @@
       "Name": "Electric Crawler",
       "Section": "Infestation"
     },
-    "Vapos Detron Crewman Eximus": {
-      "Image": "VaposDetronCrewman.png",
-      "Name": "Vapos Detron Crewman Eximus",
-      "Section": "Corpus"
+    "Bladeswarm Scrambus Eximus": {
+      "Image": "BladeswarmScrambus.png",
+      "Name": "Bladeswarm Scrambus Eximus",
+      "Section": "Other"
+    },
+    "Drowner Summulyst": {
+      "Image": "DrownerSummulyst.png",
+      "Name": "Drowner Summulyst",
+      "Section": "Fornax Drowners"
     },
     "Kuva Dargyn": {
       "Image": "GrnSkiffMissile.png",
@@ -2895,6 +3134,11 @@
       "Image": "KuvaBailiff.png",
       "Name": "Kuva Bailiff",
       "Section": "Grineer"
+    },
+    "Bloodfrenzy Machinist": {
+      "Image": "BloodfrenzyMachinist.png",
+      "Name": "Bloodfrenzy Machinist",
+      "Section": "Other"
     },
     "Ghoul Rictus": {
       "Image": "GhoulSawman.png",
@@ -2981,16 +3225,21 @@
       "Name": "Frontier Trooper",
       "Section": "Grineer"
     },
+    "Mutalist Lightning Carrier": {
+      "Image": "MutalistLightningCarrier.png",
+      "Name": "Mutalist Lightning Carrier",
+      "Section": "Infestation"
+    },
     "Juno Jactus Osprey Eximus": {
       "Image": "JunoJactusOsprey.png",
       "Name": "Juno Jactus Osprey Eximus",
       "Section": "Corpus"
     },
-    "Septic Cryptilex": {
-      "Section": "Unaffiliated",
-      "Image": "SepticCryptilex.png",
-      "Name": "Septic Cryptilex",
-      "Link": "Conservation"
+    "Dreg Eximus (2)": {
+      "Caption": "Uranus",
+      "Image": "GrnDrone.png",
+      "Name": "Dreg Eximus",
+      "Section": "Grineer"
     },
     "Remech Osprey": {
       "Image": "CodexRemechOsprey.png",
@@ -3007,6 +3256,16 @@
       "Name": "Demolisher Heavy Gunner",
       "Section": "Grineer"
     },
+    "Fornax Vulchie": {
+      "Image": "FornaxVulchie.png",
+      "Name": "Fornax Vulchie",
+      "Section": "Fornax Drowners"
+    },
+    "Kosma Gokstad Officer Eximus": {
+      "Image": "KosmaGokstadOfficer.png",
+      "Name": "Kosma Gokstad Officer Eximus",
+      "Section": "Grineer"
+    },
     "Scrofa Legionary": {
       "Image": "NokkoLabMeleeHeavy.png",
       "Name": "Scrofa Legionary",
@@ -3017,10 +3276,15 @@
       "Name": "Commandeered Mesa Prime",
       "Section": "Anarchs"
     },
-    "Drekar Ballista Eximus": {
-      "Image": "SeaLabBallista.png",
-      "Name": "Drekar Ballista Eximus",
+    "Gyre Eviscerator Eximus": {
+      "Image": "GyreEviscerator.png",
+      "Name": "Gyre Eviscerator Eximus",
       "Section": "Grineer"
+    },
+    "Axio Pilot Eximus": {
+      "Image": "AxioPilot.png",
+      "Name": "Axio Pilot Eximus",
+      "Section": "Corpus"
     },
     "Orm Crewship": {
       "Image": "OrmCrewship.png",
@@ -3032,10 +3296,10 @@
       "Name": "Drekar Manic",
       "Section": "Grineer"
     },
-    "Scorpion Eximus": {
-      "Image": "ScorpionDE.png",
-      "Name": "Scorpion Eximus",
-      "Section": "Grineer"
+    "Drowner Clotholyst Eximus": {
+      "Image": "DrownerClotholyst.png",
+      "Name": "Drowner Clotholyst Eximus",
+      "Section": "Fornax Drowners"
     },
     "Juggernaut": {
       "Image": "Juggernaut.png",
@@ -3063,6 +3327,11 @@
       "Name": "Kela De Thaym",
       "Section": "Grineer"
     },
+    "Bloodfrenzy Elite Outrider": {
+      "Image": "BloodfrenzyEliteOutrider.png",
+      "Name": "Bloodfrenzy Elite Outrider",
+      "Section": "Other"
+    },
     "Violence": {
       "Image": "DuellistAcolyte.png",
       "Name": "Violence",
@@ -3071,6 +3340,12 @@
     "Demolisher Devourer": {
       "Image": "DemolisherDevourer.png",
       "Name": "Demolisher Devourer",
+      "Section": "Grineer"
+    },
+    "Kosma Ramsled (2)": {
+      "Caption": "Uranus",
+      "Image": "Ramsled.png",
+      "Name": "Kosma Ramsled",
       "Section": "Grineer"
     },
     "Syzygy Light Trencher Eximus": {
@@ -3124,10 +3399,10 @@
       "Name": "Corrupted Ancient Eximus",
       "Section": "Orokin"
     },
-    "Orm Basilisk": {
-      "Image": "OrmBasilisk.png",
-      "Name": "Orm Basilisk",
-      "Section": "Corpus"
+    "Kosma Raider Eviscerator Eximus": {
+      "Image": "KosmaRaiderEviscerator.png",
+      "Name": "Kosma Raider Eviscerator Eximus",
+      "Section": "Grineer"
     },
     "Syzygy Attack Drone": {
       "Image": "NokkoInfFlyingAttack.png",
@@ -3139,10 +3414,10 @@
       "Name": "Gyre Flak",
       "Section": "Grineer"
     },
-    "Techrot Skuzzi": {
-      "Image": "InfestedMutalist.png",
-      "Name": "Techrot Skuzzi",
-      "Section": "Techrot"
+    "Drowner Dowager": {
+      "Image": "DrownerDowager.png",
+      "Name": "Drowner Dowager",
+      "Section": "Fornax Drowners"
     },
     "Corrupted Warden": {
       "Image": "OrokinHeavyFemaleAvatar.png",
@@ -3192,6 +3467,11 @@
     "Crewman Eximus": {
       "Image": "CrewmanNormal.png",
       "Name": "Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Vorac Tech Eximus": {
+      "Image": "VoracTech.png",
+      "Name": "Vorac Tech Eximus",
       "Section": "Corpus"
     },
     "Lancing Infested Hive": {
@@ -3259,10 +3539,20 @@
       "Name": "Techrot Miasmite",
       "Section": "Techrot"
     },
-    "Orm Harpi": {
-      "Image": "OrmHarpi.png",
-      "Name": "Orm Harpi",
+    "Axio Shockwave MOA Eximus": {
+      "Image": "AxioShockwaveMOA.png",
+      "Name": "Axio Shockwave MOA Eximus",
       "Section": "Corpus"
+    },
+    "Bloodfrenzy Latcher": {
+      "Image": "BloodfrenzyLatcher.png",
+      "Name": "Bloodfrenzy Latcher",
+      "Section": "Other"
+    },
+    "Kosma Butcher Eximus": {
+      "Image": "KosmaButcher.png",
+      "Name": "Kosma Butcher Eximus",
+      "Section": "Grineer"
     },
     "Elite Exo Taktis": {
       "Image": "ExoTaktisElite.png",
@@ -3339,6 +3629,11 @@
       "Name": "Gyre Taktis",
       "Section": "Grineer"
     },
+    "Kosma Raider Eximus": {
+      "Image": "KosmaRaider.png",
+      "Name": "Kosma Raider Eximus",
+      "Section": "Grineer"
+    },
     "Anti MOA Eximus": {
       "Image": "DEAntiMoa.png",
       "Name": "Anti MOA Eximus",
@@ -3349,14 +3644,19 @@
       "Name": "Frontier Lancer",
       "Section": "Grineer"
     },
-    "Elite Frontier Lancer Eximus": {
-      "Image": "ForestEliteLancer.png",
-      "Name": "Elite Frontier Lancer Eximus",
-      "Section": "Grineer"
+    "Bloodfrenzy Hyena": {
+      "Image": "BloodfrenzyHyena.png",
+      "Name": "Bloodfrenzy Hyena",
+      "Section": "Other"
     },
     "Frigate Eximus": {
       "Image": "CrpShipLaser.png",
       "Name": "Frigate Eximus",
+      "Section": "Corpus"
+    },
+    "Aurax Polaris MOA Eximus": {
+      "Image": "AuraxPolarisMOA.png",
+      "Name": "Aurax Polaris MOA Eximus",
       "Section": "Corpus"
     },
     "Frost Specter": {
@@ -3404,6 +3704,11 @@
       "Name": "Tyro Battalyst",
       "Section": "Sentient"
     },
+    "Vorac Stropha Crewman Eximus": {
+      "Image": "VoracStrophaCrewman.png",
+      "Name": "Vorac Stropha Crewman Eximus",
+      "Section": "Corpus"
+    },
     "Amalgam Osprey Eximus": {
       "Image": "AmalgamOsprey.png",
       "Name": "Amalgam Osprey Eximus",
@@ -3434,6 +3739,11 @@
       "Name": "Nightwatch Seeker",
       "Section": "Grineer"
     },
+    "Orm Crewman Eximus": {
+      "Image": "OrmCrewman.png",
+      "Name": "Orm Crewman Eximus",
+      "Section": "Corpus"
+    },
     "Axio Stropha Crewman": {
       "Image": "AxioStrophaCrewman.png",
       "Name": "Axio Stropha Crewman",
@@ -3448,6 +3758,11 @@
       "Image": "EidolonJetpackMarine.png",
       "Name": "Tusk Hellion Eximus",
       "Section": "Grineer"
+    },
+    "Vorac Vambac Eximus": {
+      "Image": "VoracVambac.png",
+      "Name": "Vorac Vambac Eximus",
+      "Section": "Corpus"
     },
     "Kuva": {
       "Image": "KuvaGhost.png",
@@ -3479,6 +3794,12 @@
       "Name": "Narmer Ballista",
       "Section": "Narmer"
     },
+    "Orm Weaver (2)": {
+      "Caption": "Uranus",
+      "Image": "OrmWeaver.png",
+      "Name": "Orm Weaver",
+      "Section": "Corpus"
+    },
     "Commandeered Ash Prime": {
       "Image": "AshPrime_Thumb.png",
       "Name": "Commandeered Ash Prime",
@@ -3499,15 +3820,30 @@
       "Name": "Thrax Legatus",
       "Section": "Unaffiliated"
     },
+    "Bloodfrenzy Vertec": {
+      "Image": "BloodfrenzyVertec.png",
+      "Name": "Bloodfrenzy Vertec",
+      "Section": "Other"
+    },
     "Deimos Runner Eximus": {
       "Image": "RunnerMicroPlanetAvatar.png",
       "Name": "Deimos Runner Eximus",
       "Section": "Infestation"
     },
-    "Gyre Raider Carver": {
-      "Image": "GyreRaiderCarver.png",
-      "Name": "Gyre Raider Carver",
-      "Section": "Grineer"
+    "Drowner Aerospira Eximus": {
+      "Image": "DrownerAerospira.png",
+      "Name": "Drowner Aerospira Eximus",
+      "Section": "Fornax Drowners"
+    },
+    "Bladeswarm Eviscerator": {
+      "Image": "BladeswarmEviscerator.png",
+      "Name": "Bladeswarm Eviscerator",
+      "Section": "Other"
+    },
+    "Elite Bladeswarm Weaver": {
+      "Image": "EliteBladeswarmWeaver.png",
+      "Name": "Elite Bladeswarm Weaver",
+      "Section": "Other"
     },
     "Drudge Brazer": {
       "Image": "DrudgeBrazer.png",
@@ -3564,6 +3900,11 @@
       "Name": "Narmer Shield Osprey",
       "Section": "Narmer"
     },
+    "Attack Mutalist": {
+      "Image": "AttackMutalist.png",
+      "Name": "Attack Mutalist",
+      "Section": "Infestation"
+    },
     "Corrupted Heavy Gunner Eximus": {
       "Image": "OrokinHeavyGunner.png",
       "Name": "Corrupted Heavy Gunner Eximus",
@@ -3593,6 +3934,16 @@
       "Image": "ForestSeeker.png",
       "Name": "Frontier Seeker Eximus",
       "Section": "Grineer"
+    },
+    "Bladeswarm Roller Sentry Eximus": {
+      "Image": "BladeswarmRollerSentry.png",
+      "Name": "Bladeswarm Roller Sentry Eximus",
+      "Section": "Other"
+    },
+    "Tarask Bursa Eximus": {
+      "Image": "TaraskBursa.png",
+      "Name": "Tarask Bursa Eximus",
+      "Section": "Corpus"
     },
     "Deimos Carnis Rex": {
       "Image": "AshenBigAvatar.png",
@@ -3649,6 +4000,11 @@
       "Name": "Juno Sniper Crewman Eximus",
       "Section": "Corpus"
     },
+    "Elite Bursa": {
+      "Image": "DemolisherBursa.png",
+      "Name": "Elite Bursa",
+      "Section": "Corpus"
+    },
     "Techrot Babau": {
       "Image": "InfestedBabau.png",
       "Name": "Techrot Babau",
@@ -3664,6 +4020,11 @@
       "Name": "Leech Osprey",
       "Section": "Corpus"
     },
+    "Drowner Soldato": {
+      "Image": "DrownerSoldato.png",
+      "Name": "Drowner Soldato",
+      "Section": "Fornax Drowners"
+    },
     "Plains Kuaka": {
       "Section": "Unaffiliated",
       "Image": "KuakaCommon.png",
@@ -3678,6 +4039,11 @@
     "Axio Weaver": {
       "Image": "AxioWeaverElite.png",
       "Name": "Axio Weaver",
+      "Section": "Corpus"
+    },
+    "Taro Crewman Eximus": {
+      "Image": "TaroCrewman.png",
+      "Name": "Taro Crewman Eximus",
       "Section": "Corpus"
     },
     "Terra Elite Overtaker Eximus": {
@@ -3745,6 +4111,12 @@
       "Name": "Anarch Capsarii",
       "Section": "Anarchs"
     },
+    "Nauseous Crawler (2)": {
+      "Caption": "Uranus",
+      "Image": "GraspingCrawlerAvatar.png",
+      "Name": "Nauseous Crawler",
+      "Section": "Infestation"
+    },
     "Aerial Commander": {
       "Image": "EidolonVipPilot.png",
       "Name": "Aerial Commander",
@@ -3755,14 +4127,24 @@
       "Name": "Arid Heavy Gunner Eximus",
       "Section": "Grineer"
     },
-    "Corrupted Lancer": {
-      "Image": "OrokinRifleLancerAvatar.png",
-      "Name": "Corrupted Lancer",
-      "Section": "Orokin"
+    "Comet Shredder Captain": {
+      "Image": "CometShredderCaptain.png",
+      "Name": "Comet Shredder Captain",
+      "Section": "Corpus"
+    },
+    "Axio Shield Osprey Eximus": {
+      "Image": "AxioShieldOsprey.png",
+      "Name": "Axio Shield Osprey Eximus",
+      "Section": "Corpus"
     },
     "Scrofa Crewman": {
       "Image": "NokkoEliteSpaceman.png",
       "Name": "Scrofa Crewman",
+      "Section": "Corpus"
+    },
+    "Aurax Baculus Eximus": {
+      "Image": "AuraxBaculus.png",
+      "Name": "Aurax Baculus Eximus",
       "Section": "Corpus"
     },
     "Kuva Heavy Gunner Eximus": {
@@ -3791,10 +4173,11 @@
       "Name": "Gyre Roller Sentry",
       "Section": "Grineer"
     },
-    "Terra Attack Drone Eximus": {
-      "Image": "TerraAttackDrones.png",
-      "Name": "Terra Attack Drone Eximus",
-      "Section": "Corpus"
+    "Exo Flak (2)": {
+      "Caption": "Uranus",
+      "Image": "ExoFlak.png",
+      "Name": "Exo Flak",
+      "Section": "Grineer"
     },
     "Orm Shockwave MOA": {
       "Image": "OrmShockwaveMOA.png",
@@ -3816,11 +4199,10 @@
       "Name": "Juno Nul Comba Eximus",
       "Section": "Corpus"
     },
-    "Purple Velocipod": {
-      "Section": "Unaffiliated",
-      "Image": "PurpleVelocipod.png",
-      "Name": "Purple Velocipod",
-      "Link": "Conservation"
+    "Exo Eviscerator Eximus": {
+      "Image": "ExoEviscerator.png",
+      "Name": "Exo Eviscerator Eximus",
+      "Section": "Grineer"
     },
     "Sensor Regulator Eximus": {
       "Image": "RegulatorDE.png",
@@ -3836,6 +4218,17 @@
       "Image": "HellionDE.png",
       "Name": "Hellion",
       "Section": "Grineer"
+    },
+    "Elite Exo Flak (2)": {
+      "Caption": "Uranus",
+      "Image": "ExoFlakElite.png",
+      "Name": "Elite Exo Flak",
+      "Section": "Grineer"
+    },
+    "Ancient Undying Flyer Eximus": {
+      "Image": "UndyingFlyer.png",
+      "Name": "Ancient Undying Flyer Eximus",
+      "Section": "Infestation"
     },
     "Flameblade": {
       "Image": "BlowtorchSawmanAvatar.png",
@@ -3898,6 +4291,11 @@
       "Name": "Coastal Mergoo",
       "Link": "Conservation"
     },
+    "Bladeswarm Bailiff": {
+      "Image": "BladeswarmBailiff.png",
+      "Name": "Bladeswarm Bailiff",
+      "Section": "Other"
+    },
     "Crawler": {
       "Image": "CrawlerAvatar.png",
       "Name": "Crawler",
@@ -3906,6 +4304,12 @@
     "Powerfist": {
       "Image": "PistonSawmanAvatar.png",
       "Name": "Powerfist",
+      "Section": "Grineer"
+    },
+    "Zeplen (2)": {
+      "Caption": "Duplicate entry",
+      "Image": "GrnMissilePlatform.png",
+      "Name": "Zeplen",
       "Section": "Grineer"
     },
     "Demolyst Machinist": {
@@ -3918,9 +4322,19 @@
       "Name": "Toxic Crawler Eximus",
       "Section": "Infestation"
     },
+    "Zealot Proselytizer": {
+      "Image": "ZealotProselytizer.png",
+      "Name": "Zealot Proselytizer",
+      "Section": "Infestation"
+    },
     "Axio MOA": {
       "Image": "AxioMOA.png",
       "Name": "Axio MOA",
+      "Section": "Corpus"
+    },
+    "Scrofa Provisor Eximus": {
+      "Image": "ScrofaProvisor.png",
+      "Name": "Scrofa Provisor Eximus",
       "Section": "Corpus"
     },
     "Exo Raider Eviscerator": {
@@ -3933,9 +4347,19 @@
       "Name": "Corrupted Warden Eximus",
       "Section": "Orokin"
     },
-    "Vapos Anti MOA": {
-      "Image": "VaposAntiMoa.png",
-      "Name": "Vapos Anti MOA",
+    "Orm Engineer Eximus": {
+      "Image": "OrmEngineer.png",
+      "Name": "Orm Engineer Eximus",
+      "Section": "Corpus"
+    },
+    "Zealot Herald": {
+      "Image": "ZealotHerald.png",
+      "Name": "Zealot Herald",
+      "Section": "Infestation"
+    },
+    "Axio Vambac Eximus": {
+      "Image": "AxioVambac.png",
+      "Name": "Axio Vambac Eximus",
       "Section": "Corpus"
     },
     "Demolisher Juggernaut": {
@@ -3943,15 +4367,51 @@
       "Name": "Demolisher Juggernaut",
       "Section": "Infestation"
     },
+    "Zealot Baptizer": {
+      "Image": "ZealotBaptizer.png",
+      "Name": "Zealot Baptizer",
+      "Section": "Infestation"
+    },
+    "Zealoid Prelate": {
+      "Image": "ZealoidPrelate.png",
+      "Name": "Zealoid Prelate",
+      "Section": "Infestation"
+    },
+    "Taro Tech Eximus": {
+      "Image": "TaroTech.png",
+      "Name": "Taro Tech Eximus",
+      "Section": "Corpus"
+    },
     "Elementa Arcocanid Eximus": {
       "Image": "RogueArcocanid.png",
       "Name": "Elementa Arcocanid Eximus",
       "Section": "The Murmur"
     },
+    "Zealoid Bastion": {
+      "Image": "ZealoidPrelate.png",
+      "Name": "Zealoid Bastion",
+      "Section": "Infestation"
+    },
+    "Zanuka Hunter": {
+      "Image": "CorpusHarvester.png",
+      "Name": "Zanuka Hunter",
+      "Section": "Corpus"
+    },
+    "Sump Cataphract Eximus C": {
+      "Image": "SumpCataphract.png",
+      "Name": "Sump Cataphract Eximus",
+      "Section": "Sump Dazannah"
+    },
     "Corvette": {
       "Image": "CrpShipFlak.png",
       "Name": "Corvette",
       "Section": "Corpus"
+    },
+    "Hellion Dargyn Eximus (2)": {
+      "Caption": "Kuva Wytch",
+      "Image": "GrnSkiffMissile.png",
+      "Name": "Hellion Dargyn Eximus",
+      "Section": "Grineer"
     },
     "Elite Taro Basilisk": {
       "Image": "TaroBasiliskElite.png",
@@ -3964,19 +4424,60 @@
       "Name": "Common Avichaea",
       "Link": "Conservation"
     },
+    "Woodland Mergoo": {
+      "Section": "Unaffiliated",
+      "Image": "MergooUncommon.png",
+      "Name": "Woodland Mergoo",
+      "Link": "Conservation"
+    },
+    "Wolf of Saturn Six": {
+      "Image": "WolfStalker.png",
+      "Name": "Wolf of Saturn Six",
+      "Section": "Unaffiliated"
+    },
     "Kuva Trooper": {
       "Image": "FortressShotgunLancer.png",
       "Name": "Kuva Trooper",
       "Section": "Grineer"
+    },
+    "Crewman": {
+      "Image": "CrewmanNormal.png",
+      "Name": "Crewman",
+      "Section": "Corpus"
+    },
+    "Vorac Zerca Eximus": {
+      "Image": "VoracZerca.png",
+      "Name": "Vorac Zerca Eximus",
+      "Section": "Corpus"
+    },
+    "Vorac Weaver": {
+      "Image": "VoracWeaver.png",
+      "Name": "Vorac Weaver",
+      "Section": "Corpus"
     },
     "Drekar Lancer Eximus": {
       "Image": "SeaLabLancer.png",
       "Name": "Drekar Lancer Eximus",
       "Section": "Grineer"
     },
-    "Taro Disc MOA": {
-      "Image": "TaroDiscMOA.png",
-      "Name": "Taro Disc MOA",
+    "Vorac Vambac": {
+      "Image": "VoracVambac.png",
+      "Name": "Vorac Vambac",
+      "Section": "Corpus"
+    },
+    "Hokra-Sten": {
+      "Image": "HokraSten.png",
+      "Name": "Hokra-Sten",
+      "Section": "Fornax Drowners"
+    },
+    "Vorac Tech": {
+      "Image": "VoracTech.png",
+      "Name": "Vorac Tech",
+      "Section": "Corpus"
+    },
+    "Vorac Stropha Crewman": {
+      "Image": "VoracStrophaCrewman.png",
+      "Name": "Vorac Stropha Crewman",
       "Section": "Corpus"
     },
     "Rana Del": {
@@ -3984,10 +4485,15 @@
       "Name": "Rana Del",
       "Section": "Corpus"
     },
-    "Tusk Butcher Eximus": {
-      "Image": "EidolonBladeSawman.png",
-      "Name": "Tusk Butcher Eximus",
-      "Section": "Grineer"
+    "Axio Elite Crewman Eximus": {
+      "Image": "AxioEliteCrewman.png",
+      "Name": "Axio Elite Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Vorac Shockwave MOA Eximus": {
+      "Image": "VoracShockwaveMOA.png",
+      "Name": "Vorac Shockwave MOA Eximus",
+      "Section": "Corpus"
     },
     "Scrofa Railgun Moa Eximus": {
       "Image": "NokkoRailgunBiped.png",
@@ -4016,6 +4522,21 @@
       "Name": "Tusk Flameblade",
       "Section": "Grineer"
     },
+    "Vorac Shield Osprey Eximus": {
+      "Image": "VoracShieldOsprey.png",
+      "Name": "Vorac Shield Osprey Eximus",
+      "Section": "Corpus"
+    },
+    "Vorac Shield Osprey": {
+      "Image": "VoracShieldOsprey.png",
+      "Name": "Vorac Shield Osprey",
+      "Section": "Corpus"
+    },
+    "Scaldra Dedicant": {
+      "Image": "LasrianNox.png",
+      "Name": "Scaldra Dedicant",
+      "Section": "Scaldra"
+    },
     "Kuva Jester": {
       "Image": "Jester.png",
       "Name": "Kuva Jester",
@@ -4041,14 +4562,29 @@
       "Name": "Taro Elite Crewman",
       "Section": "Corpus"
     },
-    "Hyena LN2": {
-      "Image": "DEHyenaLN2.png",
-      "Name": "Hyena LN2",
-      "Section": "Corpus"
+    "Ionyx": {
+      "Image": "Ionyx.png",
+      "Name": "Ionyx",
+      "Section": "Sentient"
+    },
+    "Exo Roller Sentry Eximus": {
+      "Image": "ExoRollerSentry.png",
+      "Name": "Exo Roller Sentry Eximus",
+      "Section": "Grineer"
     },
     "Axio Gox": {
       "Image": "AxioGox.png",
       "Name": "Axio Gox",
+      "Section": "Corpus"
+    },
+    "Vorac Railgun MOA": {
+      "Image": "VoracRailgunMOA.png",
+      "Name": "Vorac Railgun MOA",
+      "Section": "Corpus"
+    },
+    "Vorac Pilot Eximus": {
+      "Image": "VoracPilot.png",
+      "Name": "Vorac Pilot Eximus",
       "Section": "Corpus"
     },
     "Deimos Swarm Mutalist Moa": {
@@ -4056,9 +4592,19 @@
       "Name": "Deimos Swarm Mutalist Moa",
       "Section": "Infestation"
     },
-    "Terra Crewman Eximus": {
-      "Image": "TerraCrewman.png",
-      "Name": "Terra Crewman Eximus",
+    "Vorac Pilot": {
+      "Image": "VoracPilot.png",
+      "Name": "Vorac Pilot",
+      "Section": "Corpus"
+    },
+    "Sniper Crewman Eximus": {
+      "Image": "CrewmanSniper.png",
+      "Name": "Sniper Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Vorac Nullifier Crewman Eximus": {
+      "Image": "VoracNullifierCrewman.png",
+      "Name": "Vorac Nullifier Crewman Eximus",
       "Section": "Corpus"
     },
     "Anarch Grineer Trapper": {
@@ -4066,10 +4612,25 @@
       "Name": "Anarch Grineer Trapper Eximus",
       "Section": "Anarchs"
     },
+    "Vorac Nullifier Crewman": {
+      "Image": "VoracNullifierCrewman.png",
+      "Name": "Vorac Nullifier Crewman",
+      "Section": "Corpus"
+    },
     "Gyre Gokstad Crewship": {
       "Image": "GyreGokstadCrewship.png",
       "Name": "Gyre Gokstad Crewship",
       "Section": "Grineer"
+    },
+    "Vorac MOA Eximus": {
+      "Image": "VoracMOA.png",
+      "Name": "Vorac MOA Eximus",
+      "Section": "Corpus"
+    },
+    "Vorac MOA": {
+      "Image": "VoracMOA.png",
+      "Name": "Vorac MOA",
+      "Section": "Corpus"
     },
     "Drekar Elite Lancer": {
       "Image": "SeaLabEliteLancer.png",
@@ -4085,6 +4646,27 @@
       "Image": "TerraEliteTrencher.png",
       "Name": "Terra Elite Trencher Eximus",
       "Section": "Corpus"
+    },
+    "Vorac Harpi (2)": {
+      "Caption": "The New War",
+      "Image": "VoracHarpi.png",
+      "Name": "Vorac Harpi",
+      "Section": "Other"
+    },
+    "Ancient Mutalist": {
+      "Image": "AncientMutalist.png",
+      "Name": "Ancient Mutalist",
+      "Section": "Infestation"
+    },
+    "Bladeswarm Sniper Crewman": {
+      "Image": "BladeswarmSniperCrewman.png",
+      "Name": "Bladeswarm Sniper Crewman",
+      "Section": "Other"
+    },
+    "Lephantis": {
+      "Image": "GolemFullAvatar.png",
+      "Name": "Lephantis",
+      "Section": "Infestation"
     },
     "Orphid Specter": {
       "Image": "OrphidSaryn.png",
@@ -4116,6 +4698,21 @@
       "Name": "Deimos Therid",
       "Section": "Infestation"
     },
+    "Vorac Engineer": {
+      "Image": "VoracEngineer.png",
+      "Name": "Vorac Engineer",
+      "Section": "Corpus"
+    },
+    "Vorac Elite Crewman Eximus": {
+      "Image": "VoracEliteCrewman.png",
+      "Name": "Vorac Elite Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Napalm": {
+      "Image": "IncendiaryBombardAvatar.png",
+      "Name": "Napalm",
+      "Section": "Grineer"
+    },
     "Maggot": {
       "Image": "DEMaggot.png",
       "Name": "Maggot",
@@ -4126,25 +4723,81 @@
       "Name": "Frontier Butcher",
       "Section": "Grineer"
     },
+    "Vapos Nullifier Ranger Eximus": {
+      "Image": "VaposNullifierRanger.png",
+      "Name": "Vapos Nullifier Ranger Eximus",
+      "Section": "Corpus"
+    },
     "Elite Exo Outrider": {
       "Image": "ExoOutriderElite.png",
       "Name": "Elite Exo Outrider",
       "Section": "Grineer"
+    },
+    "Vorac Detron Crewman Eximus": {
+      "Image": "VoracDetronCrewman.png",
+      "Name": "Vorac Detron Crewman Eximus",
+      "Section": "Corpus"
     },
     "Anarch Gladius": {
       "Image": "AnarchGladius.png",
       "Name": "Anarch Gladius",
       "Section": "Anarchs"
     },
+    "Drekar Scorpion Eximus": {
+      "Image": "SeaLabScorpion.png",
+      "Name": "Drekar Scorpion Eximus",
+      "Section": "Grineer"
+    },
     "Lynx Osprey": {
       "Image": "CrpMiniJackalOsprey.png",
       "Name": "Lynx Osprey",
       "Section": "Corpus"
     },
+    "Vorac Crewship": {
+      "Image": "VoracCrewship.png",
+      "Name": "Vorac Crewship",
+      "Section": "Corpus"
+    },
+    "Vorac Crewman Eximus": {
+      "Image": "VoracCrewman.png",
+      "Name": "Vorac Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Vorac Crewman": {
+      "Image": "VoracCrewman.png",
+      "Name": "Vorac Crewman",
+      "Section": "Corpus"
+    },
+    "Volt Specter": {
+      "Image": "VoltHelmet.png",
+      "Name": "Volt Specter",
+      "Section": "Orokin"
+    },
     "Charger": {
       "Image": "QuadrupedAvatar.png",
       "Name": "Charger",
       "Section": "Infestation"
+    },
+    "Volatile Runner": {
+      "Image": "SuicideRunnerAvatar.png",
+      "Name": "Volatile Runner",
+      "Section": "Infestation"
+    },
+    "Void Angel": {
+      "Image": "VoidAngel.png",
+      "Name": "Void Angel",
+      "Section": "Unaffiliated"
+    },
+    "Vizier Predasite": {
+      "Section": "Unaffiliated",
+      "Image": "InfestedPredatorC.png",
+      "Name": "Vizier Predasite",
+      "Link": "Conservation"
+    },
+    "Bladeswarm Shield Osprey Eximus": {
+      "Image": "BladeswarmShieldOsprey.png",
+      "Name": "Bladeswarm Shield Osprey Eximus",
+      "Section": "Other"
     },
     "Deimos Saxum Rex": {
       "Image": "FemurAssassinateTargetAvatar.png",
@@ -4161,14 +4814,44 @@
       "Name": "Axio Crewman",
       "Section": "Corpus"
     },
+    "Vivisect Director": {
+      "Image": "VivisectDirector.png",
+      "Name": "Vivisect Director",
+      "Section": "Corpus"
+    },
     "Arid Eviscerator Eximus": {
       "Image": "DesertEvisceratorLancerAvatar.png",
       "Name": "Arid Eviscerator Eximus",
       "Section": "Grineer"
     },
-    "Captain Vor": {
-      "Image": "CaptainVorBossAvatar.png",
-      "Name": "Captain Vor",
+    "Vitriol Necramite": {
+      "Image": "VitriolNecramite.png",
+      "Name": "Vitriol Necramite",
+      "Section": "Unaffiliated"
+    },
+    "Vem Tabook": {
+      "Image": "DETabook.png",
+      "Name": "Vem Tabook",
+      "Section": "Grineer"
+    },
+    "Terra Manker MOA": {
+      "Image": "TerraMOA.png",
+      "Name": "Terra MOA",
+      "Section": "Corpus"
+    },
+    "Bloodfrenzy Trencher": {
+      "Image": "BloodfrenzyTrencher.png",
+      "Name": "Bloodfrenzy Trencher",
+      "Section": "Other"
+    },
+    "Gyre Roller Sentry Eximus": {
+      "Image": "GyreRollerSentry.png",
+      "Name": "Gyre Roller Sentry Eximus",
+      "Section": "Grineer"
+    },
+    "Vay Hek Terra Frame": {
+      "Image": "VayHek.png",
+      "Name": "Vay Hek Terra Frame",
       "Section": "Grineer"
     },
     "Dargyn Eximus": {
@@ -4181,6 +4864,16 @@
       "Image": "InfestedBigDropShipAvatar.png",
       "Name": "Deimos Genetrix",
       "Section": "Infestation"
+    },
+    "Vapos Tech Ranger Eximus": {
+      "Image": "VaposTechRanger.png",
+      "Name": "Vapos Tech Ranger Eximus",
+      "Section": "Corpus"
+    },
+    "Scrofa Crewman Eximus": {
+      "Image": "NokkoEliteSpaceman.png",
+      "Name": "Scrofa Crewman Eximus",
+      "Section": "Corpus"
     },
     "Trooper Survivor": {
       "Image": "ShotgunLancerAvatar.png",
@@ -4212,6 +4905,16 @@
       "Name": "Lumbering Fragment",
       "Section": "The Murmur"
     },
+    "Kosma Elite Lancer Eximus": {
+      "Image": "KosmaEliteLancer.png",
+      "Name": "Kosma Elite Lancer Eximus",
+      "Section": "Grineer"
+    },
+    "Vapos Tech Eximus": {
+      "Image": "VaposTech.png",
+      "Name": "Vapos Tech Eximus",
+      "Section": "Corpus"
+    },
     "Tusk Trooper Eximus": {
       "Image": "EidolonShotgunLancer.png",
       "Name": "Tusk Trooper Eximus",
@@ -4231,609 +4934,6 @@
       "Image": "KosmaRaider.png",
       "Name": "Kosma Raider",
       "Section": "Grineer"
-    },
-    "Narmer Commander": {
-      "Image": "NarmerBossLancer.png",
-      "Name": "Narmer Commander",
-      "Section": "Narmer"
-    },
-    "Kuva Bailiff Eximus": {
-      "Image": "KuvaBailiff.png",
-      "Name": "Kuva Bailiff Eximus",
-      "Section": "Grineer"
-    },
-    "Demolisher Anti Moa": {
-      "Image": "DemolisherAntiMoa.png",
-      "Name": "Demolisher Anti Moa",
-      "Section": "Corpus"
-    },
-    "Amalgam Cinder Machinist": {
-      "Image": "AmalgamCinderMachinist.png",
-      "Name": "Amalgam Cinder Machinist",
-      "Section": "Corpus"
-    },
-    "Arid Butcher Eximus": {
-      "Image": "DesertBladeSawmanAvatar.png",
-      "Name": "Arid Butcher Eximus",
-      "Section": "Grineer"
-    },
-    "Scrofa Latro Raknoid": {
-      "Image": "NokkoPlantVIP.png",
-      "Name": "Scrofa Latro Raknoid",
-      "Section": "Corpus"
-    },
-    "Ballista Eximus": {
-      "Image": "FemaleGrineerAvatar.png",
-      "Name": "Ballista Eximus",
-      "Section": "Grineer"
-    },
-    "Axio Elite Crewman": {
-      "Image": "AxioEliteCrewman.png",
-      "Name": "Axio Elite Crewman",
-      "Section": "Corpus"
-    },
-    "Emperor Condroc": {
-      "Section": "Unaffiliated",
-      "Image": "CondrocRare.png",
-      "Name": "Emperor Condroc",
-      "Link": "Conservation"
-    },
-    "Terra Crewman": {
-      "Image": "TerraCrewman.png",
-      "Name": "Terra Crewman",
-      "Section": "Corpus"
-    },
-    "Ranger Eximus": {
-      "Image": "JetpackCrewmanDera.png",
-      "Name": "Ranger Eximus",
-      "Section": "Corpus"
-    },
-    "The Severed Warden": {
-      "Image": "TheSeveredWarden.png",
-      "Name": "The Severed Warden",
-      "Section": "The Murmur"
-    },
-    "Frontier Lancer Eximus": {
-      "Image": "ForestLancer.png",
-      "Name": "Frontier Lancer Eximus",
-      "Section": "Grineer"
-    },
-    "Rogue Culverin Eximus": {
-      "Image": "RogueCulverin.png",
-      "Name": "Rogue Culverin Eximus",
-      "Section": "The Murmur"
-    },
-    "Ltenant Lech Kril": {
-      "Section": "Grineer",
-      "Image": "BossLechKrilAvatar.png",
-      "Name": "LT Lech Kril",
-      "Link": "Lieutenant Lech Kril"
-    },
-    "Security Camera": {
-      "Image": "CodexObjSecurityCamera.png",
-      "Name": "Security Camera",
-      "Section": "Corpus"
-    },
-    "Dappled Horrasque": {
-      "Section": "Unaffiliated",
-      "Image": "HorrasqueCommon.png",
-      "Name": "Dappled Horrasque",
-      "Link": "Conservation"
-    },
-    "Narmer Trooper": {
-      "Image": "NarmerShotgunLancer.png",
-      "Name": "Narmer Trooper",
-      "Section": "Narmer"
-    },
-    "Demolisher Thrasher": {
-      "Image": "DemolisherThrasher.png",
-      "Name": "Demolisher Thrasher",
-      "Section": "Infestation"
-    },
-    "Gyre Ramsled": {
-      "Image": "Ramsled.png",
-      "Name": "Gyre Ramsled",
-      "Section": "Grineer"
-    },
-    "Butcher Eximus": {
-      "Image": "ButcherDE.png",
-      "Name": "Butcher Eximus",
-      "Section": "Grineer"
-    },
-    "Toxic Crawler": {
-      "Image": "ToxicCrawlerDE.png",
-      "Name": "Toxic Crawler",
-      "Section": "Infestation"
-    },
-    "Angst": {
-      "Image": "StrikerAcolyte.png",
-      "Name": "Angst",
-      "Section": "Stalker"
-    },
-    "Kuva Seeker Eximus": {
-      "Image": "FortressGrineerMarinePistol.png",
-      "Name": "Kuva Seeker Eximus",
-      "Section": "Grineer"
-    },
-    "Condor Storm Dropship": {
-      "Image": "CodexCondorStormDropship.png",
-      "Name": "Condor Storm Dropship",
-      "Section": "Corpus"
-    },
-    "The Anatomizer Eximus": {
-      "Image": "TheAnatomizer.png",
-      "Name": "The Anatomizer Eximus",
-      "Section": "The Murmur"
-    },
-    "Stabilization Infested Hive": {
-      "Image": "InfestedHiveE.png",
-      "Name": "Stabilization Infested Hive",
-      "Section": "Infestation"
-    },
-    "Juno Sapper MOA": {
-      "Image": "JunoSapperMOA.png",
-      "Name": "Juno Sapper MOA",
-      "Section": "Corpus"
-    },
-    "Narmer Buzzard Dropship": {
-      "Image": "NarmerVenusSmallDropship.png",
-      "Name": "Narmer Buzzard Dropship",
-      "Section": "Narmer"
-    },
-    "Napalm Eximus": {
-      "Image": "IncendiaryBombardAvatar.png",
-      "Name": "Napalm Eximus",
-      "Section": "Grineer"
-    },
-    "Hemocyte": {
-      "Image": "EidolonLephantis.png",
-      "Name": "Hemocyte",
-      "Section": "Infestation"
-    },
-    "Carabus": {
-      "Image": "Carabus.png",
-      "Name": "Carabus",
-      "Section": "Grineer"
-    },
-    "Tarask Bursa": {
-      "Image": "TaraskBursa.png",
-      "Name": "Tarask Bursa",
-      "Section": "Corpus"
-    },
-    "Deimos Tendril Drone": {
-      "Image": "InfestedTendrilDroneAvatar.png",
-      "Name": "Deimos Tendril Drone",
-      "Section": "Infestation"
-    },
-    "Commandeered Protea Prime": {
-      "Image": "ProteaPrime_Thumb.png",
-      "Name": "Commandeered Protea Prime",
-      "Section": "Anarchs"
-    },
-    "Narmer Nullifier Crewman": {
-      "Image": "NarmerCorpusNullifier.png",
-      "Name": "Narmer Nullifier Crewman",
-      "Section": "Narmer"
-    },
-    "Scyto Raknoid": {
-      "Image": "ScytoRaknoid.png",
-      "Name": "Scyto Raknoid",
-      "Section": "Corpus"
-    },
-    "Elite Gyre Cutter": {
-      "Image": "GyreCutterElite.png",
-      "Name": "Elite Gyre Cutter",
-      "Section": "Grineer"
-    },
-    "Armaments Director": {
-      "Image": "ArmamentsDirector.png",
-      "Name": "Armaments Director",
-      "Section": "Corpus"
-    },
-    "Kosma Butcher": {
-      "Image": "KosmaButcher.png",
-      "Name": "Kosma Butcher",
-      "Section": "Grineer"
-    },
-    "Axio Pilot": {
-      "Image": "AxioPilot.png",
-      "Name": "Axio Pilot",
-      "Section": "Corpus"
-    },
-    "Shadow Stalker": {
-      "Image": "SentientStalker.png",
-      "Name": "Shadow Stalker",
-      "Section": "Stalker"
-    },
-    "Kuva Elite Lancer Eximus": {
-      "Image": "FortressEliteRifleLancer.png",
-      "Name": "Kuva Elite Lancer Eximus",
-      "Section": "Grineer"
-    },
-    "Shield-Hellion Dargyn": {
-      "Image": "GrnSkiffMissileShield.png",
-      "Name": "Shield-Hellion Dargyn",
-      "Section": "Grineer"
-    },
-    "Executioner Garesh": {
-      "Image": "GrineerCharger.png",
-      "Name": "Executioner Garesh",
-      "Section": "Grineer"
-    },
-    "Terra Shockwave MOA Eximus": {
-      "Image": "TerraShockwaveMOA.png",
-      "Name": "Terra Shockwave MOA Eximus",
-      "Section": "Corpus"
-    },
-    "Juno Nullifier Crewman": {
-      "Image": "JunoNullifierCrewman.png",
-      "Name": "Juno Nullifier Crewman",
-      "Section": "Corpus"
-    },
-    "Prod Crewman": {
-      "Image": "CrewmanProd.png",
-      "Name": "Prod Crewman",
-      "Section": "Corpus"
-    },
-    "Ved Xol": {
-      "Image": "CCTeamAHeavyAgent.png",
-      "Name": "Ved Xol",
-      "Section": "Corpus"
-    },
-    "Drahk": {
-      "Image": "GrnArmoredKubrow.png",
-      "Name": "Drahk",
-      "Section": "Grineer"
-    },
-    "Orokin Drone": {
-      "Image": "OrokinShieldDroneAvatar.png",
-      "Name": "Orokin Drone",
-      "Section": "Orokin"
-    },
-    "Scrofa Sniper Ranger Eximus": {
-      "Image": "NokkoSniper.png",
-      "Name": "Scrofa Sniper Ranger Eximus",
-      "Section": "Corpus"
-    },
-    "Sump Marauder": {
-      "Image": "SumpMarauder.png",
-      "Name": "Sump Marauder",
-      "Section": "Sump Dazannah"
-    },
-    "Terra Sniper Crewman": {
-      "Image": "TerraSniperCrewman.png",
-      "Name": "Terra Sniper Crewman",
-      "Section": "Corpus"
-    },
-    "Roller Sentry": {
-      "Image": "RollerTurret.png",
-      "Name": "Roller Sentry",
-      "Section": "Grineer"
-    },
-    "Terra Jackal": {
-      "Image": "TerraJackal.png",
-      "Name": "Terra Jackal",
-      "Section": "Corpus"
-    },
-    "Nightwatch Powerclaw": {
-      "Image": "NightwatchPowerclaw.png",
-      "Name": "Nightwatch Powerclaw",
-      "Section": "Grineer"
-    },
-    "Sapping Osprey Eximus": {
-      "Image": "DiscOsprey.png",
-      "Name": "Sapping Osprey Eximus",
-      "Section": "Corpus"
-    },
-    "Taro Crewman": {
-      "Image": "TaroCrewman.png",
-      "Name": "Taro Crewman",
-      "Section": "Corpus"
-    },
-    "Propaganda Drone": {
-      "Image": "VayHekPropagandaDrone.png",
-      "Name": "Propaganda Drone",
-      "Section": "Grineer"
-    },
-    "Frigate": {
-      "Image": "CrpShipLaser.png",
-      "Name": "Frigate",
-      "Section": "Corpus"
-    },
-    "Ballista": {
-      "Image": "FemaleGrineerAvatar.png",
-      "Name": "Ballista",
-      "Section": "Grineer"
-    },
-    "Kuva Shield Lancer Eximus": {
-      "Image": "FortressShieldLancer.png",
-      "Name": "Kuva Shield Lancer Eximus",
-      "Section": "Grineer"
-    },
-    "Attack Drone": {
-      "Image": "CorpusAttackDrone.png",
-      "Name": "Attack Drone",
-      "Link": "Attack Drone (Archwing Enemy)",
-      "Caption": "Archwing Enemy",
-      "Section": "Corpus"
-    },
-    "Zealot Proselytizer": {
-      "Image": "ZealotProselytizer.png",
-      "Name": "Zealot Proselytizer",
-      "Section": "Infestation"
-    },
-    "Zealot Herald": {
-      "Image": "ZealotHerald.png",
-      "Name": "Zealot Herald",
-      "Section": "Infestation"
-    },
-    "Zealot Baptizer": {
-      "Image": "ZealotBaptizer.png",
-      "Name": "Zealot Baptizer",
-      "Section": "Infestation"
-    },
-    "Zealoid Prelate": {
-      "Image": "ZealoidPrelate.png",
-      "Name": "Zealoid Prelate",
-      "Section": "Infestation"
-    },
-    "Zealoid Bastion": {
-      "Image": "ZealoidPrelate.png",
-      "Name": "Zealoid Bastion",
-      "Section": "Infestation"
-    },
-    "Taro Gox": {
-      "Image": "TaroGox.png",
-      "Name": "Taro Gox",
-      "Section": "Corpus"
-    },
-    "Zanuka Hunter": {
-      "Image": "CorpusHarvester.png",
-      "Name": "Zanuka Hunter",
-      "Section": "Corpus"
-    },
-    "Vapos Elite Crewman Eximus": {
-      "Image": "VaposEliteCrewman.png",
-      "Name": "Vapos Elite Crewman Eximus",
-      "Section": "Corpus"
-    },
-    "Woodland Mergoo": {
-      "Section": "Unaffiliated",
-      "Image": "MergooUncommon.png",
-      "Name": "Woodland Mergoo",
-      "Link": "Conservation"
-    },
-    "Terra Overtaker": {
-      "Image": "TerraOvertaker.png",
-      "Name": "Terra Overtaker",
-      "Section": "Corpus"
-    },
-    "Lancer": {
-      "Image": "LancerDE.png",
-      "Name": "Lancer",
-      "Section": "Grineer"
-    },
-    "Scrofa Attack Drone": {
-      "Image": "NokkoFlyingAttack.png",
-      "Name": "Scrofa Attack Drone",
-      "Section": "Corpus"
-    },
-    "Mine Osprey": {
-      "Image": "MineOspreyDE.png",
-      "Name": "Mine Osprey",
-      "Section": "Corpus"
-    },
-    "Wolf of Saturn Six": {
-      "Image": "WolfStalker.png",
-      "Name": "Wolf of Saturn Six",
-      "Section": "Unaffiliated"
-    },
-    "Kuva Flameblade": {
-      "Image": "FortressBlowtorchSawman.png",
-      "Name": "Kuva Flameblade",
-      "Section": "Grineer"
-    },
-    "Roller": {
-      "Image": "RollingDroneAvatar.png",
-      "Name": "Roller",
-      "Section": "Grineer"
-    },
-    "Orm Disc MOA": {
-      "Image": "OrmDiscMOA.png",
-      "Name": "Orm Disc MOA",
-      "Section": "Corpus"
-    },
-    "Vorac Vambac": {
-      "Image": "VoracVambac.png",
-      "Name": "Vorac Vambac",
-      "Section": "Corpus"
-    },
-    "Vorac Tech": {
-      "Image": "VoracTech.png",
-      "Name": "Vorac Tech",
-      "Section": "Corpus"
-    },
-    "Vorac Stropha Crewman": {
-      "Image": "VoracStrophaCrewman.png",
-      "Name": "Vorac Stropha Crewman",
-      "Section": "Corpus"
-    },
-    "Vorac Shield Osprey": {
-      "Image": "VoracShieldOsprey.png",
-      "Name": "Vorac Shield Osprey",
-      "Section": "Corpus"
-    },
-    "Lynx Turret": {
-      "Image": "CrpMiniJackalTurret.png",
-      "Name": "Lynx Turret",
-      "Section": "Corpus"
-    },
-    "Kosma Raider Carver": {
-      "Image": "KosmaRaiderCarver.png",
-      "Name": "Kosma Raider Carver",
-      "Section": "Grineer"
-    },
-    "Axio Disc MOA": {
-      "Image": "AxioDiscMOA.png",
-      "Name": "Axio Disc MOA",
-      "Section": "Corpus"
-    },
-    "Vorac Railgun MOA": {
-      "Image": "VoracRailgunMOA.png",
-      "Name": "Vorac Railgun MOA",
-      "Section": "Corpus"
-    },
-    "Terra Manker MOA Eximus": {
-      "Image": "TerraMOA.png",
-      "Name": "Terra MOA Eximus",
-      "Section": "Corpus"
-    },
-    "Kuva Eviscerator Eximus": {
-      "Image": "FortressEviseratorLancer.png",
-      "Name": "Kuva Eviscerator Eximus",
-      "Section": "Grineer"
-    },
-    "Vorac Pilot": {
-      "Image": "VoracPilot.png",
-      "Name": "Vorac Pilot",
-      "Section": "Corpus"
-    },
-    "Seeker Eximus": {
-      "Image": "GrineerMarinePistolAvatar.png",
-      "Name": "Seeker Eximus",
-      "Section": "Grineer"
-    },
-    "Frontier Butcher Eximus": {
-      "Image": "ForestButcher.png",
-      "Name": "Frontier Butcher Eximus",
-      "Section": "Grineer"
-    },
-    "Kosma Gokstad Officer": {
-      "Image": "KosmaGokstadOfficer.png",
-      "Name": "Kosma Gokstad Officer",
-      "Section": "Grineer"
-    },
-    "Vorac Nullifier Crewman": {
-      "Image": "VoracNullifierCrewman.png",
-      "Name": "Vorac Nullifier Crewman",
-      "Section": "Corpus"
-    },
-    "Vorac Harpi (2)": {
-      "Caption": "The New War",
-      "Image": "VoracHarpi.png",
-      "Name": "Vorac Harpi",
-      "Section": "Other"
-    },
-    "Railgun MOA Eximus": {
-      "Image": "MoaRailgun.png",
-      "Name": "Railgun MOA Eximus",
-      "Section": "Corpus"
-    },
-    "Vorac Engineer": {
-      "Image": "VoracEngineer.png",
-      "Name": "Vorac Engineer",
-      "Section": "Corpus"
-    },
-    "Hyena TH": {
-      "Image": "DEHyenaTh.png",
-      "Name": "Hyena TH",
-      "Section": "Corpus"
-    },
-    "Commander Eximus": {
-      "Image": "GrineerMarineLeaderAvatar.png",
-      "Name": "Commander Eximus",
-      "Section": "Grineer"
-    },
-    "Aurax Atloc Raknoid": {
-      "Image": "AuraxAtlocRaknoid.png",
-      "Name": "Aurax Atloc Raknoid",
-      "Section": "Corpus"
-    },
-    "Draga": {
-      "Image": "FrogLancer.png",
-      "Name": "Draga",
-      "Section": "Grineer"
-    },
-    "Vorac Crewship": {
-      "Image": "VoracCrewship.png",
-      "Name": "Vorac Crewship",
-      "Section": "Corpus"
-    },
-    "Vorac Crewman": {
-      "Image": "VoracCrewman.png",
-      "Name": "Vorac Crewman",
-      "Section": "Corpus"
-    },
-    "Jad Teran": {
-      "Image": "CCTeamBDisruptorAgent.png",
-      "Name": "Jad Teran",
-      "Section": "Corpus"
-    },
-    "Volt Specter": {
-      "Image": "VoltHelmet.png",
-      "Name": "Volt Specter",
-      "Section": "Orokin"
-    },
-    "Eidolon Teralyst": {
-      "Image": "Teralyst.png",
-      "Name": "Eidolon Teralyst",
-      "Section": "Sentient"
-    },
-    "Volatile Runner": {
-      "Image": "SuicideRunnerAvatar.png",
-      "Name": "Volatile Runner",
-      "Section": "Infestation"
-    },
-    "Void Angel": {
-      "Image": "VoidAngel.png",
-      "Name": "Void Angel",
-      "Section": "Unaffiliated"
-    },
-    "Vizier Predasite": {
-      "Section": "Unaffiliated",
-      "Image": "InfestedPredatorC.png",
-      "Name": "Vizier Predasite",
-      "Link": "Conservation"
-    },
-    "Vivisect Director": {
-      "Image": "VivisectDirector.png",
-      "Name": "Vivisect Director",
-      "Section": "Corpus"
-    },
-    "Vitriol Necramite": {
-      "Image": "VitriolNecramite.png",
-      "Name": "Vitriol Necramite",
-      "Section": "Unaffiliated"
-    },
-    "Vem Tabook": {
-      "Image": "DETabook.png",
-      "Name": "Vem Tabook",
-      "Section": "Grineer"
-    },
-    "Vay Hek Terra Frame": {
-      "Image": "VayHek.png",
-      "Name": "Vay Hek Terra Frame",
-      "Section": "Grineer"
-    },
-    "Vapos Tech Ranger Eximus": {
-      "Image": "VaposTechRanger.png",
-      "Name": "Vapos Tech Ranger Eximus",
-      "Section": "Corpus"
-    },
-    "Deimos Brood Mother Eximus": {
-      "Image": "DiseasedAncient.png",
-      "Name": "Deimos Brood Mother Eximus",
-      "Section": "Infestation"
-    },
-    "Terra Raptor SX": {
-      "Image": "TerraRaptorSX.png",
-      "Name": "Terra Raptor SX",
-      "Section": "Corpus"
-    },
-    "Vapos Tech Eximus": {
-      "Image": "VaposTech.png",
-      "Name": "Vapos Tech Eximus",
-      "Section": "Corpus"
     },
     "Vapos Sniper Ranger Eximus": {
       "Image": "VaposSniperRanger.png",
@@ -4855,6 +4955,11 @@
       "Name": "Vapos Shockwave MOA Eximus",
       "Section": "Corpus"
     },
+    "Narmer Commander": {
+      "Image": "NarmerBossLancer.png",
+      "Name": "Narmer Commander",
+      "Section": "Narmer"
+    },
     "Vapos Shockwave MOA": {
       "Image": "VaposShockwaveMoa.png",
       "Name": "Vapos Shockwave MOA",
@@ -4870,51 +4975,56 @@
       "Name": "Ancient Healer",
       "Section": "Infestation"
     },
-    "Exo Ramsled": {
-      "Image": "Ramsled.png",
-      "Name": "Exo Ramsled",
-      "Section": "Grineer"
-    },
     "Vapos Railgun MOA": {
       "Image": "VaposRailgunMOA.png",
       "Name": "Vapos Railgun MOA",
       "Section": "Corpus"
     },
-    "Vapos Nullifier Ranger Eximus": {
-      "Image": "VaposNullifierRanger.png",
-      "Name": "Vapos Nullifier Ranger Eximus",
-      "Section": "Corpus"
-    },
-    "Derivator Crewman": {
-      "Image": "DerivatorCrewman.png",
-      "Name": "Derivator Crewman",
-      "Section": "Corpus"
-    },
-    "Arid Heavy Gunner": {
-      "Image": "DesertHeavyFemaleGrineerAvatarDesert.png",
-      "Name": "Arid Heavy Gunner",
+    "Kuva Bailiff Eximus": {
+      "Image": "KuvaBailiff.png",
+      "Name": "Kuva Bailiff Eximus",
       "Section": "Grineer"
+    },
+    "Vorac Disc MOA Eximus": {
+      "Image": "VoracDiscMOA.png",
+      "Name": "Vorac Disc MOA Eximus",
+      "Section": "Corpus"
+    },
+    "Demolisher Anti Moa": {
+      "Image": "DemolisherAntiMoa.png",
+      "Name": "Demolisher Anti Moa",
+      "Section": "Corpus"
     },
     "Vapos Nullifier Eximus": {
       "Image": "GasNullifySpaceman.png",
       "Name": "Vapos Nullifier Eximus",
       "Section": "Corpus"
     },
-    "Elite Shield Lancer Eximus": {
-      "Image": "EliteShieldLancer.png",
-      "Name": "Elite Shield Lancer Eximus",
-      "Section": "Grineer"
-    },
-    "Terra Elite Raptor SX": {
-      "Image": "TerraEliteRaptorSX.png",
-      "Name": "Terra Elite Raptor SX",
+    "Amalgam Cinder Machinist": {
+      "Image": "AmalgamCinderMachinist.png",
+      "Name": "Amalgam Cinder Machinist",
       "Section": "Corpus"
     },
-    "Rogue Voidrig (2)": {
-      "Caption": "Isolation Vault",
-      "Image": "Voidrig.png",
-      "Name": "Rogue Voidrig",
-      "Section": "The Murmur"
+    "Scarlet Nexifera": {
+      "Section": "Unaffiliated",
+      "Image": "ScarletNexifera.png",
+      "Name": "Scarlet Nexifera",
+      "Link": "Conservation"
+    },
+    "Arid Butcher Eximus": {
+      "Image": "DesertBladeSawmanAvatar.png",
+      "Name": "Arid Butcher Eximus",
+      "Section": "Grineer"
+    },
+    "Scrofa Latro Raknoid": {
+      "Image": "NokkoPlantVIP.png",
+      "Name": "Scrofa Latro Raknoid",
+      "Section": "Corpus"
+    },
+    "Mania": {
+      "Image": "RogueAcolyte.png",
+      "Name": "Mania",
+      "Section": "Stalker"
     },
     "Vapos MOA": {
       "Image": "VaposMoa.png",
@@ -4926,6 +5036,1104 @@
       "Name": "Vapos Fusion MOA",
       "Section": "Corpus"
     },
+    "Vapos Elite Ranger Eximus": {
+      "Image": "VaposEliteRanger.png",
+      "Name": "Vapos Elite Ranger Eximus",
+      "Section": "Corpus"
+    },
+    "Ballista Eximus": {
+      "Image": "FemaleGrineerAvatar.png",
+      "Name": "Ballista Eximus",
+      "Section": "Grineer"
+    },
+    "Vapos Elite Ranger": {
+      "Image": "VaposEliteRanger.png",
+      "Name": "Vapos Elite Ranger",
+      "Section": "Corpus"
+    },
+    "Vapos Elite Crewman Eximus": {
+      "Image": "VaposEliteCrewman.png",
+      "Name": "Vapos Elite Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Vapos Elite Crewman": {
+      "Image": "VaposEliteCrewman.png",
+      "Name": "Vapos Elite Crewman",
+      "Section": "Corpus"
+    },
+    "Vapos Detron Ranger Eximus": {
+      "Image": "VaposDetronRanger.png",
+      "Name": "Vapos Detron Ranger Eximus",
+      "Section": "Corpus"
+    },
+    "Vapos Detron Crewman Eximus": {
+      "Image": "VaposDetronCrewman.png",
+      "Name": "Vapos Detron Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Vapos Detron Crewman": {
+      "Image": "VaposDetronCrewman.png",
+      "Name": "Vapos Detron Crewman",
+      "Section": "Corpus"
+    },
+    "Axio Elite Crewman": {
+      "Image": "AxioEliteCrewman.png",
+      "Name": "Axio Elite Crewman",
+      "Section": "Corpus"
+    },
+    "Elite Exo Taktis (2)": {
+      "Caption": "Uranus",
+      "Image": "ExoTaktisElite.png",
+      "Name": "Elite Exo Taktis",
+      "Section": "Grineer"
+    },
+    "Ancient Undying Flyer": {
+      "Image": "UndyingFlyer.png",
+      "Name": "Ancient Undying Flyer",
+      "Section": "Infestation"
+    },
+    "Terra Crewman": {
+      "Image": "TerraCrewman.png",
+      "Name": "Terra Crewman",
+      "Section": "Corpus"
+    },
+    "Bloodfrenzy Sister": {
+      "Image": "BloodfrenzySister.png",
+      "Name": "Bloodfrenzy Sister",
+      "Section": "Other"
+    },
+    "Emperor Condroc": {
+      "Section": "Unaffiliated",
+      "Image": "CondrocRare.png",
+      "Name": "Emperor Condroc",
+      "Link": "Conservation"
+    },
+    "Vapos Condor Dropship": {
+      "Image": "VaposCondorDropship.png",
+      "Name": "Vapos Condor Dropship",
+      "Section": "Corpus"
+    },
+    "Vapos Aquila": {
+      "Image": "VaposAquila.png",
+      "Name": "Vapos Aquila",
+      "Section": "Corpus"
+    },
+    "Ranger Eximus": {
+      "Image": "JetpackCrewmanDera.png",
+      "Name": "Ranger Eximus",
+      "Section": "Corpus"
+    },
+    "Vapos Anti MOA Eximus": {
+      "Image": "VaposAntiMoa.png",
+      "Name": "Vapos Anti MOA Eximus",
+      "Section": "Corpus"
+    },
+    "The Severed Warden": {
+      "Image": "TheSeveredWarden.png",
+      "Name": "The Severed Warden",
+      "Section": "The Murmur"
+    },
+    "Frontier Lancer Eximus": {
+      "Image": "ForestLancer.png",
+      "Name": "Frontier Lancer Eximus",
+      "Section": "Grineer"
+    },
+    "Rogue Culverin Eximus": {
+      "Image": "RogueCulverin.png",
+      "Name": "Rogue Culverin Eximus",
+      "Section": "The Murmur"
+    },
+    "Vapos Anti MOA": {
+      "Image": "VaposAntiMoa.png",
+      "Name": "Vapos Anti MOA",
+      "Section": "Corpus"
+    },
+    "Vallis Surveillance Drone": {
+      "Image": "VallisSurveillanceDrone.png",
+      "Name": "Vallis Surveillance Drone",
+      "Section": "Corpus"
+    },
+    "Vallis Kubrodon": {
+      "Section": "Unaffiliated",
+      "Image": "KubrodonUncommon.png",
+      "Name": "Vallis Kubrodon",
+      "Link": "Conservation"
+    },
+    "Valkyr Specter": {
+      "Image": "ValkyrHelmet.png",
+      "Name": "Valkyr Specter",
+      "Section": "Orokin"
+    },
+    "Undying Flyer": {
+      "Image": "UndyingFlyer.png",
+      "Name": "Undying Flyer",
+      "Section": "Infestation"
+    },
+    "Bladeswarm Shockwave Moa": {
+      "Image": "BladeswarmShockwaveMoa.png",
+      "Name": "Bladeswarm Shockwave Moa",
+      "Section": "Other"
+    },
+    "Umber Undazoa": {
+      "Section": "Unaffiliated",
+      "Image": "UmberUndazoa.png",
+      "Name": "Umber Undazoa",
+      "Link": "Conservation"
+    },
+    "Sump Cataphract Eximus B": {
+      "Image": "SumpCataphract.png",
+      "Name": "Sump Cataphract Eximus",
+      "Section": "Sump Dazannah"
+    },
+    "Axio Tech Eximus": {
+      "Image": "AxioTech.png",
+      "Name": "Axio Tech Eximus",
+      "Section": "Corpus"
+    },
+    "Bladeswarm Basilisk (2)": {
+      "Caption": "Duplicate entry",
+      "Image": "BladeswarmBasilisk.png",
+      "Name": "Bladeswarm Basilisk",
+      "Section": "Other"
+    },
+    "Tusk Thumper Doma": {
+      "Image": "TuskThumperDoma.png",
+      "Name": "Tusk Thumper Doma",
+      "Section": "Grineer"
+    },
+    "Tusk Thumper Bull": {
+      "Image": "TuskThumperBull.png",
+      "Name": "Tusk Thumper Bull",
+      "Section": "Grineer"
+    },
+    "Sapping Osprey Eximus": {
+      "Image": "DiscOsprey.png",
+      "Name": "Sapping Osprey Eximus",
+      "Section": "Corpus"
+    },
+    "Security Camera": {
+      "Image": "CodexObjSecurityCamera.png",
+      "Name": "Security Camera",
+      "Section": "Corpus"
+    },
+    "Tusk Shield Dargyn": {
+      "Image": "GrnSkiff.png",
+      "Name": "Tusk Shield Dargyn",
+      "Section": "Grineer"
+    },
+    "Dappled Horrasque": {
+      "Section": "Unaffiliated",
+      "Image": "HorrasqueCommon.png",
+      "Name": "Dappled Horrasque",
+      "Link": "Conservation"
+    },
+    "Tusk Seeker Eximus": {
+      "Image": "EidolonGrineerMarinePistol.png",
+      "Name": "Tusk Seeker Eximus",
+      "Section": "Grineer"
+    },
+    "Tusk Seeker Drone": {
+      "Image": "EidolonAlarmDrone.png",
+      "Name": "Tusk Seeker Drone",
+      "Section": "Grineer"
+    },
+    "Tusk Roller": {
+      "Image": "EidolonRollingDrone.png",
+      "Name": "Tusk Roller",
+      "Section": "Grineer"
+    },
+    "Narmer Trooper": {
+      "Image": "NarmerShotgunLancer.png",
+      "Name": "Narmer Trooper",
+      "Section": "Narmer"
+    },
+    "Infested Ramsled": {
+      "Image": "CorpusRamsled.png",
+      "Name": "Infested Ramsled",
+      "Section": "Infestation"
+    },
+    "Demolisher Thrasher": {
+      "Image": "DemolisherThrasher.png",
+      "Name": "Demolisher Thrasher",
+      "Section": "Infestation"
+    },
+    "Gyre Ramsled": {
+      "Image": "Ramsled.png",
+      "Name": "Gyre Ramsled",
+      "Section": "Grineer"
+    },
+    "Butcher Eximus": {
+      "Image": "ButcherDE.png",
+      "Name": "Butcher Eximus",
+      "Section": "Grineer"
+    },
+    "Drowner Aerofolis": {
+      "Image": "DrownerAerofolis.png",
+      "Name": "Drowner Aerofolis",
+      "Section": "Fornax Drowners"
+    },
+    "Toxic Crawler": {
+      "Image": "ToxicCrawlerDE.png",
+      "Name": "Toxic Crawler",
+      "Section": "Infestation"
+    },
+    "Tusk Predator": {
+      "Image": "EidolonPredator.png",
+      "Name": "Tusk Predator",
+      "Section": "Grineer"
+    },
+    "Tusk Ogma": {
+      "Image": "EidolonBomber.png",
+      "Name": "Tusk Ogma",
+      "Section": "Grineer"
+    },
+    "Orm Disc MOA Eximus": {
+      "Image": "OrmDiscMOA.png",
+      "Name": "Orm Disc MOA Eximus",
+      "Section": "Corpus"
+    },
+    "Tusk Napalm Eximus": {
+      "Image": "EidolonIncendiaryBombard.png",
+      "Name": "Tusk Napalm Eximus",
+      "Section": "Grineer"
+    },
+    "Tusk Napalm": {
+      "Image": "EidolonIncendiaryBombard.png",
+      "Name": "Tusk Napalm",
+      "Section": "Grineer"
+    },
+    "Angst": {
+      "Image": "StrikerAcolyte.png",
+      "Name": "Angst",
+      "Section": "Stalker"
+    },
+    "Tusk Lancer": {
+      "Image": "EidolonRifleLancer.png",
+      "Name": "Tusk Lancer",
+      "Section": "Grineer"
+    },
+    "Jeldrin": {
+      "Image": "Jeldrin.png",
+      "Name": "Jeldrin",
+      "Section": "Fornax Drowners"
+    },
+    "Tusk Hellion": {
+      "Image": "EidolonJetpackMarine.png",
+      "Name": "Tusk Hellion",
+      "Section": "Grineer"
+    },
+    "Kuva Seeker Eximus": {
+      "Image": "FortressGrineerMarinePistol.png",
+      "Name": "Kuva Seeker Eximus",
+      "Section": "Grineer"
+    },
+    "Tusk Heavy Gunner": {
+      "Image": "EidolonMinigunBombard.png",
+      "Name": "Tusk Heavy Gunner",
+      "Section": "Grineer"
+    },
+    "Orm Vambac": {
+      "Image": "OrmVambac.png",
+      "Name": "Orm Vambac",
+      "Section": "Corpus"
+    },
+    "Kuva Drahk": {
+      "Image": "GrnArmoredKubrow.png",
+      "Name": "Kuva Drahk",
+      "Section": "Grineer"
+    },
+    "Condor Storm Dropship": {
+      "Image": "CodexCondorStormDropship.png",
+      "Name": "Condor Storm Dropship",
+      "Section": "Corpus"
+    },
+    "The Anatomizer Eximus": {
+      "Image": "TheAnatomizer.png",
+      "Name": "The Anatomizer Eximus",
+      "Section": "The Murmur"
+    },
+    "Stabilization Infested Hive": {
+      "Image": "InfestedHiveE.png",
+      "Name": "Stabilization Infested Hive",
+      "Section": "Infestation"
+    },
+    "Tusk Elite Lancer Eximus": {
+      "Image": "EidolonEliteRifleLancer.png",
+      "Name": "Tusk Elite Lancer Eximus",
+      "Section": "Grineer"
+    },
+    "Juno Sapper MOA": {
+      "Image": "JunoSapperMOA.png",
+      "Name": "Juno Sapper MOA",
+      "Section": "Corpus"
+    },
+    "Tusk Elite Lancer": {
+      "Image": "EidolonEliteRifleLancer.png",
+      "Name": "Tusk Elite Lancer",
+      "Section": "Grineer"
+    },
+    "Tusk Dargyn": {
+      "Image": "GrnSkiff.png",
+      "Name": "Tusk Dargyn",
+      "Section": "Grineer"
+    },
+    "Narmer Buzzard Dropship": {
+      "Image": "NarmerVenusSmallDropship.png",
+      "Name": "Narmer Buzzard Dropship",
+      "Section": "Narmer"
+    },
+    "Drekar Ballista Eximus": {
+      "Image": "SeaLabBallista.png",
+      "Name": "Drekar Ballista Eximus",
+      "Section": "Grineer"
+    },
+    "Tusk Butcher Eximus": {
+      "Image": "EidolonBladeSawman.png",
+      "Name": "Tusk Butcher Eximus",
+      "Section": "Grineer"
+    },
+    "Napalm Eximus": {
+      "Image": "IncendiaryBombardAvatar.png",
+      "Name": "Napalm Eximus",
+      "Section": "Grineer"
+    },
+    "Hemocyte": {
+      "Image": "EidolonLephantis.png",
+      "Name": "Hemocyte",
+      "Section": "Infestation"
+    },
+    "Carabus": {
+      "Image": "Carabus.png",
+      "Name": "Carabus",
+      "Section": "Grineer"
+    },
+    "Tusk Bolkor": {
+      "Image": "BigDripShip.png",
+      "Name": "Tusk Bolkor",
+      "Section": "Grineer"
+    },
+    "Tarask Bursa": {
+      "Image": "TaraskBursa.png",
+      "Name": "Tarask Bursa",
+      "Section": "Corpus"
+    },
+    "Deimos Tendril Drone": {
+      "Image": "InfestedTendrilDroneAvatar.png",
+      "Name": "Deimos Tendril Drone",
+      "Section": "Infestation"
+    },
+    "Commandeered Protea Prime": {
+      "Image": "ProteaPrime_Thumb.png",
+      "Name": "Commandeered Protea Prime",
+      "Section": "Anarchs"
+    },
+    "Jeldrin & Zoff": {
+      "Image": "Jeldrin&Zoff.png",
+      "Name": "Jeldrin & Zoff",
+      "Section": "Fornax Drowners"
+    },
+    "Narmer Nullifier Crewman": {
+      "Image": "NarmerCorpusNullifier.png",
+      "Name": "Narmer Nullifier Crewman",
+      "Section": "Narmer"
+    },
+    "Tusk Ballista Eximus": {
+      "Image": "EidolonGrineerFemale.png",
+      "Name": "Tusk Ballista Eximus",
+      "Section": "Grineer"
+    },
+    "Tusk Ballista": {
+      "Image": "EidolonGrineerFemale.png",
+      "Name": "Tusk Ballista",
+      "Section": "Grineer"
+    },
+    "Trooper Eximus": {
+      "Image": "ShotgunLancerAvatar.png",
+      "Name": "Trooper Eximus",
+      "Section": "Grineer"
+    },
+    "Trinity Specter": {
+      "Image": "TrinityHelmet.png",
+      "Name": "Trinity Specter",
+      "Section": "Orokin"
+    },
+    "Scyto Raknoid": {
+      "Image": "ScytoRaknoid.png",
+      "Name": "Scyto Raknoid",
+      "Section": "Corpus"
+    },
+    "Treasurer": {
+      "Image": "Treasurer.png",
+      "Name": "Treasurer",
+      "Section": "Corpus"
+    },
+    "Torment": {
+      "Image": "ControlAcolyte.png",
+      "Name": "Torment",
+      "Section": "Stalker"
+    },
+    "Tomb Protector Effigy": {
+      "Image": "InarosGolem.png",
+      "Name": "Tomb Protector Effigy",
+      "Section": "Unaffiliated"
+    },
+    "Tomb Protector": {
+      "Image": "SandmanBoss.png",
+      "Name": "Tomb Protector",
+      "Section": "Unaffiliated"
+    },
+    "Elite Gyre Cutter": {
+      "Image": "GyreCutterElite.png",
+      "Name": "Elite Gyre Cutter",
+      "Section": "Grineer"
+    },
+    "Armaments Director": {
+      "Image": "ArmamentsDirector.png",
+      "Name": "Armaments Director",
+      "Section": "Corpus"
+    },
+    "Tia Mayn": {
+      "Image": "CCTeamCStealthAgent.png",
+      "Name": "Tia Mayn",
+      "Section": "Corpus"
+    },
+    "Gyre Gokstad Officer Eximus": {
+      "Image": "GyreGokstadOfficer.png",
+      "Name": "Gyre Gokstad Officer Eximus",
+      "Section": "Grineer"
+    },
+    "Thrax Centurion": {
+      "Image": "ThraxCenturion.png",
+      "Name": "Thrax Centurion",
+      "Section": "Unaffiliated"
+    },
+    "Sump Fusilier": {
+      "Image": "SumpFusilier.png",
+      "Name": "Sump Fusilier",
+      "Section": "Sump Dazannah"
+    },
+    "Orm Nullifier Crewman": {
+      "Image": "OrmNullifierCrewman.png",
+      "Name": "Orm Nullifier Crewman",
+      "Section": "Corpus"
+    },
+    "Axio Pilot": {
+      "Image": "AxioPilot.png",
+      "Name": "Axio Pilot",
+      "Section": "Corpus"
+    },
+    "The Severed Warden Eximus": {
+      "Image": "TheSeveredWarden.png",
+      "Name": "The Severed Warden Eximus",
+      "Section": "The Murmur"
+    },
+    "Kuva Flameblade Eximus": {
+      "Image": "FortressBlowtorchSawman.png",
+      "Name": "Kuva Flameblade Eximus",
+      "Section": "Grineer"
+    },
+    "Shadow Stalker": {
+      "Image": "SentientStalker.png",
+      "Name": "Shadow Stalker",
+      "Section": "Stalker"
+    },
+    "Exo Gokstad Pilot Eximus": {
+      "Image": "ExoGokstadPilot.png",
+      "Name": "Exo Gokstad Pilot Eximus",
+      "Section": "Grineer"
+    },
+    "The Fragmented Suzerain": {
+      "Image": "TheFragmentedSuzerain.png",
+      "Name": "The Fragmented Suzerain",
+      "Section": "The Murmur"
+    },
+    "Shield-Hellion Dargyn": {
+      "Image": "GrnSkiffMissileShield.png",
+      "Name": "Shield-Hellion Dargyn",
+      "Section": "Grineer"
+    },
+    "The Anatomizer": {
+      "Image": "TheAnatomizer.png",
+      "Name": "The Anatomizer",
+      "Section": "The Murmur"
+    },
+    "Executioner Garesh": {
+      "Image": "GrineerCharger.png",
+      "Name": "Executioner Garesh",
+      "Section": "Grineer"
+    },
+    "Terra Shockwave MOA Eximus": {
+      "Image": "TerraShockwaveMOA.png",
+      "Name": "Terra Shockwave MOA Eximus",
+      "Section": "Corpus"
+    },
+    "Terra Trencher Eximus": {
+      "Image": "TerraTrencher.png",
+      "Name": "Terra Trencher Eximus",
+      "Section": "Corpus"
+    },
+    "Terra Trencher": {
+      "Image": "TerraTrencher.png",
+      "Name": "Terra Trencher",
+      "Section": "Corpus"
+    },
+    "Mutalist Toxic Carrier (2)": {
+      "Caption": "Duplicate entry",
+      "Image": "MutalistToxicCarrier.png",
+      "Name": "Mutalist Toxic Carrier",
+      "Section": "Infestation"
+    },
+    "Terra Sniper Crewman Eximus": {
+      "Image": "TerraSniperCrewman.png",
+      "Name": "Terra Sniper Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Juno Nullifier Crewman": {
+      "Image": "JunoNullifierCrewman.png",
+      "Name": "Juno Nullifier Crewman",
+      "Section": "Corpus"
+    },
+    "Orm Tech Eximus": {
+      "Image": "OrmTech.png",
+      "Name": "Orm Tech Eximus",
+      "Section": "Corpus"
+    },
+    "Prod Crewman": {
+      "Image": "CrewmanProd.png",
+      "Name": "Prod Crewman",
+      "Section": "Corpus"
+    },
+    "Ved Xol": {
+      "Image": "CCTeamAHeavyAgent.png",
+      "Name": "Ved Xol",
+      "Section": "Corpus"
+    },
+    "Drahk": {
+      "Image": "GrnArmoredKubrow.png",
+      "Name": "Drahk",
+      "Section": "Grineer"
+    },
+    "Scrofa Shield Osprey": {
+      "Image": "NokkoFlyingSupport.png",
+      "Name": "Scrofa Shield Osprey",
+      "Section": "Corpus"
+    },
+    "Terra Shield Osprey": {
+      "Image": "TerraShieldOsprey.png",
+      "Name": "Terra Shield Osprey",
+      "Section": "Corpus"
+    },
+    "Terra Raptor SX": {
+      "Image": "TerraRaptorSX.png",
+      "Name": "Terra Raptor SX",
+      "Section": "Corpus"
+    },
+    "Orokin Drone": {
+      "Image": "OrokinShieldDroneAvatar.png",
+      "Name": "Orokin Drone",
+      "Section": "Orokin"
+    },
+    "Scrofa Sniper Ranger Eximus": {
+      "Image": "NokkoSniper.png",
+      "Name": "Scrofa Sniper Ranger Eximus",
+      "Section": "Corpus"
+    },
+    "Sump Marauder": {
+      "Image": "SumpMarauder.png",
+      "Name": "Sump Marauder",
+      "Section": "Sump Dazannah"
+    },
+    "Terra Provisor Eximus": {
+      "Image": "TerraProvisor.png",
+      "Name": "Terra Provisor Eximus",
+      "Section": "Corpus"
+    },
+    "Frontier Hellion": {
+      "Image": "ForestHellion.png",
+      "Name": "Frontier Hellion",
+      "Section": "Grineer"
+    },
+    "Terra Plasmor Crewman Eximus": {
+      "Image": "TerraPlasmorCrewman.png",
+      "Name": "Terra Plasmor Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Terra Plasmor Crewman": {
+      "Image": "TerraPlasmorCrewman.png",
+      "Name": "Terra Plasmor Crewman",
+      "Section": "Corpus"
+    },
+    "Terra Overtaker Eximus": {
+      "Image": "TerraOvertaker.png",
+      "Name": "Terra Overtaker Eximus",
+      "Section": "Corpus"
+    },
+    "Mutalist Osprey": {
+      "Image": "InfestedOsprey.png",
+      "Name": "Mutalist Osprey",
+      "Section": "Infestation"
+    },
+    "Taro Stropha Crewman Eximus": {
+      "Image": "TaroStrophaCrewman.png",
+      "Name": "Taro Stropha Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Terra Sniper Crewman": {
+      "Image": "TerraSniperCrewman.png",
+      "Name": "Terra Sniper Crewman",
+      "Section": "Corpus"
+    },
+    "Terra Jailer": {
+      "Image": "TerraJailer.png",
+      "Name": "Terra Jailer",
+      "Section": "Corpus"
+    },
+    "Roller Sentry": {
+      "Image": "RollerTurret.png",
+      "Name": "Roller Sentry",
+      "Section": "Grineer"
+    },
+    "Terra Jackal": {
+      "Image": "TerraJackal.png",
+      "Name": "Terra Jackal",
+      "Section": "Corpus"
+    },
+    "Nightwatch Powerclaw": {
+      "Image": "NightwatchPowerclaw.png",
+      "Name": "Nightwatch Powerclaw",
+      "Section": "Grineer"
+    },
+    "Elite Bladeswarm Basilisk": {
+      "Image": "EliteBladeswarmBasilisk.png",
+      "Name": "Elite Bladeswarm Basilisk",
+      "Section": "Other"
+    },
+    "Taro Crewman": {
+      "Image": "TaroCrewman.png",
+      "Name": "Taro Crewman",
+      "Section": "Corpus"
+    },
+    "Propaganda Drone": {
+      "Image": "VayHekPropagandaDrone.png",
+      "Name": "Propaganda Drone",
+      "Section": "Grineer"
+    },
+    "Frigate": {
+      "Image": "CrpShipLaser.png",
+      "Name": "Frigate",
+      "Section": "Corpus"
+    },
+    "Corpus Ramsled (2)": {
+      "Caption": "Uranus",
+      "Image": "CorpusRamsled.png",
+      "Name": "Corpus Ramsled",
+      "Section": "Corpus"
+    },
+    "Terra Embattor MOA": {
+      "Image": "TerraEmbattorMOA.png",
+      "Name": "Terra Embattor MOA",
+      "Section": "Corpus"
+    },
+    "Ballista": {
+      "Image": "FemaleGrineerAvatar.png",
+      "Name": "Ballista",
+      "Section": "Grineer"
+    },
+    "Bloodfrenzy Harpi (2)": {
+      "Caption": "Duplicate entry",
+      "Image": "BloodfrenzyHarpi.png",
+      "Name": "Bloodfrenzy Harpi",
+      "Section": "Other"
+    },
+    "Attack Drone": {
+      "Image": "CorpusAttackDrone.png",
+      "Name": "Attack Drone",
+      "Link": "Attack Drone (Archwing Enemy)",
+      "Caption": "Archwing Enemy",
+      "Section": "Corpus"
+    },
+    "Terra Elite Raptor SX": {
+      "Image": "TerraEliteRaptorSX.png",
+      "Name": "Terra Elite Raptor SX",
+      "Section": "Corpus"
+    },
+    "Terra Elite Provisor Eximus": {
+      "Image": "TerraEliteProvisor.png",
+      "Name": "Terra Elite Provisor Eximus",
+      "Section": "Corpus"
+    },
+    "Terra Elite Provisor": {
+      "Image": "TerraEliteProvisor.png",
+      "Name": "Terra Elite Provisor",
+      "Section": "Corpus"
+    },
+    "Terra Elite Embattor MOA Eximus": {
+      "Image": "TerraEliteEmbattorMOA.png",
+      "Name": "Terra Elite Embattor MOA Eximus",
+      "Section": "Corpus"
+    },
+    "Terra Elite Crewman": {
+      "Image": "TerraEliteCrewman.png",
+      "Name": "Terra Elite Crewman",
+      "Section": "Corpus"
+    },
+    "Terra Crewman Eximus B": {
+      "Caption": "Deepmines",
+      "Image": "TerraCrewmandeepmines.png",
+      "Name": "Terra Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Terra Crewman Eximus A": {
+      "Image": "TerraCrewman.png",
+      "Name": "Terra Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Terra Attack Drone Eximus": {
+      "Image": "TerraAttackDrones.png",
+      "Name": "Terra Attack Drone Eximus",
+      "Section": "Corpus"
+    },
+    "Taro Gox": {
+      "Image": "TaroGox.png",
+      "Name": "Taro Gox",
+      "Section": "Corpus"
+    },
+    "Terra Ambulas": {
+      "Image": "TerraAmbulas.png",
+      "Name": "Terra Ambulas",
+      "Section": "Corpus"
+    },
+    "Techrot Skuzzi Eximus": {
+      "Image": "InfestedMutalist.png",
+      "Name": "Techrot Skuzzi Eximus",
+      "Section": "Techrot"
+    },
+    "Techrot Skuzzi": {
+      "Image": "InfestedMutalist.png",
+      "Name": "Techrot Skuzzi",
+      "Section": "Techrot"
+    },
+    "Terra Overtaker": {
+      "Image": "TerraOvertaker.png",
+      "Name": "Terra Overtaker",
+      "Section": "Corpus"
+    },
+    "Lancer": {
+      "Image": "LancerDE.png",
+      "Name": "Lancer",
+      "Section": "Grineer"
+    },
+    "Bloodfrenzy Powerclaw": {
+      "Image": "BloodfrenzyPowerclaw.png",
+      "Name": "Bloodfrenzy Powerclaw",
+      "Section": "Other"
+    },
+    "Mine Osprey": {
+      "Image": "MineOspreyDE.png",
+      "Name": "Mine Osprey",
+      "Section": "Corpus"
+    },
+    "Techrot Obsolyte": {
+      "Image": "InfestedAncient.png",
+      "Name": "Techrot Obsolyte",
+      "Section": "Techrot"
+    },
+    "Techrot Matmas Eximus": {
+      "Image": "InfestedUnadoza.png",
+      "Name": "Techrot Matmas Eximus",
+      "Section": "Techrot"
+    },
+    "Roller": {
+      "Image": "RollingDroneAvatar.png",
+      "Name": "Roller",
+      "Section": "Grineer"
+    },
+    "Elite Frontier Lancer Eximus": {
+      "Image": "ForestEliteLancer.png",
+      "Name": "Elite Frontier Lancer Eximus",
+      "Section": "Grineer"
+    },
+    "Techrot Galliflex": {
+      "Image": "TechrotRunner.png",
+      "Name": "Techrot Galliflex",
+      "Section": "Techrot"
+    },
+    "Techrot Babau Eximus": {
+      "Image": "InfestedBabau.png",
+      "Name": "Techrot Babau Eximus",
+      "Section": "Techrot"
+    },
+    "Taro Zerca Eximus": {
+      "Image": "TaroZerca.png",
+      "Name": "Taro Zerca Eximus",
+      "Section": "Corpus"
+    },
+    "Taro Zerca": {
+      "Image": "TaroZerca.png",
+      "Name": "Taro Zerca",
+      "Section": "Corpus"
+    },
+    "Scrofa Sniper Ranger": {
+      "Image": "NokkoSniper.png",
+      "Name": "Scrofa Sniper Ranger",
+      "Section": "Corpus"
+    },
+    "Kosma Raider Carver": {
+      "Image": "KosmaRaiderCarver.png",
+      "Name": "Kosma Raider Carver",
+      "Section": "Grineer"
+    },
+    "Axio Disc MOA": {
+      "Image": "AxioDiscMOA.png",
+      "Name": "Axio Disc MOA",
+      "Section": "Corpus"
+    },
+    "Taro Tech": {
+      "Image": "TaroTech.png",
+      "Name": "Taro Tech",
+      "Section": "Corpus"
+    },
+    "Terra Manker MOA Eximus": {
+      "Image": "TerraMOA.png",
+      "Name": "Terra MOA Eximus",
+      "Section": "Corpus"
+    },
+    "Hokra-Zef": {
+      "Image": "HokraZef.png",
+      "Name": "Hokra-Zef",
+      "Section": "Fornax Drowners"
+    },
+    "Leaper Eximus": {
+      "Image": "LeapingRunnerAvatar.png",
+      "Name": "Leaper Eximus",
+      "Section": "Infestation"
+    },
+    "Seeker Eximus": {
+      "Image": "GrineerMarinePistolAvatar.png",
+      "Name": "Seeker Eximus",
+      "Section": "Grineer"
+    },
+    "Frontier Butcher Eximus": {
+      "Image": "ForestButcher.png",
+      "Name": "Frontier Butcher Eximus",
+      "Section": "Grineer"
+    },
+    "Kosma Gokstad Officer": {
+      "Image": "KosmaGokstadOfficer.png",
+      "Name": "Kosma Gokstad Officer",
+      "Section": "Grineer"
+    },
+    "Taro Shockwave MOA": {
+      "Image": "TaroShockwaveMOA.png",
+      "Name": "Taro Shockwave MOA",
+      "Section": "Corpus"
+    },
+    "Taro Shield Osprey": {
+      "Image": "TaroSecuraOsprey.png",
+      "Name": "Taro Shield Osprey",
+      "Section": "Corpus"
+    },
+    "Taro Secura Osprey": {
+      "Image": "TaroSecuraOsprey.png",
+      "Name": "Taro Secura Osprey",
+      "Section": "Corpus"
+    },
+    "Taro Ranger Crewman Eximus": {
+      "Image": "TaroRangerCrewman.png",
+      "Name": "Taro Ranger Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Hyena TH": {
+      "Image": "DEHyenaTh.png",
+      "Name": "Hyena TH",
+      "Section": "Corpus"
+    },
+    "Taro Ranger Crewman": {
+      "Image": "TaroRangerCrewman.png",
+      "Name": "Taro Ranger Crewman",
+      "Section": "Corpus"
+    },
+    "Aurax Atloc Raknoid": {
+      "Image": "AuraxAtlocRaknoid.png",
+      "Name": "Aurax Atloc Raknoid",
+      "Section": "Corpus"
+    },
+    "Orm Nemes": {
+      "Image": "OrmNemes.png",
+      "Name": "Orm Nemes",
+      "Section": "Corpus"
+    },
+    "Taro Pilot Eximus": {
+      "Image": "TaroPilot.png",
+      "Name": "Taro Pilot Eximus",
+      "Section": "Corpus"
+    },
+    "Taro Numon Eximus": {
+      "Image": "TaroNumon.png",
+      "Name": "Taro Numon Eximus",
+      "Section": "Corpus"
+    },
+    "Jad Teran": {
+      "Image": "CCTeamBDisruptorAgent.png",
+      "Name": "Jad Teran",
+      "Section": "Corpus"
+    },
+    "Taro Numon": {
+      "Image": "TaroNumon.png",
+      "Name": "Taro Numon",
+      "Section": "Corpus"
+    },
+    "Eidolon Teralyst": {
+      "Image": "Teralyst.png",
+      "Name": "Eidolon Teralyst",
+      "Section": "Sentient"
+    },
+    "Taro Nullifier Crewman Eximus": {
+      "Image": "TaroNullifierCrewman.png",
+      "Name": "Taro Nullifier Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Taro MOA Eximus": {
+      "Image": "TaroMOA.png",
+      "Name": "Taro MOA Eximus",
+      "Section": "Corpus"
+    },
+    "Taro MOA": {
+      "Image": "TaroMOA.png",
+      "Name": "Taro MOA",
+      "Section": "Corpus"
+    },
+    "Bloodfrenzy Exo Cutter": {
+      "Image": "BloodfrenzyExoCutter.png",
+      "Name": "Bloodfrenzy Exo Cutter",
+      "Section": "Other"
+    },
+    "Kosma Gokstad Crewship (2)": {
+      "Caption": "Uranus",
+      "Image": "KosmaGokstadCrewship.png",
+      "Name": "Kosma Gokstad Crewship",
+      "Section": "Grineer"
+    },
+    "Taro Harpi": {
+      "Image": "TaroHarpi.png",
+      "Name": "Taro Harpi",
+      "Section": "Corpus"
+    },
+    "Taro Engineer Eximus": {
+      "Image": "TaroEngineer.png",
+      "Name": "Taro Engineer Eximus",
+      "Section": "Corpus"
+    },
+    "Taro Engineer": {
+      "Image": "TaroEngineer.png",
+      "Name": "Taro Engineer",
+      "Section": "Corpus"
+    },
+    "Deimos Brood Mother Eximus": {
+      "Image": "DiseasedAncient.png",
+      "Name": "Deimos Brood Mother Eximus",
+      "Section": "Infestation"
+    },
+    "Taro Disc MOA Eximus": {
+      "Image": "TaroDiscMOA.png",
+      "Name": "Taro Disc MOA Eximus",
+      "Section": "Corpus"
+    },
+    "Taro Disc MOA": {
+      "Image": "TaroDiscMOA.png",
+      "Name": "Taro Disc MOA",
+      "Section": "Corpus"
+    },
+    "Taro Detron Crewman Eximus": {
+      "Image": "TaroDetronCrewman.png",
+      "Name": "Taro Detron Crewman Eximus",
+      "Section": "Corpus"
+    },
+    "Gyre Supressor Eximus": {
+      "Image": "GyreSupressor.png",
+      "Name": "Gyre Supressor Eximus",
+      "Section": "Grineer"
+    },
+    "Tar Mutalist MOA Eximus": {
+      "Image": "SlowInfestedMoa.png",
+      "Name": "Tar Mutalist MOA Eximus",
+      "Section": "Infestation"
+    },
+    "Tar Mutalist MOA": {
+      "Image": "SlowInfestedMoa.png",
+      "Name": "Tar Mutalist MOA",
+      "Section": "Infestation"
+    },
+    "Syzygy Sniper Ranger Eximus": {
+      "Image": "NokkoInfSniper.png",
+      "Name": "Syzygy Sniper Ranger Eximus",
+      "Section": "Other"
+    },
+    "Syzygy Sniper Ranger": {
+      "Image": "NokkoInfSniper.png",
+      "Name": "Syzygy Sniper Ranger",
+      "Section": "Other"
+    },
+    "Syzygy Shockwave Moa": {
+      "Image": "NokkoInfRangedLight.png",
+      "Name": "Syzygy Shockwave Moa",
+      "Section": "Other"
+    },
+    "Exo Ramsled": {
+      "Image": "Ramsled.png",
+      "Name": "Exo Ramsled",
+      "Section": "Grineer"
+    },
+    "Syzygy Prod Crewman": {
+      "Image": "NokkoInfSpaceman.png",
+      "Name": "Syzygy Prod Crewman",
+      "Section": "Other"
+    },
+    "Syzygy Mite Raknoid": {
+      "Image": "NokkoInfMini.png",
+      "Name": "Syzygy Mite Raknoid",
+      "Section": "Other"
+    },
+    "Derivator Crewman": {
+      "Image": "DerivatorCrewman.png",
+      "Name": "Derivator Crewman",
+      "Section": "Corpus"
+    },
+    "Arid Heavy Gunner": {
+      "Image": "DesertHeavyFemaleGrineerAvatarDesert.png",
+      "Name": "Arid Heavy Gunner",
+      "Section": "Grineer"
+    },
+    "Syzygy Denial Bursa": {
+      "Image": "NokkoInfRiotBipedControl.png",
+      "Name": "Syzygy Denial Bursa",
+      "Section": "Other"
+    },
+    "Elite Shield Lancer Eximus": {
+      "Image": "EliteShieldLancer.png",
+      "Name": "Elite Shield Lancer Eximus",
+      "Section": "Grineer"
+    },
+    "Regulator": {
+      "Image": "RegulatorDE.png",
+      "Name": "Regulator",
+      "Section": "Grineer"
+    },
+    "Razorback": {
+      "Image": "ArmoredJackal.png",
+      "Name": "Razorback",
+      "Section": "Corpus"
+    },
+    "Profit-Taker Orb": {
+      "Image": "ProfitTakerOrb.png",
+      "Name": "Profit-Taker Orb",
+      "Section": "Corpus"
+    },
+    "Sump Sandstalker Eximus": {
+      "Image": "SumpSandstalker.png",
+      "Name": "Sump Sandstalker Eximus",
+      "Section": "Sump Dazannah"
+    },
     "Locust Drone": {
       "Image": "CrpSwarmDrone.png",
       "Name": "Locust Drone",
@@ -4936,10 +6144,10 @@
       "Name": "Kavor Defector",
       "Section": "Grineer"
     },
-    "Vapos Elite Ranger Eximus": {
-      "Image": "VaposEliteRanger.png",
-      "Name": "Vapos Elite Ranger Eximus",
-      "Section": "Corpus"
+    "Sump Sandstalker": {
+      "Image": "SumpSandstalker.png",
+      "Name": "Sump Sandstalker",
+      "Section": "Sump Dazannah"
     },
     "Corrupted Drahk Master": {
       "Image": "CorruptedDrahkMaster.png",
@@ -4951,10 +6159,10 @@
       "Name": "Kuva Powerclaw Eximus",
       "Section": "Grineer"
     },
-    "Vapos Elite Ranger": {
-      "Image": "VaposEliteRanger.png",
-      "Name": "Vapos Elite Ranger",
-      "Section": "Corpus"
+    "Sump Grenadier A": {
+      "Image": "SumpGrenadier.png",
+      "Name": "Sump Grenadier",
+      "Section": "Sump Dazannah"
     },
     "The Sergeant": {
       "Image": "BossNefAnyo.png",
@@ -4971,101 +6179,103 @@
       "Name": "Tusk Trooper",
       "Section": "Grineer"
     },
-    "Vapos Elite Crewman": {
-      "Image": "VaposEliteCrewman.png",
-      "Name": "Vapos Elite Crewman",
-      "Section": "Corpus"
+    "Sump Cataphract Eximus A": {
+      "Image": "SumpCataphract.png",
+      "Name": "Sump Cataphract Eximus",
+      "Section": "Sump Dazannah"
     },
-    "Vapos Detron Ranger Eximus": {
-      "Image": "VaposDetronRanger.png",
-      "Name": "Vapos Detron Ranger Eximus",
-      "Section": "Corpus"
+    "Sump Captor": {
+      "Image": "SumpCaptor.png",
+      "Name": "Sump Captor",
+      "Section": "Sump Dazannah"
     },
-    "Vapos Detron Crewman": {
-      "Image": "VaposDetronCrewman.png",
-      "Name": "Vapos Detron Crewman",
-      "Section": "Corpus"
+    "Sump Breachgunner Eximus": {
+      "Image": "SumpBreachgunner.png",
+      "Name": "Sump Breachgunner Eximus",
+      "Section": "Sump Dazannah"
     },
-    "Executioner Reth": {
-      "Image": "GrineerEngineer.png",
-      "Name": "Executioner Reth",
-      "Section": "Grineer"
+    "Bladeswarm Roller Sentry": {
+      "Image": "BladeswarmRollerSentry.png",
+      "Name": "Bladeswarm Roller Sentry",
+      "Section": "Other"
     },
     "Exploiter Orb": {
       "Image": "ExploiterOrb.png",
       "Name": "Exploiter Orb",
       "Section": "Corpus"
     },
-    "Gruzzling": {
-      "Image": "Gruzzling.png",
-      "Name": "Gruzzling",
-      "Section": "The Murmur"
+    "Hellion Dargyn (2)": {
+      "Caption": "Kuva Wytch",
+      "Image": "GrnSkiffMissile.png",
+      "Name": "Hellion Dargyn",
+      "Section": "Grineer"
     },
-    "Vapos Condor Dropship": {
-      "Image": "VaposCondorDropship.png",
-      "Name": "Vapos Condor Dropship",
-      "Section": "Corpus"
+    "Sump Bushi Eximus": {
+      "Image": "SumpBushi.png",
+      "Name": "Sump Bushi Eximus",
+      "Section": "Sump Dazannah"
     },
-    "Vapos Aquila": {
-      "Image": "VaposAquila.png",
-      "Name": "Vapos Aquila",
-      "Section": "Corpus"
+    "Sump Bushi": {
+      "Image": "SumpBushi.png",
+      "Name": "Sump Bushi",
+      "Section": "Sump Dazannah"
     },
-    "Vapos Anti MOA Eximus": {
-      "Image": "VaposAntiMoa.png",
-      "Name": "Vapos Anti MOA Eximus",
-      "Section": "Corpus"
+    "Elite Lancer Eximus": {
+      "Image": "EliteRifleLancerAvatar.png",
+      "Name": "Elite Lancer Eximus",
+      "Section": "Grineer"
     },
-    "Vallis Surveillance Drone": {
-      "Image": "VallisSurveillanceDrone.png",
-      "Name": "Vallis Surveillance Drone",
-      "Section": "Corpus"
-    },
-    "Vallis Kubrodon": {
+    "Subterranean Pobber": {
       "Section": "Unaffiliated",
-      "Image": "KubrodonUncommon.png",
-      "Name": "Vallis Kubrodon",
+      "Image": "PobberRare.png",
+      "Name": "Subterranean Pobber",
       "Link": "Conservation"
     },
-    "Undying Flyer": {
-      "Image": "UndyingFlyer.png",
-      "Name": "Undying Flyer",
-      "Section": "Infestation"
+    "Stalker": {
+      "Image": "Stalker_d.png",
+      "Name": "Stalker",
+      "Section": "Stalker"
     },
-    "Umber Undazoa": {
-      "Section": "Unaffiliated",
-      "Image": "UmberUndazoa.png",
-      "Name": "Umber Undazoa",
-      "Link": "Conservation"
+    "Drowner Soldato Eximus": {
+      "Image": "DrownerSoldato.png",
+      "Name": "Drowner Soldato Eximus",
+      "Section": "Fornax Drowners"
+    },
+    "Sprag": {
+      "Image": "Sprag.png",
+      "Name": "Sprag",
+      "Section": "Grineer"
     },
     "Denial Bursa": {
       "Image": "RiotMoaPrevention.png",
       "Name": "Denial Bursa",
       "Section": "Corpus"
     },
-    "Scrofa Shockwave Moa Eximus": {
-      "Image": "NokkoShockwaveBiped.png",
-      "Name": "Scrofa Shockwave Moa Eximus",
+    "Orm Nullifier Crewman Eximus": {
+      "Image": "OrmNullifierCrewman.png",
+      "Name": "Orm Nullifier Crewman Eximus",
       "Section": "Corpus"
     },
-    "Tusk Thumper Doma": {
-      "Image": "TuskThumperDoma.png",
-      "Name": "Tusk Thumper Doma",
-      "Section": "Grineer"
+    "Spotted Bolarola": {
+      "Section": "Unaffiliated",
+      "Image": "BolarolaCommon.png",
+      "Name": "Spotted Bolarola",
+      "Link": "Conservation"
     },
-    "Tusk Thumper Bull": {
-      "Image": "TuskThumperBull.png",
-      "Name": "Tusk Thumper Bull",
-      "Section": "Grineer"
+    "Sporule Avichaea": {
+      "Section": "Unaffiliated",
+      "Image": "SporuleAvichaea.png",
+      "Name": "Sporule Avichaea",
+      "Link": "Conservation"
     },
     "Scrofa Legionary Eximus": {
       "Image": "NokkoLabMeleeHeavy.png",
       "Name": "Scrofa Legionary Eximus",
       "Section": "Corpus"
     },
-    "Taro Shockwave MOA": {
-      "Image": "TaroShockwaveMOA.png",
-      "Name": "Taro Shockwave MOA",
+    "Vorac Numon Eximus": {
+      "Image": "VoracNumon.png",
+      "Name": "Vorac Numon Eximus",
       "Section": "Corpus"
     },
     "Commandeered Caliban Prime": {
@@ -5073,15 +6283,16 @@
       "Name": "Commandeered Caliban Prime",
       "Section": "Anarchs"
     },
-    "Tusk Shield Dargyn": {
-      "Image": "GrnSkiff.png",
-      "Name": "Tusk Shield Dargyn",
-      "Section": "Grineer"
+    "Sly Vulpaphyla": {
+      "Section": "Unaffiliated",
+      "Image": "InfestedCritterA.png",
+      "Name": "Sly Vulpaphyla",
+      "Link": "Conservation"
     },
-    "Tusk Seeker Eximus": {
-      "Image": "EidolonGrineerMarinePistol.png",
-      "Name": "Tusk Seeker Eximus",
-      "Section": "Grineer"
+    "Slo Scrambus": {
+      "Image": "SloScrambus.png",
+      "Name": "Slo Scrambus",
+      "Section": "Corpus"
     },
     "Ancient Disruptor Eximus": {
       "Image": "AncientAvatar.png",
@@ -5093,76 +6304,76 @@
       "Name": "Narmer Geminex MOA",
       "Section": "Narmer"
     },
-    "Tusk Seeker Drone": {
-      "Image": "EidolonAlarmDrone.png",
-      "Name": "Tusk Seeker Drone",
+    "Shuffling Fragment": {
+      "Image": "ShufflingFragment.png",
+      "Name": "Shuffling Fragment",
+      "Section": "The Murmur"
+    },
+    "Sikula": {
+      "Image": "WaterMineDrone.png",
+      "Name": "Sikula",
       "Section": "Grineer"
     },
-    "Tusk Roller": {
-      "Image": "EidolonRollingDrone.png",
-      "Name": "Tusk Roller",
-      "Section": "Grineer"
-    },
-    "Lephantis": {
-      "Image": "GolemFullAvatar.png",
-      "Name": "Lephantis",
-      "Section": "Infestation"
-    },
-    "Nemes Ranger": {
-      "Image": "Nemes.png",
-      "Name": "Nemes Ranger",
+    "Shockwave MOA": {
+      "Image": "MoaShockwave.png",
+      "Name": "Shockwave MOA",
       "Section": "Corpus"
+    },
+    "Drowner Summulyst Eximus": {
+      "Image": "DrownerSummulyst.png",
+      "Name": "Drowner Summulyst Eximus",
+      "Section": "Fornax Drowners"
     },
     "Carrion Charger Eximus": {
       "Image": "CarrionCharger.png",
       "Name": "Carrion Charger Eximus",
       "Section": "Infestation"
     },
-    "Tusk Predator": {
-      "Image": "EidolonPredator.png",
-      "Name": "Tusk Predator",
-      "Section": "Grineer"
+    "Shield Osprey Eximus": {
+      "Image": "OspreyShield.png",
+      "Name": "Shield Osprey Eximus",
+      "Section": "Corpus"
     },
     "Kyta Raknoid": {
       "Image": "KytaRaknoid.png",
       "Name": "Kyta Raknoid",
       "Section": "Corpus"
     },
-    "Tusk Ogma": {
-      "Image": "EidolonBomber.png",
-      "Name": "Tusk Ogma",
+    "Scaldra Flayer": {
+      "Image": "LasrianButcher.png",
+      "Name": "Scaldra Flayer",
+      "Section": "Scaldra"
+    },
+    "Shield Lancer": {
+      "Image": "ShieldLancerAvatar.png",
+      "Name": "Shield Lancer",
       "Section": "Grineer"
     },
-    "Tusk Napalm Eximus": {
-      "Image": "EidolonIncendiaryBombard.png",
-      "Name": "Tusk Napalm Eximus",
+    "Shield Dargyn Eximus": {
+      "Image": "GrnSkiffShield.png",
+      "Name": "Shield Dargyn Eximus",
       "Section": "Grineer"
     },
-    "Tusk Napalm": {
-      "Image": "EidolonIncendiaryBombard.png",
-      "Name": "Tusk Napalm",
+    "Heavy Gunner Eximus": {
+      "Image": "HeavyFemaleGrineerAvatar.png",
+      "Name": "Heavy Gunner Eximus",
       "Section": "Grineer"
     },
-    "Tusk Lancer": {
-      "Image": "EidolonRifleLancer.png",
-      "Name": "Tusk Lancer",
-      "Section": "Grineer"
-    },
-    "Tusk Hellion": {
-      "Image": "EidolonJetpackMarine.png",
-      "Name": "Tusk Hellion",
-      "Section": "Grineer"
-    },
-    "Tusk Heavy Gunner": {
-      "Image": "EidolonMinigunBombard.png",
-      "Name": "Tusk Heavy Gunner",
-      "Section": "Grineer"
-    },
-    "Sly Vulpaphyla": {
+    "Septic Cryptilex": {
       "Section": "Unaffiliated",
-      "Image": "InfestedCritterA.png",
-      "Name": "Sly Vulpaphyla",
+      "Image": "SepticCryptilex.png",
+      "Name": "Septic Cryptilex",
       "Link": "Conservation"
+    },
+    "Scrofa Attack Drone Eximus": {
+      "Image": "NokkoFlyingAttack.png",
+      "Name": "Scrofa Attack Drone Eximus",
+      "Section": "Corpus"
+    },
+    "Sensor Regulator": {
+      "Image": "RegulatorDE.png",
+      "Name": "Sensor Regulator",
+      "Section": "Grineer"
     },
     "Kuva Injector": {
       "Section": "Other",
@@ -5180,69 +6391,69 @@
       "Name": "Taro Vambac",
       "Section": "Corpus"
     },
-    "Corrupted Lancer Eximus": {
-      "Image": "OrokinRifleLancerAvatar.png",
-      "Name": "Corrupted Lancer Eximus",
-      "Section": "Orokin"
+    "Scrofa Shockwave Moa Eximus": {
+      "Image": "NokkoShockwaveBiped.png",
+      "Name": "Scrofa Shockwave Moa Eximus",
+      "Section": "Corpus"
     },
     "Pelna Cade": {
       "Image": "CCTeamASkateAgent.png",
       "Name": "Pelna Cade",
       "Section": "Corpus"
     },
-    "Tusk Elite Lancer Eximus": {
-      "Image": "EidolonEliteRifleLancer.png",
-      "Name": "Tusk Elite Lancer Eximus",
-      "Section": "Grineer"
+    "Scrofa Shockwave Moa": {
+      "Image": "NokkoShockwaveBiped.png",
+      "Name": "Scrofa Shockwave Moa",
+      "Section": "Corpus"
     },
-    "Tusk Elite Lancer": {
-      "Image": "EidolonEliteRifleLancer.png",
-      "Name": "Tusk Elite Lancer",
-      "Section": "Grineer"
+    "Scrofa Shield Osprey Eximus": {
+      "Image": "NokkoFlyingSupport.png",
+      "Name": "Scrofa Shield Osprey Eximus",
+      "Section": "Corpus"
     },
     "Terra Shield Osprey Eximus": {
       "Image": "TerraShieldOsprey.png",
       "Name": "Terra Shield Osprey Eximus",
       "Section": "Corpus"
     },
-    "Scaldra Dedicant": {
-      "Image": "LasrianNox.png",
-      "Name": "Scaldra Dedicant",
-      "Section": "Scaldra"
+    "Scrofa Railgun Moa": {
+      "Image": "NokkoRailgunBiped.png",
+      "Name": "Scrofa Railgun Moa",
+      "Section": "Corpus"
     },
-    "Tusk Bolkor": {
-      "Image": "BigDripShip.png",
-      "Name": "Tusk Bolkor",
-      "Section": "Grineer"
+    "Scrofa Provisor": {
+      "Image": "ScrofaProvisor.png",
+      "Name": "Scrofa Provisor",
+      "Section": "Corpus"
     },
-    "Tusk Ballista Eximus": {
-      "Image": "EidolonGrineerFemale.png",
-      "Name": "Tusk Ballista Eximus",
-      "Section": "Grineer"
+    "Scrofa Plasmor Crewman": {
+      "Image": "NokkoShotgunSpaceman.png",
+      "Name": "Scrofa Plasmor Crewman",
+      "Section": "Corpus"
     },
-    "Tomb Protector": {
-      "Image": "SandmanBoss.png",
-      "Name": "Tomb Protector",
-      "Section": "Unaffiliated"
+    "Bloodfrenzy Orm Gox": {
+      "Image": "BloodfrenzyOrmGox.png",
+      "Name": "Bloodfrenzy Orm Gox",
+      "Section": "Other"
     },
     "Akkalak Turret": {
       "Image": "EidolonAutoTurret.png",
       "Name": "Akkalak Turret",
       "Section": "Grineer"
     },
-    "Trooper Eximus": {
-      "Image": "ShotgunLancerAvatar.png",
-      "Name": "Trooper Eximus",
-      "Section": "Grineer"
+    "Scrofa Obviator": {
+      "Image": "NokkoFlyingNullify.png",
+      "Name": "Scrofa Obviator",
+      "Section": "Corpus"
     },
-    "Trinity Specter": {
-      "Image": "TrinityHelmet.png",
-      "Name": "Trinity Specter",
-      "Section": "Orokin"
+    "Scrofa Mite Raknoid": {
+      "Image": "NokkoArachnoidMicro.png",
+      "Name": "Scrofa Mite Raknoid",
+      "Section": "Corpus"
     },
-    "Treasurer": {
-      "Image": "Treasurer.png",
-      "Name": "Treasurer",
+    "Scrofa Mine Osprey Eximus": {
+      "Image": "NokkoMineDrone.png",
+      "Name": "Scrofa Mine Osprey Eximus",
       "Section": "Corpus"
     },
     "Techrot Obsolyte Eximus": {
@@ -5250,89 +6461,89 @@
       "Name": "Techrot Obsolyte Eximus",
       "Section": "Techrot"
     },
-    "Torment": {
-      "Image": "ControlAcolyte.png",
-      "Name": "Torment",
-      "Section": "Stalker"
+    "Scrofa Light Trencher": {
+      "Image": "NokkoMeleeLight.png",
+      "Name": "Scrofa Light Trencher",
+      "Section": "Corpus"
     },
-    "Equinox Specter": {
-      "Image": "EquinoxHelmet.png",
-      "Name": "Equinox Specter",
-      "Section": "Orokin"
+    "Scrofa Joro Raknoid": {
+      "Image": "NokkoBaseRaknoidVIP.png",
+      "Name": "Scrofa Joro raknoid",
+      "Section": "Corpus"
     },
     "Rogue Arcocanid Eximus": {
       "Image": "RogueArcocanid.png",
       "Name": "Rogue Arcocanid Eximus",
       "Section": "The Murmur"
     },
-    "Tusk Ballista": {
-      "Image": "EidolonGrineerFemale.png",
-      "Name": "Tusk Ballista",
+    "Gyre Raider Eximus": {
+      "Image": "GyreRaider.png",
+      "Name": "Gyre Raider Eximus",
       "Section": "Grineer"
     },
-    "Tia Mayn": {
-      "Image": "CCTeamCStealthAgent.png",
-      "Name": "Tia Mayn",
+    "Feral Diploid": {
+      "Image": "FeralDiploid.png",
+      "Name": "Feral Diploid",
+      "Section": "Infestation"
+    },
+    "Scrofa Heavy Trencher": {
+      "Image": "NokkoMeleeHeavy.png",
+      "Name": "Scrofa Heavy Trencher",
       "Section": "Corpus"
     },
-    "Thrax Centurion": {
-      "Image": "ThraxCenturion.png",
-      "Name": "Thrax Centurion",
-      "Section": "Unaffiliated"
-    },
-    "Scrofa Shockwave Moa": {
-      "Image": "NokkoShockwaveBiped.png",
-      "Name": "Scrofa Shockwave Moa",
+    "Scrofa Grenadier Crewman Eximus": {
+      "Image": "NokkoRangedHeavy.png",
+      "Name": "Scrofa Grenadier Crewman Eximus",
       "Section": "Corpus"
     },
-    "The Severed Warden Eximus": {
-      "Image": "TheSeveredWarden.png",
-      "Name": "The Severed Warden Eximus",
-      "Section": "The Murmur"
-    },
-    "Taro Tech": {
-      "Image": "TaroTech.png",
-      "Name": "Taro Tech",
+    "Scrofa Grenadier Crewman": {
+      "Image": "NokkoRangedHeavy.png",
+      "Name": "Scrofa Grenadier Crewman",
       "Section": "Corpus"
     },
-    "The Fragmented Suzerain": {
-      "Image": "TheFragmentedSuzerain.png",
-      "Name": "The Fragmented Suzerain",
-      "Section": "The Murmur"
-    },
-    "The Anatomizer": {
-      "Image": "TheAnatomizer.png",
-      "Name": "The Anatomizer",
-      "Section": "The Murmur"
-    },
-    "Frontier Eviscerator": {
-      "Image": "ForestEviscerator.png",
-      "Name": "Frontier Eviscerator",
+    "Elite Lancer": {
+      "Image": "EliteRifleLancerAvatar.png",
+      "Name": "Elite Lancer",
       "Section": "Grineer"
     },
-    "Terra Trencher Eximus": {
-      "Image": "TerraTrencher.png",
-      "Name": "Terra Trencher Eximus",
+    "Hokra-Skoth": {
+      "Image": "HokraSkoth.png",
+      "Name": "Hokra-Skoth",
+      "Section": "Fornax Drowners"
+    },
+    "Scrofa Elite Crewman Eximus": {
+      "Image": "NokkoHeavyEliteSpaceman.png",
+      "Name": "Scrofa Elite Crewman Eximus",
       "Section": "Corpus"
     },
-    "Terra Trencher": {
-      "Image": "TerraTrencher.png",
-      "Name": "Terra Trencher",
+    "Bloodfrenzy Optio": {
+      "Image": "BloodfrenzyOptio.png",
+      "Name": "Bloodfrenzy Optio",
+      "Section": "Other"
+    },
+    "Scrofa Elite Crewman": {
+      "Image": "NokkoHeavyEliteSpaceman.png",
+      "Name": "Scrofa Elite Crewman",
       "Section": "Corpus"
     },
-    "Terra Sniper Crewman Eximus": {
-      "Image": "TerraSniperCrewman.png",
-      "Name": "Terra Sniper Crewman Eximus",
+    "Scrofa Drover Bursa Eximus": {
+      "Image": "NokkoBaseHeavyBiped.png",
+      "Name": "Scrofa Drover Bursa Eximus",
       "Section": "Corpus"
     },
-    "Kuva Butcher": {
-      "Image": "FortressBladeSawman.png",
-      "Name": "Kuva Butcher",
+    "Frontier Heavy Gunner Eximus": {
+      "Image": "ForestHeavyGunner.png",
+      "Name": "Frontier Heavy Gunner Eximus",
       "Section": "Grineer"
     },
-    "Terra Shield Osprey": {
-      "Image": "TerraShieldOsprey.png",
-      "Name": "Terra Shield Osprey",
+    "Bladeswarm Crewship": {
+      "Image": "BladeswarmCrewship.png",
+      "Name": "Bladeswarm Crewship",
+      "Section": "Other"
+    },
+    "Scrofa Demolition Director": {
+      "Image": "NokkoColonyVIPAvatarA.png",
+      "Name": "Scrofa Demolition Director",
       "Section": "Corpus"
     },
     "Vapos Tech Ranger": {
@@ -5345,10 +6556,10 @@
       "Name": "Exo Eviscerator",
       "Section": "Grineer"
     },
-    "Juno Tech": {
-      "Image": "JunoTech.png",
-      "Name": "Juno Tech",
-      "Section": "Corpus"
+    "Bladeswarm Sniper Crewman Eximus": {
+      "Image": "BladeswarmSniperCrewman.png",
+      "Name": "Bladeswarm Sniper Crewman Eximus",
+      "Section": "Other"
     },
     "Senta Turret A": {
       "Section": "Corpus",
@@ -5356,29 +6567,30 @@
       "Name": "Senta Turret",
       "Link": "Turret#Senta Turret"
     },
-    "Terra Plasmor Crewman Eximus": {
-      "Image": "TerraPlasmorCrewman.png",
-      "Name": "Terra Plasmor Crewman Eximus",
+    "Scrofa Attack Drone": {
+      "Image": "NokkoFlyingAttack.png",
+      "Name": "Scrofa Attack Drone",
       "Section": "Corpus"
     },
-    "Terra Plasmor Crewman": {
-      "Image": "TerraPlasmorCrewman.png",
-      "Name": "Terra Plasmor Crewman",
+    "Scrofa Armaments Director": {
+      "Image": "NokkoBaseCorpusVIP.png",
+      "Name": "Scrofa Armaments Director",
       "Section": "Corpus"
     },
-    "Terra Overtaker Eximus": {
-      "Image": "TerraOvertaker.png",
-      "Name": "Terra Overtaker Eximus",
+    "Scorpion Eximus": {
+      "Image": "ScorpionDE.png",
+      "Name": "Scorpion Eximus",
+      "Section": "Grineer"
+    },
+    "Scavenger Drone": {
+      "Image": "OspreyScavenger.png",
+      "Name": "Scavenger Drone",
       "Section": "Corpus"
     },
-    "Terra Manker MOA": {
-      "Image": "TerraMOA.png",
-      "Name": "Terra MOA",
-      "Section": "Corpus"
-    },
-    "Terra Jailer": {
-      "Image": "TerraJailer.png",
-      "Name": "Terra Jailer",
+    "Orm Harpi (2)": {
+      "Caption": "Uranus",
+      "Image": "OrmHarpi.png",
+      "Name": "Orm Harpi",
       "Section": "Corpus"
     },
     "Rogue Voidrig": {
@@ -5421,9 +6633,9 @@
       "Name": "Juno Crewman Eximus",
       "Section": "Corpus"
     },
-    "Terra Embattor MOA": {
-      "Image": "TerraEmbattorMOA.png",
-      "Name": "Terra Embattor MOA",
+    "Orm Pilot": {
+      "Image": "OrmPilot.png",
+      "Name": "Orm Pilot",
       "Section": "Corpus"
     },
     "Deimos Ancient Healer Eximus": {
@@ -5436,25 +6648,25 @@
       "Name": "Vapos Nullifier",
       "Section": "Corpus"
     },
-    "Terra Elite Provisor Eximus": {
-      "Image": "TerraEliteProvisor.png",
-      "Name": "Terra Elite Provisor Eximus",
-      "Section": "Corpus"
+    "Eviscerator Eximus": {
+      "Image": "EliteShotgunLancerAvatar.png",
+      "Name": "Eviscerator Eximus",
+      "Section": "Grineer"
     },
     "Phorid": {
       "Image": "QuadrupedVIPAvatar.png",
       "Name": "Phorid",
       "Section": "Infestation"
     },
-    "Terra Elite Provisor": {
-      "Image": "TerraEliteProvisor.png",
-      "Name": "Terra Elite Provisor",
-      "Section": "Corpus"
+    "Scaldra Eradicator Eximus": {
+      "Image": "LasrianGoonadier.png",
+      "Name": "Scaldra Eradicator Eximus",
+      "Section": "Scaldra"
     },
-    "Terra Elite Embattor MOA Eximus": {
-      "Image": "TerraEliteEmbattorMOA.png",
-      "Name": "Terra Elite Embattor MOA Eximus",
-      "Section": "Corpus"
+    "Scaldra Dedicant Eximus": {
+      "Image": "LasrianNox.png",
+      "Name": "Scaldra Dedicant Eximus",
+      "Section": "Scaldra"
     },
     "Carrier": {
       "Section": "Corpus",
@@ -5462,46 +6674,45 @@
       "Name": "Carrier",
       "Link": "Carrier (Enemy)"
     },
-    "Terra Elite Crewman": {
-      "Image": "TerraEliteCrewman.png",
-      "Name": "Terra Elite Crewman",
+    "Scaldra Barbican Eximus": {
+      "Image": "LasrianShieldLancer.png",
+      "Name": "Scaldra Barbican Eximus",
+      "Section": "Scaldra"
+    },
+    "Narmer Shield Lancer": {
+      "Image": "NarmerShieldLancer.png",
+      "Name": "Narmer Shield Lancer",
+      "Section": "Narmer"
+    },
+    "Exo Butcher Eximus": {
+      "Image": "ExoButcher.png",
+      "Name": "Exo Butcher Eximus",
+      "Section": "Grineer"
+    },
+    "Frontier Seeker": {
+      "Image": "ForestSeeker.png",
+      "Name": "Frontier Seeker",
+      "Section": "Grineer"
+    },
+    "Scaldra Harbinger Eximus": {
+      "Image": "LasrianDrone.png",
+      "Name": "Scaldra Harbinger Eximus",
+      "Section": "Scaldra"
+    },
+    "Vorac Ranger Crewman Eximus": {
+      "Image": "VoracRangerCrewman.png",
+      "Name": "Vorac Ranger Crewman Eximus",
       "Section": "Corpus"
     },
-    "Terra Ambulas": {
-      "Image": "TerraAmbulas.png",
-      "Name": "Terra Ambulas",
-      "Section": "Corpus"
+    "Bladeswarm Eviscerator Eximus": {
+      "Image": "BladeswarmEviscerator.png",
+      "Name": "Bladeswarm Eviscerator Eximus",
+      "Section": "Other"
     },
-    "Techrot Skuzzi Eximus": {
-      "Image": "InfestedMutalist.png",
-      "Name": "Techrot Skuzzi Eximus",
-      "Section": "Techrot"
-    },
-    "Techrot Obsolyte": {
-      "Image": "InfestedAncient.png",
-      "Name": "Techrot Obsolyte",
-      "Section": "Techrot"
-    },
-    "Techrot Matmas Eximus": {
-      "Image": "InfestedUnadoza.png",
-      "Name": "Techrot Matmas Eximus",
-      "Section": "Techrot"
-    },
-    "Frogmouthed Sawgaw": {
-      "Section": "Unaffiliated",
-      "Image": "SnowBirdRare.png",
-      "Name": "Frogmouthed Sawgaw",
-      "Link": "Conservation"
-    },
-    "Techrot Galliflex": {
-      "Image": "TechrotRunner.png",
-      "Name": "Techrot Galliflex",
-      "Section": "Techrot"
-    },
-    "Techrot Babau Eximus": {
-      "Image": "InfestedBabau.png",
-      "Name": "Techrot Babau Eximus",
-      "Section": "Techrot"
+    "Grineer Warden Eximus": {
+      "Image": "DEGrineerWarden.png",
+      "Name": "Grineer Warden Eximus",
+      "Section": "Grineer"
     },
     "Axio Nullifier Crewman": {
       "Image": "AxioNullifierCrewman.png",
@@ -5529,10 +6740,10 @@
       "Name": "Shield Osprey",
       "Section": "Corpus"
     },
-    "Taro Zerca": {
-      "Image": "TaroZerca.png",
-      "Name": "Taro Zerca",
-      "Section": "Corpus"
+    "Saturn Six Fugitive": {
+      "Image": "WolfGangster.png",
+      "Name": "Saturn Six Fugitive",
+      "Section": "Unaffiliated"
     },
     "The Hollow Vein Eximus": {
       "Image": "TheHollowVein.png",
@@ -5554,9 +6765,10 @@
       "Name": "Deimos Carnis Eximus",
       "Section": "Infestation"
     },
-    "Scrofa Crewman Eximus": {
-      "Image": "NokkoEliteSpaceman.png",
-      "Name": "Scrofa Crewman Eximus",
+    "Orm Basilisk (2)": {
+      "Caption": "Uranus",
+      "Image": "OrmBasilisk.png",
+      "Name": "Orm Basilisk",
       "Section": "Corpus"
     },
     "Tusk Shield Lancer": {
@@ -5569,25 +6781,25 @@
       "Name": "Mag Specter",
       "Section": "Orokin"
     },
-    "Taro Shield Osprey": {
-      "Image": "TaroSecuraOsprey.png",
-      "Name": "Taro Shield Osprey",
+    "Orm Disc MOA": {
+      "Image": "OrmDiscMOA.png",
+      "Name": "Orm Disc MOA",
       "Section": "Corpus"
     },
-    "Taro Secura Osprey": {
-      "Image": "TaroSecuraOsprey.png",
-      "Name": "Taro Secura Osprey",
+    "Sap Comba": {
+      "Image": "SapComba.png",
+      "Name": "Sap Comba",
       "Section": "Corpus"
     },
-    "Taro Ranger Crewman": {
-      "Image": "TaroRangerCrewman.png",
-      "Name": "Taro Ranger Crewman",
-      "Section": "Corpus"
+    "Kuva Elite Lancer Eximus": {
+      "Image": "FortressEliteRifleLancer.png",
+      "Name": "Kuva Elite Lancer Eximus",
+      "Section": "Grineer"
     },
-    "Taro Numon": {
-      "Image": "TaroNumon.png",
-      "Name": "Taro Numon",
-      "Section": "Corpus"
+    "Ropalolyst": {
+      "Image": "Ropalolyst.png",
+      "Name": "Ropalolyst",
+      "Section": "Sentient"
     },
     "Nightwatch Gunner": {
       "Section": "Grineer",
@@ -5595,25 +6807,26 @@
       "Name": "Nightwatch Gunner",
       "Link": "Bombard"
     },
-    "Taro MOA": {
-      "Image": "TaroMOA.png",
-      "Name": "Taro MOA",
-      "Section": "Corpus"
-    },
-    "Lancer Eximus": {
-      "Image": "LancerDE.png",
-      "Name": "Lancer Eximus",
+    "Roller Eximus": {
+      "Image": "RollingDroneAvatar.png",
+      "Name": "Roller Eximus",
       "Section": "Grineer"
     },
-    "Taro Engineer": {
-      "Image": "TaroEngineer.png",
-      "Name": "Taro Engineer",
-      "Section": "Corpus"
+    "Rogue Voidrig Eximus": {
+      "Image": "Voidrig.png",
+      "Name": "Rogue Voidrig Eximus",
+      "Section": "The Murmur"
     },
-    "Tar Mutalist MOA Eximus": {
-      "Image": "SlowInfestedMoa.png",
-      "Name": "Tar Mutalist MOA Eximus",
-      "Section": "Infestation"
+    "Rogue Voidrig (2)": {
+      "Caption": "Isolation Vault",
+      "Image": "Voidrig.png",
+      "Name": "Rogue Voidrig",
+      "Section": "The Murmur"
+    },
+    "Rogue Bonewidow": {
+      "Image": "Bonewidow.png",
+      "Name": "Rogue Bonewidow",
+      "Section": "The Murmur"
     },
     "Swimmer Horrasque": {
       "Section": "Unaffiliated",
@@ -5621,10 +6834,10 @@
       "Name": "Swimmer Horrasque",
       "Link": "Conservation"
     },
-    "Tar Mutalist MOA": {
-      "Image": "SlowInfestedMoa.png",
-      "Name": "Tar Mutalist MOA",
-      "Section": "Infestation"
+    "Recon Commander": {
+      "Image": "EidolonVipSniper.png",
+      "Name": "Recon Commander",
+      "Section": "Grineer"
     },
     "Sunny Pobber": {
       "Section": "Unaffiliated",
@@ -5643,66 +6856,66 @@
       "Name": "Nightwatch Reaver",
       "Section": "Grineer"
     },
-    "Syzygy Sniper Ranger Eximus": {
-      "Image": "NokkoInfSniper.png",
-      "Name": "Syzygy Sniper Ranger Eximus",
-      "Section": "Other"
+    "Ravenous Golden Maw": {
+      "Image": "RavenousGoldenMaw.png",
+      "Name": "Ravenous Golden Maw",
+      "Section": "The Murmur"
     },
-    "Syzygy Sniper Ranger": {
-      "Image": "NokkoInfSniper.png",
-      "Name": "Syzygy Sniper Ranger",
-      "Section": "Other"
+    "Raptor NS": {
+      "Image": "RaptorTwoMortar.png",
+      "Name": "Raptor NS",
+      "Section": "Corpus"
     },
     "Dargyn Pilot": {
       "Image": "EidolonSkiffPilot.png",
       "Name": "Dargyn Pilot",
       "Section": "Grineer"
     },
-    "Kubrow": {
-      "Section": "Unaffiliated",
-      "Image": "DEKubrow.png",
-      "Name": "Kubrow",
-      "Link": "Feral Kubrow"
+    "Raptor MT": {
+      "Image": "RaptorTwoCarrier.png",
+      "Name": "Raptor MT",
+      "Section": "Corpus"
     },
-    "Syzygy Mite Raknoid": {
-      "Image": "NokkoInfMini.png",
-      "Name": "Syzygy Mite Raknoid",
-      "Section": "Other"
+    "Railgun MOA Eximus": {
+      "Image": "MoaRailgun.png",
+      "Name": "Railgun MOA Eximus",
+      "Section": "Corpus"
     },
-    "Syzygy Denial Bursa": {
-      "Image": "NokkoInfRiotBipedControl.png",
-      "Name": "Syzygy Denial Bursa",
-      "Section": "Other"
+    "Railgun MOA": {
+      "Image": "MoaRailgun.png",
+      "Name": "Railgun MOA",
+      "Section": "Corpus"
     },
-    "Sump Breachgunner Eximus": {
-      "Image": "SumpBreachgunner.png",
-      "Name": "Sump Breachgunner Eximus",
-      "Section": "Sump Dazannah"
+    "Hokra-Ruuv": {
+      "Image": "HokraRuuv.png",
+      "Name": "Hokra-Ruuv",
+      "Section": "Fornax Drowners"
     },
     "Basal Diploid Eximus": {
       "Image": "BasalDiploid.png",
       "Name": "Basal Diploid Eximus",
       "Section": "Infestation"
     },
-    "Sump Sandstalker Eximus": {
-      "Image": "SumpSandstalker.png",
-      "Name": "Sump Sandstalker Eximus",
-      "Section": "Sump Dazannah"
+    "Quanta Ranger Eximus": {
+      "Image": "JetpackCrewmamQuanta.png",
+      "Name": "Quanta Ranger Eximus",
+      "Section": "Corpus"
     },
-    "Sump Sandstalker": {
-      "Image": "SumpSandstalker.png",
-      "Name": "Sump Sandstalker",
-      "Section": "Sump Dazannah"
+    "Purple Velocipod": {
+      "Section": "Unaffiliated",
+      "Image": "PurpleVelocipod.png",
+      "Name": "Purple Velocipod",
+      "Link": "Conservation"
     },
     "Kosma Taktis": {
       "Image": "KosmaTaktis.png",
       "Name": "Kosma Taktis",
       "Section": "Grineer"
     },
-    "Sump Fusilier": {
-      "Image": "SumpFusilier.png",
-      "Name": "Sump Fusilier",
-      "Section": "Sump Dazannah"
+    "Protea Specter": {
+      "Image": "Protea_Thumb.png",
+      "Name": "Protea Specter",
+      "Section": "Corpus"
     },
     "Drudge Scrapper": {
       "Image": "DrudgeScrapper.png",
@@ -5714,10 +6927,10 @@
       "Name": "Exo Raider",
       "Section": "Grineer"
     },
-    "Sump Captor": {
-      "Image": "SumpCaptor.png",
-      "Name": "Sump Captor",
-      "Section": "Sump Dazannah"
+    "Conculyst": {
+      "Image": "SentientMeleeTrooper.png",
+      "Name": "Conculyst",
+      "Section": "Sentient"
     },
     "Nemes RangerT": {
       "Section": "Corpus",
@@ -5740,53 +6953,50 @@
       "Name": "Misery",
       "Section": "Stalker"
     },
-    "Kuva Scorch": {
-      "Image": "FortressFlameLancer.png",
-      "Name": "Kuva Scorch",
+    "Powerfist Eximus": {
+      "Image": "PistonSawmanAvatar.png",
+      "Name": "Powerfist Eximus",
       "Section": "Grineer"
     },
-    "Sump Bushi Eximus": {
-      "Image": "SumpBushi.png",
-      "Name": "Sump Bushi Eximus",
-      "Section": "Sump Dazannah"
+    "Penta Ranger": {
+      "Image": "JetpackCrewmanPenta.png",
+      "Name": "Penta Ranger",
+      "Section": "Corpus"
     },
-    "Sump Bushi": {
-      "Image": "SumpBushi.png",
-      "Name": "Sump Bushi",
-      "Section": "Sump Dazannah"
+    "Oxium Osprey": {
+      "Image": "OspreySuicide.png",
+      "Name": "Oxium Osprey",
+      "Section": "Corpus"
     },
-    "General Sargas Ruk": {
-      "Image": "SargasRukAvatarNew.png",
-      "Name": "General Sargas Ruk",
-      "Section": "Grineer"
+    "Orm Vambac Eximus": {
+      "Image": "OrmVambac.png",
+      "Name": "Orm Vambac Eximus",
+      "Section": "Corpus"
     },
-    "Subterranean Pobber": {
-      "Section": "Unaffiliated",
-      "Image": "PobberRare.png",
-      "Name": "Subterranean Pobber",
-      "Link": "Conservation"
+    "Orokin Spectator Eximus": {
+      "Image": "OrokinShieldDroneAvatar.png",
+      "Name": "Orokin Spectator Eximus",
+      "Section": "Orokin"
     },
-    "Stalker": {
-      "Image": "Stalker_d.png",
-      "Name": "Stalker",
-      "Section": "Stalker"
+    "Orokin Sentry": {
+      "Image": "OrokinSentry.png",
+      "Name": "Orokin Sentry",
+      "Section": "Orokin"
     },
-    "Sprag": {
-      "Image": "Sprag.png",
-      "Name": "Sprag",
-      "Section": "Grineer"
+    "Orokin Drone Eximus": {
+      "Image": "OrokinShieldDroneAvatar.png",
+      "Name": "Orokin Drone Eximus",
+      "Section": "Orokin"
     },
-    "Spotted Bolarola": {
-      "Section": "Unaffiliated",
-      "Image": "BolarolaCommon.png",
-      "Name": "Spotted Bolarola",
-      "Link": "Conservation"
+    "Axio Engineer Eximus": {
+      "Image": "AxioEngineer.png",
+      "Name": "Axio Engineer Eximus",
+      "Section": "Corpus"
     },
-    "Sporule Avichaea": {
-      "Section": "Unaffiliated",
-      "Image": "SporuleAvichaea.png",
-      "Name": "Sporule Avichaea",
-      "Link": "Conservation"
+    "Orm Zerca Eximus": {
+      "Image": "OrmZerca.png",
+      "Name": "Orm Zerca Eximus",
+      "Section": "Corpus"
     },
     "Orphix": {
       "Image": "Condrix.png",
@@ -5803,29 +7013,29 @@
       "Name": "Tusk Firbolg",
       "Section": "Grineer"
     },
-    "Slo Scrambus": {
-      "Image": "SloScrambus.png",
-      "Name": "Slo Scrambus",
+    "Orm Tech": {
+      "Image": "OrmTech.png",
+      "Name": "Orm Tech",
       "Section": "Corpus"
     },
-    "Shuffling Fragment": {
-      "Image": "ShufflingFragment.png",
-      "Name": "Shuffling Fragment",
-      "Section": "The Murmur"
-    },
-    "Sikula": {
-      "Image": "WaterMineDrone.png",
-      "Name": "Sikula",
-      "Section": "Grineer"
-    },
-    "Shockwave MOA": {
-      "Image": "MoaShockwave.png",
-      "Name": "Shockwave MOA",
+    "Orm Stropha Crewman Eximus": {
+      "Image": "OrmStrophaCrewman.png",
+      "Name": "Orm Stropha Crewman Eximus",
       "Section": "Corpus"
     },
-    "Shield Osprey Eximus": {
-      "Image": "OspreyShield.png",
-      "Name": "Shield Osprey Eximus",
+    "Orm Shield Osprey": {
+      "Image": "OrmShieldOsprey.png",
+      "Name": "Orm Shield Osprey",
+      "Section": "Corpus"
+    },
+    "Orm Ranger Crewman": {
+      "Image": "OrmRangerCrewman.png",
+      "Name": "Orm Ranger Crewman",
+      "Section": "Corpus"
+    },
+    "Orm Ranger": {
+      "Image": "OrmRanger.png",
+      "Name": "Orm Ranger",
       "Section": "Corpus"
     },
     "Elite Frontier Lancer": {
@@ -5833,20 +7043,20 @@
       "Name": "Elite Frontier Lancer",
       "Section": "Grineer"
     },
-    "Shield Lancer": {
-      "Image": "ShieldLancerAvatar.png",
-      "Name": "Shield Lancer",
-      "Section": "Grineer"
+    "Orm Railgun MOA Eximus": {
+      "Image": "OrmRailgunMOA.png",
+      "Name": "Orm Railgun MOA Eximus",
+      "Section": "Corpus"
     },
     "Prosecutor": {
       "Image": "GrineerProsecutor.png",
       "Name": "Prosecutor",
       "Section": "Grineer"
     },
-    "Kuva Roller": {
-      "Image": "RollingDroneAvatar.png",
-      "Name": "Kuva Roller",
-      "Section": "Grineer"
+    "Orm Pilot Eximus": {
+      "Image": "OrmPilot.png",
+      "Name": "Orm Pilot Eximus",
+      "Section": "Corpus"
     },
     "Elite Crewman Eximus": {
       "Image": "CrewmanElite.png",
@@ -5858,19 +7068,19 @@
       "Name": "Scathing Whisper",
       "Section": "The Murmur"
     },
-    "Sensor Regulator": {
-      "Image": "RegulatorDE.png",
-      "Name": "Sensor Regulator",
-      "Section": "Grineer"
+    "Orm Numon Eximus": {
+      "Image": "OrmNumon.png",
+      "Name": "Orm Numon Eximus",
+      "Section": "Corpus"
     },
     "Datalyst": {
       "Image": "CorpusArtificer.png",
       "Name": "Datalyst",
       "Section": "Corpus"
     },
-    "Scrofa Sniper Ranger": {
-      "Image": "NokkoSniper.png",
-      "Name": "Scrofa Sniper Ranger",
+    "Orm Numon": {
+      "Image": "OrmNumon.png",
+      "Name": "Orm Numon",
       "Section": "Corpus"
     },
     "The Raptor": {
@@ -5878,34 +7088,34 @@
       "Name": "The Raptor",
       "Section": "Corpus"
     },
-    "Scrofa Shield Osprey Eximus": {
-      "Image": "NokkoFlyingSupport.png",
-      "Name": "Scrofa Shield Osprey Eximus",
+    "Orm MOA Eximus": {
+      "Image": "OrmMOA.png",
+      "Name": "Orm MOA Eximus",
       "Section": "Corpus"
     },
-    "Scrofa Shield Osprey": {
-      "Image": "NokkoFlyingSupport.png",
-      "Name": "Scrofa Shield Osprey",
+    "Bladeswarm Ramsled": {
+      "Image": "BladeswarmRamsled.png",
+      "Name": "Bladeswarm Ramsled",
+      "Section": "Other"
+    },
+    "Orm MOA": {
+      "Image": "OrmMOA.png",
+      "Name": "Orm MOA",
       "Section": "Corpus"
     },
-    "Scrofa Railgun Moa": {
-      "Image": "NokkoRailgunBiped.png",
-      "Name": "Scrofa Railgun Moa",
+    "Orm Harpi": {
+      "Image": "OrmHarpi.png",
+      "Name": "Orm Harpi",
       "Section": "Corpus"
     },
-    "Scrofa Plasmor Crewman": {
-      "Image": "NokkoShotgunSpaceman.png",
-      "Name": "Scrofa Plasmor Crewman",
+    "Orm Gox": {
+      "Image": "OrmGox.png",
+      "Name": "Orm Gox",
       "Section": "Corpus"
     },
-    "Scrofa Obviator": {
-      "Image": "NokkoFlyingNullify.png",
-      "Name": "Scrofa Obviator",
-      "Section": "Corpus"
-    },
-    "Scrofa Mine Osprey Eximus": {
-      "Image": "NokkoMineDrone.png",
-      "Name": "Scrofa Mine Osprey Eximus",
+    "Orm Elite Crewman": {
+      "Image": "OrmEliteCrewman.png",
+      "Name": "Orm Elite Crewman",
       "Section": "Corpus"
     },
     "Sap Scrambus": {
@@ -5913,14 +7123,14 @@
       "Name": "Sap Scrambus",
       "Section": "Corpus"
     },
-    "Saturn Six Fugitive": {
-      "Image": "WolfGangster.png",
-      "Name": "Saturn Six Fugitive",
-      "Section": "Unaffiliated"
+    "Orm Detron Crewman Eximus": {
+      "Image": "OrmDetronCrewman.png",
+      "Name": "Orm Detron Crewman Eximus",
+      "Section": "Corpus"
     },
-    "Scrofa Light Trencher": {
-      "Image": "NokkoMeleeLight.png",
-      "Name": "Scrofa Light Trencher",
+    "Orm Basilisk": {
+      "Image": "OrmBasilisk.png",
+      "Name": "Orm Basilisk",
       "Section": "Corpus"
     },
     "Amalgam Kucumatz Eximus": {
@@ -5938,50 +7148,50 @@
       "Name": "Artificer",
       "Section": "Grineer"
     },
-    "Scrofa Joro Raknoid": {
-      "Image": "NokkoBaseRaknoidVIP.png",
-      "Name": "Scrofa Joro raknoid",
+    "Optio Eximus": {
+      "Image": "Optio.png",
+      "Name": "Optio Eximus",
       "Section": "Corpus"
     },
-    "Jordas Golem": {
-      "Image": "J3Golem.png",
-      "Name": "Jordas Golem",
-      "Section": "Infestation"
+    "Oculyst": {
+      "Image": "Scout.png",
+      "Name": "Oculyst",
+      "Section": "Sentient"
     },
     "Minima MOA": {
       "Image": "MinimaMOA.png",
       "Name": "Minima MOA",
       "Section": "Corpus"
     },
-    "Scrofa Heavy Trencher": {
-      "Image": "NokkoMeleeHeavy.png",
-      "Name": "Scrofa Heavy Trencher",
-      "Section": "Corpus"
+    "Captain Vor": {
+      "Image": "CaptainVorBossAvatar.png",
+      "Name": "Captain Vor",
+      "Section": "Grineer"
     },
-    "Scrofa Grenadier Crewman Eximus": {
-      "Image": "NokkoRangedHeavy.png",
-      "Name": "Scrofa Grenadier Crewman Eximus",
-      "Section": "Corpus"
+    "Nox": {
+      "Image": "Nox.png",
+      "Name": "Nox",
+      "Section": "Grineer"
     },
-    "Scrofa Grenadier Crewman": {
-      "Image": "NokkoRangedHeavy.png",
-      "Name": "Scrofa Grenadier Crewman",
-      "Section": "Corpus"
+    "Nightwatch Manic": {
+      "Image": "NightwatchManic.png",
+      "Name": "Nightwatch Manic",
+      "Section": "Grineer"
     },
     "Deimos Juggernaut Eximus": {
       "Image": "JuggernautMicroPlanetCasualAvatar.png",
       "Name": "Deimos Juggernaut Eximus",
       "Section": "Infestation"
     },
-    "Frontier Heavy Gunner Eximus": {
-      "Image": "ForestHeavyGunner.png",
-      "Name": "Frontier Heavy Gunner Eximus",
-      "Section": "Grineer"
-    },
-    "Scrofa Elite Crewman Eximus": {
-      "Image": "NokkoHeavyEliteSpaceman.png",
-      "Name": "Scrofa Elite Crewman Eximus",
+    "Elite Orm Basilisk": {
+      "Image": "OrmBasiliskElite.png",
+      "Name": "Elite Orm Basilisk",
       "Section": "Corpus"
+    },
+    "Nightwatch Carrier": {
+      "Image": "NightwatchCarrierLancer.png",
+      "Name": "Nightwatch Carrier",
+      "Section": "Grineer"
     },
     "Mitosidus MOA": {
       "Section": "Corpus",
@@ -5989,29 +7199,29 @@
       "Name": "MOA",
       "Link": "MOA"
     },
-    "Conculyst": {
-      "Image": "SentientMeleeTrooper.png",
-      "Name": "Conculyst",
-      "Section": "Sentient"
+    "Nightwatch Brunt Lancer": {
+      "Image": "NightwatchBruntLancer.png",
+      "Name": "Nightwatch Brunt Lancer",
+      "Section": "Grineer"
     },
-    "Juno Shield Osprey": {
-      "Image": "JunoShieldOsprey.png",
-      "Name": "Juno Shield Osprey",
+    "Kosma Gokstad Crewship": {
+      "Image": "KosmaGokstadCrewship.png",
+      "Name": "Kosma Gokstad Crewship",
+      "Section": "Grineer"
+    },
+    "Nemes Ranger": {
+      "Image": "Nemes.png",
+      "Name": "Nemes Ranger",
       "Section": "Corpus"
     },
-    "Scrofa Demolition Director": {
-      "Image": "NokkoColonyVIPAvatarA.png",
-      "Name": "Scrofa Demolition Director",
-      "Section": "Corpus"
+    "Nauseous Crawler": {
+      "Image": "GraspingCrawlerAvatar.png",
+      "Name": "Nauseous Crawler",
+      "Section": "Infestation"
     },
-    "Scrofa Attack Drone Eximus": {
-      "Image": "NokkoFlyingAttack.png",
-      "Name": "Scrofa Attack Drone Eximus",
-      "Section": "Corpus"
-    },
-    "Scrofa Armaments Director": {
-      "Image": "NokkoBaseCorpusVIP.png",
-      "Name": "Scrofa Armaments Director",
+    "Axio Detron Crewman Eximus": {
+      "Image": "AxioDetronCrewman.png",
+      "Name": "Axio Detron Crewman Eximus",
       "Section": "Corpus"
     },
     "Corrupted Crewman Eximus": {
@@ -6024,56 +7234,56 @@
       "Name": "Scaldra Jaeger Eximus",
       "Section": "Scaldra"
     },
-    "Scavenger Drone": {
-      "Image": "OspreyScavenger.png",
-      "Name": "Scavenger Drone",
-      "Section": "Corpus"
+    "Narmer Sapping Osprey": {
+      "Image": "NarmerCorpusDiscDrone.png",
+      "Name": "Narmer Sapping Osprey",
+      "Section": "Narmer"
     },
-    "Scarlet Nexifera": {
-      "Section": "Unaffiliated",
-      "Image": "ScarletNexifera.png",
-      "Name": "Scarlet Nexifera",
-      "Link": "Conservation"
+    "Narmer Raknoid": {
+      "Image": "NarmerBossArachnoid.png",
+      "Name": "Narmer Raknoid",
+      "Section": "Narmer"
     },
     "Kuva Powerclaw": {
       "Image": "FortressPistonSawman.png",
       "Name": "Kuva Powerclaw",
       "Section": "Grineer"
     },
-    "Elite Lancer Eximus": {
-      "Image": "EliteRifleLancerAvatar.png",
-      "Name": "Elite Lancer Eximus",
+    "Narmer Napalm": {
+      "Image": "NarmerIncendiaryBombard.png",
+      "Name": "Narmer Napalm",
+      "Section": "Narmer"
+    },
+    "Gyre Raider Eviscerator (2)": {
+      "Caption": "Saturn",
+      "Image": "GyreRaiderEviscerator.png",
+      "Name": "Gyre Raider Eviscerator",
       "Section": "Grineer"
     },
-    "Scaldra Eradicator Eximus": {
-      "Image": "LasrianGoonadier.png",
-      "Name": "Scaldra Eradicator Eximus",
-      "Section": "Scaldra"
+    "Nako Xol": {
+      "Image": "CCTeamARifleAgent.png",
+      "Name": "Nako Xol",
+      "Section": "Corpus"
     },
-    "Scaldra Dedicant Eximus": {
-      "Image": "LasrianNox.png",
-      "Name": "Scaldra Dedicant Eximus",
-      "Section": "Scaldra"
+    "Narmer Lancer": {
+      "Image": "NarmerRifleLancer.png",
+      "Name": "Narmer Lancer",
+      "Section": "Narmer"
     },
-    "Scaldra Barbican Eximus": {
-      "Image": "LasrianShieldLancer.png",
-      "Name": "Scaldra Barbican Eximus",
-      "Section": "Scaldra"
+    "Narmer Jailer": {
+      "Image": "NarmerCorpusGuard.png",
+      "Name": "Narmer Jailer",
+      "Section": "Narmer"
     },
-    "Mitosid": {
-      "Image": "Mitosid.png",
-      "Name": "Mitosid",
-      "Section": "Infestation"
+    "Narmer Detron Crewman": {
+      "Image": "NarmerCorpusShotgun.png",
+      "Name": "Narmer Detron Crewman",
+      "Section": "Narmer"
     },
-    "Kosma Gokstad Crewship": {
-      "Image": "KosmaGokstadCrewship.png",
-      "Name": "Kosma Gokstad Crewship",
-      "Section": "Grineer"
-    },
-    "Scaldra Harbinger Eximus": {
-      "Image": "LasrianDrone.png",
-      "Name": "Scaldra Harbinger Eximus",
-      "Section": "Scaldra"
+    "Narmer Dera MOA": {
+      "Image": "NarmerCorpusDeraMoa.png",
+      "Name": "Narmer Dera MOA",
+      "Section": "Narmer"
     },
     "Tusk Carabus": {
       "Image": "EidolonVipGruntDrone.png",
@@ -6095,15 +7305,15 @@
       "Name": "Narmer Mine Osprey",
       "Section": "Narmer"
     },
-    "Kuva Ballista Eximus": {
-      "Image": "FortressGrineerFemale.png",
-      "Name": "Kuva Ballista Eximus",
-      "Section": "Grineer"
+    "Mutalist Toxic Carrier": {
+      "Image": "MutalistToxicCarrier.png",
+      "Name": "Mutalist Toxic Carrier",
+      "Section": "Infestation"
     },
-    "Scaldra Flayer": {
-      "Image": "LasrianButcher.png",
-      "Name": "Scaldra Flayer",
-      "Section": "Scaldra"
+    "Mutalist Osprey Carrier": {
+      "Image": "InfestedOsprey.png",
+      "Name": "Mutalist Osprey Carrier",
+      "Section": "Infestation"
     },
     "Scrofa Mine Osprey": {
       "Image": "NokkoMineDrone.png",
@@ -6120,34 +7330,34 @@
       "Name": "Guardsman",
       "Section": "Grineer"
     },
-    "Orm Numon": {
-      "Image": "OrmNumon.png",
-      "Name": "Orm Numon",
-      "Section": "Corpus"
+    "Manic Bombard Eximus": {
+      "Image": "GrineerManicBombard.png",
+      "Name": "Manic Bombard Eximus",
+      "Section": "Grineer"
     },
-    "Sap Comba": {
-      "Image": "SapComba.png",
-      "Name": "Sap Comba",
-      "Section": "Corpus"
+    "Mitosid": {
+      "Image": "Mitosid.png",
+      "Name": "Mitosid",
+      "Section": "Infestation"
     },
     "Bombard Eximus": {
       "Image": "RocketBombardAvatar.png",
       "Name": "Bombard Eximus",
       "Section": "Grineer"
     },
-    "Vorac Weaver": {
-      "Image": "VoracWeaver.png",
-      "Name": "Vorac Weaver",
+    "Exo Elite Lancer Eximus": {
+      "Image": "ExoEliteLancer.png",
+      "Name": "Exo Elite Lancer Eximus",
+      "Section": "Grineer"
+    },
+    "Mine Osprey Eximus": {
+      "Image": "MineOspreyDE.png",
+      "Name": "Mine Osprey Eximus",
       "Section": "Corpus"
     },
-    "Ropalolyst": {
-      "Image": "Ropalolyst.png",
-      "Name": "Ropalolyst",
-      "Section": "Sentient"
-    },
-    "Roller Eximus": {
-      "Image": "RollingDroneAvatar.png",
-      "Name": "Roller Eximus",
+    "Kosma Gokstad Pilot": {
+      "Image": "KosmaGokstadPilot.png",
+      "Name": "Kosma Gokstad Pilot",
       "Section": "Grineer"
     },
     "Mocking Whisper": {
@@ -6155,34 +7365,35 @@
       "Name": "Mocking Whisper",
       "Section": "The Murmur"
     },
-    "Rogue Voidrig Eximus": {
-      "Image": "Voidrig.png",
-      "Name": "Rogue Voidrig Eximus",
-      "Section": "The Murmur"
+    "Manic Bombard": {
+      "Image": "GrineerManicBombard.png",
+      "Name": "Manic Bombard",
+      "Section": "Grineer"
     },
     "Vapos MOA Eximus": {
       "Image": "VaposMoa.png",
       "Name": "Vapos MOA Eximus",
       "Section": "Corpus"
     },
-    "Rogue Bonewidow": {
-      "Image": "Bonewidow.png",
-      "Name": "Rogue Bonewidow",
-      "Section": "The Murmur"
+    "Drowner Aeroglabe": {
+      "Image": "DrownerAeroglabe.png",
+      "Name": "Drowner Aeroglabe",
+      "Section": "Fornax Drowners"
     },
-    "Razorback": {
-      "Image": "ArmoredJackal.png",
-      "Name": "Razorback",
+    "Lynx Turret": {
+      "Image": "CrpMiniJackalTurret.png",
+      "Name": "Lynx Turret",
       "Section": "Corpus"
     },
-    "Raptor NS": {
-      "Image": "RaptorTwoMortar.png",
-      "Name": "Raptor NS",
-      "Section": "Corpus"
+    "Ltenant Lech Kril": {
+      "Section": "Grineer",
+      "Image": "BossLechKrilAvatar.png",
+      "Name": "LT Lech Kril",
+      "Link": "Lieutenant Lech Kril"
     },
-    "Raptor MT": {
-      "Image": "RaptorTwoCarrier.png",
-      "Name": "Raptor MT",
+    "Hyena LN2": {
+      "Image": "DEHyenaLN2.png",
+      "Name": "Hyena LN2",
       "Section": "Corpus"
     },
     "Vorac Harpi": {
@@ -6195,24 +7406,24 @@
       "Name": "Demolisher Bonewidow",
       "Section": "The Murmur"
     },
-    "Railgun MOA": {
-      "Image": "MoaRailgun.png",
-      "Name": "Railgun MOA",
-      "Section": "Corpus"
+    "Lektro Commander": {
+      "Image": "LektroCommander.png",
+      "Name": "Lektro Commander",
+      "Section": "Grineer"
     },
     "Kuva Scorch Eximus": {
       "Image": "FortressFlameLancer.png",
       "Name": "Kuva Scorch Eximus",
       "Section": "Grineer"
     },
-    "Kuva Scorpion": {
-      "Image": "FortressMacheteWoman.png",
-      "Name": "Kuva Scorpion",
+    "Leekter": {
+      "Image": "DeathSquadBrown.png",
+      "Name": "Leekter",
       "Section": "Grineer"
     },
-    "Quanta Ranger Eximus": {
-      "Image": "JetpackCrewmamQuanta.png",
-      "Name": "Quanta Ranger Eximus",
+    "Taro Shockwave MOA Eximus": {
+      "Image": "TaroShockwaveMOA.png",
+      "Name": "Taro Shockwave MOA Eximus",
       "Section": "Corpus"
     },
     "Elite Vorac Weaver": {
@@ -6220,85 +7431,85 @@
       "Name": "Elite Vorac Weaver",
       "Section": "Corpus"
     },
-    "Protea Specter": {
-      "Image": "Protea_Thumb.png",
-      "Name": "Protea Specter",
-      "Section": "Corpus"
+    "Leaper": {
+      "Image": "LeapingRunnerAvatar.png",
+      "Name": "Leaper",
+      "Section": "Infestation"
     },
-    "Profit-Taker Orb": {
-      "Image": "ProfitTakerOrb.png",
-      "Name": "Profit-Taker Orb",
-      "Section": "Corpus"
-    },
-    "Powerfist Eximus": {
-      "Image": "PistonSawmanAvatar.png",
-      "Name": "Powerfist Eximus",
+    "Latcher": {
+      "Image": "Latcher.png",
+      "Name": "Latcher",
       "Section": "Grineer"
     },
-    "Orokin Sentry": {
-      "Image": "OrokinSentry.png",
-      "Name": "Orokin Sentry",
-      "Section": "Orokin"
+    "Lancer Eximus": {
+      "Image": "LancerDE.png",
+      "Name": "Lancer Eximus",
+      "Section": "Grineer"
+    },
+    "Axio Disc MOA Eximus": {
+      "Image": "AxioDiscMOA.png",
+      "Name": "Axio Disc MOA Eximus",
+      "Section": "Corpus"
     },
     "Drekar Manic Bombard": {
       "Image": "SeaLabManicBombard.png",
       "Name": "Drekar Manic Bombard",
       "Section": "Grineer"
     },
-    "Penta Ranger": {
-      "Image": "JetpackCrewmanPenta.png",
-      "Name": "Penta Ranger",
+    "Lancer Dreg": {
+      "Image": "GrnLaserDrone.png",
+      "Name": "Lancer Dreg",
+      "Section": "Grineer"
+    },
+    "Juno Shield Osprey": {
+      "Image": "JunoShieldOsprey.png",
+      "Name": "Juno Shield Osprey",
       "Section": "Corpus"
     },
-    "Oxium Osprey": {
-      "Image": "OspreySuicide.png",
-      "Name": "Oxium Osprey",
-      "Section": "Corpus"
+    "Kuva Shield Lancer Eximus": {
+      "Image": "FortressShieldLancer.png",
+      "Name": "Kuva Shield Lancer Eximus",
+      "Section": "Grineer"
     },
-    "Orokin Spectator Eximus": {
-      "Image": "OrokinShieldDroneAvatar.png",
-      "Name": "Orokin Spectator Eximus",
-      "Section": "Orokin"
+    "Kuva Scorpion": {
+      "Image": "FortressMacheteWoman.png",
+      "Name": "Kuva Scorpion",
+      "Section": "Grineer"
     },
-    "Orokin Drone Eximus": {
-      "Image": "OrokinShieldDroneAvatar.png",
-      "Name": "Orokin Drone Eximus",
-      "Section": "Orokin"
+    "Kuva Scorch": {
+      "Image": "FortressFlameLancer.png",
+      "Name": "Kuva Scorch",
+      "Section": "Grineer"
     },
-    "Orm Vambac": {
-      "Image": "OrmVambac.png",
-      "Name": "Orm Vambac",
-      "Section": "Corpus"
+    "Ancient Maggot": {
+      "Image": "AncientMaggot.png",
+      "Name": "Ancient Maggot",
+      "Section": "Infestation"
     },
-    "Orm Tech": {
-      "Image": "OrmTech.png",
-      "Name": "Orm Tech",
-      "Section": "Corpus"
+    "Kuva Roller": {
+      "Image": "RollingDroneAvatar.png",
+      "Name": "Kuva Roller",
+      "Section": "Grineer"
     },
-    "Orm Shield Osprey": {
-      "Image": "OrmShieldOsprey.png",
-      "Name": "Orm Shield Osprey",
-      "Section": "Corpus"
+    "Kuva Napalm Eximus": {
+      "Image": "FortressIncendiaryBombard.png",
+      "Name": "Kuva Napalm Eximus",
+      "Section": "Grineer"
     },
-    "Orm Ranger Crewman": {
-      "Image": "OrmRangerCrewman.png",
-      "Name": "Orm Ranger Crewman",
-      "Section": "Corpus"
+    "Kuva Hellion": {
+      "Image": "FortressJetpackMarine.png",
+      "Name": "Kuva Hellion",
+      "Section": "Grineer"
     },
-    "Elementa Culverin Eximus": {
-      "Image": "RogueCulverin.png",
-      "Name": "Elementa Culverin Eximus",
-      "Section": "The Murmur"
+    "Bladeswarm Derivator": {
+      "Image": "BladeswarmDerivator.png",
+      "Name": "Bladeswarm Derivator",
+      "Section": "Other"
     },
-    "Crewman": {
-      "Image": "CrewmanNormal.png",
-      "Name": "Crewman",
-      "Section": "Corpus"
-    },
-    "Orm Pilot": {
-      "Image": "OrmPilot.png",
-      "Name": "Orm Pilot",
-      "Section": "Corpus"
+    "Kuva Heavy Gunner": {
+      "Image": "FortressMinigunBombard.png",
+      "Name": "Kuva Heavy Gunner",
+      "Section": "Grineer"
     },
     "Saryn Specter": {
       "Image": "SarynHelmet.png",
@@ -6315,34 +7526,34 @@
       "Name": "Eidolon Gantulyst",
       "Section": "Sentient"
     },
-    "Orm Nullifier Crewman": {
-      "Image": "OrmNullifierCrewman.png",
-      "Name": "Orm Nullifier Crewman",
-      "Section": "Corpus"
+    "Kuva Flameblade": {
+      "Image": "FortressBlowtorchSawman.png",
+      "Name": "Kuva Flameblade",
+      "Section": "Grineer"
     },
-    "Orm MOA": {
-      "Image": "OrmMOA.png",
-      "Name": "Orm MOA",
-      "Section": "Corpus"
+    "Kuva Eviscerator Eximus": {
+      "Image": "FortressEviseratorLancer.png",
+      "Name": "Kuva Eviscerator Eximus",
+      "Section": "Grineer"
     },
-    "Orm Gox": {
-      "Image": "OrmGox.png",
-      "Name": "Orm Gox",
-      "Section": "Corpus"
+    "Kuva Ballista Eximus": {
+      "Image": "FortressGrineerFemale.png",
+      "Name": "Kuva Ballista Eximus",
+      "Section": "Grineer"
     },
-    "Orm Elite Crewman": {
-      "Image": "OrmEliteCrewman.png",
-      "Name": "Orm Elite Crewman",
-      "Section": "Corpus"
+    "Bloodfrenzy Gox": {
+      "Image": "BloodfrenzyGox.png",
+      "Name": "Bloodfrenzy Gox",
+      "Section": "Other"
     },
     "Runner": {
       "Image": "InfestedRunner.png",
       "Name": "Runner",
       "Section": "Infestation"
     },
-    "Grineer Warden Eximus": {
-      "Image": "DEGrineerWarden.png",
-      "Name": "Grineer Warden Eximus",
+    "Kuva Drahk Master": {
+      "Image": "FortressBeastMaster.png",
+      "Name": "Kuva Drahk Master",
       "Section": "Grineer"
     },
     "Tusk Eviscerator Eximus": {
@@ -6350,9 +7561,9 @@
       "Name": "Tusk Eviscerator Eximus",
       "Section": "Grineer"
     },
-    "Nox": {
-      "Image": "Nox.png",
-      "Name": "Nox",
+    "Kuva Butcher": {
+      "Image": "FortressBladeSawman.png",
+      "Name": "Kuva Butcher",
       "Section": "Grineer"
     },
     "Kuva Eviscerator": {
@@ -6360,56 +7571,57 @@
       "Name": "Kuva Eviscerator",
       "Section": "Grineer"
     },
-    "Nightwatch Manic": {
-      "Image": "NightwatchManic.png",
-      "Name": "Nightwatch Manic",
-      "Section": "Grineer"
-    },
-    "Common Condroc": {
+    "Kubrow": {
       "Section": "Unaffiliated",
-      "Image": "CondrocCommon.png",
-      "Name": "Common Condroc",
-      "Link": "Conservation"
+      "Image": "DEKubrow.png",
+      "Name": "Kubrow",
+      "Link": "Feral Kubrow"
+    },
+    "Bloodfrenzy Bailiff Eximus": {
+      "Image": "BloodfrenzyBailiff.png",
+      "Name": "Bloodfrenzy Bailiff Eximus",
+      "Section": "Other"
     },
     "Gyre Raider Eviscerator": {
       "Image": "GyreRaiderEviscerator.png",
       "Name": "Gyre Raider Eviscerator",
       "Section": "Grineer"
     },
-    "Exo Gokstad Crewship": {
-      "Image": "ExoGokstadCrewship.png",
-      "Name": "Exo Gokstad Crewship",
+    "Axio MOA Eximus": {
+      "Image": "AxioMOA.png",
+      "Name": "Axio MOA Eximus",
+      "Section": "Corpus"
+    },
+    "Kosma Supressor Eximus": {
+      "Image": "KosmaSupressor.png",
+      "Name": "Kosma Supressor Eximus",
       "Section": "Grineer"
     },
-    "Feral Diploid": {
-      "Image": "FeralDiploid.png",
-      "Name": "Feral Diploid",
-      "Section": "Infestation"
+    "Green Velocipod": {
+      "Section": "Unaffiliated",
+      "Image": "GreenVelocipod.png",
+      "Name": "Green Velocipod",
+      "Link": "Conservation"
     },
-    "Nightwatch Carrier": {
-      "Image": "NightwatchCarrierLancer.png",
-      "Name": "Nightwatch Carrier",
+    "Kosma Roller Sentry": {
+      "Image": "KosmaRoller.png",
+      "Name": "Kosma Roller Sentry",
       "Section": "Grineer"
     },
-    "Nightwatch Brunt Lancer": {
-      "Image": "NightwatchBruntLancer.png",
-      "Name": "Nightwatch Brunt Lancer",
+    "Kosma Gokstad Pilot Eximus": {
+      "Image": "KosmaGokstadPilot.png",
+      "Name": "Kosma Gokstad Pilot Eximus",
       "Section": "Grineer"
-    },
-    "Narmer Sapping Osprey": {
-      "Image": "NarmerCorpusDiscDrone.png",
-      "Name": "Narmer Sapping Osprey",
-      "Section": "Narmer"
     },
     "Gyre Cutter": {
       "Image": "GyreCutter.png",
       "Name": "Gyre Cutter",
       "Section": "Grineer"
     },
-    "Narmer Shield Lancer": {
-      "Image": "NarmerShieldLancer.png",
-      "Name": "Narmer Shield Lancer",
-      "Section": "Narmer"
+    "Mawbound Director": {
+      "Image": "MawboundDirector.png",
+      "Name": "Mawbound Director",
+      "Section": "Corpus"
     },
     "Nephil Vasca Kavat": {
       "Section": "Unaffiliated",
@@ -6417,55 +7629,55 @@
       "Name": "Nephil Vasca Kavat",
       "Link": "Conservation"
     },
-    "Narmer Raknoid": {
-      "Image": "NarmerBossArachnoid.png",
-      "Name": "Narmer Raknoid",
-      "Section": "Narmer"
+    "Kosma Flak": {
+      "Image": "KosmaFlak.png",
+      "Name": "Kosma Flak",
+      "Section": "Grineer"
     },
-    "Narmer Napalm": {
-      "Image": "NarmerIncendiaryBombard.png",
-      "Name": "Narmer Napalm",
-      "Section": "Narmer"
+    "Kosma Eviscerator Eximus": {
+      "Image": "KosmaEviscerator.png",
+      "Name": "Kosma Eviscerator Eximus",
+      "Section": "Grineer"
     },
-    "Narmer Lancer": {
-      "Image": "NarmerRifleLancer.png",
-      "Name": "Narmer Lancer",
-      "Section": "Narmer"
+    "Kosma Elite Lancer": {
+      "Image": "KosmaEliteLancer.png",
+      "Name": "Kosma Elite Lancer",
+      "Section": "Grineer"
     },
-    "Narmer Jailer": {
-      "Image": "NarmerCorpusGuard.png",
-      "Name": "Narmer Jailer",
-      "Section": "Narmer"
+    "Kosma Butcher": {
+      "Image": "KosmaButcher.png",
+      "Name": "Kosma Butcher",
+      "Section": "Grineer"
     },
     "Gruzzling Eximus": {
       "Image": "Gruzzling.png",
       "Name": "Gruzzling Eximus",
       "Section": "The Murmur"
     },
-    "Narmer Detron Crewman": {
-      "Image": "NarmerCorpusShotgun.png",
-      "Name": "Narmer Detron Crewman",
-      "Section": "Narmer"
+    "Aurax Vertec Eximus": {
+      "Image": "AuraxVertec.png",
+      "Name": "Aurax Vertec Eximus",
+      "Section": "Corpus"
     },
-    "Narmer Dera MOA": {
-      "Image": "NarmerCorpusDeraMoa.png",
-      "Name": "Narmer Dera MOA",
-      "Section": "Narmer"
-    },
-    "Eviscerator Eximus": {
-      "Image": "EliteShotgunLancerAvatar.png",
-      "Name": "Eviscerator Eximus",
+    "Kavor Defector 2": {
+      "Image": "CodexKavorDefector2.png",
+      "Name": "Kavor Defector",
       "Section": "Grineer"
+    },
+    "Juno Tech": {
+      "Image": "JunoTech.png",
+      "Name": "Juno Tech",
+      "Section": "Corpus"
     },
     "Arid Trooper Eximus": {
       "Image": "DesertShotgunLancerAvatar.png",
       "Name": "Arid Trooper Eximus",
       "Section": "Grineer"
     },
-    "Napalm": {
-      "Image": "IncendiaryBombardAvatar.png",
-      "Name": "Napalm",
-      "Section": "Grineer"
+    "Juno Sniper Crewman": {
+      "Image": "JunoSniperCrewman.png",
+      "Name": "Juno Sniper Crewman",
+      "Section": "Corpus"
     },
     "Kuva Siphon": {
       "Image": "KuvaSiphon.png",
@@ -6477,15 +7689,15 @@
       "Name": "Hurling Fragment",
       "Section": "The Murmur"
     },
-    "Nako Xol": {
-      "Image": "CCTeamARifleAgent.png",
-      "Name": "Nako Xol",
+    "Juno Sap Comba": {
+      "Image": "JunoSapComba.png",
+      "Name": "Juno Sap Comba",
       "Section": "Corpus"
     },
-    "Mutalist Osprey Carrier": {
-      "Image": "InfestedOsprey.png",
-      "Name": "Mutalist Osprey Carrier",
-      "Section": "Infestation"
+    "Juno Oxium Osprey": {
+      "Image": "JunoOxiumOsprey.png",
+      "Name": "Juno Oxium Osprey",
+      "Section": "Corpus"
     },
     "Lobber Crawler Eximus": {
       "Image": "GrenadeAvatar.png",
@@ -6497,10 +7709,10 @@
       "Name": "Executioner Harkonar",
       "Section": "Grineer"
     },
-    "Mutalist Osprey": {
-      "Image": "InfestedOsprey.png",
-      "Name": "Mutalist Osprey",
-      "Section": "Infestation"
+    "Grineer Target": {
+      "Image": "GrineerCaptureTarget.png",
+      "Name": "Grineer Target",
+      "Section": "Grineer"
     },
     "Drekar Lancer": {
       "Image": "SeaLabLancer.png",
@@ -6512,30 +7724,32 @@
       "Name": "Scaldra Flayer Eximus",
       "Section": "Scaldra"
     },
-    "Mine Osprey Eximus": {
-      "Image": "MineOspreyDE.png",
-      "Name": "Mine Osprey Eximus",
+    "Juno Disc MOA": {
+      "Image": "JunoDiscMOA.png",
+      "Name": "Juno Disc MOA",
       "Section": "Corpus"
     },
-    "Manic Bombard Eximus": {
-      "Image": "GrineerManicBombard.png",
-      "Name": "Manic Bombard Eximus",
-      "Section": "Grineer"
+    "Corrupted Lancer Eximus": {
+      "Image": "OrokinRifleLancerAvatar.png",
+      "Name": "Corrupted Lancer Eximus",
+      "Section": "Orokin"
     },
-    "Manic Bombard": {
-      "Image": "GrineerManicBombard.png",
-      "Name": "Manic Bombard",
-      "Section": "Grineer"
+    "Jordas Golem": {
+      "Image": "J3Golem.png",
+      "Name": "Jordas Golem",
+      "Section": "Infestation"
     },
-    "Mania": {
-      "Image": "RogueAcolyte.png",
-      "Name": "Mania",
-      "Section": "Stalker"
+    "Jen Dro": {
+      "Image": "CCTeamCDeceptionAgent.png",
+      "Name": "Jen Dro",
+      "Section": "Corpus"
     },
-    "Exo Raider Carver": {
-      "Image": "ExoRaiderCarver.png",
-      "Name": "Exo Raider Carver",
-      "Section": "Grineer"
+    "Jackal Eximus": {
+      "Image": "CodexAccurateJackalTerraEximus.png",
+      "Name": "Jackal Eximus",
+      "Link": "Terra Jackal",
+      "Caption": "Terra",
+      "Section": "Corpus"
     },
     "Vorac Ranger Crewman": {
       "Image": "VoracRangerCrewman.png",
@@ -6552,50 +7766,50 @@
       "Name": "Tusk Predator Eximus",
       "Section": "Grineer"
     },
-    "Lektro Commander": {
-      "Image": "LektroCommander.png",
-      "Name": "Lektro Commander",
+    "Exo Taktis": {
+      "Image": "ExoTaktis.png",
+      "Name": "Exo Taktis",
       "Section": "Grineer"
     },
-    "Leekter": {
-      "Image": "DeathSquadBrown.png",
-      "Name": "Leekter",
-      "Section": "Grineer"
+    "Commandeered Volt Prime": {
+      "Image": "VoltPrime_Thumb.png",
+      "Name": "Commandeered Volt Prime",
+      "Section": "Anarchs"
     },
-    "Leaper Eximus": {
-      "Image": "LeapingRunnerAvatar.png",
-      "Name": "Leaper Eximus",
-      "Section": "Infestation"
+    "Hyena PB": {
+      "Image": "DEHyenaPb.png",
+      "Name": "Hyena PB",
+      "Section": "Corpus"
     },
     "Juno Glaxion MOA Eximus": {
       "Image": "JunoGlaxionMOA.png",
       "Name": "Juno Glaxion MOA Eximus",
       "Section": "Corpus"
     },
-    "Leaper": {
-      "Image": "LeapingRunnerAvatar.png",
-      "Name": "Leaper",
-      "Section": "Infestation"
+    "Gruzzling": {
+      "Image": "Gruzzling.png",
+      "Name": "Gruzzling",
+      "Section": "The Murmur"
     },
-    "Latcher": {
-      "Image": "Latcher.png",
-      "Name": "Latcher",
+    "Drekar Trooper": {
+      "Image": "SeaLabTrooper.png",
+      "Name": "Drekar Trooper",
       "Section": "Grineer"
     },
-    "Taro Harpi": {
-      "Image": "TaroHarpi.png",
-      "Name": "Taro Harpi",
-      "Section": "Corpus"
+    "Exo Carabus": {
+      "Image": "ExoCarabus.png",
+      "Name": "Exo Carabus",
+      "Section": "Grineer"
     },
     "Axio Numon": {
       "Image": "AxioNumon.png",
       "Name": "Axio Numon",
       "Section": "Corpus"
     },
-    "Lancer Dreg": {
-      "Image": "GrnLaserDrone.png",
-      "Name": "Lancer Dreg",
-      "Section": "Grineer"
+    "Hokra-Vekk": {
+      "Image": "HokraVekk.png",
+      "Name": "Hokra-Vekk",
+      "Section": "Fornax Drowners"
     },
     "Commandeered Trinity Prime": {
       "Image": "TrinityPrime_Thumb.png",
@@ -6627,19 +7841,19 @@
       "Name": "Juno Fog Comba Eximus",
       "Section": "Corpus"
     },
-    "Kuva Napalm Eximus": {
-      "Image": "FortressIncendiaryBombard.png",
-      "Name": "Kuva Napalm Eximus",
+    "Hacked Drone": {
+      "Image": "EidolonHackableDrone.png",
+      "Name": "Hacked Drone",
+      "Section": "Other"
+    },
+    "Gyre Raider Carver Eximus": {
+      "Image": "GyreRaiderCarver.png",
+      "Name": "Gyre Raider Carver Eximus",
       "Section": "Grineer"
     },
-    "Kuva Heavy Gunner": {
-      "Image": "FortressMinigunBombard.png",
-      "Name": "Kuva Heavy Gunner",
-      "Section": "Grineer"
-    },
-    "Kuva Flameblade Eximus": {
-      "Image": "FortressBlowtorchSawman.png",
-      "Name": "Kuva Flameblade Eximus",
+    "Gyre Raider Carver": {
+      "Image": "GyreRaiderCarver.png",
+      "Name": "Gyre Raider Carver",
       "Section": "Grineer"
     },
     "White-Breasted Virmink": {
@@ -6648,14 +7862,14 @@
       "Name": "White-Breasted Virmink",
       "Link": "Conservation"
     },
-    "Kuva Drahk Master": {
-      "Image": "FortressBeastMaster.png",
-      "Name": "Kuva Drahk Master",
+    "Gyre Gokstad Pilot Eximus": {
+      "Image": "GyreGokstadPilot.png",
+      "Name": "Gyre Gokstad Pilot Eximus",
       "Section": "Grineer"
     },
-    "Kuva Drahk": {
-      "Image": "GrnArmoredKubrow.png",
-      "Name": "Kuva Drahk",
+    "Gyre Elite Lancer": {
+      "Image": "GyreEliteLancer.png",
+      "Name": "Gyre Elite Lancer",
       "Section": "Grineer"
     },
     "Feyarch Specter": {
@@ -6674,25 +7888,25 @@
       "Name": "Scaldra Barbican",
       "Section": "Scaldra"
     },
-    "Syzygy Prod Crewman": {
-      "Image": "NokkoInfSpaceman.png",
-      "Name": "Syzygy Prod Crewman",
-      "Section": "Other"
+    "Drowner Stevidact": {
+      "Image": "DrownerStevidact.png",
+      "Name": "Drowner Stevidact",
+      "Section": "Fornax Drowners"
     },
     "Heavy Gunner": {
       "Image": "HeavyFemaleGrineerAvatar.png",
       "Name": "Heavy Gunner",
       "Section": "Grineer"
     },
-    "Kosma Roller Sentry": {
+    "Kosma Roller Sentry Eximus": {
       "Image": "KosmaRoller.png",
-      "Name": "Kosma Roller Sentry",
+      "Name": "Kosma Roller Sentry Eximus",
       "Section": "Grineer"
     },
-    "Kosma Gokstad Pilot": {
-      "Image": "KosmaGokstadPilot.png",
-      "Name": "Kosma Gokstad Pilot",
-      "Section": "Grineer"
+    "Drowner Raknolyst Eximus": {
+      "Image": "DrownerRaknolyst.png",
+      "Name": "Drowner Raknolyst Eximus",
+      "Section": "Fornax Drowners"
     },
     "Ghoul Expired": {
       "Image": "GhoulExpired.png",
@@ -6704,19 +7918,19 @@
       "Name": "H-09 Efervon Tank",
       "Section": "Scaldra"
     },
-    "Exo Taktis": {
-      "Image": "ExoTaktis.png",
-      "Name": "Exo Taktis",
-      "Section": "Grineer"
+    "Drowner Aerofolis Eximus": {
+      "Image": "DrownerAerofolis.png",
+      "Name": "Drowner Aerofolis Eximus",
+      "Section": "Fornax Drowners"
     },
     "Elite Kosma Taktis": {
       "Image": "KosmaTaktisElite.png",
       "Name": "Elite Kosma Taktis",
       "Section": "Grineer"
     },
-    "Kosma Flak": {
-      "Image": "KosmaFlak.png",
-      "Name": "Kosma Flak",
+    "General Sargas Ruk": {
+      "Image": "SargasRukAvatarNew.png",
+      "Name": "General Sargas Ruk",
       "Section": "Grineer"
     },
     "Condrix": {
@@ -6724,9 +7938,9 @@
       "Name": "Condrix",
       "Section": "Sentient"
     },
-    "Kosma Elite Lancer": {
-      "Image": "KosmaEliteLancer.png",
-      "Name": "Kosma Elite Lancer",
+    "Elite Gyre Flak": {
+      "Image": "GyreFlakElite.png",
+      "Name": "Elite Gyre Flak",
       "Section": "Grineer"
     },
     "Corpus Ramsled": {
@@ -6749,9 +7963,9 @@
       "Name": "Ghoul Rictus Alpha",
       "Section": "Grineer"
     },
-    "Kavor Defector 2": {
-      "Image": "CodexKavorDefector2.png",
-      "Name": "Kavor Defector",
+    "Frontier Hellion Eximus": {
+      "Image": "ForestHellion.png",
+      "Name": "Frontier Hellion Eximus",
       "Section": "Grineer"
     },
     "Terra Provisor": {
@@ -6759,9 +7973,9 @@
       "Name": "Terra Provisor",
       "Section": "Corpus"
     },
-    "Comet Shard": {
-      "Image": "CometShard.png",
-      "Name": "Comet Shard",
+    "Aurax Atloc Raknoid Eximus": {
+      "Image": "AuraxAtlocRaknoid.png",
+      "Name": "Aurax Atloc Raknoid Eximus",
       "Section": "Corpus"
     },
     "Scrofa Drover Bursa": {
@@ -6774,35 +7988,36 @@
       "Name": "Deimos Runner",
       "Section": "Infestation"
     },
-    "Juno Sap Comba": {
-      "Image": "JunoSapComba.png",
-      "Name": "Juno Sap Comba",
-      "Section": "Corpus"
+    "Frontier Eviscerator": {
+      "Image": "ForestEviscerator.png",
+      "Name": "Frontier Eviscerator",
+      "Section": "Grineer"
     },
-    "Juno Oxium Osprey": {
-      "Image": "JunoOxiumOsprey.png",
-      "Name": "Juno Oxium Osprey",
-      "Section": "Corpus"
+    "Frogmouthed Sawgaw": {
+      "Section": "Unaffiliated",
+      "Image": "SnowBirdRare.png",
+      "Name": "Frogmouthed Sawgaw",
+      "Link": "Conservation"
     },
     "Demolisher Bonewidow (2)": {
       "Image": "Bonewidow.png",
       "Name": "Demolisher Bonewidow",
       "Section": "The Murmur"
     },
-    "Oculyst": {
-      "Image": "Scout.png",
-      "Name": "Oculyst",
-      "Section": "Sentient"
+    "Drowner Stevidact Eximus": {
+      "Image": "DrownerStevidact.png",
+      "Name": "Drowner Stevidact Eximus",
+      "Section": "Fornax Drowners"
     },
-    "Juno Disc MOA": {
-      "Image": "JunoDiscMOA.png",
-      "Name": "Juno Disc MOA",
-      "Section": "Corpus"
-    },
-    "Elite Lancer": {
-      "Image": "EliteRifleLancerAvatar.png",
-      "Name": "Elite Lancer",
+    "Fortress Scanner": {
+      "Image": "FortressScanner.png",
+      "Name": "Fortress Scanner",
       "Section": "Grineer"
+    },
+    "Fog Comba": {
+      "Image": "FogComba.png",
+      "Name": "Fog Comba",
+      "Section": "Corpus"
     },
     "Scrofa Heavy Trencher Eximus": {
       "Image": "NokkoMeleeHeavy.png",
@@ -6814,37 +8029,36 @@
       "Name": "Infested Mesa",
       "Section": "Infestation"
     },
-    "Jen Dro": {
-      "Image": "CCTeamCDeceptionAgent.png",
-      "Name": "Jen Dro",
-      "Section": "Corpus"
+    "Exo Raider Eximus": {
+      "Image": "ExoRaider.png",
+      "Name": "Exo Raider Eximus",
+      "Section": "Grineer"
     },
-    "Jackal Eximus": {
-      "Image": "CodexAccurateJackalTerraEximus.png",
-      "Name": "Jackal Eximus",
-      "Link": "Terra Jackal",
-      "Caption": "Terra",
-      "Section": "Corpus"
+    "Exo Raider Carver": {
+      "Image": "ExoRaiderCarver.png",
+      "Name": "Exo Raider Carver",
+      "Section": "Grineer"
     },
-    "Ionyx": {
-      "Image": "Ionyx.png",
-      "Name": "Ionyx",
-      "Section": "Sentient"
+    "Exo Outrider (2)": {
+      "Caption": "Uranus",
+      "Image": "ExoOutrider.png",
+      "Name": "Exo Outrider",
+      "Section": "Grineer"
     },
     "Drahk Master": {
       "Image": "GrnBeastMaster.png",
       "Name": "Drahk Master",
       "Section": "Grineer"
     },
-    "Drekar Heavy Gunner Eximus": {
-      "Image": "SeaLabHeavyGunner.png",
-      "Name": "Drekar Heavy Gunner Eximus",
-      "Section": "Grineer"
-    },
-    "Hyena PB": {
-      "Image": "DEHyenaPb.png",
-      "Name": "Hyena PB",
+    "Comet Shard": {
+      "Image": "CometShard.png",
+      "Name": "Comet Shard",
       "Section": "Corpus"
+    },
+    "Exo Gokstad Crewship": {
+      "Image": "ExoGokstadCrewship.png",
+      "Name": "Exo Gokstad Crewship",
+      "Section": "Grineer"
     },
     "Dargyn": {
       "Section": "Grineer",
@@ -6857,25 +8071,25 @@
       "Name": "Juno Elite Crewman",
       "Section": "Corpus"
     },
-    "Heavy Gunner Eximus": {
-      "Image": "HeavyFemaleGrineerAvatar.png",
-      "Name": "Heavy Gunner Eximus",
+    "Executioner Reth": {
+      "Image": "GrineerEngineer.png",
+      "Name": "Executioner Reth",
       "Section": "Grineer"
     },
-    "Hacked Drone": {
-      "Image": "EidolonHackableDrone.png",
-      "Name": "Hacked Drone",
-      "Section": "Other"
+    "Excalibur Specter": {
+      "Image": "ExcaliburHelmet.png",
+      "Name": "Excalibur Specter",
+      "Section": "Orokin"
     },
     "Scaldra Screamer": {
       "Image": "ScaldraScreamer.png",
       "Name": "Scaldra Screamer",
       "Section": "Scaldra"
     },
-    "Gyre Elite Lancer": {
-      "Image": "GyreEliteLancer.png",
-      "Name": "Gyre Elite Lancer",
-      "Section": "Grineer"
+    "Equinox Specter": {
+      "Image": "EquinoxHelmet.png",
+      "Name": "Equinox Specter",
+      "Section": "Orokin"
     },
     "Vapos Crewman Eximus": {
       "Image": "VaposCrewman.png",
@@ -6888,10 +8102,10 @@
       "Name": "Horrasque Stormer",
       "Link": "Conservation"
     },
-    "Grineer Target": {
-      "Image": "GrineerCaptureTarget.png",
-      "Name": "Grineer Target",
-      "Section": "Grineer"
+    "Elite Taro Weaver": {
+      "Image": "TaroWeaverElite.png",
+      "Name": "Elite Taro Weaver",
+      "Section": "Corpus"
     },
     "Nightwatch Hyekka Master": {
       "Image": "NightwatchCatMaster.png",
@@ -6908,14 +8122,14 @@
       "Name": "Scrofa Energy Chief",
       "Section": "Corpus"
     },
-    "Frontier Seeker": {
-      "Image": "ForestSeeker.png",
-      "Name": "Frontier Seeker",
+    "Elite Kosma Outrider": {
+      "Image": "KosmaOutriderElite.png",
+      "Name": "Elite Kosma Outrider",
       "Section": "Grineer"
     },
-    "Frontier Hellion Eximus": {
-      "Image": "ForestHellion.png",
-      "Name": "Frontier Hellion Eximus",
+    "Elite Kosma Cutter": {
+      "Image": "KosmaCutterElite.png",
+      "Name": "Elite Kosma Cutter",
       "Section": "Grineer"
     },
     "Gas Infested Hive": {
@@ -6928,15 +8142,15 @@
       "Name": "Techrot Galliflex Eximus",
       "Section": "Techrot"
     },
-    "Fortress Scanner": {
-      "Image": "FortressScanner.png",
-      "Name": "Fortress Scanner",
+    "Elite Arid Lancer": {
+      "Image": "DesertEliteRifleLancerAvatar.png",
+      "Name": "Elite Arid Lancer",
       "Section": "Grineer"
     },
-    "Fog Comba": {
-      "Image": "FogComba.png",
-      "Name": "Fog Comba",
-      "Section": "Corpus"
+    "Elementa Culverin Eximus": {
+      "Image": "RogueCulverin.png",
+      "Name": "Elementa Culverin Eximus",
+      "Section": "The Murmur"
     },
     "Gox": {
       "Image": "CrpCombatPod.png",
@@ -6958,30 +8172,30 @@
       "Name": "Vorac Detron Crewman",
       "Section": "Corpus"
     },
-    "Excalibur Specter": {
-      "Image": "ExcaliburHelmet.png",
-      "Name": "Excalibur Specter",
-      "Section": "Orokin"
+    "Drekar Heavy Gunner Eximus": {
+      "Image": "SeaLabHeavyGunner.png",
+      "Name": "Drekar Heavy Gunner Eximus",
+      "Section": "Grineer"
     },
     "Narmer Corpus Tech": {
       "Image": "NarmerCorpusTech.png",
       "Name": "Narmer Corpus Tech",
       "Section": "Narmer"
     },
-    "Tomb Protector Effigy": {
-      "Image": "InarosGolem.png",
-      "Name": "Tomb Protector Effigy",
-      "Section": "Unaffiliated"
-    },
-    "Elite Taro Weaver": {
-      "Image": "TaroWeaverElite.png",
-      "Name": "Elite Taro Weaver",
+    "Axio Numon Eximus": {
+      "Image": "AxioNumon.png",
+      "Name": "Axio Numon Eximus",
       "Section": "Corpus"
     },
-    "Elite Orm Basilisk": {
-      "Image": "OrmBasiliskElite.png",
-      "Name": "Elite Orm Basilisk",
-      "Section": "Corpus"
+    "Draga": {
+      "Image": "FrogLancer.png",
+      "Name": "Draga",
+      "Section": "Grineer"
+    },
+    "Demolisher Boiler": {
+      "Image": "DemolisherBoiler.png",
+      "Name": "Demolisher Boiler",
+      "Section": "Infestation"
     },
     "Gyre Hyena": {
       "Image": "GyreHyena.png",
@@ -6993,39 +8207,40 @@
       "Name": "Juggernaut Behemoth",
       "Section": "Infestation"
     },
-    "Elite Kosma Outrider": {
-      "Image": "KosmaOutriderElite.png",
-      "Name": "Elite Kosma Outrider",
-      "Section": "Grineer"
+    "Corrupted Lancer": {
+      "Image": "OrokinRifleLancerAvatar.png",
+      "Name": "Corrupted Lancer",
+      "Section": "Orokin"
     },
-    "Elite Kosma Cutter": {
-      "Image": "KosmaCutterElite.png",
-      "Name": "Elite Kosma Cutter",
-      "Section": "Grineer"
+    "Corpus Supra Target": {
+      "Image": "CorpusSupraTarget.png",
+      "Name": "Corpus Supra Target",
+      "Section": "Corpus"
     },
-    "Elite Gyre Flak": {
-      "Image": "GyreFlakElite.png",
-      "Name": "Elite Gyre Flak",
-      "Section": "Grineer"
+    "Bladeswarm Gox": {
+      "Image": "BladeswarmGox.png",
+      "Name": "Bladeswarm Gox",
+      "Section": "Other"
     },
-    "Elite Arid Lancer": {
-      "Image": "DesertEliteRifleLancerAvatar.png",
-      "Name": "Elite Arid Lancer",
-      "Section": "Grineer"
+    "Coolant Raknoid": {
+      "Image": "CoolantRaknoid.png",
+      "Name": "Coolant Raknoid",
+      "Section": "Corpus"
     },
     "Orm Railgun MOA": {
       "Image": "OrmRailgunMOA.png",
       "Name": "Orm Railgun MOA",
       "Section": "Corpus"
     },
-    "Drekar Trooper": {
-      "Image": "SeaLabTrooper.png",
-      "Name": "Drekar Trooper",
-      "Section": "Grineer"
+    "Common Condroc": {
+      "Section": "Unaffiliated",
+      "Image": "CondrocCommon.png",
+      "Name": "Common Condroc",
+      "Link": "Conservation"
     },
-    "Drekar Scorpion Eximus": {
-      "Image": "SeaLabScorpion.png",
-      "Name": "Drekar Scorpion Eximus",
+    "Commander Eximus": {
+      "Image": "GrineerMarineLeaderAvatar.png",
+      "Name": "Commander Eximus",
       "Section": "Grineer"
     },
     "Icemire Hyena": {
@@ -7043,25 +8258,27 @@
       "Name": "Exo Gokstad Pilot",
       "Section": "Grineer"
     },
-    "Demolisher Boiler": {
-      "Image": "DemolisherBoiler.png",
-      "Name": "Demolisher Boiler",
-      "Section": "Infestation"
+    "Cinderthresh Hyena (2)": {
+      "Caption": "Deepmines",
+      "Image": "CinderthreshHyena.png",
+      "Name": "Cinderthresh Hyena",
+      "Section": "Corpus"
     },
     "Nox Eximus": {
       "Image": "Nox.png",
       "Name": "Nox Eximus",
       "Section": "Grineer"
     },
-    "Corpus Supra Target": {
-      "Image": "CorpusSupraTarget.png",
-      "Name": "Corpus Supra Target",
-      "Section": "Corpus"
+    "Bloodfrenzy Trencher (2)": {
+      "Caption": "Duplicate entry",
+      "Image": "BloodfrenzyTrencherEntry2.png",
+      "Name": "Bloodfrenzy Trencher",
+      "Section": "Other"
     },
-    "Scrofa Drover Bursa Eximus": {
-      "Image": "NokkoBaseHeavyBiped.png",
-      "Name": "Scrofa Drover Bursa Eximus",
-      "Section": "Corpus"
+    "Bladeswarm Basilisk": {
+      "Image": "BladeswarmBasilisk.png",
+      "Name": "Bladeswarm Basilisk",
+      "Section": "Other"
     },
     "Brindle Kubrodon": {
       "Section": "Unaffiliated",
@@ -7079,10 +8296,10 @@
       "Name": "Scaldra Eradicator",
       "Section": "Scaldra"
     },
-    "Commandeered Volt Prime": {
-      "Image": "VoltPrime_Thumb.png",
-      "Name": "Commandeered Volt Prime",
-      "Section": "Anarchs"
+    "Axio Zerca Eximus": {
+      "Image": "AxioZerca.png",
+      "Name": "Axio Zerca Eximus",
+      "Section": "Corpus"
     },
     "Arid Lancer": {
       "Image": "DesertRifleLancerAvatar.png",
