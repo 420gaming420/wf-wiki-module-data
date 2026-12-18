@@ -669,6 +669,11 @@ local MissionData = {
 			Name = "Earth Proxima Derelict Point of Interest",
 			Link = "Earth Proxima",
 			LocationNote = "Completing [[Points of Interest]] on any node in [[Earth Proxima]]"
+		},		
+		["Elder Rustgarden Bounty"] = {
+			Name = "Elder Rustgarden Bounty",
+			Link = "Elder Rustgarden#Mantanimax",
+			LocationNote = "*[[Elder Rustgarden]], [[Fornax]]; talk to [[Mantanimax]]"
 		},
 		["Enter Nihil's Oubliette"] = {
 			Name = "Enter Nihil's Oubliette",
@@ -739,6 +744,16 @@ local MissionData = {
 			Name = "Kuva Siphon",
 			Link = "Kuva Siphon",
 			LocationNote = "See alerts tab in in-game [[World State Window]] for active Kuva Siphon nodes, must complete [[The War Within]] quest" 
+		},		
+		["Lastbloom Lounge Bounty"] = {
+			Name = "Lastbloom Lounge Bounty",
+			Link = "Lastbloom Lounge#Larynde",
+			LocationNote = "*[[Lastbloom Lounge]], [[Fornax]]; talk to [[Larynde]]"
+		},		
+		["Manifold 90-BF Bounty"] = {
+			Name = "Manifold 90-BF Bounty",
+			Link = "Manifold 90-BF#Ikkilyst",
+			LocationNote = "*[[Manifold 90-BF]], [[Fornax]]; talk to [[Ikkilyst]]"
 		},
 		["Necralisk Bounty"] = {
 			Name = "Necralisk Bounty",
@@ -1241,9 +1256,9 @@ local MissionData = {
 		{ Name = "Elder Rustgarden to Lastbloom Lounge Spy", Link = "Elder Rustgarden#Navigation", Planet = "Fornax", Type = "Spy", Quotes = "Spy/Quotes", Tileset = "Fornax", Enemy = "Fornax Drowners", MinLevel = 70, MaxLevel = 75, DropTableAlias = "FornaxSpy", MasteryExp = 0, InternalName = "TauNode123", Introduced = "45", NextNodes = {}, PreviousNodes = {}, IsTracked = false, CreditReward = 7900 },
 		{ Name = "Elder Rustgarden to Manifold 90-BF Assassination", Link = "Elder Rustgarden#Navigation", Planet = "Fornax", Type = "Assassination", Quotes = "Assassination/Quotes", Tileset = "Fornax", Enemy = "Fornax Drowners", MinLevel = 70, MaxLevel = 75, DropTableAlias = "FornaxAssassination", MasteryExp = 0, InternalName = "TauNode103", Introduced = "45", NextNodes = {}, PreviousNodes = {}, IsTracked = false, CreditReward = 7900, Drops = {} },
 		{ Name = "Elder Rustgarden to Manifold 90-BF Void Cascade", Link = "Elder Rustgarden#Navigation", Planet = "Fornax", Type = "Void Cascade", Quotes = "Void Cascade/Quotes", Tileset = "Fornax", Enemy = "Fornax Drowners", MinLevel = 70, MaxLevel = 75, DropTableAlias = "FornaxVoidCascade", MasteryExp = 0, InternalName = "TauNode105", Introduced = "45", NextNodes = {}, PreviousNodes = {}, IsTracked = false, CreditReward = 7900 },
-		{ Name = "Lastbloom Lounge", Link = "Lastbloom Lounge", Planet = "Fornax", Type = "Hub", Quotes = "Lastbloom Lounge/Quotes", Tileset = "Fornax", Enemy = "Fornax Alliance", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "", Introduced = "45", Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
-		{ Name = "Manifold 90-BF", Link = "Manifold 90-BF", Planet = "Fornax", Type = "Hub", Quotes = "Manifold 90-BF/Quotes", Tileset = "Fornax", Enemy = "Fornax Alliance", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "", Introduced = "45", Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
-		{ Name = "Elder Rustgarden", Link = "Elder Rustgarden", Planet = "Fornax", Type = "Hub", Quotes = "Elder Rustgarden/Quotes", Tileset = "Fornax", Enemy = "Fornax Alliance", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "", Introduced = "45", Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
+		{ Name = "Lastbloom Lounge", Link = "Lastbloom Lounge", Planet = "Fornax", Type = "Hub", Quotes = "Lastbloom Lounge/Quotes", Tileset = "Fornax", Enemy = "Fornax Alliance", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "FornaxCasinoHub", Introduced = "45", Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
+		{ Name = "Manifold 90-BF", Link = "Manifold 90-BF", Planet = "Fornax", Type = "Hub", Quotes = "Manifold 90-BF/Quotes", Tileset = "Fornax", Enemy = "Fornax Alliance", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "FornaxDocksHub1", Introduced = "45", Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
+		{ Name = "Elder Rustgarden", Link = "Elder Rustgarden", Planet = "Fornax", Type = "Hub", Quotes = "Elder Rustgarden/Quotes", Tileset = "Fornax", Enemy = "Fornax Alliance", MinLevel = 0, MaxLevel = 0, MasteryExp = 0, InternalName = "FornaxJunkyardHub2", Introduced = "45", Requirements = "Must have [[Tau (Quest)]] completed to access", CreditReward = 0 , IsTracked = false },
 
 		-- Perita
 		{ Name = "Olivine", Link = "Olivine", Planet = "Perita", Type = "Exterminate", Quotes = "Exterminate/Quotes", Tileset = "Perita", Enemy = "Sump Dazannah", MinLevel = 70, MaxLevel = 75, DropTableAlias = "PeritaExterminate", MasteryExp = 150, InternalName = "TauNode151", Introduced = "45", NextNodes = {"World-Seeder Oasis"}, PreviousNodes = {}, IsTracked = true, CreditsReward = 7900 },

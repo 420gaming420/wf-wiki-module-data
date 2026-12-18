@@ -1,12 +1,12 @@
 ---
 title: "Module:Vendors/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Vendors/data"
-wiki_timestamp: "2026-12-15T21:12:01Z"
+wiki_timestamp: "2026-12-17T20:58:40Z"
 ---
 
 Database of NPC vendor offerings. Items sold through the [Market](/w/Market "Market") not included.
 
-:   *Last updated: Tue, 15 Dec 2026 21:12:01 +0000 (UTC) by [User:Violyse](/w/User:Violyse?action=edit&redlink=1 "User:Violyse (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
+:   *Last updated: Thu, 17 Dec 2026 20:58:40 +0000 (UTC) by [User:Nelsei](/w/User:Nelsei "User:Nelsei") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
 
 ## General Offerings Schema
 
@@ -3164,6 +3164,64 @@ return {
 			},
 			Ranks = { [0] = "Initiation", "Brave", "Valiant", "Defender", "Protector", "General" },
 			Type = "Syndicate" 
+		},
+		["Taubound"] = {
+			Currency = "Moonflesh",
+			Link = "Epoch Operation: Taubound",
+			Name = "Taubound",
+			Offerings = {
+				{ "Contegorus Chest Plate", "Cosmetic", 175},
+				{ "Contegorus Pauldrons", "Cosmetic", 175},
+				{ "Contegorus Greaves", "Cosmetic", 175},
+				{ "Vacis Amp Skin", "Cosmetic", 375},
+				{ "Arturos Vessel Glyph", "Glyph", 100},
+				{ "Zioa Vessel Glyph", "Glyph", 100},
+				{ "Neolyst Natah Glyph", "Glyph", 100},
+				{ "Neolyst Natah Floof", "Decoration", 125},
+				{ "Devourer", "Somachord", 125},
+				{ "Khadati Sumdali", "Cosmetic", 250},
+				{ "Dhampyre Syandana", "Cosmetic", 500},
+				{ "Taubound Sigil", "Sigil", 100},
+				{ "Epoch Operation Vessel Emblem", "Cosmetic", 100},
+				{ "The Moon Killer Honoria", "Honoria", 175},
+				{ "Legendary Core", "Resource", 500},
+				{ "Naktavyre Shoulder Armor", "Cosmetic", 75},
+				{ "Naktavyre Chest Armor", "Cosmetic", 75},
+				{ "Naktavyre Leg Armor", "Cosmetic", 75},
+				{ "Haalvu", "Weapon", 150},
+				{ "Valdur’s Syandana", "Cosmetic", 175},
+				{ "Sling Stone Emblem", "Cosmetic", 75},
+				{ "Arid Fear Emblem", "Cosmetic", 75},
+				{ "Breeding Grounds Emblem", "Cosmetic", 75},
+				{ "Rift Sigil", "Sigil", 75},
+				{ "Spectra Vandal", "Weapon", 150},
+				{ "Basmu Blueprint", "Blueprint", 125},
+				{ "Cortege Supulchrax Skin", "Cosmetic", 125},
+				{ "Morgha Supulcrax Skin", "Cosmetic", 125},
+				{ "Krios Signa", "Cosmetic", 100},
+				{ "Ballroom Simulacrum", "Simulacrum", 125},
+				{ "Kuva", "Resource", 20, 2000},
+				{ "Credits", "Resource", 3, 10000},
+				{ "Endo", "Resource", 1, 100},
+				{ "Tauforged Crimson Archon Shard", "Resource", 375},
+				{ "Tauforged Azure Archon Shard", "Resource", 375},
+				{ "Tauforged Amber Archon Shard", "Resource", 375},
+				{ "Phased Clan Sigil", "Sigil", 50},
+				{ "Glyphed Clan Sigil", "Sigil", 50},
+				{ "Gilded Clan Sigil", "Sigil", 50},
+				{ "Melee Fortification", "Arcane", 5},
+				{ "Melee Retaliation", "Arcane", 5},
+				{ "Arcane Battery", "Arcane", 8},
+				{ "Arcane Ice Storm", "Arcane", 8},
+				{ "Melee Afflictions", "Arcane", 8},
+				{ "Melee Animosity", "Arcane", 8},
+				{ "Melee Exposure", "Arcane", 8},
+				{ "Melee Influence", "Arcane", 8},
+				{ "Melee Vortex", "Arcane", 8},
+				{ "Secondary Fortifier", "Arcane", 8},
+				{ "Secondary Surge", "Arcane", 8}
+			},
+			Type = "Event" 
 		},
 		["The Business"] = {
 			Currency = "Standing",

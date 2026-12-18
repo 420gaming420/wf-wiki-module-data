@@ -1,7 +1,7 @@
 ---
 title: "Module:Version/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Version/data"
-wiki_timestamp: "2026-12-16T22:11:02Z"
+wiki_timestamp: "2026-12-17T21:33:29Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Include official index links in schema like <https://www.warframe.com/patch-note
 
 Database for [Module:Version](/w/Module:Version "Module:Version"). Entries are in order by date in ascending order and are indexed by `Name` and each element in `Aliases` tables.
 
-:   *Last updated: Wed, 16 Dec 2026 22:11:02 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
+:   *Last updated: Thu, 17 Dec 2026 21:33:29 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
 
 ## Contents
 
@@ -649,6 +649,7 @@ Full Version List")]
 | [Hotfix 20.0.4](/w/Update_20#Hotfix_20.0.4 "Update 20") | 20.0 | H20.0.4 |  |  | ❌ | 2017-03-27 | <https://forums.warframe.com/topic/779000-octavias-anthem-hotfix-2004/> | 1490650924 | <https://web.archive.org/web/20201112022852/https://forums.warframe.com/topic/779000-octavias-anthem-hotfix-2004/> | 2020-11-12 |
 | [Hotfix 18.13.2](/w/Update_18#Hotfix_18.13.2 "Update 18") | 18.13 | H18.13.2 |  |  | ❌ | 2016-06-01 | <https://forums.warframe.com/topic/655270-hotfix-18132/> | 1464820671 | <https://web.archive.org/web/20201124155502/https://forums.warframe.com/topic/655270-hotfix-18132/> | 2020-11-24 |
 | [Hotfix 15.13.1](/w/Update_15#Hotfix_15.13.1 "Update 15") | 15.13 | H15.13.1 |  |  | ❌ | 2015-02-05 | <https://forums.warframe.com/topic/396596-hotfix-15131/> | 1423183983 | <https://web.archive.org/web/20200806134544/https://forums.warframe.com/topic/396596-hotfix-15131/> | 2020-08-06 |
+| [Hotfix 45.0.5](/w/Update_45:_Warframe:_Tau#Hotfix_45.0.5 "Update 45: Warframe: Tau") | 45 | H45.0.5 |  |  | ❌ | 2026-12-17 | <https://forums.warframe.com/topic/1539345-tau-hotfix-4505/> | 1797543016 | [PH] | [PH] |
 | [Hotfix 22.13.2](/w/Update_22#Hotfix_22.13.2 "Update 22") | 22.13 | H22.13.2 |  |  | ❌ | 2018-02-16 | <https://forums.warframe.com/topic/922693-shrine-of-the-eidolon-hotfix-22132/> | 1518810499 | <https://web.archive.org/web/20210119002554/https://forums.warframe.com/topic/922693-shrine-of-the-eidolon-hotfix-22132/> | 2021-01-19 |
 | [Hotfix 22.17.0.1](/w/Update_22#Hotfix_22.17.0.1 "Update 22") | 22.17 | H22.17.0.1 |  |  | ❌ | 2018-03-28 | <https://forums.warframe.com/topic/939097-shrine-of-the-eidolon-update-22170-221701/> | 1522262986 | <https://web.archive.org/web/20210307035854/https://forums.warframe.com/topic/939097-shrine-of-the-eidolon-update-22170-221701/> | 2021-03-07 |
 | [Hotfix 33.0.13](/w/Update_33#Hotfix_33.0.13 "Update 33") | 33.0 | H33.0.13 |  |  | ❌ | 2023-05-26 | <https://forums.warframe.com/topic/1354540-the-duviri-paradox-hotfix-33013/> | 1685126229 | <https://web.archive.org/web/20230526184341/https://forums.warframe.com/topic/1354540-the-duviri-paradox-hotfix-33013/> | 2023-05-26 |
@@ -21091,6 +21092,18 @@ local Versions = {
 		ArchiveLink = "[PH]",
 		ArchiveDate = "[PH]",
 		Timestamp = 1797457249
+	},
+	{
+		Name = "Hotfix 45.0.5",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.5",
+		Aliases = { "45.0.5" },
+		ShortName = "H45.0.5",
+		Date = "2026-12-17",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1539345-tau-hotfix-4505/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1797543016
 	},
 }
 

@@ -156,6 +156,11 @@ return {
 		Name = "Blades Sigil",
 		Link = "Sigils#Red Veil"
 	},
+	["Blockbuster Sigil"] = {
+		Image = "FornaxBlockbusterSigil(SxWhite).png",
+		Name = "Blockbuster Sigil",
+		Link = "Sigils#Fornax Alliance"
+	},
 	["Bloodshed Sigil"] = {
 		Image = "BloodiedSigil.png",
 		Name = "Bloodshed Sigil",
@@ -233,6 +238,11 @@ return {
 		Name = "Cavia Scholar Sigil",
 		Description = "A sigil representing prestige gained with the Cavia.",
 		Link = "Sigils#Cavia"
+	},
+	["Celebrity Sigil"] = {
+		Image = "FornaxCelebritySigil(SxWhite).png",
+		Name = "Celebrity Sigil",
+		Link = "Sigils#Fornax Alliance"
 	},
 	["Cephalon Simaris Sigil"] = {
 		Image = "CephalonSimarisSigil(SxWhite).png",
@@ -327,6 +337,11 @@ return {
 		Image = "CullSigil(SxWhite).png",
 		Name = "Cull Sigil",
 		Link = "Sigils#Red Veil"
+	},
+	["Curiosity Sigil"] = {
+		Image = "FornaxCuriositySigil(SxWhite).png",
+		Name = "Curiosity Sigil",
+		Link = "Sigils#Fornax Alliance"
 	},
 	["Cycle Five Sigil"] = {
 		Image = "PS4FiveYearSigil(SxWhite).png",
@@ -543,6 +558,11 @@ return {
 		Description = "This sigil commemorates the Tenno victory over the machinations of Nef Anyo.",
 		Link = "Sigils#Event Sigils"
 	},
+	["Feature Sigil"] = {
+		Image = "FornaxFeatureSigil(SxWhite).png",
+		Name = "Feature Sigil",
+		Link = "Sigils#Fornax Alliance"
+	},
 	["Festive Sigil"] = {
 		Image = "FestiveSigil(SxWhite).png",
 		Name = "Festive Sigil",
@@ -654,6 +674,11 @@ return {
 		Image = "GuidingPathSigil(SxWhite).png",
 		Name = "Guiding Path Sigil",
 		Link = "Sigils##Arbiters of Hexis"
+	},
+	["Headliner Sigil"] = {
+		Image = "FornaxHeadlinerSigil(SxWhite).png",
+		Name = "Headliner Sigil",
+		Link = "Sigils#Fornax Alliance"
 	},
 	["Hemocyte Sigil"] = {
 		Image = "HemocyteSigil(SxWhite).png",

@@ -529,6 +529,17 @@ return {
         Name = "Skaut Skin",
         Type = "Landing Craft Livery"
     },
+	["Skaut Prime Skin"] = {
+        CodexSecret = false,
+        Description = "Originally an Orokin era Grineer transport, this skin for the Skaut is unblemished by war - thus far.",
+        ExcludeFromCodex = true,
+        Image = "SkautPrimeSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipPrimeSkin",
+		Introduced = "45",
+        Link = "Skaut Prime Skin",
+        Name = "Skaut Prime Skin",
+        Type = "Landing Craft Livery"
+    },
     ["Skaut Day of the Dead Skin"] = {
         CodexSecret = false,
         Description = "Decorate the Skaut's functional Grineer design with colorful paint and festive designs.",

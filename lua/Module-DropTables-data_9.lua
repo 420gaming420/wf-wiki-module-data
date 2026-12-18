@@ -698,6 +698,20 @@ local DropData = {
 			SigilChance = 100,
 			Sigils = { { "Alad V Sigil", "Sigil", 100 } } 
 		},
+		["Alliance Clotholyst"] = {
+			ModChance = 3,
+			Mods = {
+				{ "Endo", "Resource", 72.74, 15 },
+				{ "Endo", "Resource", 10.48, 50 },
+				{ "Sensate Strike", "Mod", 5.24 },
+				{ "Sensate Rounds", "Mod", 5.24 },
+				{ "Final Mercy", "Mod", 1.57 },
+				{ "Focus Fire", "Mod", 1.57 },
+				{ "Exploitation", "Mod", 1.57 },
+				{ "Sensate Claws", "Mod", 1.57 } 
+			},
+			Name = "Alliance Clotholyst"
+		},
 		["Amalgam Alkonost"] = {
 			ModChance = 15,
 			Mods = {
@@ -1098,10 +1112,20 @@ local DropData = {
 		["Ancient Thumper"] = {
 			ResourceChance = 100,
 			Resources = {
+				{ "Distilled Lashali", "Resource", 100, 5 },
 				{ "Blattodea Skitter", "Resource", 50 },
 				{ "Mantodea Imperatrix", "Resource", 50 }
 			},
 			Name = "Ancient Thumper"
+		},
+		["Ancient Thumper (Steel Path)"] = {
+			ResourceChance = 100,
+			Resources = {
+				{ "Distilled Lashali", "Resource", 100, 10 },
+				{ "Vespidae Lashalus", "Resource", 100 }
+			},
+			Link = "Ancient Thumper",
+			Name = "Ancient Thumper (Steel Path)"
 		},
 		Angst = {
 			ModChance = 100,
@@ -3905,39 +3929,39 @@ local DropData = {
 		["Drowner Aerofolis"] = {
 			ModChance = 3,
 			Mods = {
-				{ "Endo", "Resource", 81.33, 15 },
-				{ "Endo", "Resource", 7.9, 50 },
-				{ "Sensate Edge", "Mod", 4.31 },
-				{ "Sensate Shell", "Mod", 4.31 },
-				{ "Sensate Claws", "Mod", 0.72 },
-				{ "Overkill", "Mod", 0.72 },
-				{ "Point Attraction", "Mod", 0.72 } 
+				{ "Endo", "Resource", 74.6, 15 },
+				{ "Endo", "Resource", 10.08, 50 },
+				{ "Sensate Edge", "Mod", 5.24 },
+				{ "Sensate Shell", "Mod", 5.24 },
+				{ "Sensate Claws", "Mod", 1.61 },
+				{ "Overkill", "Mod", 1.61 },
+				{ "Point Attraction", "Mod", 1.61 } 
 			},
 			Name = "Drowner Aerofolis"
 		},
 		["Drowner Aeroglabe"] = {
 			ModChance = 3,
 			Mods = {
-				{ "Endo", "Resource", 81.33, 15 },
-				{ "Endo", "Resource", 7.9, 50 },
-				{ "Sensate Edge", "Mod", 4.31 },
-				{ "Sensate Shell", "Mod", 4.31 },
-				{ "Sensate Claws", "Mod", 0.72 },
-				{ "Overkill", "Mod", 0.72 },
-				{ "Point Attraction", "Mod", 0.72 } 
+				{ "Endo", "Resource", 74.6, 15 },
+				{ "Endo", "Resource", 10.08, 50 },
+				{ "Sensate Edge", "Mod", 5.24 },
+				{ "Sensate Shell", "Mod", 5.24 },
+				{ "Sensate Claws", "Mod", 1.61 },
+				{ "Overkill", "Mod", 1.61 },
+				{ "Point Attraction", "Mod", 1.61 } 
 			},
 			Name = "Drowner Aeroglabe"
 		},
 		["Drowner Aerospira"] = {
 			ModChance = 3,
 			Mods = {
-				{ "Endo", "Resource", 81.33, 15 },
-				{ "Endo", "Resource", 7.9, 50 },
-				{ "Sensate Edge", "Mod", 4.31 },
-				{ "Sensate Shell", "Mod", 4.31 },
-				{ "Sensate Claws", "Mod", 0.72 },
-				{ "Overkill", "Mod", 0.72 },
-				{ "Point Attraction", "Mod", 0.72 } 
+				{ "Endo", "Resource", 74.6, 15 },
+				{ "Endo", "Resource", 10.08, 50 },
+				{ "Sensate Edge", "Mod", 5.24 },
+				{ "Sensate Shell", "Mod", 5.24 },
+				{ "Sensate Claws", "Mod", 1.61 },
+				{ "Overkill", "Mod", 1.61 },
+				{ "Point Attraction", "Mod", 1.61 } 
 			},
 			Name = "Drowner Aerospira"
 		},
@@ -3972,27 +3996,27 @@ local DropData = {
 		["Drowner Clotholyst"] = {
 			ModChance = 3,
 			Mods = {
-				{ "Endo", "Resource", 81.33, 15 },
-				{ "Endo", "Resource", 7.9, 50 },
-				{ "Sensate Strike", "Mod", 4.31 },
-				{ "Sensate Rounds", "Mod", 4.31 },
-				{ "Final Mercy", "Mod", 0.54 },
-				{ "Focus Fire", "Mod", 0.54 },
-				{ "Exploitation", "Mod", 0.54 },
-				{ "Sensate Claws", "Mod", 0.54 } 
+				{ "Endo", "Resource", 72.74, 15 },
+				{ "Endo", "Resource", 10.48, 50 },
+				{ "Sensate Strike", "Mod", 5.24 },
+				{ "Sensate Rounds", "Mod", 5.24 },
+				{ "Final Mercy", "Mod", 1.57 },
+				{ "Focus Fire", "Mod", 1.57 },
+				{ "Exploitation", "Mod", 1.57 },
+				{ "Sensate Claws", "Mod", 1.57 } 
 			},
 			Name = "Drowner Clotholyst"
 		},
 		["Drowner Raknolyst"] = {
 			ModChance = 3,
 			Mods = {
-				{ "Endo", "Resource", 81.33, 15 },
-				{ "Endo", "Resource", 7.9, 50 },
-				{ "Sensate Barrel", "Mod", 4.31 },
-				{ "Sensate Shot", "Mod", 4.31 },
-				{ "Crack Shot", "Mod", 0.72 },
-				{ "Sensate Claws", "Mod", 0.72 },
-				{ "Death Sender", "Mod", 0.72 } 
+				{ "Endo", "Resource", 73.9, 15 },
+				{ "Endo", "Resource", 10.65, 50 },
+				{ "Sensate Barrel", "Mod", 5.33 },
+				{ "Sensate Shot", "Mod", 5.33 },
+				{ "Crack Shot", "Mod", 1.6 },
+				{ "Sensate Claws", "Mod", 1.6 },
+				{ "Death Sender", "Mod", 1.6 } 
 			},
 			Name = "Drowner Raknolyst"
 		},
@@ -4013,13 +4037,13 @@ local DropData = {
 		["Drowner Stevidact"] = {
 			ModChance = 3,
 			Mods = {
-				{ "Endo", "Resource", 81.33, 15 },
-				{ "Endo", "Resource", 7.9, 50 },
-				{ "Sensate Edge", "Mod", 4.31 },
-				{ "Sensate Shell", "Mod", 4.31 },
-				{ "Sensate Claws", "Mod", 0.72 },
-				{ "Overkill", "Mod", 0.72 },
-				{ "Point Attraction", "Mod", 0.72 } 
+				{ "Endo", "Resource", 74.6, 15 },
+				{ "Endo", "Resource", 10.08, 50 },
+				{ "Sensate Edge", "Mod", 5.24 },
+				{ "Sensate Shell", "Mod", 5.24 },
+				{ "Sensate Claws", "Mod", 1.61 },
+				{ "Overkill", "Mod", 1.61 },
+				{ "Point Attraction", "Mod", 1.61 } 
 			},
 			Name = "Drowner Stevidact"
 		},
@@ -12241,6 +12265,8 @@ local DropData = {
 				{ "Shredder", "Mod", 25.29 } 
 			},
 			Name = "Terra Elite Overtaker",
+            PigmentChance = 20,
+			Pigments = { { "Coolant Blue Pigment", "Resource", 100, 5 } },
 			ResourceChance = 15,
 			Resources = { { "Region Resource", "Resource", 100 } } 
 		},
@@ -16680,7 +16706,7 @@ local DropData = {
 			Tier = "50-60-F",
 			Type = "Arcana Isolation Vault Bounty" 
 		},
-	["Ascension"] = {
+		["Ascension"] = {
 			Alias = "Ascension",
 			InternalName = "/Lotus/Types/Game/MissionDecks/AscensionMissionRewards/AscensionRewards",
 			Link = "Ascension",
@@ -20101,6 +20127,240 @@ local DropData = {
 			},
 			Tier = "Fornax",
 			Type = "Void Cascade"
+		},
+		["FornaxCasinoBounty1"] = {
+			Alias = "FornaxCasinoBounty1",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Lastbloom Lounge#Larynde",
+			Name = "Lastbloom Lounge Bounty Lvl 70-75",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 21.05, 1500 },
+					{ "Lastbloom Signet", "Resource", 21.05, 10 },
+					{ "Fornax Alliance Jack Card", "Resource", 15.79, 4 },
+					{ "Chips", "Resource", 13.16, 50000 },
+					{ "Ayatan Ayr Sculpture", "Ayatan Sculpture", 5.26 },
+					{ "Brysko Neuroptics Blueprint", "Blueprint", 13.16 },
+					{ "Chimeric Distillate", "Resource", 5.26, 5 },
+					{ "Chips", "Resource", 5.26, 65000 } 
+				},
+			},
+			Tier = "70-75",
+			Type = "Lastbloom Lounge Bounty"
+		},
+		["FornaxCasinoBounty2"] = {
+			Alias = "FornaxCasinoBounty2",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Lastbloom Lounge#Larynde",
+			Name = "Lastbloom Lounge Bounty Lvl 80-85",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 21.05, 1800 },
+					{ "Lastbloom Signet", "Resource", 21.05, 15 },
+					{ "Fornax Alliance Queen Card", "Resource", 15.79, 4 },
+					{ "Chips", "Resource", 13.16, 60000 },
+					{ "Ayatan Piv Sculpture", "Ayatan Sculpture", 5.26 },
+					{ "Brysko Neuroptics Blueprint", "Blueprint", 13.16 },
+					{ "Chimeric Distillate", "Resource", 5.26, 10 },
+					{ "Chips", "Resource", 5.26, 75000 } 
+				},
+			},
+			Tier = "80-85",
+			Type = "Lastbloom Lounge Bounty"
+		},
+		["FornaxCasinoBounty3"] = {
+			Alias = "FornaxCasinoBounty3",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Lastbloom Lounge#Larynde",
+			Name = "Lastbloom Lounge Bounty Lvl 90-95",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 22.22, 2400 },
+					{ "Lastbloom Signet", "Resource", 22.22, 20 },
+					{ "Fornax Alliance King Card", "Resource", 16.67, 4 },
+					{ "Chips", "Resource", 13.89, 70000 },
+					{ "Ayatan Orta Sculpture", "Ayatan Sculpture", 5.56 },
+					{ "Brysko Neuroptics Blueprint", "Blueprint", 13.89 },
+					{ "Chips", "Resource", 5.56, 85000 } 
+				},
+			},
+			Tier = "90-95",
+			Type = "Lastbloom Lounge Bounty"
+		},
+		["FornaxCasinoBounty4"] = {
+			Alias = "FornaxCasinoBounty4",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Lastbloom Lounge#Larynde",
+			Name = "Lastbloom Lounge Bounty Lvl 100-105",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 22.22, 3000 },
+					{ "Lastbloom Signet", "Resource", 22.22, 30 },
+					{ "Fornax Alliance Ace Card", "Resource", 16.67, 4 },
+					{ "Chips", "Resource", 13.89, 80000 },
+					{ "Aya", "Resource", 5.56 },
+					{ "Brysko Neuroptics Blueprint", "Blueprint", 13.89 },
+					{ "Chips", "Resource", 5.56, 100000 } 
+				},
+			},
+			Tier = "100-105",
+			Type = "Lastbloom Lounge Bounty"
+		},
+		["FornaxDocksBounty1"] = {
+			Alias = "FornaxDocksBounty1",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Manifold 90-BF#Ikkilyst",
+			Name = "Manifold 90-BF Bounty Lvl 70-75",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 21.05, 1500 },
+					{ "Universal Amniotika", "Resource", 21.05, 10 },
+					{ "Fornax Alliance Jack Card", "Resource", 15.79, 4 },
+					{ "Chips", "Resource", 13.16, 50000 },
+					{ "Ayatan Ayr Sculpture", "Ayatan Sculpture", 5.26 },
+					{ "Brysko Systems Blueprint", "Blueprint", 13.16 },
+					{ "Chimeric Distillate", "Resource", 5.26, 5 },
+					{ "Chips", "Resource", 5.26, 65000 } 
+				},
+			},
+			Tier = "70-75",
+			Type = "Manifold 90-BF Bounty"
+		},
+		["FornaxDocksBounty2"] = {
+			Alias = "FornaxDocksBounty2",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Manifold 90-BF#Ikkilyst",
+			Name = "Manifold 90-BF Bounty Lvl 80-85",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 21.05, 1800 },
+					{ "Universal Amniotika", "Resource", 21.05, 15 },
+					{ "Fornax Alliance Queen Card", "Resource", 15.79, 4 },
+					{ "Chips", "Resource", 13.16, 60000 },
+					{ "Ayatan Piv Sculpture", "Ayatan Sculpture", 5.26 },
+					{ "Brysko Systems Blueprint", "Blueprint", 13.16 },
+					{ "Chimeric Distillate", "Resource", 5.26, 10 },
+					{ "Chips", "Resource", 5.26, 75000 } 
+				},
+			},
+			Tier = "80-85",
+			Type = "Manifold 90-BF Bounty"
+		},
+		["FornaxDocksBounty3"] = {
+			Alias = "FornaxDocksBounty3",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Manifold 90-BF#Ikkilyst",
+			Name = "Manifold 90-BF Bounty Lvl 90-95",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 22.22, 2400 },
+					{ "Universal Amniotika", "Resource", 22.22, 20 },
+					{ "Fornax Alliance King Card", "Resource", 16.67, 4 },
+					{ "Chips", "Resource", 13.89, 70000 },
+					{ "Ayatan Orta Sculpture", "Ayatan Sculpture", 5.56 },
+					{ "Brysko Systems Blueprint", "Blueprint", 13.89 },
+					{ "Chips", "Resource", 5.56, 85000 } 
+				},
+			},
+			Tier = "90-95",
+			Type = "Manifold 90-BF Bounty"
+		},
+		["FornaxDocksBounty4"] = {
+			Alias = "FornaxDocksBounty4",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Manifold 90-BF#Ikkilyst",
+			Name = "Manifold 90-BF Bounty Lvl 100-105",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 22.22, 3000 },
+					{ "Universal Amniotika", "Resource", 22.22, 30 },
+					{ "Fornax Alliance Ace Card", "Resource", 16.67, 4 },
+					{ "Chips", "Resource", 13.89, 80000 },
+					{ "Aya", "Resource", 5.56 },
+					{ "Brysko Systems Blueprint", "Blueprint", 13.89 },
+					{ "Chips", "Resource", 5.56, 100000 } 
+				},
+			},
+			Tier = "100-105",
+			Type = "Manifold 90-BF Bounty"
+		},
+		["FornaxJunkyardBounty1"] = {
+			Alias = "FornaxJunkyardBounty1",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Elder Rustgarden#Mantanimax",
+			Name = "Elder Rustgarden Bounty Lvl 70-75",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 21.05, 1500 },
+					{ "Hydraulystic Fluid", "Resource", 21.05, 10 },
+					{ "Fornax Alliance Jack Card", "Resource", 15.79, 4 },
+					{ "Chips", "Resource", 13.16, 50000 },
+					{ "Ayatan Ayr Sculpture", "Ayatan Sculpture", 5.26 },
+					{ "Brysko Chassis Blueprint", "Blueprint", 13.16 },
+					{ "Chimeric Distillate", "Resource", 5.26, 5 },
+					{ "Chips", "Resource", 5.26, 65000 } 
+				},
+			},
+			Tier = "70-75",
+			Type = "Elder Rustgarden Bounty"
+		},
+		["FornaxJunkyardBounty2"] = {
+			Alias = "FornaxJunkyardBounty2",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Elder Rustgarden#Mantanimax",
+			Name = "Elder Rustgarden Bounty Lvl 80-85",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 21.05, 1800 },
+					{ "Hydraulystic Fluid", "Resource", 21.05, 15 },
+					{ "Fornax Alliance Queen Card", "Resource", 15.79, 4 },
+					{ "Chips", "Resource", 13.16, 60000 },
+					{ "Ayatan Piv Sculpture", "Ayatan Sculpture", 5.26 },
+					{ "Brysko Chassis Blueprint", "Blueprint", 13.16 },
+					{ "Chimeric Distillate", "Resource", 5.26, 10 },
+					{ "Chips", "Resource", 5.26, 75000 } 
+				},
+			},
+			Tier = "80-85",
+			Type = "Elder Rustgarden Bounty"
+		},
+		["FornaxJunkyardBounty3"] = {
+			Alias = "FornaxJunkyardBounty3",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Elder Rustgarden#Mantanimax",
+			Name = "Elder Rustgarden Bounty Lvl 90-95",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 22.22, 2400 },
+					{ "Hydraulystic Fluid", "Resource", 22.22, 20 },
+					{ "Fornax Alliance King Card", "Resource", 16.67, 4 },
+					{ "Chips", "Resource", 13.89, 70000 },
+					{ "Ayatan Orta Sculpture", "Ayatan Sculpture", 5.56 },
+					{ "Brysko Chassis Blueprint", "Blueprint", 13.89 },
+					{ "Chips", "Resource", 5.56, 85000 } 
+				},
+			},
+			Tier = "90-95",
+			Type = "Elder Rustgarden Bounty"
+		},
+		["FornaxJunkyardBounty4"] = {
+			Alias = "FornaxJunkyardBounty4",
+			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			Link = "Elder Rustgarden#Mantanimax",
+			Name = "Elder Rustgarden Bounty Lvl 100-105",
+			Rewards = {
+				A = {
+					{ "Endo", "Resource", 22.22, 3000 },
+					{ "Hydraulystic Fluid", "Resource", 22.22, 30 },
+					{ "Fornax Alliance Ace Card", "Resource", 16.67, 4 },
+					{ "Chips", "Resource", 13.89, 80000 },
+					{ "Aya", "Resource", 5.56 },
+					{ "Brysko Chassis Blueprint", "Blueprint", 13.89 },
+					{ "Chips", "Resource", 5.56, 100000 } 
+				},
+			},
+			Tier = "100-105",
+			Type = "Elder Rustgarden Bounty"
 		},
 		["FortunaBounty1-1"] = {
 			Alias = "FortunaBounty1-1",

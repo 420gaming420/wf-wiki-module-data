@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-10-09T08:40:02.534Z"
+    "converted_at": "2026-12-18T07:53:22.399Z"
   },
   "_comments": "",
   "Scimitar Magus Skin": {
@@ -57,6 +57,16 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
+  "Xiphos Lilieae Skin": {
+    "Type": "Landing Craft Livery",
+    "Image": "XiphosLilieaeSkin.png",
+    "Description": "A unique Xiphos skin, designed by MaceMadunusus.",
+    "Link": "Xiphos Lilieae Skin",
+    "Name": "Xiphos Lilieae Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Liset/Gyroscope/SWXiphosLilieaeSkin",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Charger Liset Skin": {
     "Type": "Landing Craft Livery",
     "Image": "ChargerLisetSkin.png",
@@ -77,16 +87,6 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Xiphos Lilieae Skin": {
-    "Type": "Landing Craft Livery",
-    "Image": "XiphosLilieaeSkin.png",
-    "Description": "A unique Xiphos skin, designed by MaceMadunusus.",
-    "Link": "Xiphos Lilieae Skin",
-    "Name": "Xiphos Lilieae Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Liset/Gyroscope/SWXiphosLilieaeSkin",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Xiphos Kuva Skin": {
     "Type": "Landing Craft Livery",
     "Image": "XiphosKuvaSkin.png",
@@ -95,6 +95,17 @@
     "Name": "Xiphos Kuva Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Liset/Gyroscope/LisetGyroscopeGrineerQueens",
     "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Skaut Prime Skin": {
+    "Type": "Landing Craft Livery",
+    "Description": "Originally an Orokin era Grineer transport, this skin for the Skaut is unblemished by war - thus far.",
+    "Link": "Skaut Prime Skin",
+    "ExcludeFromCodex": true,
+    "Image": "SkautPrimeSkin.png",
+    "Name": "Skaut Prime Skin",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipPrimeSkin",
     "CodexSecret": false
   },
   "Liset Skin": {
@@ -127,14 +138,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Liset Prisma Skin": {
+  "Xiphos Henipa Skin": {
     "Type": "Landing Craft Livery",
-    "Image": "LisetPrismaSkin.png",
-    "Description": "A customized exterior for your Liset.",
-    "Link": "Liset Prisma Skin",
-    "Name": "Liset Prisma Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Liset/LisetSkinVoidTrader",
-    "ExcludeFromCodex": false,
+    "Image": "XiphosHenipaSkin.png",
+    "Description": "A unique skin for the Xiphos landing craft.",
+    "Link": "Xiphos Henipa Skin",
+    "Name": "Xiphos Henipa Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Liset/Gyroscope/LisetGyroscopeSkinNekrognos",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Scimitar Cydonia Skin": {
@@ -147,14 +158,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Xiphos Henipa Skin": {
+  "Terror Landing Craft Skin": {
     "Type": "Landing Craft Livery",
-    "Image": "XiphosHenipaSkin.png",
-    "Description": "A unique skin for the Xiphos landing craft.",
-    "Link": "Xiphos Henipa Skin",
-    "Name": "Xiphos Henipa Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Liset/Gyroscope/LisetGyroscopeSkinNekrognos",
-    "ExcludeFromCodex": true,
+    "Image": "TerrorLandingCraftSkin.png",
+    "Description": "Transform your Landing Craft into a perfect match for Stalker’s.",
+    "Link": "Terror Landing Craft Skin",
+    "Name": "Terror Landing Craft Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Liset/StalkerShipDeluxeSkin",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Arclite Landing Craft Skin": {
@@ -177,14 +188,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Terror Landing Craft Skin": {
+  "Spektaka Liset Skin": {
     "Type": "Landing Craft Livery",
-    "Image": "TerrorLandingCraftSkin.png",
-    "Description": "Transform your Landing Craft into a perfect match for Stalker’s.",
-    "Link": "Terror Landing Craft Skin",
-    "Name": "Terror Landing Craft Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Liset/StalkerShipDeluxeSkin",
-    "ExcludeFromCodex": false,
+    "Image": "SpektakaLisetSkin.png",
+    "Description": "Blast through the Origin System with this alluring Liset skin.",
+    "Link": "Spektaka Liset Skin",
+    "Name": "Spektaka Liset Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Liset/LisetSkinTwitchPrime",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Liset Obsidian Skin": {
@@ -207,14 +218,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Spektaka Liset Skin": {
+  "Liset Prisma Skin": {
     "Type": "Landing Craft Livery",
-    "Image": "SpektakaLisetSkin.png",
-    "Description": "Blast through the Origin System with this alluring Liset skin.",
-    "Link": "Spektaka Liset Skin",
-    "Name": "Spektaka Liset Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/Liset/LisetSkinTwitchPrime",
-    "ExcludeFromCodex": true,
+    "Image": "LisetPrismaSkin.png",
+    "Description": "A customized exterior for your Liset.",
+    "Link": "Liset Prisma Skin",
+    "Name": "Liset Prisma Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Liset/LisetSkinVoidTrader",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Xiphos Ifrit Skin": {

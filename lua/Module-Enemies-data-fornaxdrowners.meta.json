@@ -1,12 +1,12 @@
 {
   "page": "Module:Enemies/data/fornaxdrowners",
-  "wiki_timestamp": "2026-12-16T11:32:11Z",
-  "extracted_at": "2026-12-16T13:17:19.876241+00:00",
+  "wiki_timestamp": "2026-12-17T15:23:46Z",
+  "extracted_at": "2026-12-18T07:53:14.711636+00:00",
   "lua_files": [
     "Module-Enemies-data-fornaxdrowners_0.lua"
   ],
   "lua_block_count": 1,
-  "file_size": 20770,
+  "file_size": 21812,
   "comment_count": 7,
   "status": "success"
 }

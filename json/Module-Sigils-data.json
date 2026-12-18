@@ -4,9 +4,14 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-10-01T08:33:29.778Z"
+    "converted_at": "2026-12-18T07:53:27.693Z"
   },
   "_comments": "",
+  "Celebrity Sigil": {
+    "Image": "FornaxCelebritySigil(SxWhite).png",
+    "Name": "Celebrity Sigil",
+    "Link": "Sigils#Fornax Alliance"
+  },
   "Fractal Sigil": {
     "Name": "Fractal Sigil",
     "Image": "FractalSigil(SxWhite).png",
@@ -18,6 +23,11 @@
     "Image": "HoldfastsGuardianSigil(SxWhite).png",
     "Name": "Holdfasts Guardian Sigil",
     "Link": "Sigils#The Holdfasts"
+  },
+  "Blockbuster Sigil": {
+    "Image": "FornaxBlockbusterSigil(SxWhite).png",
+    "Name": "Blockbuster Sigil",
+    "Link": "Sigils#Fornax Alliance"
   },
   "Raya Orbitus Sigil": {
     "Description": "Display the elegant lines of the cosmos with this Raya series sigil.",
@@ -111,6 +121,11 @@
     "Image": "GrowthSigil(SxWhite).png",
     "Description": "A sigil representing prestige gained with New Loka.",
     "Link": "Sigils#New Loka"
+  },
+  "Feature Sigil": {
+    "Image": "FornaxFeatureSigil(SxWhite).png",
+    "Name": "Feature Sigil",
+    "Link": "Sigils#Fornax Alliance"
   },
   "Kickback Sigil": {
     "Name": "Kickback Sigil",
@@ -891,12 +906,24 @@
     "SellPrice": 1000,
     "Name": "Tyl Regor Sigil"
   },
+  "Wukong Qitian Sigil": {
+    "Name": "Wukong Qitian Sigil",
+    "Image": "WukongQitianSigil(SxWhite).png",
+    "Description": "Show due respect for Wukong Qitian’s power and cunning with this sigil.",
+    "Link": "Sigils#Purchasable Sigils"
+  },
   "Sisterhood Sigil": {
     "Image": "SisterhoodSigil(SxWhite).png",
     "Name": "Sisterhood Sigil",
     "Link": "Sigils#Enemy Drop Sigils",
     "SellPrice": 1000,
     "Description": "A mark of respect for the Sisters of Parvos."
+  },
+  "Quills Mote Sigil": {
+    "Description": "A sigil representing prestige gained with the Quills.",
+    "Image": "QuillsMoteSigil(SxWhite).png",
+    "Name": "Quills Mote Sigil",
+    "Link": "Sigils#The Quills"
   },
   "Ventkids Logical Sigil": {
     "Description": "A sigil representing prestige gained with the Ventkids.",
@@ -916,33 +943,32 @@
     "Name": "Ostron Kin Sigil",
     "Link": "Sigils#Ostron"
   },
-  "Raptor Sigil": {
-    "Image": "RaptorSigil(SxWhite).png",
-    "Description": "A sigil depicting the Raptor.",
-    "Link": "Sigils#Enemy Drop Sigils",
-    "SellPrice": 1000,
-    "Name": "Raptor Sigil"
+  "Yareli Aquablade Sigil": {
+    "Image": "YareliAquabladeSigil(SxWhite).png",
+    "Description": "A sigil depicting Yareli's deadly Aquablades.",
+    "Name": "Yareli Aquablade Sigil"
   },
   "Zariman Sigil": {
     "Image": "ZarimanSigil(SxWhite).png",
     "Description": "Represent the Zariman spirit of comradery and ingenuity.",
     "Name": "Zariman Sigil"
   },
-  "Yareli Aquablade Sigil": {
-    "Image": "YareliAquabladeSigil(SxWhite).png",
-    "Description": "A sigil depicting Yareli's deadly Aquablades.",
-    "Name": "Yareli Aquablade Sigil"
-  },
-  "Wukong Qitian Sigil": {
-    "Name": "Wukong Qitian Sigil",
-    "Image": "WukongQitianSigil(SxWhite).png",
-    "Description": "Show due respect for Wukong Qitian’s power and cunning with this sigil.",
-    "Link": "Sigils#Purchasable Sigils"
-  },
   "Wreath Sigil": {
     "Image": "WreathSigil(SxWhite).png",
     "Name": "Wreath Sigil",
     "Link": "Sigil#Tactical Alert Sigils"
+  },
+  "Solstice Sigil": {
+    "Description": "A festive sigil.",
+    "Image": "WinterSolsticeSigil(SxWhite).png",
+    "Name": "Solstice Sigil",
+    "Link": "Sigils#Community Event Sigils"
+  },
+  "Will Sigil": {
+    "Name": "Will Sigil",
+    "Image": "WillSigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with the Arbiter of Hexis.",
+    "Link": "Sigils##Arbiters of Hexis"
   },
   "Eight Claw Sigil": {
     "Name": "Eight Claw Sigil",
@@ -956,17 +982,16 @@
     "Name": "Lunar Renewal Prowl Sigil",
     "Link": "Sigils#Purchasable Sigils"
   },
-  "Solstice Sigil": {
-    "Description": "A festive sigil.",
-    "Image": "WinterSolsticeSigil(SxWhite).png",
-    "Name": "Solstice Sigil",
-    "Link": "Sigils#Community Event Sigils"
+  "Vox Solaris Shadow Sigil": {
+    "Description": "A sigil representing prestige gained with the Vox Solaris.",
+    "Image": "VoxSolarisShadowSigil(SxWhite).png",
+    "Name": "Vox Solaris Shadow Sigil",
+    "Link": "Sigils#Vox Solaris"
   },
-  "Will Sigil": {
-    "Name": "Will Sigil",
-    "Image": "WillSigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with the Arbiter of Hexis.",
-    "Link": "Sigils##Arbiters of Hexis"
+  "TennoCon 2016 Sigil": {
+    "Image": "TennoCon2016Sigil(SxWhite).png",
+    "Name": "TennoCon 2016 Sigil",
+    "Link": "Sigils#Live Event Sigils"
   },
   "Koumei Ito Sigil": {
     "Image": "KoumeiItoSigil(SxWhite).png",
@@ -992,10 +1017,10 @@
     "SellPrice": 1000,
     "Name": "Lech Kril Sigil"
   },
-  "Vox Solaris Shadow Sigil": {
+  "Vox Solaris Instrument Sigil": {
     "Description": "A sigil representing prestige gained with the Vox Solaris.",
-    "Image": "VoxSolarisShadowSigil(SxWhite).png",
-    "Name": "Vox Solaris Shadow Sigil",
+    "Image": "VoxSolarisInstrumentSigil(SxWhite).png",
+    "Name": "Vox Solaris Instrument Sigil",
     "Link": "Sigils#Vox Solaris"
   },
   "Awareness Sigil": {
@@ -1003,33 +1028,17 @@
     "Name": "Awareness Sigil",
     "Link": "Sigils#Conclave Sigils"
   },
-  "TennoCon 2023 Sigil": {
-    "Image": "Tennocon2023Sigil(SxWhite).png",
-    "Name": "TennoCon 2023 Sigil",
-    "Link": "Sigils#Live Event Sigils"
+  "Vox Solaris Hand Sigil": {
+    "Description": "A sigil representing prestige gained with the Vox Solaris.",
+    "Image": "VoxSolarisHandSigil(SxWhite).png",
+    "Name": "Vox Solaris Hand Sigil",
+    "Link": "Sigils#Vox Solaris"
   },
   "Solaris United Old Mate Sigil": {
     "Description": "A sigil representing prestige gained with the Solaris United.",
     "Image": "SolarisUnitedOldMateSigil(SxWhite).png",
     "Name": "Solaris United Old Mate Sigil",
     "Link": "Sigils#Solaris United"
-  },
-  "Vox Solaris Instrument Sigil": {
-    "Description": "A sigil representing prestige gained with the Vox Solaris.",
-    "Image": "VoxSolarisInstrumentSigil(SxWhite).png",
-    "Name": "Vox Solaris Instrument Sigil",
-    "Link": "Sigils#Vox Solaris"
-  },
-  "Cycle One Sigil": {
-    "Image": "CycleOneSigil(SxWhite).png",
-    "Name": "Cycle One Sigil",
-    "Link": "Sigils#PS4 Anniversary Sigils"
-  },
-  "Vox Solaris Hand Sigil": {
-    "Description": "A sigil representing prestige gained with the Vox Solaris.",
-    "Image": "VoxSolarisHandSigil(SxWhite).png",
-    "Name": "Vox Solaris Hand Sigil",
-    "Link": "Sigils#Vox Solaris"
   },
   "Vor Sigil": {
     "Image": "VorSigil(SxWhite).png",
@@ -1038,21 +1047,15 @@
     "SellPrice": 1000,
     "Name": "Vor Sigil"
   },
+  "Cycle One Sigil": {
+    "Image": "CycleOneSigil(SxWhite).png",
+    "Name": "Cycle One Sigil",
+    "Link": "Sigils#PS4 Anniversary Sigils"
+  },
   "Volition Sigil": {
     "Image": "VolitionSigil(SxWhite).png",
     "Name": "Volition Sigil",
     "Link": "Sigils#Conclave Sigils"
-  },
-  "Entrati Friend Sigil": {
-    "Description": "A sigil representing prestige gained with the Entrati.",
-    "Image": "EntratiFriendSigil(SxWhite).png",
-    "Name": "Entrati Friend Sigil",
-    "Link": "Sigils#Entrati"
-  },
-  "Chillwave Sigil": {
-    "Image": "ChillwaveSigil(SxWhite).png",
-    "Description": "Beat the heat with this unique Sigil.",
-    "Name": "Chillwave Sigil"
   },
   "Viscera Sigil": {
     "Name": "Viscera Sigil",
@@ -1066,17 +1069,22 @@
     "Description": "A sigil representing prestige gained with the Steel Meridian.",
     "Link": "Sigils#Steel Meridian"
   },
+  "Entrati Friend Sigil": {
+    "Description": "A sigil representing prestige gained with the Entrati.",
+    "Image": "EntratiFriendSigil(SxWhite).png",
+    "Name": "Entrati Friend Sigil",
+    "Link": "Sigils#Entrati"
+  },
+  "Chillwave Sigil": {
+    "Image": "ChillwaveSigil(SxWhite).png",
+    "Description": "Beat the heat with this unique Sigil.",
+    "Name": "Chillwave Sigil"
+  },
   "Ventkids Whozit Sigil": {
     "Description": "A sigil representing prestige gained with the Ventkids.",
     "Image": "VentkidsWhozitSigil(SxWhite).png",
     "Name": "Ventkids Whozit Sigil",
     "Link": "Sigils#Ventkids"
-  },
-  "Grasp Sigil": {
-    "Name": "Grasp Sigil",
-    "Image": "GraspSigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with the Arbiter of Hexis.",
-    "Link": "Sigils#Arbiters of Hexis"
   },
   "Ventkids Proper Felon Sigil": {
     "Description": "A sigil representing prestige gained with the Ventkids.",
@@ -1084,22 +1092,28 @@
     "Name": "Ventkids Proper Felon Sigil",
     "Link": "Sigils#Ventkids"
   },
+  "Tagfer Sigil": {
+    "Image": "TagferSigil(SxWhite).png",
+    "Name": "Tagfer Sigil",
+    "Link": "Sigils#Event Sigils"
+  },
+  "Grasp Sigil": {
+    "Name": "Grasp Sigil",
+    "Image": "GraspSigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with the Arbiter of Hexis.",
+    "Link": "Sigils#Arbiters of Hexis"
+  },
+  "Potential Sigil": {
+    "Name": "Potential Sigil",
+    "Image": "PotentialSigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with the Arbiter of Hexis.",
+    "Link": "Sigils##Arbiters of Hexis"
+  },
   "Gantulyst Sigil": {
     "Name": "Gantulyst Sigil",
     "Image": "GantulystSigil(SxWhite).png",
     "Description": "An imprint of a fallen Gantulyst.",
     "Link": "Sigils#Enemy Drop Sigils"
-  },
-  "Tenno Live Sigil": {
-    "Image": "TennoLiveSigil(SxWhite).png",
-    "Name": "Tenno Live Sigil",
-    "Link": "Sigils#Live Event Sigils"
-  },
-  "Prisma Lotus Flame Sigil": {
-    "Description": "From Baro Ki'Teer comes this fiery reimagining of the Lotus' signature symbol.",
-    "Image": "PrismaLotusFlameSigil(SxWhite).png",
-    "Name": "Prisma Lotus Flame Sigil",
-    "Link": "Sigils#Baro Ki'Teer Sigils"
   },
   "Vauban Heirloom Sigil": {
     "Description": "A sigil that celebrates Vauban's legacy.",
@@ -1112,6 +1126,17 @@
     "Image": "VaporisSigil.png",
     "Description": "The touch of alchemy leaves its mark, permeating the entire body. Lavos Khymia’s signature sigil.",
     "Link": "Sigils#Deluxe Sigils"
+  },
+  "Uprising Sigil": {
+    "Name": "Uprising Sigil",
+    "Image": "UprisingSigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with the Steel Meridian.",
+    "Link": "Sigils#Steel Meridian"
+  },
+  "Unity Sigil": {
+    "Image": "UnitySigil(SxWhite).png",
+    "Name": "Unity Sigil",
+    "Link": "Sigils#Conclave Sigils"
   },
   "Rebellion Sigil": {
     "Name": "Rebellion Sigil",
@@ -1126,11 +1151,10 @@
     "SellPrice": 1000,
     "Name": "Ambulas Sigil"
   },
-  "Uprising Sigil": {
-    "Name": "Uprising Sigil",
-    "Image": "UprisingSigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with the Steel Meridian.",
-    "Link": "Sigils#Steel Meridian"
+  "Tolling Sigil": {
+    "Image": "TollingSigil(SxWhite).png",
+    "Name": "Tolling Sigil",
+    "Link": "Sigil#Tactical Alert Sigils"
   },
   "Lunar Renewal Soar Sigil": {
     "Image": "LunarRenewalSoarSigil(SxRed).png",
@@ -1153,21 +1177,11 @@
     "Description": "A sigil representing prestige gained with New Loka.",
     "Link": "Sigils#New Loka"
   },
-  "Unity Sigil": {
-    "Image": "UnitySigil(SxWhite).png",
-    "Name": "Unity Sigil",
-    "Link": "Sigils#Conclave Sigils"
-  },
-  "Tolling Sigil": {
-    "Image": "TollingSigil(SxWhite).png",
-    "Name": "Tolling Sigil",
-    "Link": "Sigil#Tactical Alert Sigils"
-  },
-  "Shroud of Dynar Sigil": {
-    "Description": "A morbidly festive sigil.",
-    "Image": "ShroudofDynarSigil(SxWhite).png",
-    "Name": "Shroud of Dynar Sigil",
-    "Link": "Sigil#Event Sigils"
+  "Searching Sigil": {
+    "Name": "Searching Sigil",
+    "Image": "SearchingSigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with Cephalon Suda.",
+    "Link": "Sigils#Cephalon Suda"
   },
   "The Index Sigil": {
     "Description": "A memento of The Index.",
@@ -1181,12 +1195,6 @@
     "Description": "A sigil representing prestige gained with the Perrin Sequence.",
     "Link": "Sigils#Perrin Sequence"
   },
-  "Leftovers Sigil": {
-    "Description": "A sigil representing prestige gained with The Hex.",
-    "Image": "LeftoversSigil(SxWhite).png",
-    "Name": "Leftovers Sigil",
-    "Link": "Sigils#The Hex"
-  },
   "Teralyst Sigil": {
     "Name": "Teralyst Sigil",
     "Image": "TeralystSigil(SxWhite).png",
@@ -1199,11 +1207,28 @@
     "Description": "A sigil for VIP Tenno.",
     "Link": "Sigils#Live Event Sigils"
   },
-  "Imminent Eclipse Sigil": {
-    "Description": "Captures the moment when the darkness overcomes the light.",
-    "Image": "ImminentEclipseSigil(SxWhite).png",
-    "Name": "Imminent Eclipse Sigil",
-    "Link": "Sigils#Daily Tribute Milestone Sigils"
+  "Leftovers Sigil": {
+    "Description": "A sigil representing prestige gained with The Hex.",
+    "Image": "LeftoversSigil(SxWhite).png",
+    "Name": "Leftovers Sigil",
+    "Link": "Sigils#The Hex"
+  },
+  "Hot & Fresh Sigil": {
+    "Description": "A sigil representing prestige gained with The Hex.",
+    "Image": "Hot&FreshSigil(SxWhite).png",
+    "Name": "Hot & Fresh Sigil",
+    "Link": "Sigils#The Hex"
+  },
+  "TennoGen Sigil": {
+    "Image": "TennoGenSigil(SxWhite).png",
+    "Name": "TennoGen Sigil",
+    "Link": "Sigils#Other Sigils"
+  },
+  "TennoGen Decennial Sigil": {
+    "Description": "A sigil commemorating ten years of TennoGen artistry.",
+    "Image": "TennoGenDecennialSigil(SxWhite).png",
+    "Name": "TennoGen Decennial Sigil",
+    "Link": "Sigils#Event Sigils"
   },
   "Oracle Sigil": {
     "Name": "Oracle Sigil",
@@ -1229,16 +1254,16 @@
     "Description": "A sigil representing prestige gained with the Red Veil.",
     "Link": "Sigils#Red Veil"
   },
-  "TennoGen Sigil": {
-    "Image": "TennoGenSigil(SxWhite).png",
-    "Name": "TennoGen Sigil",
-    "Link": "Sigils#Other Sigils"
+  "TennoCon 2026 Sigil": {
+    "Name": "TennoCon 2026 Sigil",
+    "Image": "Tennocon2026Sigil(SxWhite).png",
+    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2026.",
+    "Link": "Sigils#Live Event Sigils"
   },
-  "TennoGen Decennial Sigil": {
-    "Description": "A sigil commemorating ten years of TennoGen artistry.",
-    "Image": "TennoGenDecennialSigil(SxWhite).png",
-    "Name": "TennoGen Decennial Sigil",
-    "Link": "Sigils#Event Sigils"
+  "TennoCon 2024 Sigil": {
+    "Image": "Tennocon2024Sigil(SxWhite).png",
+    "Name": "TennoCon 2024 Sigil",
+    "Link": "Sigils#Live Event Sigils"
   },
   "Freedom Sigil": {
     "Image": "FreedomSigil(SxWhite).png",
@@ -1251,15 +1276,14 @@
     "Name": "Eskhatos Necraloid Sigil",
     "Link": "Sigils#Baro Ki'Teer Sigils"
   },
-  "TennoCon 2026 Sigil": {
-    "Name": "TennoCon 2026 Sigil",
-    "Image": "Tennocon2026Sigil(SxWhite).png",
-    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2026.",
+  "TennoCon 2023 Sigil": {
+    "Image": "Tennocon2023Sigil(SxWhite).png",
+    "Name": "TennoCon 2023 Sigil",
     "Link": "Sigils#Live Event Sigils"
   },
-  "TennoCon 2024 Sigil": {
-    "Image": "Tennocon2024Sigil(SxWhite).png",
-    "Name": "TennoCon 2024 Sigil",
+  "TennoCon 2019 Sigil": {
+    "Image": "Tennocon2019Sigil(SxWhite).png",
+    "Name": "TennoCon 2019 Sigil",
     "Link": "Sigils#Live Event Sigils"
   },
   "Vox Solaris Operative Sigil": {
@@ -1268,15 +1292,16 @@
     "Name": "Vox Solaris Operative Sigil",
     "Link": "Sigils#Vox Solaris"
   },
-  "TennoCon 2019 Sigil": {
-    "Image": "Tennocon2019Sigil(SxWhite).png",
-    "Name": "TennoCon 2019 Sigil",
-    "Link": "Sigils#Live Event Sigils"
+  "Tenno Translator Sigil": {
+    "Description": "An exclusive Sigil worn only by Tenno Translators.",
+    "Image": "TranslatorSigil(SxWhite).png",
+    "Name": "Tenno Translator Sigil",
+    "Link": "Sigils#Other Sigils"
   },
-  "TennoCon 2016 Sigil": {
-    "Image": "TennoCon2016Sigil(SxWhite).png",
-    "Name": "TennoCon 2016 Sigil",
-    "Link": "Sigils#Live Event Sigils"
+  "Stoka Jade Sigil": {
+    "Image": "StokaJadeSigil(SxWhite).png",
+    "Description": "A next-generation sigil for your Warframe.",
+    "Name": "Stoka Jade Sigil "
   },
   "Glassmaker Sigil": {
     "Description": "A sigil commemorating your grim descent into the madness of the Glassmaker.",
@@ -1284,17 +1309,16 @@
     "Name": "Glassmaker Sigil",
     "Link": "Sigils#Nightwave Sigils"
   },
-  "Tenno Translator Sigil": {
-    "Description": "An exclusive Sigil worn only by Tenno Translators.",
-    "Image": "TranslatorSigil(SxWhite).png",
-    "Name": "Tenno Translator Sigil",
-    "Link": "Sigils#Other Sigils"
+  "Tenno Live Sigil": {
+    "Image": "TennoLiveSigil(SxWhite).png",
+    "Name": "Tenno Live Sigil",
+    "Link": "Sigils#Live Event Sigils"
   },
-  "Succession Sigil": {
-    "Name": "Succession Sigil",
-    "Image": "SuccessionSigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with the Arbiter of Hexis.",
-    "Link": "Sigils##Arbiters of Hexis"
+  "Steel Meridian Sigil": {
+    "Name": "Steel Meridian Sigil",
+    "Image": "SteelMeridianSigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with the Steel Meridian.",
+    "Link": "Sigils#Steel Meridian"
   },
   "Velorum Prime Sigil": {
     "Description": "Champions of the Orokin were allowed to wear this Sigil as proof of their loyalty.",
@@ -1302,16 +1326,17 @@
     "Name": "Velorum Prime Sigil",
     "Link": "Sigils#Prime Access Sigils"
   },
+  "Succession Sigil": {
+    "Name": "Succession Sigil",
+    "Image": "SuccessionSigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with the Arbiter of Hexis.",
+    "Link": "Sigils##Arbiters of Hexis"
+  },
   "Strategy Sigil": {
     "Name": "Strategy Sigil",
     "Image": "StrategySigil(SxWhite).png",
     "Description": "A sigil representing prestige gained with the Perrin Sequence.",
     "Link": "Sigils#Perrin Sequence"
-  },
-  "Tagfer Sigil": {
-    "Image": "TagferSigil(SxWhite).png",
-    "Name": "Tagfer Sigil",
-    "Link": "Sigils#Event Sigils"
   },
   "Tenno Luminary Sigil": {
     "Image": "TennoLuminarySigil(SxWhite).png",
@@ -1346,16 +1371,18 @@
     "Description": "Beat the heat with this unique Sigil.",
     "Name": "Scorcher Sigil"
   },
-  "Stoka Jade Sigil": {
-    "Image": "StokaJadeSigil(SxWhite).png",
-    "Description": "A next-generation sigil for your Warframe.",
-    "Name": "Stoka Jade Sigil "
+  "Stalker Sigil": {
+    "Image": "StalkerSigil(SxWhite).png",
+    "Description": "A sigil depicting the emblem of the Stalker.",
+    "Link": "Sigils#Enemy Drop Sigils",
+    "SellPrice": 1000,
+    "Name": "Stalker Sigil"
   },
-  "Steel Meridian Sigil": {
-    "Name": "Steel Meridian Sigil",
-    "Image": "SteelMeridianSigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with the Steel Meridian.",
-    "Link": "Sigils#Steel Meridian"
+  "Solaris United Rapscallion Sigil": {
+    "Description": "A sigil representing prestige gained with the Solaris United.",
+    "Image": "SolarisUnitedRapscallionSigil(SxWhite).png",
+    "Name": "Solaris United Rapscallion Sigil",
+    "Link": "Sigils#Solaris United"
   },
   "Perception Sigil": {
     "Image": "PerceptionSigil(SxWhite).png",
@@ -1368,17 +1395,16 @@
     "Description": "A sigil representing prestige gained with the Arbiter of Hexis.",
     "Link": "Sigils##Arbiters of Hexis"
   },
-  "Stalker Sigil": {
-    "Image": "StalkerSigil(SxWhite).png",
-    "Description": "A sigil depicting the emblem of the Stalker.",
-    "Link": "Sigils#Enemy Drop Sigils",
-    "SellPrice": 1000,
-    "Name": "Stalker Sigil"
-  },
-  "Solaris United Rapscallion Sigil": {
+  "Solaris United Outworlder Sigil": {
     "Description": "A sigil representing prestige gained with the Solaris United.",
-    "Image": "SolarisUnitedRapscallionSigil(SxWhite).png",
-    "Name": "Solaris United Rapscallion Sigil",
+    "Image": "SolarisUnitedOutworlderSigil(SxWhite).png",
+    "Name": "Solaris United Outworlder Sigil",
+    "Link": "Sigils#Solaris United"
+  },
+  "Solaris United Doer Sigil": {
+    "Description": "A sigil representing prestige gained with the Solaris United.",
+    "Image": "SolarisUnitedDoerSigil(SxWhite).png",
+    "Name": "Solaris United Doer Sigil",
     "Link": "Sigils#Solaris United"
   },
   "Leaping Thrasher Sigil": {
@@ -1405,28 +1431,27 @@
     "Name": "Lift Together Sigil",
     "Link": "Sigils#Event Sigils"
   },
-  "Solaris United Outworlder Sigil": {
-    "Description": "A sigil representing prestige gained with the Solaris United.",
-    "Image": "SolarisUnitedOutworlderSigil(SxWhite).png",
-    "Name": "Solaris United Outworlder Sigil",
-    "Link": "Sigils#Solaris United"
-  },
-  "Solaris United Doer Sigil": {
-    "Description": "A sigil representing prestige gained with the Solaris United.",
-    "Image": "SolarisUnitedDoerSigil(SxWhite).png",
-    "Name": "Solaris United Doer Sigil",
-    "Link": "Sigils#Solaris United"
-  },
-  "Searching Sigil": {
-    "Name": "Searching Sigil",
-    "Image": "SearchingSigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with Cephalon Suda.",
-    "Link": "Sigils#Cephalon Suda"
+  "Seal of Honoring III": {
+    "Image": "SealOfHonoringIII.png",
+    "Name": "Seal of Honoring III",
+    "Link": "Sigils#XBox One Anniversary Sigils"
   },
   "Snake Sigil": {
     "Image": "SnakeSigil.png",
     "Description": "This distinctive serpentine sigil adds venomous menace to any Warframe.",
     "Name": "Snake Sigil"
+  },
+  "Shroud of Dynar Sigil": {
+    "Description": "A morbidly festive sigil.",
+    "Image": "ShroudofDynarSigil(SxWhite).png",
+    "Name": "Shroud of Dynar Sigil",
+    "Link": "Sigil#Event Sigils"
+  },
+  "Seed Sigil": {
+    "Name": "Seed Sigil",
+    "Image": "SeedSigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with New Loka.",
+    "Link": "Sigils#New Loka"
   },
   "Jade Ophanim Sigil": {
     "Image": "JadeOphanimSigil(SxWhite).png",
@@ -1451,11 +1476,10 @@
     "Description": "A sigil representing prestige gained with the Red Veil.",
     "Link": "Sigils#Red Veil"
   },
-  "Seed Sigil": {
-    "Name": "Seed Sigil",
-    "Image": "SeedSigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with New Loka.",
-    "Link": "Sigils#New Loka"
+  "Seal of Honoring IV": {
+    "Image": "SealOfHonoringIV.png",
+    "Name": "Seal of Honoring IV",
+    "Link": "Sigils#XBox One Anniversary Sigils"
   },
   "Capital Sigil": {
     "Name": "Capital Sigil",
@@ -1497,44 +1521,29 @@
     "Name": "Discovery Sigil",
     "Link": "Sigils#Conclave Sigils"
   },
-  "Seal of Honoring IV": {
-    "Image": "SealOfHonoringIV.png",
-    "Name": "Seal of Honoring IV",
-    "Link": "Sigils#XBox One Anniversary Sigils"
+  "Kela De Thaym Sigil": {
+    "Image": "KelaDeThaymSigil(SxWhite).png",
+    "Description": "A sigil depicting Kela De Thaym.",
+    "Link": "Sigils#Enemy Drop Sigils",
+    "SellPrice": 1000,
+    "Name": "Kela De Thaym Sigil"
   },
-  "Seal of Honoring III": {
-    "Image": "SealOfHonoringIII.png",
-    "Name": "Seal of Honoring III",
-    "Link": "Sigils#XBox One Anniversary Sigils"
-  },
-  "Nava Sigil": {
-    "Description": "Pay respect to The Lotus with this elegant sigil.",
-    "Image": "NavaSigil(SxWhite).png",
-    "Name": "Nava Sigil",
-    "Link": "Sigils#Platinum Pack Sigils"
-  },
-  "Ascrien Sigil": {
-    "Name": "Ascrien Sigil",
-    "Image": "AscrienSigil.png",
-    "Description": "Peer deep into this entrancing sigil.",
-    "Link": "Sigils#Nightwave"
-  },
-  "Hemocyte Sigil": {
-    "Image": "HemocyteSigil(SxWhite).png",
-    "Name": "Hemocyte Sigil",
-    "Link": "Sigils#Event Sigils"
-  },
-  "Red Veil Sigil": {
-    "Name": "Red Veil Sigil",
-    "Image": "RedVeilSigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with the Red Veil.",
-    "Link": "Sigils#Red Veil"
+  "Curiosity Sigil": {
+    "Image": "FornaxCuriositySigil(SxWhite).png",
+    "Name": "Curiosity Sigil",
+    "Link": "Sigils#Fornax Alliance"
   },
   "Scars of Arbitration Sigil": {
     "Description": "Bear the scars earned in deadly Arbitrations.",
     "Image": "ScarsofArbitrationSigil(SxWhite).png",
     "Name": "Scars of Arbitration Sigil",
     "Link": "Sigils#Arbitration Sigils"
+  },
+  "Ascrien Sigil": {
+    "Name": "Ascrien Sigil",
+    "Image": "AscrienSigil.png",
+    "Description": "Peer deep into this entrancing sigil.",
+    "Link": "Sigils#Nightwave"
   },
   "Sargas Ruk Sigil": {
     "Image": "SargasRukSigil(SxWhite).png",
@@ -1543,11 +1552,29 @@
     "SellPrice": 1000,
     "Name": "Sargas Ruk Sigil"
   },
+  "Red Veil Sigil": {
+    "Name": "Red Veil Sigil",
+    "Image": "RedVeilSigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with the Red Veil.",
+    "Link": "Sigils#Red Veil"
+  },
   "Road Rash Sigil": {
     "Name": "Road Rash Sigil",
     "Image": "RoadRashSigil.png",
     "Description": "This sigil won't just buff out.",
     "Link": "Sigils#Deluxe Sigils"
+  },
+  "Rift Sigil": {
+    "Description": "This sigil is laced with energy from the Void.",
+    "Image": "EnergySigil(SxWhite).png",
+    "Name": "Rift Sigil",
+    "Link": "Sigil#Tactical Alert Sigils"
+  },
+  "Rhino Palatine Sigil": {
+    "Description": "Pay homage to warriors of a more chivalrous time with this sigil.",
+    "Image": "RhinoDeluxeSigil(SxWhite).png",
+    "Name": "Rhino Palatine Sigil",
+    "Link": "Sigils#Event Sigils"
   },
   "Hyena Sigil": {
     "Image": "HyenaPackSigil(SxWhite).png",
@@ -1556,22 +1583,23 @@
     "SellPrice": 1000,
     "Name": "Hyena Sigil"
   },
-  "Rift Sigil": {
-    "Description": "This sigil is laced with energy from the Void.",
-    "Image": "EnergySigil(SxWhite).png",
-    "Name": "Rift Sigil",
-    "Link": "Sigil#Tactical Alert Sigils"
+  "Raptor Sigil": {
+    "Image": "RaptorSigil(SxWhite).png",
+    "Description": "A sigil depicting the Raptor.",
+    "Link": "Sigils#Enemy Drop Sigils",
+    "SellPrice": 1000,
+    "Name": "Raptor Sigil"
   },
   "Prudence Sigil": {
     "Image": "PrudenceSigil(SxWhite).png",
     "Name": "Prudence Sigil",
     "Link": "Sigils#Conclave Sigils"
   },
-  "Rhino Palatine Sigil": {
-    "Description": "Pay homage to warriors of a more chivalrous time with this sigil.",
-    "Image": "RhinoDeluxeSigil(SxWhite).png",
-    "Name": "Rhino Palatine Sigil",
-    "Link": "Sigils#Event Sigils"
+  "Quills Observer Sigil": {
+    "Description": "A sigil representing prestige gained with the Quills.",
+    "Image": "QuillsObserverSigil(SxWhite).png",
+    "Name": "Quills Observer Sigil",
+    "Link": "Sigils#The Quills"
   },
   "Year of The Rooster Sigil": {
     "Image": "YearofTheRoosterSigil(SxWhite).png",
@@ -1584,11 +1612,11 @@
     "Name": "Entrati Stranger Sigil",
     "Link": "Sigils#Entrati"
   },
-  "Quills Observer Sigil": {
-    "Description": "A sigil representing prestige gained with the Quills.",
-    "Image": "QuillsObserverSigil(SxWhite).png",
-    "Name": "Quills Observer Sigil",
-    "Link": "Sigils#The Quills"
+  "Quick Steel Sigil": {
+    "Description": "A symbol of pride for those that braved blade and star in The Conclave.",
+    "Image": "QuickSteelSigil(SxWhite).png",
+    "Name": "Quick Steel Sigil",
+    "Link": "Sigils#Event Sigils"
   },
   "Holdfasts Angel Sigil": {
     "Description": "A sigil representing prestige gained with the Holdfasts.",
@@ -1596,17 +1624,17 @@
     "Name": "Holdfasts Angel Sigil",
     "Link": "Sigils#The Holdfasts"
   },
-  "Quills Mote Sigil": {
-    "Description": "A sigil representing prestige gained with the Quills.",
-    "Image": "QuillsMoteSigil(SxWhite).png",
-    "Name": "Quills Mote Sigil",
-    "Link": "Sigils#The Quills"
+  "Optimum Sigil": {
+    "Name": "Optimum Sigil",
+    "Image": "OptimumSigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with the Perrin Sequence.",
+    "Link": "Sigils#Perrin Sequence"
   },
-  "Quick Steel Sigil": {
-    "Description": "A symbol of pride for those that braved blade and star in The Conclave.",
-    "Image": "QuickSteelSigil(SxWhite).png",
-    "Name": "Quick Steel Sigil",
-    "Link": "Sigils#Event Sigils"
+  "Prisma Lotus Flame Sigil": {
+    "Description": "From Baro Ki'Teer comes this fiery reimagining of the Lotus' signature symbol.",
+    "Image": "PrismaLotusFlameSigil(SxWhite).png",
+    "Name": "Prisma Lotus Flame Sigil",
+    "Link": "Sigils#Baro Ki'Teer Sigils"
   },
   "Operation Orphix Venom Sigil": {
     "Image": "OperationOrphixVenomSigil(SxWhite).png",
@@ -1619,11 +1647,10 @@
     "Name": "Cycuta Prime Sigil",
     "Link": "Sigils#Prime Access Sigils"
   },
-  "Ostron Surah Sigil": {
-    "Description": "A sigil representing prestige gained with the Ostron.",
-    "Image": "OstronSurahSigil(SxWhite).png",
-    "Name": "Ostron Surah Sigil",
-    "Link": "Sigils#Ostron"
+  "Primate Sigil": {
+    "Image": "PrimateSigil(SxWhite).png",
+    "Description": "Celebrate the New Year by adorning this sigil!",
+    "Name": "Primate Sigil"
   },
   "Vay Hek Sigil": {
     "Image": "VayHekSigil(SxWhite).png",
@@ -1631,17 +1658,6 @@
     "Link": "Sigils#Enemy Drop Sigils",
     "SellPrice": 1000,
     "Name": "Vay Hek Sigil"
-  },
-  "Primate Sigil": {
-    "Image": "PrimateSigil(SxWhite).png",
-    "Description": "Celebrate the New Year by adorning this sigil!",
-    "Name": "Primate Sigil"
-  },
-  "Potential Sigil": {
-    "Name": "Potential Sigil",
-    "Image": "PotentialSigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with the Arbiter of Hexis.",
-    "Link": "Sigils##Arbiters of Hexis"
   },
   "Pattern Match Sigil": {
     "Name": "Pattern Match Sigil",
@@ -1655,11 +1671,11 @@
     "Name": "Ostron Trusted Sigil",
     "Link": "Sigils#Ostron"
   },
-  "Prisma Lotus Sigil": {
-    "Description": "From Baro Ki'Teer comes this stylish reimagining of the Lotus' signature symbol.",
-    "Image": "PrismaLotusSigil(SxWhite).png",
-    "Name": "Prisma Lotus Sigil",
-    "Link": "Sigils#Baro Ki'Teer Sigils"
+  "Ostron Surah Sigil": {
+    "Description": "A sigil representing prestige gained with the Ostron.",
+    "Image": "OstronSurahSigil(SxWhite).png",
+    "Name": "Ostron Surah Sigil",
+    "Link": "Sigils#Ostron"
   },
   "Ostron Offworlder Sigil": {
     "Description": "A sigil representing prestige gained with the Ostron.",
@@ -1667,22 +1683,11 @@
     "Name": "Ostron Offworlder Sigil",
     "Link": "Sigils#Ostron"
   },
-  "2-For-1 Sigil": {
-    "Description": "A sigil representing prestige gained with The Hex.",
-    "Image": "2-For-1Sigil(SxWhite).png",
-    "Name": "2-For-1 Sigil",
-    "Link": "Sigils#The Hex"
-  },
-  "Optimum Sigil": {
-    "Name": "Optimum Sigil",
-    "Image": "OptimumSigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with the Perrin Sequence.",
-    "Link": "Sigils#Perrin Sequence"
-  },
-  "Cycle Five Sigil": {
-    "Image": "PS4FiveYearSigil(SxWhite).png",
-    "Name": "Cycle Five Sigil",
-    "Link": "Sigils#PS4 Anniversary Sigils"
+  "Prisma Lotus Sigil": {
+    "Description": "From Baro Ki'Teer comes this stylish reimagining of the Lotus' signature symbol.",
+    "Image": "PrismaLotusSigil(SxWhite).png",
+    "Name": "Prisma Lotus Sigil",
+    "Link": "Sigils#Baro Ki'Teer Sigils"
   },
   "Old Blood Sigil": {
     "Image": "OldBloodSigil(SxWhite).png",
@@ -1691,10 +1696,21 @@
     "SellPrice": 1000,
     "Description": "The sigil of one who has bested an inhuman adversary born of the Old Blood: a Kuva Lich."
   },
+  "2-For-1 Sigil": {
+    "Description": "A sigil representing prestige gained with The Hex.",
+    "Image": "2-For-1Sigil(SxWhite).png",
+    "Name": "2-For-1 Sigil",
+    "Link": "Sigils#The Hex"
+  },
   "Obsidian Sigil": {
     "Image": "ObsidianSigil(SxWhite).pmg",
     "Name": "Obsidian Sigil",
     "Link": "Sigils#PS4 Bundle Sigils"
+  },
+  "Cycle Five Sigil": {
+    "Image": "PS4FiveYearSigil(SxWhite).png",
+    "Name": "Cycle Five Sigil",
+    "Link": "Sigils#PS4 Anniversary Sigils"
   },
   "Nistlebrush Sigil": {
     "Image": "NistlebrushSigil(SxWhite).png",
@@ -1706,6 +1722,18 @@
     "Image": "NewLokaSigil(SxWhite).png",
     "Description": "A sigil representing prestige gained with New Loka.",
     "Link": "Sigils#New Loka"
+  },
+  "Necraloid Odima Sigil": {
+    "Description": "A sigil representing prestige gained with the Necraloid.",
+    "Image": "NecraloidOdimaSigil(SxWhite).png",
+    "Name": "Necraloid Odima Sigil",
+    "Link": "Sigils#Necraloid"
+  },
+  "Nava Sigil": {
+    "Description": "Pay respect to The Lotus with this elegant sigil.",
+    "Image": "NavaSigil(SxWhite).png",
+    "Name": "Nava Sigil",
+    "Link": "Sigils#Platinum Pack Sigils"
   },
   "Armored Sigil": {
     "Name": "Armored Sigil",
@@ -1719,11 +1747,11 @@
     "Name": "Ambulas Reborn Sigil",
     "Link": "Sigils#Event Sigils"
   },
-  "Necraloid Odima Sigil": {
-    "Description": "A sigil representing prestige gained with the Necraloid.",
-    "Image": "NecraloidOdimaSigil(SxWhite).png",
-    "Name": "Necraloid Odima Sigil",
-    "Link": "Sigils#Necraloid"
+  "Holdfasts Fallen Sigil": {
+    "Description": "A sigil representing prestige gained with the Holdfasts.",
+    "Image": "HoldfastsFallenSigil(SxWhite).png",
+    "Name": "Holdfasts Fallen Sigil",
+    "Link": "Sigils#The Holdfasts"
   },
   "Lunar Renewal Horse Sigil": {
     "Description": "Gallop into the coming year with the freedom of the loyal horse.",
@@ -1735,18 +1763,6 @@
     "Image": "SealOfHonoringII.png",
     "Name": "Seal of Honoring II",
     "Link": "Sigils#XBox One Anniversary Sigils"
-  },
-  "Humanity Sigil": {
-    "Name": "Humanity Sigil",
-    "Image": "HumanitySigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with New Loka.",
-    "Link": "Sigils#New Loka"
-  },
-  "Lesion Sigil": {
-    "Name": "Lesion Sigil",
-    "Image": "LesionSigil(SxWhite).png",
-    "Description": "A sigil representing prestige gained with the Red Veil.",
-    "Link": "Sigils#Red Veil"
   },
   "Lunar Renewal Tiger Sigil": {
     "Description": "Celebrate the Lunar Renewal with the bravery of the legendary tiger.",
@@ -1763,6 +1779,18 @@
     "Description": "Remembers the one who awakens.",
     "Image": "LotusDeliveranceSigil(SxWhite).png",
     "Name": "Lotus Deliverance Sigil",
+    "Link": "Sigils#Daily Tribute Milestone Sigils"
+  },
+  "Lesion Sigil": {
+    "Name": "Lesion Sigil",
+    "Image": "LesionSigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with the Red Veil.",
+    "Link": "Sigils#Red Veil"
+  },
+  "Imminent Eclipse Sigil": {
+    "Description": "Captures the moment when the darkness overcomes the light.",
+    "Image": "ImminentEclipseSigil(SxWhite).png",
+    "Name": "Imminent Eclipse Sigil",
     "Link": "Sigils#Daily Tribute Milestone Sigils"
   },
   "Maelstrom Sigil": {
@@ -1782,12 +1810,11 @@
     "Description": "A sigil representing prestige gained with the Perrin Sequence.",
     "Link": "Sigils#Perrin Sequence"
   },
-  "Kela De Thaym Sigil": {
-    "Image": "KelaDeThaymSigil(SxWhite).png",
-    "Description": "A sigil depicting Kela De Thaym.",
-    "Link": "Sigils#Enemy Drop Sigils",
-    "SellPrice": 1000,
-    "Name": "Kela De Thaym Sigil"
+  "Humanity Sigil": {
+    "Name": "Humanity Sigil",
+    "Image": "HumanitySigil(SxWhite).png",
+    "Description": "A sigil representing prestige gained with New Loka.",
+    "Link": "Sigils#New Loka"
   },
   "Glaring Sigil": {
     "Description": "A sigil representing your Kavat allegiance.",
@@ -1807,23 +1834,21 @@
     "Description": "A sigil representing prestige gained with the Red Veil.",
     "Link": "Sigils#Red Veil"
   },
-  "Hot & Fresh Sigil": {
-    "Description": "A sigil representing prestige gained with The Hex.",
-    "Image": "Hot&FreshSigil(SxWhite).png",
-    "Name": "Hot & Fresh Sigil",
-    "Link": "Sigils#The Hex"
-  },
-  "Holdfasts Fallen Sigil": {
-    "Description": "A sigil representing prestige gained with the Holdfasts.",
-    "Image": "HoldfastsFallenSigil(SxWhite).png",
-    "Name": "Holdfasts Fallen Sigil",
-    "Link": "Sigils#The Holdfasts"
-  },
   "Hexan Sigil": {
     "Name": "Hexan Sigil",
     "Image": "HexanSigil(SxWhite).png",
     "Description": "A sigil representing prestige gained with Cephalon Suda.",
     "Link": "Sigils#Cephalon Suda"
+  },
+  "Hemocyte Sigil": {
+    "Image": "HemocyteSigil(SxWhite).png",
+    "Name": "Hemocyte Sigil",
+    "Link": "Sigils#Event Sigils"
+  },
+  "Headliner Sigil": {
+    "Image": "FornaxHeadlinerSigil(SxWhite).png",
+    "Name": "Headliner Sigil",
+    "Link": "Sigils#Fornax Alliance"
   },
   "Seal of Honoring": {
     "Image": "SealOfHonoring(SxWhite).png",
@@ -1841,11 +1866,6 @@
     "Description": "A sigil representing prestige gained with Cephalon Suda.",
     "Link": "Sigils#Cephalon Suda"
   },
-  "Cycle Four Sigil": {
-    "Image": "CycleFourSigil(SxWhite).png",
-    "Name": "Cycle Four Sigil",
-    "Link": "Sigils#PS4 Anniversary Sigils"
-  },
   "Entrati Acquaintance Sigil": {
     "Description": "A sigil representing prestige gained with the Entrati.",
     "Image": "EntratiAcquaintanceSigil(SxWhite).png",
@@ -1861,6 +1881,11 @@
     "Image": "DiligenceSigil(SxWhite).png",
     "Name": "Diligence Sigil",
     "Link": "Sigils#Conclave Sigils"
+  },
+  "Cycle Four Sigil": {
+    "Image": "CycleFourSigil(SxWhite).png",
+    "Name": "Cycle Four Sigil",
+    "Link": "Sigils#PS4 Anniversary Sigils"
   },
   "Deca Heirloom Sigil": {
     "Image": "DecaHeirloomSigil.png",

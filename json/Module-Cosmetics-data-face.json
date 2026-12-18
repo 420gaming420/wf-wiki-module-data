@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-10-18T07:05:00.748Z"
+    "converted_at": "2026-12-18T07:53:19.762Z"
   },
   "_comments": "    -- Beard\n    -- Hairstyle\n    -- Marking\n    -- Complexion (Operator)\n    -- Complexion (Drifter)\n    -- Face (Operator)\n    -- Visage (Voyageur)",
   "Visage 80 (Drifter)": {
@@ -817,14 +817,15 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Visage 92 (Operator)": {
-    "Type": "Face (Operator)",
-    "Image": "OperatorVisage92.png",
-    "Description": "A face for the Operator.",
-    "Link": "Visage 92",
-    "Name": "Visage 92",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Heads/HeadPRemastered",
+  "Forelock Kaithetails": {
+    "Type": "Hair",
+    "Description": "A distinct hair style.",
+    "Link": "Forelock Kaithetails",
     "ExcludeFromCodex": true,
+    "Image": "ForelockKaithetails.png",
+    "Name": "Forelock Kaithetails",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Hair/RaverHairA",
     "CodexSecret": false
   },
   "Complexion T-68 (Operator)": {
@@ -977,6 +978,16 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
+  "Visage 70 (Drifter)": {
+    "Type": "Face (Drifter)",
+    "Image": "DrifterVisage70.png",
+    "Description": "A face for the Drifter.",
+    "Link": "Visage 70",
+    "Name": "Visage 70",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Heads/AdultHeadLRemastered",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
   "Short Left Flip": {
     "Type": "Hair",
     "Image": "ShortLeftFlip.png",
@@ -987,13 +998,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Visage 70 (Drifter)": {
+  "Visage 67 (Drifter)": {
     "Type": "Face (Drifter)",
-    "Image": "DrifterVisage70.png",
+    "Image": "DrifterVisage67.png",
     "Description": "A face for the Drifter.",
-    "Link": "Visage 70",
-    "Name": "Visage 70",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Heads/AdultHeadLRemastered",
+    "Link": "Visage 67",
+    "Name": "Visage 67",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Heads/AdultHeadFRemastered",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -1007,13 +1018,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Visage 67 (Drifter)": {
+  "Visage 52 (Drifter)": {
     "Type": "Face (Drifter)",
-    "Image": "DrifterVisage67.png",
+    "Image": "DrifterVisage52.png",
     "Description": "A face for the Drifter.",
-    "Link": "Visage 67",
-    "Name": "Visage 67",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Heads/AdultHeadFRemastered",
+    "Link": "Visage 52",
+    "Name": "Visage 52",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Heads/AdultHeadBRemastered",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -1034,16 +1045,6 @@
     "Link": "Braid Forelocks",
     "Name": "Braid Forelocks",
     "InternalName": "",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
-  "Visage 52 (Drifter)": {
-    "Type": "Face (Drifter)",
-    "Image": "DrifterVisage52.png",
-    "Description": "A face for the Drifter.",
-    "Link": "Visage 52",
-    "Name": "Visage 52",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Heads/AdultHeadBRemastered",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
@@ -1097,6 +1098,16 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
+  "Visage 96 (Operator)": {
+    "Type": "Face (Operator)",
+    "Image": "OperatorVisage96.png",
+    "Description": "A face for the Operator.",
+    "Link": "Visage 96",
+    "Name": "Visage 96",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Heads/HeadIRemastered",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
   "Tied Back Short Kaithetail": {
     "Type": "Hair",
     "Image": "TiedBackShortKaithetail.png",
@@ -1117,13 +1128,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Visage 96 (Operator)": {
+  "Visage 92 (Operator)": {
     "Type": "Face (Operator)",
-    "Image": "OperatorVisage96.png",
+    "Image": "OperatorVisage92.png",
     "Description": "A face for the Operator.",
-    "Link": "Visage 96",
-    "Name": "Visage 96",
-    "InternalName": "/Lotus/Upgrades/Skins/Operator/Heads/HeadIRemastered",
+    "Link": "Visage 92",
+    "Name": "Visage 92",
+    "InternalName": "/Lotus/Upgrades/Skins/Operator/Heads/HeadPRemastered",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },

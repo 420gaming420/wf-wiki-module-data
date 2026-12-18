@@ -372,6 +372,17 @@ return {
 		Name = "Flare's Hairstyle",
         Type = "Hair"
 	},
+	["Forelock Kaithetails"] = {
+		CodexSecret = false,
+		Description = "A distinct hair style.",
+		ExcludeFromCodex = true,
+		Image = "ForelockKaithetails.png",
+		InternalName = "/Lotus/Upgrades/Skins/Operator/Hair/RaverHairA",
+		Introduced = "45",
+		Link = "Forelock Kaithetails",
+		Name = "Forelock Kaithetails",
+        Type = "Hair"
+	},
     ["Jillian's Locks"] = {
 		CodexSecret = false,
 		Description = "Jillian's signature hairstyle.",

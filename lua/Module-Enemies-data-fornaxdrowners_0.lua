@@ -1,4 +1,28 @@
 return{
+	["Alliance Clotholyst"] = {
+        General = {
+			CodexSecret = true,
+			ExcludedFromSimulacrum = true,
+            Faction = "Fornax Drowners",
+            Image = "AllianceClotholyst.png",
+            InternalName = "/Lotus/Types/Enemies/TauFornax/Sentients/TscClotholyst/TscClotholystAgent",
+            Introduced = "45",
+            Link = "Alliance Clotholyst",
+            Name = "Alliance Clotholyst",
+            Planets = { "Fornax" },
+            TileSets = { "Fornax" },
+            Scans = 5,
+            Type = "Melee",
+            Weapons = { "" },
+        },
+        Stats = {
+            Health = 375,
+            EximusHealth = 412,
+            Armor = 100,
+            Affinity = 250,
+            BaseLevel = 1,
+        }
+    },
     ["Drowner Aerofolis"] = {
         General = {
             Description = "In the Origin System, Aerolysts were healers. The Aerofolis has contorted that healing energy into lethal, slashing, aerial blades.\n\n Nothing that the Hunra controls remains benevolent for long. Noted to prefer the bustling energy near Manifold 90-BF.",
@@ -433,7 +457,7 @@ return{
             Description = "Unsatisfied with their lot, it was Jeldrin who convinced her older twin to turn their position as dock supervisors into a smuggling operation. She is bright and confident, so long as the situation remains under control.",
             Faction = "Fornax Drowners",
             Image = "Jeldrin.png",
-            -- InternalName = "",
+            InternalName = "/Lotus/Types/Enemies/Tau/Twin/SentientTwinTopAgent",
             Introduced = "45",
             Link = "Jeldrin & Zoff",
             Name = "Jeldrin & Zoff",
@@ -445,6 +469,7 @@ return{
         },
         Stats = {
             Health = 150000,
+			SteelPathHealthBonus = 440000,
             Armor = 100,
             Affinity = 0,
             BaseLevel = 1,
@@ -456,7 +481,7 @@ return{
             Description = "The twins, Jeldrin and Zoff, are one of the few criminal Sentients on Fornax who are bold - or stupid - enough to challenge the Hunra at his own game, setting up a rival Bloom supply network and even stealing his shipments. Despite being periodically beaten down by both the Hunra's forces and the Fornax Alliance, they stubbornly stick to their goals.",
             Faction = "Fornax Drowners",
             Image = "Jeldrin&Zoff.png",
-            -- InternalName = "",
+            InternalName = "/Lotus/Types/Enemies/Tau/Twin/SentientTwinAgent",
             Introduced = "45",
             Link = "Jeldrin & Zoff",
             Name = "Jeldrin & Zoff",
@@ -468,6 +493,7 @@ return{
         },
         Stats = {
             Health = 60000,
+			SteelPathHealthBonus = 440000, --Might be 150000?
             Armor = 150,
             Affinity = 0,
             BaseLevel = 1,
@@ -475,6 +501,7 @@ return{
     },
     ["Raspos"] = {
         General = {
+			CodexSecret = true,
             ExcludedFromSimulacrum = true,
             Description = "",
             Faction = "Fornax Drowners",
@@ -502,7 +529,7 @@ return{
             Description = "Zoff considers it her duty to keep her younger twin in line. It's left to her to handle the business side of the operation, which has left her cold and hardened by the realities of the criminal underworld.",
             Faction = "Fornax Drowners",
             Image = "Zoff.png",
-            -- InternalName = "",
+            InternalName = "/senpai/Lotus/Types/Enemies/Tau/Twin/SentientTwinBottomAgent",
             Introduced = "45",
             Link = "Jeldrin & Zoff",
             Name = "Jeldrin & Zoff",
@@ -514,6 +541,7 @@ return{
         },
         Stats = {
             Health = 150000,
+			SteelPathHealthBonus = 440000,
             Armor = 100,
             Affinity = 0,
             BaseLevel = 1,

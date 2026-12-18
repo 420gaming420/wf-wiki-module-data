@@ -1,7 +1,7 @@
 ---
 title: "Module:Void/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Void/data"
-wiki_timestamp: "2026-12-14T20:45:37Z"
+wiki_timestamp: "2026-12-17T22:29:05Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -16,7 +16,7 @@ Note that no drop chances are stored here since all relics of the same refinemen
 
 Also the place to update if a Prime part's [![](/images/thumb/OrokinDucats.png/32px-OrokinDucats.png?23930)](/w/Orokin_Ducats "Orokin Ducats") [Orokin Ducats](/w/Orokin_Ducats "Orokin Ducats") trade-in value is an anomaly for their rarity. See [#Prime Item Ducat Sell Price](#Prime_Item_Ducat_Sell_Price).
 
-:   *Last updated: Mon, 14 Dec 2026 20:45:37 +0000 (UTC) by [User:Degaz3000](/w/User:Degaz3000?action=edit&redlink=1 "User:Degaz3000 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Void/data?diff=0))*
+:   *Last updated: Thu, 17 Dec 2026 22:29:05 +0000 (UTC) by [User:Queen](/w/User:Queen "User:Queen") ([change log](https://wiki.warframe.com/w/Module:Void/data?diff=0))*
 
 ## Contents
 
@@ -330,7 +330,6 @@ local DUCAT_EXCEPTIONS = {
 		["Bronco Prime"] = { Barrel = 25 },
 		["Gauss Prime"] = {["Blueprint"] = 25 },
 		["Panthera Prime"] = { Receiver = 100 },
-		["Fang Prime"] = { Blueprint = 15 },
 		["Limbo Prime"] = { ["Neuroptics Blueprint"] = 100 },
 		["Caliban Prime"] = { ["Neuroptics Blueprint"] = 100 },
 		["Exilus Weapon Adapter"] = { Blueprint = 0 },

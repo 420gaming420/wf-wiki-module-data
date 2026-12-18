@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/landingcraftlivery"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/landingcraftlivery"
-wiki_timestamp: "2026-10-09T07:43:29Z"
+wiki_timestamp: "2026-12-17T18:51:26Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/landingcraftlivery/doc](/w/Module:Cosmetics/data/landingcraftlivery/doc?action=edit&redlink=1 "Module:Cosmetics/data/landingcraftlivery/doc (page does not exist)")*
@@ -536,6 +536,17 @@ return {
         InternalName = "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipDefault",
         Link = "Skaut Skin",
         Name = "Skaut Skin",
+        Type = "Landing Craft Livery"
+    },
+	["Skaut Prime Skin"] = {
+        CodexSecret = false,
+        Description = "Originally an Orokin era Grineer transport, this skin for the Skaut is unblemished by war - thus far.",
+        ExcludeFromCodex = true,
+        Image = "SkautPrimeSkin.png",
+        InternalName = "/Lotus/Upgrades/Skins/Liset/GrineerShip/LisetGrineerShipPrimeSkin",
+		Introduced = "45",
+        Link = "Skaut Prime Skin",
+        Name = "Skaut Prime Skin",
         Type = "Landing Craft Livery"
     },
     ["Skaut Day of the Dead Skin"] = {

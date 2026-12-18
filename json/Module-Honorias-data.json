@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-16T13:17:30.723Z"
+    "converted_at": "2026-12-18T07:53:25.043Z"
   },
   "_comments": "--- Honorias data table for [[WARFRAME]] titles.\n-- @module Honorias/data\n-- \n-- Entries from the Public Export currently not implemented or not discovered yet\n-- /Lotus/Types/Items/Titles/IncarnonMasteryTitle\n-- /Lotus/Types/Items/Titles/RailjackAshTitle\n-- /Lotus/Types/Items/Titles/RailjackGarudaTitle\n-- /Lotus/Types/Items/Titles/RememberTogetherTitle\n\t--[\"Conquera\"] = {\n\t--\t_IgnoreEntry = true,\n\t--\tName = \"Conquera\",\n\t--\tLink = \"Conquera\",\n\t--\tDescription = \"?\",\n\t--\tPosition = \"?\",\n\t--\tIntroduced = \"44\", -- currently, 44 is is the version where is was added to the PE\n\t--\tInternalName = \"/Lotus/Types/Items/Titles/ConqueraTitle\",\n\t--\tCodexSecret = false,\n\t--\tExcludeFromCodex = true,\n\t--\tTags = { \"Hidden\" },\n\t--},\n\t--[\"Moon Devourer\"] = {\n\t--\tName = \"Moon Devourer\",\n\t--\tLink = \"Moon Devourer\",\n\t--\tIntroduced = \"44\",-- currently, 44 is is the version where is was added to the PE\n\t--\tInternalName = \"/Lotus/Types/Items/Titles/MoonDevourerTitle\",\n\t--[\"Railmaker\"] = {\n\t--\tName = \"Railmaker\",\n\t--\tLink = \"Railmaker\",\n\t--\tInternalName = \"/Lotus/Types/Items/Titles/RailmakerTitle\",\n\t--[\"Taubound\"] = {\n\t--\tName = \"Taubound\",\n\t--\tLink = \"Taubound\",\n\t--\tInternalName = \"/Lotus/Types/Items/Titles/RoadToTauTitle\",",
   "Queen of Duviri": {
@@ -86,6 +86,19 @@
     ],
     "Introduced": "41",
     "InternalName": "/Lotus/Types/Items/Titles/OldPeaceTitle",
+    "CodexSecret": true
+  },
+  "Front Page News": {
+    "Description": "Awarded for reaching the rank of Blockbuster with the [[Fornax Alliance]].",
+    "Link": "Front Page News",
+    "ExcludeFromCodex": true,
+    "Name": "Front Page News",
+    "Position": "Prefix",
+    "Tags": [
+      "Miscellaneous"
+    ],
+    "Introduced": "45",
+    "InternalName": "/Lotus/Types/Items/Titles/FornaxRank5Title",
     "CodexSecret": true
   },
   "Under Friendly Fire": {
@@ -453,6 +466,19 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/QorvexDeluxeTitle",
     "CodexSecret": true
   },
+  "The Haunted": {
+    "Description": "{{text||Acquired from [[Baro Ki'Teer]] during [[Naberus|Nights of Naberus]].|hover=Sent via inbox message after Naberus Ki'Teer's final 2026 visit.}}",
+    "Link": "The Haunted",
+    "ExcludeFromCodex": true,
+    "Name": "The Haunted",
+    "Position": "Suffix",
+    "Tags": [
+      "Event"
+    ],
+    "Introduced": "44.1.4.1",
+    "InternalName": "/Lotus/Types/Items/Titles/EvilBaroTitle",
+    "CodexSecret": false
+  },
   "Matriarch": {
     "Description": "",
     "Link": "Matriarch",
@@ -511,6 +537,34 @@
     "InternalName": "/Lotus/Types/Items/Titles/HardFragmentedTitle",
     "CodexSecret": true
   },
+  "The Moon Killer": {
+    "Link": "The Moon Killer",
+    "Price": {
+      "Moonflesh": "175"
+    },
+    "ExcludeFromCodex": true,
+    "Name": "The Moon Killer",
+    "Position": "Suffix",
+    "Tags": [
+      "Event"
+    ],
+    "Introduced": "44.1.2",
+    "InternalName": "/Lotus/Types/Items/Titles/MoonfleshTitle",
+    "CodexSecret": false
+  },
+  "The Legend Of The Void": {
+    "Description": "{{text||Prove yourself worthy.|hover=Obtain the Neote Rapier Skin.}}",
+    "Link": "The Legend Of The Void",
+    "ExcludeFromCodex": true,
+    "Name": "The Legend Of The Void",
+    "Position": "Prefix",
+    "Tags": [
+      "Miscellaneous"
+    ],
+    "Introduced": "44",
+    "InternalName": "/Lotus/Types/Items/Titles/IcebladeTitle",
+    "CodexSecret": false
+  },
   "Scholar of Secrets": {
     "Description": "Awarded for obtaining [[Lorak]] the Zenurik Grimoire.",
     "Link": "Scholar of Secrets",
@@ -540,60 +594,6 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleYareli",
     "CodexSecret": true
   },
-  "The Haunted": {
-    "Description": "{{text||Acquired from [[Baro Ki'Teer]] during [[Naberus|Nights of Naberus]].|hover=Sent via inbox message after Naberus Ki'Teer's final 2026 visit.}}",
-    "Link": "The Haunted",
-    "ExcludeFromCodex": true,
-    "Name": "The Haunted",
-    "Position": "Suffix",
-    "Tags": [
-      "Event"
-    ],
-    "Introduced": "44.1.4.1",
-    "InternalName": "/Lotus/Types/Items/Titles/EvilBaroTitle",
-    "CodexSecret": false
-  },
-  "The Moon Killer": {
-    "Link": "The Moon Killer",
-    "Price": {
-      "Moonflesh": "175"
-    },
-    "ExcludeFromCodex": true,
-    "Name": "The Moon Killer",
-    "Position": "Suffix",
-    "Tags": [
-      "Event"
-    ],
-    "Introduced": "44.1.2",
-    "InternalName": "/Lotus/Types/Items/Titles/MoonfleshTitle",
-    "CodexSecret": false
-  },
-  "Ack-Ack": {
-    "Description": "Awarded for destroying 30 airborne units from the ground.",
-    "Link": "Ack-Ack",
-    "ExcludeFromCodex": true,
-    "Name": "Ack-Ack",
-    "Position": "Prefix",
-    "Tags": [
-      "Miscellaneous"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/AirHunterTitle",
-    "CodexSecret": true
-  },
-  "The Legend Of The Void": {
-    "Description": "{{text||Prove yourself worthy.|hover=Obtain the Neote Rapier Skin.}}",
-    "Link": "The Legend Of The Void",
-    "ExcludeFromCodex": true,
-    "Name": "The Legend Of The Void",
-    "Position": "Prefix",
-    "Tags": [
-      "Miscellaneous"
-    ],
-    "Introduced": "44",
-    "InternalName": "/Lotus/Types/Items/Titles/IcebladeTitle",
-    "CodexSecret": false
-  },
   "On Wings of Ice": {
     "Link": "On Wings of Ice",
     "Price": {
@@ -609,17 +609,76 @@
     "InternalName": "/Lotus/Types/Items/Titles/NarinTitle",
     "CodexSecret": true
   },
-  "Storm Archer": {
-    "Description": "Awarded for obtaining [[Thara]] the Madurai Bow.",
-    "Link": "Storm Archer",
+  "Steel Soldier": {
+    "Description": "",
+    "Link": "Steel Soldier",
+    "Price": {
+      "Steel Essence": 200
+    },
     "ExcludeFromCodex": true,
-    "Name": "Storm Archer",
-    "Position": "Suffix",
+    "Name": "Steel Soldier",
+    "Position": "Prefix",
     "Tags": [
-      "Tektolyst Artifact"
+      "Roathe"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/MaduraiBowTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleSteelEssence",
+    "CodexSecret": true
+  },
+  "Ack-Ack": {
+    "Description": "Awarded for destroying 30 airborne units from the ground.",
+    "Link": "Ack-Ack",
+    "ExcludeFromCodex": true,
+    "Name": "Ack-Ack",
+    "Position": "Prefix",
+    "Tags": [
+      "Miscellaneous"
+    ],
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/AirHunterTitle",
+    "CodexSecret": true
+  },
+  "Clionadh": {
+    "Link": "Clionadh",
+    "Price": {
+      "Javlok Capacitor": "50"
+    },
+    "ExcludeFromCodex": true,
+    "Name": "Clionadh",
+    "Position": "Prefix",
+    "Tags": [
+      "Roathe"
+    ],
+    "Introduced": "44",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/BansheeDeluxeTitle",
+    "CodexSecret": true
+  },
+  "Tried and True": {
+    "_IgnoreEntry": true,
+    "Description": "Obtained from having completed both the [[Law of Retribution]] and [[Jordas Verdict]] Trials.",
+    "Link": "Tried and True",
+    "ExcludeFromCodex": true,
+    "Name": "Tried and True",
+    "Position": "Suffix",
+    "Tags": [
+      "Trials"
+    ],
+    "Introduced": "44",
+    "InternalName": "/Lotus/Types/Items/Titles/AllLegacyTrialsTitle",
+    "CodexSecret": true
+  },
+  "The Final Verdict": {
+    "_IgnoreEntry": true,
+    "Description": "Obtained from having completed the [[Jordas Verdict]] Trial.",
+    "Link": "The Final Verdict",
+    "ExcludeFromCodex": true,
+    "Name": "The Final Verdict",
+    "Position": "Suffix",
+    "Tags": [
+      "Trials"
+    ],
+    "Introduced": "44",
+    "InternalName": "/Lotus/Types/Items/Titles/GolemTrialsTitle",
     "CodexSecret": true
   },
   "Shadowgrapher": {
@@ -651,19 +710,18 @@
     "InternalName": "/Lotus/Types/Items/Titles/BOTBEventVendor3Title",
     "CodexSecret": true
   },
-  "Clionadh": {
-    "Link": "Clionadh",
-    "Price": {
-      "Javlok Capacitor": "50"
-    },
+  "Vay Hek's Nightmare": {
+    "_IgnoreEntry": true,
+    "Description": "Obtained from having completed the Nightmare [[Law of Retribution]] Trial.",
+    "Link": "Vay Hek's Nightmare",
     "ExcludeFromCodex": true,
-    "Name": "Clionadh",
-    "Position": "Prefix",
+    "Name": "Vay Hek's Nightmare",
+    "Position": "Suffix",
     "Tags": [
-      "Roathe"
+      "Trials"
     ],
     "Introduced": "44",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/BansheeDeluxeTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/GrineerNightmareTrialsTitle",
     "CodexSecret": true
   },
   "Hawkshaw": {
@@ -767,18 +825,18 @@
     "InternalName": "/Lotus/Types/Items/Titles/CodaKillerTitle",
     "CodexSecret": true
   },
-  "Tried and True": {
+  "Retributor": {
     "_IgnoreEntry": true,
-    "Description": "Obtained from having completed both the [[Law of Retribution]] and [[Jordas Verdict]] Trials.",
-    "Link": "Tried and True",
+    "Description": "Obtained from having completed the [[Law of Retribution]] Trial.",
+    "Link": "Retributor",
     "ExcludeFromCodex": true,
-    "Name": "Tried and True",
-    "Position": "Suffix",
+    "Name": "Retributor",
+    "Position": "Prefix",
     "Tags": [
       "Trials"
     ],
     "Introduced": "44",
-    "InternalName": "/Lotus/Types/Items/Titles/AllLegacyTrialsTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/GrineerTrialsTitle",
     "CodexSecret": true
   },
   "Lyon's Savior": {
@@ -807,46 +865,46 @@
     "InternalName": "/Lotus/Types/Items/Titles/HotwiredTitle",
     "CodexSecret": true
   },
-  "The Final Verdict": {
-    "_IgnoreEntry": true,
-    "Description": "Obtained from having completed the [[Jordas Verdict]] Trial.",
-    "Link": "The Final Verdict",
+  "Butterfingers": {
+    "Description": "{{text||Collect a special piece of loot in [[Fables & Frontiers]].|hover=Obtain Sword of Greater Buttercutting on Day 2.}}",
+    "Link": "Butterfingers",
     "ExcludeFromCodex": true,
-    "Name": "The Final Verdict",
+    "Name": "Butterfingers",
     "Position": "Suffix",
     "Tags": [
-      "Trials"
+      "KIM"
     ],
-    "Introduced": "44",
-    "InternalName": "/Lotus/Types/Items/Titles/GolemTrialsTitle",
+    "Introduced": "43.5",
+    "InternalName": "/Lotus/Types/Items/Titles/AmirCampaignButterfingersTitle",
     "CodexSecret": true
   },
-  "Vay Hek's Nightmare": {
-    "_IgnoreEntry": true,
-    "Description": "Obtained from having completed the Nightmare [[Law of Retribution]] Trial.",
-    "Link": "Vay Hek's Nightmare",
+  "Saint of Altra": {
+    "Description": "",
+    "Link": "Saint of Altra",
+    "Price": {
+      "Sentirum": 110
+    },
     "ExcludeFromCodex": true,
-    "Name": "Vay Hek's Nightmare",
+    "Name": "Saint of Altra",
     "Position": "Suffix",
     "Tags": [
-      "Trials"
+      "Roathe"
     ],
-    "Introduced": "44",
-    "InternalName": "/Lotus/Types/Items/Titles/GrineerNightmareTrialsTitle",
+    "Introduced": "42",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleGauss",
     "CodexSecret": true
   },
-  "Retributor": {
-    "_IgnoreEntry": true,
-    "Description": "Obtained from having completed the [[Law of Retribution]] Trial.",
-    "Link": "Retributor",
+  "Busy Monologuing": {
+    "Description": "{{text||Collect a special piece of loot in [[Fables & Frontiers]].|hover=Obtain Commander Nach's Monologuing Head on Day 3.}}",
+    "Link": "Busy Monologuing",
     "ExcludeFromCodex": true,
-    "Name": "Retributor",
-    "Position": "Prefix",
+    "Name": "Busy Monologuing",
+    "Position": "Suffix",
     "Tags": [
-      "Trials"
+      "KIM"
     ],
-    "Introduced": "44",
-    "InternalName": "/Lotus/Types/Items/Titles/GrineerTrialsTitle",
+    "Introduced": "43.5",
+    "InternalName": "/Lotus/Types/Items/Titles/AmirCampaignLootTitle",
     "CodexSecret": true
   },
   "Big Spender": {
@@ -881,30 +939,33 @@
     "InternalName": "/Lotus/Types/Items/Titles/HunhowHonoria/TitleExcalibur",
     "CodexSecret": true
   },
-  "Butterfingers": {
-    "Description": "{{text||Collect a special piece of loot in [[Fables & Frontiers]].|hover=Obtain Sword of Greater Buttercutting on Day 2.}}",
-    "Link": "Butterfingers",
+  "Legally Distinct": {
+    "Description": "{{text||Annoy Amir a great many times.|hover=Ring the bell to summon Amir numerous times. Each ring after the first randomly gives 3, 4, or 5 points, requires 1337 points.}}",
+    "Link": "Legally Distinct",
     "ExcludeFromCodex": true,
-    "Name": "Butterfingers",
-    "Position": "Suffix",
-    "Tags": [
-      "KIM"
-    ],
-    "Introduced": "43.5",
-    "InternalName": "/Lotus/Types/Items/Titles/AmirCampaignButterfingersTitle",
-    "CodexSecret": true
-  },
-  "Plague Doctor": {
-    "Description": "Defeat [[Phorid]] and get to extraction.",
-    "Link": "Plague Doctor",
-    "ExcludeFromCodex": true,
-    "Name": "Plague Doctor",
-    "Position": "Suffix",
+    "Name": "Legally Distinct",
+    "Position": "Prefix",
     "Tags": [
       "Miscellaneous"
     ],
     "Introduced": "43.5",
-    "InternalName": "/Lotus/Types/Items/Titles/KillPhoridTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/AmirCampaignAnnoyTitle",
+    "CodexSecret": true
+  },
+  "Zenurik Vanguard": {
+    "Description": "",
+    "Link": "Zenurik Vanguard",
+    "Price": {
+      "Focus": "5,000,000"
+    },
+    "ExcludeFromCodex": true,
+    "Name": "Zenurik Vanguard",
+    "Position": "Prefix",
+    "Tags": [
+      "Focus"
+    ],
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/ZenurikFocusHoarderTitle",
     "CodexSecret": true
   },
   "Arbiter of Ink": {
@@ -936,17 +997,18 @@
     "InternalName": "/Lotus/Types/Items/Titles/PerrinSequenceTitle",
     "CodexSecret": true
   },
-  "Busy Monologuing": {
-    "Description": "{{text||Collect a special piece of loot in [[Fables & Frontiers]].|hover=Obtain Commander Nach's Monologuing Head on Day 3.}}",
-    "Link": "Busy Monologuing",
+  "Initiate": {
+    "Description": "Reach Mastery Rank 1.",
+    "Link": "Initiate",
     "ExcludeFromCodex": true,
-    "Name": "Busy Monologuing",
-    "Position": "Suffix",
     "Tags": [
-      "KIM"
+      "Mastery"
     ],
-    "Introduced": "43.5",
-    "InternalName": "/Lotus/Types/Items/Titles/AmirCampaignLootTitle",
+    "Name": "Initiate",
+    "Position": "Prefix",
+    "Rank": 1,
+    "Introduced": "42",
+    "InternalName": "/Lotus/Types/Items/Titles/MR1Title",
     "CodexSecret": true
   },
   "Keeper of Secrets": {
@@ -965,17 +1027,20 @@
     "InternalName": "/Lotus/Types/Items/Titles/HunhowHonoria/TitleDanteDeluxe",
     "CodexSecret": true
   },
-  "Legally Distinct": {
-    "Description": "{{text||Annoy Amir a great many times.|hover=Ring the bell to summon Amir numerous times. Each ring after the first randomly gives 3, 4, or 5 points, requires 1337 points.}}",
-    "Link": "Legally Distinct",
+  "Ticker's Angel": {
+    "Description": "",
+    "Link": "Ticker's Angel",
+    "Price": {
+      "Familial Debt-Bond": 100
+    },
     "ExcludeFromCodex": true,
-    "Name": "Legally Distinct",
-    "Position": "Prefix",
+    "Name": "Ticker's Angel",
+    "Position": "Suffix",
     "Tags": [
-      "Miscellaneous"
+      "Roathe"
     ],
-    "Introduced": "43.5",
-    "InternalName": "/Lotus/Types/Items/Titles/AmirCampaignAnnoyTitle",
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleDebtBond",
     "CodexSecret": true
   },
   "Double Trouble": {
@@ -1017,36 +1082,36 @@
     "InternalName": "/Lotus/Types/Items/Titles/OldPeaceTeaserTitle",
     "CodexSecret": true
   },
-  "Zenurik Vanguard": {
+  "Wolfmother": {
     "Description": "",
-    "Link": "Zenurik Vanguard",
+    "Link": "Wolfmother",
     "Price": {
-      "Focus": "5,000,000"
+      "Lua Thrax Plasm": 150
     },
     "ExcludeFromCodex": true,
-    "Name": "Zenurik Vanguard",
-    "Position": "Prefix",
-    "Tags": [
-      "Focus"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/ZenurikFocusHoarderTitle",
-    "CodexSecret": true
-  },
-  "Heart of Concrete": {
-    "Description": "",
-    "Link": "Heart of Concrete",
-    "Price": {
-      "Stela": 470
-    },
-    "ExcludeFromCodex": true,
-    "Name": "Heart of Concrete",
-    "Position": "Prefix",
+    "Name": "Wolfmother",
+    "Position": "Suffix",
     "Tags": [
       "Roathe"
     ],
-    "Introduced": "42",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleQorvex",
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleVoruna",
+    "CodexSecret": true
+  },
+  "Gyanbura": {
+    "Description": "",
+    "Link": "Gyanbura",
+    "Price": {
+      "Fate Pearl": 150
+    },
+    "ExcludeFromCodex": true,
+    "Name": "Gyanbura",
+    "Position": "Suffix",
+    "Tags": [
+      "Roathe"
+    ],
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleKoumei",
     "CodexSecret": true
   },
   "Perigone": {
@@ -1077,52 +1142,49 @@
     "InternalName": "/Lotus/Types/Items/Titles/MR22Title",
     "CodexSecret": true
   },
-  "Vazarin Vanguard": {
+  "Of Golden Valor": {
     "Description": "",
-    "Link": "Vazarin Vanguard",
+    "Link": "Of Golden Valor",
     "Price": {
-      "Focus": "5,000,000"
+      "Marks of Valiance": 80
     },
     "ExcludeFromCodex": true,
-    "Name": "Vazarin Vanguard",
-    "Position": "Prefix",
+    "Name": "Of Golden Valor",
+    "Position": "Suffix",
     "Tags": [
-      "Focus"
+      "Event"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/VazarinFocusHoarderTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/ValorEventTitle",
     "CodexSecret": true
   },
-  "Wolfmother": {
+  "Sworn Sister": {
     "Description": "",
-    "Link": "Wolfmother",
+    "Link": "Sworn Sister",
     "Price": {
-      "Lua Thrax Plasm": 150
+      "Spectral Debris": 50
     },
     "ExcludeFromCodex": true,
-    "Name": "Wolfmother",
+    "Name": "Sworn Sister",
     "Position": "Suffix",
     "Tags": [
       "Roathe"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleVoruna",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleSpectralDebris",
     "CodexSecret": true
   },
-  "The Sunderer": {
-    "Description": "",
-    "Link": "The Sunderer",
-    "Price": {
-      "Riven Sliver": 200
-    },
+  "Was Never Here": {
+    "Description": "Destroy 150 Security Cameras.",
+    "Link": "Was Never Here",
     "ExcludeFromCodex": true,
-    "Name": "The Sunderer",
-    "Position": "Prefix",
+    "Name": "Was Never Here",
+    "Position": "Suffix",
     "Tags": [
-      "Roathe"
+      "Miscellaneous"
     ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleRivenSilvers",
+    "Introduced": "43.5",
+    "InternalName": "/Lotus/Types/Items/Titles/TheCameraAdds100Title",
     "CodexSecret": true
   },
   "Executive Overrider": {
@@ -1178,18 +1240,20 @@
     "InternalName": "/Lotus/Types/Items/Titles/DateAmirTitle",
     "CodexSecret": true
   },
-  "of the Old Blood": {
-    "Description": "Awarded for vanquishing a [[Kuva Lich]].",
-    "Link": "of the Old Blood",
+  "Voyager": {
+    "Description": "",
+    "Link": "Voyager",
+    "Price": {
+      "Asterite": "5,000"
+    },
     "ExcludeFromCodex": true,
-    "Name": "of the Old Blood",
+    "Name": "Voyager",
     "Position": "Suffix",
     "Tags": [
-      "Adversary",
-      "Kuva"
+      "Roathe"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/LichKillerTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleRailjack",
     "CodexSecret": true
   },
   "Lamenting One": {
@@ -1221,20 +1285,18 @@
     "InternalName": "/Lotus/Types/Items/Titles/CompleteTauQuestTitle",
     "CodexSecret": true
   },
-  "Kaithe Tamer of Duviri": {
-    "Description": "",
-    "Link": "Kaithe Tamer of Duviri",
-    "Price": {
-      "Yao Shrub": 100
-    },
+  "Tiger": {
+    "Description": "Reach Mastery Rank 19.",
+    "Link": "Tiger",
     "ExcludeFromCodex": true,
-    "Name": "Kaithe Tamer of Duviri",
-    "Position": "Prefix",
     "Tags": [
-      "Roathe"
+      "Mastery"
     ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleYaoShrub",
+    "Name": "Tiger",
+    "Position": "Prefix",
+    "Rank": 7,
+    "Introduced": "42",
+    "InternalName": "/Lotus/Types/Items/Titles/MR19Title",
     "CodexSecret": true
   },
   "Head Cracker": {
@@ -1253,17 +1315,20 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/FrumentariusTitle",
     "CodexSecret": true
   },
-  "Was Never Here": {
-    "Description": "Destroy 150 Security Cameras.",
-    "Link": "Was Never Here",
+  "Vazarin Vanguard": {
+    "Description": "",
+    "Link": "Vazarin Vanguard",
+    "Price": {
+      "Focus": "5,000,000"
+    },
     "ExcludeFromCodex": true,
-    "Name": "Was Never Here",
-    "Position": "Suffix",
+    "Name": "Vazarin Vanguard",
+    "Position": "Prefix",
     "Tags": [
-      "Miscellaneous"
+      "Focus"
     ],
-    "Introduced": "43.5",
-    "InternalName": "/Lotus/Types/Items/Titles/TheCameraAdds100Title",
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/VazarinFocusHoarderTitle",
     "CodexSecret": true
   },
   "Spore Bearer": {
@@ -1295,20 +1360,20 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleHarrowChasisBlueprint",
     "CodexSecret": true
   },
-  "Voyager": {
+  "The Mad King": {
     "Description": "",
-    "Link": "Voyager",
+    "Link": "The Mad King",
     "Price": {
-      "Asterite": "5,000"
+      "Thrax Plasm": "1,000"
     },
     "ExcludeFromCodex": true,
-    "Name": "Voyager",
-    "Position": "Suffix",
+    "Name": "The Mad King",
+    "Position": "Prefix",
     "Tags": [
       "Roathe"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleRailjack",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleThraxPlasm",
     "CodexSecret": true
   },
   "View from the Top": {
@@ -1393,20 +1458,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleCaliban",
     "CodexSecret": true
   },
-  "Gyanbura": {
-    "Description": "",
-    "Link": "Gyanbura",
-    "Price": {
-      "Fate Pearl": 150
-    },
+  "Thorn in Hunra's Side": {
+    "Description": "Awarded for dealing 1,000,000 chips worth of damage in Mayhem.",
+    "Link": "Thorn in Hunra's Side",
     "ExcludeFromCodex": true,
-    "Name": "Gyanbura",
+    "Name": "Thorn in Hunra's Side",
     "Position": "Suffix",
     "Tags": [
-      "Roathe"
+      "Miscellaneous"
     ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleKoumei",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Types/Items/Titles/MayhemMillionDamageTitle",
     "CodexSecret": true
   },
   "Madurai Vanguard": {
@@ -1425,18 +1487,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/MaduraiFocusHoarderTitle",
     "CodexSecret": true
   },
-  "Tiger": {
-    "Description": "Reach Mastery Rank 19.",
-    "Link": "Tiger",
+  "This Towns Not Big Enough For": {
+    "Description": "Awarded for defeating Jeldrin & Zoff on [[Fornax]].",
+    "Link": "This Towns Not Big Enough For",
     "ExcludeFromCodex": true,
-    "Tags": [
-      "Mastery"
-    ],
-    "Name": "Tiger",
+    "Name": "This Towns Not Big Enough For",
     "Position": "Prefix",
-    "Rank": 7,
-    "Introduced": "42",
-    "InternalName": "/Lotus/Types/Items/Titles/MR19Title",
+    "Tags": [
+      "Boss Fight"
+    ],
+    "Introduced": "45",
+    "InternalName": "/Lotus/Types/Items/Titles/CompleteJeldrinZoffFornaxAssassinateTitle",
     "CodexSecret": true
   },
   "Amn-orlin": {
@@ -1452,20 +1513,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/RustgardenTitle",
     "CodexSecret": true
   },
-  "Ticker's Angel": {
-    "Description": "",
-    "Link": "Ticker's Angel",
-    "Price": {
-      "Familial Debt-Bond": 100
-    },
+  "Blood in the Sand": {
+    "Description": "Awarded for reaching the Rank of Glaive-Friend with the Cleaving Glaive.",
+    "Link": "Blood in the Sand",
     "ExcludeFromCodex": true,
-    "Name": "Ticker's Angel",
-    "Position": "Suffix",
+    "Name": "Blood in the Sand",
+    "Position": "Prefix",
     "Tags": [
-      "Roathe"
+      "Miscellaneous"
     ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleDebtBond",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Types/Items/Titles/CleavingGlaiveRank5Title",
     "CodexSecret": true
   },
   "Tenens": {
@@ -1482,17 +1540,20 @@
     "InternalName": "/Lotus/Types/Items/Titles/MedalRank9Title",
     "CodexSecret": true
   },
-  "Thorn in Hunra's Side": {
-    "Description": "Awarded for dealing 1,000,000 chips worth of damage in Mayhem.",
-    "Link": "Thorn in Hunra's Side",
+  "The Warden of Alchemy": {
+    "Description": "",
+    "Link": "The Warden of Alchemy",
+    "Price": {
+      "Xenorhast": 110
+    },
     "ExcludeFromCodex": true,
-    "Name": "Thorn in Hunra's Side",
+    "Name": "The Warden of Alchemy",
     "Position": "Suffix",
     "Tags": [
-      "Miscellaneous"
+      "Roathe"
     ],
-    "Introduced": "45",
-    "InternalName": "/Lotus/Types/Items/Titles/MayhemMillionDamageTitle",
+    "Introduced": "42",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleLavos",
     "CodexSecret": true
   },
   "Gumshoe": {
@@ -1524,30 +1585,33 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleAscarisPrime",
     "CodexSecret": true
   },
-  "This Towns Not Big Enough For": {
-    "Description": "Awarded for defeating Jeldrin & Zoff on [[Fornax]].",
-    "Link": "This Towns Not Big Enough For",
+  "The Sunderer": {
+    "Description": "",
+    "Link": "The Sunderer",
+    "Price": {
+      "Riven Sliver": 200
+    },
     "ExcludeFromCodex": true,
-    "Name": "This Towns Not Big Enough For",
+    "Name": "The Sunderer",
     "Position": "Prefix",
     "Tags": [
-      "Boss Fight"
+      "Roathe"
     ],
-    "Introduced": "45",
-    "InternalName": "/Lotus/Types/Items/Titles/CompleteJeldrinZoffFornaxAssassinateTitle",
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleRivenSilvers",
     "CodexSecret": true
   },
-  "Blood in the Sand": {
-    "Description": "Awarded for reaching the Rank of Glaive-Friend with the Cleaving Glaive.",
-    "Link": "Blood in the Sand",
+  "The Seven Crimes Of": {
+    "Description": "Acquire [[Kullervo Prime]].",
+    "Link": "The Seven Crimes Of",
     "ExcludeFromCodex": true,
-    "Name": "Blood in the Sand",
+    "Name": "The Seven Crimes Of",
     "Position": "Prefix",
     "Tags": [
-      "Miscellaneous"
+      "Prime"
     ],
     "Introduced": "45",
-    "InternalName": "/Lotus/Types/Items/Titles/CleavingGlaiveRank5Title",
+    "InternalName": "/Lotus/Types/Items/Titles/KullervoPrimeTitle",
     "CodexSecret": true
   },
   "The Charitable": {
@@ -1563,20 +1627,20 @@
     "InternalName": "/Lotus/Types/Items/Titles/Help100RacketTitle",
     "CodexSecret": true
   },
-  "The Warden of Alchemy": {
+  "The Scavenger": {
     "Description": "",
-    "Link": "The Warden of Alchemy",
+    "Link": "The Scavenger",
     "Price": {
-      "Xenorhast": 110
+      "Salvage": "600,000"
     },
     "ExcludeFromCodex": true,
-    "Name": "The Warden of Alchemy",
+    "Name": "The Scavenger",
     "Position": "Suffix",
     "Tags": [
       "Roathe"
     ],
-    "Introduced": "42",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleLavos",
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleSalvage",
     "CodexSecret": true
   },
   "Strikes Twice": {
@@ -1647,33 +1711,33 @@
     "InternalName": "/Lotus/Types/Items/Titles/DanteDescendiaTitle",
     "CodexSecret": true
   },
-  "The Seven Crimes Of": {
-    "Description": "Acquire [[Kullervo Prime]].",
-    "Link": "The Seven Crimes Of",
+  "Orb Liquidator": {
+    "Description": "Awarded for defeating [[Profit-Taker Orb|Profit-Taker]] and [[Exploiter Orb]]",
+    "Link": "Orb Liquidator",
     "ExcludeFromCodex": true,
-    "Name": "The Seven Crimes Of",
+    "Name": "Orb Liquidator",
     "Position": "Prefix",
     "Tags": [
-      "Prime"
+      "Boss Fight"
     ],
-    "Introduced": "45",
-    "InternalName": "/Lotus/Types/Items/Titles/KullervoPrimeTitle",
+    "Introduced": "43",
+    "InternalName": "/Lotus/Types/Items/Titles/OrbHunterTitle",
     "CodexSecret": true
   },
-  "The Scavenger": {
+  "The Navigator": {
     "Description": "",
-    "Link": "The Scavenger",
+    "Link": "The Navigator",
     "Price": {
-      "Salvage": "600,000"
+      "Nav Coordinate": "1,000"
     },
     "ExcludeFromCodex": true,
-    "Name": "The Scavenger",
+    "Name": "The Navigator",
     "Position": "Suffix",
     "Tags": [
       "Roathe"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleSalvage",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleNavCoordinates",
     "CodexSecret": true
   },
   "Sage": {
@@ -1778,37 +1842,37 @@
     "InternalName": "/Lotus/Types/Items/Titles/UnairuFocusHoarderTitle",
     "CodexSecret": true
   },
-  "Orokin Cell Executor": {
+  "Hot Sludge": {
     "Description": "",
-    "Link": "Orokin Cell Executor",
+    "Link": "Hot Sludge",
     "Price": {
-      "Orokin Cell": 150
+      "Thermal Sludge": 200
     },
     "ExcludeFromCodex": true,
-    "Name": "Orokin Cell Executor",
+    "Name": "Hot Sludge",
     "Position": "Suffix",
     "Tags": [
       "Roathe"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleOrokinCell",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleThermalSludge",
     "CodexSecret": true
   },
-  "The Navigator": {
-    "Description": "",
-    "Link": "The Navigator",
+  "The Last 'Frame of Fornax": {
+    "Description": "Purchased from [[Takkatamma]] at Rank 5 [[Fornax Alliance]] for {{sc|50000}}.",
+    "Link": "The Last 'Frame of Fornax",
     "Price": {
-      "Nav Coordinate": "1,000"
+      "Standing": 50000
     },
     "ExcludeFromCodex": true,
-    "Name": "The Navigator",
+    "Name": "The Last 'Frame of Fornax",
     "Position": "Suffix",
     "Tags": [
-      "Roathe"
+      "Miscellaneous"
     ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleNavCoordinates",
-    "CodexSecret": true
+    "Introduced": "45",
+    "InternalName": "/Lotus/Types/Items/Titles/BryskoTitle",
+    "CodexSecret": false
   },
   "Demoness": {
     "Description": "",
@@ -1826,46 +1890,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleMaphica",
     "CodexSecret": true
   },
-  "The Mad King": {
-    "Description": "",
-    "Link": "The Mad King",
-    "Price": {
-      "Thrax Plasm": "1,000"
-    },
+  "Ollie's Biggest Fan": {
+    "Description": "Awarded for completing [[Ollie's Crash Course]] in under 1:30.",
+    "Link": "Ollie's Biggest Fan",
     "ExcludeFromCodex": true,
-    "Name": "The Mad King",
-    "Position": "Prefix",
-    "Tags": [
-      "Roathe"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleThraxPlasm",
-    "CodexSecret": true
-  },
-  "Pleasure and Pain": {
-    "Description": "Awarded for [[Kinemantik Instant Messenger#Dating|beginning a relationship]] with [[Leticia]].",
-    "Link": "Pleasure and Pain",
-    "ExcludeFromCodex": true,
-    "Name": "Pleasure and Pain",
+    "Name": "Ollie's Biggest Fan",
     "Position": "Suffix",
     "Tags": [
-      "KIM"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/DateLettieTitle",
-    "CodexSecret": true
-  },
-  "Orb Liquidator": {
-    "Description": "Awarded for defeating [[Profit-Taker Orb|Profit-Taker]] and [[Exploiter Orb]]",
-    "Link": "Orb Liquidator",
-    "ExcludeFromCodex": true,
-    "Name": "Orb Liquidator",
-    "Position": "Prefix",
-    "Tags": [
-      "Boss Fight"
+      "Miscellaneous"
     ],
     "Introduced": "43",
-    "InternalName": "/Lotus/Types/Items/Titles/OrbHunterTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/OllieRacerTitle",
     "CodexSecret": true
   },
   "The Great & Terrible": {
@@ -1879,19 +1914,6 @@
     ],
     "Introduced": "41",
     "InternalName": "/Lotus/Types/Items/Titles/JadeShadowsTitle",
-    "CodexSecret": true
-  },
-  "Tau's Constable": {
-    "Description": "Awarded for solving the case of the Scandal at the Lastbloom.",
-    "Link": "Tau's Constable",
-    "ExcludeFromCodex": true,
-    "Name": "Tau's Constable",
-    "Position": "Prefix",
-    "Tags": [
-      "Miscellaneous"
-    ],
-    "Introduced": "45",
-    "InternalName": "/Lotus/Types/Items/Titles/DetectiveModeCasinoTitle",
     "CodexSecret": true
   },
   "The Gallant Gourmand": {
@@ -1920,6 +1942,19 @@
     "InternalName": "/Lotus/Types/Items/Titles/UrielConfessionTitle",
     "CodexSecret": true
   },
+  "Tau's Constable": {
+    "Description": "Awarded for solving the case of the Scandal at the Lastbloom.",
+    "Link": "Tau's Constable",
+    "ExcludeFromCodex": true,
+    "Name": "Tau's Constable",
+    "Position": "Prefix",
+    "Tags": [
+      "Miscellaneous"
+    ],
+    "Introduced": "45",
+    "InternalName": "/Lotus/Types/Items/Titles/DetectiveModeCasinoTitle",
+    "CodexSecret": true
+  },
   "The Demolitionist": {
     "Description": "Kill 10 or more enemies with a single explosion.",
     "Link": "The Demolitionist",
@@ -1931,6 +1966,35 @@
     ],
     "Introduced": "43.5",
     "InternalName": "/Lotus/Types/Items/Titles/KaboomTitle",
+    "CodexSecret": true
+  },
+  "Kaithe Tamer of Duviri": {
+    "Description": "",
+    "Link": "Kaithe Tamer of Duviri",
+    "Price": {
+      "Yao Shrub": 100
+    },
+    "ExcludeFromCodex": true,
+    "Name": "Kaithe Tamer of Duviri",
+    "Position": "Prefix",
+    "Tags": [
+      "Roathe"
+    ],
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleYaoShrub",
+    "CodexSecret": true
+  },
+  "The Arcanist": {
+    "Description": "Awarded for getting 20 [[Arcanes]] to Max Rank.",
+    "Link": "The Arcanist",
+    "ExcludeFromCodex": true,
+    "Name": "The Arcanist",
+    "Position": "Prefix",
+    "Tags": [
+      "Miscellaneous"
+    ],
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/ArcaneCollectorTitle",
     "CodexSecret": true
   },
   "Wave Rider": {
@@ -1962,17 +2026,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleArgon",
     "CodexSecret": true
   },
-  "The Arcanist": {
-    "Description": "Awarded for getting 20 [[Arcanes]] to Max Rank.",
-    "Link": "The Arcanist",
+  "Swordmaster": {
+    "Description": "Awarded for obtaining [[Vexoric]] the Naramon Sword.",
+    "Link": "Swordmaster",
     "ExcludeFromCodex": true,
-    "Name": "The Arcanist",
-    "Position": "Prefix",
+    "Name": "Swordmaster",
+    "Position": "Suffix",
     "Tags": [
-      "Miscellaneous"
+      "Tektolyst Artifact"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/ArcaneCollectorTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/NaramonBladeTitle",
     "CodexSecret": true
   },
   "Doctor": {
@@ -2036,20 +2100,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/NemesisOfErisTitle",
     "CodexSecret": true
   },
-  "Sworn Sister": {
-    "Description": "",
-    "Link": "Sworn Sister",
-    "Price": {
-      "Spectral Debris": 50
-    },
+  "Supreme Operative": {
+    "Description": "Awarded for beating Amir's High Score in [[Caliber Chicks 2]].",
+    "Link": "Supreme Operative",
     "ExcludeFromCodex": true,
-    "Name": "Sworn Sister",
+    "Name": "Supreme Operative",
     "Position": "Suffix",
     "Tags": [
-      "Roathe"
+      "Miscellaneous"
     ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleSpectralDebris",
+    "Introduced": "43",
+    "InternalName": "/Lotus/Types/Items/Titles/CaliburChicksHighScoreTitle",
     "CodexSecret": true
   },
   "Hunter": {
@@ -2097,30 +2158,34 @@
     "InternalName": "/Lotus/Types/Items/Titles/MR7Title",
     "CodexSecret": true
   },
-  "Swordmaster": {
-    "Description": "Awarded for obtaining [[Vexoric]] the Naramon Sword.",
-    "Link": "Swordmaster",
+  "Storm Archer": {
+    "Description": "Awarded for obtaining [[Thara]] the Madurai Bow.",
+    "Link": "Storm Archer",
     "ExcludeFromCodex": true,
-    "Name": "Swordmaster",
+    "Name": "Storm Archer",
     "Position": "Suffix",
     "Tags": [
       "Tektolyst Artifact"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/NaramonBladeTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/MaduraiBowTitle",
     "CodexSecret": true
   },
-  "Supreme Operative": {
-    "Description": "Awarded for beating Amir's High Score in [[Caliber Chicks 2]].",
-    "Link": "Supreme Operative",
+  "Sentinel of Passion": {
+    "Description": "",
+    "Link": "Sentinel of Passion",
+    "Price": {
+      "Rania Crystal Fragment": 200,
+      "Belric Crystal Fragment": 200
+    },
     "ExcludeFromCodex": true,
-    "Name": "Supreme Operative",
-    "Position": "Suffix",
+    "Name": "Sentinel of Passion",
+    "Position": "Prefix",
     "Tags": [
-      "Miscellaneous"
+      "Roathe"
     ],
-    "Introduced": "43",
-    "InternalName": "/Lotus/Types/Items/Titles/CaliburChicksHighScoreTitle",
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleCitrine",
     "CodexSecret": true
   },
   "Crystal Bastion": {
@@ -2136,18 +2201,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/CitrinePrimeTitle",
     "CodexSecret": true
   },
-  "Sleeping in the Cold Below": {
-    "Description": "Reach Max Rank (40) with 5 [[Tenet Weapons]].",
-    "Link": "Sleeping in the Cold Below",
+  "Oraxia's Prey": {
+    "Description": "Awarded for vanquishing Oraxia in [[Isleweaver]].",
+    "Link": "Oraxia's Prey",
     "ExcludeFromCodex": true,
-    "Name": "Sleeping in the Cold Below",
-    "Position": "Suffix",
+    "Name": "Oraxia's Prey",
+    "Position": "Prefix",
     "Tags": [
-      "Adversary",
-      "Tenet"
+      "Boss Fight"
     ],
-    "Introduced": "42",
-    "InternalName": "/Lotus/Types/Items/Titles/TenetMasteryTitle",
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/OraxiaPreyTitle",
     "CodexSecret": true
   },
   "As One": {
@@ -2183,20 +2247,18 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/NyxTitle",
     "CodexSecret": true
   },
-  "Steel Soldier": {
-    "Description": "",
-    "Link": "Steel Soldier",
-    "Price": {
-      "Steel Essence": 200
-    },
+  "Sleeping in the Cold Below": {
+    "Description": "Reach Max Rank (40) with 5 [[Tenet Weapons]].",
+    "Link": "Sleeping in the Cold Below",
     "ExcludeFromCodex": true,
-    "Name": "Steel Soldier",
-    "Position": "Prefix",
+    "Name": "Sleeping in the Cold Below",
+    "Position": "Suffix",
     "Tags": [
-      "Roathe"
+      "Adversary",
+      "Tenet"
     ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleSteelEssence",
+    "Introduced": "42",
+    "InternalName": "/Lotus/Types/Items/Titles/TenetMasteryTitle",
     "CodexSecret": true
   },
   "Staff": {
@@ -2278,53 +2340,6 @@
     "InternalName": "/Lotus/Types/Items/Titles/PeritaHardModeTitle",
     "CodexSecret": true
   },
-  "On That Far Shore Forlorn": {
-    "Description": "",
-    "Link": "On That Far Shore Forlorn",
-    "Price": {
-      "Lyroic Bridge": 10
-    },
-    "ExcludeFromCodex": true,
-    "Name": "On That Far Shore Forlorn",
-    "Position": "Suffix",
-    "Tags": [
-      "Roathe"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleLyoricBridge",
-    "CodexSecret": true
-  },
-  "Sentinel of Passion": {
-    "Description": "",
-    "Link": "Sentinel of Passion",
-    "Price": {
-      "Rania Crystal Fragment": 200,
-      "Belric Crystal Fragment": 200
-    },
-    "ExcludeFromCodex": true,
-    "Name": "Sentinel of Passion",
-    "Position": "Prefix",
-    "Tags": [
-      "Roathe"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleCitrine",
-    "CodexSecret": true
-  },
-  "Master Founder": {
-    "_IgnoreEntry": true,
-    "Description": "Awarded for [[Founders|being with us from the beginning]].",
-    "Link": "Master Founder",
-    "ExcludeFromCodex": true,
-    "Name": "Master Founder",
-    "Position": "Prefix",
-    "Tags": [
-      "Founder"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/FounderLvl3Title",
-    "CodexSecret": true
-  },
   "Seeker of Truth": {
     "Description": "Purchased from the [[Arbiters of Hexis]] at Rank 5 for {{sc|5000}}.",
     "Link": "Seeker of Truth",
@@ -2355,6 +2370,49 @@
     "InternalName": "/Lotus/Types/Items/Titles/MR10Title",
     "CodexSecret": true
   },
+  "Master Founder": {
+    "_IgnoreEntry": true,
+    "Description": "Awarded for [[Founders|being with us from the beginning]].",
+    "Link": "Master Founder",
+    "ExcludeFromCodex": true,
+    "Name": "Master Founder",
+    "Position": "Prefix",
+    "Tags": [
+      "Founder"
+    ],
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/FounderLvl3Title",
+    "CodexSecret": true
+  },
+  "Pizza Time for": {
+    "Description": "Awarded for completing the Quest '[[The Hex (Quest)#Finale|The Hex Finale]]'.",
+    "Link": "Pizza Time for",
+    "ExcludeFromCodex": true,
+    "Name": "Pizza Time for",
+    "Position": "Prefix",
+    "Tags": [
+      "Quest"
+    ],
+    "Introduced": "43.5",
+    "InternalName": "/Lotus/Types/Items/Titles/TheHexFinaleTitle",
+    "CodexSecret": true
+  },
+  "Larynde's Front Row": {
+    "Description": "Purchased from [[Takkatamma]] at Rank 5 [[Fornax Alliance]] for {{sc|50000}}.",
+    "Link": "Larynde's Front Row",
+    "Price": {
+      "Standing": 50000
+    },
+    "ExcludeFromCodex": true,
+    "Name": "Larynde's Front Row",
+    "Position": "Prefix",
+    "Tags": [
+      "Miscellaneous"
+    ],
+    "Introduced": "45",
+    "InternalName": "/Lotus/Types/Items/Titles/LoungeTitle",
+    "CodexSecret": false
+  },
   "Forever Fablemaster": {
     "Description": "Complete the [[Fables & Frontiers]] Campaign.",
     "Link": "Forever Fablemaster",
@@ -2368,20 +2426,20 @@
     "InternalName": "/Lotus/Types/Items/Titles/AmirCampaignCompleteTitle",
     "CodexSecret": true
   },
-  "Saint of Altra": {
+  "Heart of Concrete": {
     "Description": "",
-    "Link": "Saint of Altra",
+    "Link": "Heart of Concrete",
     "Price": {
-      "Sentirum": 110
+      "Stela": 470
     },
     "ExcludeFromCodex": true,
-    "Name": "Saint of Altra",
-    "Position": "Suffix",
+    "Name": "Heart of Concrete",
+    "Position": "Prefix",
     "Tags": [
       "Roathe"
     ],
     "Introduced": "42",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleGauss",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleQorvex",
     "CodexSecret": true
   },
   "Patriarch": {
@@ -2445,18 +2503,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleKuva",
     "CodexSecret": true
   },
-  "Initiate": {
-    "Description": "Reach Mastery Rank 1.",
-    "Link": "Initiate",
+  "Pleasure and Pain": {
+    "Description": "Awarded for [[Kinemantik Instant Messenger#Dating|beginning a relationship]] with [[Leticia]].",
+    "Link": "Pleasure and Pain",
     "ExcludeFromCodex": true,
+    "Name": "Pleasure and Pain",
+    "Position": "Suffix",
     "Tags": [
-      "Mastery"
+      "KIM"
     ],
-    "Name": "Initiate",
-    "Position": "Prefix",
-    "Rank": 1,
-    "Introduced": "42",
-    "InternalName": "/Lotus/Types/Items/Titles/MR1Title",
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/DateLettieTitle",
     "CodexSecret": true
   },
   "The Learned": {
@@ -2475,20 +2532,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleDante",
     "CodexSecret": true
   },
-  "Hot Sludge": {
-    "Description": "",
-    "Link": "Hot Sludge",
-    "Price": {
-      "Thermal Sludge": 200
-    },
+  "Plague Doctor": {
+    "Description": "Defeat [[Phorid]] and get to extraction.",
+    "Link": "Plague Doctor",
     "ExcludeFromCodex": true,
-    "Name": "Hot Sludge",
+    "Name": "Plague Doctor",
     "Position": "Suffix",
     "Tags": [
-      "Roathe"
+      "Miscellaneous"
     ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleThermalSludge",
+    "Introduced": "43.5",
+    "InternalName": "/Lotus/Types/Items/Titles/KillPhoridTitle",
     "CodexSecret": true
   },
   "Savior of Perita": {
@@ -2515,19 +2569,6 @@
     ],
     "Introduced": "43",
     "InternalName": "/Lotus/Types/Items/Titles/FisherTitle",
-    "CodexSecret": true
-  },
-  "Pizza Time for": {
-    "Description": "Awarded for completing the Quest '[[The Hex (Quest)#Finale|The Hex Finale]]'.",
-    "Link": "Pizza Time for",
-    "ExcludeFromCodex": true,
-    "Name": "Pizza Time for",
-    "Position": "Prefix",
-    "Tags": [
-      "Quest"
-    ],
-    "Introduced": "43.5",
-    "InternalName": "/Lotus/Types/Items/Titles/TheHexFinaleTitle",
     "CodexSecret": true
   },
   "Perita's Entomologist": {
@@ -2559,6 +2600,19 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleFerrite",
     "CodexSecret": true
   },
+  "Pas de Deux": {
+    "Description": "Awarded for completing all 21 floors of [[The Descendia]] as [[Wisp]].",
+    "Link": "Pas de Deux",
+    "ExcludeFromCodex": true,
+    "Name": "Pas de Deux",
+    "Position": "Prefix",
+    "Tags": [
+      "Descendia"
+    ],
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/CompleteDescendiaWispTitle",
+    "CodexSecret": true
+  },
   "Biggest Spender": {
     "Description": "",
     "Link": "Biggest Spender",
@@ -2575,17 +2629,20 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleCreditsBiggest",
     "CodexSecret": true
   },
-  "Pas de Deux": {
-    "Description": "Awarded for completing all 21 floors of [[The Descendia]] as [[Wisp]].",
-    "Link": "Pas de Deux",
+  "Orokin Cell Executor": {
+    "Description": "",
+    "Link": "Orokin Cell Executor",
+    "Price": {
+      "Orokin Cell": 150
+    },
     "ExcludeFromCodex": true,
-    "Name": "Pas de Deux",
-    "Position": "Prefix",
+    "Name": "Orokin Cell Executor",
+    "Position": "Suffix",
     "Tags": [
-      "Descendia"
+      "Roathe"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/CompleteDescendiaWispTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleOrokinCell",
     "CodexSecret": true
   },
   "Marty <NAME> McFlea": {
@@ -2646,17 +2703,17 @@
     "InternalName": "/Lotus/Types/Items/Titles/VazarinStaffTitle",
     "CodexSecret": true
   },
-  "Oraxia's Prey": {
-    "Description": "Awarded for vanquishing Oraxia in [[Isleweaver]].",
-    "Link": "Oraxia's Prey",
+  "Once and Future": {
+    "Description": "Awarded for [[Kinemantik Instant Messenger#Dating|beginning a relationship]] with [[Arthur]].",
+    "Link": "Once and Future",
     "ExcludeFromCodex": true,
-    "Name": "Oraxia's Prey",
+    "Name": "Once and Future",
     "Position": "Prefix",
     "Tags": [
-      "Boss Fight"
+      "KIM"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/OraxiaPreyTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/DateArthurTitle",
     "CodexSecret": true
   },
   "Legendary Captain": {
@@ -2672,17 +2729,20 @@
     "InternalName": "/Lotus/Types/Items/Titles/MaxedRailjackTitle",
     "CodexSecret": true
   },
-  "Once and Future": {
-    "Description": "Awarded for [[Kinemantik Instant Messenger#Dating|beginning a relationship]] with [[Arthur]].",
-    "Link": "Once and Future",
+  "On That Far Shore Forlorn": {
+    "Description": "",
+    "Link": "On That Far Shore Forlorn",
+    "Price": {
+      "Lyroic Bridge": 10
+    },
     "ExcludeFromCodex": true,
-    "Name": "Once and Future",
-    "Position": "Prefix",
+    "Name": "On That Far Shore Forlorn",
+    "Position": "Suffix",
     "Tags": [
-      "KIM"
+      "Roathe"
     ],
     "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/DateArthurTitle",
+    "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleLyoricBridge",
     "CodexSecret": true
   },
   "Silver Tongue": {
@@ -2698,17 +2758,18 @@
     "InternalName": "/Lotus/Types/Items/Titles/DateEleanorTitle",
     "CodexSecret": true
   },
-  "Ollie's Biggest Fan": {
-    "Description": "Awarded for completing [[Ollie's Crash Course]] in under 1:30.",
-    "Link": "Ollie's Biggest Fan",
+  "of the Old Blood": {
+    "Description": "Awarded for vanquishing a [[Kuva Lich]].",
+    "Link": "of the Old Blood",
     "ExcludeFromCodex": true,
-    "Name": "Ollie's Biggest Fan",
+    "Name": "of the Old Blood",
     "Position": "Suffix",
     "Tags": [
-      "Miscellaneous"
+      "Adversary",
+      "Kuva"
     ],
-    "Introduced": "43",
-    "InternalName": "/Lotus/Types/Items/Titles/OllieRacerTitle",
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/LichKillerTitle",
     "CodexSecret": true
   },
   "Who Devours All": {
@@ -2725,22 +2786,6 @@
     ],
     "Introduced": "42",
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleGrendel",
-    "CodexSecret": true
-  },
-  "Of Golden Valor": {
-    "Description": "",
-    "Link": "Of Golden Valor",
-    "Price": {
-      "Marks of Valiance": 80
-    },
-    "ExcludeFromCodex": true,
-    "Name": "Of Golden Valor",
-    "Position": "Suffix",
-    "Tags": [
-      "Event"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/ValorEventTitle",
     "CodexSecret": true
   },
   "Oblivion's Kiss": {
@@ -2789,6 +2834,22 @@
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleNokko",
     "CodexSecret": true
   },
+  "Naramon Vanguard": {
+    "Description": "",
+    "Link": "Naramon Vanguard",
+    "Price": {
+      "Focus": "5,000,000"
+    },
+    "ExcludeFromCodex": true,
+    "Name": "Naramon Vanguard",
+    "Position": "Prefix",
+    "Tags": [
+      "Focus"
+    ],
+    "Introduced": "41",
+    "InternalName": "/Lotus/Types/Items/Titles/NaramonFocusHoarderTitle",
+    "CodexSecret": true
+  },
   "Like Father, Like Sons": {
     "Description": "Awarded for completing the Quest '[[Jade Shadows: Constellations]]'.",
     "Link": "Like Father, Like Sons",
@@ -2813,22 +2874,6 @@
     ],
     "Introduced": "43",
     "InternalName": "/Lotus/Types/Items/Titles/GuardianTitle",
-    "CodexSecret": true
-  },
-  "Naramon Vanguard": {
-    "Description": "",
-    "Link": "Naramon Vanguard",
-    "Price": {
-      "Focus": "5,000,000"
-    },
-    "ExcludeFromCodex": true,
-    "Name": "Naramon Vanguard",
-    "Position": "Prefix",
-    "Tags": [
-      "Focus"
-    ],
-    "Introduced": "41",
-    "InternalName": "/Lotus/Types/Items/Titles/NaramonFocusHoarderTitle",
     "CodexSecret": true
   },
   "Mountain Soul": {
@@ -2859,6 +2904,22 @@
     "Introduced": "42",
     "InternalName": "/Lotus/Types/Items/Titles/RoatheTitles/TitleSaryn",
     "CodexSecret": true
+  },
+  "Clocked In": {
+    "Description": "Purchased from [[Vyathan]] at Rank 5 [[Fornax Alliance]] for {{sc|50000}}.",
+    "Link": "Clocked In",
+    "Price": {
+      "Standing": 50000
+    },
+    "ExcludeFromCodex": true,
+    "Name": "Clocked In",
+    "Position": "Prefix",
+    "Tags": [
+      "Miscellaneous"
+    ],
+    "Introduced": "45",
+    "InternalName": "/Lotus/Types/Items/Titles/HaulersTitle",
+    "CodexSecret": false
   },
   "Master": {
     "Description": "Reach Mastery Rank 28.",

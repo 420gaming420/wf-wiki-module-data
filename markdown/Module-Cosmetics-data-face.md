@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/face"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/face"
-wiki_timestamp: "2026-10-18T05:20:05Z"
+wiki_timestamp: "2026-12-17T19:22:48Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/face/doc](/w/Module:Cosmetics/data/face/doc?action=edit&redlink=1 "Module:Cosmetics/data/face/doc (page does not exist)")*
@@ -379,6 +379,17 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Operator/Hair/Hair1999Temple",
 		Link = "Flare's Hairstyle",
 		Name = "Flare's Hairstyle",
+        Type = "Hair"
+	},
+	["Forelock Kaithetails"] = {
+		CodexSecret = false,
+		Description = "A distinct hair style.",
+		ExcludeFromCodex = true,
+		Image = "ForelockKaithetails.png",
+		InternalName = "/Lotus/Upgrades/Skins/Operator/Hair/RaverHairA",
+		Introduced = "45",
+		Link = "Forelock Kaithetails",
+		Name = "Forelock Kaithetails",
         Type = "Hair"
 	},
     ["Jillian's Locks"] = {
