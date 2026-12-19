@@ -4,9 +4,52 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-09-14T02:14:38.060Z"
+    "converted_at": "2026-12-19T07:36:24.441Z"
   },
-  "_comments": "\t\t\t--Multis = { \"?\" },\n\t\t\t--Introduced = \"?\",\n\t\t\t--Description = \"?\",\n\t\t\t--Scans = ?,",
+  "_comments": "\t\t\t--Description = \"TO COMPLETE\",\n\t\t\t--InternalName = \"TO COMPLETE\",\n\t\t\t--Multis = { \"?\" },\n\t\t\t--Description = \"\",\n\t\t\t--InternalName = \"\",\n\t\t\t--InternalName = \"\"\n\t\t\t--Introduced = \"?\",\n\t\t\t--Description = \"?\",\n\t\t\t--FactionDamageOverride = \"\",\n\t\t\t--Scans = ?,",
+  "Ancient Undying Flyer": {
+    "General": {
+      "Type": "",
+      "Description": "",
+      "Link": "Undying Flyer#Ancient",
+      "Scans": 10,
+      "Image": "UndyingFlyer.png",
+      "Name": "Ancient Undying Flyer",
+      "Faction": "Infested",
+      "Planets": [
+        "Uranus Proxima"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "Missions": [
+        "The Kuva Wytch"
+      ],
+      "Introduced": "43.0"
+    },
+    "Stats": {
+      "Attacks": [
+        {
+          "DamageDistribution": {
+            "Slash": 1
+          },
+          "StatusChance": 0.05,
+          "TotalDamage": 14,
+          "AttackName": "Melee Damage"
+        }
+      ],
+      "ProcResists": [
+        "Viral"
+      ],
+      "Health": 400,
+      "BaseLevel": 1,
+      "Multis": [
+        "Head: 0.0x",
+        "Jetpack: 0.0x"
+      ],
+      "Affinity": 100
+    }
+  },
   "Mutalist Osprey Carrier": {
     "General": {
       "Type": "",
@@ -784,52 +827,44 @@
       "Affinity": 1000
     }
   },
-  "Mitosid Rex": {
+  "Ancient Mutalist": {
     "General": {
-      "TileSets": [
-        "Cambion Drift"
-      ],
-      "Description": "Fiercely territorial, this beast lurks within the ruins of Deimos.",
-      "Link": "Mitosid#Rex",
-      "Missions": [
-        "Necralisk Bounty"
-      ],
-      "Type": "",
-      "Scans": 1,
-      "Image": "MitosidRex.png",
-      "Name": "Mitosid Rex",
-      "Faction": "Infested Deimos",
+      "Type": "Ranged",
+      "Link": "Attack Mutalist#Ancient",
+      "Scans": 10,
+      "Image": "AncientMutalist.png",
+      "Name": "Ancient Mutalist",
+      "Faction": "Infested",
       "Planets": [
-        "Deimos"
+        "Uranus Proxima"
       ],
       "Weapons": [
         ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/InfestedMicroplanet/Splitter/SplitterAgentVIP",
-      "Introduced": "29.5"
+      "Missions": [
+        "The kuva wytch"
+      ],
+      "Introduced": "43.0"
     },
     "Stats": {
       "Attacks": [
         {
           "DamageDistribution": {
-            "Slash": 1
+            "Puncture": 0.3333,
+            "Slash": 0.3334,
+            "Impact": 0.3333
           },
-          "StatusChance": 0.05,
-          "TotalDamage": 35,
-          "AttackName": "Melee Damage"
+          "StatusChance": 0.1,
+          "TotalDamage": 3,
+          "AttackName": "Shot Damage"
         }
       ],
-      "ProcResists": [
-        "Viral"
-      ],
-      "Health": 700,
+      "Health": 65,
       "BaseLevel": 1,
-      "Armor": 600,
       "Multis": [
-        "Head: 3.0x",
-        "Body: 0.5x"
+        ""
       ],
-      "Affinity": 50
+      "Affinity": 100
     }
   },
   "Deimos Swarm Mutalist MOA": {
@@ -1411,6 +1446,58 @@
       "Affinity": 500
     }
   },
+  "Zealot Proselytizer": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "Type": "Ranged",
+      "Description": "Attacking with blade and gun, this Zealot spreads the 'message' with a hive of toxic, explosive pustules that grow on his back when he is attacked.",
+      "Link": "Zealot Proselytizer",
+      "Missions": [
+        "Nightwave/Series 2"
+      ],
+      "Image": "ZealotProselytizer.png",
+      "Name": "Zealot Proselytizer",
+      "Faction": "Infested",
+      "Scans": 5,
+      "Weapons": [
+        "Zymos"
+      ],
+      "InternalName": "/Lotus/Types/Enemies/Infested/SpecialEvents/ArloZealotDual/ArloZealotDualSwordGunAgent",
+      "CodexSecret": true
+    },
+    "Stats": {
+      "Attacks": [
+        {
+          "DamageDistribution": {
+            "Slash": 1
+          },
+          "StatusChance": 0,
+          "TotalDamage": 35,
+          "AttackName": "Melee Damage"
+        },
+        {
+          "DamageDistribution": {
+            "Viral": 1
+          },
+          "StatusChance": 0,
+          "TotalDamage": 8,
+          "AttackName": "Shot Contact Damage"
+        },
+        {
+          "DamageDistribution": {
+            "Viral": 1
+          },
+          "StatusChance": 0,
+          "TotalDamage": 14,
+          "AttackName": "Shot AoE Damage"
+        }
+      ],
+      "Health": 1000,
+      "BaseLevel": 1,
+      "Armor": 100,
+      "Affinity": 300
+    }
+  },
   "Deimos Leaper": {
     "General": {
       "TileSets": [
@@ -1718,6 +1805,51 @@
       "Affinity": 150
     }
   },
+  "Zealot Herald": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "Type": "Ranged",
+      "Description": "This Zealot targets petential converts with a spray of toxic sludge.",
+      "Link": "Zealot Herald",
+      "Missions": [
+        "Nightwave/Series 2"
+      ],
+      "Image": "ZealotHerald.png",
+      "Name": "Zealot Herald",
+      "Faction": "Infested",
+      "Scans": 5,
+      "Weapons": [
+        "Torid"
+      ],
+      "InternalName": "/Lotus/Types/Enemies/Infested/SpecialEvents/ArloZealotGunAgent",
+      "CodexSecret": true
+    },
+    "Stats": {
+      "Attacks": [
+        {
+          "AttackName": "Gredade Contact Damage",
+          "DamageDistribution": {
+            "Viral": 1
+          },
+          "StatusChance": 0,
+          "BurstCount": 3,
+          "TotalDamage": 10
+        },
+        {
+          "DamageDistribution": {
+            "Viral": 1
+          },
+          "StatusChance": 0,
+          "TotalDamage": 30,
+          "AttackName": "Grenade AoE Damage"
+        }
+      ],
+      "Health": 1000,
+      "BaseLevel": 1,
+      "Armor": 100,
+      "Affinity": 300
+    }
+  },
   "Deimos Saxum Rex": {
     "General": {
       "TileSets": [
@@ -1788,23 +1920,23 @@
       "Affinity": 500
     }
   },
-  "Zealot Proselytizer": {
+  "Zealot Baptizer": {
     "General": {
       "ExcludedFromSimulacrum": true,
-      "Type": "Ranged",
-      "Description": "Attacking with blade and gun, this Zealot spreads the 'message' with a hive of toxic, explosive pustules that grow on his back when he is attacked.",
-      "Link": "Zealot Proselytizer",
+      "Type": "Melee",
+      "Description": "From Arlo the promise of a new life, a new form and a new word: death.",
+      "Link": "Zealot Baptizer",
       "Missions": [
         "Nightwave/Series 2"
       ],
-      "Image": "ZealotProselytizer.png",
-      "Name": "Zealot Proselytizer",
+      "Image": "ZealotBaptizer.png",
+      "Name": "Zealot Baptizer",
       "Faction": "Infested",
       "Scans": 5,
       "Weapons": [
-        "Zymos"
+        ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/SpecialEvents/ArloZealotDual/ArloZealotDualSwordGunAgent",
+      "InternalName": "/Lotus/Types/Enemies/Infested/SpecialEvents/ArloZealotSwordAgent",
       "CodexSecret": true
     },
     "Stats": {
@@ -1816,28 +1948,58 @@
           "StatusChance": 0,
           "TotalDamage": 35,
           "AttackName": "Melee Damage"
-        },
-        {
-          "DamageDistribution": {
-            "Viral": 1
-          },
-          "StatusChance": 0,
-          "TotalDamage": 8,
-          "AttackName": "Shot Contact Damage"
-        },
-        {
-          "DamageDistribution": {
-            "Viral": 1
-          },
-          "StatusChance": 0,
-          "TotalDamage": 14,
-          "AttackName": "Shot AoE Damage"
         }
       ],
-      "Health": 1000,
+      "Health": 1200,
       "BaseLevel": 1,
       "Armor": 100,
       "Affinity": 300
+    }
+  },
+  "Feral Diploid": {
+    "General": {
+      "TileSets": [
+        "Cambion Drift"
+      ],
+      "Description": "Dismembered, but deadly nonetheless. It's acrobatic movement makes it threatening from any range.",
+      "Link": "Feral Diploid",
+      "Scans": 5,
+      "Type": "",
+      "Image": "FeralDiploid.png",
+      "Name": "Feral Diploid",
+      "Faction": "Infested Deimos",
+      "Planets": [
+        "Deimos"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/Infested/InfestedMicroplanet/Splitter/SplitterTopSplitAgent",
+      "Introduced": "29.5"
+    },
+    "Stats": {
+      "Attacks": [
+        {
+          "DamageDistribution": {
+            "Corrosive": 1
+          },
+          "StatusChance": 0,
+          "TotalDamage": 22,
+          "AttackName": "Shot Damage"
+        }
+      ],
+      "ProcResists": [
+        "Viral"
+      ],
+      "Health": 200,
+      "BaseLevel": 1,
+      "Armor": 125,
+      "EximusHealth": 200,
+      "Multis": [
+        "Head: 3.0x",
+        "Body:0.5x"
+      ],
+      "Affinity": 150
     }
   },
   "Leaper": {
@@ -1933,49 +2095,49 @@
       "Affinity": 100
     }
   },
-  "Zealot Herald": {
+  "Mutalist Toxic Carrier": {
     "General": {
-      "ExcludedFromSimulacrum": true,
       "Type": "Ranged",
-      "Description": "This Zealot targets petential converts with a spray of toxic sludge.",
-      "Link": "Zealot Herald",
+      "Description": "Carries Toxic Crawlers into battle",
+      "Link": "Mutalist Toxic Carrier",
       "Missions": [
-        "Nightwave/Series 2"
+        "Jordas Golem Assassanation"
       ],
-      "Image": "ZealotHerald.png",
-      "Name": "Zealot Herald",
+      "Image": "MutalistToxicCarrier.png",
+      "Name": "Mutalist Toxic Carrier",
       "Faction": "Infested",
-      "Scans": 5,
+      "Scans": 10,
       "Weapons": [
-        "Torid"
+        ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/SpecialEvents/ArloZealotGunAgent",
-      "CodexSecret": true
+      "InternalName": "/Lotus/Types/Enemies/SpaceBattles/Infested/GrenadeCarrierDrone",
+      "Introduced": "17.5"
     },
     "Stats": {
       "Attacks": [
         {
-          "AttackName": "Gredade Contact Damage",
           "DamageDistribution": {
-            "Viral": 1
+            "Blast": 1
           },
           "StatusChance": 0,
-          "BurstCount": 3,
-          "TotalDamage": 10
+          "TotalDamage": 25,
+          "AttackName": "Grenade Contact Damage"
         },
         {
           "DamageDistribution": {
-            "Viral": 1
+            "Blast": 1
           },
           "StatusChance": 0,
-          "TotalDamage": 30,
+          "TotalDamage": 50,
           "AttackName": "Grenade AoE Damage"
         }
       ],
-      "Health": 1000,
+      "Health": 65,
       "BaseLevel": 1,
-      "Armor": 100,
-      "Affinity": 300
+      "Multis": [
+        ""
+      ],
+      "Affinity": 100
     }
   },
   "Arcane Boiler": {
@@ -2018,24 +2180,26 @@
       "Affinity": 3000
     }
   },
-  "Zealot Baptizer": {
+  "Undying Flyer": {
     "General": {
-      "ExcludedFromSimulacrum": true,
-      "Type": "Melee",
-      "Description": "From Arlo the promise of a new life, a new form and a new word: death.",
-      "Link": "Zealot Baptizer",
-      "Missions": [
-        "Nightwave/Series 2"
+      "TileSets": [
+        "Cambion Drift"
       ],
-      "Image": "ZealotBaptizer.png",
-      "Name": "Zealot Baptizer",
+      "Description": "An Infested jetpack trooper, the Undying Flyer rams opponents at high speed. When killed it reverts to a pod-state. If not destroyed the Undying Flyer emerges at full health.",
+      "Link": "Undying Flyer",
+      "Scans": 10,
+      "Type": "",
+      "Image": "UndyingFlyer.png",
+      "Name": "Undying Flyer",
       "Faction": "Infested",
-      "Scans": 5,
+      "Planets": [
+        "Deimos"
+      ],
       "Weapons": [
         ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/SpecialEvents/ArloZealotSwordAgent",
-      "CodexSecret": true
+      "InternalName": "/Lotus/Types/Enemies/Infested/AiWeek/Emissary/InfestedJetpackAgent",
+      "Introduced": "25.7.3.1"
     },
     "Stats": {
       "Attacks": [
@@ -2043,15 +2207,21 @@
           "DamageDistribution": {
             "Slash": 1
           },
-          "StatusChance": 0,
-          "TotalDamage": 35,
+          "StatusChance": 0.05,
+          "TotalDamage": 14,
           "AttackName": "Melee Damage"
         }
       ],
-      "Health": 1200,
+      "ProcResists": [
+        "Viral"
+      ],
+      "Health": 400,
       "BaseLevel": 1,
-      "Armor": 100,
-      "Affinity": 300
+      "Multis": [
+        "Head: 0.0x",
+        "Jetpack: 0.0x"
+      ],
+      "Affinity": 100
     }
   },
   "Toxic Ancient": {
@@ -2150,135 +2320,101 @@
       "Affinity": 300
     }
   },
-  "Lephantis": {
+  "Toxic Crawler": {
     "General": {
-      "ExcludedFromSimulacrum": true,
-      "TileSets": [
-        "Orokin Derelict"
-      ],
-      "Description": "Heavily armored",
-      "Link": "Lephantis",
-      "Missions": [
-        "Assassination",
-        "Magnacidium"
-      ],
-      "Type": "Boss",
-      "Scans": 3,
-      "Name": "Lephantis",
-      "Image": "GolemFullAvatar.png",
-      "Abilities": [
-        "Rippling Shockwave"
-      ],
+      "Type": "Enviromental Hazard",
+      "Description": "Releases a poison cloud on death",
+      "Link": "Toxic Crawler",
+      "Image": "ToxicCrawlerDE.png",
+      "Name": "Toxic Crawler",
       "Faction": "Infested",
-      "Planets": [
-        "Deimos"
-      ],
+      "Scans": 20,
       "Weapons": [
         ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/Vip/GolemFullAgent",
-      "Introduced": "10"
-    },
-    "Stats": {
-      "Attacks": [
-        {
-          "Multishot": 5,
-          "AttackName": "Ancient Infested Shot Damage",
-          "DamageDistribution": {
-            "Blast": 1
-          },
-          "StatusChance": 0.15,
-          "TotalDamage": 30
-        },
-        {
-          "DamageDistribution": {
-            "Blast": 1
-          },
-          "StatusChance": 0,
-          "TotalDamage": 35,
-          "AttackName": "Ancient Infested Shot AoE Damage"
-        },
-        {
-          "AttackName": "Infested Corpus Grenade Contact Damage",
-          "DamageDistribution": {
-            "Blast": 1
-          },
-          "StatusChance": 0,
-          "BurstCount": 8,
-          "TotalDamage": 100
-        },
-        {
-          "AttackName": "Infested Corpus Grenade AoE Damage",
-          "DamageDistribution": {
-            "Blast": 1
-          },
-          "StatusChance": 0,
-          "BurstCount": 8,
-          "TotalDamage": 60
-        },
-        {
-          "DamageDistribution": {
-            "Puncture": 0.15,
-            "Slash": 0.25,
-            "Impact": 0.6
-          },
-          "StatusChance": 0.1,
-          "TotalDamage": 100,
-          "AttackName": "Infested Grineer Melee Damage"
-        }
-      ],
-      "Health": 3000,
-      "BaseLevel": 1,
-      "SpawnLevel": 30,
-      "Affinity": 3500
-    }
-  },
-  "Infested Oni": {
-    "General": {
-      "ExcludedFromSimulacrum": true,
-      "TileSets": {},
-      "Description": "An Infested beast of considerable strength long rumored to be lying dormant in the muck off the shores of Cetus.",
-      "Link": "Infested Oni",
-      "Introduced": "37",
-      "Type": "Boss",
-      "Scans": 3,
-      "Image": "AshenBigAvatar.png",
-      "Missions": [
-        "Shrine Defense"
-      ],
-      "Faction": "Infested Deimos",
-      "Planets": [
-        "Earth"
-      ],
-      "Weapons": [
-        ""
-      ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/InfestedMicroplanet/Oni/InfestedOniAgent",
-      "CodexSecret": false
+      "InternalName": "/Lotus/Types/Enemies/Infested/AiWeek/Crawlers/NoxiousCrawler",
+      "Introduced": "10.5"
     },
     "Stats": {
       "Attacks": [
         {
           "DamageDistribution": {
-            "Puncture": 0.5,
-            "Slash": 0.5
+            "Impact": 1
           },
-          "StatusChance": 0.1,
-          "TotalDamage": 60,
+          "StatusChance": 0.05,
+          "TotalDamage": 10,
           "AttackName": "Melee Damage"
         }
       ],
-      "ProcResists": [
-        "Viral"
-      ],
-      "Health": 10000,
-      "BaseLevel": 15,
-      "Armor": 2000,
+      "Health": 50,
+      "BaseLevel": 1,
+      "EximusHealth": 50,
       "Multis": [
+        "Head: 3.0x"
+      ],
+      "Affinity": 50
+    }
+  },
+  "Swarm Mutalist MOA": {
+    "General": {
+      "Type": "",
+      "Description": "Discharges swarms of infested spores",
+      "Link": "Swarm Mutalist MOA",
+      "Scans": 5,
+      "Image": "NaniteInfestedMoa.png",
+      "Name": "Swarm Mutalist MOA",
+      "Faction": "Infested",
+      "Planets": [
+        "Mercury",
+        "Venus",
+        "Earth",
+        "Mars",
+        "Deimos",
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune",
+        "Pluto",
+        "Ceres",
+        "Eris",
+        "Sedna",
+        "Europa",
+        "Phobos"
+      ],
+      "Weapons": [
         ""
       ],
-      "SpawnLevel": "15",
-      "Affinity": 500
+      "InternalName": "/Lotus/Types/Enemies/Infested/AiWeek/InfestedMoas/NaniteCloudBipedAgent",
+      "Introduced": "15.5"
+    },
+    "Stats": {
+      "Attacks": [
+        {
+          "AttackName": "Shot Damage",
+          "DamageDistribution": {
+            "Puncture": 1
+          },
+          "StatusChance": 0.05,
+          "BurstCount": 3,
+          "TotalDamage": 10
+        },
+        {
+          "DamageDistribution": {
+            "Puncture": 1
+          },
+          "IsFixed": true,
+          "TotalDamage": 35,
+          "AttackName": "Swarm DoT Damage"
+        }
+      ],
+      "Health": 350,
+      "BaseLevel": 12,
+      "EximusHealth": 275,
+      "Multis": [
+        "Tail: 3.0x",
+        "Face: 0.5x"
+      ],
+      "Affinity": 150
     }
   },
   "Deimos Genetrix": {
@@ -2514,12 +2650,47 @@
       "Affinity": 1000
     }
   },
-  "Gas Infested Hive": {
+  "Ancient Maggot": {
+    "General": {
+      "Type": "",
+      "Link": "Maggot#Ancient",
+      "Scans": 30,
+      "Image": "AncientMaggot.png",
+      "Name": "Ancient Maggot",
+      "Faction": "Infested",
+      "Planets": [
+        "Uranus Proxima"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "Missions": [
+        "The Kuva Wytch"
+      ],
+      "Introduced": "43.0"
+    },
+    "Stats": {
+      "Attacks": [
+        {
+          "DamageDistribution": {
+            "Impact": 1
+          },
+          "StatusChance": 0.1,
+          "TotalDamage": 25,
+          "AttackName": "Melee Damage"
+        }
+      ],
+      "BaseLevel": 1,
+      "Health": 20,
+      "Affinity": 35
+    }
+  },
+  "Stabilization Infested Hive": {
     "General": {
       "ExcludedFromSimulacrum": true,
       "FactionDamageOverride": "",
-      "Description": "Emits clouds of noxious gas.",
-      "Link": "Gas Infested Hive",
+      "Description": "Creates a field that lowers gravity.",
+      "Link": "Stabilization Infested Hive",
       "Missions": [
         "Hive",
         "Hidden Messages",
@@ -2530,8 +2701,8 @@
         "Infested Ship"
       ],
       "Scans": 3,
-      "Image": "InfestedHiveB.png",
-      "Name": "Gas Infested Hive",
+      "Image": "InfestedHiveE.png",
+      "Name": "Stabilization Infested Hive",
       "Faction": "Infested",
       "Planets": [
         "Eris"
@@ -2548,50 +2719,6 @@
       "BaseLevel": 1,
       "Armor": 25,
       "Affinity": -1
-    }
-  },
-  "Undying Flyer": {
-    "General": {
-      "TileSets": [
-        "Cambion Drift"
-      ],
-      "Description": "An Infested jetpack trooper, the Undying Flyer rams opponents at high speed. When killed it reverts to a pod-state. If not destroyed the Undying Flyer emerges at full health.",
-      "Link": "Undying Flyer",
-      "Scans": 10,
-      "Type": "",
-      "Image": "UndyingFlyer.png",
-      "Name": "Undying Flyer",
-      "Faction": "Infested",
-      "Planets": [
-        "Deimos"
-      ],
-      "Weapons": [
-        ""
-      ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/AiWeek/Emissary/InfestedJetpackAgent",
-      "Introduced": "25.7.3.1"
-    },
-    "Stats": {
-      "Attacks": [
-        {
-          "DamageDistribution": {
-            "Slash": 1
-          },
-          "StatusChance": 0.05,
-          "TotalDamage": 14,
-          "AttackName": "Melee Damage"
-        }
-      ],
-      "ProcResists": [
-        "Viral"
-      ],
-      "Health": 400,
-      "BaseLevel": 1,
-      "Multis": [
-        "Head: 0.0x",
-        "Jetpack: 0.0x"
-      ],
-      "Affinity": 100
     }
   },
   "Deimos Undying Flyer": {
@@ -2638,101 +2765,96 @@
       "Affinity": 100
     }
   },
-  "Toxic Crawler": {
+  "Infested Grineer": {
     "General": {
-      "Type": "Enviromental Hazard",
-      "Description": "Releases a poison cloud on death",
-      "Link": "Toxic Crawler",
-      "Image": "ToxicCrawlerDE.png",
-      "Name": "Toxic Crawler",
-      "Faction": "Infested",
-      "Scans": 20,
-      "Weapons": [
-        ""
+      "ExcludedFromSimulacrum": true,
+      "TileSets": [
+        "Orokin Derelict"
       ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/AiWeek/Crawlers/NoxiousCrawler",
-      "Introduced": "10.5"
+      "Description": "",
+      "Link": "Lephantis",
+      "Missions": [
+        "Magnacidium"
+      ],
+      "Type": "Boss",
+      "Scans": 3,
+      "Image": "Infested Grineer WB.png",
+      "Name": "Infested Grineer",
+      "Faction": "Infested",
+      "Planets": [
+        "Deimos"
+      ],
+      "Weapons": [
+        "Scythe"
+      ],
+      "InternalName": "",
+      "Introduced": "10"
     },
     "Stats": {
       "Attacks": [
         {
           "DamageDistribution": {
-            "Impact": 1
+            "Puncture": 0.15,
+            "Slash": 0.25,
+            "Impact": 0.6
+          },
+          "StatusChance": 0.1,
+          "TotalDamage": 100,
+          "AttackName": "Infested Grineer Melee Damage"
+        }
+      ],
+      "Health": 1200,
+      "BaseLevel": 1,
+      "SpawnLevel": 30,
+      "Affinity": 1000
+    }
+  },
+  "Mitosid Rex": {
+    "General": {
+      "TileSets": [
+        "Cambion Drift"
+      ],
+      "Description": "Fiercely territorial, this beast lurks within the ruins of Deimos.",
+      "Link": "Mitosid#Rex",
+      "Missions": [
+        "Necralisk Bounty"
+      ],
+      "Type": "",
+      "Scans": 1,
+      "Image": "MitosidRex.png",
+      "Name": "Mitosid Rex",
+      "Faction": "Infested Deimos",
+      "Planets": [
+        "Deimos"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/Infested/InfestedMicroplanet/Splitter/SplitterAgentVIP",
+      "Introduced": "29.5"
+    },
+    "Stats": {
+      "Attacks": [
+        {
+          "DamageDistribution": {
+            "Slash": 1
           },
           "StatusChance": 0.05,
-          "TotalDamage": 10,
+          "TotalDamage": 35,
           "AttackName": "Melee Damage"
         }
       ],
-      "Health": 50,
+      "ProcResists": [
+        "Viral"
+      ],
+      "Health": 700,
       "BaseLevel": 1,
-      "EximusHealth": 50,
+      "Armor": 600,
       "Multis": [
-        "Head: 3.0x"
+        "Head: 3.0x",
+        "Body: 0.5x"
       ],
       "Affinity": 50
-    }
-  },
-  "Swarm Mutalist MOA": {
-    "General": {
-      "Type": "",
-      "Description": "Discharges swarms of infested spores",
-      "Link": "Swarm Mutalist MOA",
-      "Scans": 5,
-      "Image": "NaniteInfestedMoa.png",
-      "Name": "Swarm Mutalist MOA",
-      "Faction": "Infested",
-      "Planets": [
-        "Mercury",
-        "Venus",
-        "Earth",
-        "Mars",
-        "Deimos",
-        "Jupiter",
-        "Saturn",
-        "Uranus",
-        "Neptune",
-        "Pluto",
-        "Ceres",
-        "Eris",
-        "Sedna",
-        "Europa",
-        "Phobos"
-      ],
-      "Weapons": [
-        ""
-      ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/AiWeek/InfestedMoas/NaniteCloudBipedAgent",
-      "Introduced": "15.5"
-    },
-    "Stats": {
-      "Attacks": [
-        {
-          "AttackName": "Shot Damage",
-          "DamageDistribution": {
-            "Puncture": 1
-          },
-          "StatusChance": 0.05,
-          "BurstCount": 3,
-          "TotalDamage": 10
-        },
-        {
-          "DamageDistribution": {
-            "Puncture": 1
-          },
-          "IsFixed": true,
-          "TotalDamage": 35,
-          "AttackName": "Swarm DoT Damage"
-        }
-      ],
-      "Health": 350,
-      "BaseLevel": 12,
-      "EximusHealth": 275,
-      "Multis": [
-        "Tail: 3.0x",
-        "Face: 0.5x"
-      ],
-      "Affinity": 150
     }
   },
   "Deimos Carnis Rex": {
@@ -2783,40 +2905,39 @@
       "Affinity": 500
     }
   },
-  "Stabilization Infested Hive": {
+  "Nauseous Crawler": {
     "General": {
-      "ExcludedFromSimulacrum": true,
-      "FactionDamageOverride": "",
-      "Description": "Creates a field that lowers gravity.",
-      "Link": "Stabilization Infested Hive",
-      "Missions": [
-        "Hive",
-        "Hidden Messages",
-        "Patient Zero"
-      ],
-      "Type": "",
-      "TileSets": [
-        "Infested Ship"
-      ],
-      "Scans": 3,
-      "Image": "InfestedHiveE.png",
-      "Name": "Stabilization Infested Hive",
+      "Type": "Disabler",
+      "Description": "Has an immobilizing vomit attack",
+      "Link": "Nauseous Crawler",
+      "Image": "NauseousCrawlerDE.png",
+      "Name": "Nauseous Crawler",
       "Faction": "Infested",
-      "Planets": [
-        "Eris"
-      ],
+      "Scans": 20,
       "Weapons": [
         ""
       ],
-      "InternalName": "",
-      "Introduced": "13.8"
+      "InternalName": "/Lotus/Types/Enemies/Infested/AiWeek/Crawlers/GraspingCrawler",
+      "Introduced": "10.5"
     },
     "Stats": {
-      "Attacks": {},
-      "Health": 4500,
+      "Attacks": [
+        {
+          "DamageDistribution": {
+            "Impact": 1
+          },
+          "StatusChance": 0.05,
+          "TotalDamage": 10,
+          "AttackName": "Melee Damage"
+        }
+      ],
+      "Health": 50,
       "BaseLevel": 1,
-      "Armor": 25,
-      "Affinity": -1
+      "EximusHealth": 50,
+      "Multis": [
+        "Head: 3.0x"
+      ],
+      "Affinity": 50
     }
   },
   "Venin Mutalist": {
@@ -2858,41 +2979,33 @@
       "Affinity": 100
     }
   },
-  "Mutalist Toxic Carrier": {
+  "Mutalist Lightning Carrier": {
     "General": {
       "Type": "Ranged",
-      "Description": "Carries Toxic Crawlers into battle",
-      "Link": "Mutalist Toxic Carrier",
+      "Description": "Carries Lightning Crawlers",
+      "Link": "Mutalist Lightning Carrier",
       "Missions": [
         "Jordas Golem Assassanation"
       ],
-      "Image": "MutalistToxicCarrier.png",
-      "Name": "Mutalist Toxic Carrier",
+      "Image": "MutalistLightningCarrier.png",
+      "Name": "Mutalist Lightning Carrier",
       "Faction": "Infested",
-      "Scans": 10,
+      "Scans": 20,
       "Weapons": [
         ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/SpaceBattles/Infested/GrenadeCarrierDrone",
+      "InternalName": "/Lotus/Types/Enemies/SpaceBattles/Infested/LightningCarrierDrone",
       "Introduced": "17.5"
     },
     "Stats": {
       "Attacks": [
         {
           "DamageDistribution": {
-            "Blast": 1
+            "Electricity": 1
           },
           "StatusChance": 0,
-          "TotalDamage": 25,
-          "AttackName": "Grenade Contact Damage"
-        },
-        {
-          "DamageDistribution": {
-            "Blast": 1
-          },
-          "StatusChance": 0,
-          "TotalDamage": 50,
-          "AttackName": "Grenade AoE Damage"
+          "TotalDamage": 12,
+          "AttackName": "Lightning Damage"
         }
       ],
       "Health": 65,
@@ -2961,39 +3074,50 @@
       "Affinity": 1500
     }
   },
-  "Nauseous Crawler": {
+  "Mutalist Alad V": {
     "General": {
-      "Type": "Disabler",
-      "Description": "Has an immobilizing vomit attack",
-      "Link": "Nauseous Crawler",
-      "Image": "NauseousCrawlerDE.png",
-      "Name": "Nauseous Crawler",
-      "Faction": "Infested",
-      "Scans": 20,
-      "Weapons": [
-        ""
+      "ExcludedFromSimulacrum": true,
+      "TileSets": [
+        "Infested Ship"
       ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/AiWeek/Crawlers/GraspingCrawler",
-      "Introduced": "10.5"
+      "Description": "",
+      "Link": "Mutalist Alad V",
+      "Missions": [
+        "Assassination",
+        "Mutalist Alad V Assassination"
+      ],
+      "Type": "Boss",
+      "Scans": 3,
+      "Image": "InfestedAladV.png",
+      "Name": "Mutalist Alad V",
+      "Faction": "Infested",
+      "Planets": [
+        "Eris"
+      ],
+      "Weapons": [
+        "Paracyst"
+      ],
+      "InternalName": "/Lotus/Types/Enemies/Corpus/Vip/InfestedAladV/InfestedAladBossAgent",
+      "Introduced": "15.5"
     },
     "Stats": {
       "Attacks": [
         {
+          "AttackName": "Shot Damage",
           "DamageDistribution": {
-            "Impact": 1
+            "Toxin": 1
           },
-          "StatusChance": 0.05,
-          "TotalDamage": 10,
-          "AttackName": "Melee Damage"
+          "StatusChance": 0.3,
+          "BurstCount": 3,
+          "TotalDamage": 33
         }
       ],
-      "Health": 50,
+      "Health": 2500,
       "BaseLevel": 1,
-      "EximusHealth": 50,
-      "Multis": [
-        "Head: 3.0x"
-      ],
-      "Affinity": 50
+      "Shield": 1200,
+      "SpawnLevel": 35,
+      "Armor": 500,
+      "Affinity": 3500
     }
   },
   "Crawler": {
@@ -3190,41 +3314,50 @@
       "Affinity": 3500
     }
   },
-  "Mutalist Lightning Carrier": {
+  "Mitosid": {
     "General": {
-      "Type": "Ranged",
-      "Description": "Carries Lightning Crawlers",
-      "Link": "Mutalist Lightning Carrier",
-      "Missions": [
-        "Jordas Golem Assassanation"
+      "TileSets": [
+        "Cambion Drift"
       ],
-      "Image": "MutalistLightningCarrier.png",
-      "Name": "Mutalist Lightning Carrier",
-      "Faction": "Infested",
-      "Scans": 20,
+      "Description": "When pressured, this beast severs it's torso from its legs, yielding double trouble for its victims.",
+      "Link": "Mitosid",
+      "Scans": 1,
+      "Type": "",
+      "Image": "Mitosid.png",
+      "Name": "Mitosid",
+      "Faction": "Infested Deimos",
+      "Planets": [
+        "Deimos"
+      ],
       "Weapons": [
         ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/SpaceBattles/Infested/LightningCarrierDrone",
-      "Introduced": "17.5"
+      "InternalName": "/Lotus/Types/Enemies/Infested/InfestedMicroplanet/Splitter/SplitterAgent",
+      "Introduced": "29.5"
     },
     "Stats": {
       "Attacks": [
         {
           "DamageDistribution": {
-            "Electricity": 1
+            "Slash": 1
           },
-          "StatusChance": 0,
-          "TotalDamage": 12,
-          "AttackName": "Lightning Damage"
+          "StatusChance": 0.05,
+          "TotalDamage": 35,
+          "AttackName": "Melee Damage"
         }
       ],
-      "Health": 65,
-      "BaseLevel": 1,
-      "Multis": [
-        ""
+      "ProcResists": [
+        "Viral"
       ],
-      "Affinity": 100
+      "Health": 350,
+      "BaseLevel": 1,
+      "Armor": 125,
+      "EximusHealth": 350,
+      "Multis": [
+        "Torso: 3.0x",
+        "Body: 0.5x"
+      ],
+      "Affinity": 50
     }
   },
   "Feral Diploid Rex": {
@@ -3275,96 +3408,123 @@
       "Affinity": 300
     }
   },
-  "Mutalist Alad V": {
+  "Lephantis": {
     "General": {
       "ExcludedFromSimulacrum": true,
       "TileSets": [
-        "Infested Ship"
+        "Orokin Derelict"
       ],
-      "Description": "",
-      "Link": "Mutalist Alad V",
+      "Description": "Heavily armored",
+      "Link": "Lephantis",
       "Missions": [
         "Assassination",
-        "Mutalist Alad V Assassination"
+        "Magnacidium"
       ],
       "Type": "Boss",
       "Scans": 3,
-      "Image": "InfestedAladV.png",
-      "Name": "Mutalist Alad V",
+      "Name": "Lephantis",
+      "Image": "GolemFullAvatar.png",
+      "Abilities": [
+        "Rippling Shockwave"
+      ],
       "Faction": "Infested",
-      "Planets": [
-        "Eris"
-      ],
-      "Weapons": [
-        "Paracyst"
-      ],
-      "InternalName": "/Lotus/Types/Enemies/Corpus/Vip/InfestedAladV/InfestedAladBossAgent",
-      "Introduced": "15.5"
-    },
-    "Stats": {
-      "Attacks": [
-        {
-          "AttackName": "Shot Damage",
-          "DamageDistribution": {
-            "Toxin": 1
-          },
-          "StatusChance": 0.3,
-          "BurstCount": 3,
-          "TotalDamage": 33
-        }
-      ],
-      "Health": 2500,
-      "BaseLevel": 1,
-      "Shield": 1200,
-      "SpawnLevel": 35,
-      "Armor": 500,
-      "Affinity": 3500
-    }
-  },
-  "Mitosid": {
-    "General": {
-      "TileSets": [
-        "Cambion Drift"
-      ],
-      "Description": "When pressured, this beast severs it's torso from its legs, yielding double trouble for its victims.",
-      "Link": "Mitosid",
-      "Scans": 1,
-      "Type": "",
-      "Image": "Mitosid.png",
-      "Name": "Mitosid",
-      "Faction": "Infested Deimos",
       "Planets": [
         "Deimos"
       ],
       "Weapons": [
         ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/InfestedMicroplanet/Splitter/SplitterAgent",
-      "Introduced": "29.5"
+      "InternalName": "/Lotus/Types/Enemies/Infested/Vip/GolemFullAgent",
+      "Introduced": "10"
     },
     "Stats": {
       "Attacks": [
         {
+          "Multishot": 5,
+          "AttackName": "Ancient Infested Shot Damage",
           "DamageDistribution": {
-            "Slash": 1
+            "Blast": 1
           },
-          "StatusChance": 0.05,
+          "StatusChance": 0.15,
+          "TotalDamage": 30
+        },
+        {
+          "DamageDistribution": {
+            "Blast": 1
+          },
+          "StatusChance": 0,
           "TotalDamage": 35,
-          "AttackName": "Melee Damage"
+          "AttackName": "Ancient Infested Shot AoE Damage"
+        },
+        {
+          "AttackName": "Infested Corpus Grenade Contact Damage",
+          "DamageDistribution": {
+            "Blast": 1
+          },
+          "StatusChance": 0,
+          "BurstCount": 8,
+          "TotalDamage": 100
+        },
+        {
+          "AttackName": "Infested Corpus Grenade AoE Damage",
+          "DamageDistribution": {
+            "Blast": 1
+          },
+          "StatusChance": 0,
+          "BurstCount": 8,
+          "TotalDamage": 60
+        },
+        {
+          "DamageDistribution": {
+            "Puncture": 0.15,
+            "Slash": 0.25,
+            "Impact": 0.6
+          },
+          "StatusChance": 0.1,
+          "TotalDamage": 100,
+          "AttackName": "Infested Grineer Melee Damage"
         }
       ],
-      "ProcResists": [
-        "Viral"
-      ],
-      "Health": 350,
+      "Health": 3000,
       "BaseLevel": 1,
-      "Armor": 125,
-      "EximusHealth": 350,
-      "Multis": [
-        "Torso: 3.0x",
-        "Body: 0.5x"
+      "SpawnLevel": 30,
+      "Affinity": 3500
+    }
+  },
+  "Jordas Golem": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "FactionDamageOverride": "",
+      "Description": "",
+      "Link": "Jordas Golem",
+      "Scans": 3,
+      "Type": "Boss",
+      "Image": "J3Golem.png",
+      "Name": "Jordas Golem",
+      "Faction": "Infested",
+      "Planets": [
+        "Eris"
       ],
-      "Affinity": 50
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/Infested/Vip/J3Golem/JuniorGolemSpaceAgent",
+      "Missions": [
+        "Jordas Golem Assassinate"
+      ]
+    },
+    "Stats": {
+      "Attacks": {},
+      "FactionScaling": "Default",
+      "Health": 20000,
+      "BaseLevel": 1,
+      "Armor": 250,
+      "Multis": [
+        "Body: 0.0x",
+        "Engine: 1.0x"
+      ],
+      "SpawnLevel": 32,
+      "Affinity": 1500
     }
   },
   "Zealoid Bastion": {
@@ -3476,86 +3636,86 @@
       "Affinity": 35
     }
   },
-  "Jordas Golem": {
+  "Infested Ramsled": {
     "General": {
       "ExcludedFromSimulacrum": true,
-      "FactionDamageOverride": "",
+      "TileSets": [
+        "Free Space"
+      ],
       "Description": "",
-      "Link": "Jordas Golem",
-      "Scans": 3,
-      "Type": "Boss",
-      "Image": "J3Golem.png",
-      "Name": "Jordas Golem",
+      "Link": "Corpus Ramsled#Infested",
+      "Missions": [
+        "The Kuva Wytch"
+      ],
+      "Type": "Boarding Capsule",
+      "Scans": 5,
+      "Image": "CorpusRamsled.png",
+      "Name": "Infested Ramsled",
       "Faction": "Infested",
       "Planets": [
-        "Eris"
+        "Uranus Proxima"
       ],
       "Weapons": [
         ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/Vip/J3Golem/JuniorGolemSpaceAgent",
-      "Missions": [
-        "Jordas Golem Assassinate"
-      ]
+      "InternalName": "",
+      "Introduced": "43.0"
     },
     "Stats": {
-      "Attacks": {},
-      "FactionScaling": "Default",
-      "Health": 20000,
+      "Health": 250,
       "BaseLevel": 1,
-      "Armor": 250,
-      "Multis": [
-        "Body: 0.0x",
-        "Engine: 1.0x"
-      ],
-      "SpawnLevel": 32,
-      "Affinity": 1500
+      "Shield": 200,
+      "SpawnLevel": 4,
+      "Armor": 175,
+      "Affinity": 400
     }
   },
-  "Feral Diploid": {
+  "Infested Oni": {
     "General": {
-      "TileSets": [
-        "Cambion Drift"
+      "ExcludedFromSimulacrum": true,
+      "TileSets": {},
+      "Description": "An Infested beast of considerable strength long rumored to be lying dormant in the muck off the shores of Cetus.",
+      "Link": "Infested Oni",
+      "Introduced": "37",
+      "Type": "Boss",
+      "Scans": 3,
+      "Image": "AshenBigAvatar.png",
+      "Missions": [
+        "Shrine Defense"
       ],
-      "Description": "Dismembered, but deadly nonetheless. It's acrobatic movement makes it threatening from any range.",
-      "Link": "Feral Diploid",
-      "Scans": 5,
-      "Type": "",
-      "Image": "FeralDiploid.png",
-      "Name": "Feral Diploid",
       "Faction": "Infested Deimos",
       "Planets": [
-        "Deimos"
+        "Earth"
       ],
       "Weapons": [
         ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/Infested/InfestedMicroplanet/Splitter/SplitterTopSplitAgent",
-      "Introduced": "29.5"
+      "InternalName": "/Lotus/Types/Enemies/Infested/InfestedMicroplanet/Oni/InfestedOniAgent",
+      "CodexSecret": false
     },
     "Stats": {
       "Attacks": [
         {
           "DamageDistribution": {
-            "Corrosive": 1
+            "Puncture": 0.5,
+            "Slash": 0.5
           },
-          "StatusChance": 0,
-          "TotalDamage": 22,
-          "AttackName": "Shot Damage"
+          "StatusChance": 0.1,
+          "TotalDamage": 60,
+          "AttackName": "Melee Damage"
         }
       ],
       "ProcResists": [
         "Viral"
       ],
-      "Health": 200,
-      "BaseLevel": 1,
-      "Armor": 125,
-      "EximusHealth": 200,
+      "Health": 10000,
+      "BaseLevel": 15,
+      "Armor": 2000,
       "Multis": [
-        "Head: 3.0x",
-        "Body:0.5x"
+        ""
       ],
-      "Affinity": 150
+      "SpawnLevel": "15",
+      "Affinity": 500
     }
   },
   "Basal Diploid": {
@@ -3710,50 +3870,6 @@
       "Affinity": 1500
     }
   },
-  "Infested Grineer": {
-    "General": {
-      "ExcludedFromSimulacrum": true,
-      "TileSets": [
-        "Orokin Derelict"
-      ],
-      "Description": "",
-      "Link": "Lephantis",
-      "Missions": [
-        "Magnacidium"
-      ],
-      "Type": "Boss",
-      "Scans": 3,
-      "Image": "Infested Grineer WB.png",
-      "Name": "Infested Grineer",
-      "Faction": "Infested",
-      "Planets": [
-        "Deimos"
-      ],
-      "Weapons": [
-        "Scythe"
-      ],
-      "InternalName": "",
-      "Introduced": "10"
-    },
-    "Stats": {
-      "Attacks": [
-        {
-          "DamageDistribution": {
-            "Puncture": 0.15,
-            "Slash": 0.25,
-            "Impact": 0.6
-          },
-          "StatusChance": 0.1,
-          "TotalDamage": 100,
-          "AttackName": "Infested Grineer Melee Damage"
-        }
-      ],
-      "Health": 1200,
-      "BaseLevel": 1,
-      "SpawnLevel": 30,
-      "Affinity": 1000
-    }
-  },
   "Infested Corpus": {
     "General": {
       "ExcludedFromSimulacrum": true,
@@ -3885,6 +4001,42 @@
       "Armor": 175,
       "SpawnLevel": 117,
       "Affinity": 3500
+    }
+  },
+  "Gas Infested Hive": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "FactionDamageOverride": "",
+      "Description": "Emits clouds of noxious gas.",
+      "Link": "Gas Infested Hive",
+      "Missions": [
+        "Hive",
+        "Hidden Messages",
+        "Patient Zero"
+      ],
+      "Type": "",
+      "TileSets": [
+        "Infested Ship"
+      ],
+      "Scans": 3,
+      "Image": "InfestedHiveB.png",
+      "Name": "Gas Infested Hive",
+      "Faction": "Infested",
+      "Planets": [
+        "Eris"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "",
+      "Introduced": "13.8"
+    },
+    "Stats": {
+      "Attacks": {},
+      "Health": 4500,
+      "BaseLevel": 1,
+      "Armor": 25,
+      "Affinity": -1
     }
   },
   "Frozen Infested Hive": {

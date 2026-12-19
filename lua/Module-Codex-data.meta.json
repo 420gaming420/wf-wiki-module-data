@@ -1,13 +1,13 @@
 {
   "page": "Module:Codex/data",
-  "wiki_timestamp": "2026-12-16T23:54:56Z",
-  "extracted_at": "2026-12-17T08:11:53.574722+00:00",
+  "wiki_timestamp": "2026-12-19T00:52:50Z",
+  "extracted_at": "2026-12-19T07:36:02.037917+00:00",
   "lua_files": [
     "Module-Codex-data_0.lua",
     "Module-Codex-data_1.lua"
   ],
   "lua_block_count": 2,
-  "file_size": 270475,
+  "file_size": 270620,
   "comment_count": 48,
   "status": "success"
 }

@@ -1,7 +1,7 @@
 ---
 title: "Module:Enemies/data/infestation"
 wiki_url: "https://wiki.warframe.com/w/Module/Enemies/data/infestation"
-wiki_timestamp: "2026-09-13T04:26:29Z"
+wiki_timestamp: "2026-12-18T10:54:13Z"
 ---
 
 *Documentation for this module may be created at [Module:Enemies/data/infestation/doc](/w/Module:Enemies/data/infestation/doc?action=edit&redlink=1 "Module:Enemies/data/infestation/doc (page does not exist)")*
@@ -74,6 +74,73 @@ return {
 			Multis = { "Head: 3.0x", "Back Crown: 0.5x" },
 		}
 	},
+	["Ancient Maggot"] = {
+		General = {
+			--Description = "TO COMPLETE",
+			Faction = "Infested",
+			Image = "AncientMaggot.png",
+			--InternalName = "TO COMPLETE",
+			Introduced = "43.0",
+			Link = "Maggot#Ancient",
+			Name = "Ancient Maggot",
+            Missions = { "The Kuva Wytch" },
+			Planets = { "Uranus Proxima" },
+			Scans = 30,
+			Type = "",
+			Weapons = { "" },
+		},
+		Stats = {
+			Attacks = {
+				{
+					AttackName = "Melee Damage",
+					DamageDistribution = {
+						Impact = 1
+					},
+					TotalDamage = 25,
+					StatusChance = 0.1,
+				},
+			},
+			Health = 20,
+			Affinity = 35,
+			BaseLevel = 1,
+			--Multis = { "?" },
+		}
+	},
+    ["Ancient Mutalist"] = {
+		General = {
+			--Description = "",
+			Faction = "Infested",
+			Image = "AncientMutalist.png",
+			--InternalName = "",
+			Introduced = "43.0",
+			Link = "Attack Mutalist#Ancient",
+			Missions = { "The kuva wytch" },
+            Planets = { "Uranus Proxima" },
+			Name = "Ancient Mutalist",
+			Scans = 10,
+			Type = "Ranged",
+			Weapons = { "" },
+		},
+		Stats = {
+			Attacks = {
+				{
+					AttackName = "Shot Damage",
+					DamageDistribution = {
+						Impact = 0.3333,
+						Puncture = 0.3333,
+						Slash = 0.3334,
+					},
+					TotalDamage = 3,
+					StatusChance = 0.1,
+				},
+			},
+			Health = 65,
+			Affinity = 100,
+			BaseLevel = 1,
+			Multis = { "" },
+		}
+	},
+
 	["Ancient Infested"] = {
 		General = {
 			Description = "",
@@ -149,6 +216,39 @@ return {
 			EximusAffinity = 500,
 			BaseLevel = 1,
 			Multis = { "Head: 3.0x", "Back Crown: 0.5x" },
+		}
+	},
+    ["Ancient Undying Flyer"] = {
+		General = {
+			Description = "",
+			Faction = "Infested",
+			Image = "UndyingFlyer.png",
+			--InternalName = ""
+			Introduced = "43.0",
+			Link = "Undying Flyer#Ancient",
+			Missions = { "The Kuva Wytch" },
+			Name = "Ancient Undying Flyer",
+			Planets = { "Uranus Proxima" },
+			Scans = 10,
+			Type = "",
+			Weapons = { "" },
+		},
+		Stats = {
+			Attacks = {
+				{
+					AttackName = "Melee Damage",
+					DamageDistribution = {
+						Slash = 1
+					},
+					TotalDamage = 14,
+					StatusChance = 0.05,
+				},
+			},
+			Health = 400,
+			Affinity = 100,
+			BaseLevel = 1,
+			Multis = { "Head: 0.0x", "Jetpack: 0.0x" },
+			ProcResists = { "Viral" },
 		}
 	},
 	["Arcane Boiler"] = {
@@ -1947,6 +2047,34 @@ return {
 			SpawnLevel = "15",
 			Multis = { "" },
 			ProcResists = { "Viral" },
+		}
+	},
+    ["Infested Ramsled"] = {
+		General = {
+			Description = "",
+			ExcludedFromSimulacrum = true,
+			Faction = "Infested",
+			--FactionDamageOverride = "",
+			Image = "CorpusRamsled.png",
+			InternalName = "",
+			Introduced = "43.0",
+			Link = "Corpus Ramsled#Infested",
+			Missions = { "The Kuva Wytch" },
+			Name = "Infested Ramsled",
+			Planets = {"Uranus Proxima" },
+			Scans = 5,
+			TileSets = { "Free Space" },
+			Type = "Boarding Capsule",
+			Weapons = { "" },
+		},
+		Stats = {
+			Health = 250,
+			Shield = 200,
+			Armor = 175,
+			Affinity = 400,
+			BaseLevel = 1,
+			SpawnLevel = 4,
+			--Multis = { "?" },
 		}
 	},
 	["J3 Jordas Golem"] = {

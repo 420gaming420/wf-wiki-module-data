@@ -1,4 +1,3 @@
-
 return {
     ["Acceltra Caduceus Skin"] = {
         CodexSecret = false,
@@ -6,6 +5,7 @@ return {
         ExcludeFromCodex = false,
         Image = "AcceltraCaduceusSkin.png",
         InternalName = "/Lotus/Upgrades/Skins/Runner/DeluxeAcceltraSkin",
+        Link = "Acceltra Caduceus Skin",
         ItemCompatibility = "Acceltra",
         Name = "Acceltra Caduceus Skin",
         Type = "Weapon Skin"

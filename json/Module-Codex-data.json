@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-17T08:12:04.107Z"
+    "converted_at": "2026-12-19T07:36:06.898Z"
   },
   "_comments": "--        [\"Captive Virmink\"] = {\n--            Image = \"NokkoCritterRescueTarget.png\",\n--            Name = \"Captive Virmink\",\n--            Section = \"Other\" \n--        },\n--       [\"Corrupted Ancient\"] = {\n--\t        Image = \"OrokinHealingAncientAvatar.png\",\n--          Name = \"Corrupted Ancient\",\n--          Section = \"Orokin\" \n--      },\n--       [\"Deimos Brood Mother\"] = {\n--           Image = \"DiseasedAncient.png\",\n--           Name = \"Deimos Brood Mother\",\n--           Section = \"Infestation\" \n--       },\n--        [\"Hollow Thrax Centurion\"] = {\n--            Image = \"EclipseThraxCenturion.png\",\n--            Name = \"Hollow Thrax Centurion\",\n--            Section = \"Unaffiliated\" \n--        [\"Hostage\"] = {\n--            Image = \"NokkoBaseCitizenRescueTarget.png\",\n--            Name = \"Hostage\",\n--        [\"Juno Geminex MOA (2)\"] = {\n--            Image = \"JunoGeminexMOA.png\",\n--            Caption = \"Duplicate entry\",\n--            Name = \"Juno Geminex MOA\",\n--            Section = \"Corpus\" \n--        [\"Narmer Militant\"] = {\n--            Image = \"NarmerOstronMilitant.png\",\n--            Name = \"Narmer Militant\",\n--            Section = \"Narmer\" \n--        [\"Scrofa Drone\"] = {\n--            Image = \"NokkoDroneDefenseTarget.png\",\n--            Name = \"Scrofa Drone\",\n--        [\"Scrofa Obviator Eximus\"] = {\n--            Image = \"NokkoFlyingNullify.png\",\n--            Name = \"Scrofa Obviator Eximus\",\n--        [\"Trapper Drone\"] = {\n--            Image = \"TrapperDrone.png\",\n--            Name = \"Trapper Drone\",\n--            Section = \"Anarch\" \n--        [\"Trapper Drone Eximus\"] = {\n--            Name = \"Trapper Drone Eximus\",\n--        [\"Miseria Vessel\"] = {\n--            Image = \"MiseriaVessel.png\",\n--            Link = \"Lockers\",\n--            Name = \"Miseria Vessel\",\n--            Section = \"Miscellaneous\" ",
   "Object": {
@@ -329,6 +329,11 @@
       "Image": "MorphicsContainer.png",
       "Name": "Morphics Stabilizer",
       "Link": "Morphics"
+    },
+    "Bloom Kastellan": {
+      "Image": "BloomKastellan.png",
+      "Name": "Bloom Kastellan",
+      "Section": "Miscellaneous"
     },
     "Murkray": {
       "Section": "Miscellaneous",
@@ -3677,7 +3682,7 @@
     "Ember Specter": {
       "Image": "EmberHelmet.png",
       "Name": "Ember Specter",
-      "Section": "Orokin"
+      "Section": "Anarchs"
     },
     "Tusk Target": {
       "Image": "EidolonCaptureTarget.png",
@@ -3883,7 +3888,7 @@
     "Mesa Specter": {
       "Image": "MesaHelmet.png",
       "Name": "Mesa Specter",
-      "Section": "Orokin"
+      "Section": "Anarchs"
     },
     "Techrot Matmas": {
       "Image": "InfestedUnadoza.png",
@@ -4771,7 +4776,7 @@
     "Volt Specter": {
       "Image": "VoltHelmet.png",
       "Name": "Volt Specter",
-      "Section": "Orokin"
+      "Section": "Anarchs"
     },
     "Charger": {
       "Image": "QuadrupedAvatar.png",
@@ -5250,7 +5255,7 @@
     "Infested Ramsled": {
       "Image": "CorpusRamsled.png",
       "Name": "Infested Ramsled",
-      "Section": "Infestation"
+      "Section": "Other"
     },
     "Demolisher Thrasher": {
       "Image": "DemolisherThrasher.png",
@@ -6859,7 +6864,7 @@
     "Ravenous Golden Maw": {
       "Image": "RavenousGoldenMaw.png",
       "Name": "Ravenous Golden Maw",
-      "Section": "The Murmur"
+      "Section": "Orokin"
     },
     "Raptor NS": {
       "Image": "RaptorTwoMortar.png",
@@ -7621,7 +7626,7 @@
     "Mawbound Director": {
       "Image": "MawboundDirector.png",
       "Name": "Mawbound Director",
-      "Section": "Corpus"
+      "Section": "Orokin"
     },
     "Nephil Vasca Kavat": {
       "Section": "Unaffiliated",
@@ -7799,7 +7804,7 @@
     "Exo Carabus": {
       "Image": "ExoCarabus.png",
       "Name": "Exo Carabus",
-      "Section": "Grineer"
+      "Section": "Corpus"
     },
     "Axio Numon": {
       "Image": "AxioNumon.png",

@@ -17444,12 +17444,12 @@ RelicData = {
 		Drops = {
 			{
 				Item = "Odonata Prime",
-				Part = "Blueprint",
+				Part = "Systems Blueprint",
 				Rarity = "Common",
 			},
 			{
 				Item = "Ember Prime",
-				Part = "Chassis",
+				Part = "Chassis Blueprint",
 				Rarity = "Common",
 			},
 			{

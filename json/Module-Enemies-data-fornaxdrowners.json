@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-17T08:12:11.092Z"
+    "converted_at": "2026-12-19T07:36:21.812Z"
   },
   "_comments": "            -- Affinity = -1,\n            --Scans = 3,\n            -- Health = 10000,\n            -- Armor = 1000,\n            -- InternalName = \"\",\n            -- Health = -1,\n            -- Armor = -1,",
   "Drowner Vomvalyst": {
@@ -100,6 +100,7 @@
       ],
       "Description": "",
       "Link": "Raspos",
+      "Scans": -1,
       "Type": "",
       "Image": "Raspos.png",
       "Name": "Raspos",
@@ -110,8 +111,8 @@
       "Weapons": [
         ""
       ],
-      "Scans": -1,
-      "Introduced": "45"
+      "Introduced": "45",
+      "CodexSecret": true
     },
     "Stats": {
       "BaseLevel": 1
@@ -174,18 +175,18 @@
       "Affinity": 250
     }
   },
-  "Drowner Dowager": {
+  "Alliance Clotholyst": {
     "General": {
       "ExcludedFromSimulacrum": true,
       "TileSets": [
         "Fornax"
       ],
-      "Description": "Even the Hunra's low-level henchmen travel Fornax in style with custom transport - termed Dowagers because of the number of widows their passengers create.",
-      "Link": "Drowner Dowager",
-      "Scans": 10,
-      "Type": "Transport",
-      "Image": "DrownerDowager.png",
-      "Name": "Drowner Dowager",
+      "Link": "Alliance Clotholyst",
+      "Introduced": "45",
+      "Type": "Melee",
+      "Scans": 5,
+      "Image": "AllianceClotholyst.png",
+      "Name": "Alliance Clotholyst",
       "Faction": "Fornax Drowners",
       "Planets": [
         "Fornax"
@@ -193,13 +194,44 @@
       "Weapons": [
         ""
       ],
-      "InternalName": "/Lotus/Types/Enemies/TauFornax/Sentients/TscDropship/SentientLimoDropshipAgent",
+      "InternalName": "/Lotus/Types/Enemies/TauFornax/Sentients/TscClotholyst/TscClotholystAgent",
+      "CodexSecret": true
+    },
+    "Stats": {
+      "Health": 375,
+      "BaseLevel": 1,
+      "Armor": 100,
+      "EximusHealth": 412,
+      "Affinity": 250
+    }
+  },
+  "Hokra-Vekk": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "TileSets": [
+        "Fornax"
+      ],
+      "Description": "Vekk's indolence is renowned throughout Fornax, such that his original name is long since forgotten. Prefers to fight from behind the front line, supporting with volleys of his own slow-building Sentient energy.",
+      "Link": "Hokra-Vekk",
+      "Scans": 3,
+      "Type": "",
+      "Image": "HokraVekk.png",
+      "Name": "Hokra-Vekk",
+      "Faction": "Fornax Drowners",
+      "Planets": [
+        "Fornax"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystAgentE",
       "Introduced": "45"
     },
     "Stats": {
-      "Armor": 500,
-      "Health": 15000,
-      "BaseLevel": 1
+      "Armor": 1000,
+      "BaseLevel": 1,
+      "Health": 10000,
+      "Affinity": 750
     }
   },
   "Jeldrin": {
@@ -210,6 +242,7 @@
       ],
       "Description": "Unsatisfied with their lot, it was Jeldrin who convinced her older twin to turn their position as dock supervisors into a smuggling operation. She is bright and confident, so long as the situation remains under control.",
       "Link": "Jeldrin & Zoff",
+      "Scans": 5,
       "Type": "Boss",
       "Image": "Jeldrin.png",
       "Name": "Jeldrin & Zoff",
@@ -220,14 +253,71 @@
       "Weapons": [
         ""
       ],
-      "Scans": 5,
+      "InternalName": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinTopAgent",
       "Introduced": "45"
     },
     "Stats": {
-      "Armor": 100,
-      "BaseLevel": 1,
       "Health": 150000,
+      "BaseLevel": 1,
+      "Armor": 100,
+      "SteelPathHealthBonus": 440000,
       "Affinity": 0
+    }
+  },
+  "Jeldrin & Zoff": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "TileSets": [
+        "Fornax"
+      ],
+      "Description": "The twins, Jeldrin and Zoff, are one of the few criminal Sentients on Fornax who are bold - or stupid - enough to challenge the Hunra at his own game, setting up a rival Bloom supply network and even stealing his shipments. Despite being periodically beaten down by both the Hunra's forces and the Fornax Alliance, they stubbornly stick to their goals.",
+      "Link": "Jeldrin & Zoff",
+      "Scans": 1,
+      "Type": "Boss",
+      "Image": "Jeldrin&Zoff.png",
+      "Name": "Jeldrin & Zoff",
+      "Faction": "Fornax Drowners",
+      "Planets": [
+        "Fornax"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/Tau/Twin/SentientTwinAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Health": 60000,
+      "BaseLevel": 1,
+      "Armor": 150,
+      "SteelPathHealthBonus": 440000,
+      "Affinity": 0
+    }
+  },
+  "Hokra-Zef's Drone": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "TileSets": [
+        "Fornax"
+      ],
+      "Description": "",
+      "Link": "Hokra-Zef's Drone",
+      "Type": "",
+      "Image": "HokraZefDrone.png",
+      "Name": "Hokra-Zef's Drone",
+      "Faction": "Fornax Drowners",
+      "Planets": [
+        "Fornax"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystDroneAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "BaseLevel": 1,
+      "Affinity": 200
     }
   },
   "Hokra-Zef": {
@@ -257,60 +347,6 @@
       "BaseLevel": 1,
       "Health": 10000,
       "Affinity": 750
-    }
-  },
-  "Jeldrin & Zoff": {
-    "General": {
-      "ExcludedFromSimulacrum": true,
-      "TileSets": [
-        "Fornax"
-      ],
-      "Description": "The twins, Jeldrin and Zoff, are one of the few criminal Sentients on Fornax who are bold - or stupid - enough to challenge the Hunra at his own game, setting up a rival Bloom supply network and even stealing his shipments. Despite being periodically beaten down by both the Hunra's forces and the Fornax Alliance, they stubbornly stick to their goals.",
-      "Link": "Jeldrin & Zoff",
-      "Type": "Boss",
-      "Image": "Jeldrin&Zoff.png",
-      "Name": "Jeldrin & Zoff",
-      "Faction": "Fornax Drowners",
-      "Planets": [
-        "Fornax"
-      ],
-      "Weapons": [
-        ""
-      ],
-      "Scans": 1,
-      "Introduced": "45"
-    },
-    "Stats": {
-      "Armor": 150,
-      "BaseLevel": 1,
-      "Health": 60000,
-      "Affinity": 0
-    }
-  },
-  "Hokra-Zef's Drone": {
-    "General": {
-      "ExcludedFromSimulacrum": true,
-      "TileSets": [
-        "Fornax"
-      ],
-      "Description": "",
-      "Link": "Hokra-Zef's Drone",
-      "Type": "",
-      "Image": "HokraZefDrone.png",
-      "Name": "Hokra-Zef's Drone",
-      "Faction": "Fornax Drowners",
-      "Planets": [
-        "Fornax"
-      ],
-      "Weapons": [
-        ""
-      ],
-      "InternalName": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystDroneAgent",
-      "Introduced": "45"
-    },
-    "Stats": {
-      "BaseLevel": 1,
-      "Affinity": 200
     }
   },
   "Drowner Alkonost": {
@@ -406,6 +442,7 @@
       ],
       "Description": "Zoff considers it her duty to keep her younger twin in line. It's left to her to handle the business side of the operation, which has left her cold and hardened by the realities of the criminal underworld.",
       "Link": "Jeldrin & Zoff",
+      "Scans": 5,
       "Type": "Boss",
       "Image": "Zoff.png",
       "Name": "Jeldrin & Zoff",
@@ -416,13 +453,14 @@
       "Weapons": [
         ""
       ],
-      "Scans": 5,
+      "InternalName": "/senpai/Lotus/Types/Enemies/Tau/Twin/SentientTwinBottomAgent",
       "Introduced": "45"
     },
     "Stats": {
-      "Armor": 100,
-      "BaseLevel": 1,
       "Health": 150000,
+      "BaseLevel": 1,
+      "Armor": 100,
+      "SteelPathHealthBonus": 440000,
       "Affinity": 0
     }
   },
@@ -483,35 +521,6 @@
       "Affinity": 250
     }
   },
-  "Hokra-Vekk": {
-    "General": {
-      "ExcludedFromSimulacrum": true,
-      "TileSets": [
-        "Fornax"
-      ],
-      "Description": "Vekk's indolence is renowned throughout Fornax, such that his original name is long since forgotten. Prefers to fight from behind the front line, supporting with volleys of his own slow-building Sentient energy.",
-      "Link": "Hokra-Vekk",
-      "Scans": 3,
-      "Type": "",
-      "Image": "HokraVekk.png",
-      "Name": "Hokra-Vekk",
-      "Faction": "Fornax Drowners",
-      "Planets": [
-        "Fornax"
-      ],
-      "Weapons": [
-        ""
-      ],
-      "InternalName": "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystAgentE",
-      "Introduced": "45"
-    },
-    "Stats": {
-      "Armor": 1000,
-      "BaseLevel": 1,
-      "Health": 10000,
-      "Affinity": 750
-    }
-  },
   "Hokra-Skoth": {
     "General": {
       "ExcludedFromSimulacrum": true,
@@ -539,6 +548,34 @@
       "BaseLevel": 1,
       "Health": 10000,
       "Affinity": 750
+    }
+  },
+  "Drowner Dowager": {
+    "General": {
+      "ExcludedFromSimulacrum": true,
+      "TileSets": [
+        "Fornax"
+      ],
+      "Description": "Even the Hunra's low-level henchmen travel Fornax in style with custom transport - termed Dowagers because of the number of widows their passengers create.",
+      "Link": "Drowner Dowager",
+      "Scans": 10,
+      "Type": "Transport",
+      "Image": "DrownerDowager.png",
+      "Name": "Drowner Dowager",
+      "Faction": "Fornax Drowners",
+      "Planets": [
+        "Fornax"
+      ],
+      "Weapons": [
+        ""
+      ],
+      "InternalName": "/Lotus/Types/Enemies/TauFornax/Sentients/TscDropship/SentientLimoDropshipAgent",
+      "Introduced": "45"
+    },
+    "Stats": {
+      "Armor": 500,
+      "Health": 15000,
+      "BaseLevel": 1
     }
   },
   "Drowner Soldato": {

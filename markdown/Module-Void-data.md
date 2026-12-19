@@ -1,7 +1,7 @@
 ---
 title: "Module:Void/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Void/data"
-wiki_timestamp: "2026-12-17T22:29:05Z"
+wiki_timestamp: "2026-12-18T21:13:04Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -16,7 +16,7 @@ Note that no drop chances are stored here since all relics of the same refinemen
 
 Also the place to update if a Prime part's [![](/images/thumb/OrokinDucats.png/32px-OrokinDucats.png?23930)](/w/Orokin_Ducats "Orokin Ducats") [Orokin Ducats](/w/Orokin_Ducats "Orokin Ducats") trade-in value is an anomaly for their rarity. See [#Prime Item Ducat Sell Price](#Prime_Item_Ducat_Sell_Price).
 
-:   *Last updated: Thu, 17 Dec 2026 22:29:05 +0000 (UTC) by [User:Queen](/w/User:Queen "User:Queen") ([change log](https://wiki.warframe.com/w/Module:Void/data?diff=0))*
+:   *Last updated: Fri, 18 Dec 2026 21:13:04 +0000 (UTC) by [User:Astempest](/w/User:Astempest?action=edit&redlink=1 "User:Astempest (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Void/data?diff=0))*
 
 ## Contents
 
@@ -17745,12 +17745,12 @@ RelicData = {
 		Drops = {
 			{
 				Item = "Odonata Prime",
-				Part = "Blueprint",
+				Part = "Systems Blueprint",
 				Rarity = "Common",
 			},
 			{
 				Item = "Ember Prime",
-				Part = "Chassis",
+				Part = "Chassis Blueprint",
 				Rarity = "Common",
 			},
 			{

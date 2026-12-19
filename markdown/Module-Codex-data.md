@@ -1,7 +1,7 @@
 ---
 title: "Module:Codex/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Codex/data"
-wiki_timestamp: "2026-12-16T23:54:56Z"
+wiki_timestamp: "2026-12-19T00:52:50Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -2366,7 +2366,7 @@ local CodexData = {
         ["Ember Specter"] = { 
          	Image = "EmberHelmet.png", 
          	Name = "Ember Specter", 
-         	Section = "Orokin" 
+         	Section = "Anarchs" 
         },
         ["Emperor Condroc"] = { 
          	Image = "CondrocRare.png", 
@@ -2457,7 +2457,7 @@ local CodexData = {
         ["Exo Carabus"] = {
             Image = "ExoCarabus.png",
             Name = "Exo Carabus",
-            Section = "Grineer"
+            Section = "Corpus"
         },
         ["Exo Cutter"] = { 
           	Image = "ExoCutter.png", 
@@ -3208,7 +3208,7 @@ local CodexData = {
         ["Infested Ramsled"] = {
             Image = "CorpusRamsled.png",
             Name = "Infested Ramsled",
-            Section = "Infestation"
+            Section = "Other"
         },
         ["Ionyx"] = { 
          	Image = "Ionyx.png", 
@@ -4060,7 +4060,7 @@ local CodexData = {
         ["Mawbound Director"] = {
             Image = "MawboundDirector.png",
             Name = "Mawbound Director",
-            Section = "Corpus"
+            Section = "Orokin"
         },
         ["Medjay Predasite"] = {
             Image = "InfestedPredatorA.png",
@@ -4071,7 +4071,7 @@ local CodexData = {
         ["Mesa Specter"] = { 
          	Image = "MesaHelmet.png", 
          	Name = "Mesa Specter", 
-         	Section = "Orokin" 
+         	Section = "Anarchs" 
         },
         ["Mimic"] = { 
          	Image = "MimicSentient.png", 
@@ -4990,7 +4990,7 @@ local CodexData = {
         ["Ravenous Golden Maw"] = {
             Image = "RavenousGoldenMaw.png",
             Name = "Ravenous Golden Maw",
-            Section = "The Murmur"
+            Section = "Orokin"
         },
         ["Razorback"] = { 
          	Image = "ArmoredJackal.png", 
@@ -7071,7 +7071,7 @@ local CodexData = {
         ["Volt Specter"] = { 
          	Image = "VoltHelmet.png", 
          	Name = "Volt Specter", 
-         	Section = "Orokin" 
+         	Section = "Anarchs" 
         },
         ["Vorac Basilisk"] = { 
          	Image = "VoracBasilisk.png", 
@@ -7488,6 +7488,11 @@ local CodexData = {
             Link = "Explosive Barrel",
             Name = "Biogas Barrel",
             Section = "Miscellaneous" 
+        },
+		["Bloom Kastellan"] = { 
+         	Image = "BloomKastellan.png", 
+         	Name = "Bloom Kastellan", 
+         	Section = "Miscellaneous" 
         },
         ["Blunt"] = { 
          	Image = "CodexBlunt.png", 

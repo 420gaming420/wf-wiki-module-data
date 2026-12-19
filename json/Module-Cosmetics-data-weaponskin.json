@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-16T13:17:25.323Z"
+    "converted_at": "2026-12-19T07:36:14.810Z"
   },
   "_comments": "",
   "Protokol 95 Pistol Skin": {
@@ -5297,12 +5297,13 @@
   },
   "Acceltra Caduceus Skin": {
     "Type": "Weapon Skin",
-    "Image": "AcceltraCaduceusSkin.png",
     "Description": "Acceltra Caduceus turns up the heat of battle.",
-    "Name": "Acceltra Caduceus Skin",
+    "Link": "Acceltra Caduceus Skin",
     "ItemCompatibility": "Acceltra",
-    "InternalName": "/Lotus/Upgrades/Skins/Runner/DeluxeAcceltraSkin",
     "ExcludeFromCodex": false,
+    "Image": "AcceltraCaduceusSkin.png",
+    "Name": "Acceltra Caduceus Skin",
+    "InternalName": "/Lotus/Upgrades/Skins/Runner/DeluxeAcceltraSkin",
     "CodexSecret": false
   },
   "Quanta Aufeis Skin": {

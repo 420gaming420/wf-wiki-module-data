@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/kaithe"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/kaithe"
-wiki_timestamp: "2026-12-14T18:35:18Z"
+wiki_timestamp: "2026-12-18T11:09:23Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/kaithe/doc](/w/Module:Cosmetics/data/kaithe/doc?action=edit&redlink=1 "Module:Cosmetics/data/kaithe/doc (page does not exist)")*
@@ -129,6 +129,17 @@ return {
         Link = "Dazannah Chamfron",
         Name = "Dazannah Chamfron",
         Type = "Chamfron"
+    },
+    ["Dazannah Tail"] = {
+        CodexSecret = false,
+        Description = "The flashing tail of a trusty desert steed.",
+        ExcludeFromCodex = false,
+        Image = "DazannahTail.png",
+        InternalName = "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseTail",
+        Introduced = "45",
+        Link = "Dazannah Tail",
+        Name = "Dazannah Tail",
+        Type = "Tail"
     },
     ["Dauntair Coronet"] = {
         CodexSecret = false,

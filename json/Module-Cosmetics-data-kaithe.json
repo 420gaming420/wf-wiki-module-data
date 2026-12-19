@@ -4,17 +4,90 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-15T21:23:11.501Z"
+    "converted_at": "2026-12-19T07:36:09.534Z"
   },
   "_comments": "",
-  "Wistfall Coronet": {
-    "Type": "Coronet",
-    "Image": "HorseTearDropEphemera.png",
-    "Description": "The Wistfall Coronet depicts melancholy’s beauty.",
-    "Link": "Wistfall Coronet",
-    "Name": "Wistfall Coronet",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/Effects/HorseCrownEphemeraTeardrop",
+  "Aebolg Tail": {
+    "Type": "Tail",
+    "Image": "ErsatzHorseTailD.png",
+    "Description": "Bones laid bare in the Aebolg Tail are a reminder to appreciate the gift of life.",
+    "Link": "Aebolg Tail",
+    "Name": "Aebolg Tail",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseTailD",
     "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Dazannah Chamfron": {
+    "Type": "Chamfron",
+    "Description": "Kaithe armor in the Peritan style. Protect your steed from blowing sand while riding down your enemies.",
+    "Link": "Dazannah Chamfron",
+    "ExcludeFromCodex": false,
+    "Image": "DazannahChamfron.png",
+    "Name": "Dazannah Chamfron",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseHelmet",
+    "CodexSecret": false
+  },
+  "Sump Kaithe Skin": {
+    "Type": "Pedigree",
+    "Description": "Sump beasts of war that are bred for strength, stamina, and aggression.",
+    "Link": "Sump Kaithe Skin",
+    "ExcludeFromCodex": false,
+    "Image": "SumpKaitheSkin.png",
+    "Name": "Sump Kaithe Skin",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/SumpOrokinHorseBodySkin",
+    "CodexSecret": false
+  },
+  "Sviari Chamfron": {
+    "Type": "Chamfron",
+    "Image": "ErsatzHorseHelmetA.png",
+    "Description": "The might of the Kaithe rider is expressed through the Sviari Chamfron’s sharp horns.",
+    "Link": "Sviari Chamfron",
+    "Name": "Sviari Chamfron",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseHelmetA",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Enverve Coronet": {
+    "Type": "Coronet",
+    "Image": "HorseSnakeEphemera.png",
+    "Description": "The Enverve Coronet elegantly expresses a bitter emotion.",
+    "Link": "Enverve Coronet",
+    "Name": "Enverve Coronet",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/Effects/HorseCrownEphemeraSnake",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Dyrncaul Chamfron": {
+    "Type": "Chamfron",
+    "Image": "ErsatzHorseHelmetB.png",
+    "Description": "The Dyrncaul Chamfron’s curved horns are reminiscent of the Tamm, a creature whose happiness is said to bring good fortune.",
+    "Link": "Dyrncaul Chamfron",
+    "Name": "Dyrncaul Chamfron",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseHelmetB",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Caersid Tail": {
+    "Type": "Tail",
+    "Image": "ErsatzHorseTailA.png",
+    "Description": "The Caersid Tail bespeaks the spirit of the vengeful warrior.",
+    "Link": "Caersid Tail",
+    "Name": "Caersid Tail",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseTailA",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Dazannah Tail": {
+    "Type": "Tail",
+    "Description": "The flashing tail of a trusty desert steed.",
+    "Link": "Dazannah Tail",
+    "ExcludeFromCodex": false,
+    "Image": "DazannahTail.png",
+    "Name": "Dazannah Tail",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseTail",
     "CodexSecret": false
   },
   "Vexage Coronet": {
@@ -24,26 +97,6 @@
     "Link": "Vexage Coronet",
     "Name": "Vexage Coronet",
     "InternalName": "/Lotus/Upgrades/Skins/Horse/Effects/HorseCrownEphemeraAngry",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Velific Tail": {
-    "Type": "Tail",
-    "Image": "ErsatzHorseTailC.png",
-    "Description": "Adorn the movements of an elegant Kaithe with the Velific Tail.",
-    "Link": "Velific Tail",
-    "Name": "Velific Tail",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseTailC",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Aebolg Tail": {
-    "Type": "Tail",
-    "Image": "ErsatzHorseTailD.png",
-    "Description": "Bones laid bare in the Aebolg Tail are a reminder to appreciate the gift of life.",
-    "Link": "Aebolg Tail",
-    "Name": "Aebolg Tail",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseTailD",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -67,38 +120,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Dazannah Chamfron": {
-    "Type": "Chamfron",
-    "Description": "Kaithe armor in the Peritan style. Protect your steed from blowing sand while riding down your enemies.",
-    "Link": "Dazannah Chamfron",
-    "ExcludeFromCodex": false,
-    "Image": "DazannahChamfron.png",
-    "Name": "Dazannah Chamfron",
-    "Introduced": "45",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseHelmet",
-    "CodexSecret": false
-  },
-  "Sohseki Saddle": {
-    "Type": "Saddle",
-    "Image": "ErsatzHorseSaddleC.png",
-    "Description": "Style and comfort meet in the Sohseki Saddle. Its padding provides stability and protection during jumps.",
-    "Link": "Sohseki Saddle",
-    "Name": "Sohseki Saddle",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseSaddleC",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Sump Kaithe Skin": {
-    "Type": "Pedigree",
-    "Description": "Sump beasts of war that are bred for strength, stamina, and aggression.",
-    "Link": "Sump Kaithe Skin",
-    "ExcludeFromCodex": false,
-    "Image": "SumpKaitheSkin.png",
-    "Name": "Sump Kaithe Skin",
-    "Introduced": "45",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/SumpOrokinHorseBodySkin",
-    "CodexSecret": false
-  },
   "Aetigo Tail": {
     "Type": "Tail",
     "Image": "ErsatzHorseTailDefaultA.png",
@@ -109,43 +130,33 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Sviari Chamfron": {
-    "Type": "Chamfron",
-    "Image": "ErsatzHorseHelmetA.png",
-    "Description": "The might of the Kaithe rider is expressed through the Sviari Chamfron’s sharp horns.",
-    "Link": "Sviari Chamfron",
-    "Name": "Sviari Chamfron",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseHelmetA",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Psyacus Tail": {
-    "Type": "Tail",
-    "Image": "ErsatzHorseTailDefaultC.png",
-    "Description": "The Psyacus Kaithe came into being with this tapered tail.",
-    "Link": "Psyacus Tail",
-    "Name": "Psyacus Tail",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseTailDefaultC",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Psyacus Kaithe": {
-    "Type": "Pedigree",
-    "Image": "ErsatzHorseSkinC.png",
-    "Description": "Psyacus Kaithes inspire fear in the faint of heart. Common wisdom among Duviri citizens holds that those who mount the Psyacus Kaithe must be either courageous or heartless.",
-    "Link": "Psyacus Kaithe",
-    "Name": "Psyacus Kaithe",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzBodySkinC",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Enverve Coronet": {
+  "Wistfall Coronet": {
     "Type": "Coronet",
-    "Image": "HorseSnakeEphemera.png",
-    "Description": "The Enverve Coronet elegantly expresses a bitter emotion.",
-    "Link": "Enverve Coronet",
-    "Name": "Enverve Coronet",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/Effects/HorseCrownEphemeraSnake",
+    "Image": "HorseTearDropEphemera.png",
+    "Description": "The Wistfall Coronet depicts melancholy’s beauty.",
+    "Link": "Wistfall Coronet",
+    "Name": "Wistfall Coronet",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/Effects/HorseCrownEphemeraTeardrop",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Velific Tail": {
+    "Type": "Tail",
+    "Image": "ErsatzHorseTailC.png",
+    "Description": "Adorn the movements of an elegant Kaithe with the Velific Tail.",
+    "Link": "Velific Tail",
+    "Name": "Velific Tail",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseTailC",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Histornam Kaithe": {
+    "Type": "Pedigree",
+    "Image": "ErsatzHorseSkinDefault.png",
+    "Description": "It is said that the great Dominus Thrax prefers Histornam Kaithes above all other breeds. It was on the back of a Histornam Kaithe that Thrax himself learned to ride.",
+    "Link": "Histornam Kaithe",
+    "Name": "Histornam Kaithe",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzBodySkinDefault",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -169,13 +180,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Myrthen Coronet": {
-    "Type": "Coronet",
-    "Image": "HorseFlowerEphemera.png",
-    "Description": "Joy blossoms in the Myrthen Coronet.",
-    "Link": "Myrthen Coronet",
-    "Name": "Myrthen Coronet",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/Effects/HorseCrownEphemeraFlower",
+  "Sohseki Saddle": {
+    "Type": "Saddle",
+    "Image": "ErsatzHorseSaddleC.png",
+    "Description": "Style and comfort meet in the Sohseki Saddle. Its padding provides stability and protection during jumps.",
+    "Link": "Sohseki Saddle",
+    "Name": "Sohseki Saddle",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseSaddleC",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -189,23 +200,23 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Kheyur Chamfron": {
-    "Type": "Chamfron",
-    "Image": "ErsatzHorseHelmetD.png",
-    "Description": "The Kheyur Chamfron befits any formal occasion.",
-    "Link": "Kheyur Chamfron",
-    "Name": "Kheyur Chamfron",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseHelmetD",
+  "Psyacus Tail": {
+    "Type": "Tail",
+    "Image": "ErsatzHorseTailDefaultC.png",
+    "Description": "The Psyacus Kaithe came into being with this tapered tail.",
+    "Link": "Psyacus Tail",
+    "Name": "Psyacus Tail",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseTailDefaultC",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Irdeni Chamfron": {
-    "Type": "Chamfron",
-    "Image": "ErsatzHorseHelmetC.png",
-    "Description": "The Irdeni Chamfron is reminiscent of the ever-changing hues in Duviri’s sky.",
-    "Link": "Irdeni Chamfron",
-    "Name": "Irdeni Chamfron",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseHelmetC",
+  "Psyacus Kaithe": {
+    "Type": "Pedigree",
+    "Image": "ErsatzHorseSkinC.png",
+    "Description": "Psyacus Kaithes inspire fear in the faint of heart. Common wisdom among Duviri citizens holds that those who mount the Psyacus Kaithe must be either courageous or heartless.",
+    "Link": "Psyacus Kaithe",
+    "Name": "Psyacus Kaithe",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzBodySkinC",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -229,13 +240,43 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Dyrncaul Chamfron": {
+  "Heoro Tail": {
+    "Type": "Tail",
+    "Image": "ErsatzHorseTailB.png",
+    "Description": "A Kaithe with the Heoro Tail evokes glory.",
+    "Link": "Heoro Tail",
+    "Name": "Heoro Tail",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseTailB",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Myrthen Coronet": {
+    "Type": "Coronet",
+    "Image": "HorseFlowerEphemera.png",
+    "Description": "Joy blossoms in the Myrthen Coronet.",
+    "Link": "Myrthen Coronet",
+    "Name": "Myrthen Coronet",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/Effects/HorseCrownEphemeraFlower",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Kheyur Chamfron": {
     "Type": "Chamfron",
-    "Image": "ErsatzHorseHelmetB.png",
-    "Description": "The Dyrncaul Chamfron’s curved horns are reminiscent of the Tamm, a creature whose happiness is said to bring good fortune.",
-    "Link": "Dyrncaul Chamfron",
-    "Name": "Dyrncaul Chamfron",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseHelmetB",
+    "Image": "ErsatzHorseHelmetD.png",
+    "Description": "The Kheyur Chamfron befits any formal occasion.",
+    "Link": "Kheyur Chamfron",
+    "Name": "Kheyur Chamfron",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseHelmetD",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Irdeni Chamfron": {
+    "Type": "Chamfron",
+    "Image": "ErsatzHorseHelmetC.png",
+    "Description": "The Irdeni Chamfron is reminiscent of the ever-changing hues in Duviri’s sky.",
+    "Link": "Irdeni Chamfron",
+    "Name": "Irdeni Chamfron",
+    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseHelmetC",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -246,36 +287,6 @@
     "Link": "Histornam Tail",
     "Name": "Histornam Tail",
     "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseTailDefault",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Caersid Tail": {
-    "Type": "Tail",
-    "Image": "ErsatzHorseTailA.png",
-    "Description": "The Caersid Tail bespeaks the spirit of the vengeful warrior.",
-    "Link": "Caersid Tail",
-    "Name": "Caersid Tail",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseTailA",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Histornam Kaithe": {
-    "Type": "Pedigree",
-    "Image": "ErsatzHorseSkinDefault.png",
-    "Description": "It is said that the great Dominus Thrax prefers Histornam Kaithes above all other breeds. It was on the back of a Histornam Kaithe that Thrax himself learned to ride.",
-    "Link": "Histornam Kaithe",
-    "Name": "Histornam Kaithe",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzBodySkinDefault",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Heoro Tail": {
-    "Type": "Tail",
-    "Image": "ErsatzHorseTailB.png",
-    "Description": "A Kaithe with the Heoro Tail evokes glory.",
-    "Link": "Heoro Tail",
-    "Name": "Heoro Tail",
-    "InternalName": "/Lotus/Upgrades/Skins/Horse/ErsatzHorseTailB",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },

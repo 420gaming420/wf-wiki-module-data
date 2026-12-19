@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-15T21:23:16.765Z"
+    "converted_at": "2026-12-19T07:36:12.167Z"
   },
   "_comments": "",
   "TennoCon 2020 Syandana": {
@@ -446,6 +446,7 @@
     "Image": "AbrasysSyandana.png",
     "Name": "Abrasys Syandana",
     "Introduced": "18.5",
+    "MarketPrice": "50",
     "InternalName": "/Lotus/Upgrades/Skins/Scarves/ErosionCape",
     "CodexSecret": false
   },

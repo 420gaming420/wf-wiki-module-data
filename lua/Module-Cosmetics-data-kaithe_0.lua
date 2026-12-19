@@ -121,6 +121,17 @@ return {
         Name = "Dazannah Chamfron",
         Type = "Chamfron"
     },
+    ["Dazannah Tail"] = {
+        CodexSecret = false,
+        Description = "The flashing tail of a trusty desert steed.",
+        ExcludeFromCodex = false,
+        Image = "DazannahTail.png",
+        InternalName = "/Lotus/Upgrades/Skins/Horse/SumpDaxHorseTail",
+        Introduced = "45",
+        Link = "Dazannah Tail",
+        Name = "Dazannah Tail",
+        Type = "Tail"
+    },
     ["Dauntair Coronet"] = {
         CodexSecret = false,
         Description = "A skilled rider repurposes the Void’s mark for their Kaithe.",

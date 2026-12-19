@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/weaponskin"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/weaponskin"
-wiki_timestamp: "2026-12-16T03:54:13Z"
+wiki_timestamp: "2026-12-18T10:29:43Z"
 ---
 
 ## Weapon Skin Schema
@@ -33,6 +33,7 @@ return {
         ExcludeFromCodex = false,
         Image = "AcceltraCaduceusSkin.png",
         InternalName = "/Lotus/Upgrades/Skins/Runner/DeluxeAcceltraSkin",
+        Link = "Acceltra Caduceus Skin",
         ItemCompatibility = "Acceltra",
         Name = "Acceltra Caduceus Skin",
         Type = "Weapon Skin"
