@@ -1,7 +1,7 @@
 ---
 title: "Module:Version/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Version/data"
-wiki_timestamp: "2026-12-17T21:33:29Z"
+wiki_timestamp: "2026-12-19T14:58:46Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Include official index links in schema like <https://www.warframe.com/patch-note
 
 Database for [Module:Version](/w/Module:Version "Module:Version"). Entries are in order by date in ascending order and are indexed by `Name` and each element in `Aliases` tables.
 
-:   *Last updated: Thu, 17 Dec 2026 21:33:29 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
+:   *Last updated: Sat, 19 Dec 2026 14:58:46 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Version/data?diff=0))*
 
 ## Contents
 
@@ -649,7 +649,8 @@ Full Version List")]
 | [Hotfix 20.0.4](/w/Update_20#Hotfix_20.0.4 "Update 20") | 20.0 | H20.0.4 |  |  | ❌ | 2017-03-27 | <https://forums.warframe.com/topic/779000-octavias-anthem-hotfix-2004/> | 1490650924 | <https://web.archive.org/web/20201112022852/https://forums.warframe.com/topic/779000-octavias-anthem-hotfix-2004/> | 2020-11-12 |
 | [Hotfix 18.13.2](/w/Update_18#Hotfix_18.13.2 "Update 18") | 18.13 | H18.13.2 |  |  | ❌ | 2016-06-01 | <https://forums.warframe.com/topic/655270-hotfix-18132/> | 1464820671 | <https://web.archive.org/web/20201124155502/https://forums.warframe.com/topic/655270-hotfix-18132/> | 2020-11-24 |
 | [Hotfix 15.13.1](/w/Update_15#Hotfix_15.13.1 "Update 15") | 15.13 | H15.13.1 |  |  | ❌ | 2015-02-05 | <https://forums.warframe.com/topic/396596-hotfix-15131/> | 1423183983 | <https://web.archive.org/web/20200806134544/https://forums.warframe.com/topic/396596-hotfix-15131/> | 2020-08-06 |
-| [Hotfix 45.0.5](/w/Update_45:_Warframe:_Tau#Hotfix_45.0.5 "Update 45: Warframe: Tau") | 45 | H45.0.5 |  |  | ❌ | 2026-12-17 | <https://forums.warframe.com/topic/1539345-tau-hotfix-4505/> | 1797543016 | [PH] | [PH] |
+| [Hotfix 24.5.6](/w/Update_24#Hotfix_24.5.6 "Update 24") | 24.5 | H24.5.6 |  |  | ❌ | 2019-03-26 | <https://forums.warframe.com/topic/1076435-buried-debts-hotfix-2456/> | 1553632949 | <https://web.archive.org/web/20210303114740/https://forums.warframe.com/topic/1076435-buried-debts-hotfix-2456/> | 2021-03-03 |
+| [Hotfix 45.0.5](/w/Update_45:_Warframe:_Tau#Hotfix_45.0.5_+_5.1 "Update 45: Warframe: Tau") | 45 | H45.0.5 |  |  | ❌ | 2026-12-17 | <https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/> | 1797543016 | [PH] | [PH] |
 | [Hotfix 22.13.2](/w/Update_22#Hotfix_22.13.2 "Update 22") | 22.13 | H22.13.2 |  |  | ❌ | 2018-02-16 | <https://forums.warframe.com/topic/922693-shrine-of-the-eidolon-hotfix-22132/> | 1518810499 | <https://web.archive.org/web/20210119002554/https://forums.warframe.com/topic/922693-shrine-of-the-eidolon-hotfix-22132/> | 2021-01-19 |
 | [Hotfix 22.17.0.1](/w/Update_22#Hotfix_22.17.0.1 "Update 22") | 22.17 | H22.17.0.1 |  |  | ❌ | 2018-03-28 | <https://forums.warframe.com/topic/939097-shrine-of-the-eidolon-update-22170-221701/> | 1522262986 | <https://web.archive.org/web/20210307035854/https://forums.warframe.com/topic/939097-shrine-of-the-eidolon-update-22170-221701/> | 2021-03-07 |
 | [Hotfix 33.0.13](/w/Update_33#Hotfix_33.0.13 "Update 33") | 33.0 | H33.0.13 |  |  | ❌ | 2023-05-26 | <https://forums.warframe.com/topic/1354540-the-duviri-paradox-hotfix-33013/> | 1685126229 | <https://web.archive.org/web/20230526184341/https://forums.warframe.com/topic/1354540-the-duviri-paradox-hotfix-33013/> | 2023-05-26 |
@@ -1302,7 +1303,7 @@ Full Version List")]
 | [Update 42.0](/w/Update_42#Update_42.0 "Update 42") | 42.0 | U42 | The Shadowgrapher |  | ✔️ | 2026-03-25 | <https://forums.warframe.com/topic/1497698-update-42-the-shadowgrapher/> | 1774451018 |  |  |
 | [Update 6.2](/w/Closed_Beta_Updates#Update_6.2 "Closed Beta Updates") | 6.0 | U6.2 |  |  | ✔️ | 2013-02-08 | <https://forums.warframe.com/topic/9532-update-6-hotfix-62/> | 1360355881 | <https://web.archive.org/web/20220131204217/https://forums.warframe.com/topic/9532-update-6-hotfix-62/> | 2022-01-31 |
 | [Hotfix 24.5.7](/w/Update_24#Hotfix_24.5.7 "Update 24") | 24.5 | H24.5.7 |  |  | ❌ | 2019-03-28 | <https://forums.warframe.com/topic/1077145-buried-debts-hotfix-2457/> | 1553805379 | <https://web.archive.org/web/20210303115146/https://forums.warframe.com/topic/1077145-buried-debts-hotfix-2457/> | 2021-03-03 |
-| [Hotfix 24.5.6](/w/Update_24#Hotfix_24.5.6 "Update 24") | 24.5 | H24.5.6 |  |  | ❌ | 2019-03-26 | <https://forums.warframe.com/topic/1076435-buried-debts-hotfix-2456/> | 1553632949 | <https://web.archive.org/web/20210303114740/https://forums.warframe.com/topic/1076435-buried-debts-hotfix-2456/> | 2021-03-03 |
+| [Hotfix 45.0.5.1](/w/Update_45:_Warframe:_Tau#Hotfix_45.0.5_+_5.1 "Update 45: Warframe: Tau") | 45 | H45.0.5.1 |  |  | ❌ | 2026-12-18 | <https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/> | 1797623179 | [PH] | [PH] |
 | [Hotfix 24.5.5](/w/Update_24#Hotfix_24.5.5 "Update 24") | 24.5 | H24.5.5 |  |  | ❌ | 2019-03-25 | <https://forums.warframe.com/topic/1076040-buried-debts-hotfix-2455/> | 1553548911 | <https://web.archive.org/web/20210301232146/https://forums.warframe.com/topic/1076040-buried-debts-hotfix-2455/> | 2021-03-01 |
 | [Hotfix 15.5.7](/w/Update_15#Hotfix_15.5.7 "Update 15") | 15.5 | H15.5.7 |  |  | ❌ | 2014-12-03 | <https://forums.warframe.com/topic/357864-hotfix-155715571/> | 1417643734 | <https://web.archive.org/web/20211105101637/https://forums.warframe.com/topic/357864-hotfix-155715571/> | 2021-11-05 |
 | [Update 30.6](/w/Update_30#Update_30.6 "Update 30") | 30.6 | U30.6 | Nightwave: Nora's Choice |  | ✔️ | 2021-08-04 | <https://forums.warframe.com/topic/1275793-nightwave-nora%E2%80%99s-choice-update-3060/> | 1628098367 | <https://web.archive.org/web/20211019091006/https://forums.warframe.com/topic/1275793-nightwave-nora%E2%80%99s-choice-update-3060/> | 2021-10-19 |
@@ -21095,15 +21096,27 @@ local Versions = {
 	},
 	{
 		Name = "Hotfix 45.0.5",
-		Link = "Update 45: Warframe: Tau#Hotfix 45.0.5",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.5 + 5.1",
 		Aliases = { "45.0.5" },
 		ShortName = "H45.0.5",
 		Date = "2026-12-17",
 		Parent = "45",
-		ForumLink = "https://forums.warframe.com/topic/1539345-tau-hotfix-4505/",
+		ForumLink = "https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/",
 		ArchiveLink = "[PH]",
 		ArchiveDate = "[PH]",
 		Timestamp = 1797543016
+	},
+	{
+		Name = "Hotfix 45.0.5.1",
+		Link = "Update 45: Warframe: Tau#Hotfix 45.0.5 + 5.1",
+		Aliases = { "45.0.5.1" },
+		ShortName = "H45.0.5.1",
+		Date = "2026-12-18",
+		Parent = "45",
+		ForumLink = "https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/",
+		ArchiveLink = "[PH]",
+		ArchiveDate = "[PH]",
+		Timestamp = 1797623179
 	},
 }
 

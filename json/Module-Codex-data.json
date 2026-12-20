@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-19T07:36:06.898Z"
+    "converted_at": "2026-12-20T07:45:33.547Z"
   },
   "_comments": "--        [\"Captive Virmink\"] = {\n--            Image = \"NokkoCritterRescueTarget.png\",\n--            Name = \"Captive Virmink\",\n--            Section = \"Other\" \n--        },\n--       [\"Corrupted Ancient\"] = {\n--\t        Image = \"OrokinHealingAncientAvatar.png\",\n--          Name = \"Corrupted Ancient\",\n--          Section = \"Orokin\" \n--      },\n--       [\"Deimos Brood Mother\"] = {\n--           Image = \"DiseasedAncient.png\",\n--           Name = \"Deimos Brood Mother\",\n--           Section = \"Infestation\" \n--       },\n--        [\"Hollow Thrax Centurion\"] = {\n--            Image = \"EclipseThraxCenturion.png\",\n--            Name = \"Hollow Thrax Centurion\",\n--            Section = \"Unaffiliated\" \n--        [\"Hostage\"] = {\n--            Image = \"NokkoBaseCitizenRescueTarget.png\",\n--            Name = \"Hostage\",\n--        [\"Juno Geminex MOA (2)\"] = {\n--            Image = \"JunoGeminexMOA.png\",\n--            Caption = \"Duplicate entry\",\n--            Name = \"Juno Geminex MOA\",\n--            Section = \"Corpus\" \n--        [\"Narmer Militant\"] = {\n--            Image = \"NarmerOstronMilitant.png\",\n--            Name = \"Narmer Militant\",\n--            Section = \"Narmer\" \n--        [\"Scrofa Drone\"] = {\n--            Image = \"NokkoDroneDefenseTarget.png\",\n--            Name = \"Scrofa Drone\",\n--        [\"Scrofa Obviator Eximus\"] = {\n--            Image = \"NokkoFlyingNullify.png\",\n--            Name = \"Scrofa Obviator Eximus\",\n--        [\"Trapper Drone\"] = {\n--            Image = \"TrapperDrone.png\",\n--            Name = \"Trapper Drone\",\n--            Section = \"Anarch\" \n--        [\"Trapper Drone Eximus\"] = {\n--            Name = \"Trapper Drone Eximus\",\n--        [\"Miseria Vessel\"] = {\n--            Image = \"MiseriaVessel.png\",\n--            Link = \"Lockers\",\n--            Name = \"Miseria Vessel\",\n--            Section = \"Miscellaneous\" ",
   "Object": {
@@ -259,10 +259,11 @@
       "Section": "Miscellaneous"
     },
     "Control Console B": {
-      "Section": "Miscellaneous",
       "Image": "CodexControlConsoleCorpus.png",
-      "Name": "Control Console <i>(Corpus)</i>",
-      "Link": "Hacking"
+      "Name": "Control Console",
+      "Link": "Hacking",
+      "Caption": "Corpus",
+      "Section": "Miscellaneous"
     },
     "Alloy Drum": {
       "Section": "Resources",
@@ -366,10 +367,11 @@
       "Link": "Storage_Container#Reinforced_Storage_Containers"
     },
     "Control Console A": {
-      "Section": "Miscellaneous",
       "Image": "GrnPanelADeco.png",
-      "Name": "Control Console <i>(Grineer)</i>",
-      "Link": "Hacking"
+      "Name": "Control Console",
+      "Link": "Hacking",
+      "Caption": "Grineer",
+      "Section": "Miscellaneous"
     },
     "Ferrite Deposit": {
       "Section": "Resources",
@@ -1473,7 +1475,7 @@
       "Section": "Grineer"
     },
     "Attack Mutalist (2)": {
-      "Caption": "Duplicate entry",
+      "Caption": "Duplicate",
       "Image": "AttackMutalist.png",
       "Name": "Attack Mutalist",
       "Section": "Infestation"
@@ -1697,11 +1699,6 @@
       "Image": "ToxicAncientAvatar.png",
       "Name": "Toxic Ancient",
       "Section": "Infestation"
-    },
-    "Gyre Raider Eviscerator Eximus": {
-      "Image": "GyreRaiderEviscerator.png",
-      "Name": "Gyre Raider Eviscerator Eximus",
-      "Section": "Grineer"
     },
     "Prod Crewman Eximus": {
       "Image": "CrewmanProd.png",
@@ -2001,7 +1998,7 @@
     "Nova Specter": {
       "Image": "NovaHelmet.png",
       "Name": "Nova Specter",
-      "Faction": "Orokin"
+      "Section": "Orokin"
     },
     "Corpus Tech": {
       "Image": "CrewmanTech.png",
@@ -2798,7 +2795,7 @@
       "Link": "Conservation"
     },
     "Swarm Mutalist MOA (2)": {
-      "Caption": "Duplicate entry",
+      "Caption": "Duplicate",
       "Image": "NaniteInfestedMoa.png",
       "Name": "Swarm Mutalist MOA",
       "Section": "Infestation"
@@ -4312,7 +4309,7 @@
       "Section": "Grineer"
     },
     "Zeplen (2)": {
-      "Caption": "Duplicate entry",
+      "Caption": "Duplicate",
       "Image": "GrnMissilePlatform.png",
       "Name": "Zeplen",
       "Section": "Grineer"
@@ -5196,7 +5193,7 @@
       "Section": "Corpus"
     },
     "Bladeswarm Basilisk (2)": {
-      "Caption": "Duplicate entry",
+      "Caption": "Duplicate",
       "Image": "BladeswarmBasilisk.png",
       "Name": "Bladeswarm Basilisk",
       "Section": "Other"
@@ -5583,7 +5580,7 @@
       "Section": "Corpus"
     },
     "Mutalist Toxic Carrier (2)": {
-      "Caption": "Duplicate entry",
+      "Caption": "Duplicate",
       "Image": "MutalistToxicCarrier.png",
       "Name": "Mutalist Toxic Carrier",
       "Section": "Infestation"
@@ -5745,7 +5742,7 @@
       "Section": "Grineer"
     },
     "Bloodfrenzy Harpi (2)": {
-      "Caption": "Duplicate entry",
+      "Caption": "Duplicate",
       "Image": "BloodfrenzyHarpi.png",
       "Name": "Bloodfrenzy Harpi",
       "Section": "Other"
@@ -6567,7 +6564,7 @@
       "Section": "Other"
     },
     "Senta Turret A": {
-      "Section": "Corpus",
+      "Section": "Grineer",
       "Image": "FortressAutoTurret.png",
       "Name": "Senta Turret",
       "Link": "Turret#Senta Turret"
@@ -8275,10 +8272,10 @@
       "Section": "Grineer"
     },
     "Bloodfrenzy Trencher (2)": {
-      "Caption": "Duplicate entry",
+      "Section": "Other",
       "Image": "BloodfrenzyTrencherEntry2.png",
       "Name": "Bloodfrenzy Trencher",
-      "Section": "Other"
+      "Link": "Cutter"
     },
     "Bladeswarm Basilisk": {
       "Image": "BladeswarmBasilisk.png",

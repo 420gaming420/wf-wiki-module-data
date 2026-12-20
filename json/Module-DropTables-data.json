@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-19T07:36:19.175Z"
+    "converted_at": "2026-12-20T07:45:40.557Z"
   },
   "_comments": "\t\t-- Update 42: The Shadowgrapher\n\t\t-- Update 43: Jade Shadows: Constellations\n\t\t\t-- InternalName = \"/Lotus/Types/Game/MissionDecks/JadeShadowsConstellationsRewards/JS2KuvaWytchRewardsExtra\",\n\t\t--Update 44.1: Iceblade of Narin: The Icebind\n-- TODO: This data should just be in the data by default instead of generated since we\n-- will eventually bump into issues with weapons that share similar suffixes. For example,\n-- if DE releases a weapon named Dorma, then it will conflict with Forma entries.\n-- Any reward names that start with these strings are not found in Missions tables\n-- Only include weapons with parts (i.e. 'Broken War' and 'Twin Kohmak' can be safely omitted)\n\t-- ['roken War'] = true,\t-- Broken War parts is dropped by enemies\n\t-- ['win Kohmak'] = true,\t-- Twin Kohmak\n\t-- or sk:find'^Eidolon'",
   "Rewards": {
@@ -2387,7 +2387,7 @@
             ]
           },
           "Alias": "FornaxCasinoBounty1",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierABountyRewards"
         },
         "Probability": 0.1316
       },
@@ -2451,7 +2451,7 @@
             ]
           },
           "Alias": "FornaxCasinoBounty4",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierDBountyRewards"
         },
         "Probability": 0.1389
       },
@@ -2515,7 +2515,7 @@
             ]
           },
           "Alias": "FornaxCasinoBounty3",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierCBountyRewards"
         },
         "Probability": 0.1389
       },
@@ -2585,7 +2585,7 @@
             ]
           },
           "Alias": "FornaxCasinoBounty2",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierBBountyRewards"
         },
         "Probability": 0.1316
       }
@@ -83638,7 +83638,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.0222
       },
@@ -83870,7 +83870,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.1333
       },
@@ -84102,7 +84102,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.0755
       }
@@ -131910,7 +131910,7 @@
             ]
           },
           "Alias": "FornaxDocksBounty4",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierDBountyRewards"
         },
         "Probability": 0.1389
       },
@@ -131980,7 +131980,7 @@
             ]
           },
           "Alias": "FornaxDocksBounty1",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierABountyRewards"
         },
         "Probability": 0.1316
       },
@@ -132050,7 +132050,7 @@
             ]
           },
           "Alias": "FornaxDocksBounty2",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierBBountyRewards"
         },
         "Probability": 0.1316
       },
@@ -132114,7 +132114,7 @@
             ]
           },
           "Alias": "FornaxDocksBounty3",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierCBountyRewards"
         },
         "Probability": 0.1389
       }
@@ -178003,7 +178003,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.0222
       },
@@ -178235,7 +178235,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.1333
       },
@@ -178467,7 +178467,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.0755
       }
@@ -199165,7 +199165,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.0222
       },
@@ -199397,7 +199397,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.1333
       },
@@ -199629,7 +199629,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.0755
       }
@@ -246112,7 +246112,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.0222
       },
@@ -246344,7 +246344,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.1333
       },
@@ -246576,7 +246576,7 @@
             ]
           },
           "Alias": "PeritaConvoy",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
         },
         "Probability": 0.0755
       }
@@ -319774,7 +319774,7 @@
             ]
           },
           "Alias": "FornaxJunkyardBounty4",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierDBountyRewards"
         },
         "Probability": 0.1389
       },
@@ -319838,7 +319838,7 @@
             ]
           },
           "Alias": "FornaxJunkyardBounty3",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierCBountyRewards"
         },
         "Probability": 0.1389
       },
@@ -319908,7 +319908,7 @@
             ]
           },
           "Alias": "FornaxJunkyardBounty1",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierABountyRewards"
         },
         "Probability": 0.1316
       },
@@ -319978,7 +319978,7 @@
             ]
           },
           "Alias": "FornaxJunkyardBounty2",
-          "InternalName": "/Lotus/Types/Game/MissionDecks/"
+          "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierBBountyRewards"
         },
         "Probability": 0.1316
       }
@@ -349642,7 +349642,7 @@
         ]
       },
       "Alias": "FornaxDocksBounty4",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierDBountyRewards"
     },
     "Rescue3": {
       "Type": "Rescue",
@@ -351951,7 +351951,7 @@
         ]
       },
       "Alias": "FornaxDocksBounty1",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierABountyRewards"
     },
     "NecraliskBounty1-3-UNUSED": {
       "_IgnoreEntry": true,
@@ -361187,7 +361187,7 @@
         ]
       },
       "Alias": "FornaxDocksBounty2",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierBBountyRewards"
     },
     "VoidStorm3": {
       "Type": "Void Storm",
@@ -361641,7 +361641,7 @@
         ]
       },
       "Alias": "FornaxCasinoBounty1",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierABountyRewards"
     },
     "EarthProximaSkirmish": {
       "Type": "Skirmish",
@@ -368874,7 +368874,7 @@
         ]
       },
       "Alias": "FornaxJunkyardBounty4",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierDBountyRewards"
     },
     "TheCircuitTier4SteelPath": {
       "Type": "The Circuit",
@@ -369064,7 +369064,7 @@
         ]
       },
       "Alias": "FornaxCasinoBounty4",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierDBountyRewards"
     },
     "NeptuneProximaSurvival": {
       "Type": "Survival",
@@ -374157,7 +374157,7 @@
         ]
       },
       "Alias": "FornaxJunkyardBounty3",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierCBountyRewards"
     },
     "Recall: Hunhullus": {
       "Type": "The Perita Rebellion",
@@ -376427,7 +376427,7 @@
         ]
       },
       "Alias": "PeritaConvoy",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense"
     },
     "PlagueStarStageF": {
       "Type": "Plague Star",
@@ -377365,7 +377365,7 @@
         ]
       },
       "Alias": "FornaxJunkyardBounty1",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierABountyRewards"
     },
     "EntratiLabBounty4": {
       "Type": "Sanctum Anatomica Bounty",
@@ -385691,7 +385691,7 @@
         ]
       },
       "Alias": "FornaxCasinoBounty3",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierCBountyRewards"
     },
     "FortunaBounty1-3-UNUSED": {
       "_IgnoreEntry": true,
@@ -386399,7 +386399,7 @@
         ]
       },
       "Alias": "FornaxJunkyardBounty2",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierBBountyRewards"
     },
     "CetusBounty4-2": {
       "Type": "Cetus Bounty",
@@ -386659,7 +386659,7 @@
         ]
       },
       "Alias": "FornaxDocksBounty3",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierCBountyRewards"
     },
     "1999Exterminate": {
       "Type": "Exterminate",
@@ -387105,7 +387105,7 @@
         ]
       },
       "Alias": "FornaxCasinoBounty2",
-      "InternalName": "/Lotus/Types/Game/MissionDecks/"
+      "InternalName": "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierBBountyRewards"
     },
     "FornaxAssassination": {
       "Type": "Assassination",

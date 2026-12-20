@@ -4,16 +4,26 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-03T00:04:01.547Z"
+    "converted_at": "2026-12-20T07:45:36.180Z"
   },
   "_comments": "",
+  "Laika Hound Skin": {
+    "Type": "Skin",
+    "Image": "Laika.png",
+    "Description": "Grant any Hound the look of Brysko's loyal companion with this skin.",
+    "Link": "Laika Hound Skin",
+    "Name": "Laika Hound Skin",
+    "InternalName": "/Lotus/Types/Game/MoaPets/BryskoHoundSkin",
+    "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
   "Ki'Teer Moa Pet Skin": {
     "Type": "Skin",
     "Image": "Ki'TeerMoaPetSkin.png",
     "Description": "A striking new skin for your favorite automatic pet, in the style of the System's most enigmatic trader.",
     "Link": "Ki'Teer Moa Pet Skin",
     "Name": "Ki'Teer Moa Pet Skin",
-    "InternalName": "/Lotus/Upgrades/Skins/MoaPet/BaroMoaPetSkin",
+    "InternalName": "/Lotus/Upgrades/Skins/MoaPets/BaroMoaPetSkin",
     "ExcludeFromCodex": true,
     "CodexSecret": false
   }

@@ -4,19 +4,19 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-19T07:36:30.428Z"
+    "converted_at": "2026-12-20T07:45:51.930Z"
   },
   "_comments": "-- Building additional indexes from data",
   "LatestVersion": {
-    "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5",
-    "Date": "2026-12-17",
+    "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5 + 5.1",
+    "Date": "2026-12-18",
     "Aliases": [
-      "45.0.5"
+      "45.0.5.1"
     ],
-    "Timestamp": 1797543016,
-    "Name": "Hotfix 45.0.5",
-    "ShortName": "H45.0.5",
-    "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505/",
+    "Timestamp": 1797623179,
+    "Name": "Hotfix 45.0.5.1",
+    "ShortName": "H45.0.5.1",
+    "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/",
     "ArchiveDate": "[PH]",
     "ArchiveLink": "[PH]",
     "Parent": "45"
@@ -8061,8 +8061,22 @@
       "ArchiveLink": "https://web.archive.org/web/20200806134544/https://forums.warframe.com/topic/396596-hotfix-15131/",
       "Parent": "15.13"
     },
+    "Hotfix 24.5.6": {
+      "Link": "Update 24#Hotfix 24.5.6",
+      "Date": "2019-03-26",
+      "Aliases": [
+        "24.5.6"
+      ],
+      "Timestamp": 1553632949,
+      "Name": "Hotfix 24.5.6",
+      "ShortName": "H24.5.6",
+      "ForumLink": "https://forums.warframe.com/topic/1076435-buried-debts-hotfix-2456/",
+      "ArchiveDate": "2021-03-03",
+      "ArchiveLink": "https://web.archive.org/web/20210303114740/https://forums.warframe.com/topic/1076435-buried-debts-hotfix-2456/",
+      "Parent": "24.5"
+    },
     "Hotfix 45.0.5": {
-      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5",
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5 + 5.1",
       "Date": "2026-12-17",
       "Aliases": [
         "45.0.5"
@@ -8070,7 +8084,7 @@
       "Timestamp": 1797543016,
       "Name": "Hotfix 45.0.5",
       "ShortName": "H45.0.5",
-      "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505/",
+      "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/",
       "ArchiveDate": "[PH]",
       "ArchiveLink": "[PH]",
       "Parent": "45"
@@ -17500,19 +17514,19 @@
       "ArchiveLink": "https://web.archive.org/web/20210303115146/https://forums.warframe.com/topic/1077145-buried-debts-hotfix-2457/",
       "Parent": "24.5"
     },
-    "Hotfix 24.5.6": {
-      "Link": "Update 24#Hotfix 24.5.6",
-      "Date": "2019-03-26",
+    "Hotfix 45.0.5.1": {
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5 + 5.1",
+      "Date": "2026-12-18",
       "Aliases": [
-        "24.5.6"
+        "45.0.5.1"
       ],
-      "Timestamp": 1553632949,
-      "Name": "Hotfix 24.5.6",
-      "ShortName": "H24.5.6",
-      "ForumLink": "https://forums.warframe.com/topic/1076435-buried-debts-hotfix-2456/",
-      "ArchiveDate": "2021-03-03",
-      "ArchiveLink": "https://web.archive.org/web/20210303114740/https://forums.warframe.com/topic/1076435-buried-debts-hotfix-2456/",
-      "Parent": "24.5"
+      "Timestamp": 1797623179,
+      "Name": "Hotfix 45.0.5.1",
+      "ShortName": "H45.0.5.1",
+      "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/",
+      "ArchiveDate": "[PH]",
+      "ArchiveLink": "[PH]",
+      "Parent": "45"
     },
     "Hotfix 24.5.5": {
       "Link": "Update 24#Hotfix 24.5.5",
@@ -23146,7 +23160,7 @@
         "Parent": "45"
       },
       {
-        "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5",
+        "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5 + 5.1",
         "Date": "2026-12-17",
         "Aliases": [
           "45.0.5"
@@ -23154,7 +23168,21 @@
         "Timestamp": 1797543016,
         "Name": "Hotfix 45.0.5",
         "ShortName": "H45.0.5",
-        "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505/",
+        "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/",
+        "ArchiveDate": "[PH]",
+        "ArchiveLink": "[PH]",
+        "Parent": "45"
+      },
+      {
+        "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5 + 5.1",
+        "Date": "2026-12-18",
+        "Aliases": [
+          "45.0.5.1"
+        ],
+        "Timestamp": 1797623179,
+        "Name": "Hotfix 45.0.5.1",
+        "ShortName": "H45.0.5.1",
+        "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/",
         "ArchiveDate": "[PH]",
         "ArchiveLink": "[PH]",
         "Parent": "45"
@@ -47975,6 +48003,20 @@
       "ArchiveLink": "https://web.archive.org/web/20220130010334/https://forums.warframe.com/topic/92756-hotfix-951/",
       "Parent": "9.5"
     },
+    "45.0.5.1": {
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5 + 5.1",
+      "Date": "2026-12-18",
+      "Aliases": [
+        "45.0.5.1"
+      ],
+      "Timestamp": 1797623179,
+      "Name": "Hotfix 45.0.5.1",
+      "ShortName": "H45.0.5.1",
+      "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/",
+      "ArchiveDate": "[PH]",
+      "ArchiveLink": "[PH]",
+      "Parent": "45"
+    },
     "H28.0.6": {
       "Link": "Update 28#Hotfix 28.0.6",
       "Date": "2020-06-24",
@@ -59686,6 +59728,20 @@
       "ArchiveLink": "https://web.archive.org/web/20191028160454/https://forums.warframe.com/topic/266549-hotfix-1403/",
       "Parent": "14.0"
     },
+    "25.0.7": {
+      "Link": "Update 25#Hotfix 25.0.7",
+      "Date": "2019-05-30",
+      "Aliases": [
+        "25.0.7"
+      ],
+      "Timestamp": 1559247868,
+      "Name": "Hotfix 25.0.7",
+      "ShortName": "H25.0.7",
+      "ForumLink": "https://forums.warframe.com/topic/1098762-the-jovian-concord-hotfix-2507/",
+      "ArchiveDate": "2021-11-09",
+      "ArchiveLink": "https://web.archive.org/web/20211109200008/https://forums.warframe.com/topic/1098762-the-jovian-concord-hotfix-2507/",
+      "Parent": "25.0"
+    },
     "19.9.2": {
       "Subtitle": "Phase One: DB Upgrades",
       "Link": "Update 19#Hotfix 19.9.2",
@@ -59703,7 +59759,7 @@
       "Parent": "19.5"
     },
     "45.0.5": {
-      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5",
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5 + 5.1",
       "Date": "2026-12-17",
       "Aliases": [
         "45.0.5"
@@ -59711,13 +59767,13 @@
       "Timestamp": 1797543016,
       "Name": "Hotfix 45.0.5",
       "ShortName": "H45.0.5",
-      "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505/",
+      "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/",
       "ArchiveDate": "[PH]",
       "ArchiveLink": "[PH]",
       "Parent": "45"
     },
     "H45.0.5": {
-      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5",
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5 + 5.1",
       "Date": "2026-12-17",
       "Aliases": [
         "45.0.5"
@@ -59725,7 +59781,7 @@
       "Timestamp": 1797543016,
       "Name": "Hotfix 45.0.5",
       "ShortName": "H45.0.5",
-      "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505/",
+      "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/",
       "ArchiveDate": "[PH]",
       "ArchiveLink": "[PH]",
       "Parent": "45"
@@ -83733,19 +83789,19 @@
       "ArchiveLink": "https://web.archive.org/web/20210327020634/https://forums.warframe.com/topic/1256039-corpus-proxima-the-new-railjack-hotfix-29107/",
       "Parent": "29.10"
     },
-    "25.0.7": {
-      "Link": "Update 25#Hotfix 25.0.7",
-      "Date": "2019-05-30",
+    "H45.0.5.1": {
+      "Link": "Update 45: Warframe: Tau#Hotfix 45.0.5 + 5.1",
+      "Date": "2026-12-18",
       "Aliases": [
-        "25.0.7"
+        "45.0.5.1"
       ],
-      "Timestamp": 1559247868,
-      "Name": "Hotfix 25.0.7",
-      "ShortName": "H25.0.7",
-      "ForumLink": "https://forums.warframe.com/topic/1098762-the-jovian-concord-hotfix-2507/",
-      "ArchiveDate": "2021-11-09",
-      "ArchiveLink": "https://web.archive.org/web/20211109200008/https://forums.warframe.com/topic/1098762-the-jovian-concord-hotfix-2507/",
-      "Parent": "25.0"
+      "Timestamp": 1797623179,
+      "Name": "Hotfix 45.0.5.1",
+      "ShortName": "H45.0.5.1",
+      "ForumLink": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505-51/",
+      "ArchiveDate": "[PH]",
+      "ArchiveLink": "[PH]",
+      "Parent": "45"
     },
     "H13.1.2": {
       "Link": "Update 13#Hotfix 13.1.2",

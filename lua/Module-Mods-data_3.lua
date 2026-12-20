@@ -1,4 +1,3 @@
-
 -- TODO: Add buff icons to certain conditional mods and show them in the mod infobox?
 -- TODO: Migrate/add mod descriptions to these tables so we autogenerate them in the main module.
 -- See https://wiki.warframe.com/w/Category:Companion_Mods
@@ -5918,7 +5917,7 @@ local modData = {
 		["Crack Shot"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
-			Description = "+180% Weak Point Damage\r\n+60% <DT_COLD_COLOR>Cold",
+			Description = "+180% Weak Point Damage\r\n+60% <DT_FREEZE_COLOR>Cold",
 			Icon = "CrackShot.jpg",
 			Image = "CrackShotMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponPistolWeakpointDamageMod",
@@ -6851,7 +6850,7 @@ local modData = {
 		["Detonation Injector"] = {
 			BaseDrain = 0,
 			CodexSecret = false,
-			Description = "Enemies dispatched with Mercy Kills explode in a 9m radius for 45% of their remaining health dealing <DT_BLAST_COLOR>Blast Damage.",
+			Description = "Enemies dispatched with Mercy Kills explode in a 9m radius for 45% of their remaining health dealing <DT_EXPLOSION_COLOR>Blast Damage.",
 			Icon = "DetonationInjector.jpg",
 			Image = "DetonationInjectorMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/ExplodeOnExecutionMod",

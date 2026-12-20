@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-18T07:53:30.341Z"
+    "converted_at": "2026-12-20T07:45:48.506Z"
   },
   "_comments": "-- TODO: Since we do not want to store image data here, updating this database is blocked\n-- by creation of new databases for Sigils, Captura Scenes, Decorations, and other items (relic packs, specters, emotes)\n-- unless we standardize how we name image files on the wiki so we can construct image file names just by using\n-- item's name\n\t\t\t\t-- Capturas' currencies change everyday\n\t\t\t\t-- { \"Amphitheater Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Archarbor Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Castle Town Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Mainland Hamlets Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Netherbarrow Region Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Orowyrm Arena Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Teshin's Cave Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Undercroft Opera Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Undercroft Park Scene\", \"Captura\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Upperhaven Scene\", \"Captura\", 0, 1, Timer = 86400 } \n\t\t\t\t--Clan Contributions\n\t\t\t\t-- Coda Weapons\n\t\t\t\t-- Wares below change after 24 hours and an unknown amount of them appears\n\t\t\t\t-- Retrieve Tektolyst Artifacts\n\t\t\t\t-- Browse Items\n\t\t\t\t-- { \"Lyroic Bridge\", \"Resource\", 0, 15, Timer = 86400 },\n\t\t\t\t-- { \"Ren Hypercore\", \"Resource\", 0, 15, Timer = 86400 },\n\t\t\t\t-- { \"Ascaris Prime\", \"Resource\", 0, 15, Timer = 86400 },\n\t\t\t\t-- { \"Evir-Ti\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Hayan-Dabor\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Hok-Kaal\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Lorun-Tash\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Sey-Taph\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Talsek-An\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Ulashta-Shol\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Vikla-Safor\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Yar Dal\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Da-Ren\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Kaal-zidi\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Omn-Evi\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Sil-Tabol\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Vik-Anam\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Empazu-Shol\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Esti Vel-Ikha\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Lashta-Vak\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Metem-Erun\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Metem-Hakh\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Ubri-Kaneph\", \"Mod\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Zid-An Asheir\", \"Arcane\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Zid-An Haras\", \"Arcane\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Zid-An Osbok\", \"Arcane\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Zid-An Sek-Eel\", \"Arcane\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Zid-An Uskos\", \"Arcane\", 0, 1, Timer = 86400 },\n\t\t\t\t-- { \"Maphica\", \"Resource\", 0, 10, Timer = 86400 },\n\t\t\t\t-- { \"Ignia\", \"Resource\", 0, 100, Timer = 86400 }\n\t\t\t\t-- Ephemeras\n\t\t\t\t-- Sigils\n\t\t\t\t-- Signas\n\t\t\t\t-- Sugatras\n\t\t\t\t-- Syandanas\n\t\t\t\t--Browse Wares\n\t\t\t\t--Trade Tags\n\t\t\t\t-- Browse Surplus\n\t\t\t\t-- Browse Honoria\n\t\t\t\t-- End-of-year Prime Resurgence\n\t\t\t\t--{ \"Vanguard C1 Relic\", \"Relic\", 1, Limit = 100 },\n\t\t\t\t--{ \"Vanguard E1 Relic\", \"Relic\", 1, Limit = 100 },\n\t\t\t\t--{ \"Vanguard M1 Relic\", \"Relic\", 1, Limit = 100 },\n\t\t\t\t--{ \"Vanguard P1 Relic\", \"Relic\", 1, Limit = 100 },\n\t\t\t\t-- Hydroid/Sevagoth\n\t\t\t\t-- Evergreen Items",
   "Vendors": {
@@ -4090,165 +4090,306 @@
       ],
       "Type": "Event"
     },
-    "Nights of Naberus": {
-      "Currency": "Mother Token",
-      "Name": "Nights of Naberus",
-      "Link": "Nights of Naberus",
+    "Blood of Perita": {
+      "Currency": "Marks of Valiance",
+      "Name": "Blood of Perita",
+      "Link": "Operation: Blood of Perita",
       "Offerings": [
         [
-          "Naberus Ephemera",
+          "Of Golden Valor Honoria",
+          "Honoria",
+          80
+        ],
+        [
+          "Loiaus Chest Medallion",
+          "Cosmetic",
+          40
+        ],
+        [
+          "Dax Lustratus Shoulder Plates",
+          "Cosmetic",
+          40
+        ],
+        [
+          "Valdur's Syandana",
+          "Cosmetic",
+          40
+        ],
+        [
+          "Enlightened Hate Skin",
+          "Cosmetic",
+          30
+        ],
+        [
+          "Aspirus Ephemera",
           "Ephemera",
-          45
+          15
         ],
         [
-          "Gram Day of the Dead Skin",
-          "Cosmetic",
-          90
-        ],
-        [
-          "Basmu Day of the Dead Skin",
-          "Cosmetic",
-          90
-        ],
-        [
-          "Basmu",
-          "Weapon",
-          125
-        ],
-        [
-          "Ceti Lacera",
-          "Weapon",
-          125
-        ],
-        [
-          "Ballroom Simulacrum",
-          "Key",
-          55
-        ],
-        [
-          "Stinkeye Naberus Glyph",
-          "Glyph",
+          "Aspirus Emergent Ephemera",
+          "Ephemera",
           20
         ],
         [
-          "Rotting Naberus Glyph",
-          "Glyph",
-          20
+          "Aspirus Apex Ephemera",
+          "Ephemera",
+          30
         ],
         [
-          "Grapeskull Naberus Glyph",
-          "Glyph",
-          20
-        ],
-        [
-          "Hallow's Eve Color Palette",
-          "Color",
-          125
-        ],
-        [
-          "Voidrig Day of the Dead Skin",
+          "Low Guardian Chest Plate",
           "Cosmetic",
-          100
+          30
         ],
         [
-          "Grim Grin Naberus Sigil",
+          "Krios Signa",
+          "Cosmetic",
+          15
+        ],
+        [
+          "Prominence Wisp Totem",
+          "Decoration",
+          20
+        ],
+        [
+          "Teshin Bust",
+          "Decoration",
+          20
+        ],
+        [
+          "Fluctus Rahk Skin",
+          "Cosmetic",
+          30
+        ],
+        [
+          "Ceti Lacera Blueprint",
+          "Blueprint",
+          20
+        ],
+        [
+          "Basmu Blueprint",
+          "Blueprint",
+          20
+        ],
+        [
+          "Stance Forma Blueprint",
+          "Blueprint",
+          15
+        ],
+        [
+          "Gilded Clan Sigil",
           "Sigil",
-          5
+          20
         ],
         [
-          "Noggle Statue - Stalker",
-          "Decoration",
-          25
+          "Glyphed Clan Sigil",
+          "Sigil",
+          20
         ],
         [
-          "Whispering Naberus Mobile",
-          "Decoration",
-          100
+          "Phased Clan Sigil",
+          "Sigil",
+          20
         ],
         [
-          "Spinneret Ephemera",
-          "Ephemera",
-          150
+          "The Ballroom Simulacrum",
+          "Key",
+          15
         ],
         [
-          "Nyctalus Ephemera",
-          "Ephemera",
-          200
+          "Star-Child Diadem",
+          "Cosmetic",
+          30
         ],
         [
-          "Sheev Blueprint",
-          "Blueprint",
-          125
+          "Cortege Supulchrax Skin",
+          "Cosmetic",
+          30
         ],
         [
-          "Revenant Vania Helmet Blueprint",
-          "Blueprint",
-          25
+          "Morgha Supulchrax Skin",
+          "Cosmetic",
+          30
         ],
         [
-          "Keratose Sugatra",
-          "Cosmetics",
-          35
+          "Kuva",
+          "Resource",
+          10,
+          6000
         ],
         [
-          "Revenant In Action Glyph",
-          "Glyph",
-          25
+          "Greater Naramon Lens",
+          "Resource",
+          30
         ],
         [
-          "Haunted Interior Decorations",
-          "Decoration",
-          100
+          "Greater Unairu Lens",
+          "Resource",
+          30
         ],
         [
-          "Jack o'Naut Statue",
-          "Decoration",
-          25
+          "Greater Zenurik Lens",
+          "Resource",
+          30
         ],
         [
-          "Sheev Hilt",
-          "Item",
-          25
+          "Greater Madurai Lens",
+          "Resource",
+          30
         ],
         [
-          "Sheev Blade",
-          "Item",
-          25
+          "Greater Vazarin Lens",
+          "Resource",
+          30
         ],
         [
-          "Sheev Heatsink",
-          "Item",
-          25
-        ],
-        [
-          "Plague Akwin Blueprint",
-          "Blueprint",
-          75
-        ],
-        [
-          "Plague Keewar Blueprint",
-          "Blueprint",
-          75
-        ],
-        [
-          "Plague Bokwin Blueprint",
-          "Blueprint",
-          25
-        ],
-        [
-          "Plague Kripath Blueprint",
-          "Blueprint",
-          25
-        ],
-        [
-          "Exodia Contagion",
+          "Arcane Warmth",
           "Arcane",
-          50
+          2
         ],
         [
-          "Exodia Epidemic",
+          "Arcane Nullifier",
           "Arcane",
-          50
+          2
+        ],
+        [
+          "Arcane Ice",
+          "Arcane",
+          2
+        ],
+        [
+          "Arcane Momentum",
+          "Arcane",
+          2
+        ],
+        [
+          "Arcane Consequence",
+          "Arcane",
+          2
+        ],
+        [
+          "Arcane Tempo",
+          "Arcane",
+          2
+        ],
+        [
+          "Arcane Resistance",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Healing",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Deflection",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Victory",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Strike",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Awakening",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Guardian",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Phantasm",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Eruption",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Agility",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Acceleration",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Trickery",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Velocity",
+          "Arcane",
+          3
+        ],
+        [
+          "Arcane Precision",
+          "Arcane",
+          4
+        ],
+        [
+          "Arcane Pulse",
+          "Arcane",
+          4
+        ],
+        [
+          "Arcane Ultimatum",
+          "Arcane",
+          4
+        ],
+        [
+          "Arcane Aegis",
+          "Arcane",
+          4
+        ],
+        [
+          "Arcane Arachne",
+          "Arcane",
+          4
+        ],
+        [
+          "Arcane Rage",
+          "Arcane",
+          4
+        ],
+        [
+          "Arcane Fury",
+          "Arcane",
+          4
+        ],
+        [
+          "Arcane Avenger",
+          "Arcane",
+          4
+        ],
+        [
+          "Arcane Energize",
+          "Arcane",
+          6
+        ],
+        [
+          "Arcane Grace",
+          "Arcane",
+          6
+        ],
+        [
+          "Arcane Barrier",
+          "Arcane",
+          6
         ]
       ],
       "Type": "Event"
@@ -4786,6 +4927,195 @@
         "4": "Friend",
         "5": "Family"
       }
+    },
+    "Atramentum": {
+      "Currency": "Nightmare Tatters",
+      "Name": "Atramentum",
+      "Link": "Operation: Atramentum",
+      "Offerings": [
+        [
+          "Shadow Conservator Honoria",
+          "Honoria",
+          200
+        ],
+        [
+          "Primatura Ephemera",
+          "Ephemera",
+          65
+        ],
+        [
+          "Pareidola Ephemera",
+          "Ephemera",
+          65
+        ],
+        [
+          "Liftbalon Ephemera",
+          "Ephemera",
+          65
+        ],
+        [
+          "Nitokh Statue",
+          "Decoration",
+          40
+        ],
+        [
+          "Archimedean Diadem",
+          "Cosmetic",
+          60
+        ],
+        [
+          "Atramentum Emblem",
+          "Emblem",
+          40
+        ],
+        [
+          "Atramentum Sigil",
+          "Sigil",
+          40
+        ],
+        [
+          "Lament Emote",
+          "Emote",
+          90
+        ],
+        [
+          "Aspirant Sigil",
+          "Sigil",
+          40
+        ],
+        [
+          "Aspirant Syandana",
+          "Cosmetic",
+          60
+        ],
+        [
+          "Universal Medallion",
+          "Resource",
+          5
+        ],
+        [
+          "Vosfor",
+          "Resource",
+          20,
+          200
+        ],
+        [
+          "Invictus Signa",
+          "Cosmetic",
+          15
+        ],
+        [
+          "Invictus Emergent Signa",
+          "Cosmetic",
+          25
+        ],
+        [
+          "Invictus Apex Signa",
+          "Cosmetic",
+          40
+        ],
+        [
+          "Phelonyx Parazon Skin",
+          "Cosmetic",
+          15
+        ],
+        [
+          "Eight Claw Emblem",
+          "Emblem",
+          15
+        ],
+        [
+          "Eight Claw Sigil",
+          "Sigil",
+          15
+        ],
+        [
+          "Aspirus Ephemera",
+          "Ephemera",
+          15
+        ],
+        [
+          "Aspirus Emergent Ephemera",
+          "Ephemera",
+          25
+        ],
+        [
+          "Aspirus Apex Ephemera",
+          "Ephemera",
+          40
+        ],
+        [
+          "Bird 3 Sigil",
+          "Sigil",
+          15
+        ],
+        [
+          "Fibonacci Sigil",
+          "Sigil",
+          15
+        ],
+        [
+          "Tagfer Sigil",
+          "Sigil",
+          15
+        ],
+        [
+          "Bird 3 Sketch Glyph",
+          "Glyph",
+          15
+        ],
+        [
+          "Fibonacci Sketch Glyph",
+          "Glyph",
+          15
+        ],
+        [
+          "Tagfer Sketch Glyph",
+          "Glyph",
+          15
+        ],
+        [
+          "Cavia Color Palette",
+          "Color",
+          30
+        ],
+        [
+          "Gargoyle's Cry Emblem",
+          "Emblem",
+          15
+        ],
+        [
+          "Krios Signa",
+          "Cosmetic",
+          15
+        ],
+        [
+          "Ballroom Simulacrum",
+          "Key",
+          15
+        ],
+        [
+          "Phased Clan Sigil",
+          "Sigil",
+          15
+        ],
+        [
+          "Glyphed Clan Sigil",
+          "Sigil",
+          15
+        ],
+        [
+          "Gilded Clan Sigil",
+          "Sigil",
+          15
+        ],
+        [
+          "Kyndryn Gunblade Skin",
+          "Cosmetic",
+          30
+        ]
+      ],
+      "Type": "Event"
     },
     "Orphix Venom": {
       "Currency": "Phasic Cells",
@@ -7129,7 +7459,7 @@
         ],
         [
           "Dog Days Ephemera",
-          "Cosmetic",
+          "Ephemera",
           1
         ],
         [
@@ -10896,7 +11226,7 @@
         },
         {
           "1": "Verdant Ephemera",
-          "2": "Cosmetic",
+          "2": "Ephemera",
           "3": 75000,
           "4": 1,
           "Prereq": 5
@@ -17530,73 +17860,91 @@
       ],
       "Type": "Store"
     },
-    "Release Vestigial Motes": {
-      "Currency": "Vestigial Motes",
-      "Name": "Release Vestigal Motes",
-      "Link": "Ordis#Jade Shadows",
+    "Otak": {
+      "Currency": "Standing",
+      "Name": "Otak",
+      "Link": "Otak",
+      "Type": "Mining Vendor",
       "Offerings": [
-        [
-          "Jade Blueprint",
-          "Blueprint",
-          450
-        ],
-        [
-          "Jade Chassis Blueprint",
-          "Blueprint",
-          150
-        ],
-        [
-          "Jade Neuroptics Blueprint",
-          "Blueprint",
-          150
-        ],
-        [
-          "Jade Systems Blueprint",
-          "Blueprint",
-          150
-        ],
-        [
-          "Evensong Blueprint",
-          "Blueprint",
-          150
-        ],
-        [
-          "Cantare Blueprint",
-          "Blueprint",
-          150
-        ],
-        [
-          "Harmony Blueprint",
-          "Blueprint",
-          150
-        ],
-        [
-          "Arcane Ice Storm",
-          "Arcane",
-          10
-        ],
-        [
-          "Secondary Surge",
-          "Arcane",
-          10
-        ],
-        [
-          "Arcane Battery",
-          "Arcane",
-          10
-        ],
-        [
-          "Secondary Fortifier",
-          "Arcane",
-          10
-        ],
-        [
-          "Melee Afflictions",
-          "Arcane",
-          10
-        ]
+        {
+          "1": "Faceted Tiametrite X10 Blueprint",
+          "2": "Blueprint",
+          "3": 1000,
+          "4": 1,
+          "Prereq": 0
+        },
+        {
+          "1": "Purged Dagonic X10 Blueprint",
+          "2": "Blueprint",
+          "3": 1000,
+          "4": 1,
+          "Prereq": 0
+        },
+        {
+          "1": "Adramal Alloy X20 Blueprint",
+          "2": "Blueprint",
+          "3": 1000,
+          "4": 1,
+          "Prereq": 0
+        },
+        {
+          "1": "Tempered Bapholite X20 Blueprint",
+          "2": "Blueprint",
+          "3": 1000,
+          "4": 1,
+          "Prereq": 0
+        },
+        {
+          "1": "Purified Heciphron X10 Blueprint",
+          "2": "Blueprint",
+          "3": 2000,
+          "4": 1,
+          "Prereq": 1
+        },
+        {
+          "1": "Devolved Namalon X20 Blueprint",
+          "2": "Blueprint",
+          "3": 2000,
+          "4": 1,
+          "Prereq": 1
+        },
+        {
+          "1": "Stellated Necrathene X10 Blueprint",
+          "2": "Blueprint",
+          "3": 4000,
+          "4": 1,
+          "Prereq": 2
+        },
+        {
+          "1": "Thaumic Distillate X20 Blueprint",
+          "2": "Blueprint",
+          "3": 4000,
+          "4": 1,
+          "Prereq": 2
+        },
+        {
+          "1": "Trapezium Xenorhast X3 Blueprint",
+          "2": "Blueprint",
+          "3": 8000,
+          "4": 1,
+          "Prereq": 3
+        },
+        {
+          "1": "Cabochon Embolos X3 Blueprint",
+          "2": "Blueprint",
+          "3": 8000,
+          "4": 1,
+          "Prereq": 3
+        }
       ],
-      "Type": "Store"
+      "Ranks": {
+        "0": "Neutral",
+        "1": "Stranger",
+        "2": "Acquaintance",
+        "3": "Associate",
+        "4": "Friend",
+        "5": "Family"
+      }
     },
     "Rude Zuud": {
       "Currency": "Standing",
@@ -17904,6 +18252,74 @@
           "Credits",
           180,
           100000
+        ]
+      ],
+      "Type": "Store"
+    },
+    "Release Vestigial Motes": {
+      "Currency": "Vestigial Motes",
+      "Name": "Release Vestigal Motes",
+      "Link": "Ordis#Jade Shadows",
+      "Offerings": [
+        [
+          "Jade Blueprint",
+          "Blueprint",
+          450
+        ],
+        [
+          "Jade Chassis Blueprint",
+          "Blueprint",
+          150
+        ],
+        [
+          "Jade Neuroptics Blueprint",
+          "Blueprint",
+          150
+        ],
+        [
+          "Jade Systems Blueprint",
+          "Blueprint",
+          150
+        ],
+        [
+          "Evensong Blueprint",
+          "Blueprint",
+          150
+        ],
+        [
+          "Cantare Blueprint",
+          "Blueprint",
+          150
+        ],
+        [
+          "Harmony Blueprint",
+          "Blueprint",
+          150
+        ],
+        [
+          "Arcane Ice Storm",
+          "Arcane",
+          10
+        ],
+        [
+          "Secondary Surge",
+          "Arcane",
+          10
+        ],
+        [
+          "Arcane Battery",
+          "Arcane",
+          10
+        ],
+        [
+          "Secondary Fortifier",
+          "Arcane",
+          10
+        ],
+        [
+          "Melee Afflictions",
+          "Arcane",
+          10
         ]
       ],
       "Type": "Store"
@@ -18408,91 +18824,168 @@
         "5": "Angel"
       }
     },
-    "Otak": {
-      "Currency": "Standing",
-      "Name": "Otak",
-      "Link": "Otak",
-      "Type": "Mining Vendor",
+    "Nights of Naberus": {
+      "Currency": "Mother Token",
+      "Name": "Nights of Naberus",
+      "Link": "Nights of Naberus",
       "Offerings": [
-        {
-          "1": "Faceted Tiametrite X10 Blueprint",
-          "2": "Blueprint",
-          "3": 1000,
-          "4": 1,
-          "Prereq": 0
-        },
-        {
-          "1": "Purged Dagonic X10 Blueprint",
-          "2": "Blueprint",
-          "3": 1000,
-          "4": 1,
-          "Prereq": 0
-        },
-        {
-          "1": "Adramal Alloy X20 Blueprint",
-          "2": "Blueprint",
-          "3": 1000,
-          "4": 1,
-          "Prereq": 0
-        },
-        {
-          "1": "Tempered Bapholite X20 Blueprint",
-          "2": "Blueprint",
-          "3": 1000,
-          "4": 1,
-          "Prereq": 0
-        },
-        {
-          "1": "Purified Heciphron X10 Blueprint",
-          "2": "Blueprint",
-          "3": 2000,
-          "4": 1,
-          "Prereq": 1
-        },
-        {
-          "1": "Devolved Namalon X20 Blueprint",
-          "2": "Blueprint",
-          "3": 2000,
-          "4": 1,
-          "Prereq": 1
-        },
-        {
-          "1": "Stellated Necrathene X10 Blueprint",
-          "2": "Blueprint",
-          "3": 4000,
-          "4": 1,
-          "Prereq": 2
-        },
-        {
-          "1": "Thaumic Distillate X20 Blueprint",
-          "2": "Blueprint",
-          "3": 4000,
-          "4": 1,
-          "Prereq": 2
-        },
-        {
-          "1": "Trapezium Xenorhast X3 Blueprint",
-          "2": "Blueprint",
-          "3": 8000,
-          "4": 1,
-          "Prereq": 3
-        },
-        {
-          "1": "Cabochon Embolos X3 Blueprint",
-          "2": "Blueprint",
-          "3": 8000,
-          "4": 1,
-          "Prereq": 3
-        }
+        [
+          "Naberus Ephemera",
+          "Ephemera",
+          45
+        ],
+        [
+          "Gram Day of the Dead Skin",
+          "Cosmetic",
+          90
+        ],
+        [
+          "Basmu Day of the Dead Skin",
+          "Cosmetic",
+          90
+        ],
+        [
+          "Basmu",
+          "Weapon",
+          125
+        ],
+        [
+          "Ceti Lacera",
+          "Weapon",
+          125
+        ],
+        [
+          "Ballroom Simulacrum",
+          "Key",
+          55
+        ],
+        [
+          "Stinkeye Naberus Glyph",
+          "Glyph",
+          20
+        ],
+        [
+          "Rotting Naberus Glyph",
+          "Glyph",
+          20
+        ],
+        [
+          "Grapeskull Naberus Glyph",
+          "Glyph",
+          20
+        ],
+        [
+          "Hallow's Eve Color Palette",
+          "Color",
+          125
+        ],
+        [
+          "Voidrig Day of the Dead Skin",
+          "Cosmetic",
+          100
+        ],
+        [
+          "Grim Grin Naberus Sigil",
+          "Sigil",
+          5
+        ],
+        [
+          "Noggle Statue - Stalker",
+          "Decoration",
+          25
+        ],
+        [
+          "Whispering Naberus Mobile",
+          "Decoration",
+          100
+        ],
+        [
+          "Spinneret Ephemera",
+          "Ephemera",
+          150
+        ],
+        [
+          "Nyctalus Ephemera",
+          "Ephemera",
+          200
+        ],
+        [
+          "Sheev Blueprint",
+          "Blueprint",
+          125
+        ],
+        [
+          "Revenant Vania Helmet Blueprint",
+          "Blueprint",
+          25
+        ],
+        [
+          "Keratose Sugatra",
+          "Cosmetics",
+          35
+        ],
+        [
+          "Revenant In Action Glyph",
+          "Glyph",
+          25
+        ],
+        [
+          "Haunted Interior Decorations",
+          "Decoration",
+          100
+        ],
+        [
+          "Jack o'Naut Statue",
+          "Decoration",
+          25
+        ],
+        [
+          "Sheev Hilt",
+          "Item",
+          25
+        ],
+        [
+          "Sheev Blade",
+          "Item",
+          25
+        ],
+        [
+          "Sheev Heatsink",
+          "Item",
+          25
+        ],
+        [
+          "Plague Akwin Blueprint",
+          "Blueprint",
+          75
+        ],
+        [
+          "Plague Keewar Blueprint",
+          "Blueprint",
+          75
+        ],
+        [
+          "Plague Bokwin Blueprint",
+          "Blueprint",
+          25
+        ],
+        [
+          "Plague Kripath Blueprint",
+          "Blueprint",
+          25
+        ],
+        [
+          "Exodia Contagion",
+          "Arcane",
+          50
+        ],
+        [
+          "Exodia Epidemic",
+          "Arcane",
+          50
+        ]
       ],
-      "Ranks": {
-        "0": "Neutral",
-        "1": "Stranger",
-        "2": "Acquaintance",
-        "3": "Associate",
-        "4": "Friend",
-        "5": "Family"
-      }
+      "Type": "Event"
     },
     "Nightcap": {
       "Currency": "Fergolyte",
@@ -18696,7 +19189,7 @@
         },
         {
           "1": "Rizoma Ephemera",
-          "2": "Cosmetic",
+          "2": "Ephemera",
           "3": 150,
           "Prereq": 5
         },
@@ -20252,17 +20745,17 @@
       "Offerings": [
         [
           "Aspirus Ephemera",
-          "Cosmetic",
+          "Ephemera",
           40
         ],
         [
           "Aspirus Emergent Ephemera",
-          "Cosmetic",
+          "Ephemera",
           40
         ],
         [
           "Aspirus Apex Ephemera",
-          "Cosmetic",
+          "Ephemera",
           40
         ],
         [
@@ -20271,8 +20764,38 @@
           40
         ],
         [
+          "Deathmark Shoulder Armor",
+          "Cosmetic",
+          40
+        ],
+        [
+          "Reckoning Earpiece",
+          "Cosmetic",
+          40
+        ],
+        [
+          "Reckoning Mask",
+          "Cosmetic",
+          40
+        ],
+        [
+          "Reckoning Oculus",
+          "Cosmetic",
+          40
+        ],
+        [
           "Belly Of The Beast Sigil",
           "Sigil",
+          15
+        ],
+        [
+          "Stalker Smoke Screen Sigil",
+          "Sigil",
+          15
+        ],
+        [
+          "Stalker In Action Glyph",
+          "Glyph",
           15
         ],
         [
@@ -20309,6 +20832,56 @@
           "The Ballroom Simulacrum",
           "Key",
           15
+        ],
+        [
+          "Stalker's Mark Sumdali",
+          "Cosmetic",
+          15
+        ],
+        [
+          "Stalker Specter Blueprint",
+          "Blueprint",
+          40
+        ],
+        [
+          "Burning Hate",
+          "Mod",
+          25
+        ],
+        [
+          "Unseen Dread",
+          "Mod",
+          25
+        ],
+        [
+          "Volatile Mote Honoria",
+          "Honoria",
+          100
+        ],
+        [
+          "Jade's Promise Decoration",
+          "Decoration",
+          40
+        ],
+        [
+          "Lacera Scorn Skin",
+          "Cosmetic",
+          30
+        ],
+        [
+          "Amber Archon Shard",
+          "Resource",
+          100
+        ],
+        [
+          "Azure Archon Shard",
+          "Resource",
+          100
+        ],
+        [
+          "Crimson Archon Shard",
+          "Resource",
+          100
         ],
         [
           "Arcane Tempo",

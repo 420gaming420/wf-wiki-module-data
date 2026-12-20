@@ -393,7 +393,7 @@ local CodexData = {
             Section = "Infestation"
         },
         ["Attack Mutalist (2)"] = {
-            Caption = "Duplicate entry",
+            Caption = "Duplicate",
             Image = "AttackMutalist.png",
             Name = "Attack Mutalist",
             Section = "Infestation"
@@ -726,7 +726,7 @@ local CodexData = {
             Section = "Other"
         },
         ["Bladeswarm Basilisk (2)"] = {
-            Caption = "Duplicate entry",
+            Caption = "Duplicate",
             Image = "BladeswarmBasilisk.png",
             Name = "Bladeswarm Basilisk",
             Section = "Other"
@@ -887,7 +887,7 @@ local CodexData = {
             Section = "Other"
         },
         ["Bloodfrenzy Harpi (2)"] = {
-            Caption = "Duplicate entry",
+            Caption = "Duplicate",
             Image = "BloodfrenzyHarpi.png",
             Name = "Bloodfrenzy Harpi",
             Section = "Other"
@@ -948,8 +948,8 @@ local CodexData = {
             Section = "Other"
         },
         ["Bloodfrenzy Trencher (2)"] = {
-            Caption = "Duplicate entry",
             Image = "BloodfrenzyTrencherEntry2.png",
+			Link = "Cutter",
             Name = "Bloodfrenzy Trencher",
             Section = "Other"
         },
@@ -2959,11 +2959,6 @@ local CodexData = {
             Name = "Gyre Raider Eviscerator",
             Section = "Grineer"
         },
-        ["Gyre Raider Eviscerator Eximus"] = {
-            Image = "GyreRaiderEviscerator.png",
-            Name = "Gyre Raider Eviscerator Eximus",
-            Section = "Grineer"
-        },
         ["Gyre Raider Eximus"] = {
             Image = "GyreRaider.png",
             Name = "Gyre Raider Eximus",
@@ -4115,7 +4110,7 @@ local CodexData = {
             Section = "Infestation"
         },
         ["Mutalist Toxic Carrier (2)"] = {
-            Caption = "Duplicate entry",
+            Caption = "Duplicate",
             Image = "MutalistToxicCarrier.png",
             Name = "Mutalist Toxic Carrier",
             Section = "Infestation"
@@ -4407,7 +4402,7 @@ local CodexData = {
         ["Nova Specter"] = { 
          	Image = "NovaHelmet.png", 
          	Name = "Nova Specter", 
-         	Faction = "Orokin",
+         	Section = "Orokin",
         },
         ["Nox"] = { 
          	Image = "Nox.png", 
@@ -5474,7 +5469,7 @@ local CodexData = {
             Image = "FortressAutoTurret.png",
             Link = "Turret#Senta Turret",
             Name = "Senta Turret",
-            Section = "Corpus" 
+            Section = "Grineer" 
         },
         ["Senta Turret B"] = {
             Image = "CorpusTurret.png",
@@ -5779,7 +5774,7 @@ local CodexData = {
             Section = "Infestation" 
         },
         ["Swarm Mutalist MOA (2)"] = {
-            Caption = "Duplicate entry",
+            Caption = "Duplicate",
             Image = "NaniteInfestedMoa.png",
             Name = "Swarm Mutalist MOA",
             Section = "Infestation"
@@ -7291,7 +7286,7 @@ local CodexData = {
             Section = "Grineer"
         },
         ["Zeplen (2)"] = {
-            Caption = "Duplicate entry",
+            Caption = "Duplicate",
             Image = "GrnMissilePlatform.png",
             Name = "Zeplen",
             Section = "Grineer"
@@ -7533,13 +7528,15 @@ local CodexData = {
         ["Control Console A"] = {
             Image = "GrnPanelADeco.png",
             Link = "Hacking",
-            Name = "Control Console <i>(Grineer)</i>",
+            Name = "Control Console",
+			Caption = "Grineer",
             Section = "Miscellaneous" 
         },
         ["Control Console B"] = {
             Image = "CodexControlConsoleCorpus.png",
             Link = "Hacking",
-            Name = "Control Console <i>(Corpus)</i>",
+            Name = "Control Console",
+			Caption = "Corpus",
             Section = "Miscellaneous" 
         },
         ["Core Pipe C"] = {

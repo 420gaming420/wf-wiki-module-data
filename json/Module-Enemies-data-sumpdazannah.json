@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-15T21:23:31.626Z"
+    "converted_at": "2026-12-20T07:45:43.190Z"
   },
   "_comments": "\t\t\t--Scans = 20,\n\t\t\t--Health = 150,\n\t\t\t--EximusHealth = 262,\n\t\t\t--Armor = 35,\n\t\t\t-- Health = 150,\n\t\t\t-- EximusHealth = 262,\n\t\t\t-- Armor = 35,\n\t\t\t-- Scans = 20,\n\t\t\t-- Affinity = 50,",
   "Ancient Thumper": {
@@ -268,6 +268,7 @@
       "TileSets": [
         "Perita"
       ],
+      "Description": "A Dazannah - a Peritan Dax Anarch - who serves the Sump. These mounted sappers deploy explosive ordinance and leave a trail of destruction in the Sump's wake.",
       "Link": "Sump Grenadier",
       "Type": "",
       "Image": "SumpGrenadier.png",
@@ -281,8 +282,7 @@
       ],
       "InternalName": "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauMountedBomber/HMTauDaxMountedBomberAgent",
       "Introduced": "45"
-    },
-    "CodexSecret": true
+    }
   },
   "Sump Feldsher": {
     "General": {

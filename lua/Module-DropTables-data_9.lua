@@ -20130,7 +20130,7 @@ local DropData = {
 		},
 		["FornaxCasinoBounty1"] = {
 			Alias = "FornaxCasinoBounty1",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierABountyRewards",
 			Link = "Lastbloom Lounge#Larynde",
 			Name = "Lastbloom Lounge Bounty Lvl 70-75",
 			Rewards = {
@@ -20150,7 +20150,7 @@ local DropData = {
 		},
 		["FornaxCasinoBounty2"] = {
 			Alias = "FornaxCasinoBounty2",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierBBountyRewards",
 			Link = "Lastbloom Lounge#Larynde",
 			Name = "Lastbloom Lounge Bounty Lvl 80-85",
 			Rewards = {
@@ -20170,7 +20170,7 @@ local DropData = {
 		},
 		["FornaxCasinoBounty3"] = {
 			Alias = "FornaxCasinoBounty3",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierCBountyRewards",
 			Link = "Lastbloom Lounge#Larynde",
 			Name = "Lastbloom Lounge Bounty Lvl 90-95",
 			Rewards = {
@@ -20189,7 +20189,7 @@ local DropData = {
 		},
 		["FornaxCasinoBounty4"] = {
 			Alias = "FornaxCasinoBounty4",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/CasinoTierDBountyRewards",
 			Link = "Lastbloom Lounge#Larynde",
 			Name = "Lastbloom Lounge Bounty Lvl 100-105",
 			Rewards = {
@@ -20208,7 +20208,7 @@ local DropData = {
 		},
 		["FornaxDocksBounty1"] = {
 			Alias = "FornaxDocksBounty1",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierABountyRewards",
 			Link = "Manifold 90-BF#Ikkilyst",
 			Name = "Manifold 90-BF Bounty Lvl 70-75",
 			Rewards = {
@@ -20228,7 +20228,7 @@ local DropData = {
 		},
 		["FornaxDocksBounty2"] = {
 			Alias = "FornaxDocksBounty2",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierBBountyRewards",
 			Link = "Manifold 90-BF#Ikkilyst",
 			Name = "Manifold 90-BF Bounty Lvl 80-85",
 			Rewards = {
@@ -20248,7 +20248,7 @@ local DropData = {
 		},
 		["FornaxDocksBounty3"] = {
 			Alias = "FornaxDocksBounty3",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierCBountyRewards",
 			Link = "Manifold 90-BF#Ikkilyst",
 			Name = "Manifold 90-BF Bounty Lvl 90-95",
 			Rewards = {
@@ -20267,7 +20267,7 @@ local DropData = {
 		},
 		["FornaxDocksBounty4"] = {
 			Alias = "FornaxDocksBounty4",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/DockTierDBountyRewards",
 			Link = "Manifold 90-BF#Ikkilyst",
 			Name = "Manifold 90-BF Bounty Lvl 100-105",
 			Rewards = {
@@ -20286,7 +20286,7 @@ local DropData = {
 		},
 		["FornaxJunkyardBounty1"] = {
 			Alias = "FornaxJunkyardBounty1",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierABountyRewards",
 			Link = "Elder Rustgarden#Mantanimax",
 			Name = "Elder Rustgarden Bounty Lvl 70-75",
 			Rewards = {
@@ -20306,7 +20306,7 @@ local DropData = {
 		},
 		["FornaxJunkyardBounty2"] = {
 			Alias = "FornaxJunkyardBounty2",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierBBountyRewards",
 			Link = "Elder Rustgarden#Mantanimax",
 			Name = "Elder Rustgarden Bounty Lvl 80-85",
 			Rewards = {
@@ -20326,7 +20326,7 @@ local DropData = {
 		},
 		["FornaxJunkyardBounty3"] = {
 			Alias = "FornaxJunkyardBounty3",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierCBountyRewards",
 			Link = "Elder Rustgarden#Mantanimax",
 			Name = "Elder Rustgarden Bounty Lvl 90-95",
 			Rewards = {
@@ -20345,7 +20345,7 @@ local DropData = {
 		},
 		["FornaxJunkyardBounty4"] = {
 			Alias = "FornaxJunkyardBounty4",
-			InternalName = "/Lotus/Types/Game/MissionDecks/",
+			InternalName = "/Lotus/Types/Game/MissionDecks/TauFornaxMissionRewards/JunkyardTierDBountyRewards",
 			Link = "Elder Rustgarden#Mantanimax",
 			Name = "Elder Rustgarden Bounty Lvl 100-105",
 			Rewards = {
@@ -24037,7 +24037,7 @@ local DropData = {
 		},
 		PeritaConvoy = {
 			Alias = "PeritaConvoy",
-			InternalName = "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoy",
+			InternalName = "/Lotus/Types/Game/MissionDecks/HMTauMissionRewards/HMTauConvoyDefense",
 			Link = "Convoy",
 			Name = "Perita Convoy",
 			Rewards = {

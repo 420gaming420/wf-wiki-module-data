@@ -229,9 +229,9 @@ return {
 		}
 	},
     ["Sump Grenadier"] = {
-        CodexSecret = true,
         ExcludedFromSimulacrum = true,
 		General = {
+			Description = "A Dazannah - a Peritan Dax Anarch - who serves the Sump. These mounted sappers deploy explosive ordinance and leave a trail of destruction in the Sump's wake.",
 			Faction = "Sump Dazannah",
 			Image = "SumpGrenadier.png",
 			InternalName = "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauMountedBomber/HMTauDaxMountedBomberAgent",

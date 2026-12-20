@@ -1,7 +1,7 @@
 ---
 title: "Module:Enemies/data/sumpdazannah"
 wiki_url: "https://wiki.warframe.com/w/Module/Enemies/data/sumpdazannah"
-wiki_timestamp: "2026-12-14T22:07:00Z"
+wiki_timestamp: "2026-12-20T06:59:39Z"
 ---
 
 *Documentation for this module may be created at [Module:Enemies/data/sumpdazannah/doc](/w/Module:Enemies/data/sumpdazannah/doc?action=edit&redlink=1 "Module:Enemies/data/sumpdazannah/doc (page does not exist)")*
@@ -238,9 +238,9 @@ return {
 		}
 	},
     ["Sump Grenadier"] = {
-        CodexSecret = true,
         ExcludedFromSimulacrum = true,
 		General = {
+			Description = "A Dazannah - a Peritan Dax Anarch - who serves the Sump. These mounted sappers deploy explosive ordinance and leave a trail of destruction in the Sump's wake.",
 			Faction = "Sump Dazannah",
 			Image = "SumpGrenadier.png",
 			InternalName = "/Lotus/Types/Enemies/TauHighMoon/HMTauMountedUnits/HMTauMountedBomber/HMTauDaxMountedBomberAgent",
