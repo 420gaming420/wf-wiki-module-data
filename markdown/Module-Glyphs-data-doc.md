@@ -1,7 +1,7 @@
 ---
 title: "Module:Glyphs/data/doc"
 wiki_url: "https://wiki.warframe.com/w/Module/Glyphs/data/doc"
-wiki_timestamp: "2026-12-09T00:15:00Z"
+wiki_timestamp: "2026-12-20T21:54:01Z"
 ---
 
 Database for [Glyphs](/w/Glyph "Glyph").
@@ -43,6 +43,7 @@ Glyph Entry Schema")]
 * Deluxe (Glyphs depicting [Deluxe Skins](/w/Deluxe_Skins "Deluxe Skins"))
 * Creator
 * Creator Promo
+* Legendary
 * Seasonal
   + [Lunar Renewal](/w/Lunar_Renewal "Lunar Renewal")
   + [Star Days](/w/Star_Days "Star Days")
@@ -56,4 +57,7 @@ Glyph Entry Schema")]
 * Operation (Operation exclusive Glyphs)
 * Baro
 * TennoGen (Glyphs designed through TennoGen Program)
+* Vendor
+
+*Note: This list can be added to as new sources become available.*
 

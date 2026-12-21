@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-14T17:01:25.374Z"
+    "converted_at": "2026-12-21T08:35:06.425Z"
   },
   "_comments": "\t\t--- Deprecated health/armor types as of U36; keeping to preserve links and template calls on wiki\n\t\t-- May not simply be blocking, still needs further testing.\n\t\t\t--Negatives = { \"\", \"\" },\n\t\t\t--Positives = { \"\", \"\", \"\" },\n--[==[creation script:\n--health type patch creation:\n\t\t\t--error(v[1])\n--[= =[\n\t\t\t--put patch script here\n\t\t\t\t--\t  total\t  [valname][other one]   +-val\n\t--HSL to RGB converter\n\t--mostly by u:gigamicro\n\t--C and m from https://www.rapidtables.com/convert/color/hsl-to-rgb.html\n\t--where the horizontal axis is H, _ is m, ‾ is C+m, and /\\ are linterps\n\t--r ‾\\__/‾\n\t--g /‾‾\\__\n\t--b __/‾‾\\\n\t--hex\n\t--t.Positives, t.Negatives, t.Bypass = t.Positives[1] and t.Positives, t.Negatives[1] and t.Negatives, t.Bypass[1] and t.Bypass -- empty lists -> nil\n--]==]",
   "Notes": [
@@ -1784,7 +1784,7 @@
       "Status": [
         "Increased odds of health orb and energy orb pickups"
       ],
-      "InternalName": "PT_",
+      "InternalName": "DT_SENTIENT_SLASH",
       "Icon": "IconRend(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
@@ -2409,7 +2409,7 @@
       "Status": [
         "Killed enemies pull in other enemies within 5 meters"
       ],
-      "InternalName": "DT_",
+      "InternalName": "DT_SENTIENT_IMPACT",
       "Icon": "DmgBindSmall64.png",
       "Types": [
         "Impact",
@@ -2900,7 +2900,7 @@
       "Status": [
         "Damage dealt to the player is redirected to the afflicted enemy"
       ],
-      "InternalName": "DT_",
+      "InternalName": "DT_SENTIENT_PUNCTURE",
       "Icon": "DmgMarrowSmall64.png",
       "Types": [
         "Puncture",

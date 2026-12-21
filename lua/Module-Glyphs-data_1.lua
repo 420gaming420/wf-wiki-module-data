@@ -1,4 +1,3 @@
-
 -- Search "-- (Letter)" to jump to the start of sections
 -- TODO:
 --- Run through Types; 563 are "Uncategorized"
@@ -1176,7 +1175,7 @@ return {
 	["Brysko Quarryhunter Glyph - Bright"] = {
 		CodexSecret = true,
 		Description = "A glyph depicting Brysko Quarryhunter on a bright background.",
-		Image = "BryskoMeroeGlyph-Bright.png",
+		Image = "BryskoQuarryhunterGlyph-Bright.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/Warframes/ImageBryskoAltBright",
 		Name = "Brysko Quarryhunter Glyph - Bright",
 		Type = "Warframe - Bright"
@@ -3527,7 +3526,7 @@ return {
 		Image = "EbbtidesLegendaryGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageGlyphLegendaryQuasars",
 		Name = "Ebbtides Legendary Glyph",
-		Type = "Uncategorized"
+		Type = "Legendary"
 	},
 	["Edrick Glyph"] = {
 		CodexSecret = true,
@@ -6831,7 +6830,7 @@ return {
 		Image = "LegendaryArkonisAelirGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLegendaryArkonisAelir",
 		Name = "Legendary ArkonisAelir Glyph",
-		Type = "Creator"
+		Type = "Legendary"
 	},
 	["Legendary Blackdeath Glyph"] = {
 		CodexSecret = true,
@@ -6839,7 +6838,7 @@ return {
 		Image = "LegendaryBlackdeathGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLegendaryBlackdeath",
 		Name = "Legendary Blackdeath Glyph",
-		Type = "Creator"
+		Type = "Legendary"
 	},
 	["Legendary Celestics Glyph"] = {
 		CodexSecret = false,
@@ -6847,7 +6846,7 @@ return {
 		Image = "LegendaryCelesticsGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageGlyphLegendaryCelestics",
 		Name = "Legendary Celestics Glyph",
-		Type = "Uncategorized"
+		Type = "Legendary"
 	},
 	["Legendary Elof Glyph"] = {
 		CodexSecret = true,
@@ -6855,7 +6854,24 @@ return {
 		Image = "LegendaryElofGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLegendaryElof",
 		Name = "Legendary Elof Glyph",
-		Type = "Creator"
+		Type = "Legendary"
+	},
+	["Legendary Elof Glyph II"] = {
+		CodexSecret = true,
+		Description = "Potoo says hi!",
+		Image = "LegendaryElofGlyph2.png",
+		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageLegendaryGlyphElof",
+		Name = "Legendary Elof Glyph II",
+		PromoCode = "POTOOSAYSHI",
+		Type = { "Legendary", "Promo" }
+	},
+	["Legendary Jqmac Glyph"] = {
+		CodexSecret = true,
+		Description = "Resilience derived from mastery, bravest among many.",
+		Image = "LegendaryJqmacGlyph.png",
+		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageLegendaryGlyphJqmac",
+		Name = "Legendary Jqmac Glyph",
+		Type = "Legendary"
 	},
 	["Legendary Kiradien Glyph"] = {
 		CodexSecret = false,
@@ -6863,7 +6879,7 @@ return {
 		Image = "LegendaryKiradienGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageGlyphKiradien",
 		Name = "Legendary Kiradien Glyph",
-		Type = "Uncategorized"
+		Type = "Legendary"
 	},
 	["Legendary LocoCrazy_ Glyph"] = {
 		CodexSecret = false,
@@ -6871,7 +6887,7 @@ return {
 		Image = "LocoCrazy_W14.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageGlyphLocoCrazy",
 		Name = "Legendary LocoCrazy_ Glyph",
-		Type = "Uncategorized"
+		Type = "Legendary"
 	},
 	["Legendary Mattaus Glyph"] = {
 		CodexSecret = false,
@@ -6879,7 +6895,7 @@ return {
 		Image = "LegendaryMattausGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageGlyphMattaus",
 		Name = "Legendary Mattaus Glyph",
-		Type = "Uncategorized"
+		Type = "Legendary"
 	},
 	["Legendary Oculox Glyph"] = {
 		CodexSecret = true,
@@ -6887,7 +6903,7 @@ return {
 		Image = "LegendaryOculoxGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageLegendaryOculox",
 		Name = "Legendary Oculox Glyph",
-		Type = "Creator"
+		Type = "Legendary"
 	},
 	["Leo Doodling Glyph"] = {
 		CodexSecret = true,
@@ -7511,7 +7527,7 @@ return {
 		Image = "Make-A-WishEliGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageGlyphMAWEli",
 		Name = "Make-A-Wish Eli Glyph",
-		Type = "Uncategorized"
+		Type = "Legendary"
 	},
 	["Man In The Wall Community Glyph"] = {
 		CodexSecret = true,
@@ -8056,7 +8072,7 @@ return {
 		Image = "MovemberBaruukCommunityGlyph-Bright.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMovemberBaruukBright",
 		Name = "Movember Baruuk Community Glyph - Bright",
-		Type = "Warframe - Bright"
+		Type = { "Movember", "Seasonal" }
 	},
 	["Movember Baruuk Community Glyph - Dark"] = {
 		CodexSecret = true,
@@ -8064,7 +8080,7 @@ return {
 		Image = "MovemberBaruukCommunityGlyph-Dark.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/FanChannel/AvatarImageMovemberBaruukBW",
 		Name = "Movember Baruuk Community Glyph - Dark",
-		Type = "Warframe - Dark"
+		Type = { "Movember", "Seasonal" }
 	},
 	["Movember Glyph"] = {
 		CodexSecret = true,
@@ -8072,7 +8088,7 @@ return {
 		Image = "MovemberGlyph.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/AvatarImageMovember",
 		Name = "Movember Glyph",
-		Type = "Uncategorized"
+		Type = { "Movember", "Seasonal" }
 	},
 	["Mozetas Glyph"] = {
 		CodexSecret = true,
@@ -13668,7 +13684,7 @@ return {
 		Image = "WolfofSaturnSixGlyph-Bright.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageWolfBright",
 		Name = "Wolf of Saturn Six Glyph - Bright",
-		Type = "Warframe - Bright"
+		Type = "Nightwave"
 	},
 	["Wolf of Saturn Six Glyph - Dark"] = {
 		CodexSecret = true,
@@ -13676,7 +13692,7 @@ return {
 		Image = "WolfofSaturnSixGlyph-Dark.png",
 		InternalName = "/Lotus/Types/StoreItems/AvatarImages/ImageWolfDark",
 		Name = "Wolf of Saturn Six Glyph - Dark",
-		Type = "Warframe - Dark"
+		Type = "Nightwave"
 	},
 	["Woxli Glyph"] = {
 		CodexSecret = true,

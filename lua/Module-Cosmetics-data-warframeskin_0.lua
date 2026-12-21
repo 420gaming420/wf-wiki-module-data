@@ -1,4 +1,3 @@
-
 return {
 	["Amir Gemini Skin"] = {
 		CodexSecret = false,
@@ -64,6 +63,7 @@ return {
 		Introduced = "11",
 		Link = "Ash Immortal Skin",
 		Name = "Ash Immortal Skin",
+		SkinType = "Immortal",
 		Type = "Skin"
 	},
 	["Ash Koga Skin"] = {
@@ -75,6 +75,7 @@ return {
 		Introduced = "19.1",
 		Link = "Ash Koga Skin",
 		Name = "Ash Koga Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Ash Prime Skin"] = {
@@ -108,6 +109,7 @@ return {
 		Introduced = "27.5",
 		Link = "Ash Shroud Skin",
 		Name = "Ash Shroud Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Ash Skin"] = {
@@ -163,6 +165,7 @@ return {
 		Introduced = "24.7",
 		Link = "Atlas Karst Skin",
 		Name = "Atlas Karst Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Atlas Monolith Skin"] = {
@@ -262,6 +265,7 @@ return {
 		Introduced = "18.9",
 		Link = "Banshee Soprana Skin",
 		Name = "Banshee Soprana Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
     ["Banshee Threnodia Skin"] = {
@@ -273,6 +277,7 @@ return {
 		Introduced = "44",
 		Link = "Banshee Threnodia Skin",
 		Name = "Banshee Threnodia Skin",
+		SkinType = "Deluxe",
 		Type = "Skin",
     },
 	["Banshee Voidshell Skin"] = {
@@ -317,6 +322,7 @@ return {
 		Introduced = "33",
 		Link = "Baruuk Doan Skin",
 		Name = "Baruuk Doan Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Baruuk Graxx Skin"] = {
@@ -372,6 +378,7 @@ return {
      	Introduced = "43.5",
      	Link = "Baruuk Shaoshi Skin",
      	Name = "Baruuk Shaoshi Skin",
+		SkinType = "Deluxe",
      	Type = "Skin"
     },
 	["Baruuk Shiraan Skin"] = {
@@ -438,6 +445,7 @@ return {
 		Introduced = "37.0",
 		Link = "Caliban Orfeo Skin",
 		Name = "Caliban Orfeo Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Caliban Prime Skin"] = {
@@ -482,6 +490,7 @@ return {
 		Introduced = "20.1",
 		Link = "Chroma Dynasty Skin",
 		Name = "Chroma Dynasty Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Chroma Graxx Skin"] = {
@@ -570,6 +579,7 @@ return {
 		Introduced = "35.0.11",
 		Link = "Chroma Zunlong Skin",
 		Name = "Chroma Zunlong Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Citrine Aphrodita Skin"] = {
@@ -581,6 +591,7 @@ return {
 		Introduced = "39",
 		Link = "Citrine Aphrodita Skin",
 		Name = "Citrine Aphrodita Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Citrine Prime Skin"] = {
@@ -647,6 +658,7 @@ return {
 		Introduced = "41.1",
 		Link = "Dagath Yfari Skin",
 		Name = "Dagath Yfari Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Dante Skin"] = {
@@ -669,6 +681,7 @@ return {
 		Introduced = "43",
 		Link = "Dante Tytonis Skin",
 		Name = "Dante Tytonis Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Eleanor Gemini Skin"] = {
@@ -757,6 +770,7 @@ return {
 		Introduced = "30.5",
 		Link = "Ember Pyraxis Skin",
 		Name = "Ember Pyraxis Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Ember Skin"] = {
@@ -790,6 +804,7 @@ return {
 		Introduced = "22.2",
 		Link = "Ember Vermillion Skin",
 		Name = "Ember Vermillion Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Ember Voidshell Skin"] = {
@@ -812,6 +827,7 @@ return {
 		Introduced = "26.1",
 		Link = "Equinox Antonym Skin",
 		Name = "Equinox Antonym Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Equinox Divisa Skin"] = {
@@ -944,6 +960,7 @@ return {
 		Introduced = "22.15.1",
 		Link = "Excalibur Dex Skin",
 		Name = "Excalibur Dex Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Excalibur Exaltation Skin"] = {
@@ -1086,6 +1103,7 @@ return {
 		Introduced = "12.6",
 		Link = "Excalibur Proto-Armor Skin",
 		Name = "Excalibur Proto-Armor Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Excalibur Ronin Skin"] = {
@@ -1163,6 +1181,7 @@ return {
 		Introduced = "27",
 		Link = "Excalibur Zato Skin",
 		Name = "Excalibur Zato Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Flare Gemini Skin"] = {
@@ -1240,6 +1259,7 @@ return {
 		Introduced = "19.6",
 		Link = "Frost Harka Skin",
 		Name = "Frost Harka Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Frost Heirloom Skin"] = {
@@ -1372,6 +1392,7 @@ return {
 		Introduced = "29.5",
 		Link = "Gara Kaleida Skin",
 		Name = "Gara Kaleida Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Gara Prime Skin"] = {
@@ -1416,6 +1437,7 @@ return {
 		Introduced = "28",
 		Link = "Garuda Hinsa Skin",
 		Name = "Garuda Hinsa Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Garuda Hinsa Talons Skin"] = {
@@ -1427,6 +1449,7 @@ return {
 		Introduced = "28",
 		Link = "Garuda Hinsa Talons Skin",
 		Name = "Garuda Hinsa Talons Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Garuda Prime Skin"] = {
@@ -1515,6 +1538,7 @@ return {
 		Introduced = "33.5",
 		Link = "Gauss Kresnik Skin",
 		Name = "Gauss Kresnik Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Gauss Moto Skin"] = {
@@ -1526,6 +1550,7 @@ return {
 		Introduced = "42",
 		Link = "Gauss Moto Skin",
 		Name = "Gauss Moto Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Gauss Nitrolyst Skin"] = {
@@ -1581,6 +1606,7 @@ return {
 		Introduced = "31.1.3",
 		Link = "Grendel Nian Skin",
 		Name = "Grendel Nian Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Grendel Prime Skin"] = {
@@ -1614,6 +1640,7 @@ return {
 		Introduced = "42",
 		Link = "Grendel Turbis Skin",
 		Name = "Grendel Turbis Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Grendel Voidshell Skin"] = {
@@ -1669,6 +1696,7 @@ return {
 		Introduced = "38.5",
 		Link = "Gyre Vortengeist Skin",
 		Name = "Gyre Vortengeist Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Harrow Algalyst Skin"] = {
@@ -1735,6 +1763,7 @@ return {
 		Introduced = "25.7",
 		Link = "Harrow Reliquary Skin",
 		Name = "Harrow Reliquary Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Harrow Veles Skin"] = {
@@ -1757,6 +1786,7 @@ return {
 		Introduced = "31.1",
 		Link = "Hildryn Einheri Skin",
 		Name = "Hildryn Einheri Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Hildryn Prime Skin"] = {
@@ -1845,6 +1875,7 @@ return {
 		Introduced = "29",
 		Link = "Hydroid Rakkam Skin",
 		Name = "Hydroid Rakkam Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Hydroid Skin"] = {
@@ -1896,6 +1927,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Sandman/InarosDeluxeSkin",
 		Link = "Inaros Ramses Skin",
 		Name = "Inaros Ramses Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Inaros Skin"] = {
@@ -1976,6 +2008,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Archer/IvaraDeluxeSuit",
 		Link = "Ivara Skathi Skin",
 		Name = "Ivara Skathi Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Ivara Skin"] = {
@@ -2107,6 +2140,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Khora/KhoraDeluxeSuit",
 		Link = "Khora Urushu Skin",
 		Name = "Khora Urushu Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Koumei Skin"] = {
@@ -2128,6 +2162,7 @@ return {
 		Introduced = "45",
 		Link = "Koumei Enshoujo Skin",
 		Name = "Koumei Enshoujo Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Kullervo Skin"] = {
@@ -2148,6 +2183,7 @@ return {
     	InternalName = "/Lotus/Upgrades/Skins/PaxDuviricus/KulervoDeluxeSkin",
     	Link = "Kullervo Apostate Skin",
     	Name = "Kullervo Apostate Skin",
+		SkinType = "Deluxe",
     	Type = "Skin",
     },
     ["Kullervo Ascophilia Skin"] = {
@@ -2189,6 +2225,7 @@ return {
     	InternalName = "/Lotus/Upgrades/Skins/Alchemist/AlchemistDeluxeSuit",
     	Link = "Lavos Khymia Skin",
     	Name = "Lavos Khymia Skin",
+		SkinType = "Deluxe",
     	Type = "Skin",
     },
 	["Lavos Prime Skin"] = {
@@ -2260,6 +2297,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Magician/LimboDeluxeSkin",
 		Link = "Limbo Limina Skin",
 		Name = "Limbo Limina Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Limbo Prime Skin"] = {
@@ -2370,6 +2408,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Loki/LokiDeluxeSuit",
 		Link = "Loki Knave Skin",
 		Name = "Loki Knave Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Loki Kodama Skin"] = {
@@ -2561,6 +2600,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Mag/MagDeluxeSkin",
 		Link = "Mag Pneuma Skin",
 		Name = "Mag Pneuma Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Mag Prime Skin"] = {
@@ -2622,6 +2662,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Yareli/MerulinaDeluxe",
 		Link = "Merulina Pandea Skin",
 		Name = "Merulina Pandea Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Merulina Prime"] = {
@@ -2732,6 +2773,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeArmGunSkin",
 		Link = "Mesa Presidio Regulators Skin",
 		Name = "Mesa Presidio Regulators Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Mesa Presidio Skin"] = {
@@ -2742,6 +2784,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeSkin",
 		Link = "Mesa Presidio Skin",
 		Name = "Mesa Presidio Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Mesa Prime Skin"] = {
@@ -2762,6 +2805,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeV2ArmGunSkin",
 		Link = "Mesa Projectilyst Regulators Skin",
 		Name = "Mesa Projectilyst Regulators Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Mesa Projectilyst Skin"] = {
@@ -2772,6 +2816,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeV2Skin",
 		Link = "Mesa Projectilyst Skin",
 		Name = "Mesa Projectilyst Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Mesa Skin"] = {
@@ -2873,6 +2918,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Harlequin/MirageLunarNewYearSkin",
 		Link = "Mirage Nuwa Skin",
 		Name = "Mirage Nuwa Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Mirage Oneiro Skin"] = {
@@ -2883,6 +2929,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Harlequin/MirageDeluxeSkin",
 		Link = "Mirage Oneiro Skin",
 		Name = "Mirage Oneiro Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Mirage Prime Skin"] = {
@@ -2983,6 +3030,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Necro/NekrosDeluxeSkin",
 		Link = "Nekros Irkalla Skin",
 		Name = "Nekros Irkalla Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Nekros Prime Skin"] = {
@@ -3043,6 +3091,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Nezha/NezhaDeluxeSkin",
 		Link = "Nezha Empyrean Skin",
 		Name = "Nezha Empyrean Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Nezha Prime Skin"] = {
@@ -3113,6 +3162,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Infestation/NidusDeluxeSkin",
 		Link = "Nidus Phryke Skin",
 		Name = "Nidus Phryke Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Nidus Prime Skin"] = {
@@ -3173,6 +3223,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/AntiMatter/NovaDeluxeAoandonSkin",
 		Link = "Nova Aozakura Skin",
 		Name = "Nova Aozakura Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Nova Asuri Skin"] = {
@@ -3183,6 +3234,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/AntiMatter/NovaDeluxeSuit",
 		Link = "Nova Asuri Skin",
 		Name = "Nova Asuri Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Nova Atomica Skin"] = {
@@ -3193,6 +3245,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/AntiMatter/NovaDeluxeIISuit",
 		Link = "Nova Atomica Skin",
 		Name = "Nova Atomica Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Nova Corpra Skin"] = {
@@ -3403,6 +3456,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Jade/NyxNemesisSuit",
 		Link = "Nyx Nemesis Skin",
 		Name = "Nyx Nemesis Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Nyx Pasithea Skin"] = {
@@ -3413,6 +3467,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Jade/NyxDeluxeSuit",
 		Link = "Nyx Pasithea Skin",
 		Name = "Nyx Pasithea Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Nyx Prime Skin"] = {
@@ -3473,6 +3528,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Paladin/PaladinDeluxeSuit",
 		Link = "Oberon Feyarch Skin",
 		Name = "Oberon Feyarch Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Oberon Immortal Skin"] = {
@@ -3563,6 +3619,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Bard/OctaviaDeluxeSkin",
 		Link = "Octavia Maestra Skin",
 		Name = "Octavia Maestra Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Octavia Mandachoralyst Skin"] = {
@@ -3633,6 +3690,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Odalisk/ProteaDeluxeSkin",
 		Link = "Protea Caladrius Skin",
 		Name = "Protea Caladrius Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Protea Immortal Skin"] = {
@@ -3703,6 +3761,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/ConcreteFrame/QorvexDeluxeSkin",
 		Link = "Qorvex Basilica Skin",
 		Name = "Qorvex Basilica Skin",
+		SkinType = "Deluxe",
 		Type = "Skin",
     },
 	["Qorvex Skin"] = {
@@ -3754,6 +3813,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Revenant/RevenantDeluxeSkin",
 		Link = "Revenant Mephisto Skin",
 		Name = "Revenant Mephisto Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Revenant Prime Skin"] = {
@@ -3814,6 +3874,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Rhino/RhinoDeluxeV2Skin",
 		Link = "Rhino Deathwatch Skin",
 		Name = "Rhino Deathwatch Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Rhino Dex Skin"] = {
@@ -3824,6 +3885,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Rhino/RhinoDexSkin",
 		Link = "Rhino Dex Skin",
 		Name = "Rhino Dex Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Rhino Graxx Skin"] = {
@@ -3894,6 +3956,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Rhino/RhinoDeluxeSuit",
 		Link = "Rhino Palatine Skin",
 		Name = "Rhino Palatine Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Rhino Prime Skin"] = {
@@ -4076,6 +4139,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Saryn/SarynDeluxeSuit",
 		Link = "Saryn Orphid Skin",
 		Name = "Saryn Orphid Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Saryn Prime Skin"] = {
@@ -4126,6 +4190,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Saryn/SarynLunarNewYearSkin",
 		Link = "Saryn Yuheng Skin",
 		Name = "Saryn Yuheng Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Sevagoth Ezriel Skin"] = {
@@ -4146,6 +4211,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeShadowClawsSkin",
 		Link = "Sevagoth Glaukus Shadow Claws",
 		Name = "Sevagoth Glaukus Shadow Claws",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Sevagoth Glaukus Shadow Skin"] = {
@@ -4156,6 +4222,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeShadowSkin",
 		Link = "Sevagoth Glaukus Shadow Skin",
 		Name = "Sevagoth Glaukus Shadow Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Sevagoth Glaukus Skin"] = {
@@ -4166,6 +4233,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeSkin",
 		Link = "Sevagoth Glaukus Skin",
 		Name = "Sevagoth Glaukus Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Sevagoth Prime Skin"] = {
@@ -4267,6 +4335,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Hoplite/StyanaxDeluxeSkin",
 		Link = "Styanax Tonatiuh Skin",
 		Name = "Styanax Tonatiuh Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Styanax Voidshell Skin"] = {
@@ -4297,6 +4366,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Fairy/TitaniaDeluxeIISkin",
 		Link = "Titania Donann Skin",
 		Name = "Titania Donann Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Titania Empress Skin"] = {
@@ -4307,6 +4377,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Fairy/TitaniaDeluxeSkin",
 		Link = "Titania Empress Skin",
 		Name = "Titania Empress Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Titania Lympharis Skin"] = {
@@ -4437,6 +4508,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Trinity/TrinityDeluxeSuit",
 		Link = "Trinity Strega Skin",
 		Name = "Trinity Strega Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Uriel Skin"] = {
@@ -4457,6 +4529,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Berserker/ValkyrDeluxeSkin",
 		Link = "Valkyr Carnivex Skin",
 		Name = "Valkyr Carnivex Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Valkyr Delusion Skin"] = {
@@ -4477,6 +4550,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Berserker/BerserkerDeluxeSuit",
 		Link = "Valkyr Gersemi Skin",
 		Name = "Valkyr Gersemi Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Valkyr Graxx Skin"] = {
@@ -4577,6 +4651,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Trapper/VaubanDeluxeSkin",
 		Link = "Vauban Citadel Skin",
 		Name = "Vauban Citadel Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Vauban Graxx Skin"] = {
@@ -4709,6 +4784,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Volt/VoltDeluxeBSkin",
 		Link = "Volt Electrolyst Skin",
 		Name = "Volt Electrolyst Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Volt Fulgursor Skin"] = {
@@ -4779,6 +4855,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Volt/VoltDeluxeSkin",
 		Link = "Volt Proto Skin",
 		Name = "Volt Proto Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Volt Raijin Skin"] = {
@@ -4789,6 +4866,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Volt/VoltDeluxeRaijinSkin",
 		Link = "Volt Raijin Skin",
 		Name = "Volt Raijin Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Volt Skin"] = {
@@ -4859,6 +4937,7 @@ return {
     	InternalName = "/Lotus/Upgrades/Skins/Werewolf/VorunaDeluxeSkin",
     	Link = "Voruna Medeina Skin",
     	Name = "Voruna Medeina Skin",
+		SkinType = "Deluxe",
     	Type = "Skin"
     },
 	["Voruna Voidshell Skin"] = {
@@ -4909,6 +4988,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Wisp/DexWispSkin",
 		Link = "Wisp Dex Skin",
 		Name = "Wisp Dex Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Wisp Graxx Skin"] = {
@@ -4969,6 +5049,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Wisp/WispDeluxeSkin",
 		Link = "Wisp Somnium Skin",
 		Name = "Wisp Somnium Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Wisp Sycorax Skin"] = {
@@ -5039,6 +5120,7 @@ return {
     	InternalName = "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeBSkin",
     	Link = "Wukong Qitian Skin",
     	Name = "Wukong Qitian Skin",
+		SkinType = "Deluxe",
     	Type = "Skin",
     },
 	["Wukong Samadhi Iron Staff Skin"] = {
@@ -5049,6 +5131,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeStaffSkin",
 		Link = "Wukong Samadhi Iron Staff Skin",
 		Name = "Wukong Samadhi Iron Staff Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Wukong Samadhi Skin"] = {
@@ -5059,6 +5142,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeSkin",
 		Link = "Wukong Samadhi Skin",
 		Name = "Wukong Samadhi Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Wukong Skin"] = {
@@ -5099,6 +5183,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/BrokenFrame/XakuDeluxeSkin",
 		Link = "Xaku Kagura Skin",
 		Name = "Xaku Kagura Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Xaku Prime Skin"] = {
@@ -5139,6 +5224,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Yareli/YareliDeluxeSkin",
 		Link = "Yareli Pandea Skin",
 		Name = "Yareli Pandea Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Yareli Prime Skin"] = {
@@ -5179,6 +5265,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Tengu/ZephyrQTCCBodySkin",
 		Link = "Zephyr Conquera Skin",
 		Name = "Zephyr Conquera Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Zephyr Graxx Skin"] = {
@@ -5209,6 +5296,7 @@ return {
 		InternalName = "/Lotus/Upgrades/Skins/Tengu/ZephyrDeluxeSkin",
 		Link = "Zephyr Harrier Skin",
 		Name = "Zephyr Harrier Skin",
+		SkinType = "Deluxe",
 		Type = "Skin"
 	},
 	["Zephyr Immortal Skin"] = {

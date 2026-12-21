@@ -1,0 +1,14 @@
+{
+  "page": "Module:Glyphs",
+  "wiki_timestamp": "2026-12-20T23:05:08Z",
+  "extracted_at": "2026-12-21T08:34:52.709485+00:00",
+  "lua_files": [
+    "Module-Glyphs_0.lua",
+    "Module-Glyphs_1.lua",
+    "Module-Glyphs_2.lua"
+  ],
+  "lua_block_count": 3,
+  "file_size": 2872,
+  "comment_count": 21,
+  "status": "success"
+}

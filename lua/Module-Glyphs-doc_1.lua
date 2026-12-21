@@ -1,0 +1,1 @@
+{{#invoke:Glyphs|buildGlyphGallery|Legendary}}

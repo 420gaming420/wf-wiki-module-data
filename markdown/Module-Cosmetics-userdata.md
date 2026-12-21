@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/userdata"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/userdata"
-wiki_timestamp: "2026-12-10T20:05:05Z"
+wiki_timestamp: "2026-12-20T21:27:15Z"
 ---
 
 **Users** collection maps items to the cosmetics they can equip in the respective cosmetic slot.
@@ -1136,6 +1136,7 @@ return {
 				"Baruuk Peacemaker Helmet",
 				"Baruuk Prime Helmet",
 				"Baruuk Shiraan Helmet",
+				"Baruuk Shaoshi Helmet",
 				"Baruuk Zamariu Helmet",
 			},
 			Skin = {
@@ -1147,6 +1148,7 @@ return {
 				"Baruuk Peacemaker Skin",
 				"Baruuk Prime Skin",
 				"Baruuk Shiraan Skin",
+				"Baruuk Shaoshi Skin",
 				"Baruuk Skin",
 				"Baruuk Zamariu Skin",
 			},
@@ -7738,6 +7740,7 @@ return {
 				"Wukong Mithra Helmet",
 				"Wukong Piercing Eye Helmet",
 				"Wukong Prime Helmet",
+				"Wukong Qitian Helmet",
 				"Wukong Samadhi Helmet",
 				"Wukong Voidshell Helmet",
 				"Wukong Xingzhe Helmet",
@@ -7747,6 +7750,7 @@ return {
 				"Wukong Mithra Skin",
 				"Wukong Piercing Eye Skin",
 				"Wukong Prime Skin",
+				"Wukong Qitian Skin",
 				"Wukong Samadhi Skin",
 				"Wukong Skin",
 				"Wukong Voidshell Skin",
@@ -7857,6 +7861,7 @@ return {
 			Helmet = {
 				"Zephyr Blade of the Lotus Helmet",
 				"Zephyr Cierzo Helmet",
+				"Zephyr Conquera Helmet",
 				"Zephyr Graxx Helmet",
 				"Zephyr Hagoromo Helmet",
 				"Zephyr Harrier Helmet",
@@ -7870,6 +7875,7 @@ return {
 			},
 			Skin = {
 				"Zephyr Blade of the Lotus Skin",
+		        "Zephyr Conquera Skin",
 				"Zephyr Graxx Skin",
 				"Zephyr Hagoromo Skin",
 				"Zephyr Harrier Skin",

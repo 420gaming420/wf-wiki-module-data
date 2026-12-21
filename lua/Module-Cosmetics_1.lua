@@ -68,11 +68,14 @@ function p.buildSkinGallery(frame)
     table.insert(result, "<gallery>")
     for _, skinName in ipairs(skins) do
     	local skinObject = CosmeticData["Cosmetics"][skinName]
-        local line = skinObject and galleryLineTemplate:format( 
+        local SkinType = CosmeticData["Cosmetics"][skinName] and CosmeticData["Cosmetics"][skinName]["SkinType"] or ""
+		local skinTemplateType = frame.args["type"] and mw.text.decode(frame.args["type"]) or "" -- Input param "type" from Template:SkinGallery
+		local line = skinObject and galleryLineTemplate:format( 
         	skinObject.Image, skinObject.Link, skinObject.Name, skinObject.Link, skinObject.Name) or
         	("UnidentifiedItem.png|[[%s]] does not exist in [[Module:Cosmetics/data]]"):format(skinName)
-        table.insert(result, line)
-    end
+        if skinTemplateType ~= "" and string.lower(skinTemplateType) == string.lower(SkinType) then table.insert(result, line) end
+		if skinTemplateType == "" then table.insert(result, line) end
+	end
     table.insert(result, "</gallery>")
 	
 	if (itemType and skins[itemType] ~= nil) then

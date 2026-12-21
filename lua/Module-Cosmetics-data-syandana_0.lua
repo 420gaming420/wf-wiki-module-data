@@ -19,7 +19,6 @@ return {
         Introduced = "18.5",
         Link = "Abrasys Syandana",
         Name = "Abrasys Syandana",
-		MarketPrice = "50",
         Type = "Syandana"
     },
     ["Abrasys Day of the Dead Syandana"] = {

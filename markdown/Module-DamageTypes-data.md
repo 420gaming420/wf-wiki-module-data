@@ -1,7 +1,7 @@
 ---
 title: "Module:DamageTypes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DamageTypes/data"
-wiki_timestamp: "2026-12-13T10:12:56Z"
+wiki_timestamp: "2026-12-20T08:16:13Z"
 ---
 
 ## Contents
@@ -1209,7 +1209,7 @@ local DamageTypes = {
 			DarkModeColor = "#d5d5d5",
 			GlyphImage = "RendGlyph.png",
 			Icon = "IconRend(xWhite).png",
-			InternalName = "PT_",
+			InternalName = "DT_SENTIENT_SLASH",
 			Link = "Damage/Rend Damage",
 			Name = "Rend",
 			Status = { "Increased odds of health orb and energy orb pickups" }
@@ -1443,7 +1443,7 @@ local DamageTypes = {
 			DarkModeColor = "#d5d5d5",
 			GlyphImage = "EssentialBindGlyph.png",
 			Icon = "DmgBindSmall64.png",
-			InternalName = "DT_",
+			InternalName = "DT_SENTIENT_IMPACT",
 			Link = "Damage/Bind Damage",
 			Name = "Bind",
 			--Negatives = { "", "" },
@@ -1649,7 +1649,7 @@ local DamageTypes = {
 			DarkModeColor = "#d5d5d5",
 			GlyphImage = "EssentialMarrowGlyph.png",
 			Icon = "DmgMarrowSmall64.png",
-			InternalName = "DT_",
+			InternalName = "DT_SENTIENT_PUNCTURE",
 			Link = "Damage/Marrow Damage",
 			Name = "Marrow",
 			--Negatives = { "", "" },

@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/syandana"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/syandana"
-wiki_timestamp: "2026-12-18T18:32:44Z"
+wiki_timestamp: "2026-12-20T18:07:50Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/syandana/doc](/w/Module:Cosmetics/data/syandana/doc?action=edit&redlink=1 "Module:Cosmetics/data/syandana/doc (page does not exist)")*
@@ -28,7 +28,6 @@ return {
         Introduced = "18.5",
         Link = "Abrasys Syandana",
         Name = "Abrasys Syandana",
-		MarketPrice = "50",
         Type = "Syandana"
     },
     ["Abrasys Day of the Dead Syandana"] = {

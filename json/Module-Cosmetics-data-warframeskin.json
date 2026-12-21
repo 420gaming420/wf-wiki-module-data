@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-15T21:23:22.038Z"
+    "converted_at": "2026-12-21T08:35:01.131Z"
   },
   "_comments": "",
   "Nyx Athena Skin": {
@@ -29,13 +29,14 @@
     "CodexSecret": false
   },
   "Rhino Dex Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "RhinoDexSkin.png",
     "Description": "A gift from the Lotus to commemorate the eighth anniversary of the first Tenno waking from Cryo stasis.",
     "Link": "Rhino Dex Skin",
+    "ExcludeFromCodex": true,
+    "Image": "RhinoDexSkin.png",
     "Name": "Rhino Dex Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Rhino/RhinoDexSkin",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Saryn Amalgama Skin": {
@@ -120,13 +121,14 @@
     "CodexSecret": false
   },
   "Nova Aozakura Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "NovaAozakuraSkin.png",
     "Description": "Sakura petals float upon the water like stars upon the azure sky.",
     "Link": "Nova Aozakura Skin",
+    "ExcludeFromCodex": false,
+    "Image": "NovaAozakuraSkin.png",
     "Name": "Nova Aozakura Skin",
     "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/NovaDeluxeAoandonSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Yareli Skin": {
@@ -182,13 +184,14 @@
     "CodexSecret": false
   },
   "Styanax Tonatiuh Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "StyanaxTonatiuhSkin.png",
     "Description": "The warrior spirit reincarnates in the image of a god.",
     "Link": "Styanax Tonatiuh Skin",
+    "ExcludeFromCodex": false,
+    "Image": "StyanaxTonatiuhSkin.png",
     "Name": "Styanax Tonatiuh Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Hoplite/StyanaxDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mirage Winter Skin": {
@@ -285,13 +288,14 @@
     "CodexSecret": false
   },
   "Zephyr Conquera Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "ZephyrConqueraSkin.png",
     "Description": "An elegant skin for Zephyr with roseate accents, worn in support of the Quest to Conquer Cancer.",
     "Link": "Zephyr Conquera Skin",
+    "ExcludeFromCodex": false,
+    "Image": "ZephyrConqueraSkin.png",
     "Name": "Zephyr Conquera Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Tengu/ZephyrQTCCBodySkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mesa Heirloom Skin": {
@@ -315,13 +319,14 @@
     "CodexSecret": false
   },
   "Mesa Presidio Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "MesaPresidioSkin.png",
     "Description": "Conquer the unknown with this fortress of exquisite style.",
     "Link": "Mesa Presidio Skin",
+    "ExcludeFromCodex": false,
+    "Image": "MesaPresidioSkin.png",
     "Name": "Mesa Presidio Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Zephyr Skin": {
@@ -377,13 +382,14 @@
     "CodexSecret": false
   },
   "Rhino Palatine Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "RhinoPalatineSkin.png",
     "Description": "Pay homage to warriors of a more chivalrous time with this skin.",
     "Link": "Rhino Palatine Skin",
+    "ExcludeFromCodex": false,
+    "Image": "RhinoPalatineSkin.png",
     "Name": "Rhino Palatine Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Rhino/RhinoDeluxeSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mirage Prime Skin": {
@@ -439,13 +445,14 @@
     "CodexSecret": false
   },
   "Yareli Pandea Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "YareliPandeaSkin.png",
     "Description": "With the fall of the Orokin, Yareli Pandea drifted into the ocean's depths where Hunhow rediscovered her. Now, she ascends to fight once more.",
     "Link": "Yareli Pandea Skin",
+    "ExcludeFromCodex": false,
+    "Image": "YareliPandeaSkin.png",
     "Name": "Yareli Pandea Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Yareli/YareliDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Kullervo Skin": {
@@ -459,6 +466,7 @@
     "CodexSecret": false
   },
   "Excalibur Dex Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "A gift from the Lotus to commemorate the fifth anniversary of the first Tenno waking from Cryo stasis.",
     "Link": "Excalibur Dex Skin",
@@ -573,6 +581,7 @@
     "CodexSecret": false
   },
   "Chroma Zunlong Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "The dragon soars with the wisdom of the ages.",
     "Link": "Chroma Zunlong Skin",
@@ -624,13 +633,14 @@
     "CodexSecret": false
   },
   "Xaku Kagura Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "XakuKaguraSkin.png",
     "Description": "Those who lead a noble life bear the honor of gilded scars.",
     "Link": "Xaku Kagura Skin",
+    "ExcludeFromCodex": false,
+    "Image": "XakuKaguraSkin.png",
     "Name": "Xaku Kagura Skin",
     "InternalName": "/Lotus/Upgrades/Skins/BrokenFrame/XakuDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Ember Prime Skin": {
@@ -760,13 +770,14 @@
     "CodexSecret": false
   },
   "Wukong Samadhi Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "WukongSamadhiSkin.png",
     "Description": "From the cauldron's flame emerges the immortal Wukong Samadhi.",
     "Link": "Wukong Samadhi Skin",
+    "ExcludeFromCodex": false,
+    "Image": "WukongSamadhiSkin.png",
     "Name": "Wukong Samadhi Skin",
     "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Caliban Skin": {
@@ -781,13 +792,14 @@
     "CodexSecret": false
   },
   "Wukong Samadhi Iron Staff Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "WukongSamadhiIronStaffSkin.png",
     "Description": "Iron Staff skin to match the Wukong Samadhi Skin.",
     "Link": "Wukong Samadhi Iron Staff Skin",
+    "ExcludeFromCodex": false,
+    "Image": "WukongSamadhiIronStaffSkin.png",
     "Name": "Wukong Samadhi Iron Staff Skin",
     "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeStaffSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Merulina Prime": {
@@ -801,13 +813,14 @@
     "CodexSecret": false
   },
   "Wukong Qitian Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "WukongQitianSkin.png",
     "Description": "Trickster, warrior, king. Wukong Qitian emerges supreme to claim his rightful title.",
     "Link": "Wukong Qitian Skin",
+    "ExcludeFromCodex": true,
+    "Image": "WukongQitianSkin.png",
     "Name": "Wukong Qitian Skin",
     "InternalName": "/Lotus/Upgrades/Skins/MonkeyKing/WukongDeluxeBSkin",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Vauban Skin": {
@@ -862,6 +875,7 @@
     "CodexSecret": false
   },
   "Hydroid Rakkam Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Flowing finery that allows ease of movement in the heat of battle.\r\n\r\nAlso includes the Burangara Longcoat auxiliary attachment for Hydroid.",
     "Link": "Hydroid Rakkam Skin",
@@ -883,6 +897,7 @@
     "CodexSecret": false
   },
   "Hildryn Einheri Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Descend from on high as the legend that Hildryn truly is. A skin that ensures her legend will echo down the ages. Strength and glory!",
     "Link": "Hildryn Einheri Skin",
@@ -996,13 +1011,14 @@
     "CodexSecret": false
   },
   "Rhino Deathwatch Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "RhinoDeathwatchSkin.png",
     "Description": "Become a harbinger of death.\r\n\r\nIncludes the Rhino Deathwatch Wings auxiliary attachment and Agile and Noble animation sets.",
     "Link": "Rhino Deathwatch Skin",
+    "ExcludeFromCodex": false,
+    "Image": "RhinoDeathwatchSkin.png",
     "Name": "Rhino Deathwatch Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Rhino/RhinoDeluxeV2Skin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Rhino Skin": {
@@ -1048,13 +1064,14 @@
     "CodexSecret": false
   },
   "Wisp Dex Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "WispDexSkin.png",
     "Description": "Open the gate to Tenno history with this commemorative skin for Wisp.",
     "Link": "Wisp Dex Skin",
+    "ExcludeFromCodex": false,
+    "Image": "WispDexSkin.png",
     "Name": "Wisp Dex Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Wisp/DexWispSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Loki Verv Skin": {
@@ -1183,16 +1200,18 @@
     "CodexSecret": false
   },
   "Nezha Empyrean Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "NezhaEmpyreanSkin.png",
     "Description": "Descend from the heavens like a burning star to smite all challengers.",
     "Link": "Nezha Empyrean Skin",
+    "ExcludeFromCodex": false,
+    "Image": "NezhaEmpyreanSkin.png",
     "Name": "Nezha Empyrean Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Nezha/NezhaDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Atlas Karst Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "To move a mountain, become the mountain. Embody the tectonic power of Atlas with this landmark skin.",
     "Link": "Atlas Karst Skin",
@@ -1224,13 +1243,14 @@
     "CodexSecret": false
   },
   "Voruna Medeina Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "VorunaMedeinaSkin.png",
     "Description": "Voruna appears as a glorious forest goddess, loyal wolves comprising her graceful armor. The savage huntress is also a protector of the innocent, revered by those unjustly hunted.",
     "Link": "Voruna Medeina Skin",
+    "ExcludeFromCodex": false,
+    "Image": "VorunaMedeinaSkin.png",
     "Name": "Voruna Medeina Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Werewolf/VorunaDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mesa Insomnia Skin": {
@@ -1367,6 +1387,7 @@
     "CodexSecret": false
   },
   "Baruuk Doan Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Draw on your inner strength through contemplation.",
     "Link": "Baruuk Doan Skin",
@@ -1513,6 +1534,7 @@
     "CodexSecret": false
   },
   "Gauss Kresnik Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Fire courses through Gauss Kresnik. Gain momentum with his thermal energy.",
     "Link": "Gauss Kresnik Skin",
@@ -1554,16 +1576,18 @@
     "CodexSecret": false
   },
   "Lavos Khymia Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "LavosKhymiaSkin.png",
     "Description": "The master of transmutation embraces the process that made him, imbued with the volatile quintessence of alchemy.",
     "Link": "Lavos Khymia Skin",
+    "ExcludeFromCodex": false,
+    "Image": "LavosKhymiaSkin.png",
     "Name": "Lavos Khymia Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Alchemist/AlchemistDeluxeSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Chroma Dynasty Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Behold, a new elemental king.",
     "Link": "Chroma Dynasty Skin",
@@ -1616,13 +1640,14 @@
     "CodexSecret": false
   },
   "Khora Urushu Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "KhoraUrushuSkin.png",
     "Description": "Personify the avenging spirit of the forest in armor flowering with deadly blooms.",
     "Link": "Khora Urushu Skin",
+    "ExcludeFromCodex": false,
+    "Image": "KhoraUrushuSkin.png",
     "Name": "Khora Urushu Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Khora/KhoraDeluxeSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Jade Skin": {
@@ -1668,13 +1693,14 @@
     "CodexSecret": false
   },
   "Volt Electrolyst Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "VoltElectrolystSkin.png",
     "Description": "Volt as he would have been, had the Sentients created him.",
     "Link": "Volt Electrolyst Skin",
+    "ExcludeFromCodex": false,
+    "Image": "VoltElectrolystSkin.png",
     "Name": "Volt Electrolyst Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltDeluxeBSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Ash Tsukuyomi Skin": {
@@ -1762,13 +1788,14 @@
     "CodexSecret": true
   },
   "Wisp Somnium Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "WispSomniumSkin.png",
     "Description": "A vision from the aether.",
     "Link": "Wisp Somnium Skin",
+    "ExcludeFromCodex": false,
+    "Image": "WispSomniumSkin.png",
     "Name": "Wisp Somnium Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Wisp/WispDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Saryn Napellus Skin": {
@@ -1812,6 +1839,7 @@
     "CodexSecret": false
   },
   "Equinox Antonym Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Few things are more destructive than a secret. Unleash your opposite with this skin for Equinox.",
     "Link": "Equinox Antonym Skin",
@@ -1833,13 +1861,14 @@
     "CodexSecret": false
   },
   "Vauban Citadel Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "VaubanCitadelSkin.png",
     "Description": "A fortress of ingenuity and style.",
     "Link": "Vauban Citadel Skin",
+    "ExcludeFromCodex": false,
+    "Image": "VaubanCitadelSkin.png",
     "Name": "Vauban Citadel Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Trapper/VaubanDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Ash Skin": {
@@ -1874,13 +1903,14 @@
     "CodexSecret": false
   },
   "Sevagoth Glaukus Shadow Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "SevagothGlaukusShadowSkin.png",
     "Description": "Rail agents told of the legendary battle between Sevagoth Glaukus and Hydroid Rakkam. Agents looked on as the pair disappeared into the Void, locked in combat. Nobody knows how much of the old railer's tale is true.",
     "Link": "Sevagoth Glaukus Shadow Skin",
+    "ExcludeFromCodex": false,
+    "Image": "SevagothGlaukusShadowSkin.png",
     "Name": "Sevagoth Glaukus Shadow Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeShadowSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Valkyr Leonessa Skin": {
@@ -1894,13 +1924,14 @@
     "CodexSecret": false
   },
   "Volt Proto Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "VoltProtoSkin.png",
     "Description": "Delve into the past with this experimental prototype skin for Volt.",
     "Link": "Volt Proto Skin",
+    "ExcludeFromCodex": false,
+    "Image": "VoltProtoSkin.png",
     "Name": "Volt Proto Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Atlas Prime Skin": {
@@ -1968,13 +1999,14 @@
     "CodexSecret": false
   },
   "Valkyr Gersemi Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "ValkyrGersemiSkin.png",
     "Description": "Before Alad V, before the experiments, there was Gersemi Valkyr. \r\n\r\n*Valkyr not included.",
     "Link": "Valkyr Gersemi Skin",
+    "ExcludeFromCodex": false,
+    "Image": "ValkyrGersemiSkin.png",
     "Name": "Valkyr Gersemi Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Berserker/BerserkerDeluxeSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Baruuk Shiraan Skin": {
@@ -2010,13 +2042,14 @@
     "CodexSecret": false
   },
   "Trinity Strega Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "TrinityStregaSkin.png",
     "Description": "Embrace the dark power that swirls through this Trinity skin.",
     "Link": "Trinity Strega Skin",
+    "ExcludeFromCodex": false,
+    "Image": "TrinityStregaSkin.png",
     "Name": "Trinity Strega Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Trinity/TrinityDeluxeSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mirage Voidshell Skin": {
@@ -2030,6 +2063,7 @@
     "CodexSecret": false
   },
   "Dagath Yfari Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Dagath Yfari alights with ghostly flames. Her phantom cavalry also assumes a new and macabre aspect, their haunting visitation betiding woe for those who unwisely turn them away.",
     "Link": "Dagath Yfari Skin",
@@ -2052,16 +2086,18 @@
     "CodexSecret": false
   },
   "Nova Atomica Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "NovaAtomicaSkin.png",
     "Description": "A crucible of reactive energy harnessed within a streamlined facade.",
     "Link": "Nova Atomica Skin",
+    "ExcludeFromCodex": false,
+    "Image": "NovaAtomicaSkin.png",
     "Name": "Nova Atomica Skin",
     "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/NovaDeluxeIISuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Harrow Reliquary Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Harrow's twilight heart pulses within the sacred casket of a body reinvented. A shattered being bound by void and will.",
     "Link": "Harrow Reliquary Skin",
@@ -2383,6 +2419,7 @@
     "CodexSecret": false
   },
   "Baruuk Shaoshi Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Fear the gaze of Baruuk Shaoshi’s mystic eye. His martial mastery, honed over long ages of defending sacred ground, is once again brought to bear against all enemies of peace.",
     "Link": "Baruuk Shaoshi Skin",
@@ -2557,6 +2594,7 @@
     "CodexSecret": false
   },
   "Excalibur Proto-Armor Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Discovering the precise nature of this recently uncovered armored prototype has proved elusive. Initial attempts at dating point to ancient origins, perhaps even predating Orokin Empire. \r\n\r\n*Excalibur not included.",
     "Link": "Excalibur Proto-Armor Skin",
@@ -2598,6 +2636,7 @@
     "CodexSecret": false
   },
   "Frost Harka Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "From winter’s forest a dark warrior emerges to protect his flock.",
     "Link": "Frost Harka Skin",
@@ -2630,13 +2669,14 @@
     "CodexSecret": false
   },
   "Sevagoth Glaukus Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "SevagothGlaukusSkin.png",
     "Description": "Rail agents told of the legendary battle between Sevagoth Glaukus and Hydroid Rakkam. Agents looked on as the pair disappeared into the Void, locked in combat. Nobody knows how much of the old railer's tale is true.\r\n\r\nThis skin features a custom Tombstone and Sevagoth's Lullaby, a custom song that plays for Sevagoth's Shadow.",
     "Link": "Sevagoth Glaukus Skin",
+    "ExcludeFromCodex": false,
+    "Image": "SevagothGlaukusSkin.png",
     "Name": "Sevagoth Glaukus Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Valkyr Mithra Skin": {
@@ -2650,23 +2690,25 @@
     "CodexSecret": false
   },
   "Sevagoth Glaukus Shadow Claws": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "SevagothGlaukusShadowClaws.png",
     "Description": "The signature claws of Sevagoth Glaukus' Shadow.",
     "Link": "Sevagoth Glaukus Shadow Claws",
+    "ExcludeFromCodex": true,
+    "Image": "SevagothGlaukusShadowClaws.png",
     "Name": "Sevagoth Glaukus Shadow Claws",
     "InternalName": "/Lotus/Upgrades/Skins/Wraith/SevagothDeluxeShadowClawsSkin",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Loki Knave Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "LokiKnaveSkin.png",
     "Description": "A new guise for an old trickster.",
     "Link": "Loki Knave Skin",
+    "ExcludeFromCodex": false,
+    "Image": "LokiKnaveSkin.png",
     "Name": "Loki Knave Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Loki/LokiDeluxeSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Sevagoth Ezriel Skin": {
@@ -2680,13 +2722,14 @@
     "CodexSecret": false
   },
   "Saryn Yuheng Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "SarynYuhengSkin.png",
     "Description": "Take on the look of a moon goddess to celebrate Lunar Renewal.",
     "Link": "Saryn Yuheng Skin",
+    "ExcludeFromCodex": false,
+    "Image": "SarynYuhengSkin.png",
     "Name": "Saryn Yuheng Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Saryn/SarynLunarNewYearSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mirage Skin": {
@@ -2741,13 +2784,14 @@
     "CodexSecret": false
   },
   "Saryn Orphid Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "SarynOrphidSkin.png",
     "Description": "Bloom into a beautiful yet deadly agent of the Lotus.",
     "Link": "Saryn Orphid Skin",
+    "ExcludeFromCodex": false,
+    "Image": "SarynOrphidSkin.png",
     "Name": "Saryn Orphid Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Saryn/SarynDeluxeSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Saryn Night Hunter Skin": {
@@ -2928,6 +2972,7 @@
     "CodexSecret": false
   },
   "Ember Vermillion Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "From the ashes of battle a flamboyant new Ember rises.",
     "Link": "Ember Vermillion Skin",
@@ -2960,6 +3005,7 @@
     "CodexSecret": false
   },
   "Banshee Threnodia Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Banshee Threnodia's stark visage is an inexorable omen of death. Her mournful apparition brings despair to the wicked, her song the dirge of defeat.",
     "Link": "Banshee Threnodia Skin",
@@ -3022,13 +3068,14 @@
     "CodexSecret": false
   },
   "Nidus Phryke Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "NidusPhrykeSkin.png",
     "Description": "From the depths of pestilence, a new horror emerges.",
     "Link": "Nidus Phryke Skin",
+    "ExcludeFromCodex": false,
+    "Image": "NidusPhrykeSkin.png",
     "Name": "Nidus Phryke Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Infestation/NidusDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Valkyr Immortal Skin": {
@@ -3206,13 +3253,14 @@
     "CodexSecret": false
   },
   "Qorvex Basilica Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "QorvexBasilicaSkin.png",
     "Description": "Avert the gaze of evildoers with the intricately carved spires of Qorvex Basilica. His grim shadow is a symbol of protection for his allies.",
     "Link": "Qorvex Basilica Skin",
+    "ExcludeFromCodex": true,
+    "Image": "QorvexBasilicaSkin.png",
     "Name": "Qorvex Basilica Skin",
     "InternalName": "/Lotus/Upgrades/Skins/ConcreteFrame/QorvexDeluxeSkin",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Jade Coven Skin": {
@@ -3236,13 +3284,14 @@
     "CodexSecret": false
   },
   "Protea Caladrius Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "ProteaCaladriusSkin.png",
     "Description": "Take command. Eliminate your adversaries. Restore order.",
     "Link": "Protea Caladrius Skin",
+    "ExcludeFromCodex": false,
+    "Image": "ProteaCaladriusSkin.png",
     "Name": "Protea Caladrius Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Odalisk/ProteaDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Orion Skin": {
@@ -3266,6 +3315,7 @@
     "CodexSecret": false
   },
   "Ash Immortal Skin": {
+    "SkinType": "Immortal",
     "Type": "Skin",
     "Description": "The Immortal skin for the Ash Warframe.",
     "Link": "Ash Immortal Skin",
@@ -3339,6 +3389,7 @@
     "CodexSecret": false
   },
   "Grendel Nian Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "On Lunar Renewal, Grendel takes the form of the beast from below and comes out to stuff his greedy belly.",
     "Link": "Grendel Nian Skin",
@@ -3381,13 +3432,14 @@
     "CodexSecret": false
   },
   "Octavia Maestra Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "OctaviaMaestraSkin.png",
     "Description": "Get ready for an encore with this reprise to Octavia’s concerto of mayhem. The audience awaits their Maestra.",
     "Link": "Octavia Maestra Skin",
+    "ExcludeFromCodex": true,
+    "Image": "OctaviaMaestraSkin.png",
     "Name": "Octavia Maestra Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Bard/OctaviaDeluxeSkin",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Mesa Devil Ranger Skin": {
@@ -3401,6 +3453,7 @@
     "CodexSecret": false
   },
   "Citrine Aphrodita Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Embrace the eternal bond between love and war with Citrine Aphrodita. There are no roses without thorns.",
     "Link": "Citrine Aphrodita Skin",
@@ -3412,13 +3465,14 @@
     "CodexSecret": false
   },
   "Mesa Projectilyst Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "MesaProjectilystSkin.png",
     "Description": "Mesa reimagined as the Sentients would have designed her.",
     "Link": "Mesa Projectilyst Skin",
+    "ExcludeFromCodex": false,
+    "Image": "MesaProjectilystSkin.png",
     "Name": "Mesa Projectilyst Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeV2Skin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Khora Miyabi Skin": {
@@ -3514,6 +3568,7 @@
     "CodexSecret": false
   },
   "Garuda Hinsa Talons Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Garuda Hinsa's signature talons.",
     "Link": "Garuda Hinsa Talons Skin",
@@ -3567,13 +3622,14 @@
     "CodexSecret": false
   },
   "Oberon Feyarch Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "OberonFeyarchSkin.png",
     "Description": "Emerge from the darkened forest with this gnarled old soul.",
     "Link": "Oberon Feyarch Skin",
+    "ExcludeFromCodex": false,
+    "Image": "OberonFeyarchSkin.png",
     "Name": "Oberon Feyarch Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Paladin/PaladinDeluxeSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Hydroid Skin": {
@@ -3652,6 +3708,7 @@
     "CodexSecret": true
   },
   "Ash Shroud Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Where once was fire is now cold resolve. A signature look for a prestige killer.",
     "Link": "Ash Shroud Skin",
@@ -3704,23 +3761,25 @@
     "CodexSecret": false
   },
   "Nyx Pasithea Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "NyxPasitheaSkin.png",
     "Description": "Perception is reality; control it with style and decadence.",
     "Link": "Nyx Pasithea Skin",
+    "ExcludeFromCodex": false,
+    "Image": "NyxPasitheaSkin.png",
     "Name": "Nyx Pasithea Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Jade/NyxDeluxeSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mirage Nuwa Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "MirageNuwaSkin.png",
     "Description": "Embody the essence of creation and restoration with this divine, serpentine look.",
     "Link": "Mirage Nuwa Skin",
+    "ExcludeFromCodex": true,
+    "Image": "MirageNuwaSkin.png",
     "Name": "Mirage Nuwa Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Harlequin/MirageLunarNewYearSkin",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Harrow Prime Skin": {
@@ -3735,13 +3794,14 @@
     "CodexSecret": false
   },
   "Valkyr Carnivex Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "ValkyrCarnivexSkin.png",
     "Description": "This beautifully brutal design will compliment any blood on your knuckles.",
     "Link": "Valkyr Carnivex Skin",
+    "ExcludeFromCodex": false,
+    "Image": "ValkyrCarnivexSkin.png",
     "Name": "Valkyr Carnivex Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Berserker/ValkyrDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Nyx Carnifex Skin": {
@@ -3755,6 +3815,7 @@
     "CodexSecret": false
   },
   "Gauss Moto Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Become a kinetic blur with the turbocharged Gauss Moto. What cannot be hit cannot be killed.",
     "Link": "Gauss Moto Skin",
@@ -3858,6 +3919,7 @@
     "CodexSecret": false
   },
   "Ash Koga Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Emerge from the dark smoke of battle as a new vision of the master spy.",
     "Link": "Ash Koga Skin",
@@ -3910,13 +3972,14 @@
     "CodexSecret": false
   },
   "Volt Raijin Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "VoltRaijinSkin.png",
     "Description": "Embody the chaos between life-giving storms and calamitous lightning.",
     "Link": "Volt Raijin Skin",
+    "ExcludeFromCodex": false,
+    "Image": "VoltRaijinSkin.png",
     "Name": "Volt Raijin Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Volt/VoltDeluxeRaijinSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mirage Immortal Skin": {
@@ -3940,6 +4003,7 @@
     "CodexSecret": false
   },
   "Gyre Vortengeist Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Garb the electrical dancer in a form evoking the valves and cables of years past, when science was wild and dangerous.",
     "Link": "Gyre Vortengeist Skin",
@@ -4012,6 +4076,7 @@
     "CodexSecret": false
   },
   "Koumei Enshoujo Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Dance with chaos and pluck the strings of fortune. Koumei Enshoujo navigates the vagaries of fate with impeccable flair.",
     "Link": "Koumei Enshoujo Skin",
@@ -4033,13 +4098,14 @@
     "CodexSecret": false
   },
   "Ivara Skathi Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "IvaraSkathiSkin.png",
     "Description": "From the darkest forest, a striking new huntress takes aim.",
     "Link": "Ivara Skathi Skin",
+    "ExcludeFromCodex": false,
+    "Image": "IvaraSkathiSkin.png",
     "Name": "Ivara Skathi Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Archer/IvaraDeluxeSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Nekros Prime Skin": {
@@ -4085,13 +4151,14 @@
     "CodexSecret": false
   },
   "Mag Pneuma Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "MagPneumaSkin.png",
     "Description": "Breathe new life into Mag with her lavish new form.",
     "Link": "Mag Pneuma Skin",
+    "ExcludeFromCodex": false,
+    "Image": "MagPneumaSkin.png",
     "Name": "Mag Pneuma Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Mag/MagDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Nekros Graxx Skin": {
@@ -4158,13 +4225,14 @@
     "CodexSecret": false
   },
   "Nova Asuri Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "NovaAsuriSkin.png",
     "Description": "Ascend and become the legendary many-armed warrior of Asuri.",
     "Link": "Nova Asuri Skin",
+    "ExcludeFromCodex": false,
+    "Image": "NovaAsuriSkin.png",
     "Name": "Nova Asuri Skin",
     "InternalName": "/Lotus/Upgrades/Skins/AntiMatter/NovaDeluxeSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mirage Morgaine Skin": {
@@ -4229,23 +4297,25 @@
     "CodexSecret": true
   },
   "Mesa Projectilyst Regulators Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "MesaProjectilystRegulatorsSkin.png",
     "Description": "Regulator skins to match the Mesa Projectilyst Skin.",
     "Link": "Mesa Projectilyst Regulators Skin",
+    "ExcludeFromCodex": true,
+    "Image": "MesaProjectilystRegulatorsSkin.png",
     "Name": "Mesa Projectilyst Regulators Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeV2ArmGunSkin",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Zephyr Harrier Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "ZephyrHarrierSkin.png",
     "Description": "Ride the skies in breathtaking, windswept style.",
     "Link": "Zephyr Harrier Skin",
+    "ExcludeFromCodex": false,
+    "Image": "ZephyrHarrierSkin.png",
     "Name": "Zephyr Harrier Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Tengu/ZephyrDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Excalibur Exaltation Skin": {
@@ -4260,13 +4330,14 @@
     "CodexSecret": false
   },
   "Titania Empress Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "TitaniaEmpressSkin.png",
     "Description": "Ascend in regal splendour with this skin for Titania.",
     "Link": "Titania Empress Skin",
+    "ExcludeFromCodex": false,
+    "Image": "TitaniaEmpressSkin.png",
     "Name": "Titania Empress Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Fairy/TitaniaDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Eleanor Gemini Skin": {
@@ -4301,6 +4372,7 @@
     "CodexSecret": false
   },
   "Banshee Soprana Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Sleek and stylish, Banshee Soprana sings a song of devastation.",
     "Link": "Banshee Soprana Skin",
@@ -4354,13 +4426,14 @@
     "CodexSecret": false
   },
   "Merulina Pandea Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "MerulinaPandeaDomestikDrone.png",
     "Description": "Call upon Yareli Pandea’s faithful companion.",
     "Link": "Merulina Pandea Skin",
+    "ExcludeFromCodex": false,
+    "Image": "MerulinaPandeaDomestikDrone.png",
     "Name": "Merulina Pandea Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Yareli/MerulinaDeluxe",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Gyre Kuvael Monarch Skin": {
@@ -4459,13 +4532,14 @@
     "CodexSecret": false
   },
   "Nekros Irkalla Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "NekrosIrkallaSkin.png",
     "Description": "A specter of destruction, Nekros breaks free of the underworld with this haunting skin.",
     "Link": "Nekros Irkalla Skin",
+    "ExcludeFromCodex": false,
+    "Image": "NekrosIrkallaSkin.png",
     "Name": "Nekros Irkalla Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Necro/NekrosDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mag Opal Skin": {
@@ -4489,6 +4563,7 @@
     "CodexSecret": false
   },
   "Ember Pyraxis Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Ember refined to her most searing elemental form, the primordial flame.",
     "Link": "Ember Pyraxis Skin",
@@ -4543,13 +4618,14 @@
     "CodexSecret": false
   },
   "Mesa Presidio Regulators Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "MesaPresidioRegulatorsSkin.png",
     "Description": "Regulator skins to match the Mesa Presidio Skin.",
     "Link": "Mesa Presidio Regulators Skin",
+    "ExcludeFromCodex": true,
+    "Image": "MesaPresidioRegulatorsSkin.png",
     "Name": "Mesa Presidio Regulators Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Cowgirl/MesaDeluxeArmGunSkin",
-    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Zephyr Immortal Skin": {
@@ -4584,6 +4660,7 @@
     "CodexSecret": false
   },
   "Caliban Orfeo Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Venture boldly into the Otherworld. None shall defeat the one who shows honor in the face of adversity and courage in the face of death.",
     "Link": "Caliban Orfeo Skin",
@@ -4647,13 +4724,14 @@
     "CodexSecret": false
   },
   "Inaros Ramses Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "InarosRamsesSkin.png",
     "Description": "A god among mortals. A king among Warframes. Ascend the throne and become Inaros Ramses.",
     "Link": "Inaros Ramses Skin",
+    "ExcludeFromCodex": false,
+    "Image": "InarosRamsesSkin.png",
     "Name": "Inaros Ramses Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Sandman/InarosDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Revenant Ahriman Skin": {
@@ -4699,13 +4777,14 @@
     "CodexSecret": false
   },
   "Limbo Limina Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "LimboLiminaSkin.png",
     "Description": "War-garb for the liminal; a new form for the in-between.",
     "Link": "Limbo Limina Skin",
+    "ExcludeFromCodex": false,
+    "Image": "LimboLiminaSkin.png",
     "Name": "Limbo Limina Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Magician/LimboDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Limbo Graxx Skin": {
@@ -4751,13 +4830,14 @@
     "CodexSecret": false
   },
   "Nyx Nemesis Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "NyxNemesisSkin.png",
     "Description": "A striking armor design of unknown origin. Extensive scans of the Orokin record reveal nothing.\r\n\r\n*Nyx not included.",
     "Link": "Nyx Nemesis Skin",
+    "ExcludeFromCodex": false,
+    "Image": "NyxNemesisSkin.png",
     "Name": "Nyx Nemesis Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Jade/NyxNemesisSuit",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Ember Ignition Skin": {
@@ -4772,6 +4852,7 @@
     "CodexSecret": false
   },
   "Grendel Turbis Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Beware the howling maw. The imposing silhouette of Grendel Turbis inspires gnawing dread with the opening of his ventral hatch.",
     "Link": "Grendel Turbis Skin",
@@ -4848,13 +4929,14 @@
     "CodexSecret": false
   },
   "Kullervo Apostate Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "KullervoApostateSkin.png",
     "Description": "The eternal outcast has nothing left to fear. Kullervo embodies rebellion and the will to endure whatever the oppressor can dish out.",
     "Link": "Kullervo Apostate Skin",
+    "ExcludeFromCodex": false,
+    "Image": "KullervoApostateSkin.png",
     "Name": "Kullervo Apostate Skin",
     "InternalName": "/Lotus/Upgrades/Skins/PaxDuviricus/KulervoDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Mag Heirloom Skin": {
@@ -4954,13 +5036,14 @@
     "CodexSecret": false
   },
   "Titania Donann Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "TitaniaDonannSkin.png",
     "Description": "Dream of a deadly night's flight.",
     "Link": "Titania Donann Skin",
+    "ExcludeFromCodex": false,
+    "Image": "TitaniaDonannSkin.png",
     "Name": "Titania Donann Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Fairy/TitaniaDeluxeIISkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Nekros Skin": {
@@ -5035,6 +5118,7 @@
     "CodexSecret": false
   },
   "Dante Tytonis Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Knowledge glides on dark wings, silent and sure. Dante Tytonis knows wisdom is power.",
     "Link": "Dante Tytonis Skin",
@@ -5109,6 +5193,7 @@
     "CodexSecret": false
   },
   "Garuda Hinsa Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "The ceremonial dress of a spirit for whom violence is a sacrament.",
     "Link": "Garuda Hinsa Skin",
@@ -5131,6 +5216,7 @@
     "CodexSecret": false
   },
   "Gara Kaleida Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "Walk in fractured beauty amid a dance of light, color, and razor edges.",
     "Link": "Gara Kaleida Skin",
@@ -5142,13 +5228,14 @@
     "CodexSecret": false
   },
   "Mirage Oneiro Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "MirageOneiroSkin.png",
     "Description": "Dance through dark dreams with this mischievous, Harlequin-inspired deluxe skin. ",
     "Link": "Mirage Oneiro Skin",
+    "ExcludeFromCodex": false,
+    "Image": "MirageOneiroSkin.png",
     "Name": "Mirage Oneiro Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Harlequin/MirageDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Ember Voidshell Skin": {
@@ -5163,13 +5250,14 @@
     "CodexSecret": false
   },
   "Revenant Mephisto Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
-    "Image": "RevenantMephistoSkin.png",
     "Description": "Embrace Revenant's hybrid nature with a bold new form and dwell in the eternal twilight between realms.",
     "Link": "Revenant Mephisto Skin",
+    "ExcludeFromCodex": false,
+    "Image": "RevenantMephistoSkin.png",
     "Name": "Revenant Mephisto Skin",
     "InternalName": "/Lotus/Upgrades/Skins/Revenant/RevenantDeluxeSkin",
-    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Frost Grost Skin": {
@@ -5195,6 +5283,7 @@
     "CodexSecret": false
   },
   "Excalibur Zato Skin": {
+    "SkinType": "Deluxe",
     "Type": "Skin",
     "Description": "He who has nothing to lose is truly free. This skin for Excalibur embodies the nomadic, unbowed spirit of those who call every world home.",
     "Link": "Excalibur Zato Skin",
