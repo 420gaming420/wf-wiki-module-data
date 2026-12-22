@@ -2,7 +2,7 @@ return {
 	["Anarch Arcus"] = {
 		General = {
 			CodexSecret = true,
-			Description = "A member of the separatist Dax Anarch faction. It was not uncommon to witness Dax rangers supporting Tenno as they first leanrt to control their Warframes, filling in offensive gaps with precise aim.",
+			Description = "A member of the separatist Dax Anarch faction. It was not uncommon to witness Dax rangers supporting Tenno as they first learnt to control their Warframes, filling in offensive gaps with precise aim.",
 			Faction = "Anarchs",
 			Image = "AnarchArcus.png",
 			InternalName = "/Lotus/Types/Enemies/Tau/Dax/TauDaxArcher/AnarchTauDaxArcherAgent",

@@ -1,7 +1,7 @@
 ---
 title: "Module:DamageTypes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DamageTypes/data"
-wiki_timestamp: "2026-12-20T08:16:13Z"
+wiki_timestamp: "2026-12-22T03:51:42Z"
 ---
 
 ## Contents
@@ -852,17 +852,17 @@ local DamageTypes = {
 			Name = "Countered",
 			Status = { "(Duviri) Opens enemy up to a counter-finisher" }
 		},
-		Bind = {
+		["Bind Vortex"] = {
 			Color = "#5d5d5d",
 			CSSBackgroundColorClass = "var(--dt-default-background-color)",
 			CSSBorderColorClass = "var(--dt-default-border-color)",
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
-			GlyphImage = "BindGlyph.png",
-			Icon = "IconBind(xWhite).png",
-			InternalName = "PT_",
+			GlyphImage = "EssentialBindGlyph.png",
+			Icon = "DmgBindSmall64.png",
+			InternalName = "PT_SENTIENT_IMPACT",
 			Link = "Damage/Bind Damage",
-			Name = "Bind",
+			Name = "Bind Vortex",
 			Status = { "Killed enemies pull in other enemies within 5 meters" }
 		},
 		Blind = {
@@ -1139,17 +1139,17 @@ local DamageTypes = {
 			Name = "Lifted",
 			Status = { "Immobilized in mid-air" }
 		},
-		Marrow = {
+		["Damage Link"] = {
 			Color = "#5d5d5d",
 			CSSBackgroundColorClass = "var(--dt-default-background-color)",
 			CSSBorderColorClass = "var(--dt-default-border-color)",
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
-			GlyphImage = "MarrowGlyph.png",
-			Icon = "IconMarrow(xWhite).png",
-			InternalName = "PT_",
+			GlyphImage = "EssentialMarrowGlyph.png",
+			Icon = "DmgMarrowSmall64.png",
+			InternalName = "PT_SENTIENT_PUNCTURE",
 			Link = "Damage/Marrow Damage",
-			Name = "Marrow",
+			Name = "Damage Link",
 			Status = { "Damage dealt to the player is redirected to the afflicted enemy" }
 		},
 		Microwave = {
@@ -1201,17 +1201,17 @@ local DamageTypes = {
 			Name = "Ragdoll",
 			Status = { "Ragdolls the enemy" }
 		},
-		Rend = {
+		["Orb Harvest"] = {
 			Color = "#5d5d5d",
 			CSSBackgroundColorClass = "var(--dt-default-background-color)",
 			CSSBorderColorClass = "var(--dt-default-border-color)",
 			CSSTextColorClass = "var(--dt-default-text-color)",
 			DarkModeColor = "#d5d5d5",
-			GlyphImage = "RendGlyph.png",
-			Icon = "IconRend(xWhite).png",
-			InternalName = "DT_SENTIENT_SLASH",
+			GlyphImage = "EssentialRendGlyph.png",
+			Icon = "DmgRendSmall64.png",
+			InternalName = "PT_SENTIENT_SLASH",
 			Link = "Damage/Rend Damage",
-			Name = "Rend",
+			Name = "Orb Harvest",
 			Status = { "Increased odds of health orb and energy orb pickups" }
 		},
 		Scramble = {

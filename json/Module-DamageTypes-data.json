@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-21T08:35:06.425Z"
+    "converted_at": "2026-12-22T08:37:04.705Z"
   },
   "_comments": "\t\t--- Deprecated health/armor types as of U36; keeping to preserve links and template calls on wiki\n\t\t-- May not simply be blocking, still needs further testing.\n\t\t\t--Negatives = { \"\", \"\" },\n\t\t\t--Positives = { \"\", \"\", \"\" },\n--[==[creation script:\n--health type patch creation:\n\t\t\t--error(v[1])\n--[= =[\n\t\t\t--put patch script here\n\t\t\t\t--\t  total\t  [valname][other one]   +-val\n\t--HSL to RGB converter\n\t--mostly by u:gigamicro\n\t--C and m from https://www.rapidtables.com/convert/color/hsl-to-rgb.html\n\t--where the horizontal axis is H, _ is m, ‾ is C+m, and /\\ are linterps\n\t--r ‾\\__/‾\n\t--g /‾‾\\__\n\t--b __/‾‾\\\n\t--hex\n\t--t.Positives, t.Negatives, t.Bypass = t.Positives[1] and t.Positives, t.Negatives[1] and t.Negatives, t.Bypass[1] and t.Bypass -- empty lists -> nil\n--]==]",
   "Notes": [
@@ -1229,28 +1229,20 @@
       "Icon": "Ragdoll b.png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Poison": {
+    "Bind Vortex": {
+      "GlyphImage": "EssentialBindGlyph.png",
+      "Link": "Damage/Bind Damage",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Bind Vortex",
       "Status": [
-        "Poison DoT as Toxin damage"
+        "Killed enemies pull in other enemies within 5 meters"
       ],
-      "GlyphImage": "ToxinModBundleIcon.png",
-      "Link": "Damage/Toxin Damage",
-      "Color": "#061",
-      "Name": "Poison",
-      "InternalName": "PT_POISONED",
-      "DarkModeColor": "#0c2",
-      "CSSBackgroundColorClass": "var(--dt-toxin-background-color)",
-      "Icon": "DmgToxinSmall64.png",
-      "BypassNotes": [
-        5
-      ],
-      "CSSTextColorClass": "var(--dt-toxin-text-color)",
-      "ColorBackground": "#c3dfc8",
-      "CSSBorderColorClass": "var(--dt-toxin-border-color)",
-      "Bypass": [
-        "Tenno Shield"
-      ],
-      "ColorBorder": "#1c8d30"
+      "InternalName": "PT_SENTIENT_IMPACT",
+      "Icon": "DmgBindSmall64.png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Parried": {
       "Link": "Melee#Blocking",
@@ -1280,20 +1272,21 @@
       "Icon": "Lifted_b.png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Bind": {
-      "GlyphImage": "BindGlyph.png",
-      "Link": "Damage/Bind Damage",
-      "Color": "#5d5d5d",
-      "DarkModeColor": "#d5d5d5",
-      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
-      "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Bind",
+    "Inaccuracy": {
+      "Link": "Damage 2.0/Blast Damage",
+      "Color": "#b32a00",
       "Status": [
-        "Killed enemies pull in other enemies within 5 meters"
+        "Accuracy reduction"
       ],
-      "InternalName": "PT_",
-      "Icon": "IconBind(xWhite).png",
-      "CSSBorderColorClass": "var(--dt-default-border-color)"
+      "DarkModeColor": "#dd704e",
+      "CSSBackgroundColorClass": "var(--dt-blast-background-color)",
+      "Name": "Inaccuracy",
+      "CSSTextColorClass": "var(--dt-blast-text-color)",
+      "InternalName": "PT_FLASHBANG",
+      "ColorBackground": "#dfcac3",
+      "CSSBorderColorClass": "var(--dt-blast-border-color)",
+      "Icon": "DmgBlastSmall64.png",
+      "ColorBorder": "#8d361c"
     },
     "PT_VOID": {
       "Link": "WARFRAME Wiki",
@@ -1550,25 +1543,20 @@
       "Icon": "DmgVoidSmall64.png",
       "ColorBorder": "#1c8d76"
     },
-    "Confusion": {
-      "GlyphImage": "EssentialRadiationGlyph.png",
-      "Link": "Damage/Radiation Damage",
-      "Color": "#806000",
-      "CSSBorderColorClass": "var(--dt-radiation-border-color)",
+    "Damage Link": {
+      "GlyphImage": "EssentialMarrowGlyph.png",
+      "Link": "Damage/Marrow Damage",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Damage Link",
       "Status": [
-        "Friendly fire"
+        "Damage dealt to the player is redirected to the afflicted enemy"
       ],
-      "DarkModeColor": "#dda600",
-      "CSSBackgroundColorClass": "var(--dt-radiation-background-color)",
-      "Name": "Confusion",
-      "CSSTextColorClass": "var(--dt-radiation-text-color)",
-      "InternalName": "PT_RAD_TOX",
-      "ColorBackground": "#dfd8c3",
-      "StatusNotes": [
-        1
-      ],
-      "Icon": "DmgRadiationSmall64.png",
-      "ColorBorder": "#8d701c"
+      "InternalName": "PT_SENTIENT_PUNCTURE",
+      "Icon": "DmgMarrowSmall64.png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Weakened": {
       "GlyphImage": "EssentialPunctureGlyph.png",
@@ -1636,6 +1624,49 @@
       "Icon": "WebbedEmbraceIcon(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
+    "Poison": {
+      "Status": [
+        "Poison DoT as Toxin damage"
+      ],
+      "GlyphImage": "ToxinModBundleIcon.png",
+      "Link": "Damage/Toxin Damage",
+      "Color": "#061",
+      "Name": "Poison",
+      "InternalName": "PT_POISONED",
+      "DarkModeColor": "#0c2",
+      "CSSBackgroundColorClass": "var(--dt-toxin-background-color)",
+      "Icon": "DmgToxinSmall64.png",
+      "BypassNotes": [
+        5
+      ],
+      "CSSTextColorClass": "var(--dt-toxin-text-color)",
+      "ColorBackground": "#c3dfc8",
+      "CSSBorderColorClass": "var(--dt-toxin-border-color)",
+      "Bypass": [
+        "Tenno Shield"
+      ],
+      "ColorBorder": "#1c8d30"
+    },
+    "Confusion": {
+      "GlyphImage": "EssentialRadiationGlyph.png",
+      "Link": "Damage/Radiation Damage",
+      "Color": "#806000",
+      "CSSBorderColorClass": "var(--dt-radiation-border-color)",
+      "Status": [
+        "Friendly fire"
+      ],
+      "DarkModeColor": "#dda600",
+      "CSSBackgroundColorClass": "var(--dt-radiation-background-color)",
+      "Name": "Confusion",
+      "CSSTextColorClass": "var(--dt-radiation-text-color)",
+      "InternalName": "PT_RAD_TOX",
+      "ColorBackground": "#dfd8c3",
+      "StatusNotes": [
+        1
+      ],
+      "Icon": "DmgRadiationSmall64.png",
+      "ColorBorder": "#8d701c"
+    },
     "Stun": {
       "Link": "Stun",
       "Color": "#5d5d5d",
@@ -1648,42 +1679,6 @@
       ],
       "InternalName": "PT_STUNNED",
       "Icon": "StunIcon_b.png",
-      "CSSBorderColorClass": "var(--dt-default-border-color)"
-    },
-    "Knockback": {
-      "GlyphImage": "EssentialImpactGlyph.png",
-      "Link": "Damage/Impact Damage",
-      "Color": "#3d5e5e",
-      "CSSBorderColorClass": "var(--dt-impact-border-color)",
-      "Status": [
-        "Stagger",
-        "Increased health threshold for Mercy Kill"
-      ],
-      "DarkModeColor": "#80c4c4",
-      "CSSBackgroundColorClass": "var(--dt-impact-background-color)",
-      "Name": "Knockback",
-      "CSSTextColorClass": "var(--dt-impact-text-color)",
-      "InternalName": "PT_KNOCKBACK",
-      "ColorBackground": "#cad8d8",
-      "StatusNotes": [
-        1,
-        2
-      ],
-      "Icon": "DmgImpactSmall64.png",
-      "ColorBorder": "#486061"
-    },
-    "Sleep": {
-      "Link": "Sleep",
-      "Color": "#5d5d5d",
-      "DarkModeColor": "#d5d5d5",
-      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
-      "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Sleep",
-      "Status": [
-        "Puts enemy to sleep, preserving their alert state and opening them to finishers"
-      ],
-      "InternalName": "PT_SLEEP",
-      "Icon": "RestRageIcon(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Intoxicate": {
@@ -1719,18 +1714,19 @@
       "Icon": "DrifterIntrinsicCombat(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Silence": {
-      "Link": "Silence (Status Effect)",
+    "Orb Harvest": {
+      "GlyphImage": "EssentialRendGlyph.png",
+      "Link": "Damage/Rend Damage",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",
       "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Silence",
+      "Name": "Orb Harvest",
       "Status": [
-        "Deafens the enemy and disables most active abilities"
+        "Increased odds of health orb and energy orb pickups"
       ],
-      "InternalName": "PT_SILENCED",
-      "Icon": "SilenceIcon(xWhite).png",
+      "InternalName": "PT_SENTIENT_SLASH",
+      "Icon": "DmgRendSmall64.png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Disrupt": {
@@ -1773,33 +1769,32 @@
       "Icon": "DmgFireSmall64.png",
       "IsRailjack": true
     },
-    "Rend": {
-      "GlyphImage": "RendGlyph.png",
-      "Link": "Damage/Rend Damage",
+    "Sleep": {
+      "Link": "Sleep",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",
       "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Rend",
+      "Name": "Sleep",
       "Status": [
-        "Increased odds of health orb and energy orb pickups"
+        "Puts enemy to sleep, preserving their alert state and opening them to finishers"
       ],
-      "InternalName": "DT_SENTIENT_SLASH",
-      "Icon": "IconRend(xWhite).png",
+      "InternalName": "PT_SLEEP",
+      "Icon": "RestRageIcon(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Disarmed": {
-      "Link": "Disarm",
+    "Silence": {
+      "Link": "Silence (Status Effect)",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",
       "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Disarmed",
+      "Name": "Silence",
       "Status": [
-        "Equipped weapon is disarmed"
+        "Deafens the enemy and disables most active abilities"
       ],
-      "InternalName": "PT_DISARMED",
-      "Icon": "RadialDisarm.png",
+      "InternalName": "PT_SILENCED",
+      "Icon": "SilenceIcon(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Stagger": {
@@ -1889,6 +1884,28 @@
       "Icon": "MeleeStagger_d.png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
+    "Knockback": {
+      "GlyphImage": "EssentialImpactGlyph.png",
+      "Link": "Damage/Impact Damage",
+      "Color": "#3d5e5e",
+      "CSSBorderColorClass": "var(--dt-impact-border-color)",
+      "Status": [
+        "Stagger",
+        "Increased health threshold for Mercy Kill"
+      ],
+      "DarkModeColor": "#80c4c4",
+      "CSSBackgroundColorClass": "var(--dt-impact-background-color)",
+      "Name": "Knockback",
+      "CSSTextColorClass": "var(--dt-impact-text-color)",
+      "InternalName": "PT_KNOCKBACK",
+      "ColorBackground": "#cad8d8",
+      "StatusNotes": [
+        1,
+        2
+      ],
+      "Icon": "DmgImpactSmall64.png",
+      "ColorBorder": "#486061"
+    },
     "Glue": {
       "Link": "Scyto Raknoid",
       "Color": "#5d5d5d",
@@ -1903,35 +1920,18 @@
       "Icon": "WebbedEmbraceIcon(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Inaccuracy": {
-      "Link": "Damage 2.0/Blast Damage",
-      "Color": "#b32a00",
-      "Status": [
-        "Accuracy reduction"
-      ],
-      "DarkModeColor": "#dd704e",
-      "CSSBackgroundColorClass": "var(--dt-blast-background-color)",
-      "Name": "Inaccuracy",
-      "CSSTextColorClass": "var(--dt-blast-text-color)",
-      "InternalName": "PT_FLASHBANG",
-      "ColorBackground": "#dfcac3",
-      "CSSBorderColorClass": "var(--dt-blast-border-color)",
-      "Icon": "DmgBlastSmall64.png",
-      "ColorBorder": "#8d361c"
-    },
-    "Marrow": {
-      "GlyphImage": "MarrowGlyph.png",
-      "Link": "Damage/Marrow Damage",
+    "Disarmed": {
+      "Link": "Disarm",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",
       "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Marrow",
+      "Name": "Disarmed",
       "Status": [
-        "Damage dealt to the player is redirected to the afflicted enemy"
+        "Equipped weapon is disarmed"
       ],
-      "InternalName": "PT_",
-      "Icon": "IconMarrow(xWhite).png",
+      "InternalName": "PT_DISARMED",
+      "Icon": "RadialDisarm.png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     }
   },

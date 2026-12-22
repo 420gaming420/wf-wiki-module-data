@@ -1,4 +1,3 @@
-
 -- For images that are shared between multiple resources; these would not have
 -- their own article on the wiki and will be used in crafting requirement tables.
 -- Generic blueprints will be ignored for now as their images are not used in crafting 
@@ -1797,16 +1796,6 @@ local ResourceData = {
 		Tradable = false,
 		Type = "Gear"
 	},
-	["Orokin Eye"] = {
-		Description = "Ordis scans the area for rare items.",
-		Image = "OrokinEye.png",
-		Introduced = "31.6",
-		--InternalName = "/Lotus/Types/Restoratives/Consumable/XXX",
-		Link = "Orokin Eye",
-		Name = "Orokin Eye",
-		Tradable = false,
-		Type = "Gear"
-	},
 	["Wolf Beacon"] = {
 		Description = "Lures the the Wolf out of hiding. One-time use gear item that can only be used in locations where the assassin would normally appear.",
 		Image = "WolfBeacon.png",
@@ -2832,7 +2821,7 @@ local ResourceData = {
 		Image = "AnimoNavBeacon.png",
 		InternalName = "/Lotus/Types/Items/Events/AmbulasDataFragment",
 		Introduced = "20.4",
-		Link = "Operation: Ambulas Reborn",
+		Link = "Ambulas#Animo_Nav_Beacons",
 		Name = "Animo Nav Beacon",
 		Tradable = false,
 		Type = "Event",
@@ -5502,7 +5491,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true, 
+		RetrieverModAble = true, 
 	},
 	["Adramal Alloy"] = {
 		BuildPrice = 1000,
@@ -5606,15 +5595,6 @@ local ResourceData = {
 		ResourceDropChanceBoostAble = true,
 		RetrieverModAble = true,
 	},
-	["Animo Nav Beacon"] = {
-		Description = "Used to locate the Ambulas production facility.\r\n\r\nThis resource is dropped from Ambulas Units.",
-		Image = "AnimoNavBeacon.png",
-		InternalName = "/Lotus/Types/Items/Events/AmbulasDataFragment",
-		Introduced = "20.4",
-		Link = "Animo Nav Beacon",
-		Name = "Animo Nav Beacon",
-		Type = "Resource" 
-	},
 	["Anomaly Shard"] = {
 		Amount = { 1, 1 },
 		Description = "A shard ripped from a Sentient Anomaly in the Veil Proxima. Little Duck is known to trade these for other exotic goods somewhere in Fortuna on Venus.\r\n\r\nLocation: Murex ships found in Veil Proxima nodes marked with a special flashing icon (Railjack)",
@@ -5642,7 +5622,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,  
+		RetrieverModAble = true,  
 	},
 	["Antiserum Injector Fragment"] = {
 		Amount = { 5, 15 },
@@ -5689,7 +5669,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,  
+		RetrieverModAble = true,  
 	},
 	Asterite = {
 		Amount = { 15, 30 },
@@ -5811,7 +5791,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true, 
+		RetrieverModAble = true, 
 	},
 	Axidite = {
 		Amount = { 5, 10 },
@@ -5968,7 +5948,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true, 
+		RetrieverModAble = true, 
 	},
 	["Bonewidow Capsule"] = {
 		BuildPrice = 15000,
@@ -6288,7 +6268,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,  
+		RetrieverModAble = true,  
 	},
 	["Chitinous Husk"] = {
 		Amount = { 1, 1 },
@@ -6358,7 +6338,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true, 
+		RetrieverModAble = true, 
 	},
 	["Power Cell"] = {
 		Description = "A energy cell.\nLocation: Excavation and Defection Missions.",
@@ -6422,7 +6402,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true, 
+		RetrieverModAble = true, 
 	},
 	Copernics = {
 		Amount = { 15, 25 },
@@ -6610,7 +6590,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Crewman's Boot"] = {
 		Description = "While the Vallis coolant has kept this finely engineered Corpus tactical boot remarkably well preserved, it is, nonetheless, entirely worthless.",
@@ -6977,7 +6957,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Devolved Namalon"] = {
 		BuildPrice = 1000,
@@ -7046,7 +7026,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true, 
+		RetrieverModAble = true, 
 	},
 	["Echo Voca"] = {
 		Description = "The quietest and most elusive of Voidtongue utterances. Sought after but never found by Albrecht.\r\n\r\nLocation: Albrecht's Laboratories (Deimos)",
@@ -7107,7 +7087,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true, 
+		RetrieverModAble = true, 
 	},
 	Embolos = {
 		Amount = { 1, 1 },
@@ -7264,7 +7244,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true, 
+		RetrieverModAble = true, 
 	},
 	["Familial Debt-Bond"] = {
 		Description = "Debts unpaid by one generation are passed to the next. Working to pay them off is seen as something to be proud of. What choice do they have?\r\n\r\nObtained from Bounties in the Orb Vallis (Venus), or purchased from Ticker in Fortuna (Venus).",
@@ -7627,7 +7607,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	Goblite = {
 		Amount = { 2, 4 },
@@ -7776,7 +7756,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Heart Noctrul"] = {
 		BuildPrice = 1000,
@@ -7895,7 +7875,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	Hesperon = {
 		Amount = { 3, 6 },
@@ -8026,7 +8006,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Javlok Capacitor"] = {
 		Amount = { 1, 1 },
@@ -8234,7 +8214,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Leech Green Pigment"] = {
 		Description = "Leech Green pigments drop from the following enemies:\nCorrupted Crewman",
@@ -8246,16 +8226,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
-	},
-	["Lich Token"] = {
-		Description = "A token symbolizing a converted Kuva Lich. Can be traded to other players for control of said Lich.",
-		Image = "LichToken.png",
-		InternalName = "/Lotus/Types/Game/Nemesis/KuvaLich/CapturedGrineerLichToken",
-		Introduced = "26.0.7",
-		Link = "Lich Token",
-		Name = "Lich Token",
-		Type = "Resource" 
+		RetrieverModAble = true,
 	},
 	["Longwinder Lathe Coagulant"] = {
 		Amount = { 1, 1 },
@@ -8330,7 +8301,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true, 
+		RetrieverModAble = true, 
 	},
 	["Moa Green Pigment"] = {
 		Description = "Moa Green pigments drop from the following enemies:\nOrokin Drone",
@@ -8342,7 +8313,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	Mandachord = {
 		Description = "A rare Orokin instrument.",
@@ -8674,7 +8645,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	Morphics = {
 		Amount = { 1, 1 },
@@ -8716,7 +8687,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Mother Token"] = {
 		Description = "A mark of Mother's esteem.\r\n\r\nObtained by completing Bounties in the Cambion Drift on Deimos. ",
@@ -8762,9 +8733,6 @@ local ResourceData = {
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = false,
 		RetrieverModAble = true,
-		ResourceBoostAble = true,
-		ResourceDropChanceBoostAble = false,
-		RetrieverModAble = true,
 	},
 	["Mutagen Sample"] = {
 		Amount = { 1, 1 },
@@ -8795,7 +8763,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Mytocardia Spore"] = {
 		ContainerImage = "MytocardiaSacSmall.png",
@@ -8856,7 +8824,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Nano Spores"] = {
 		Amount = { 150, 200 },
@@ -8935,7 +8903,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Neural Sensors"] = {
 		Amount = { 1, 2 },
@@ -8983,7 +8951,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true, 
+		RetrieverModAble = true, 
 	},
 	["Nightmare Tatters"] = {
 		--Amount = { 1, 1 },
@@ -9112,7 +9080,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Ocular Stem-Root"] = {
 		Amount = { 1, 1 },
@@ -9137,7 +9105,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Omega Isotope"] = {
 		Amount = { 1, 1 },
@@ -9612,7 +9580,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Recaster Neural Relay"] = {
 		Amount = { 1, 1 },
@@ -9692,7 +9660,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	Rubedo = {
 		Amount = { 15, 25 },
@@ -9792,7 +9760,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Sapcaddy Venedo Case"] = {
 		Amount = { 1, 1 },
@@ -9931,7 +9899,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Sharrac Teeth"] = {
 		Description = "These will often adorn ceremonial garb or as a reagent for synthetics.\r\n\r\nSource: Cut from Sharrac fish via Fisher Hai-Luk in Cetus (Earth). Catch Sharrac in the Plains of Eidolon ocean at any time of day using Twilight Bait. Also drops from Thumpers in the Plains of Eidolon.",
@@ -10325,7 +10293,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Tasoma Extract"] = {
 		ContainerImage = "TepaDecoration.png",
@@ -10412,7 +10380,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Tepa Nodule"] = {
 		Amount = { 1, 1 },
@@ -10443,7 +10411,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Thaumic Distillate"] = {
 		BuildPrice = 1000,
@@ -10607,7 +10575,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	Trachons = {
 		BuildPrice = 1000,
@@ -10723,7 +10691,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Trembera Essence"] = {
 		Amount = { 1, 1 },
@@ -10820,7 +10788,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	["Venerdo Alloy"] = {
 		BuildPrice = 1000,
@@ -11183,7 +11151,7 @@ local ResourceData = {
 		Type = "Pigment",
 		ResourceBoostAble = true,
 		ResourceDropChanceBoostAble = true,
-		ResourceDropChanceBoostAble = true,
+		RetrieverModAble = true,
 	},
 	Xenorhast = {
 		Amount = { 1, 1 },
@@ -11711,15 +11679,6 @@ local ResourceData = {
 		Name = "Kahl Beacon",
 		Type = "Gear"
 	},
-	["Kahl Beacon"] = {
-		Description = "Calls Kahl and a retinue of his Brothers to assist you for a limited time. Subsequent uses heal Kahl's squad and add an additional Brother.",
-		Image = "KahlBeacon.png",
-		InternalName = "/Lotus/Types/Restoratives/LisetKahl",
-		Introduced = "32.1",
-		Link = "Kahl Beacon",
-		Name = "Kahl Beacon",
-		Type = "Gear"
-	},
 	["Beating Heartstrings"] = {
 		Description = "These curious Techrot growths still quivered in sympathy with Temple's music long after the gig was over.\r\n\r\nLocation: Stage Defense missions in Höllvania.",
 		Image = "BeatingHeartstrings.png",
@@ -11946,6 +11905,7 @@ local ResourceData = {
 		RetrieverModAble = false,
 	},
 	["Chips"] = { 
+		ContainerImage = "ChipsContainer.png",
 		Description = "Chips are the most commonly accepted tender in Fornax, proving that The Lastbloom Lounge has cornered the market on trade.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
 		Image = "Chips.png",
 		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips",
@@ -11958,6 +11918,7 @@ local ResourceData = {
 		RetrieverModAble = false,
 	},
 	["Chimeric Distillate"] = { 
+		ContainerImage = "ChimericDistillateContainer.png",
 		Description = "A rare and sought-after compound that promotes the growth of Sentient neural connections, increasing profundity of thought and individual volition.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
 		Image = "ChimericDistillate.png",
 		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
@@ -11982,6 +11943,7 @@ local ResourceData = {
 		RetrieverModAble = true,
 	},
 	["Hydraulystic Fluid"] = { 
+		ContainerImage = "HydraulysticFluidContainer.png",
 		Description = "Essential for Vehiculyst health, this smooth liquid is prized among the Junkyard denizens. Can be harvested from willing donors or salvaged from the remains of the fallen.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
 		Image = "HydraulysticFluid.png",
 		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
@@ -11994,6 +11956,7 @@ local ResourceData = {
 		RetrieverModAble = true,
 	},
 	["Lastbloom Signet"] = { 
+		ContainerImage = "LastbloomSignetContainer.png",
 		Description = "An ornamental token issued by the Lastbloom Lounge in commemoration of legendary wins or exceptional performances. Highly prized among the casino elite.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
 		Image = "LastbloomSignet.png",
 		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
@@ -12006,6 +11969,7 @@ local ResourceData = {
 		RetrieverModAble = true,
 	},
 	["Sentient Vitalizer"] = { 
+		ContainerImage = "SentientVitalizerContainer.png",
 		Description = "The perfect vitality source for the Sentient on the go. Provides a top-up to flagging energy cells. Can easily be jury-rigged into a power source for other projects.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
 		Image = "SentientVitalizer.png",
 		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
@@ -12018,6 +11982,7 @@ local ResourceData = {
 		RetrieverModAble = true,
 	},
 	["Universal Amniotika"] = { 
+		ContainerImage = "UniversalAmniotikaContainer.png",
 		Description = "Used both in the gestation of Hunhullus-scale entities and the production of Neolysts, this fluid sustains and empowers developing Sentient lifeforms.\r\n\r\nAcquired from Bounties and Missions on Fornax (Tau).",
 		Image = "UniversalAmniotika.png",
 		InternalName = "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",

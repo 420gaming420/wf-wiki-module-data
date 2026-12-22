@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-20T07:45:57.220Z"
+    "converted_at": "2026-12-22T08:37:12.710Z"
   },
   "_comments": "\t\t--Users = { },",
   "Tenet Tetra": {
@@ -5136,7 +5136,7 @@
           "Magnetic"
         ],
         "ShotSpeed": 40,
-        "IsSilent": false,
+        "IsSilent": true,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,

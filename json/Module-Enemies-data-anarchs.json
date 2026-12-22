@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-08-30T18:56:56.356Z"
+    "converted_at": "2026-12-22T08:37:07.335Z"
   },
   "_comments": "",
   "Anarch Grineer Lancer": {
@@ -283,7 +283,7 @@
       "TileSets": [
         "Perita"
       ],
-      "Description": "A member of the separatist Dax Anarch faction. It was not uncommon to witness Dax rangers supporting Tenno as they first leanrt to control their Warframes, filling in offensive gaps with precise aim.",
+      "Description": "A member of the separatist Dax Anarch faction. It was not uncommon to witness Dax rangers supporting Tenno as they first learnt to control their Warframes, filling in offensive gaps with precise aim.",
       "Link": "Anarch Arcus",
       "Introduced": "41",
       "Type": "Ranged",

@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-15T21:23:08.872Z"
+    "converted_at": "2026-12-22T08:37:02.072Z"
   },
   "_comments": "",
   "Eskhatos Ki'Teer Ephemera": {
@@ -257,6 +257,16 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
+  "Sanguinax Prime Ephemera": {
+    "Type": "Ephemera",
+    "Image": "SanguinaxPrimeEphemera.png",
+    "Description": "Spread Garuda Prime's wings of slaughter with this flowing Ephemera.",
+    "Link": "Sanguinax Prime Ephemera",
+    "Name": "Sanguinax Prime Ephemera",
+    "InternalName": "/Lotus/Upgrades/Skins/Effects/GarudaPrimeEphemera",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Waveform Ephemera": {
     "Type": "Ephemera",
     "Image": "WaveformEphemera.png",
@@ -287,14 +297,15 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Sanguinax Prime Ephemera": {
+  "Zarina Ephemera": {
     "Type": "Ephemera",
-    "Image": "SanguinaxPrimeEphemera.png",
-    "Description": "Spread Garuda Prime's wings of slaughter with this flowing Ephemera.",
-    "Link": "Sanguinax Prime Ephemera",
-    "Name": "Sanguinax Prime Ephemera",
-    "InternalName": "/Lotus/Upgrades/Skins/Effects/GarudaPrimeEphemera",
+    "Description": "A blazingly regal Ephemera seized from a converted or vanquished Sister of Parvos.",
+    "Link": "Zarina Ephemera",
     "ExcludeFromCodex": false,
+    "Image": "ZarinaEphemera.png",
+    "Name": "Zarina Ephemera",
+    "Introduced": "30",
+    "InternalName": "/Lotus/Upgrades/Skins/Effects/CorpusLichEphemeraB",
     "CodexSecret": false
   },
   "Luv-Byte Ephemera": {
@@ -308,15 +319,14 @@
     "InternalName": "/Lotus/Upgrades/Skins/Effects/InfestedLichEphemeraD",
     "CodexSecret": false
   },
-  "Zarina Ephemera": {
+  "Xianglong Ephemera": {
     "Type": "Ephemera",
-    "Description": "A blazingly regal Ephemera seized from a converted or vanquished Sister of Parvos.",
-    "Link": "Zarina Ephemera",
+    "Image": "XianglongEphemera.png",
+    "Description": "A dragon’s spirit graces your path.",
+    "Link": "Xianglong Ephemera",
+    "Name": "Xianglong Ephemera",
+    "InternalName": "/Lotus/Upgrades/Skins/Effects/LNYDragonEphemera",
     "ExcludeFromCodex": false,
-    "Image": "ZarinaEphemera.png",
-    "Name": "Zarina Ephemera",
-    "Introduced": "30",
-    "InternalName": "/Lotus/Upgrades/Skins/Effects/CorpusLichEphemeraB",
     "CodexSecret": false
   },
   "Oni Prime Ephemera": {
@@ -329,13 +339,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Xianglong Ephemera": {
+  "Wirematrix Ephemera": {
     "Type": "Ephemera",
-    "Image": "XianglongEphemera.png",
-    "Description": "A dragon’s spirit graces your path.",
-    "Link": "Xianglong Ephemera",
-    "Name": "Xianglong Ephemera",
-    "InternalName": "/Lotus/Upgrades/Skins/Effects/LNYDragonEphemera",
+    "Image": "WirematrixEphemera.png",
+    "Description": "Embrace the look of 1999’s most cutting edge video game technology with this wireframe themed ephemera.",
+    "Link": "Wirematrix Ephemera",
+    "Name": "Wirematrix Ephemera",
+    "InternalName": "/Lotus/Upgrades/Skins/Effects/NightwaveDigitalEphemera",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -359,14 +369,15 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Wirematrix Ephemera": {
+  "World Seeder Ephemera": {
     "Type": "Ephemera",
-    "Image": "WirematrixEphemera.png",
-    "Description": "Embrace the look of 1999’s most cutting edge video game technology with this wireframe themed ephemera.",
-    "Link": "Wirematrix Ephemera",
-    "Name": "Wirematrix Ephemera",
-    "InternalName": "/Lotus/Upgrades/Skins/Effects/NightwaveDigitalEphemera",
+    "Description": "Honor the Old Ways as you fight to defend the World Seeder with this ephemera's energy flowing through you.",
+    "Link": "World Seeder Ephemera",
     "ExcludeFromCodex": false,
+    "Image": "WorldSeederEphemera.png",
+    "Name": "World Seeder Ephemera",
+    "Introduced": "45",
+    "InternalName": "/Lotus/Upgrades/Skins/Effects/CGlaiveDaxDroneEphemera",
     "CodexSecret": false
   },
   "Aspirus Emergent Ephemera": {

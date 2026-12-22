@@ -1,7 +1,7 @@
 ---
 title: "Module:Enemies/data/anarchs"
 wiki_url: "https://wiki.warframe.com/w/Module/Enemies/data/anarchs"
-wiki_timestamp: "2026-04-03T20:33:54Z"
+wiki_timestamp: "2026-12-21T22:35:13Z"
 ---
 
 *Documentation for this module may be created at [Module:Enemies/data/anarchs/doc](/w/Module:Enemies/data/anarchs/doc?action=edit&redlink=1 "Module:Enemies/data/anarchs/doc (page does not exist)")*
@@ -11,7 +11,7 @@ return {
 	["Anarch Arcus"] = {
 		General = {
 			CodexSecret = true,
-			Description = "A member of the separatist Dax Anarch faction. It was not uncommon to witness Dax rangers supporting Tenno as they first leanrt to control their Warframes, filling in offensive gaps with precise aim.",
+			Description = "A member of the separatist Dax Anarch faction. It was not uncommon to witness Dax rangers supporting Tenno as they first learnt to control their Warframes, filling in offensive gaps with precise aim.",
 			Faction = "Anarchs",
 			Image = "AnarchArcus.png",
 			InternalName = "/Lotus/Types/Enemies/Tau/Dax/TauDaxArcher/AnarchTauDaxArcherAgent",

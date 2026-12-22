@@ -1099,6 +1099,17 @@ return {
         Name = "Wirematrix Ephemera",
         Type = "Ephemera"
     },
+	["World Seeder Ephemera"] = {
+        CodexSecret = false,
+        Description = "Honor the Old Ways as you fight to defend the World Seeder with this ephemera's energy flowing through you.",
+        ExcludeFromCodex = false,
+        Image = "WorldSeederEphemera.png",
+        InternalName = "/Lotus/Upgrades/Skins/Effects/CGlaiveDaxDroneEphemera",
+		Introduced = "45",
+        Link = "World Seeder Ephemera",
+        Name = "World Seeder Ephemera",
+        Type = "Ephemera"
+    },
     ["Xianglong Ephemera"] = {
         CodexSecret = false,
         Description = "A dragon’s spirit graces your path.",

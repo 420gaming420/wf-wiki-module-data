@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/ephemera"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/ephemera"
-wiki_timestamp: "2026-12-14T17:27:23Z"
+wiki_timestamp: "2026-12-21T14:14:36Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/ephemera/doc](/w/Module:Cosmetics/data/ephemera/doc?action=edit&redlink=1 "Module:Cosmetics/data/ephemera/doc (page does not exist)")*
@@ -1106,6 +1106,17 @@ return {
         InternalName = "/Lotus/Upgrades/Skins/Effects/NightwaveDigitalEphemera",
         Link = "Wirematrix Ephemera",
         Name = "Wirematrix Ephemera",
+        Type = "Ephemera"
+    },
+	["World Seeder Ephemera"] = {
+        CodexSecret = false,
+        Description = "Honor the Old Ways as you fight to defend the World Seeder with this ephemera's energy flowing through you.",
+        ExcludeFromCodex = false,
+        Image = "WorldSeederEphemera.png",
+        InternalName = "/Lotus/Upgrades/Skins/Effects/CGlaiveDaxDroneEphemera",
+		Introduced = "45",
+        Link = "World Seeder Ephemera",
+        Name = "World Seeder Ephemera",
         Type = "Ephemera"
     },
     ["Xianglong Ephemera"] = {

@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons/data/primary"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons/data/primary"
-wiki_timestamp: "2026-12-19T22:55:13Z"
+wiki_timestamp: "2026-12-22T00:31:44Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [Primary Weapons](/w/Primary_Weapon "Primary Weapon").
@@ -52,7 +52,7 @@ Thanks, you're awesome!
 * [11 Weapon Data](#Weapon_Data)
 * [12 References](#References)
 
-:   *Last updated: Sat, 19 Dec 2026 22:55:13 +0000 (UTC) by [User:ArbitraryMary](/w/User:ArbitraryMary "User:ArbitraryMary") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/primary?diff=0))*
+:   *Last updated: Tue, 22 Dec 2026 00:31:44 +0000 (UTC) by [User:CVoid](/w/User:CVoid?action=edit&redlink=1 "User:CVoid (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/primary?diff=0))*
 
 ## Horizontal Partitions (and where to update data)
 
@@ -4405,7 +4405,7 @@ return {
 				Damage = { Blast = 303 },
 				FireRate = 1.67,
 				ForcedProcs = { "Impact", "Magnetic" },
-				IsSilent = false,
+				IsSilent = true,
 				MaxSpread = 0,
 				MinSpread = 0,
 				Multishot = 6,

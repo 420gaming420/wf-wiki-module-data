@@ -2987,7 +2987,7 @@ return {
 				Damage = { Blast = 303 },
 				FireRate = 1.67,
 				ForcedProcs = { "Impact", "Magnetic" },
-				IsSilent = false,
+				IsSilent = true,
 				MaxSpread = 0,
 				MinSpread = 0,
 				Multishot = 6,
