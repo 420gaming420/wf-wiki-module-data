@@ -1,7 +1,7 @@
 ---
 title: "Module:Blueprints/data/doc"
 wiki_url: "https://wiki.warframe.com/w/Module/Blueprints/data/doc"
-wiki_timestamp: "2026-12-04T02:05:05Z"
+wiki_timestamp: "2026-12-22T14:59:07Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Database for blueprint recipes. Includes crafting requirements for [Railjack](/w
 
 Costs for Dojo [Decorations](/w/Decorations "Decorations") can be found in [Module:Decorations/data](/w/Module:Decorations/data "Module:Decorations/data") instead.
 
-:   *Last updated: Fri, 04 Dec 2026 02:05:05 +0000 (UTC) by [User:~2026-PrinceHootieBcozof67562](/w/User:~2026-PrinceHootieBcozof67562?action=edit&redlink=1 "User:~2026-PrinceHootieBcozof67562 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Blueprints/data/doc?diff=0))*
+:   *Last updated: Tue, 22 Dec 2026 14:59:07 +0000 (UTC) by [User:ArbitraryMary](/w/User:ArbitraryMary "User:ArbitraryMary") ([change log](https://wiki.warframe.com/w/Module:Blueprints/data/doc?diff=0))*
 
 ## Contents
 

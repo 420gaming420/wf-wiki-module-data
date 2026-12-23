@@ -1,7 +1,7 @@
 ---
 title: "Module:Emptylord"
 wiki_url: "https://wiki.warframe.com/w/Module/Emptylord"
-wiki_timestamp: "2025-11-28T10:36:48Z"
+wiki_timestamp: "2026-12-22T13:50:36Z"
 ---
 
 *Documentation for this module may be created at [Module:Emptylord/doc](/w/Module:Emptylord/doc?action=edit&redlink=1 "Module:Emptylord/doc (page does not exist)")*
@@ -79,7 +79,17 @@ function p.getAbility(frame)
 	
 	local description = abilityData.revised_desc or abilityData.live_desc or "Unchanged."
 	if description ~= "" then
-		table.insert(out, "{{quote|" .. description .. "}}")
+		table.insert(out, "{{quote|" .. description .."}}")
+	end
+	
+	local revisedNote = abilityData.revised_note or ""
+	if revisedNote ~=""  then 
+		table.insert(out, "Editor notes")
+		table.insert(out, "
+
+:   " .. tostring(revisedNote) .. "
+
+")
 	end
 
 	return frame:preprocess(table.concat(out, "\n"))

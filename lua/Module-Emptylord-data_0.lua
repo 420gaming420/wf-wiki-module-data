@@ -1,4 +1,3 @@
-
 -- <pre>
 return {
 	["Accord"] = {
@@ -96,7 +95,7 @@ return {
 				["exalted"] = "Ability",
 				["revised_desc"] = "Casting releases a fan of up to '''2 / 3 / 4 / 5''' shurikens targeting unique enemies within a {{RNG|6m}}-radius. While aiming (default {{Keybind|RMB}}), casting will instead rapidly fire '''2 / 3 / 4 / 5''' homing shurikens towards enemies within 60m and 90{{Degree}} of your crosshair. Each cast generates 20 Ability Combo Points, and each shuriken deals {{STR|125 / 200 / 275 / 350}} Slash damage with forced status that is modified by your Shadow Blades config, and deals up to '''12x''' based on your Ability Combo Multiplier.",
 					["revised"] = 35,
-					["footnote"] = "<ul><li>Shuriken is now an Exalted ability, and can now be modded in your arsenal.</li></li><li>Base damage reduced to compensate for modding.</li><li>[[#Ability Combo]]<li>Shurikens no longer generate Melee Combo, and instead generate 20 Ability Combo Points.</li><li>Damage is now further modified by Ability Combo. Normal cast range is now modified by Range mods.</li></li></ul>",
+					["revised_note"] = "<ul><li>Shuriken is now an Exalted ability, and can now be modded in your arsenal.</li></li><li>Base damage reduced to compensate for modding.</li><li>[[#Ability Combo]]<li>Shurikens no longer generate Melee Combo, and instead generate 20 Ability Combo Points.</li><li>Damage is now further modified by Ability Combo. Normal cast range is now modified by Range mods.</li></li></ul>",
 				["augments"] = {
 					["Seeking Shuriken"] = {
 						["official"] = true,
@@ -248,7 +247,8 @@ return {
 			["Passive"] = {
 				["hotkey"] = 0,
 				["ability_icon"] = "PassiveAbility.png",
-				["revised_desc"] = "Passively immune to stagger and knockdown whil in contact with the ground. Petrified enemies may drop Rubble on-death, which you can pick up to to restore Health, with healing in excess of your maximum health being applied as Rubble Armor. Rubble Armor is capped at '''1500''', and decays at a rate of '''5/s'''. You have an innate '''8m''' Rubble-Vacuum radius.",
+				["revised_desc"] = "Passively immune to stagger and knockdown whil in contact with the ground. Petrified enemies may drop Rubble on-death, which you can pick up to to restore 50 Health, with healing in excess of your maximum health being converted into Rubble Armor. Rubble Armor is capped at '''1500''', and decays at a rate of '''5/s'''. You have an innate '''8m''' Rubble-Vacuum radius.",
+				["revised_note"] = "<ul><li>Added innate Rubble-Vacuum radius.</li><li>Healing in access of your maximum health is now converted into Rummle Armor. Previously, you only gained Rubble Armor while at full health.</li></ul>",
 				["revised"] = "Not Recorded",
 				["augments"] = {
 					["Geological Preparation"] = {

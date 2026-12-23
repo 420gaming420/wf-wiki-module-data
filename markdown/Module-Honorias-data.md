@@ -1,12 +1,12 @@
 ---
 title: "Module:Honorias/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Honorias/data"
-wiki_timestamp: "2026-12-17T00:59:33Z"
+wiki_timestamp: "2026-12-23T02:23:00Z"
 ---
 
 Database for all [Honorias](/w/Honoria "Honoria") in [WARFRAME](/w/WARFRAME "WARFRAME"). Preferably put new honorias in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Thu, 17 Dec 2026 00:59:33 +0000 (UTC) by [User:Broccoli](/w/User:Broccoli?action=edit&redlink=1 "User:Broccoli (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Honorias/data?diff=0))*
+:   *Last updated: Wed, 23 Dec 2026 02:23:00 +0000 (UTC) by [User:ArbitraryMary](/w/User:ArbitraryMary "User:ArbitraryMary") ([change log](https://wiki.warframe.com/w/Module:Honorias/data?diff=0))*
 
 ## Contents
 
@@ -1232,13 +1232,13 @@ local honoriaData = {
 	["Make Your Own Fate"] = {
 		Name = "Make Your Own Fate",
 		Link = "Make Your Own Fate",
-		Description = "Awarded for Devotion, Bravery, Sacrifice, and Death. [[Honoria#D2Honoria|(see here)]]",
+		Description = "{{text||Awarded for Devotion, Bravery, Sacrifice, and Death.|hover=purchased from Little Duck's Exotic Goods shop for 7 Credits.}}",
 		Position = "Prefix",
 		Introduced = "43",
 		InternalName = "/Lotus/Types/Items/Titles/GuardianTitle",
 		CodexSecret = true,
 		ExcludeFromCodex = true,
-		Tags = { "Event" },
+		Tags = { "Miscellaneous" },
 	},
 	["Marauder of the Deep"] = {
 		Name = "Marauder of the Deep",
@@ -2758,6 +2758,18 @@ local honoriaData = {
 		CodexSecret = false,
 		ExcludeFromCodex = true,
 		Tags = { "Event" },
+	},
+	["By Tenno, For Tenno"] = {
+		_IgnoreEntry = true,
+		Name = "By Tenno, For Tenno",
+		Link = "By Tenno, For Tenno",
+		Description = "Rewarded for having an item accepted into the [[TennoGen]] Program.",
+		Position = "Prefix",
+		Introduced = "45",
+		InternalName = "/Lotus/Types/Items/Titles/TennoGenTitle",
+		CodexSecret = false,
+		ExcludeFromCodex = true,
+		Tags = { "TennoGen" },
 	},
 	--["Conquera"] = {
 	--	_IgnoreEntry = true,

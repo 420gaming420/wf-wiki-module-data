@@ -3009,6 +3009,7 @@ return {
 				"Harrow Helmet",
 				"Harrow Hieropha Helmet",
 				"Harrow Prime Helmet",
+				"Harrow Profitas Helmet",
 				"Harrow Reliquary Helmet",
 				"Harrow Suffragan Helmet",
 				"Harrow Veles Helmet",
@@ -3017,6 +3018,7 @@ return {
 				"Harrow Algalyst Skin",
 				"Harrow Graxx Skin",
 				"Harrow Prime Skin",
+				"Harrow Profitas Skin",
 				"Harrow Reliquary Skin",
 				"Harrow Skin",
 				"Harrow Veles Skin",
@@ -3873,6 +3875,11 @@ return {
 	},
 	Kullervo = {
 		Equipments = {
+			Armor = {
+				"Kullervo Apostate Shoulder Spikes",
+				"Kullervo Prime Armor",
+				"Kullervo Prime Combined Armor",
+			},
 			Auxiliary = {
 				"Baneful Blades",
 				"Kullervo Apostate Baneful Blades",
@@ -3881,12 +3888,14 @@ return {
 			Helmet = {
 				"Kullervo Helmet",
 				"Kullervo Prime Helmet",
+				"Kullervo Ascophilia Helmet",
 				"Kullervo Usvah Helmet",
 				"Kullervo Apostate Helmet",
 			},
 			Skin = {
 				"Kullervo Skin",
 				"Kullervo Prime Skin",
+				"Kullervo Ascophilia Skin",
 				"Kullervo Apostate Skin",
 			},
 		},
@@ -4674,6 +4683,7 @@ return {
 				"Nova Helmet",
 				"Nova Lamia Helmet",
 				"Nova Mithra Helmet",
+				"Nova Netrastelle Helmet",
 				"Nova Prime Helmet",
 				"Nova Quantum Helmet",
 				"Nova Slipstream Helmet",
@@ -4694,6 +4704,7 @@ return {
 				"Nova Immortal Skin",
 				"Nova Lamia Skin",
 				"Nova Mithra Skin",
+				"Nova Netrastelle Skin",
 				"Nova Prime Skin",
 				"Nova Skin",
 				"Nova Stinger Skin",

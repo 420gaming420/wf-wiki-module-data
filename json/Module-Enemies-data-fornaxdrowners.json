@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-19T07:36:21.812Z"
+    "converted_at": "2026-12-23T08:30:20.242Z"
   },
   "_comments": "            -- Affinity = -1,\n            --Scans = 3,\n            -- Health = 10000,\n            -- Armor = 1000,\n            -- InternalName = \"\",\n            -- Health = -1,\n            -- Armor = -1,",
   "Drowner Vomvalyst": {
@@ -152,7 +152,7 @@
       "TileSets": [
         "Fornax"
       ],
-      "Description": "Perfectly evolved to toss around cargo, these former Haulers chose to betray their kin. Now a weapon of intimidation and destruction, they toss volatile goods at anyone the Hunra has deemed an enemy.",
+      "Description": "Perfectly evolved to toss around cargo, these former Haulers chose to betray their kin. Now a weapon of intimidation and destruction, they toss volatile goods at anyone the Hunra has deemed an enemy. Noted to prefer the bustling energy near Manifold 90-BF.",
       "Link": "Drowner Stevidact",
       "Scans": 5,
       "Type": "Ranged",
@@ -383,7 +383,7 @@
       "TileSets": [
         "Fornax"
       ],
-      "Description": "This Drowner has adapted what was once a protective globe of plasma into an offensive weapon that fires smaller tracking projectiles. The Hunra believes anything that can be a weapon is a weapon, and he commands the Aeroglabe accordingly.",
+      "Description": "This Drowner has adapted what was once a protective globe of plasma into an offensive weapon that fires smaller tracking projectiles. The Hunra believes anything that can be a weapon is a weapon, and he commands the Aeroglabe accordingly. Noted to prefer the bustling energy near Manifold 90-BF.",
       "Link": "Drowner Aeroglabe",
       "Scans": 5,
       "Type": "Ranged",
@@ -469,7 +469,7 @@
       "TileSets": [
         "Fornax"
       ],
-      "Description": "This airborne Hunra lackey has evolved emissive portals that burst with spirals of deadly energy, damaging anything in their path.\n\n Thanks to the Aerospira, any kin of Fornax who has a run afoul of the Hunra must not only watch their back, but the sky above as well.",
+      "Description": "This airborne Hunra lackey has evolved emissive portals that burst with spirals of deadly energy, damaging anything in their path.\n\n Thanks to the Aerospira, any kin of Fornax who has a run afoul of the Hunra must not only watch their back, but the sky above as well. Noted to prefer the bustling energy near Manifold 90-BF.",
       "Link": "Drowner Aerospira",
       "Scans": 5,
       "Type": "Ranged",

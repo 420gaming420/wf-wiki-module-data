@@ -1148,7 +1148,7 @@ local DamageTypes = {
 			DarkModeColor = "#d5d5d5",
 			Icon = "DisrupterAncientDE.png",
 			InternalName = "DT_ENERGY_DRAIN",
-			Link = "Damage/Energy Drain",
+			Link = "Damage/Energy Drain Damage",
 			Name = "Energy Drain"
 		},
 		Finisher = {

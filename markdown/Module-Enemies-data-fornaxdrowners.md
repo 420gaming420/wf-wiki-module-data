@@ -1,7 +1,7 @@
 ---
 title: "Module:Enemies/data/fornaxdrowners"
 wiki_url: "https://wiki.warframe.com/w/Module/Enemies/data/fornaxdrowners"
-wiki_timestamp: "2026-12-17T15:23:46Z"
+wiki_timestamp: "2026-12-23T08:17:31Z"
 ---
 
 *Documentation for this module may be created at [Module:Enemies/data/fornaxdrowners/doc](/w/Module:Enemies/data/fornaxdrowners/doc?action=edit&redlink=1 "Module:Enemies/data/fornaxdrowners/doc (page does not exist)")*
@@ -56,7 +56,7 @@ return{
     },
     ["Drowner Aeroglabe"] = {
         General = {
-            Description = "This Drowner has adapted what was once a protective globe of plasma into an offensive weapon that fires smaller tracking projectiles. The Hunra believes anything that can be a weapon is a weapon, and he commands the Aeroglabe accordingly.",
+            Description = "This Drowner has adapted what was once a protective globe of plasma into an offensive weapon that fires smaller tracking projectiles. The Hunra believes anything that can be a weapon is a weapon, and he commands the Aeroglabe accordingly. Noted to prefer the bustling energy near Manifold 90-BF.",
             Faction = "Fornax Drowners",
             Image = "DrownerAeroglabe.png",
             InternalName = "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/TscAerolystAgentB",
@@ -78,7 +78,7 @@ return{
     },
     ["Drowner Aerospira"] = {
         General = {
-            Description = "This airborne Hunra lackey has evolved emissive portals that burst with spirals of deadly energy, damaging anything in their path.\n\n Thanks to the Aerospira, any kin of Fornax who has a run afoul of the Hunra must not only watch their back, but the sky above as well.",
+            Description = "This airborne Hunra lackey has evolved emissive portals that burst with spirals of deadly energy, damaging anything in their path.\n\n Thanks to the Aerospira, any kin of Fornax who has a run afoul of the Hunra must not only watch their back, but the sky above as well. Noted to prefer the bustling energy near Manifold 90-BF.",
             Faction = "Fornax Drowners",
             Image = "DrownerAerospira.png",
             InternalName = "/Lotus/Types/Enemies/TauFornax/Sentients/TscAerolyst/TscAerolystAgentC",
@@ -236,7 +236,7 @@ return{
     },
     ["Drowner Stevidact"] = {
         General = {
-            Description = "Perfectly evolved to toss around cargo, these former Haulers chose to betray their kin. Now a weapon of intimidation and destruction, they toss volatile goods at anyone the Hunra has deemed an enemy.",
+            Description = "Perfectly evolved to toss around cargo, these former Haulers chose to betray their kin. Now a weapon of intimidation and destruction, they toss volatile goods at anyone the Hunra has deemed an enemy. Noted to prefer the bustling energy near Manifold 90-BF.",
             Faction = "Fornax Drowners",
             Image = "DrownerStevidact.png",
             InternalName = "/Lotus/Types/Enemies/TauFornax/Sentients/TscLobalyst/TscLobalystAgent",

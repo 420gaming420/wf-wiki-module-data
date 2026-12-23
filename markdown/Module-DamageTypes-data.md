@@ -1,7 +1,7 @@
 ---
 title: "Module:DamageTypes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DamageTypes/data"
-wiki_timestamp: "2026-12-22T03:51:42Z"
+wiki_timestamp: "2026-12-22T22:40:23Z"
 ---
 
 ## Contents
@@ -1549,7 +1549,7 @@ local DamageTypes = {
 			DarkModeColor = "#d5d5d5",
 			Icon = "DisrupterAncientDE.png",
 			InternalName = "DT_ENERGY_DRAIN",
-			Link = "Damage/Energy Drain",
+			Link = "Damage/Energy Drain Damage",
 			Name = "Energy Drain"
 		},
 		Finisher = {

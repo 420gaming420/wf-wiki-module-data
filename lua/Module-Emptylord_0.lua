@@ -66,7 +66,13 @@ function p.getAbility(frame)
 	
 	local description = abilityData.revised_desc or abilityData.live_desc or "Unchanged."
 	if description ~= "" then
-		table.insert(out, "{{quote|" .. description .. "}}")
+		table.insert(out, "{{quote|" .. description .."}}")
+	end
+	
+	local revisedNote = abilityData.revised_note or ""
+	if revisedNote ~=""  then 
+		table.insert(out, "<b>Editor notes</b>")
+		table.insert(out, "<dl><dd>" .. tostring(revisedNote) .. "</dd></dl>")
 	end
 
 	return frame:preprocess(table.concat(out, "\n"))
