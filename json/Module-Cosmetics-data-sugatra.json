@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-24T12:10:27.929Z"
+    "converted_at": "2026-12-24T08:29:07.179Z"
   },
   "_comments": "",
   "Tammpet Sugatra": {
@@ -14,6 +14,16 @@
     "Link": "Tammpet Sugatra",
     "Name": "Tammpet Sugatra",
     "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/Sugotchi1999MeleeDangle",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Zato Sugatra": {
+    "Type": "Sugatra",
+    "Image": "ZatoSugatra.png",
+    "Description": "This meditation-bead Sugatra is a signature adornment of Excalibur Zato.",
+    "Link": "Zato Sugatra",
+    "Name": "Zato Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/Excalibur/ExcaliburDeluxeSugatra",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -37,13 +47,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Zato Sugatra": {
+  "Vala Prime Sugatra": {
     "Type": "Sugatra",
-    "Image": "ZatoSugatra.png",
-    "Description": "This meditation-bead Sugatra is a signature adornment of Excalibur Zato.",
-    "Link": "Zato Sugatra",
-    "Name": "Zato Sugatra",
-    "InternalName": "/Lotus/Upgrades/Skins/Excalibur/ExcaliburDeluxeSugatra",
+    "Image": "ValaPrimeSugatra.png",
+    "Description": "A prized relic from the Orokin era. These ornaments decorated the weapons of their military vanguard.",
+    "Link": "Vala Prime Sugatra",
+    "Name": "Vala Prime Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/ValaPrimeMeleeDangle",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -57,14 +67,14 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Vala Prime Sugatra": {
+  "Melia Sugatra": {
     "Type": "Sugatra",
-    "Image": "ValaPrimeSugatra.png",
-    "Description": "A prized relic from the Orokin era. These ornaments decorated the weapons of their military vanguard.",
-    "Link": "Vala Prime Sugatra",
-    "Name": "Vala Prime Sugatra",
-    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/ValaPrimeMeleeDangle",
-    "ExcludeFromCodex": false,
+    "Image": "MeliaSugatra.png",
+    "Description": "This dazzling floral form can conceal darker intentions.",
+    "Link": "Melia Sugatra",
+    "Name": "Melia Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/SarynDeluxeMeleeDangle",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Naviga Prime Sugatra": {
@@ -77,16 +87,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Melia Sugatra": {
-    "Type": "Sugatra",
-    "Image": "MeliaSugatra.png",
-    "Description": "This dazzling floral form can conceal darker intentions.",
-    "Link": "Melia Sugatra",
-    "Name": "Melia Sugatra",
-    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/SarynDeluxeMeleeDangle",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
   "Nikana Prime Sugatra": {
     "Type": "Sugatra",
     "Image": "NikanaPrimeSugatra.png",
@@ -95,6 +95,16 @@
     "Name": "Nikana Prime Sugatra",
     "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/NikanaPrimeMeleeDangle",
     "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
+  "Tentacyst": {
+    "Type": "Sugatra",
+    "Image": "Tentacyst.png",
+    "Description": "A disgusting little nib of flesh to infest the hilt of any Melee Weapon.",
+    "Link": "Tentacyst",
+    "Name": "Tentacyst",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/EmbolistMeleeDangle",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Marquis Sugatra": {
@@ -127,13 +137,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Tentacyst": {
+  "TennoCon 2022 Sugatra": {
     "Type": "Sugatra",
-    "Image": "Tentacyst.png",
-    "Description": "A disgusting little nib of flesh to infest the hilt of any Melee Weapon.",
-    "Link": "Tentacyst",
-    "Name": "Tentacyst",
-    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/EmbolistMeleeDangle",
+    "Image": "TennoCon2022Sugatra.png",
+    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2022.",
+    "Link": "TennoCon 2022 Sugatra",
+    "Name": "TennoCon 2022 Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/TennoCon2022SugatraMeleeDangle",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -147,23 +157,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "TennoCon 2022 Sugatra": {
+  "Tanau Sugatra": {
     "Type": "Sugatra",
-    "Image": "TennoCon2022Sugatra.png",
-    "Description": "Bestowed upon those who joined together in celebration at TennoCon 2022.",
-    "Link": "TennoCon 2022 Sugatra",
-    "Name": "TennoCon 2022 Sugatra",
-    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/TennoCon2022SugatraMeleeDangle",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Pataga Sugatra": {
-    "Type": "Sugatra",
-    "Image": "PatagaSugatra.png",
-    "Description": "This sugatra is favoured by Tenno participating in the Conclave, as it is a symbol of unity and conviction.",
-    "Link": "Pataga Sugatra",
-    "Name": "Pataga Sugatra",
-    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/TennoMeleeDangle",
+    "Image": "TanauSugatra.png",
+    "Description": "The entrancing light of this fiery sugatra will lead the unwary astray.",
+    "Link": "Tanau Sugatra",
+    "Name": "Tanau Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/LNYFireSugatra",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -187,6 +187,16 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
+  "Spektaka Prime Sugatra": {
+    "Type": "Sugatra",
+    "Image": "SpektakaPrimeSugatra.png",
+    "Description": "See and be seen with this captivating Sugatra.",
+    "Link": "Spektaka Prime Sugatra",
+    "Name": "Spektaka Prime Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/TwitchPrimeMeleeDangle",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Eskhatos Sugatra": {
     "Type": "Sugatra",
     "Image": "EskhatosSugatra.png",
@@ -197,13 +207,13 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
-  "Spektaka Prime Sugatra": {
+  "Sigma Series Sugatra": {
     "Type": "Sugatra",
-    "Image": "SpektakaPrimeSugatra.png",
-    "Description": "See and be seen with this captivating Sugatra.",
-    "Link": "Spektaka Prime Sugatra",
-    "Name": "Spektaka Prime Sugatra",
-    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/TwitchPrimeMeleeDangle",
+    "Image": "SigmaSeriesSugatra.png",
+    "Description": "A Sugatra that was traditionally clipped to the weapons of Old War Railjack crews.",
+    "Link": "Sigma Series Sugatra",
+    "Name": "Sigma Series Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/TnRailJackSugatra",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -227,16 +237,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Sigma Series Sugatra": {
-    "Type": "Sugatra",
-    "Image": "SigmaSeriesSugatra.png",
-    "Description": "A Sugatra that was traditionally clipped to the weapons of Old War Railjack crews.",
-    "Link": "Sigma Series Sugatra",
-    "Name": "Sigma Series Sugatra",
-    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/TnRailJackSugatra",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
   "Sardin Prime Sugatra": {
     "Type": "Sugatra",
     "Image": "SardinPrimeSugatra.png",
@@ -244,16 +244,6 @@
     "Link": "Sardin Prime Sugatra",
     "Name": "Sardin Prime Sugatra",
     "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/PrimeDangleEMeleeDangle",
-    "ExcludeFromCodex": false,
-    "CodexSecret": false
-  },
-  "Boolean Sugatra": {
-    "Type": "Sugatra",
-    "Image": "BooleanSugatra.png",
-    "Description": "A Cephalon inspired Sugatra.",
-    "Link": "Boolean Sugatra",
-    "Name": "Boolean Sugatra",
-    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/CephalonSugatraDangle",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -267,6 +257,16 @@
     "ExcludeFromCodex": true,
     "CodexSecret": false
   },
+  "Boolean Sugatra": {
+    "Type": "Sugatra",
+    "Image": "BooleanSugatra.png",
+    "Description": "A Cephalon inspired Sugatra.",
+    "Link": "Boolean Sugatra",
+    "Name": "Boolean Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/CephalonSugatraDangle",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
   "Quaro Sugatra": {
     "Type": "Sugatra",
     "Image": "QuaroSugatra.png",
@@ -275,6 +275,16 @@
     "Name": "Quaro Sugatra",
     "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/CorpusMeleeDangle",
     "ExcludeFromCodex": true,
+    "CodexSecret": false
+  },
+  "Pyra Sugatra": {
+    "Type": "Sugatra",
+    "Image": "PyraSugatra.png",
+    "Description": "During the height of the Old War, Tenno raiders used these flaming sugatras to intimidate and distract enemies.",
+    "Link": "Pyra Sugatra",
+    "Name": "Pyra Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/FireMeleeDangle",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Kuva Cord": {
@@ -297,14 +307,14 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Pyra Sugatra": {
+  "Ki'Teer Sugatra": {
     "Type": "Sugatra",
-    "Image": "PyraSugatra.png",
-    "Description": "During the height of the Old War, Tenno raiders used these flaming sugatras to intimidate and distract enemies.",
-    "Link": "Pyra Sugatra",
-    "Name": "Pyra Sugatra",
-    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/FireMeleeDangle",
-    "ExcludeFromCodex": false,
+    "Image": "Ki'TeerSugatra.png",
+    "Description": "The finest Sugatra for your finest weapon.",
+    "Link": "Ki'Teer Sugatra",
+    "Name": "Ki'Teer Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/BaroMeleeDangle",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Atomicycle Key Sugatra": {
@@ -347,16 +357,6 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Ki'Teer Sugatra": {
-    "Type": "Sugatra",
-    "Image": "Ki'TeerSugatra.png",
-    "Description": "The finest Sugatra for your finest weapon.",
-    "Link": "Ki'Teer Sugatra",
-    "Name": "Ki'Teer Sugatra",
-    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/BaroMeleeDangle",
-    "ExcludeFromCodex": true,
-    "CodexSecret": false
-  },
   "Pazza Sugatra": {
     "Type": "Sugatra",
     "Image": "PazzaSugatra.png",
@@ -364,6 +364,16 @@
     "Link": "Pazza Sugatra",
     "Name": "Pazza Sugatra",
     "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/ChainTridentMeleeDangle",
+    "ExcludeFromCodex": false,
+    "CodexSecret": false
+  },
+  "Pataga Sugatra": {
+    "Type": "Sugatra",
+    "Image": "PatagaSugatra.png",
+    "Description": "This sugatra is favoured by Tenno participating in the Conclave, as it is a symbol of unity and conviction.",
+    "Link": "Pataga Sugatra",
+    "Name": "Pataga Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/TennoMeleeDangle",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
@@ -377,13 +387,13 @@
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },
-  "Tanau Sugatra": {
+  "Daman Daybreak Sugatra": {
     "Type": "Sugatra",
-    "Image": "TanauSugatra.png",
-    "Description": "The entrancing light of this fiery sugatra will lead the unwary astray.",
-    "Link": "Tanau Sugatra",
-    "Name": "Tanau Sugatra",
-    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/LNYFireSugatra",
+    "Image": "DamanDaybreakSugatra.png",
+    "Description": "This bright sugatra marks the last dawn your enemies will ever see.",
+    "Link": "Daman Daybreak Sugatra",
+    "Name": "Daman Daybreak Sugatra",
+    "InternalName": "/Lotus/Upgrades/Skins/MeleeDangles/DaybreakDamanMeleeDangle",
     "ExcludeFromCodex": false,
     "CodexSecret": false
   },

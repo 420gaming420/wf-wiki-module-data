@@ -1539,7 +1539,7 @@ return {
 				IsSilent = false,
 				Multishot = 1,
 				PunchThrough = 0,
-				StatusChance = 0.05,
+				StatusChance = 0.2,
 			},
 		},
 		BlockAngle = 90,

@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-20T07:45:40.557Z"
+    "converted_at": "2026-12-24T08:29:14.163Z"
   },
   "_comments": "\t\t-- Update 42: The Shadowgrapher\n\t\t-- Update 43: Jade Shadows: Constellations\n\t\t\t-- InternalName = \"/Lotus/Types/Game/MissionDecks/JadeShadowsConstellationsRewards/JS2KuvaWytchRewardsExtra\",\n\t\t--Update 44.1: Iceblade of Narin: The Icebind\n-- TODO: This data should just be in the data by default instead of generated since we\n-- will eventually bump into issues with weapons that share similar suffixes. For example,\n-- if DE releases a weapon named Dorma, then it will conflict with Forma entries.\n-- Any reward names that start with these strings are not found in Missions tables\n-- Only include weapons with parts (i.e. 'Broken War' and 'Twin Kohmak' can be safely omitted)\n\t-- ['roken War'] = true,\t-- Broken War parts is dropped by enemies\n\t-- ['win Kohmak'] = true,\t-- Twin Kohmak\n\t-- or sk:find'^Eidolon'",
   "Rewards": {
@@ -82047,13 +82047,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -82101,7 +82101,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -82279,13 +82279,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -82333,7 +82333,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -82511,13 +82511,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -82565,7 +82565,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -176412,13 +176412,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -176466,7 +176466,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -176644,13 +176644,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -176698,7 +176698,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -176876,13 +176876,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -176930,7 +176930,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -197574,13 +197574,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -197628,7 +197628,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -197806,13 +197806,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -197860,7 +197860,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -198038,13 +198038,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -198092,7 +198092,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -244521,13 +244521,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -244575,7 +244575,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -244753,13 +244753,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -244807,7 +244807,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -244985,13 +244985,13 @@
             "C": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 13.33,
                 3500
               ],
               [
                 "Vespidae Lashalus",
-                "Ressource",
+                "Resource",
                 6.67,
                 1
               ],
@@ -245039,7 +245039,7 @@
             "B": [
               [
                 "Endo",
-                "Ressource",
+                "Resource",
                 9.43,
                 2500
               ],
@@ -345250,13 +345250,13 @@
         "C": [
           [
             "Endo",
-            "Ressource",
+            "Resource",
             13.33,
             3500
           ],
           [
             "Vespidae Lashalus",
-            "Ressource",
+            "Resource",
             6.67,
             1
           ],
@@ -345304,7 +345304,7 @@
         "B": [
           [
             "Endo",
-            "Ressource",
+            "Resource",
             9.43,
             2500
           ],

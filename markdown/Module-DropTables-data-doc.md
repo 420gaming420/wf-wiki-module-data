@@ -1,7 +1,7 @@
 ---
 title: "Module:DropTables/data/doc"
 wiki_url: "https://wiki.warframe.com/w/Module/DropTables/data/doc"
-wiki_timestamp: "2026-09-21T08:13:14Z"
+wiki_timestamp: "2026-12-23T21:10:45Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -19,7 +19,7 @@ Manually updated fork of the public [Drop Tables](/w/Drop_Tables "Drop Tables") 
 
 See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what various things this is being used for right now.
 
-:   *Last updated: Mon, 21 Sep 2026 08:13:14 +0000 (UTC) by [User:Sean](/w/User:Sean "User:Sean") ([change log](https://wiki.warframe.com/w/Module:DropTables/data/doc?diff=0))*
+:   *Last updated: Wed, 23 Dec 2026 21:10:45 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:DropTables/data/doc?diff=0))*
 
 ## Contents
 
@@ -44,7 +44,8 @@ See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what va
 
 ## How To Update Drop Tables
 
-[[edit](/w/Module:DropTables/data/doc?action=edit&section=1 "Edit Section using Source Editor: How To Update Drop Tables")]
+[[edit](/w/Module:DropTables/data/doc?action=edit&section=1 "Edit Section using Source Editor:
+How To Update Drop Tables")]
 
 1. Login to your wiki account and click "Edit Source" at the top right corner of the page. These pages are usually protected from anonymous editors.
    * If you are an anon and don't want to make an account, you can contribute by writing exactly what you want changed in reference to the official drop tables on the talk page ([Module talk:DropTables/data](/w/Module_talk:DropTables/data "Module talk:DropTables/data")) to streamline the update process for editors.
@@ -58,11 +59,11 @@ See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what va
 
 | [Missions](/w/Mission "Mission") [Edit](https://wiki.warframe.com/w/Template:MissionsNav?action=edit) | | | |
 | --- | --- | --- | --- |
-| PvE | [Star Chart](/w/Star_Chart "Star Chart") | Standard | [Assassination](/w/Assassination "Assassination") • [Capture](/w/Capture "Capture") • [Exterminate](/w/Exterminate "Exterminate") ([Abyssal Zone](/w/Abyssal_Zone "Abyssal Zone")) • [Hijack](/w/Hijack "Hijack") • [Mobile Defense](/w/Mobile_Defense "Mobile Defense") • [Rescue](/w/Rescue "Rescue") • [Sabotage](/w/Sabotage "Sabotage") ([Assault](/w/Assault "Assault") • [Hive](/w/Hive_Sabotage "Hive Sabotage") • [Orokin](/w/Orokin_Sabotage "Orokin Sabotage") • [Reactor](/w/Reactor_Sabotage "Reactor Sabotage") • [Sealab](/w/Sealab_Sabotage "Sealab Sabotage")) • [Spy](/w/Spy "Spy") |
-| Endless | [Alchemy](/w/Alchemy "Alchemy") • [Defection](/w/Defection "Defection") • [Disruption](/w/Disruption "Disruption") • [Defense](/w/Defense "Defense") ([Mirror](/w/Mirror_Defense "Mirror Defense")) • [Excavation](/w/Excavation "Excavation") • [Infested Salvage](/w/Infested_Salvage "Infested Salvage") • [Interception](/w/Interception "Interception") • [Legacyte Harvest](/w/Legacyte_Harvest "Legacyte Harvest") • [Survival](/w/Survival "Survival") ([Conjunction](/w/Conjunction_Survival "Conjunction Survival"), [Hell-Scrub](/w/Hell-Scrub "Hell-Scrub")) • [Void Armageddon](/w/Void_Armageddon "Void Armageddon") • [Void Cascade](/w/Void_Cascade "Void Cascade") • [Void Flood](/w/Void_Flood "Void Flood") |
-| [Free Roam](/w/Landscape "Landscape") | [Bounty](/w/Bounty "Bounty") ([Isolation Vault](/w/Isolation_Vault "Isolation Vault"), [Heist](/w/Heist "Heist")) |
+| PvE | [Star Chart](/w/Star_Chart "Star Chart") | Standard | [Assassination](/w/Assassination "Assassination") • [Capture](/w/Capture "Capture") • [Exterminate](/w/Exterminate "Exterminate") ([Abyssal Zone](/w/Abyssal_Zone "Abyssal Zone")) • [Hijack](/w/Hijack "Hijack") • [Mobile Defense](/w/Mobile_Defense "Mobile Defense") ([Engineer](/w/Engineer_Defense "Engineer Defense")) • [Rescue](/w/Rescue "Rescue") • [Sabotage](/w/Sabotage "Sabotage") ([Assault](/w/Assault "Assault") • [Hive](/w/Hive_Sabotage "Hive Sabotage") • [Orokin](/w/Orokin_Sabotage "Orokin Sabotage") • [Reactor](/w/Reactor_Sabotage "Reactor Sabotage") • [Sealab](/w/Sealab_Sabotage "Sealab Sabotage")) • [Spy](/w/Spy "Spy") |
+| Endless | [Alchemy](/w/Alchemy "Alchemy") • [Convoy](/w/Convoy "Convoy") • [Defection](/w/Defection "Defection") • [Disruption](/w/Disruption "Disruption") • [Defense](/w/Defense "Defense") ([Mirror](/w/Mirror_Defense "Mirror Defense")) • [Excavation](/w/Excavation "Excavation") • [Harvest](/w/Harvest "Harvest") • [Infested Salvage](/w/Infested_Salvage "Infested Salvage") • [Interception](/w/Interception "Interception") • [Legacyte Harvest](/w/Legacyte_Harvest "Legacyte Harvest") • [Mayhem](/w/Mayhem "Mayhem") • [Racket](/w/Racket "Racket") • [Survival](/w/Survival "Survival") ([Conjunction](/w/Conjunction_Survival "Conjunction Survival") • [Hell-Scrub](/w/Hell-Scrub "Hell-Scrub") • [Kuva](/w/Kuva_Survival "Kuva Survival") • [Sandstorm](/w/Sandstorm_Survival "Sandstorm Survival")) • [Void Armageddon](/w/Void_Armageddon "Void Armageddon") • [Void Cascade](/w/Void_Cascade "Void Cascade") • [Void Flood](/w/Void_Flood "Void Flood") |
+| [Free Roam](/w/Landscape "Landscape") | [Bounty](/w/Bounty "Bounty") ([Isolation Vault](/w/Isolation_Vault "Isolation Vault") • [Heist](/w/Heist "Heist")) |
 | [Arena](/w/Arena "Arena") | [The Index](/w/The_Index "The Index") • [Rathuum](/w/Rathuum "Rathuum") |
-| Special | [Ascension](/w/Ascension "Ascension") • [Faceoff](/w/Faceoff "Faceoff") • [Follie's Hunt](/w/Follie%27s_Hunt "Follie's Hunt") • [Granum Void](/w/Granum_Void "Granum Void") • [Junction](/w/Junction "Junction") • [Netracells](/w/Netracells "Netracells") • [Recovery](/w/Recovery "Recovery") • [Sanctuary Onslaught](/w/Sanctuary_Onslaught "Sanctuary Onslaught") • [Shrine Defense](/w/Shrine_Defense "Shrine Defense") |
+| Special | [Ascension](/w/Ascension "Ascension") • [Faceoff](/w/Faceoff "Faceoff") • [Follie's Hunt](/w/Follie%27s_Hunt "Follie's Hunt") • [Granum Void](/w/Granum_Void "Granum Void") • [Junction](/w/Junction "Junction") • [Netracells](/w/Netracells "Netracells") • [Nightwalk](/w/Nightwalk "Nightwalk") • [Recovery](/w/Recovery "Recovery") • [Sanctuary Onslaught](/w/Sanctuary_Onslaught "Sanctuary Onslaught") • [Shrine Defense](/w/Shrine_Defense "Shrine Defense") • [The Icebind](/w/The_Icebind "The Icebind") • [The Ringway](/w/The_Ringway "The Ringway") |
 | Archimedea | [Deep Archimedea](/w/Deep_Archimedea "Deep Archimedea") • [Temporal Archimedea](/w/Temporal_Archimedea "Temporal Archimedea") |
 | [Dark Refractory](/w/Dark_Refractory "Dark Refractory") | [The Descendia](/w/The_Descendia "The Descendia") • [The Perita Rebellion](/w/The_Perita_Rebellion "The Perita Rebellion") • [The Guilty](/w/The_Guilty "The Guilty") |
 | [Archwing](/w/Archwing "Archwing") | [Exterminate](/w/Exterminate "Exterminate") • [Interception](/w/Interception "Interception") • [Mobile Defense](/w/Mobile_Defense "Mobile Defense") • [Pursuit](/w/Pursuit "Pursuit") • [Rush](/w/Rush_(Archwing) "Rush (Archwing)") • [Sabotage](/w/Sabotage#Archwing_Reactor_Sabotage "Sabotage") |
@@ -80,7 +81,8 @@ See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what va
 
 ## Mod Drop Table Schema
 
-[[edit](/w/Module:DropTables/data/doc?action=edit&section=2 "Edit Section using Source Editor: Mod Drop Table Schema")]
+[[edit](/w/Module:DropTables/data/doc?action=edit&section=2 "Edit Section using Source Editor:
+Mod Drop Table Schema")]
 
 ```lua
 {
@@ -100,7 +102,8 @@ See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what va
 
 ## General Drop Table Schema
 
-[[edit](/w/Module:DropTables/data/doc?action=edit&section=3 "Edit Section using Source Editor: General Drop Table Schema")]
+[[edit](/w/Module:DropTables/data/doc?action=edit&section=3 "Edit Section using Source Editor:
+General Drop Table Schema")]
 
 ```lua
 {
@@ -121,7 +124,8 @@ See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what va
 
 ## Enemies Entry Schema
 
-[[edit](/w/Module:DropTables/data/doc?action=edit&section=4 "Edit Section using Source Editor: Enemies Entry Schema")]
+[[edit](/w/Module:DropTables/data/doc?action=edit&section=4 "Edit Section using Source Editor:
+Enemies Entry Schema")]
 
 ```lua
 		["Enemy Name"] = {
@@ -157,7 +161,8 @@ See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what va
 
 ## Missions Entry Schema
 
-[[edit](/w/Module:DropTables/data/doc?action=edit&section=5 "Edit Section using Source Editor: Missions Entry Schema")]
+[[edit](/w/Module:DropTables/data/doc?action=edit&section=5 "Edit Section using Source Editor:
+Missions Entry Schema")]
 
 ```lua
 		Spy1 = {
@@ -212,17 +217,19 @@ See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what va
 
 ## Rewards Subtable Collection
 
-[[edit](/w/Module:DropTables/data/doc?action=edit&section=6 "Edit Section using Source Editor: Rewards Subtable Collection")]
+[[edit](/w/Module:DropTables/data/doc?action=edit&section=6 "Edit Section using Source Editor:
+Rewards Subtable Collection")]
 
 Any reward entries added to the `Enemies` and `Missions` collections are automatically populated into the Rewards collection, indexed by item name and with the following schema:
 
 | Key/Column Name | Data Type | Required? | Explanation/Description | Example(s) |
 | --- | --- | --- | --- | --- |
-| Number index | Table (of table entries) | ✔️ | Each item name is mapped to an array-like table containing table entries about their drop source. | ```lua ["Ambassador Blueprint"] = { 		{ 			[1] = "Missions", 			[2] = "VeilProximaSurvival", 			[3] = "C" 			[4] = 2, 			Entry = { "Ambassador Blueprint", "Blueprint", 16.67 }, 			Probability: 0.1667, 			Source = reference to original table entry, 		}, 		{ 			[1] = "Missions", 			[2] = "NeptuneProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, 			[1] = "Missions", 			[2] = "PlutoProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, 		{ 			[1] = "Missions", 			[2] = "VenusProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, } ``` |
+| Number index | Table (of table entries) | ✔️ | Each item name is mapped to an array-like table containing table entries about their drop source. | ```lua ["Ambassador Blueprint"] = { 		{ 			[1] = "Missions", 			[2] = "VeilProximaSurvival", 			[3] = "C" 			[4] = 2, 			Entry = { "Ambassador Blueprint", "Blueprint", 16.67 }, 			Probability = 0.1667, 			Source = reference to original table entry, 		}, 		{ 			[1] = "Missions", 			[2] = "NeptuneProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, 			[1] = "Missions", 			[2] = "PlutoProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, 		{ 			[1] = "Missions", 			[2] = "VenusProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, } ``` |
 
 ### Viewing Contents via API Call
 
-[[edit](/w/Module:DropTables/data/doc?action=edit&section=7 "Edit Section using Source Editor: Viewing Contents via API Call")]
+[[edit](/w/Module:DropTables/data/doc?action=edit&section=7 "Edit Section using Source Editor:
+Viewing Contents via API Call")]
 
 [![](/images/thumb/CephalonSimaris.jpg/60px-CephalonSimaris.jpg?4a8c5)](/w/Cephalon_Simaris "Cephalon Simaris")
 
@@ -268,7 +275,8 @@ fetch(url)
 
 ## Differences Between Official Repo And Wiki's Drop Tables
 
-[[edit](/w/Module:DropTables/data/doc?action=edit&section=8 "Edit Section using Source Editor: Differences Between Official Repo And Wiki's Drop Tables")]
+[[edit](/w/Module:DropTables/data/doc?action=edit&section=8 "Edit Section using Source Editor:
+Differences Between Official Repo And Wiki's Drop Tables")]
 
 **The official drop table repository and the wiki's repo are not one-to-one, just as the official repo is not one-to-one with actual in-game drop tables.** Entries are manually edited and audited for the purposes of rendering content properly on the wiki. **DO NOT ASSUME THIS IS THE SAME AS THE OFFICIAL REPO OR IN-GAME DROP TABLES.**
 
@@ -300,9 +308,8 @@ Official repo
 
 ## Updating Relic Drop Locations Notes
 
-[[edit](/w/Module:DropTables/data/doc?action=edit&section=9 "Edit Section using Source Editor: Updating Relic Drop Locations Notes")]
-
-*This section is [transcluded](https://en.wikipedia.org/wiki/Help:Transclusion "wikipedia:Help:Transclusion") from [Module:Void/data/doc § Updating Notes](/w/Module:Void/data/doc#Updating_Notes "Module:Void/data/doc"). To change it, please [edit the transcluded page](https://wiki.warframe.com/w/Module:Void/data/doc?action=edit).*
+[[edit](/w/Module:DropTables/data/doc?action=edit&section=9 "Edit Section using Source Editor:
+Updating Relic Drop Locations Notes")]
 
 Every [Prime Access](/w/Prime_Access "Prime Access") (once every ~3 months or financial quarter), DE will release new Void Relics that will contain at least one component/blueprint of the new Primes released. In addition, the oldest available Primes' relics will be removed from the game's [Drop Tables](/w/Drop_Table "Drop Table") to make room for the new relics and to not dilute the drop tables further. In some cases, newer/recent Prime items' parts would be unavailable to farm when DE removes these old relics, so they will add additional relics (separate from the newly released Primes) to make these items farmable.
 
@@ -312,7 +319,8 @@ Updating the vaulted status of relics here will automatically tag the appropriat
 
 ### Prime Item Ducat Sell Price
 
-[[edit](/w/Module:Void/data/doc?action=edit&section=T-1 "Edit Section using Source Editor: Prime Item Ducat Sell Price")]
+[[edit](/w/Module:Void/data/doc?action=edit&section=T-1 "Edit Section using Source Editor:
+Prime Item Ducat Sell Price")]
 
 Editors do not need to add [![](/images/thumb/OrokinDucats.png/32px-OrokinDucats.png?23930)](/w/Orokin_Ducats "Orokin Ducats") [Orokin Ducats](/w/Orokin_Ducats "Orokin Ducats") sell prices to every item manually. Prices can be determined based on drop rarity:
 
@@ -323,17 +331,19 @@ Editors do not need to add [![](/images/thumb/OrokinDucats.png/32px-OrokinDucats
 * If an item part is a common and uncommon drop in different relics, it is worth 25 Ducats instead
 * If an item part is a common and rare drop in different relics, it is worth 25 Ducats instead
 
-If there is item that deviates from this rule, please update the `DUCAT_EXCEPTIONS` table.
+If there is an item that deviates from this rule, please update the `DUCAT_EXCEPTIONS` table.
 
 ### Creating New Void Relic Pages
 
-[[edit](/w/Module:Void/data/doc?action=edit&section=T-2 "Edit Section using Source Editor: Creating New Void Relic Pages")]
+[[edit](/w/Module:Void/data/doc?action=edit&section=T-2 "Edit Section using Source Editor:
+Creating New Void Relic Pages")]
 
-Use [Template:VoidRelicArticle](/w/Template:VoidRelicArticle "Template:VoidRelicArticle") as reference for creating new Void Relic articles. See [WARFRAME Wiki:Creating New Pages#Create New Void Relic Article](/w/WARFRAME_Wiki:Creating_New_Pages#Create_New_Void_Relic_Article "WARFRAME Wiki:Creating New Pages") for a sample text input to article wizard.
+Use [WARFRAME Wiki:Creating New Pages#Create New Void Relic Article](/w/WARFRAME_Wiki:Creating_New_Pages#Create_New_Void_Relic_Article "WARFRAME Wiki:Creating New Pages") to create a new Void Relic article. It is based on [Template:VoidRelicArticle](/w/Template:VoidRelicArticle "Template:VoidRelicArticle").
 
 ### Module:DropTables/data
 
-[[edit](/w/Module:Void/data/doc?action=edit&section=T-3 "Edit Section using Source Editor: Module:DropTables/data")]
+[[edit](/w/Module:Void/data/doc?action=edit&section=T-3 "Edit Section using Source Editor:
+Module:DropTables/data")]
 
 A simple find & replace should be enough to keep relic drops in [Module:DropTables/data](/w/Module:DropTables/data "Module:DropTables/data") up-to-date with the latest [Prime Access](/w/Prime_Access "Prime Access")/[Prime Resurgence](/w/Prime_Resurgence "Prime Resurgence"). This is especially true if the number of relics introduced is equal to the number of relics removed from drop tables. However, there had been times where there is an unequal number of removed/added relics (mainly because some Prime weapons have varying numbers of parts associated with its crafting recipe; Prime parts are distributed across relics so that only one part from a unique weapon may be present in any given relic) which requires editors to manually go through each relevant mission drop table to audit for accuracy.
 
@@ -351,11 +361,13 @@ Notable patterns in relic drop distribution:
 
 #### Examples
 
-[[edit](/w/Module:Void/data/doc?action=edit&section=T-4 "Edit Section using Source Editor: Examples")]
+[[edit](/w/Module:Void/data/doc?action=edit&section=T-4 "Edit Section using Source Editor:
+Examples")]
 
 ##### U31.7 - Khora Prime
 
-[[edit](/w/Module:Void/data/doc?action=edit&section=T-5 "Edit Section using Source Editor: U31.7 - Khora Prime")]
+[[edit](/w/Module:Void/data/doc?action=edit&section=T-5 "Edit Section using Source Editor:
+U31.7 - Khora Prime")]
 
 [Update 31.7](/w/Update_31#Update_31.7 "Update 31") (2022-07-16) relic drop locations update for [![](/images/thumb/KhoraPrime_Thumb.png/32px-KhoraPrime_Thumb.png?730fb)](/w/Khora/Prime "Khora/Prime") [Khora Prime](/w/Khora/Prime "Khora/Prime")/[![](/images/thumb/HystrixPrime.png/32px-HystrixPrime.png?51199)](/w/Hystrix_Prime "Hystrix Prime") [Hystrix Prime](/w/Hystrix_Prime "Hystrix Prime")/[![](/images/thumb/DualKeresPrime.png/32px-DualKeresPrime.png?e0ad8)](/w/Dual_Keres_Prime "Dual Keres Prime") [Dual Keres Prime](/w/Dual_Keres_Prime "Dual Keres Prime") relics ([![](/images/thumb/InarosPrime_Thumb.png/32px-InarosPrime_Thumb.png?cd69a)](/w/Inaros/Prime "Inaros/Prime") [Inaros Prime](/w/Inaros/Prime "Inaros/Prime")/[![](/images/thumb/PantheraPrime.png/32px-PantheraPrime.png?a55ec)](/w/Panthera_Prime "Panthera Prime") [Panthera Prime](/w/Panthera_Prime "Panthera Prime")/[![](/images/thumb/KarystPrime.png/32px-KarystPrime.png?ba1c9)](/w/Karyst_Prime "Karyst Prime") [Karyst Prime](/w/Karyst_Prime "Karyst Prime") vaulted):
 
@@ -389,7 +401,8 @@ Notable patterns in relic drop distribution:
 
 ##### U31.3 - Garuda Prime
 
-[[edit](/w/Module:Void/data/doc?action=edit&section=T-6 "Edit Section using Source Editor: U31.3 - Garuda Prime")]
+[[edit](/w/Module:Void/data/doc?action=edit&section=T-6 "Edit Section using Source Editor:
+U31.3 - Garuda Prime")]
 
 [Update 31.3](/w/Update_31#Update_31.3 "Update 31") (2022-03-28) relic drop locations update for [![](/images/thumb/GarudaPrime_Thumb.png/32px-GarudaPrime_Thumb.png?13f16)](/w/Garuda/Prime "Garuda/Prime") [Garuda Prime](/w/Garuda/Prime "Garuda/Prime")/[![](/images/thumb/NagantakaPrime.png/32px-NagantakaPrime.png?8eb34)](/w/Nagantaka_Prime "Nagantaka Prime") [Nagantaka Prime](/w/Nagantaka_Prime "Nagantaka Prime")/[![](/images/thumb/CorvasPrime.png/32px-CorvasPrime.png?290fd)](/w/Corvas_Prime "Corvas Prime") [Corvas Prime](/w/Corvas_Prime "Corvas Prime") relics ([![](/images/thumb/TitaniaPrime_Thumb.png/32px-TitaniaPrime_Thumb.png?a33ec)](/w/Titania/Prime "Titania/Prime") [Titania Prime](/w/Titania/Prime "Titania/Prime")/[![](/images/thumb/CorinthPrime.png/32px-CorinthPrime.png?5c1bb)](/w/Corinth_Prime "Corinth Prime") [Corinth Prime](/w/Corinth_Prime "Corinth Prime")/[![](/images/thumb/PangolinPrime.png/32px-PangolinPrime.png?51917)](/w/Pangolin_Prime "Pangolin Prime") [Pangolin Prime](/w/Pangolin_Prime "Pangolin Prime") vaulted):
 
@@ -413,7 +426,8 @@ Notable patterns in relic drop distribution:
 
 ##### U31.0 - Harrow Prime
 
-[[edit](/w/Module:Void/data/doc?action=edit&section=T-7 "Edit Section using Source Editor: U31.0 - Harrow Prime")]
+[[edit](/w/Module:Void/data/doc?action=edit&section=T-7 "Edit Section using Source Editor:
+U31.0 - Harrow Prime")]
 
 [Update 31.0](/w/Update_31#Update_31.0 "Update 31") (2021-12-15) relic drop locations update for [![](/images/thumb/HarrowPrime_Thumb.png/32px-HarrowPrime_Thumb.png?9cd5a)](/w/Harrow/Prime "Harrow/Prime") [Harrow Prime](/w/Harrow/Prime "Harrow/Prime")/[![](/images/thumb/ScourgePrime.png/32px-ScourgePrime.png?a0ef5)](/w/Scourge_Prime "Scourge Prime") [Scourge Prime](/w/Scourge_Prime "Scourge Prime")/[![](/images/thumb/KnellPrime.png/32px-KnellPrime.png?08b42)](/w/Knell_Prime "Knell Prime") [Knell Prime](/w/Knell_Prime "Knell Prime") relics ([![](/images/thumb/IvaraPrime_Thumb.png/32px-IvaraPrime_Thumb.png?59590)](/w/Ivara/Prime "Ivara/Prime") [Ivara Prime](/w/Ivara/Prime "Ivara/Prime")/[![](/images/thumb/BazaPrime.png/32px-BazaPrime.png?c1df2)](/w/Baza_Prime "Baza Prime") [Baza Prime](/w/Baza_Prime "Baza Prime")/[![](/images/thumb/AksomatiPrime.png/32px-AksomatiPrime.png?ce035)](/w/Aksomati_Prime "Aksomati Prime") [Aksomati Prime](/w/Aksomati_Prime "Aksomati Prime") vaulted):
 
@@ -437,9 +451,12 @@ Notable patterns in relic drop distribution:
 * [![](/images/thumb/AxiRelicIntact.png/32px-AxiRelicIntact.png?6cadf)](/w/Axi_G6 "Axi G6") [Axi G6](/w/Axi_G6 "Axi G6") -> [![](/images/thumb/AxiRelicIntact.png/32px-AxiRelicIntact.png?6cadf)](/w/Axi_C7 "Axi C7") [Axi C7](/w/Axi_C7 "Axi C7")
 * [![](/images/thumb/AxiRelicIntact.png/32px-AxiRelicIntact.png?6cadf)](/w/Axi_I2 "Axi I2") [Axi I2](/w/Axi_I2 "Axi I2") -> [![](/images/thumb/AxiRelicIntact.png/32px-AxiRelicIntact.png?6cadf)](/w/Axi_S9 "Axi S9") [Axi S9](/w/Axi_S9 "Axi S9")
 
+  *This section is [transcluded](https://en.wikipedia.org/wiki/Help:Transclusion "wikipedia:Help:Transclusion") from [Module:Void/data/doc § Updating Notes](/w/Module:Void/data/doc#Updating_Notes "Module:Void/data/doc"). To change it, please [edit the transcluded page](https://wiki.warframe.com/w/Module:Void/data/doc?action=edit).*
+
 ## References
 
-[[edit](/w/Module:DropTables/data/doc?action=edit&section=10 "Edit Section using Source Editor: References")]
+[[edit](/w/Module:DropTables/data/doc?action=edit&section=10 "Edit Section using Source Editor:
+References")]
 
 1. [↑](#cite_ref-1) (2022, December 14). *[Official Drop Table Repo](https://www.warframe.com/droptables)*. Digital Extremes. Accessed 2022-12-22. [Archived](https://web.archive.org/web/20221217011721/https://n8k6e2y6.ssl.hwcdn.net/repos/hnfvc0o3jnfvc873njb03enrf56.html) from the original on 2022-12-17.
 2. [↑](#cite_ref-2) (2022, December 14). *[Official Drop Table Repo](https://www.warframe.com/droptables)*. Digital Extremes. Accessed 2022-12-26. [Archived](https://web.archive.org/web/20221217011721/https://n8k6e2y6.ssl.hwcdn.net/repos/hnfvc0o3jnfvc873njb03enrf56.html) from the original on 2022-12-17. Lith A5, Lith V9, Meso T6, Meso V8, Neo A7, Neo D6, and Axi F1 are included in 2022-12-14 update of drop table repo, representing a future Atlas/Vauban Prime rerun.
@@ -447,5 +464,6 @@ Notable patterns in relic drop distribution:
 
 ## Drop Table Data
 
-[[edit](/w/Module:DropTables/data/doc?action=edit&section=11 "Edit Section using Source Editor: Drop Table Data")]
+[[edit](/w/Module:DropTables/data/doc?action=edit&section=11 "Edit Section using Source Editor:
+Drop Table Data")]
 

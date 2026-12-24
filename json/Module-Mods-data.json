@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-20T07:45:45.856Z"
+    "converted_at": "2026-12-24T08:29:16.849Z"
   },
   "_comments": "-- TODO: Add buff icons to certain conditional mods and show them in the mod infobox?\n-- TODO: Migrate/add mod descriptions to these tables so we autogenerate them in the main module.\n-- See https://wiki.warframe.com/w/Category:Companion_Mods\n-- https://wiki.warframe.com/w/Category:Warframe_Mods\n-- https://wiki.warframe.com/w/Category:Primary_Mods\n-- https://wiki.warframe.com/w/Category:Pistol_Mods\n-- https://wiki.warframe.com/w/Category:Melee_Mods\n-- https://wiki.warframe.com/w/Category:Necramech_Mods\n-- TODO: I think the last portion of uniqueName is unique enough for indexing\n-- (so that no two innate upgrades share the same index key) so it is safe to use it for innate upgrades and to not expose file path to readers\n-- Main issue being that means we have to use the shorthand index as reference in M:Weapons/data\n-- which I'm not sure if it is a good design decision to do so; using the full uniqueName as index is a much clearer\n-- way of referencing these innate upgrade entries as it guarantees uniqueness and leaves no room for different interpretations\n-- Edit: Tekko and Tekko Prime share the same last portion of their uniqueName\n\t\t\t--Incompatible = { \"\" },\n\t\t\t--UpgradeTypes = {  }",
   "Sets": {
@@ -2776,6 +2776,10 @@
       "Polarity": "Naramon",
       "Name": "Flawed Streamline",
       "Tradable": false,
+      "IconsFoil": [
+        "AtragraphStreamline.png",
+        "AtragraphStreamline_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Warframe/Beginner/AvatarAbilityEfficiencyModBeginner",
       "Incompatible": [
         "Streamline"
@@ -3010,9 +3014,13 @@
         "AVATAR_ACROBATIC_SPEED",
         "AVATAR_DODGE_SPEED"
       ],
-      "Name": "Amalgam Barrel Diffusion",
       "Tradable": false,
+      "Name": "Amalgam Barrel Diffusion",
       "Icon": "AmalgamBarrelDiffusion.png",
+      "IconsFoil": [
+        "AtragraphBarrelDiffusion.png",
+        "AtragraphBarrelDiffusion_Opaque.png"
+      ],
       "Incompatible": [
         "Barrel Diffusion",
         "Flawed Barrel Diffusion",
@@ -3120,6 +3128,10 @@
       "Polarity": "Madurai",
       "Name": "Berserker Fury",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphFury.png",
+        "AtragraphFury_Opaque.png"
+      ],
       "Icon": "BerserkerFury.png",
       "Incompatible": [
         "Flawed Berserker Fury",
@@ -4754,6 +4766,10 @@
       "Polarity": "Madurai",
       "Name": "Hell's Chamber",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphHell'sChamber.png",
+        "AtragraphHell'sChamber_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Shotgun/WeaponFireIterationsMod",
       "Incompatible": [
         "Flawed Hell's Chamber",
@@ -6137,6 +6153,10 @@
       "Polarity": "Madurai",
       "Name": "Flawed Target Cracker",
       "Tradable": false,
+      "IconsFoil": [
+        "AtragraphTargetCracker.png",
+        "AtragraphTargetCracker_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponCritDamageModBeginner",
       "Incompatible": [
         "Target Cracker",
@@ -6358,21 +6378,25 @@
       "CodexSecret": true
     },
     "Seeking Shuriken": {
+      "Description": "Shuriken Augment: Hits expose weaknesses on enemies, reducing their Armor by 70% for 8s.",
+      "IsAbilityAugment": true,
+      "Image": "SeekingShurikenMod.png",
+      "Introduced": "15.6",
+      "Icon": "SeekingShuriken.png",
       "Transmutable": false,
       "Type": "Ash",
-      "Description": "Shuriken Augment: Hits expose weaknesses on enemies, reducing their Armor by 70% for 8s.",
-      "Link": "Seeking Shuriken",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
       "Rarity": "Rare",
+      "Link": "Seeking Shuriken",
+      "BaseDrain": 6,
       "Polarity": "Zenurik",
-      "Image": "SeekingShurikenMod.png",
       "Name": "Seeking Shuriken",
-      "Introduced": "15.6",
+      "Tradable": true,
+      "IconsFoil": [
+        "AtragraphSeekingShuriken.png",
+        "AtragraphSeekingShuriken_Opaque.png"
+      ],
       "MaxRank": 3,
       "InternalName": "/Lotus/Powersuits/Ninja/GlaiveAugmentCard",
-      "Icon": "SeekingShuriken.png",
       "CodexSecret": false
     },
     "Tactical Pump": {
@@ -6511,6 +6535,10 @@
       "Polarity": "Madurai",
       "Name": "Organ Shatter",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphOrganShatter.png",
+        "AtragraphOrganShatter_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Melee/WeaponCritDamageMod",
       "Incompatible": [
         "Amalgam Organ Shatter",
@@ -7647,21 +7675,25 @@
       "CodexSecret": false
     },
     "Blood Forge": {
+      "Description": "Bloodletting Augment: Garuda's equipped weapon is reloaded up to 100%.",
+      "IsAbilityAugment": true,
+      "Image": "BloodForgeMod.png",
+      "Introduced": "27.1",
+      "InternalName": "/Lotus/Powersuits/Garuda/GarudaBloodAugmentCard",
       "Transmutable": false,
       "Type": "Garuda",
-      "Description": "Bloodletting Augment: Garuda's equipped weapon is reloaded up to 100%.",
-      "Link": "Blood Forge",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
       "Rarity": "Rare",
+      "Link": "Blood Forge",
+      "BaseDrain": 6,
       "Polarity": "Zenurik",
-      "Image": "BloodForgeMod.png",
       "Name": "Blood Forge",
-      "Introduced": "27.1",
+      "Tradable": true,
+      "IconsFoil": [
+        "AtragraphBloodForge.png",
+        "AtragraphBloodForge_Opaque.png"
+      ],
       "Icon": "BloodForge.png",
       "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Garuda/GarudaBloodAugmentCard",
       "CodexSecret": false
     },
     "Archon Flow": {
@@ -7750,6 +7782,10 @@
       "Polarity": "Madurai",
       "Name": "Flawed Fury",
       "Tradable": false,
+      "IconsFoil": [
+        "AtragraphFury.png",
+        "AtragraphFury_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponFireRateModBeginner",
       "Incompatible": [
         "Berserker Fury",
@@ -13199,13 +13235,17 @@
       "Link": "Higasa Serration",
       "BaseDrain": 6,
       "Polarity": "Madurai",
-      "Name": "Higasa Serration",
       "Tradable": true,
+      "Name": "Higasa Serration",
       "Incompatible": [
         "Serration",
         "Flawed Serration",
         "Amalgam Serration",
         "Spectral Serration"
+      ],
+      "IconsFoil": [
+        "AtragraphSerration.png",
+        "AtragraphSerration_Opaque.png"
       ],
       "InternalName": "/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaAugment",
       "IsWeaponAugment": true,
@@ -13969,6 +14009,10 @@
       "Polarity": "Madurai",
       "Name": "Primed Target Cracker",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphTargetCracker.png",
+        "AtragraphTargetCracker_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Pistol/Expert/PrimedWeaponCritDamageMod",
       "Incompatible": [
         "Target Cracker",
@@ -14909,6 +14953,10 @@
       "Polarity": "Naramon",
       "Name": "Animal Instinct",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphAnimalInstinct.png",
+        "AtragraphAnimalInstinct_Opaque.png"
+      ],
       "Icon": "AnimalInstinct.png",
       "Incompatible": [
         "Primed Animal Instinct"
@@ -15138,6 +15186,10 @@
       "Polarity": "Madurai",
       "Name": "Flawed Serration",
       "Tradable": false,
+      "IconsFoil": [
+        "AtragraphSerration.png",
+        "AtragraphSerration_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Rifle/Beginner/WeaponDamageAmountModBeginner",
       "Incompatible": [
         "Serration",
@@ -16477,21 +16529,25 @@
       "CodexSecret": false
     },
     "Reactive Storm": {
+      "Description": "Serene Storm Augment: Desert Wind is granted +250% Status Chance and changes its damage type to match enemy weaknesses.",
+      "IsAbilityAugment": true,
+      "Image": "ReactiveStormMod.png",
+      "Introduced": "27.1",
+      "Icon": "ReactiveStorm.png",
       "Transmutable": false,
       "Type": "Baruuk",
-      "Description": "Serene Storm Augment: Desert Wind is granted +250% Status Chance and changes its damage type to match enemy weaknesses.",
-      "Link": "Reactive Storm",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
       "Rarity": "Rare",
+      "Link": "Reactive Storm",
+      "BaseDrain": 6,
       "Polarity": "Zenurik",
-      "Image": "ReactiveStormMod.png",
       "Name": "Reactive Storm",
-      "Introduced": "27.1",
+      "Tradable": true,
+      "IconsFoil": [
+        "AtragraphReactiveStorm.png",
+        "AtragraphReactiveStorm_Opaque.png"
+      ],
       "MaxRank": 3,
       "InternalName": "/Lotus/Powersuits/Pacifist/PacifistFistAugmentCard",
-      "Icon": "ReactiveStorm.png",
       "CodexSecret": false
     },
     "Thrall Pact": {
@@ -17163,6 +17219,10 @@
       "Polarity": "Madurai",
       "Name": "Target Cracker",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphTargetCracker.png",
+        "AtragraphTargetCracker_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Pistol/WeaponCritDamageMod",
       "Incompatible": [
         "Primed Target Cracker",
@@ -17479,9 +17539,13 @@
         "WEAPON_CRIT_DAMAGE",
         "WEAPON_MELEE_HEAVY_CHARGE_SPEED"
       ],
-      "Name": "Amalgam Organ Shatter",
       "Tradable": false,
+      "Name": "Amalgam Organ Shatter",
       "Icon": "AmalgamOrganShatter.png",
+      "IconsFoil": [
+        "AtragraphOrganShatter.png",
+        "AtragraphOrganShatter_Opaque.png"
+      ],
       "Incompatible": [
         "Organ Shatter",
         "Flawed Organ Shatter"
@@ -19292,21 +19356,25 @@
       "CodexSecret": false
     },
     "Smoke Shadow": {
+      "Description": "Smoke Screen Augment: Conceals allies within 15m and grants 150% Critical Chance while invisible.",
+      "IsAbilityAugment": true,
+      "Image": "SmokeShadowMod.png",
+      "Introduced": "15",
+      "Icon": "SmokeShadow.png",
       "Transmutable": false,
       "Type": "Ash",
-      "Description": "Smoke Screen Augment: Conceals allies within 15m and grants 150% Critical Chance while invisible.",
-      "Link": "Smoke Shadow",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
       "Rarity": "Rare",
+      "Link": "Smoke Shadow",
+      "BaseDrain": 6,
       "Polarity": "Zenurik",
-      "Image": "SmokeShadowMod.png",
       "Name": "Smoke Shadow",
-      "Introduced": "15",
+      "Tradable": true,
+      "IconsFoil": [
+        "AtragraphSmokeShadow.png",
+        "AtragraphSmokeShadow_Opaque.png"
+      ],
       "MaxRank": 3,
       "InternalName": "/Lotus/Powersuits/Ninja/SmokeScreenAugmentCard",
-      "Icon": "SmokeShadow.png",
       "CodexSecret": false
     },
     "Seismic Bond": {
@@ -19711,9 +19779,13 @@
         "WEAPON_DAMAGE_AMOUNT",
         "AVATAR_SPRINT_SPEED"
       ],
-      "Name": "Amalgam Serration",
       "Tradable": false,
+      "Name": "Amalgam Serration",
       "Icon": "AmalgamSerration.png",
+      "IconsFoil": [
+        "AtragraphSerration.png",
+        "AtragraphSerration_Opaque.png"
+      ],
       "Incompatible": [
         "Serration",
         "Higasa Serration",
@@ -19823,6 +19895,10 @@
       "Polarity": "Madurai",
       "Name": "Spectral Serration",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphSerration.png",
+        "AtragraphSerration_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Rifle/WeaponDamageAmountInvisibleMod",
       "Incompatible": [
         "Amalgam Serration",
@@ -19866,7 +19942,7 @@
       "MaxRank": 3,
       "Image": "FlawedBerserkerFuryMod.png",
       "Introduced": "14",
-      "Icon": "Berserker Fury.png",
+      "Icon": "BerserkerFury.png",
       "Transmutable": false,
       "Type": "Melee",
       "Rarity": "Rare",
@@ -19875,6 +19951,10 @@
       "Polarity": "Madurai",
       "Name": "Flawed Berserker Fury",
       "Tradable": false,
+      "IconsFoil": [
+        "AtragraphFury.png",
+        "AtragraphFury_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponCritFireRateBonusModBeginner",
       "Incompatible": [
         "Berserker Fury",
@@ -22422,21 +22502,25 @@
       "CodexSecret": false
     },
     "Savage Silence": {
+      "Description": "Silence Augment: Silence staggers enemies and Finisher damage is increased by 300%",
+      "IsAbilityAugment": true,
+      "Image": "SavageSilenceMod.png",
+      "Introduced": "15",
+      "Icon": "SavageSilence.png",
       "Transmutable": false,
       "Type": "Banshee",
-      "Description": "Silence Augment: Silence staggers enemies and Finisher damage is increased by 300%",
-      "Link": "Savage Silence",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
       "Rarity": "Rare",
+      "Link": "Savage Silence",
+      "BaseDrain": 6,
       "Polarity": "Zenurik",
-      "Image": "SavageSilenceMod.png",
       "Name": "Savage Silence",
-      "Introduced": "15",
+      "Tradable": true,
+      "IconsFoil": [
+        "AtragraphSavageSilence.png",
+        "AtragraphSavageSilence_Opaque.png"
+      ],
       "MaxRank": 3,
       "InternalName": "/Lotus/Powersuits/Banshee/SilenceAugmentCard",
-      "Icon": "SavageSilence.png",
       "CodexSecret": false
     },
     "Safeguard": {
@@ -22793,6 +22877,10 @@
       "Polarity": "Madurai",
       "Name": "Serration",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphSerration.png",
+        "AtragraphSerration_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Rifle/WeaponDamageAmountMod",
       "Incompatible": [
         "Amalgam Serration",
@@ -23639,6 +23727,10 @@
       "Polarity": "Madurai",
       "Name": "Flawed Hell's Chamber",
       "Tradable": false,
+      "IconsFoil": [
+        "AtragraphHell'sChamber.png",
+        "AtragraphHell'sChamber_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Shotgun/Beginner/WeaponFireIterationsModBeginner",
       "Incompatible": [
         "Hell's Chamber",
@@ -23784,6 +23876,10 @@
       "Polarity": "Naramon",
       "Name": "Flawed Hellfire",
       "Tradable": false,
+      "IconsFoil": [
+        "AtragraphHellfire.png",
+        "AtragraphHellfire_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Rifle/Beginner/WeaponFireDamageModBeginner",
       "Incompatible": [
         "Hellfire"
@@ -25661,6 +25757,10 @@
       "Polarity": "Madurai",
       "Name": "Primed Fury",
       "Tradable": false,
+      "IconsFoil": [
+        "AtragraphFury.png",
+        "AtragraphFury_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Melee/Expert/WeaponFireRateModExpert",
       "Incompatible": [
         "Fury",
@@ -26128,6 +26228,10 @@
       "Polarity": "Madurai",
       "Name": "Barrel Diffusion",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphBarrelDiffusion.png",
+        "AtragraphBarrelDiffusion_Opaque.png"
+      ],
       "Icon": "BarrelDiffusion.png",
       "Incompatible": [
         "Flawed Barrel Diffusion",
@@ -26154,6 +26258,10 @@
       "Polarity": "Naramon",
       "Name": "Primed Animal Instinct",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphAnimalInstinct.png",
+        "AtragraphAnimalInstinct_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Sentinel/SentinelLootRadarEnemyRadarExpertMod",
       "Incompatible": [
         "Animal Instinct"
@@ -26281,6 +26389,10 @@
       "Polarity": "Naramon",
       "Name": "Hellfire",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphHellfire.png",
+        "AtragraphHellfire_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Rifle/WeaponFireDamageMod",
       "Incompatible": [
         "Flawed Hellfire"
@@ -27066,6 +27178,10 @@
       "Polarity": "Madurai",
       "Name": "Flawed Barrel Diffusion",
       "Tradable": false,
+      "IconsFoil": [
+        "AtragraphBarrelDiffusion.png",
+        "AtragraphBarrelDiffusion_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponFireIterationsModBeginner",
       "Incompatible": [
         "Barrel Diffusion",
@@ -28929,6 +29045,10 @@
       "Polarity": "Madurai",
       "Name": "Fury",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphFury.png",
+        "AtragraphFury_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Melee/WeaponFireRateMod",
       "Incompatible": [
         "Primed Fury",
@@ -29005,21 +29125,25 @@
       "Class": "Vazarin"
     },
     "Dread Ward": {
+      "Description": "Dread Mirror Augment: Become unkillable for 8s when Dread Mirror kills a target by ripping its life force.",
+      "IsAbilityAugment": true,
+      "Image": "DreadWardMod.png",
+      "Introduced": "24.7",
+      "InternalName": "/Lotus/Powersuits/Garuda/GarudaShieldAugmentCard",
       "Transmutable": false,
       "Type": "Garuda",
-      "Description": "Dread Mirror Augment: Become unkillable for 8s when Dread Mirror kills a target by ripping its life force.",
-      "Link": "Dread Ward",
-      "Tradable": true,
-      "BaseDrain": 6,
-      "IsAbilityAugment": true,
       "Rarity": "Rare",
+      "Link": "Dread Ward",
+      "BaseDrain": 6,
       "Polarity": "Zenurik",
-      "Image": "DreadWardMod.png",
       "Name": "Dread Ward",
-      "Introduced": "24.7",
+      "Tradable": true,
+      "IconsFoil": [
+        "AtragraphDreadWard.png",
+        "AtragraphDreadWard_Opaque.png"
+      ],
       "Icon": "DreadWard.png",
       "MaxRank": 3,
-      "InternalName": "/Lotus/Powersuits/Garuda/GarudaShieldAugmentCard",
       "CodexSecret": false
     },
     "Metem-Erun": {
@@ -29184,6 +29308,10 @@
       "Polarity": "Naramon",
       "Name": "Streamline",
       "Tradable": true,
+      "IconsFoil": [
+        "AtragraphStreamline.png",
+        "AtragraphStreamline_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Warframe/AvatarAbilityEfficiencyMod",
       "Incompatible": [
         "Flawed Streamline"
@@ -30257,9 +30385,13 @@
         "WEAPON_FIRE_ITERATIONS"
       ],
       "Tradable": true,
-      "Name": "Galvanized Diffusion",
       "IsFlawed": false,
+      "Name": "Galvanized Diffusion",
       "IsExilus": false,
+      "IconsFoil": [
+        "AtragraphBarrelDiffusion.png",
+        "AtragraphBarrelDiffusion_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Pistol/WeaponFireIterationsSPMod",
       "Incompatible": [
         "Barrel Diffusion",
@@ -33358,9 +33490,13 @@
         "WEAPON_FIRE_ITERATIONS"
       ],
       "Tradable": true,
-      "Name": "Galvanized Hell",
       "IsFlawed": false,
+      "Name": "Galvanized Hell",
       "IsExilus": false,
+      "IconsFoil": [
+        "AtragraphHell'sChamber.png",
+        "AtragraphHell'sChamber_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Shotgun/WeaponFireIterationsSPMod",
       "Incompatible": [
         "Hell's Chamber",
@@ -33838,6 +33974,10 @@
       "Polarity": "Madurai",
       "Name": "Flawed Organ Shatter",
       "Tradable": false,
+      "IconsFoil": [
+        "AtragraphOrganShatter.png",
+        "AtragraphOrganShatter_Opaque.png"
+      ],
       "InternalName": "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponCritDamageModBeginner",
       "Incompatible": [
         "Organ Shatter",

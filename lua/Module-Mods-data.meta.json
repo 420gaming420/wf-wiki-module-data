@@ -1,7 +1,7 @@
 {
   "page": "Module:Mods/data",
-  "wiki_timestamp": "2026-12-20T03:33:23Z",
-  "extracted_at": "2026-12-20T07:45:25.197990+00:00",
+  "wiki_timestamp": "2026-12-23T23:08:14Z",
+  "extracted_at": "2026-12-24T08:28:59.012658+00:00",
   "lua_files": [
     "Module-Mods-data_0.lua",
     "Module-Mods-data_1.lua",
@@ -9,7 +9,7 @@
     "Module-Mods-data_3.lua"
   ],
   "lua_block_count": 4,
-  "file_size": 967408,
+  "file_size": 970255,
   "comment_count": 16,
   "status": "success"
 }

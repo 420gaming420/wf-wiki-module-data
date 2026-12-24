@@ -1,12 +1,12 @@
 ---
 title: "Module:Mods/data/doc"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/data/doc"
-wiki_timestamp: "2026-10-22T16:43:30Z"
+wiki_timestamp: "2026-12-23T23:10:32Z"
 ---
 
 Database for all [Mods](/w/Mod "Mod") in [WARFRAME](/w/WARFRAME "WARFRAME") (with the exception of unveiled [Riven Mods](/w/Riven_Mods "Riven Mods")). Preferably put new mods in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Thu, 22 Oct 2026 16:43:30 +0000 (UTC) by [User:Akzani](/w/User:Akzani "User:Akzani") ([change log](https://wiki.warframe.com/w/Module:Mods/data/doc?diff=0))*
+:   *Last updated: Wed, 23 Dec 2026 23:10:16 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Mods/data/doc?diff=0))*
 
 ## Contents
 
@@ -62,8 +62,9 @@ Mod Entry Schema")]
 | `Conclave` | N/A | N/A | `AvailableOnPvp` | Boolean | ❌ | Whether or not the mod can be used in [Conclave](/w/Conclave "Conclave") | `false` |
 | `Description` | N/A | `levelStats` or/and `description` (some mods like auras have their in-game descriptions split between `levelStats` and `description`) | `LocTag` or `description` | String | ✔️ | Description of mod at max rank | `"+165% Damage"` |
 | `Icon` | N/A | `textureLocation` | `Icon` | String | ✔️ | Image file name of the mod image as uploaded to the wiki. Preferably using the "ModName.png" naming convention. | `"BattleStations.png"` |
+| `IconsFoil` | N/A | N/A | `VariantIcons` | Table (array of strings) | ❌ | Table containing the [Atragraph Mods](/w/Atragraph_Mods "Atragraph Mods") images for the foil version of the mod card. | `{ "AtragraphSerration.png", "AtragraphSerration_Opaque.png" }` |
 | `Image` | N/A | N/A | N/A | String | ✔️ | Image file name of the full mod card (with text) as uploaded to the wiki. Preferably using the "ModNameMod.png" naming convention. | `"BattleStationsMod.png"` |
-| `Incompatible` | N/A | N/A | N/A | Table | ❌ | Table containing the mods that cannot be equipped with at the same time | `{ "Primed Flow", "Flawed Flow" }` |
+| `Incompatible` | N/A | N/A | N/A | Table (array of strings) | ❌ | Table containing the mods that cannot be equipped with at the same time | `{ "Primed Flow", "Flawed Flow" }` |
 | `IncompatibilityTags` | N/A | N/A | `IncompatibilityTags` | Table (array of strings) | ❌ | Tags that denote item incompatibility. In other words, items with these tags cannot have this particular mod installed. | `{ "POWER_WEAPON" }` |
 | `InternalName` | N/A | `uniqueName` | `TypeName` | String | ✔️ | The full unique name of a mod formatted as a file path | `"/Lotus/Upgrades/Mods/Rifle/WeaponDamageAmountMod"` |
 | `Introduced` | N/A | N/A | N/A | String | ✔️ | The game version in which the mod was first introduced in the global build of [WARFRAME](/w/WARFRAME "WARFRAME") | `"30.5"` or `"Specters of the Rail"` |
@@ -288,7 +289,43 @@ Checking for required keys")]
 [[edit](/w/Module:Mods/data/doc?action=edit&section=9 "Edit Section using Source Editor:
 Validating data types of values")]
 
-**p.validateDataTypes(frame): There are a total of 0 key-value errors**
+**p.validateDataTypes(frame): There are a total of 35 key-value errors**
+
+1. Amalgam Barrel Diffusion contains an unsupported key `IconsFoil`
+2. Amalgam Organ Shatter contains an unsupported key `IconsFoil`
+3. Amalgam Serration contains an unsupported key `IconsFoil`
+4. Animal Instinct contains an unsupported key `IconsFoil`
+5. Barrel Diffusion contains an unsupported key `IconsFoil`
+6. Berserker Fury contains an unsupported key `IconsFoil`
+7. Blood Forge contains an unsupported key `IconsFoil`
+8. Dread Ward contains an unsupported key `IconsFoil`
+9. Flawed Barrel Diffusion contains an unsupported key `IconsFoil`
+10. Flawed Berserker Fury contains an unsupported key `IconsFoil`
+11. Flawed Fury contains an unsupported key `IconsFoil`
+12. Flawed Hell's Chamber contains an unsupported key `IconsFoil`
+13. Flawed Hellfire contains an unsupported key `IconsFoil`
+14. Flawed Organ Shatter contains an unsupported key `IconsFoil`
+15. Flawed Serration contains an unsupported key `IconsFoil`
+16. Flawed Streamline contains an unsupported key `IconsFoil`
+17. Flawed Target Cracker contains an unsupported key `IconsFoil`
+18. Fury contains an unsupported key `IconsFoil`
+19. Galvanized Diffusion contains an unsupported key `IconsFoil`
+20. Galvanized Hell contains an unsupported key `IconsFoil`
+21. Hell's Chamber contains an unsupported key `IconsFoil`
+22. Hellfire contains an unsupported key `IconsFoil`
+23. Higasa Serration contains an unsupported key `IconsFoil`
+24. Organ Shatter contains an unsupported key `IconsFoil`
+25. Primed Animal Instinct contains an unsupported key `IconsFoil`
+26. Primed Fury contains an unsupported key `IconsFoil`
+27. Primed Target Cracker contains an unsupported key `IconsFoil`
+28. Reactive Storm contains an unsupported key `IconsFoil`
+29. Savage Silence contains an unsupported key `IconsFoil`
+30. Seeking Shuriken contains an unsupported key `IconsFoil`
+31. Serration contains an unsupported key `IconsFoil`
+32. Smoke Shadow contains an unsupported key `IconsFoil`
+33. Spectral Serration contains an unsupported key `IconsFoil`
+34. Streamline contains an unsupported key `IconsFoil`
+35. Target Cracker contains an unsupported key `IconsFoil`
 
 ### Checking naming scheme of image names
 

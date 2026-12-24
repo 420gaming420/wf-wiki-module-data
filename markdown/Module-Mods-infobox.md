@@ -1,7 +1,7 @@
 ---
 title: "Module:Mods/infobox"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/infobox"
-wiki_timestamp: "2026-09-21T08:12:10Z"
+wiki_timestamp: "2026-12-23T23:13:59Z"
 ---
 
 *Documentation for this module may be created at [Module:Mods/infobox/doc](/w/Module:Mods/infobox/doc?action=edit&redlink=1 "Module:Mods/infobox/doc (page does not exist)")*
@@ -106,10 +106,13 @@ buildInfobox = function(frame)
 	local Infobox = InfoboxBuilder('WARFRAME Wiki:L10n/general.json', 'WARFRAME Wiki:L10n/meta.json')
 		:title(name)
 		:wikitext('[[Category:Mods]]')
-		:image{
+		:image({
 			{image=modData.Image,label='Full'},
-			{image=modData.Icon, label='Icon'}
-		}
+			{image=modData.Icon, label='Icon'},
+			-- Atragraph Mods image variants
+			modData.IconsFoil ~= nil and {image=modData.IconsFoil[1], label='Foil'} or nil,
+			modData.IconsFoil ~= nil and {image=modData.IconsFoil[2], label='Foil Opaque'} or nil,
+		})
 		:group()
 			:caption('Tradeable', modData.Tradable and '[[File:TradableIcon.png|x32px|class=icon dark-invert]] [[Trading|Tradeable]][[Category:Tradeable Mods]]' or 'Untradeable[[Category:Untradeable Mods]]')
 			:caption('Exilus', modData.IsExilus and '[[:Category:Exilus Mods|EXILUS]][[Category:Exilus Mods]]' or nil)

@@ -408,7 +408,7 @@ return{
     ["Hokra-Zef"] = {
         General = {
             ExcludedFromSimulacrum = true,
-            Description = "Zef's loyalty to the Hunra is beyond question or reason. Among those rare Sentient who are able to separate their bodies into two independent parts, the head tosses volatile explosives, while the body charges forward, leaving nowhere to hide.",
+            Description = "Zef's loyalty to the Hunra is beyond question or reason. Among those rare Sentients who are able to separate their bodies into two independent parts, the head tosses volatile explosives, while the body charges forward, leaving nowhere to hide.",
             Faction = "Fornax Drowners",
             Image = "HokraZef.png",
             InternalName = "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystAgentA",

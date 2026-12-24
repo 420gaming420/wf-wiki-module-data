@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-22T08:37:04.705Z"
+    "converted_at": "2026-12-24T08:29:09.814Z"
   },
   "_comments": "\t\t--- Deprecated health/armor types as of U36; keeping to preserve links and template calls on wiki\n\t\t-- May not simply be blocking, still needs further testing.\n\t\t\t--Negatives = { \"\", \"\" },\n\t\t\t--Positives = { \"\", \"\", \"\" },\n--[==[creation script:\n--health type patch creation:\n\t\t\t--error(v[1])\n--[= =[\n\t\t\t--put patch script here\n\t\t\t\t--\t  total\t  [valname][other one]   +-val\n\t--HSL to RGB converter\n\t--mostly by u:gigamicro\n\t--C and m from https://www.rapidtables.com/convert/color/hsl-to-rgb.html\n\t--where the horizontal axis is H, _ is m, ‾ is C+m, and /\\ are linterps\n\t--r ‾\\__/‾\n\t--g /‾‾\\__\n\t--b __/‾‾\\\n\t--hex\n\t--t.Positives, t.Negatives, t.Bypass = t.Positives[1] and t.Positives, t.Negatives[1] and t.Negatives, t.Bypass[1] and t.Bypass -- empty lists -> nil\n--]==]",
   "Notes": [
@@ -1229,14 +1229,14 @@
       "Icon": "Ragdoll b.png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Bind Vortex": {
+    "Implode": {
       "GlyphImage": "EssentialBindGlyph.png",
       "Link": "Damage/Bind Damage",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",
       "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Bind Vortex",
+      "Name": "Implode",
       "Status": [
         "Killed enemies pull in other enemies within 5 meters"
       ],
@@ -1468,6 +1468,21 @@
       "Icon": "DmgColdSmall64.png",
       "IsRailjack": true
     },
+    "Siphon": {
+      "GlyphImage": "EssentialRendGlyph.png",
+      "Link": "Damage/Rend Damage",
+      "Color": "#5d5d5d",
+      "DarkModeColor": "#d5d5d5",
+      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
+      "CSSTextColorClass": "var(--dt-default-text-color)",
+      "Name": "Siphon",
+      "Status": [
+        "Increased odds of health orb and energy orb pickups"
+      ],
+      "InternalName": "PT_SENTIENT_SLASH",
+      "Icon": "DmgRendSmall64.png",
+      "CSSBorderColorClass": "var(--dt-default-border-color)"
+    },
     "Scramble": {
       "CSSBorderColorClass": "var(--dt-electricity-border-color)",
       "GlyphImage": "ElectricModBundleIcon.png",
@@ -1526,31 +1541,14 @@
       "Icon": "DmgGasSmall64.png",
       "ColorBorder": "#1c8d5a"
     },
-    "Bullet Attractor": {
-      "GlyphImage": "EssentialVoidGlyph.png",
-      "Link": "Damage/Void Damage",
-      "Color": "#085e50",
-      "Status": [
-        "Spawn a bullet attraction field on target"
-      ],
-      "DarkModeColor": "#15c8ab",
-      "CSSBackgroundColorClass": "var(--dt-void-background-color)",
-      "Name": "Bullet Attractor",
-      "CSSTextColorClass": "var(--dt-void-text-color)",
-      "InternalName": "PT_RADIANT",
-      "ColorBackground": "#c3dfd9",
-      "CSSBorderColorClass": "var(--dt-void-border-color)",
-      "Icon": "DmgVoidSmall64.png",
-      "ColorBorder": "#1c8d76"
-    },
-    "Damage Link": {
+    "Divert": {
       "GlyphImage": "EssentialMarrowGlyph.png",
       "Link": "Damage/Marrow Damage",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",
       "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Damage Link",
+      "Name": "Divert",
       "Status": [
         "Damage dealt to the player is redirected to the afflicted enemy"
       ],
@@ -1624,6 +1622,23 @@
       "Icon": "WebbedEmbraceIcon(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
+    "Bullet Attractor": {
+      "GlyphImage": "EssentialVoidGlyph.png",
+      "Link": "Damage/Void Damage",
+      "Color": "#085e50",
+      "Status": [
+        "Spawn a bullet attraction field on target"
+      ],
+      "DarkModeColor": "#15c8ab",
+      "CSSBackgroundColorClass": "var(--dt-void-background-color)",
+      "Name": "Bullet Attractor",
+      "CSSTextColorClass": "var(--dt-void-text-color)",
+      "InternalName": "PT_RADIANT",
+      "ColorBackground": "#c3dfd9",
+      "CSSBorderColorClass": "var(--dt-void-border-color)",
+      "Icon": "DmgVoidSmall64.png",
+      "ColorBorder": "#1c8d76"
+    },
     "Poison": {
       "Status": [
         "Poison DoT as Toxin damage"
@@ -1667,20 +1682,6 @@
       "Icon": "DmgRadiationSmall64.png",
       "ColorBorder": "#8d701c"
     },
-    "Stun": {
-      "Link": "Stun",
-      "Color": "#5d5d5d",
-      "DarkModeColor": "#d5d5d5",
-      "CSSBackgroundColorClass": "var(--dt-default-background-color)",
-      "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Stun",
-      "Status": [
-        "Briefly opens enemy up to a finisher"
-      ],
-      "InternalName": "PT_STUNNED",
-      "Icon": "StunIcon_b.png",
-      "CSSBorderColorClass": "var(--dt-default-border-color)"
-    },
     "Intoxicate": {
       "GlyphImage": "ToxinModBundleIcon.png",
       "Link": "Damage/Toxin Damage#Railjack",
@@ -1714,19 +1715,18 @@
       "Icon": "DrifterIntrinsicCombat(xWhite).png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
-    "Orb Harvest": {
-      "GlyphImage": "EssentialRendGlyph.png",
-      "Link": "Damage/Rend Damage",
+    "Stun": {
+      "Link": "Stun",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",
       "CSSTextColorClass": "var(--dt-default-text-color)",
-      "Name": "Orb Harvest",
+      "Name": "Stun",
       "Status": [
-        "Increased odds of health orb and energy orb pickups"
+        "Briefly opens enemy up to a finisher"
       ],
-      "InternalName": "PT_SENTIENT_SLASH",
-      "Icon": "DmgRendSmall64.png",
+      "InternalName": "PT_STUNNED",
+      "Icon": "StunIcon_b.png",
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Disrupt": {
@@ -2877,7 +2877,7 @@
       "ColorBorder": "#561c8d"
     },
     "Energy Drain": {
-      "Link": "Damage/Energy Drain",
+      "Link": "Damage/Energy Drain Damage",
       "Color": "#5d5d5d",
       "DarkModeColor": "#d5d5d5",
       "CSSBackgroundColorClass": "var(--dt-default-background-color)",

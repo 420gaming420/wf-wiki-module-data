@@ -95,10 +95,13 @@ buildInfobox = function(frame)
 	local Infobox = InfoboxBuilder('WARFRAME Wiki:L10n/general.json', 'WARFRAME Wiki:L10n/meta.json')
 		:title(name)
 		:wikitext('[[Category:Mods]]')
-		:image{
+		:image({
 			{image=modData.Image,label='Full'},
-			{image=modData.Icon, label='Icon'}
-		}
+			{image=modData.Icon, label='Icon'},
+			-- Atragraph Mods image variants
+			modData.IconsFoil ~= nil and {image=modData.IconsFoil[1], label='Foil'} or nil,
+			modData.IconsFoil ~= nil and {image=modData.IconsFoil[2], label='Foil Opaque'} or nil,
+		})
 		:group()
 			:caption('Tradeable', modData.Tradable and '[[File:TradableIcon.png|x32px|class=icon dark-invert]] [[Trading|<span style=\"color:var(--positive-text-color)\">Tradeable</span>]][[Category:Tradeable Mods]]' or '<span style=\"color:var(--negative-text-color)\">Untradeable</span>[[Category:Untradeable Mods]]')
 			:caption('Exilus', modData.IsExilus and '[[:Category:Exilus Mods|<span style=\"color:var(--positive-text-color)\">EXILUS</span>]][[Category:Exilus Mods]]' or nil)

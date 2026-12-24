@@ -24160,7 +24160,7 @@ local DropData = {
 					{"Arcane Rapport", "Arcane", 2.22},
 				},
 				B = {
-					{ "Endo", "Ressource", 9.43, 2500},
+					{ "Endo", "Resource", 9.43, 2500},
 					{ "Blattodea Skitter", "Resource", 7.55, 1},
 					{ "Mantodea Imperatrix", "Resource", 7.55, 1},
 					{ "Apexis Gouger", "Resource", 7.55, 1},
@@ -24176,8 +24176,8 @@ local DropData = {
 					{"Arcane Rapport", "Arcane", 7.55},
 				},
 				C = {
-					{ "Endo", "Ressource", 13.33, 3500},
-					{ "Vespidae Lashalus", "Ressource", 6.67, 1},
+					{ "Endo", "Resource", 13.33, 3500},
+					{ "Vespidae Lashalus", "Resource", 6.67, 1},
 					{ "Lith M11", "Relic", 6.67},
 					{ "Axi N26", "Relic", 6.67},
 					{ "Neo D11", "Relic", 6.67},

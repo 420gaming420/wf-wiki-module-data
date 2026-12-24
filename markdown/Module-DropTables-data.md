@@ -1,7 +1,7 @@
 ---
 title: "Module:DropTables/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DropTables/data"
-wiki_timestamp: "2026-12-19T12:04:19Z"
+wiki_timestamp: "2026-12-23T21:07:23Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -19,7 +19,7 @@ Manually updated fork of the public [Drop Tables](/w/Drop_Tables "Drop Tables") 
 
 See [Module:DropTables](/w/Module:DropTables "Module:DropTables") to see what various things this is being used for right now.
 
-:   *Last updated: Sat, 19 Dec 2026 12:04:19 +0000 (UTC) by [User:ThetrueOzon](/w/User:ThetrueOzon "User:ThetrueOzon") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
+:   *Last updated: Wed, 23 Dec 2026 21:07:23 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:DropTables/data?diff=0))*
 
 ## Contents
 
@@ -224,7 +224,7 @@ Any reward entries added to the `Enemies` and `Missions` collections are automat
 
 | Key/Column Name | Data Type | Required? | Explanation/Description | Example(s) |
 | --- | --- | --- | --- | --- |
-| Number index | Table (of table entries) | ✔️ | Each item name is mapped to an array-like table containing table entries about their drop source. | ```lua ["Ambassador Blueprint"] = { 		{ 			[1] = "Missions", 			[2] = "VeilProximaSurvival", 			[3] = "C" 			[4] = 2, 			Entry = { "Ambassador Blueprint", "Blueprint", 16.67 }, 			Probability: 0.1667, 			Source = reference to original table entry, 		}, 		{ 			[1] = "Missions", 			[2] = "NeptuneProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, 			[1] = "Missions", 			[2] = "PlutoProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, 		{ 			[1] = "Missions", 			[2] = "VenusProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, } ``` |
+| Number index | Table (of table entries) | ✔️ | Each item name is mapped to an array-like table containing table entries about their drop source. | ```lua ["Ambassador Blueprint"] = { 		{ 			[1] = "Missions", 			[2] = "VeilProximaSurvival", 			[3] = "C" 			[4] = 2, 			Entry = { "Ambassador Blueprint", "Blueprint", 16.67 }, 			Probability = 0.1667, 			Source = reference to original table entry, 		}, 		{ 			[1] = "Missions", 			[2] = "NeptuneProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, 			[1] = "Missions", 			[2] = "PlutoProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, 		{ 			[1] = "Missions", 			[2] = "VenusProximaSurvival", 			[3] = "C", 			[4] = 5, 			Entry = { "Ambassador Blueprint", "Blueprint", 8.33 }, 			Probability = 0.0833, 			Source = reference to original table entry, 		}, } ``` |
 
 ### Viewing Contents via API Call
 
@@ -338,7 +338,7 @@ If there is an item that deviates from this rule, please update the `DUCAT_EXCEP
 [[edit](/w/Module:Void/data/doc?action=edit&section=T-2 "Edit Section using Source Editor:
 Creating New Void Relic Pages")]
 
-Use [Template:VoidRelicArticle](/w/Template:VoidRelicArticle "Template:VoidRelicArticle") as reference for creating new Void Relic articles. See [WARFRAME Wiki:Creating New Pages#Create New Void Relic Article](/w/WARFRAME_Wiki:Creating_New_Pages#Create_New_Void_Relic_Article "WARFRAME Wiki:Creating New Pages") for a sample text input to article wizard.
+Use [WARFRAME Wiki:Creating New Pages#Create New Void Relic Article](/w/WARFRAME_Wiki:Creating_New_Pages#Create_New_Void_Relic_Article "WARFRAME Wiki:Creating New Pages") to create a new Void Relic article. It is based on [Template:VoidRelicArticle](/w/Template:VoidRelicArticle "Template:VoidRelicArticle").
 
 ### Module:DropTables/data
 
@@ -24632,7 +24632,7 @@ local DropData = {
 					{"Arcane Rapport", "Arcane", 2.22},
 				},
 				B = {
-					{ "Endo", "Ressource", 9.43, 2500},
+					{ "Endo", "Resource", 9.43, 2500},
 					{ "Blattodea Skitter", "Resource", 7.55, 1},
 					{ "Mantodea Imperatrix", "Resource", 7.55, 1},
 					{ "Apexis Gouger", "Resource", 7.55, 1},
@@ -24648,8 +24648,8 @@ local DropData = {
 					{"Arcane Rapport", "Arcane", 7.55},
 				},
 				C = {
-					{ "Endo", "Ressource", 13.33, 3500},
-					{ "Vespidae Lashalus", "Ressource", 6.67, 1},
+					{ "Endo", "Resource", 13.33, 3500},
+					{ "Vespidae Lashalus", "Resource", 6.67, 1},
 					{ "Lith M11", "Relic", 6.67},
 					{ "Axi N26", "Relic", 6.67},
 					{ "Neo D11", "Relic", 6.67},

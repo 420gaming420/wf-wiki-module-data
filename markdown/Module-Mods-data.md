@@ -1,12 +1,12 @@
 ---
 title: "Module:Mods/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/data"
-wiki_timestamp: "2026-12-20T03:33:23Z"
+wiki_timestamp: "2026-12-23T23:08:14Z"
 ---
 
 Database for all [Mods](/w/Mod "Mod") in [WARFRAME](/w/WARFRAME "WARFRAME") (with the exception of unveiled [Riven Mods](/w/Riven_Mods "Riven Mods")). Preferably put new mods in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Sun, 20 Dec 2026 03:33:23 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
+:   *Last updated: Wed, 23 Dec 2026 23:08:14 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
 
 ## Contents
 
@@ -62,8 +62,9 @@ Mod Entry Schema")]
 | `Conclave` | N/A | N/A | `AvailableOnPvp` | Boolean | ❌ | Whether or not the mod can be used in [Conclave](/w/Conclave "Conclave") | `false` |
 | `Description` | N/A | `levelStats` or/and `description` (some mods like auras have their in-game descriptions split between `levelStats` and `description`) | `LocTag` or `description` | String | ✔️ | Description of mod at max rank | `"+165% Damage"` |
 | `Icon` | N/A | `textureLocation` | `Icon` | String | ✔️ | Image file name of the mod image as uploaded to the wiki. Preferably using the "ModName.png" naming convention. | `"BattleStations.png"` |
+| `IconsFoil` | N/A | N/A | `VariantIcons` | Table (array of strings) | ❌ | Table containing the [Atragraph Mods](/w/Atragraph_Mods "Atragraph Mods") images for the foil version of the mod card. | `{ "AtragraphSerration.png", "AtragraphSerration_Opaque.png" }` |
 | `Image` | N/A | N/A | N/A | String | ✔️ | Image file name of the full mod card (with text) as uploaded to the wiki. Preferably using the "ModNameMod.png" naming convention. | `"BattleStationsMod.png"` |
-| `Incompatible` | N/A | N/A | N/A | Table | ❌ | Table containing the mods that cannot be equipped with at the same time | `{ "Primed Flow", "Flawed Flow" }` |
+| `Incompatible` | N/A | N/A | N/A | Table (array of strings) | ❌ | Table containing the mods that cannot be equipped with at the same time | `{ "Primed Flow", "Flawed Flow" }` |
 | `IncompatibilityTags` | N/A | N/A | `IncompatibilityTags` | Table (array of strings) | ❌ | Tags that denote item incompatibility. In other words, items with these tags cannot have this particular mod installed. | `{ "POWER_WEAPON" }` |
 | `InternalName` | N/A | `uniqueName` | `TypeName` | String | ✔️ | The full unique name of a mod formatted as a file path | `"/Lotus/Upgrades/Mods/Rifle/WeaponDamageAmountMod"` |
 | `Introduced` | N/A | N/A | N/A | String | ✔️ | The game version in which the mod was first introduced in the global build of [WARFRAME](/w/WARFRAME "WARFRAME") | `"30.5"` or `"Specters of the Rail"` |
@@ -288,7 +289,43 @@ Checking for required keys")]
 [[edit](/w/Module:Mods/data/doc?action=edit&section=T-9 "Edit Section using Source Editor:
 Validating data types of values")]
 
-**p.validateDataTypes(frame): There are a total of 0 key-value errors**
+**p.validateDataTypes(frame): There are a total of 35 key-value errors**
+
+1. Amalgam Barrel Diffusion contains an unsupported key `IconsFoil`
+2. Amalgam Organ Shatter contains an unsupported key `IconsFoil`
+3. Amalgam Serration contains an unsupported key `IconsFoil`
+4. Animal Instinct contains an unsupported key `IconsFoil`
+5. Barrel Diffusion contains an unsupported key `IconsFoil`
+6. Berserker Fury contains an unsupported key `IconsFoil`
+7. Blood Forge contains an unsupported key `IconsFoil`
+8. Dread Ward contains an unsupported key `IconsFoil`
+9. Flawed Barrel Diffusion contains an unsupported key `IconsFoil`
+10. Flawed Berserker Fury contains an unsupported key `IconsFoil`
+11. Flawed Fury contains an unsupported key `IconsFoil`
+12. Flawed Hell's Chamber contains an unsupported key `IconsFoil`
+13. Flawed Hellfire contains an unsupported key `IconsFoil`
+14. Flawed Organ Shatter contains an unsupported key `IconsFoil`
+15. Flawed Serration contains an unsupported key `IconsFoil`
+16. Flawed Streamline contains an unsupported key `IconsFoil`
+17. Flawed Target Cracker contains an unsupported key `IconsFoil`
+18. Fury contains an unsupported key `IconsFoil`
+19. Galvanized Diffusion contains an unsupported key `IconsFoil`
+20. Galvanized Hell contains an unsupported key `IconsFoil`
+21. Hell's Chamber contains an unsupported key `IconsFoil`
+22. Hellfire contains an unsupported key `IconsFoil`
+23. Higasa Serration contains an unsupported key `IconsFoil`
+24. Organ Shatter contains an unsupported key `IconsFoil`
+25. Primed Animal Instinct contains an unsupported key `IconsFoil`
+26. Primed Fury contains an unsupported key `IconsFoil`
+27. Primed Target Cracker contains an unsupported key `IconsFoil`
+28. Reactive Storm contains an unsupported key `IconsFoil`
+29. Savage Silence contains an unsupported key `IconsFoil`
+30. Seeking Shuriken contains an unsupported key `IconsFoil`
+31. Serration contains an unsupported key `IconsFoil`
+32. Smoke Shadow contains an unsupported key `IconsFoil`
+33. Spectral Serration contains an unsupported key `IconsFoil`
+34. Streamline contains an unsupported key `IconsFoil`
+35. Target Cracker contains an unsupported key `IconsFoil`
 
 ### Checking naming scheme of image names
 
@@ -1925,6 +1962,7 @@ local modData = {
 			Class = "Amalgam",
 			Description = "+110% Multishot\r\n+60% Dodge Speed",
 			Image = "AmalgamBarrelDiffusionMod.png",
+			IconsFoil = { "AtragraphBarrelDiffusion.png", "AtragraphBarrelDiffusion_Opaque.png" },
 			Incompatible = { "Barrel Diffusion", "Flawed Barrel Diffusion", "Galvanized Diffusion" },
 			IncompatibilityTags = { "SENTINEL_WEAPON", "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/DualSource/Pistol/MultishotDodgeMod",
@@ -2020,6 +2058,7 @@ local modData = {
 			MaxRank = 5,
 			Name = "Amalgam Organ Shatter",
 			Icon = "AmalgamOrganShatter.png",
+			IconsFoil = { "AtragraphOrganShatter.png", "AtragraphOrganShatter_Opaque.png" },
 			Polarity = "Madurai",
 			Rarity = "Rare",
 			Tradable = false,
@@ -2063,6 +2102,7 @@ local modData = {
 			MaxRank = 10,
 			Name = "Amalgam Serration",
 			Icon = "AmalgamSerration.png",
+			IconsFoil = { "AtragraphSerration.png", "AtragraphSerration_Opaque.png" },
 			Polarity = "Madurai",
 			Rarity = "Rare",
 			Tradable = false,
@@ -2338,6 +2378,7 @@ local modData = {
 			MaxRank = 5,
 			Name = "Animal Instinct",
 			Icon = "AnimalInstinct.png",
+			IconsFoil = { "AtragraphAnimalInstinct.png", "AtragraphAnimalInstinct_Opaque.png" },
 			Polarity = "Naramon",
 			Rarity = "Rare",
 			Tradable = true,
@@ -3412,6 +3453,7 @@ local modData = {
 			MaxRank = 5,
 			Name = "Barrel Diffusion",
 			Icon = "BarrelDiffusion.png",
+			IconsFoil = { "AtragraphBarrelDiffusion.png", "AtragraphBarrelDiffusion_Opaque.png" },
 			Polarity = "Madurai",
 			Rarity = "Rare",
 			Tradable = true,
@@ -3530,6 +3572,7 @@ local modData = {
 			MaxRank = 5,
 			Name = "Berserker Fury",
 			Icon = "BerserkerFury.png",
+			IconsFoil = { "AtragraphFury.png", "AtragraphFury_Opaque.png" },
 			Polarity = "Madurai",
 			Rarity = "Rare",
 			Tradable = true,
@@ -3985,6 +4028,7 @@ local modData = {
 			MaxRank = 3,
 			Name = "Blood Forge",
 			Icon = "BloodForge.png",
+			IconsFoil = { "AtragraphBloodForge.png", "AtragraphBloodForge_Opaque.png" },
 			Polarity = "Zenurik",
 			Rarity = "Rare",
 			Tradable = true,
@@ -7583,6 +7627,7 @@ local modData = {
 			MaxRank = 3,
 			Name = "Dread Ward",
 			Icon = "DreadWard.png",
+			IconsFoil = { "AtragraphDreadWard.png", "AtragraphDreadWard_Opaque.png" },
 			Polarity = "Zenurik",
 			Rarity = "Rare",
 			Tradable = true,
@@ -9719,6 +9764,7 @@ local modData = {
 			CodexSecret = true,
 			Description = "+40% Multishot",
 			Icon = "BarrelDiffusion.png",
+			IconsFoil = { "AtragraphBarrelDiffusion.png", "AtragraphBarrelDiffusion_Opaque.png" },
 			Image = "FlawedBarrelDiffusionMod.png",
 			Incompatible = { "Barrel Diffusion", "Amalgam Barrel Diffusion", "Galvanized Diffusion" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponFireIterationsModBeginner",
@@ -9738,7 +9784,8 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "On Melee Kill:\r\n+23.3% Attack Speed for 10s. Stacks up to 2x.",
-			Icon = "Berserker Fury.png",
+			Icon = "BerserkerFury.png",
+			IconsFoil = { "AtragraphFury.png", "AtragraphFury_Opaque.png" },
 			Image = "FlawedBerserkerFuryMod.png",
 			Incompatible = { "Berserker Fury", "Fury", "Primed Fury", "Flawed Fury" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponCritFireRateBonusModBeginner",
@@ -10260,6 +10307,7 @@ local modData = {
 			CodexSecret = true,
 			Description = "+20% Attack Speed",
 			Icon = "Fury.png",
+			IconsFoil = { "AtragraphFury.png", "AtragraphFury_Opaque.png" },
 			Image = "FlawedFuryMod.png",
 			Incompatible = { "Berserker Fury", "Flawed Berserker Fury", "Fury", "Primed Fury" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponFireRateModBeginner",
@@ -10360,6 +10408,7 @@ local modData = {
 			CodexSecret = true,
 			Description = "+40% Multishot",
 			Icon = "Hell'sChamber.png",
+			IconsFoil = { "AtragraphHell'sChamber.png", "AtragraphHell'sChamber_Opaque.png" },
 			Image = "FlawedHell'sChamberMod.png",
 			Incompatible = { "Hell's Chamber", "Galvanized Hell" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/Beginner/WeaponFireIterationsModBeginner",
@@ -10380,6 +10429,7 @@ local modData = {
 			CodexSecret = true,
 			Description = "+40% Heat",
 			Icon = "Hellfire.png",
+			IconsFoil = { "AtragraphHellfire.png", "AtragraphHellfire_Opaque.png" },
 			Image = "FlawedHellfireMod.png",
 			Incompatible = { "Hellfire" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Beginner/WeaponFireDamageModBeginner",
@@ -10700,6 +10750,7 @@ local modData = {
 			CodexSecret = true,
 			Description = "+60% Critical Damage",
 			Icon = "OrganShatter.png",
+			IconsFoil = { "AtragraphOrganShatter.png", "AtragraphOrganShatter_Opaque.png" },
 			Image = "FlawedOrganShatterMod.png",
 			Incompatible = { "Organ Shatter", "Amalgam Organ Shatter" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponCritDamageModBeginner",
@@ -11163,6 +11214,7 @@ local modData = {
 			CodexSecret = true,
 			Description = "+40% Damage",
 			Icon = "Serration.png",
+			IconsFoil = { "AtragraphSerration.png", "AtragraphSerration_Opaque.png" },
 			Image = "FlawedSerrationMod.png",
 			Incompatible = { "Serration", "Higasa Serration", "Amalgam Serration", "Spectral Serration" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Beginner/WeaponDamageAmountModBeginner",
@@ -11444,6 +11496,7 @@ local modData = {
 			CodexSecret = true,
 			Description = "+12% Ability Efficiency",
 			Icon = "Streamline.png",
+			IconsFoil = { "AtragraphStreamline.png", "AtragraphStreamline_Opaque.png" },
 			Image = "FlawedStreamlineMod.png",
 			Incompatible = { "Streamline" },
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/Beginner/AvatarAbilityEfficiencyModBeginner",
@@ -11544,6 +11597,7 @@ local modData = {
 			CodexSecret = true,
 			Description = "+30% Critical Damage",
 			Icon = "TargetCracker.png",
+			IconsFoil = { "AtragraphTargetCracker.png", "AtragraphTargetCracker_Opaque.png" },
 			Image = "FlawedTargetCrackerMod.png",
 			Incompatible = { "Target Cracker", "Primed Target Cracker" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponCritDamageModBeginner",
@@ -12291,6 +12345,7 @@ local modData = {
 			CodexSecret = false,
 			Description = "+30% Attack Speed",
 			Icon = "Fury.png",
+			IconsFoil = { "AtragraphFury.png", "AtragraphFury_Opaque.png" },
 			Image = "FuryMod.png",
 			Incompatible = { "Primed Fury", "Flawed Fury", "Berserker Fury", "Flawed Berserker Fury" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponFireRateMod",
@@ -12513,6 +12568,7 @@ local modData = {
 			Conclave = false,
 			Description = "+110% Multishot\r\nOn Kill:\r\n+30% Multishot for 20s. Stacks up to 4x.",
 			Icon = "GalvanizedDiffusion.png",
+			IconsFoil = { "AtragraphBarrelDiffusion.png", "AtragraphBarrelDiffusion_Opaque.png" },
 			Image = "GalvanizedDiffusionMod.png",
 			Incompatible = { "Barrel Diffusion", "Flawed Barrel Diffusion", "Amalgam Barrel Diffusion" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponFireIterationsSPMod",
@@ -12556,6 +12612,7 @@ local modData = {
 			Conclave = false,
 			Description = "+110% Multishot\r\nOn Kill:\r\n+30% Multishot for 20s. Stacks up to 4x.",
 			Icon = "GalvanizedHell.png",
+			IconsFoil = { "AtragraphHell'sChamber.png", "AtragraphHell'sChamber_Opaque.png" },
 			Image = "GalvanizedHellMod.png",
 			Incompatible = { "Hell's Chamber", "Flawed Hell's Chamber" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponFireIterationsSPMod",
@@ -13709,6 +13766,7 @@ local modData = {
 			CodexSecret = false,
 			Description = "+120% Multishot",
 			Icon = "Hell'sChamber.png",
+			IconsFoil = { "AtragraphHell'sChamber.png", "AtragraphHell'sChamber_Opaque.png" },
 			Image = "Hell'sChamberMod.png",
 			Incompatible = { "Flawed Hell's Chamber", "Galvanized Hell" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponFireIterationsMod",
@@ -13728,6 +13786,7 @@ local modData = {
 			CodexSecret = false,
 			Description = "+90% Heat",
 			Icon = "Hellfire.png",
+			IconsFoil = { "AtragraphHellfire.png", "AtragraphHellfire_Opaque.png" },
 			Image = "HellfireMod.png",
 			Incompatible = { "Flawed Hellfire" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponFireDamageMod",
@@ -13765,6 +13824,7 @@ local modData = {
 			Conclave = false,
 			Description = "Alternate Fire applies a random Status Effect to enemies hit.\r\n+450% Damage",
 			Icon = "HigasaSerration.jpg",
+			IconsFoil = { "AtragraphSerration.png", "AtragraphSerration_Opaque.png" },
 			Image = "HigasaSerrationMod.png",
 			Incompatible = { "Serration", "Flawed Serration", "Amalgam Serration", "Spectral Serration" },
 			InternalName = "/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaAugment",
@@ -18830,6 +18890,7 @@ local modData = {
 			CodexSecret = false,
 			Description = "+90% Critical Damage",
 			Icon = "OrganShatter.png",
+			IconsFoil = { "AtragraphOrganShatter.png", "AtragraphOrganShatter_Opaque.png" },
 			Image = "OrganShatterMod.png",
 			Incompatible = { "Amalgam Organ Shatter", "Flawed Organ Shatter" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponCritDamageMod",
@@ -20401,6 +20462,7 @@ local modData = {
 			CodexSecret = true,
 			Description = "+55m Loot Radar\r\n+33m Enemy Radar",
 			Icon = "AnimalInstinct.png",
+			IconsFoil = { "AtragraphAnimalInstinct.png", "AtragraphAnimalInstinct_Opaque.png" },
 			Image = "PrimedAnimalInstinctMod.png",
 			Incompatible = { "Animal Instinct" },
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/SentinelLootRadarEnemyRadarExpertMod",
@@ -21008,6 +21070,7 @@ local modData = {
 			CodexSecret = true,
 			Description = "+55% Attack Speed",
 			Icon = "Fury.png",
+			IconsFoil = { "AtragraphFury.png", "AtragraphFury_Opaque.png" },
 			Image = "PrimedFuryMod.png",
 			Incompatible = { "Fury", "Flawed Fury", "Berserker Fury", "Flawed Berserker Fury" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/Expert/WeaponFireRateModExpert",
@@ -21626,6 +21689,7 @@ local modData = {
 			CodexSecret = true,
 			Description = "+110% Critical Damage",
 			Icon = "TargetCracker.png",
+			IconsFoil = { "AtragraphTargetCracker.png", "AtragraphTargetCracker_Opaque.png" },
 			Image = "PrimedTargetCrackerMod.png",
 			Incompatible = { "Target Cracker", "Flawed Target Cracker" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/Expert/PrimedWeaponCritDamageMod",
@@ -22552,6 +22616,7 @@ local modData = {
 			CodexSecret = false,
 			Description = "Serene Storm Augment: Desert Wind is granted +250% Status Chance and changes its damage type to match enemy weaknesses.",
 			Icon = "ReactiveStorm.png",
+			IconsFoil = { "AtragraphReactiveStorm.png", "AtragraphReactiveStorm_Opaque.png" },
 			Image = "ReactiveStormMod.png",
 			InternalName = "/Lotus/Powersuits/Pacifist/PacifistFistAugmentCard",
 			Introduced = "27.1",
@@ -24117,6 +24182,7 @@ local modData = {
 			CodexSecret = false,
 			Description = "Silence Augment: Silence staggers enemies and Finisher damage is increased by 300%",
 			Icon = "SavageSilence.png",
+			IconsFoil = { "AtragraphSavageSilence.png", "AtragraphSavageSilence_Opaque.png" },
 			Image = "SavageSilenceMod.png",
 			InternalName = "/Lotus/Powersuits/Banshee/SilenceAugmentCard",
 			Introduced = "15",
@@ -24557,6 +24623,7 @@ local modData = {
 			CodexSecret = false,
 			Description = "Shuriken Augment: Hits expose weaknesses on enemies, reducing their Armor by 70% for 8s.",
 			Icon = "SeekingShuriken.png",
+			IconsFoil = { "AtragraphSeekingShuriken.png", "AtragraphSeekingShuriken_Opaque.png" },
 			Image = "SeekingShurikenMod.png",
 			InternalName = "/Lotus/Powersuits/Ninja/GlaiveAugmentCard",
 			Introduced = "15.6",
@@ -24990,6 +25057,7 @@ local modData = {
 			CodexSecret = false,
 			Description = "+165% Damage",
 			Icon = "Serration.png",
+			IconsFoil = { "AtragraphSerration.png", "AtragraphSerration_Opaque.png" },
 			Image = "SerrationMod.png",
 			Incompatible = { "Amalgam Serration", "Higasa Serration", "Flawed Serration", "Spectral Serration" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponDamageAmountMod",
@@ -26134,6 +26202,7 @@ local modData = {
 			CodexSecret = false,
 			Description = "Smoke Screen Augment: Conceals allies within 15m and grants 150% Critical Chance while invisible.",
 			Icon = "SmokeShadow.png",
+			IconsFoil = { "AtragraphSmokeShadow.png", "AtragraphSmokeShadow_Opaque.png" },
 			Image = "SmokeShadowMod.png",
 			InternalName = "/Lotus/Powersuits/Ninja/SmokeScreenAugmentCard",
 			Introduced = "15",
@@ -26360,6 +26429,7 @@ local modData = {
 			Conclave = false,
 			Description = "+330% Damage while Invisible",
 			Icon = "SpectralSerration.jpg",
+			IconsFoil = { "AtragraphSerration.png", "AtragraphSerration_Opaque.png" },
 			Image = "SpectralSerrationMod.png",
 			Incompatible = { "Amalgam Serration", "Higasa Serration", "Flawed Serration", "Serration" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponDamageAmountInvisibleMod",
@@ -27102,6 +27172,7 @@ local modData = {
 			CodexSecret = false,
 			Description = "+30% Ability Efficiency",
 			Icon = "Streamline.png",
+			IconsFoil = { "AtragraphStreamline.png", "AtragraphStreamline_Opaque.png" },
 			Image = "StreamlineMod.png",
 			Incompatible = { "Flawed Streamline" },
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarAbilityEfficiencyMod",
@@ -27916,6 +27987,7 @@ local modData = {
 			CodexSecret = false,
 			Description = "+60% Critical Damage",
 			Icon = "TargetCracker.png",
+			IconsFoil = { "AtragraphTargetCracker.png", "AtragraphTargetCracker_Opaque.png" },
 			Image = "TargetCrackerMod.png",
 			Incompatible = { "Primed Target Cracker", "Flawed Target Cracker" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponCritDamageMod",

@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/sugatra"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/sugatra"
-wiki_timestamp: "2026-11-23T18:57:43Z"
+wiki_timestamp: "2026-12-23T19:45:59Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/sugatra/doc](/w/Module:Cosmetics/data/sugatra/doc?action=edit&redlink=1 "Module:Cosmetics/data/sugatra/doc (page does not exist)")*
@@ -156,6 +156,16 @@ return {
         InternalName = "/Lotus/Upgrades/Skins/MeleeDangles/PolearmFriendlyMeleeDangle",
         Link = "Daman Sugatra",
         Name = "Daman Sugatra",
+        Type = "Sugatra"
+    },
+	["Daman Daybreak Sugatra"] = {
+        CodexSecret = false,
+        Description = "This bright sugatra marks the last dawn your enemies will ever see.",
+        ExcludeFromCodex = false,
+        Image = "DamanDaybreakSugatra.png",
+        InternalName = "/Lotus/Upgrades/Skins/MeleeDangles/DaybreakDamanMeleeDangle",
+        Link = "Daman Daybreak Sugatra",
+        Name = "Daman Daybreak Sugatra",
         Type = "Sugatra"
     },
     ["Drippy Keychain Sugatra"] = {

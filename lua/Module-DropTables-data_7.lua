@@ -5,7 +5,7 @@
 			[3] = "C"
 			[4] = 2,
 			Entry = { "Ambassador Blueprint", "Blueprint", 16.67 },
-			Probability: 0.1667,
+			Probability = 0.1667,
 			Source = reference to original table entry,
 		},
 		{

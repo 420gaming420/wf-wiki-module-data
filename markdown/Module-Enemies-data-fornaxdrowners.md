@@ -1,7 +1,7 @@
 ---
 title: "Module:Enemies/data/fornaxdrowners"
 wiki_url: "https://wiki.warframe.com/w/Module/Enemies/data/fornaxdrowners"
-wiki_timestamp: "2026-12-23T08:17:31Z"
+wiki_timestamp: "2026-12-23T13:40:22Z"
 ---
 
 *Documentation for this module may be created at [Module:Enemies/data/fornaxdrowners/doc](/w/Module:Enemies/data/fornaxdrowners/doc?action=edit&redlink=1 "Module:Enemies/data/fornaxdrowners/doc (page does not exist)")*
@@ -417,7 +417,7 @@ return{
     ["Hokra-Zef"] = {
         General = {
             ExcludedFromSimulacrum = true,
-            Description = "Zef's loyalty to the Hunra is beyond question or reason. Among those rare Sentient who are able to separate their bodies into two independent parts, the head tosses volatile explosives, while the body charges forward, leaving nowhere to hide.",
+            Description = "Zef's loyalty to the Hunra is beyond question or reason. Among those rare Sentients who are able to separate their bodies into two independent parts, the head tosses volatile explosives, while the body charges forward, leaving nowhere to hide.",
             Faction = "Fornax Drowners",
             Image = "HokraZef.png",
             InternalName = "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystAgentA",

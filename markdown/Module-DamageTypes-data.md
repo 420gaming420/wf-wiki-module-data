@@ -1,7 +1,7 @@
 ---
 title: "Module:DamageTypes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DamageTypes/data"
-wiki_timestamp: "2026-12-22T22:40:23Z"
+wiki_timestamp: "2026-12-23T18:13:40Z"
 ---
 
 ## Contents
@@ -852,7 +852,7 @@ local DamageTypes = {
 			Name = "Countered",
 			Status = { "(Duviri) Opens enemy up to a counter-finisher" }
 		},
-		["Bind Vortex"] = {
+		["Implode"] = {
 			Color = "#5d5d5d",
 			CSSBackgroundColorClass = "var(--dt-default-background-color)",
 			CSSBorderColorClass = "var(--dt-default-border-color)",
@@ -862,7 +862,7 @@ local DamageTypes = {
 			Icon = "DmgBindSmall64.png",
 			InternalName = "PT_SENTIENT_IMPACT",
 			Link = "Damage/Bind Damage",
-			Name = "Bind Vortex",
+			Name = "Implode",
 			Status = { "Killed enemies pull in other enemies within 5 meters" }
 		},
 		Blind = {
@@ -1139,7 +1139,7 @@ local DamageTypes = {
 			Name = "Lifted",
 			Status = { "Immobilized in mid-air" }
 		},
-		["Damage Link"] = {
+		["Divert"] = {
 			Color = "#5d5d5d",
 			CSSBackgroundColorClass = "var(--dt-default-background-color)",
 			CSSBorderColorClass = "var(--dt-default-border-color)",
@@ -1149,7 +1149,7 @@ local DamageTypes = {
 			Icon = "DmgMarrowSmall64.png",
 			InternalName = "PT_SENTIENT_PUNCTURE",
 			Link = "Damage/Marrow Damage",
-			Name = "Damage Link",
+			Name = "Divert",
 			Status = { "Damage dealt to the player is redirected to the afflicted enemy" }
 		},
 		Microwave = {
@@ -1201,7 +1201,7 @@ local DamageTypes = {
 			Name = "Ragdoll",
 			Status = { "Ragdolls the enemy" }
 		},
-		["Orb Harvest"] = {
+		["Siphon"] = {
 			Color = "#5d5d5d",
 			CSSBackgroundColorClass = "var(--dt-default-background-color)",
 			CSSBorderColorClass = "var(--dt-default-border-color)",
@@ -1211,7 +1211,7 @@ local DamageTypes = {
 			Icon = "DmgRendSmall64.png",
 			InternalName = "PT_SENTIENT_SLASH",
 			Link = "Damage/Rend Damage",
-			Name = "Orb Harvest",
+			Name = "Siphon",
 			Status = { "Increased odds of health orb and energy orb pickups" }
 		},
 		Scramble = {

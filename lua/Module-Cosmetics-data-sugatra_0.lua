@@ -149,6 +149,16 @@ return {
         Name = "Daman Sugatra",
         Type = "Sugatra"
     },
+	["Daman Daybreak Sugatra"] = {
+        CodexSecret = false,
+        Description = "This bright sugatra marks the last dawn your enemies will ever see.",
+        ExcludeFromCodex = false,
+        Image = "DamanDaybreakSugatra.png",
+        InternalName = "/Lotus/Upgrades/Skins/MeleeDangles/DaybreakDamanMeleeDangle",
+        Link = "Daman Daybreak Sugatra",
+        Name = "Daman Daybreak Sugatra",
+        Type = "Sugatra"
+    },
     ["Drippy Keychain Sugatra"] = {
         CodexSecret = false,
         Description = "Show off your drip with this drippy Drippy sugatra.",

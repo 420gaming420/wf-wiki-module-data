@@ -1,7 +1,7 @@
 ---
 title: "Module:Void/data/doc"
 wiki_url: "https://wiki.warframe.com/w/Module/Void/data/doc"
-wiki_timestamp: "2026-10-23T21:58:36Z"
+wiki_timestamp: "2026-12-23T21:18:22Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -16,7 +16,7 @@ Note that no drop chances are stored here since all relics of the same refinemen
 
 Also the place to update if a Prime part's [![](/images/thumb/OrokinDucats.png/32px-OrokinDucats.png?23930)](/w/Orokin_Ducats "Orokin Ducats") [Orokin Ducats](/w/Orokin_Ducats "Orokin Ducats") trade-in value is an anomaly for their rarity. See [#Prime Item Ducat Sell Price](#Prime_Item_Ducat_Sell_Price).
 
-:   *Last updated: Fri, 23 Oct 2026 21:58:11 +0000 (UTC) by [User:SkeletalGamerPrime](/w/User:SkeletalGamerPrime?action=edit&redlink=1 "User:SkeletalGamerPrime (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Void/data/doc?diff=0))*
+:   *Last updated: Wed, 23 Dec 2026 21:18:22 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Void/data/doc?diff=0))*
 
 ## Contents
 
@@ -171,7 +171,7 @@ If there is an item that deviates from this rule, please update the `DUCAT_EXCEP
 [[edit](/w/Module:Void/data/doc?action=edit&section=6 "Edit Section using Source Editor:
 Creating New Void Relic Pages")]
 
-Use [Template:VoidRelicArticle](/w/Template:VoidRelicArticle "Template:VoidRelicArticle") as reference for creating new Void Relic articles. See [WARFRAME Wiki:Creating New Pages#Create New Void Relic Article](/w/WARFRAME_Wiki:Creating_New_Pages#Create_New_Void_Relic_Article "WARFRAME Wiki:Creating New Pages") for a sample text input to article wizard.
+Use [WARFRAME Wiki:Creating New Pages#Create New Void Relic Article](/w/WARFRAME_Wiki:Creating_New_Pages#Create_New_Void_Relic_Article "WARFRAME Wiki:Creating New Pages") to create a new Void Relic article. It is based on [Template:VoidRelicArticle](/w/Template:VoidRelicArticle "Template:VoidRelicArticle").
 
 ### Module:DropTables/data
 

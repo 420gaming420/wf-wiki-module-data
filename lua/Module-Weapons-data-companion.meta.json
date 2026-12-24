@@ -1,7 +1,7 @@
 {
   "page": "Module:Weapons/data/companion",
-  "wiki_timestamp": "2026-12-13T18:19:54Z",
-  "extracted_at": "2026-12-14T17:01:14.027410+00:00",
+  "wiki_timestamp": "2026-12-23T21:35:35Z",
+  "extracted_at": "2026-12-24T08:28:59.031552+00:00",
   "lua_files": [
     "Module-Weapons-data-companion_0.lua",
     "Module-Weapons-data-companion_1.lua",
@@ -11,7 +11,7 @@
     "Module-Weapons-data-companion_5.lua"
   ],
   "lua_block_count": 6,
-  "file_size": 52255,
+  "file_size": 52254,
   "comment_count": 3,
   "status": "success"
 }

@@ -233,7 +233,7 @@ return {
 		CodexSecret = false,
 		Description = "Kullervo Prime's signature adornment.",
 		ExcludeFromCodex = true,
-		Image = "KullervoPrimeBanefulBlades.png",
+		Image = "KullervoPrime Thumb.png",
 		InternalName = "/Lotus/Upgrades/Skins/PaxDuviricus/KullervoPrimeBodyBlades",
 		Introduced = "45",
 		Link = "Kullervo Prime Baneful Blades",
