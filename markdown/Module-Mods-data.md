@@ -1,12 +1,12 @@
 ---
 title: "Module:Mods/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/data"
-wiki_timestamp: "2026-12-23T23:08:14Z"
+wiki_timestamp: "2026-12-24T22:09:32Z"
 ---
 
 Database for all [Mods](/w/Mod "Mod") in [WARFRAME](/w/WARFRAME "WARFRAME") (with the exception of unveiled [Riven Mods](/w/Riven_Mods "Riven Mods")). Preferably put new mods in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Wed, 23 Dec 2026 23:08:14 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
+:   *Last updated: Thu, 24 Dec 2026 22:09:32 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
 
 ## Contents
 
@@ -11952,7 +11952,7 @@ local modData = {
 			Image = "FollowThroughMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/EnergyOnKill",
 			Introduced = "16.5",
-			Link = "Follow Through",
+			Link = "Follow Through (Mod)",
 			MaxRank = 3,
 			Name = "Follow Through",
 			Polarity = "Madurai",

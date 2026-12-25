@@ -129,7 +129,7 @@ buildInfobox = function(frame)
 			:row('Introduced', '%s', modData.Introduced and Version._getVersionLink(modData.Introduced)..Version._getVersionCategory(modData.Introduced), 'introduced')
 		:done()
 	
-	local vendorStr = Vendor._buildVendorSourceStrings(name)
+	local vendorStr = Vendor._buildVendorSourceStrings(name, 'Mod')
 	local baroStr = Baro._buildBaroSourceStrings(name)
 	
 	Infobox:group():header('%s', 'vendor-sources')

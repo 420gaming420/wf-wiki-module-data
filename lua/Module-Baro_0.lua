@@ -5,6 +5,7 @@
 --	* [[Template:BaroOfferingsHistoryTable]]
 --	* [[Template:BaroItemDates]]
 --	* [[Module:Weapons/infobox]]
+--	* [[Module:Cosmetics/infobox]]
 --	* [[Module:Mods/infobox]]
 --	* [[Module:Void/page]]
 --	
@@ -607,6 +608,50 @@ function p._buildBaroSourceStrings(name)
 |}
 [[Category:Baro Ki'Teer Offering]]
 ]=]):format(currencyStr, table.concat(pcDateList, '<br />'), table.concat(consoleDateList, '<br />'), table.concat(allPlatformsDateList, '<br />'))
+end
+
+--- Builds a Baro offering history table as an HTML table node.
+-- Used by infobox builders such as [[Module:Cosmetics/infobox]].
+-- Separate from _buildBaroSourceStrings to support direct HTML rendering.
+-- @function p._buildBaroSourceNode
+-- @param {string} name Name of item
+-- @return {mw.html} HTML table node, or nil if the item has no offering history
+function p._buildBaroSourceNode(name)
+	local ItemEntry = BaroItems[name]
+	if (ItemEntry == nil) or (ItemEntry.IsDiscontinued == true) then return nil end
+
+	local currencyStr = ('%s%s%s<br />'):format(
+		ItemEntry.DucatCost and Tooltip.icon('Orokin Ducats', 'Resources') .. ' ' .. Lang:formatNum(ItemEntry.DucatCost) or '',
+		(ItemEntry.DucatCost and ItemEntry.CreditCost) and ' + ' or '',
+		ItemEntry.CreditCost and Tooltip.icon('Credits', 'Resources') .. ' ' .. Lang:formatNum(ItemEntry.CreditCost) or ''
+	)
+	
+	local pcDates = Table.deepCopy(ItemEntry.PcOfferingDates or {})
+	local consoleDates = Table.deepCopy(ItemEntry.ConsoleOfferingDates or {})
+	local allDates = Table.deepCopy(ItemEntry.OfferingDates or {})
+	if #pcDates == 0 and #consoleDates == 0 and #allDates == 0 then return nil end
+
+	local tableNode = mw.html.create('table')
+		:addClass('wikitable')
+		:css('margin', '1em auto')
+
+	tableNode:tag('caption')
+		:wikitext("[[Baro Ki'Teer]]<br />" .. currencyStr)
+		:done()
+
+	local header = tableNode:tag('tr')
+	header:tag('th'):wikitext('PC Only<br />Dates'):done()
+	header:tag('th'):wikitext('Console Only<br />Dates'):done()
+	header:tag('th'):wikitext('All Platforms'):done()
+	header:done()
+
+	local row = tableNode:tag('tr')
+	row:tag('td'):wikitext(table.concat(pcDates, '<br />')):done()
+	row:tag('td'):wikitext(table.concat(consoleDates, '<br />')):done()
+	row:tag('td'):wikitext(table.concat(allDates, '<br />')):done()
+	row:done()
+
+	return tableNode
 end
 
 p._getItemDates = _getItemDates

@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/infobox"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/infobox"
-wiki_timestamp: "2026-12-02T11:21:10Z"
+wiki_timestamp: "2026-12-24T21:49:09Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/infobox/doc](/w/Module:Cosmetics/infobox/doc?action=edit&redlink=1 "Module:Cosmetics/infobox/doc (page does not exist)")*
@@ -102,8 +102,8 @@ buildInfobox = function(frame)
 	-- Assemble vendor source data.
 	local showVendorSources = false
 	local vendorStr = Vendor._buildVendorSourceStrings(name)
-	local baroStr = Baro._buildBaroSourceStrings(name)
-	if (vendorStr ~= "" or baroStr ~= "") then
+	local baroNode = Baro._buildBaroSourceNode(name)
+	if (vendorStr ~= '' or baroNode) then
 		showVendorSources = true
 	end
 
@@ -147,10 +147,12 @@ buildInfobox = function(frame)
 
 	if (showVendorSources) then
 		Infobox:group():header('%s', 'vendor-sources')
-			:_row():addClass('tabber-borderless'):wikitext(frame:callParserFunction('#tag:tabber',
-				((vendorStr ~= '') and '|-|Vendors='..vendorStr..'\n' or '')..
-				((baroStr ~= '') and '|-|Baro Ki\'Teer='..baroStr..'\n' or '')
-			))
+			:_row():wikitext('
+
+' .. vendorStr .. '
+
+'):done()
+			:node(baroNode):wikitext("[[Category:Baro Ki'Teer Offering]]")
 		:done()
 	end
 

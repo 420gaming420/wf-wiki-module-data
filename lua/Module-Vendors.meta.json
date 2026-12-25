@@ -1,13 +1,13 @@
 {
   "page": "Module:Vendors",
-  "wiki_timestamp": "2026-09-10T02:49:35Z",
-  "extracted_at": "2026-09-11T02:14:42.975749+00:00",
+  "wiki_timestamp": "2026-12-24T19:58:55Z",
+  "extracted_at": "2026-12-25T08:45:16.696347+00:00",
   "lua_files": [
     "Module-Vendors_0.lua",
     "Module-Vendors_1.lua"
   ],
   "lua_block_count": 2,
-  "file_size": 5992,
-  "comment_count": 44,
+  "file_size": 6162,
+  "comment_count": 45,
   "status": "success"
 }

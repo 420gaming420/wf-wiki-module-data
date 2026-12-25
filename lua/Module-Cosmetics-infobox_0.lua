@@ -91,8 +91,8 @@ buildInfobox = function(frame)
 	-- Assemble vendor source data.
 	local showVendorSources = false
 	local vendorStr = Vendor._buildVendorSourceStrings(name)
-	local baroStr = Baro._buildBaroSourceStrings(name)
-	if (vendorStr ~= "" or baroStr ~= "") then
+	local baroNode = Baro._buildBaroSourceNode(name)
+	if (vendorStr ~= '' or baroNode) then
 		showVendorSources = true
 	end
 
@@ -136,10 +136,8 @@ buildInfobox = function(frame)
 
 	if (showVendorSources) then
 		Infobox:group():header('%s', 'vendor-sources')
-			:_row():addClass('tabber-borderless'):wikitext(frame:callParserFunction('#tag:tabber',
-				((vendorStr ~= '') and '|-|Vendors='..vendorStr..'\n' or '')..
-				((baroStr ~= '') and '|-|Baro Ki\'Teer='..baroStr..'\n' or '')
-			))
+			:_row():wikitext('<div style="margin: .5em 1em;">' .. vendorStr .. '</div>'):done()
+			:node(baroNode):wikitext("[[Category:Baro Ki'Teer Offering]]")
 		:done()
 	end
 

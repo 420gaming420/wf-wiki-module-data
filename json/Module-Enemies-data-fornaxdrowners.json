@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-23T08:30:20.242Z"
+    "converted_at": "2026-12-25T08:45:24.600Z"
   },
   "_comments": "            -- Affinity = -1,\n            --Scans = 3,\n            -- Health = 10000,\n            -- Armor = 1000,\n            -- InternalName = \"\",\n            -- Health = -1,\n            -- Armor = -1,",
   "Drowner Vomvalyst": {
@@ -326,7 +326,7 @@
       "TileSets": [
         "Fornax"
       ],
-      "Description": "Zef's loyalty to the Hunra is beyond question or reason. Among those rare Sentient who are able to separate their bodies into two independent parts, the head tosses volatile explosives, while the body charges forward, leaving nowhere to hide.",
+      "Description": "Zef's loyalty to the Hunra is beyond question or reason. Among those rare Sentients who are able to separate their bodies into two independent parts, the head tosses volatile explosives, while the body charges forward, leaving nowhere to hide.",
       "Link": "Hokra-Zef",
       "Scans": 3,
       "Type": "",

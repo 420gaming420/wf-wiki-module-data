@@ -29420,7 +29420,7 @@ RelicData = {
 	["Neo R6"] = {
 		Drops = {
 			{
-				Item = "Burston Prime",
+				Item = "Braton Prime",
 				Part = "Barrel",
 				Rarity = "Common",
 			},

@@ -28,13 +28,15 @@ local Lang = mw.language.getContentLanguage()
 --	Used in infobox builders such as [[Module:Mods/infobox]]
 --	@function		p._buildVendorSourceStrings
 --	@param			{string} name Name of item
+--	@param          {string|nil} offeringType Optional offering category filter
 --	@return			{string} List of vendor sources in wikitext
-function p._buildVendorSourceStrings(name)
+function p._buildVendorSourceStrings(name, offeringType)
 	local vendors, vendorList = {}, {}
 	
 	for _, vendorEntry in pairs(VendorData) do
 		for _, offering in ipairs(vendorEntry.Offerings) do
-			if offering[OFFERING_NAME_COL] == name then
+			if offering[OFFERING_NAME_COL] == name
+    			and (not offeringType or offering[OFFERING_TYPE_COL] == offeringType) then
 				local rankReq = offering['Prereq']
 				rankReq = vendorEntry['Ranks'] and
 						'Rank '..rankReq..': '..vendorEntry['Ranks'][rankReq] or nil	-- Name of syndicate rank

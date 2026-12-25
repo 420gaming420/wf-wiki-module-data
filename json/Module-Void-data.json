@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-20T07:45:54.579Z"
+    "converted_at": "2026-12-25T08:45:30.450Z"
   },
   "_comments": "-- When a relic is vaulted, it cannot be obtained through in-game missions.\n-- In other words, they do not appear in any mission drop tables. When a relic\n-- is vaulted, that means at least one item part that drops from that relic is\n-- also vaulted. An item part is defined as being vaulted when all the relics\n-- that it can be dropped from are vaulted.\n-- Normally, relics that have been vaulted will not be unvaulted in the future.\n-- Exceptions are:n\n-- * 2016, 2019, and 2020 Frost & Ember Prime Vault with Lith G1, Meso F2, Neo S5, and Axi E1\n-- * 2018, 2019, and 2021 Nyx & Rhino Prime Vault Lith B4, Meso N6, Neo R1, and Axi S3\n-- * Baro relics Neo O1, Axi A2, Axi A5, Axi M5, Axi V8\n-- Exceptions to the ducat prices due to distribution of rarities, probably if\n-- at least 2/3 of drop rarities are a single type, then the ducat value will be basedv\n-- on that type; TODO: figure out a pattern in which DE decides these exceptions\n-- Nikana Prime Blueprint is an interesting edge case at 25 ducats with 2 rare, 1 uncommon, and 3 common drops\n-- contains item part drops by relic the 'inverse' of RelicData or a different \n-- view of the same dataset in RelicData contains relic appearances by item part\n-- Some notes on relationship of database entities from point of view of relational databases:\n-- A Void Relic has multiple prime item parts that it can drop\n-- A prime part can drop from multiple Void Relics \n-- > Thus the relationship between Relic and Part is many-to-many\n-- A Primed item is made up of multiple prime parts\n-- A specific prime part is associated with a single Primed item\n-- > Thus the relationship between Item and Part is one-to-many\n-- |Relic|\n-- *FullName (string)\n-- *Part (string)\n-- Name (string)\n-- Tier (string)\n-- Introduced (string)\n-- Vaulted (string)\n-- |Item|\n-- *Name (string)\n-- Part (string)\n-- IsVaulted (boolean)\n-- |Part|\n-- *Item (string)\n-- *Relic (string)\n-- Rarity (string)\n-- DucatCost (number)\n--- Returns a table with an item part's drop rarity in all relics that it is dropped in.\n--  @function\t   getItemRarities\n--  @param\t\t  {table} primeData Table with item and part names mapped to their relics drops\n--\t\t\t\t\t\t\t\t\tto add DucatValue key to\n--  @param\t\t  {string} itemName Prime item name\n--  @param\t\t  {string} partName Part name\n--  @return\t\t {table} A map that lists an item part's rarities (e.g. { Rare = true } or { Common = true, Uncommon = true })\n--- Gets the ducat value of a Prime part or blueprint.\n--  @function\t  getDucatValue\n--\t\t\t\t\t\t  to add DucatValue key to\n--  @param\t\t{string} itemName Prime item name\n--  @param\t\t{string} partName Part name\n--  @return\t  {number} The ducat value of that Prime part/blueprint\n\t-- Rare parts are worth 100 ducats\n\t-- Uncommon parts are worth 45 ducats\n\t-- Common parts are worth 15 ducats\n\t-- If an item part is a uncommon and rare drop in different relics, it is worth 65 ducats\n\t-- If an item part is a common and uncommon drop in different relics, it is worth 25 ducats\n\t-- If an item part is a common and rare drop in different relics, it is worth 25 ducsts\n--- Adding \"DucatValue\" key; ducat price of a prime part is based on their rarity\n--  of their drops in relics\n--  @function\t  addDucatValueKey\n--  @param\t\t{table} primeData Table with item and part names mapped to their relics drops\n--- Adding \"Vaulted\" key; an item is vaulted if all its parts (including Blueprint) \n--  are vaulted, meaning that all the relics that it is dropped from are vaulted.\n--  @function\t  addVaultedKey\n--\t\t\t\t\t\t  to add Vaulted key to\n\t\t-- First assume item is vaulted until we can find a relic that is not vaulted\n\t\t-- to disprove this assumption\n\t\t\t\t-- If we find at least one relic that is not vaulted,\n\t\t\t\t-- then that means that item part, thus the whole item, is not vaulted\n\t\t\t-- Some optimization once we already find an unvaulted relic\n\t-- Looping through all relics and their drops\n\t\t\t-- Initiating an item entry\n\t\t\t-- Adding a part table to item entry\n\t\t\t-- Insert the name of relic that an item part is dropped in",
   "PrimeData": {
@@ -4875,7 +4875,7 @@
           "DucatValue": 15,
           "Drops": {
             "Neo T5": "Common",
-            "Axi C5": "Common",
+            "Lith P4": "Common",
             "Meso H7": "Common",
             "Axi N6": "Common",
             "Axi C11": "Common",
@@ -4889,6 +4889,7 @@
             "Lith C11": "Common",
             "Meso O6": "Common",
             "Lith K9": "Common",
+            "Neo R6": "Common",
             "Neo D4": "Common",
             "Neo K2": "Common",
             "Lith C9": "Common",
@@ -4906,15 +4907,15 @@
             "Lith A8": "Common",
             "Neo B5": "Common",
             "Lith S19": "Common",
-            "Lith P4": "Common",
             "Neo A7": "Common",
             "Meso V6": "Common",
             "Lith H4": "Common",
+            "Meso R4": "Common",
             "Neo T9": "Common",
             "Meso N14": "Common",
-            "Meso R4": "Common",
             "Meso P4": "Common",
-            "Neo A1": "Common"
+            "Neo A1": "Common",
+            "Axi C5": "Common"
           }
         },
         "Receiver": {
@@ -6405,7 +6406,7 @@
           }
         },
         "Barrel": {
-          "DucatValue": 25,
+          "DucatValue": 45,
           "Drops": {
             "Meso P12": "Uncommon",
             "Meso V13": "Uncommon",
@@ -6428,13 +6429,12 @@
             "Lith I1": "Uncommon",
             "Lith M10": "Uncommon",
             "Lith P3": "Uncommon",
-            "Lith S13": "Uncommon",
             "Axi B10": "Uncommon",
-            "Axi T2": "Uncommon",
+            "Lith S13": "Uncommon",
             "Lith N12": "Uncommon",
             "Neo P5": "Uncommon",
+            "Axi T2": "Uncommon",
             "Axi H3": "Uncommon",
-            "Neo R6": "Common",
             "Neo W2": "Uncommon",
             "Axi V13": "Uncommon",
             "Meso S13": "Uncommon",
@@ -23803,7 +23803,7 @@
       "Drops": [
         {
           "Part": "Barrel",
-          "Item": "Burston Prime",
+          "Item": "Braton Prime",
           "Rarity": "Common"
         },
         {

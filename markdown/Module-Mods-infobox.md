@@ -1,7 +1,7 @@
 ---
 title: "Module:Mods/infobox"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/infobox"
-wiki_timestamp: "2026-12-23T23:13:59Z"
+wiki_timestamp: "2026-12-24T19:55:58Z"
 ---
 
 *Documentation for this module may be created at [Module:Mods/infobox/doc](/w/Module:Mods/infobox/doc?action=edit&redlink=1 "Module:Mods/infobox/doc (page does not exist)")*
@@ -140,7 +140,7 @@ buildInfobox = function(frame)
 			:row('Introduced', '%s', modData.Introduced and Version._getVersionLink(modData.Introduced)..Version._getVersionCategory(modData.Introduced), 'introduced')
 		:done()
 	
-	local vendorStr = Vendor._buildVendorSourceStrings(name)
+	local vendorStr = Vendor._buildVendorSourceStrings(name, 'Mod')
 	local baroStr = Baro._buildBaroSourceStrings(name)
 	
 	Infobox:group():header('%s', 'vendor-sources')
