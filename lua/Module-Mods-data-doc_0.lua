@@ -2,6 +2,7 @@
 		BaseDrain = 0,
 		Conclave = false,
 		Description = "Description on mod card at max rank",
+		DescriptionPlain = "Plain language description without specific stat numbers",
 		Icon = "ModName.png",
 		Image = "ModNameMod.png",
 		InternalName = "",

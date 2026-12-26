@@ -1872,8 +1872,8 @@ return {
 				CritChance = 0.18,
 				CritMultiplier = 2,
 				Damage = {
-					Impact = 46.4,
-					Puncture = 108.1,
+					Impact = 46.35,
+					Puncture = 108.15,
 					Slash = 154.5,
 				},
 				FireRate = 1,

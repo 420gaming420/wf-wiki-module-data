@@ -10,6 +10,7 @@ local Table = require('Module:Table')
 local REQUIRED_KEYS = {
 	'BaseDrain',
 	'Description',
+	'DescriptionPlain',
 	'Icon',
 	'Image',
 	'InternalName',
@@ -32,7 +33,9 @@ local DATA_TYPE_MAP = {
 	CompatibilityTags = 'table',
 	Conclave = 'boolean',
 	Description = 'string',
+	DescriptionPlain = 'string',
 	Icon = 'string',
+	IconsFoil = 'table',
 	Image = 'string',
 	Incompatible = 'table',
 	IncompatibilityTags = 'table',

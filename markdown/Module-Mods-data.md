@@ -1,12 +1,12 @@
 ---
 title: "Module:Mods/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/data"
-wiki_timestamp: "2026-12-24T22:09:32Z"
+wiki_timestamp: "2026-12-26T05:06:00Z"
 ---
 
 Database for all [Mods](/w/Mod "Mod") in [WARFRAME](/w/WARFRAME "WARFRAME") (with the exception of unveiled [Riven Mods](/w/Riven_Mods "Riven Mods")). Preferably put new mods in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Thu, 24 Dec 2026 22:09:32 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
+:   *Last updated: Sat, 26 Dec 2026 05:06:00 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
 
 ## Contents
 
@@ -34,6 +34,7 @@ Mod Entry Schema")]
 		BaseDrain = 0,
 		Conclave = false,
 		Description = "Description on mod card at max rank",
+		DescriptionPlain = "Plain language description without specific stat numbers",
 		Icon = "ModName.png",
 		Image = "ModNameMod.png",
 		InternalName = "",
@@ -61,6 +62,7 @@ Mod Entry Schema")]
 | `CompatibilityTags` | N/A | N/A | `CompatibilityTags` or `compatibilityTags` | Table (array of strings) | ❌ | Tags that denote item compatibility. In other words, an item with one these tags can/cannot have this particular mod installed. | `{ "POWER_WEAPON" }` |
 | `Conclave` | N/A | N/A | `AvailableOnPvp` | Boolean | ❌ | Whether or not the mod can be used in [Conclave](/w/Conclave "Conclave") | `false` |
 | `Description` | N/A | `levelStats` or/and `description` (some mods like auras have their in-game descriptions split between `levelStats` and `description`) | `LocTag` or `description` | String | ✔️ | Description of mod at max rank | `"+165% Damage"` |
+| `DescriptionPlain` | N/A | N/A | N/A | String | ✔️ | User-contributed [plain language](/w/WARFRAME_Wiki:Plain_Language "WARFRAME Wiki:Plain Language") description of the mod at max rank without scaling stat numbers. Can include hidden effects not included in original description. For use on [Mod/List of Mods](/w/Mod/List_of_Mods "Mod/List of Mods") wikitables. | `"Increases base damage"` |
 | `Icon` | N/A | `textureLocation` | `Icon` | String | ✔️ | Image file name of the mod image as uploaded to the wiki. Preferably using the "ModName.png" naming convention. | `"BattleStations.png"` |
 | `IconsFoil` | N/A | N/A | `VariantIcons` | Table (array of strings) | ❌ | Table containing the [Atragraph Mods](/w/Atragraph_Mods "Atragraph Mods") images for the foil version of the mod card. | `{ "AtragraphSerration.png", "AtragraphSerration_Opaque.png" }` |
 | `Image` | N/A | N/A | N/A | String | ✔️ | Image file name of the full mod card (with text) as uploaded to the wiki. Preferably using the "ModNameMod.png" naming convention. | `"BattleStationsMod.png"` |
@@ -272,7 +274,7 @@ Data Validation")]
 [[edit](/w/Module:Mods/data/doc?action=edit&section=T-8 "Edit Section using Source Editor:
 Checking for required keys")]
 
-**p.checkRequiredKeysExist(frame): There are a total of 9 key-value errors**
+**p.checkRequiredKeysExist(frame): There are a total of 818 key-value errors**
 
 1. "[Ancient Fusion Core (Common)](/w/Ancient_Fusion_Core_(Common)?action=edit&redlink=1 "Ancient Fusion Core (Common) (page does not exist)")" is missing `BaseDrain`
 2. "[Ancient Fusion Core (Common)](/w/Ancient_Fusion_Core_(Common)?action=edit&redlink=1 "Ancient Fusion Core (Common) (page does not exist)")" is missing `InternalName`
@@ -282,50 +284,823 @@ Checking for required keys")]
 6. "[Ancient Fusion Core (Uncommon)](/w/Ancient_Fusion_Core_(Uncommon)?action=edit&redlink=1 "Ancient Fusion Core (Uncommon) (page does not exist)")" is missing `InternalName`
 7. "[Fusion Core](/w/Fusion_Core "Fusion Core")" is missing `BaseDrain`
 8. "[Fusion Core](/w/Fusion_Core "Fusion Core")" is missing `InternalName`
-9. "[Squad Renew](/w/Squad_Renew "Squad Renew")" is missing `BaseDrain`
+9. "[Landslide](/w/Landslide "Landslide")" is missing `DescriptionPlain`
+10. "[Larva Burst](/w/Larva_Burst "Larva Burst")" is missing `DescriptionPlain`
+11. "[Laser Sight](/w/Laser_Sight "Laser Sight")" is missing `DescriptionPlain`
+12. "[Lashing Coil](/w/Lashing_Coil "Lashing Coil")" is missing `DescriptionPlain`
+13. "[Lashta-Vak](/w/Lashta-Vak "Lashta-Vak")" is missing `DescriptionPlain`
+14. "[Last Herald](/w/Last_Herald "Last Herald")" is missing `DescriptionPlain`
+15. "[Lasting Covenant](/w/Lasting_Covenant "Lasting Covenant")" is missing `DescriptionPlain`
+16. "[Lasting Purity](/w/Lasting_Purity "Lasting Purity")" is missing `DescriptionPlain`
+17. "[Lasting Sting](/w/Lasting_Sting "Lasting Sting")" is missing `DescriptionPlain`
+18. "[Leaded Gas](/w/Leaded_Gas "Leaded Gas")" is missing `DescriptionPlain`
+19. "[Legendary Core](/w/Legendary_Core "Legendary Core")" is missing `DescriptionPlain`
+20. "[Lethal Momentum](/w/Lethal_Momentum "Lethal Momentum")" is missing `DescriptionPlain`
+21. "[Lethal Torrent](/w/Lethal_Torrent "Lethal Torrent")" is missing `DescriptionPlain`
+22. "[Lie In Wait](/w/Lie_In_Wait "Lie In Wait")" is missing `DescriptionPlain`
+23. "[Life Strike](/w/Life_Strike "Life Strike")" is missing `DescriptionPlain`
+24. "[Lightning Dash](/w/Lightning_Dash "Lightning Dash")" is missing `DescriptionPlain`
+25. "[Lightning Rod](/w/Lightning_Rod "Lightning Rod")" is missing `DescriptionPlain`
+26. "[Lingering Torment](/w/Lingering_Torment "Lingering Torment")" is missing `DescriptionPlain`
+27. "[Lingering Transmutation](/w/Lingering_Transmutation "Lingering Transmutation")" is missing `DescriptionPlain`
+28. "[Link Fiber](/w/Link_Fiber "Link Fiber")" is missing `DescriptionPlain`
+29. "[Link Redirection](/w/Link_Redirection "Link Redirection")" is missing `DescriptionPlain`
+30. "[Link Vitality](/w/Link_Vitality "Link Vitality")" is missing `DescriptionPlain`
+31. "[Live Wire](/w/Live_Wire "Live Wire")" is missing `DescriptionPlain`
+32. "[Loaded Capacity](/w/Loaded_Capacity "Loaded Capacity")" is missing `DescriptionPlain`
+33. "[Lock and Load](/w/Lock_and_Load "Lock and Load")" is missing `DescriptionPlain`
+34. "[Lohk](/w/Lohk "Lohk")" is missing `DescriptionPlain`
+35. "[Lohk Canticle](/w/Lohk_Canticle "Lohk Canticle")" is missing `DescriptionPlain`
+36. "[Loose Chamber](/w/Loose_Chamber "Loose Chamber")" is missing `DescriptionPlain`
+37. "[Loose Hatch](/w/Loose_Hatch "Loose Hatch")" is missing `DescriptionPlain`
+38. "[Loose Magazine](/w/Loose_Magazine "Loose Magazine")" is missing `DescriptionPlain`
+39. "[Loot Detector](/w/Loot_Detector "Loot Detector")" is missing `DescriptionPlain`
+40. "[Looter](/w/Looter "Looter")" is missing `DescriptionPlain`
+41. "[Lorun-Tash](/w/Lorun-Tash "Lorun-Tash")" is missing `DescriptionPlain`
+42. "[Loyal Companion](/w/Loyal_Companion "Loyal Companion")" is missing `DescriptionPlain`
+43. "[Loyal Merulina](/w/Loyal_Merulina "Loyal Merulina")" is missing `DescriptionPlain`
+44. "[Loyal Retriever](/w/Loyal_Retriever "Loyal Retriever")" is missing `DescriptionPlain`
+45. "[Lucky Shot](/w/Lucky_Shot "Lucky Shot")" is missing `DescriptionPlain`
+46. "[Mach Crash](/w/Mach_Crash "Mach Crash")" is missing `DescriptionPlain`
+47. "[Mad Stack](/w/Mad_Stack "Mad Stack")" is missing `DescriptionPlain`
+48. "[Madurai Transmute Core](/w/Madurai_Transmute_Core "Madurai Transmute Core")" is missing `DescriptionPlain`
+49. "[Mafic Rain](/w/Mafic_Rain "Mafic Rain")" is missing `DescriptionPlain`
+50. "[Mag Locks](/w/Mag_Locks "Mag Locks")" is missing `DescriptionPlain`
+51. "[Magazine Extension](/w/Magazine_Extension "Magazine Extension")" is missing `DescriptionPlain`
+52. "[Magazine Warp](/w/Magazine_Warp "Magazine Warp")" is missing `DescriptionPlain`
+53. "[Maglev](/w/Maglev "Maglev")" is missing `DescriptionPlain`
+54. "[Magma Chamber](/w/Magma_Chamber "Magma Chamber")" is missing `DescriptionPlain`
+55. "[Magnetic Capacity](/w/Magnetic_Capacity "Magnetic Capacity")" is missing `DescriptionPlain`
+56. "[Magnetic Claws](/w/Magnetic_Claws "Magnetic Claws")" is missing `DescriptionPlain`
+57. "[Magnetic Might](/w/Magnetic_Might "Magnetic Might")" is missing `DescriptionPlain`
+58. "[Magnetic Rush](/w/Magnetic_Rush "Magnetic Rush")" is missing `DescriptionPlain`
+59. "[Magnetic Strafe](/w/Magnetic_Strafe "Magnetic Strafe")" is missing `DescriptionPlain`
+60. "[Magnetic Strike](/w/Magnetic_Strike "Magnetic Strike")" is missing `DescriptionPlain`
+61. "[Magnetic Welt](/w/Magnetic_Welt "Magnetic Welt")" is missing `DescriptionPlain`
+62. "[Magnetized Core](/w/Magnetized_Core "Magnetized Core")" is missing `DescriptionPlain`
+63. "[Magnetized Cycle](/w/Magnetized_Cycle "Magnetized Cycle")" is missing `DescriptionPlain`
+64. "[Magnetized Discharge](/w/Magnetized_Discharge "Magnetized Discharge")" is missing `DescriptionPlain`
+65. "[Magnum Force](/w/Magnum_Force "Magnum Force")" is missing `DescriptionPlain`
+66. "[Maim](/w/Maim "Maim")" is missing `DescriptionPlain`
+67. "[Maiming Strike](/w/Maiming_Strike "Maiming Strike")" is missing `DescriptionPlain`
+68. "[Malicious Code](/w/Malicious_Code "Malicious Code")" is missing `DescriptionPlain`
+69. "[Malicious Raptor](/w/Malicious_Raptor "Malicious Raptor")" is missing `DescriptionPlain`
+70. "[Malignant Force](/w/Malignant_Force "Malignant Force")" is missing `DescriptionPlain`
+71. "[Manifold Bond](/w/Manifold_Bond "Manifold Bond")" is missing `DescriptionPlain`
+72. "[Mark of the Beast](/w/Mark_of_the_Beast "Mark of the Beast")" is missing `DescriptionPlain`
+73. "[Marked Target](/w/Marked_Target "Marked Target")" is missing `DescriptionPlain`
+74. "[Martial Fury](/w/Martial_Fury "Martial Fury")" is missing `DescriptionPlain`
+75. "[Martyr Symbiosis](/w/Martyr_Symbiosis "Martyr Symbiosis")" is missing `DescriptionPlain`
+76. "[Master Key](/w/Master_Key "Master Key")" is missing `DescriptionPlain`
+77. "[Master Thief](/w/Master_Thief "Master Thief")" is missing `DescriptionPlain`
+78. "[Master's Edge](/w/Master%27s_Edge "Master's Edge")" is missing `DescriptionPlain`
+79. "[Maul](/w/Maul "Maul")" is missing `DescriptionPlain`
+80. "[Maximum Capacity](/w/Maximum_Capacity "Maximum Capacity")" is missing `DescriptionPlain`
+81. "[Measured Burst](/w/Measured_Burst "Measured Burst")" is missing `DescriptionPlain`
+82. "[Mecha Empowered](/w/Mecha_Empowered "Mecha Empowered")" is missing `DescriptionPlain`
+83. "[Mecha Overdrive](/w/Mecha_Overdrive "Mecha Overdrive")" is missing `DescriptionPlain`
+84. "[Mecha Pulse](/w/Mecha_Pulse "Mecha Pulse")" is missing `DescriptionPlain`
+85. "[Mecha Recharge](/w/Mecha_Recharge "Mecha Recharge")" is missing `DescriptionPlain`
+86. "[Medi-Pet Kit](/w/Medi-Pet_Kit "Medi-Pet Kit")" is missing `DescriptionPlain`
+87. "[Medi-Ray](/w/Medi-Ray "Medi-Ray")" is missing `DescriptionPlain`
+88. "[Melee Elementalist](/w/Melee_Elementalist "Melee Elementalist")" is missing `DescriptionPlain`
+89. "[Melee Guidance](/w/Melee_Guidance "Melee Guidance")" is missing `DescriptionPlain`
+90. "[Melee Prowess](/w/Melee_Prowess "Melee Prowess")" is missing `DescriptionPlain`
+91. "[Mending Shot](/w/Mending_Shot "Mending Shot")" is missing `DescriptionPlain`
+92. "[Mending Splinters](/w/Mending_Splinters "Mending Splinters")" is missing `DescriptionPlain`
+93. "[Mentor's Legacy](/w/Mentor%27s_Legacy "Mentor's Legacy")" is missing `DescriptionPlain`
+94. "[Merciless Gunfight](/w/Merciless_Gunfight "Merciless Gunfight")" is missing `DescriptionPlain`
+95. "[Merulina Guardian](/w/Merulina_Guardian "Merulina Guardian")" is missing `DescriptionPlain`
+96. "[Mesa's Waltz](/w/Mesa%27s_Waltz "Mesa's Waltz")" is missing `DescriptionPlain`
+97. "[Mesmer Shield](/w/Mesmer_Shield "Mesmer Shield")" is missing `DescriptionPlain`
+98. "[Metal Auger](/w/Metal_Auger "Metal Auger")" is missing `DescriptionPlain`
+99. "[Metal Fiber](/w/Metal_Fiber "Metal Fiber")" is missing `DescriptionPlain`
+100. "[Metamorphic Magazine](/w/Metamorphic_Magazine "Metamorphic Magazine")" is missing `DescriptionPlain`
+101. "[Metem-Erun](/w/Metem-Erun "Metem-Erun")" is missing `DescriptionPlain`
+102. "[Metem-Hakh](/w/Metem-Hakh "Metem-Hakh")" is missing `DescriptionPlain`
+103. "[Meteor Crash](/w/Meteor_Crash "Meteor Crash")" is missing `DescriptionPlain`
+104. "[Meteor Munitions](/w/Meteor_Munitions "Meteor Munitions")" is missing `DescriptionPlain`
+105. "[Meticulous Aim](/w/Meticulous_Aim "Meticulous Aim")" is missing `DescriptionPlain`
+106. "[Mind Freak](/w/Mind_Freak "Mind Freak")" is missing `DescriptionPlain`
+107. "[Mischief](/w/Mischief "Mischief")" is missing `DescriptionPlain`
+108. "[Mobilize](/w/Mobilize "Mobilize")" is missing `DescriptionPlain`
+109. "[Modified Munitions](/w/Modified_Munitions "Modified Munitions")" is missing `DescriptionPlain`
+110. "[Molecular Conversion](/w/Molecular_Conversion "Molecular Conversion")" is missing `DescriptionPlain`
+111. "[Molecular Fission](/w/Molecular_Fission "Molecular Fission")" is missing `DescriptionPlain`
+112. "[Molten Impact](/w/Molten_Impact "Molten Impact")" is missing `DescriptionPlain`
+113. "[Momentary Pause](/w/Momentary_Pause "Momentary Pause")" is missing `DescriptionPlain`
+114. "[Momentous Bond](/w/Momentous_Bond "Momentous Bond")" is missing `DescriptionPlain`
+115. "[Morphic Transformer](/w/Morphic_Transformer "Morphic Transformer")" is missing `DescriptionPlain`
+116. "[Mortal Conduct](/w/Mortal_Conduct "Mortal Conduct")" is missing `DescriptionPlain`
+117. "[Motus Impact](/w/Motus_Impact "Motus Impact")" is missing `DescriptionPlain`
+118. "[Motus Setup](/w/Motus_Setup "Motus Setup")" is missing `DescriptionPlain`
+119. "[Motus Signal](/w/Motus_Signal "Motus Signal")" is missing `DescriptionPlain`
+120. "[Mountain's Edge](/w/Mountain%27s_Edge "Mountain's Edge")" is missing `DescriptionPlain`
+121. "[Munitions Vortex](/w/Munitions_Vortex "Munitions Vortex")" is missing `DescriptionPlain`
+122. "[Muzzle Flash](/w/Muzzle_Flash "Muzzle Flash")" is missing `DescriptionPlain`
+123. "[Mystic Bond](/w/Mystic_Bond "Mystic Bond")" is missing `DescriptionPlain`
+124. "[Nano-Applicator](/w/Nano-Applicator "Nano-Applicator")" is missing `DescriptionPlain`
+125. "[Napalm Grenades](/w/Napalm_Grenades "Napalm Grenades")" is missing `DescriptionPlain`
+126. "[Naramon Transmute Core](/w/Naramon_Transmute_Core "Naramon Transmute Core")" is missing `DescriptionPlain`
+127. "[Narrow Barrel](/w/Narrow_Barrel "Narrow Barrel")" is missing `DescriptionPlain`
+128. "[Narrow Minded](/w/Narrow_Minded "Narrow Minded")" is missing `DescriptionPlain`
+129. "[Natural Talent](/w/Natural_Talent "Natural Talent")" is missing `DescriptionPlain`
+130. "[Nebula Bore](/w/Nebula_Bore "Nebula Bore")" is missing `DescriptionPlain`
+131. "[Necramech Augur](/w/Necramech_Augur "Necramech Augur")" is missing `DescriptionPlain`
+132. "[Necramech Aviator](/w/Necramech_Aviator "Necramech Aviator")" is missing `DescriptionPlain`
+133. "[Necramech Blitz](/w/Necramech_Blitz "Necramech Blitz")" is missing `DescriptionPlain`
+134. "[Necramech Continuity](/w/Necramech_Continuity "Necramech Continuity")" is missing `DescriptionPlain`
+135. "[Necramech Deflection](/w/Necramech_Deflection "Necramech Deflection")" is missing `DescriptionPlain`
+136. "[Necramech Drift](/w/Necramech_Drift "Necramech Drift")" is missing `DescriptionPlain`
+137. "[Necramech Efficiency](/w/Necramech_Efficiency "Necramech Efficiency")" is missing `DescriptionPlain`
+138. "[Necramech Enemy Sense](/w/Necramech_Enemy_Sense "Necramech Enemy Sense")" is missing `DescriptionPlain`
+139. "[Necramech Flow](/w/Necramech_Flow "Necramech Flow")" is missing `DescriptionPlain`
+140. "[Necramech Friction](/w/Necramech_Friction "Necramech Friction")" is missing `DescriptionPlain`
+141. "[Necramech Fury](/w/Necramech_Fury "Necramech Fury")" is missing `DescriptionPlain`
+142. "[Necramech Hydraulics](/w/Necramech_Hydraulics "Necramech Hydraulics")" is missing `DescriptionPlain`
+143. "[Necramech Intensify](/w/Necramech_Intensify "Necramech Intensify")" is missing `DescriptionPlain`
+144. "[Necramech Pressure Point](/w/Necramech_Pressure_Point "Necramech Pressure Point")" is missing `DescriptionPlain`
+145. "[Necramech Rage](/w/Necramech_Rage "Necramech Rage")" is missing `DescriptionPlain`
+146. "[Necramech Reach](/w/Necramech_Reach "Necramech Reach")" is missing `DescriptionPlain`
+147. "[Necramech Rebuke](/w/Necramech_Rebuke "Necramech Rebuke")" is missing `DescriptionPlain`
+148. "[Necramech Redirection](/w/Necramech_Redirection "Necramech Redirection")" is missing `DescriptionPlain`
+149. "[Necramech Refuel](/w/Necramech_Refuel "Necramech Refuel")" is missing `DescriptionPlain`
+150. "[Necramech Repair](/w/Necramech_Repair "Necramech Repair")" is missing `DescriptionPlain`
+151. "[Necramech Seismic Wave](/w/Necramech_Seismic_Wave "Necramech Seismic Wave")" is missing `DescriptionPlain`
+152. "[Necramech Slipstream](/w/Necramech_Slipstream "Necramech Slipstream")" is missing `DescriptionPlain`
+153. "[Necramech Steel Fiber](/w/Necramech_Steel_Fiber "Necramech Steel Fiber")" is missing `DescriptionPlain`
+154. "[Necramech Streamline](/w/Necramech_Streamline "Necramech Streamline")" is missing `DescriptionPlain`
+155. "[Necramech Stretch](/w/Necramech_Stretch "Necramech Stretch")" is missing `DescriptionPlain`
+156. "[Necramech Thrusters](/w/Necramech_Thrusters "Necramech Thrusters")" is missing `DescriptionPlain`
+157. "[Necramech Vitality](/w/Necramech_Vitality "Necramech Vitality")" is missing `DescriptionPlain`
+158. "[Necrophagic Vigor](/w/Necrophagic_Vigor "Necrophagic Vigor")" is missing `DescriptionPlain`
+159. "[Negate](/w/Negate "Negate")" is missing `DescriptionPlain`
+160. "[Negation Armor](/w/Negation_Armor "Negation Armor")" is missing `DescriptionPlain`
+161. "[Negation Swarm](/w/Negation_Swarm "Negation Swarm")" is missing `DescriptionPlain`
+162. "[Netra](/w/Netra "Netra")" is missing `DescriptionPlain`
+163. "[Netra Invocation](/w/Netra_Invocation "Netra Invocation")" is missing `DescriptionPlain`
+164. "[Neutralize](/w/Neutralize "Neutralize")" is missing `DescriptionPlain`
+165. "[Neutralizing Justice](/w/Neutralizing_Justice "Neutralizing Justice")" is missing `DescriptionPlain`
+166. "[Neutron Star](/w/Neutron_Star "Neutron Star")" is missing `DescriptionPlain`
+167. "[Night Stalker](/w/Night_Stalker "Night Stalker")" is missing `DescriptionPlain`
+168. "[Nightwatch Napalm](/w/Nightwatch_Napalm "Nightwatch Napalm")" is missing `DescriptionPlain`
+169. "[Nira's Anguish](/w/Nira%27s_Anguish "Nira's Anguish")" is missing `DescriptionPlain`
+170. "[Nira's Contempt](/w/Nira%27s_Contempt "Nira's Contempt")" is missing `DescriptionPlain`
+171. "[Nira's Hatred](/w/Nira%27s_Hatred "Nira's Hatred")" is missing `DescriptionPlain`
+172. "[Nitro Boost](/w/Nitro_Boost "Nitro Boost")" is missing `DescriptionPlain`
+173. "[No Current Leap](/w/No_Current_Leap "No Current Leap")" is missing `DescriptionPlain`
+174. "[No Return](/w/No_Return "No Return")" is missing `DescriptionPlain`
+175. "[Noble Cadence](/w/Noble_Cadence "Noble Cadence")" is missing `DescriptionPlain`
+176. "[Noctua Swarm](/w/Noctua_Swarm "Noctua Swarm")" is missing `DescriptionPlain`
+177. "[North Wind](/w/North_Wind "North Wind")" is missing `DescriptionPlain`
+178. "[Null Audit](/w/Null_Audit "Null Audit")" is missing `DescriptionPlain`
+179. "[Odomedic](/w/Odomedic "Odomedic")" is missing `DescriptionPlain`
+180. "[Omikuji's Fortune](/w/Omikuji%27s_Fortune "Omikuji's Fortune")" is missing `DescriptionPlain`
+181. "[Omn-Evi](/w/Omn-Evi "Omn-Evi")" is missing `DescriptionPlain`
+182. "[Onslaught Matrix](/w/Onslaught_Matrix "Onslaught Matrix")" is missing `DescriptionPlain`
+183. "[Opportunity's Reach](/w/Opportunity%27s_Reach "Opportunity's Reach")" is missing `DescriptionPlain`
+184. "[Ordnance Cheap Shot](/w/Ordnance_Cheap_Shot "Ordnance Cheap Shot")" is missing `DescriptionPlain`
+185. "[Ordnance Velocity](/w/Ordnance_Velocity "Ordnance Velocity")" is missing `DescriptionPlain`
+186. "[Ore Gaze](/w/Ore_Gaze "Ore Gaze")" is missing `DescriptionPlain`
+187. "[Organ Shatter](/w/Organ_Shatter "Organ Shatter")" is missing `DescriptionPlain`
+188. "[Orgone Tuning Matrix](/w/Orgone_Tuning_Matrix "Orgone Tuning Matrix")" is missing `DescriptionPlain`
+189. "[Oull](/w/Oull "Oull")" is missing `DescriptionPlain`
+190. "[Out Of Sight](/w/Out_Of_Sight "Out Of Sight")" is missing `DescriptionPlain`
+191. "[Overcharge Detectors](/w/Overcharge_Detectors "Overcharge Detectors")" is missing `DescriptionPlain`
+192. "[Overcharged](/w/Overcharged "Overcharged")" is missing `DescriptionPlain`
+193. "[Overextended](/w/Overextended "Overextended")" is missing `DescriptionPlain`
+194. "[Overkill](/w/Overkill "Overkill")" is missing `DescriptionPlain`
+195. "[Overloader](/w/Overloader "Overloader")" is missing `DescriptionPlain`
+196. "[Overpressured Rounds](/w/Overpressured_Rounds "Overpressured Rounds")" is missing `DescriptionPlain`
+197. "[Overview](/w/Overview "Overview")" is missing `DescriptionPlain`
+198. "[Pacifying Bolts](/w/Pacifying_Bolts "Pacifying Bolts")" is missing `DescriptionPlain`
+199. "[Pack Leader](/w/Pack_Leader "Pack Leader")" is missing `DescriptionPlain`
+200. "[Pain Points](/w/Pain_Points "Pain Points")" is missing `DescriptionPlain`
+201. "[Pain Threshold](/w/Pain_Threshold "Pain Threshold")" is missing `DescriptionPlain`
+202. "[Parallax Scope](/w/Parallax_Scope "Parallax Scope")" is missing `DescriptionPlain`
+203. "[Paralytic Spores](/w/Paralytic_Spores "Paralytic Spores")" is missing `DescriptionPlain`
+204. "[Parasitic Vitality](/w/Parasitic_Vitality "Parasitic Vitality")" is missing `DescriptionPlain`
+205. "[Parry](/w/Parry "Parry")" is missing `DescriptionPlain`
+206. "[Particle Ram](/w/Particle_Ram "Particle Ram")" is missing `DescriptionPlain`
+207. "[Partitioned Mallet](/w/Partitioned_Mallet "Partitioned Mallet")" is missing `DescriptionPlain`
+208. "[Patagium](/w/Patagium "Patagium")" is missing `DescriptionPlain`
+209. "[Path of Statues](/w/Path_of_Statues "Path of Statues")" is missing `DescriptionPlain`
+210. "[Pathogen Rounds](/w/Pathogen_Rounds "Pathogen Rounds")" is missing `DescriptionPlain`
+211. "[Peaceful Provocation](/w/Peaceful_Provocation "Peaceful Provocation")" is missing `DescriptionPlain`
+212. "[Peculiar Audience](/w/Peculiar_Audience "Peculiar Audience")" is missing `DescriptionPlain`
+213. "[Peculiar Bloom](/w/Peculiar_Bloom "Peculiar Bloom")" is missing `DescriptionPlain`
+214. "[Peculiar End](/w/Peculiar_End "Peculiar End")" is missing `DescriptionPlain`
+215. "[Peculiar Growth](/w/Peculiar_Growth "Peculiar Growth")" is missing `DescriptionPlain`
+216. "[Perfect Balance](/w/Perfect_Balance "Perfect Balance")" is missing `DescriptionPlain`
+217. "[Perpetual Agony](/w/Perpetual_Agony "Perpetual Agony")" is missing `DescriptionPlain`
+218. "[Persistent Posture](/w/Persistent_Posture "Persistent Posture")" is missing `DescriptionPlain`
+219. "[Phoenix Blaze](/w/Phoenix_Blaze "Phoenix Blaze")" is missing `DescriptionPlain`
+220. "[Phoenix Renewal](/w/Phoenix_Renewal "Phoenix Renewal")" is missing `DescriptionPlain`
+221. "[Photon Overcharge](/w/Photon_Overcharge "Photon Overcharge")" is missing `DescriptionPlain`
+222. "[Photon Repeater](/w/Photon_Repeater "Photon Repeater")" is missing `DescriptionPlain`
+223. "[Physique](/w/Physique "Physique")" is missing `DescriptionPlain`
+224. "[Piercing Caliber](/w/Piercing_Caliber "Piercing Caliber")" is missing `DescriptionPlain`
+225. "[Piercing Fury](/w/Piercing_Fury "Piercing Fury")" is missing `DescriptionPlain`
+226. "[Piercing Hit](/w/Piercing_Hit "Piercing Hit")" is missing `DescriptionPlain`
+227. "[Piercing Navigator](/w/Piercing_Navigator "Piercing Navigator")" is missing `DescriptionPlain`
+228. "[Piercing Roar](/w/Piercing_Roar "Piercing Roar")" is missing `DescriptionPlain`
+229. "[Piercing Step](/w/Piercing_Step "Piercing Step")" is missing `DescriptionPlain`
+230. "[Pilfering Strangledome](/w/Pilfering_Strangledome "Pilfering Strangledome")" is missing `DescriptionPlain`
+231. "[Pilfering Swarm](/w/Pilfering_Swarm "Pilfering Swarm")" is missing `DescriptionPlain`
+232. "[Pinnacle Pack Equilibrium](/w/Pinnacle_Pack_Equilibrium?action=edit&redlink=1 "Pinnacle Pack Equilibrium (page does not exist)")" is missing `DescriptionPlain`
+233. "[Pistol Acuity](/w/Pistol_Acuity "Pistol Acuity")" is missing `DescriptionPlain`
+234. "[Pistol Ammo Mutation](/w/Pistol_Ammo_Mutation "Pistol Ammo Mutation")" is missing `DescriptionPlain`
+235. "[Pistol Amp](/w/Pistol_Amp "Pistol Amp")" is missing `DescriptionPlain`
+236. "[Pistol Elementalist](/w/Pistol_Elementalist "Pistol Elementalist")" is missing `DescriptionPlain`
+237. "[Pistol Gambit](/w/Pistol_Gambit "Pistol Gambit")" is missing `DescriptionPlain`
+238. "[Pistol Pestilence](/w/Pistol_Pestilence "Pistol Pestilence")" is missing `DescriptionPlain`
+239. "[Pistol Scavenger](/w/Pistol_Scavenger "Pistol Scavenger")" is missing `DescriptionPlain`
+240. "[Plan B](/w/Plan_B "Plan B")" is missing `DescriptionPlain`
+241. "[Point Attraction](/w/Point_Attraction "Point Attraction")" is missing `DescriptionPlain`
+242. "[Point Blank](/w/Point_Blank "Point Blank")" is missing `DescriptionPlain`
+243. "[Point Strike](/w/Point_Strike "Point Strike")" is missing `DescriptionPlain`
+244. "[Pointed Wind](/w/Pointed_Wind "Pointed Wind")" is missing `DescriptionPlain`
+245. "[Poisonous Sting](/w/Poisonous_Sting "Poisonous Sting")" is missing `DescriptionPlain`
+246. "[Polar Magazine](/w/Polar_Magazine "Polar Magazine")" is missing `DescriptionPlain`
+247. "[Pool of Life](/w/Pool_of_Life "Pool of Life")" is missing `DescriptionPlain`
+248. "[Pop Top](/w/Pop_Top "Pop Top")" is missing `DescriptionPlain`
+249. "[Poppin' Vert](/w/Poppin%27_Vert "Poppin' Vert")" is missing `DescriptionPlain`
+250. "[Pounce](/w/Pounce "Pounce")" is missing `DescriptionPlain`
+251. "[Power Donation](/w/Power_Donation "Power Donation")" is missing `DescriptionPlain`
+252. "[Power Drain](/w/Power_Drain "Power Drain")" is missing `DescriptionPlain`
+253. "[Power Drift](/w/Power_Drift "Power Drift")" is missing `DescriptionPlain`
+254. "[Power Throw](/w/Power_Throw "Power Throw")" is missing `DescriptionPlain`
+255. "[Power of Three](/w/Power_of_Three "Power of Three")" is missing `DescriptionPlain`
+256. "[Precision Conditioning](/w/Precision_Conditioning "Precision Conditioning")" is missing `DescriptionPlain`
+257. "[Precision Intensify](/w/Precision_Intensify "Precision Intensify")" is missing `DescriptionPlain`
+258. "[Precision Munition](/w/Precision_Munition "Precision Munition")" is missing `DescriptionPlain`
+259. "[Precision Strike](/w/Precision_Strike "Precision Strike")" is missing `DescriptionPlain`
+260. "[Predator](/w/Predator "Predator")" is missing `DescriptionPlain`
+261. "[Preparation](/w/Preparation "Preparation")" is missing `DescriptionPlain`
+262. "[Pressure Point](/w/Pressure_Point "Pressure Point")" is missing `DescriptionPlain`
+263. "[Pressurized Magazine](/w/Pressurized_Magazine "Pressurized Magazine")" is missing `DescriptionPlain`
+264. "[Prey of Dynar](/w/Prey_of_Dynar "Prey of Dynar")" is missing `DescriptionPlain`
+265. "[Primal Fury](/w/Primal_Fury "Primal Fury")" is missing `DescriptionPlain`
+266. "[Primal Rage](/w/Primal_Rage "Primal Rage")" is missing `DescriptionPlain`
+267. "[Primary Acuity](/w/Primary_Acuity "Primary Acuity")" is missing `DescriptionPlain`
+268. "[Primed Ammo Chain](/w/Primed_Ammo_Chain "Primed Ammo Chain")" is missing `DescriptionPlain`
+269. "[Primed Ammo Stock](/w/Primed_Ammo_Stock "Primed Ammo Stock")" is missing `DescriptionPlain`
+270. "[Primed Animal Instinct](/w/Primed_Animal_Instinct "Primed Animal Instinct")" is missing `DescriptionPlain`
+271. "[Primed Bane of Corpus](/w/Primed_Bane_of_Corpus "Primed Bane of Corpus")" is missing `DescriptionPlain`
+272. "[Primed Bane of Grineer](/w/Primed_Bane_of_Grineer "Primed Bane of Grineer")" is missing `DescriptionPlain`
+273. "[Primed Bane of Infested](/w/Primed_Bane_of_Infested "Primed Bane of Infested")" is missing `DescriptionPlain`
+274. "[Primed Bane of Orokin](/w/Primed_Bane_of_Orokin "Primed Bane of Orokin")" is missing `DescriptionPlain`
+275. "[Primed Bane of The Murmur](/w/Primed_Bane_of_The_Murmur "Primed Bane of The Murmur")" is missing `DescriptionPlain`
+276. "[Primed Chamber](/w/Primed_Chamber "Primed Chamber")" is missing `DescriptionPlain`
+277. "[Primed Charged Shell](/w/Primed_Charged_Shell "Primed Charged Shell")" is missing `DescriptionPlain`
+278. "[Primed Chilling Grasp](/w/Primed_Chilling_Grasp "Primed Chilling Grasp")" is missing `DescriptionPlain`
+279. "[Primed Cleanse Corpus](/w/Primed_Cleanse_Corpus "Primed Cleanse Corpus")" is missing `DescriptionPlain`
+280. "[Primed Cleanse Grineer](/w/Primed_Cleanse_Grineer "Primed Cleanse Grineer")" is missing `DescriptionPlain`
+281. "[Primed Cleanse Infested](/w/Primed_Cleanse_Infested "Primed Cleanse Infested")" is missing `DescriptionPlain`
+282. "[Primed Cleanse Orokin](/w/Primed_Cleanse_Orokin "Primed Cleanse Orokin")" is missing `DescriptionPlain`
+283. "[Primed Cleanse The Murmur](/w/Primed_Cleanse_The_Murmur "Primed Cleanse The Murmur")" is missing `DescriptionPlain`
+284. "[Primed Combustion Rounds](/w/Primed_Combustion_Rounds "Primed Combustion Rounds")" is missing `DescriptionPlain`
+285. "[Primed Continuity](/w/Primed_Continuity "Primed Continuity")" is missing `DescriptionPlain`
+286. "[Primed Convulsion](/w/Primed_Convulsion "Primed Convulsion")" is missing `DescriptionPlain`
+287. "[Primed Counterbalance](/w/Primed_Counterbalance "Primed Counterbalance")" is missing `DescriptionPlain`
+288. "[Primed Cryo Rounds](/w/Primed_Cryo_Rounds "Primed Cryo Rounds")" is missing `DescriptionPlain`
+289. "[Primed Deadly Efficiency](/w/Primed_Deadly_Efficiency "Primed Deadly Efficiency")" is missing `DescriptionPlain`
+290. "[Primed Dual Rounds](/w/Primed_Dual_Rounds "Primed Dual Rounds")" is missing `DescriptionPlain`
+291. "[Primed Expel Corpus](/w/Primed_Expel_Corpus "Primed Expel Corpus")" is missing `DescriptionPlain`
+292. "[Primed Expel Grineer](/w/Primed_Expel_Grineer "Primed Expel Grineer")" is missing `DescriptionPlain`
+293. "[Primed Expel Infested](/w/Primed_Expel_Infested "Primed Expel Infested")" is missing `DescriptionPlain`
+294. "[Primed Expel Orokin](/w/Primed_Expel_Orokin "Primed Expel Orokin")" is missing `DescriptionPlain`
+295. "[Primed Expel The Murmur](/w/Primed_Expel_The_Murmur "Primed Expel The Murmur")" is missing `DescriptionPlain`
+296. "[Primed Fast Hands](/w/Primed_Fast_Hands "Primed Fast Hands")" is missing `DescriptionPlain`
+297. "[Primed Fever Strike](/w/Primed_Fever_Strike "Primed Fever Strike")" is missing `DescriptionPlain`
+298. "[Primed Firestorm](/w/Primed_Firestorm "Primed Firestorm")" is missing `DescriptionPlain`
+299. "[Primed Flow](/w/Primed_Flow "Primed Flow")" is missing `DescriptionPlain`
+300. "[Primed Fulmination](/w/Primed_Fulmination "Primed Fulmination")" is missing `DescriptionPlain`
+301. "[Primed Fury](/w/Primed_Fury "Primed Fury")" is missing `DescriptionPlain`
+302. "[Primed Heated Charge](/w/Primed_Heated_Charge "Primed Heated Charge")" is missing `DescriptionPlain`
+303. "[Primed Heavy Trauma](/w/Primed_Heavy_Trauma "Primed Heavy Trauma")" is missing `DescriptionPlain`
+304. "[Primed Magazine Warp](/w/Primed_Magazine_Warp "Primed Magazine Warp")" is missing `DescriptionPlain`
+305. "[Primed Morphic Transformer](/w/Primed_Morphic_Transformer "Primed Morphic Transformer")" is missing `DescriptionPlain`
+306. "[Primed Pack Leader](/w/Primed_Pack_Leader "Primed Pack Leader")" is missing `DescriptionPlain`
+307. "[Primed Pistol Ammo Mutation](/w/Primed_Pistol_Ammo_Mutation "Primed Pistol Ammo Mutation")" is missing `DescriptionPlain`
+308. "[Primed Pistol Gambit](/w/Primed_Pistol_Gambit "Primed Pistol Gambit")" is missing `DescriptionPlain`
+309. "[Primed Point Blank](/w/Primed_Point_Blank "Primed Point Blank")" is missing `DescriptionPlain`
+310. "[Primed Polar Magazine](/w/Primed_Polar_Magazine "Primed Polar Magazine")" is missing `DescriptionPlain`
+311. "[Primed Pressure Point](/w/Primed_Pressure_Point "Primed Pressure Point")" is missing `DescriptionPlain`
+312. "[Primed Quickdraw](/w/Primed_Quickdraw "Primed Quickdraw")" is missing `DescriptionPlain`
+313. "[Primed Ravage](/w/Primed_Ravage "Primed Ravage")" is missing `DescriptionPlain`
+314. "[Primed Reach](/w/Primed_Reach "Primed Reach")" is missing `DescriptionPlain`
+315. "[Primed Redirection](/w/Primed_Redirection "Primed Redirection")" is missing `DescriptionPlain`
+316. "[Primed Regen](/w/Primed_Regen "Primed Regen")" is missing `DescriptionPlain`
+317. "[Primed Rifle Ammo Mutation](/w/Primed_Rifle_Ammo_Mutation "Primed Rifle Ammo Mutation")" is missing `DescriptionPlain`
+318. "[Primed Rubedo-Lined Barrel](/w/Primed_Rubedo-Lined_Barrel "Primed Rubedo-Lined Barrel")" is missing `DescriptionPlain`
+319. "[Primed Shotgun Ammo Mutation](/w/Primed_Shotgun_Ammo_Mutation "Primed Shotgun Ammo Mutation")" is missing `DescriptionPlain`
+320. "[Primed Shred](/w/Primed_Shred "Primed Shred")" is missing `DescriptionPlain`
+321. "[Primed Slip Magazine](/w/Primed_Slip_Magazine "Primed Slip Magazine")" is missing `DescriptionPlain`
+322. "[Primed Smite Corpus](/w/Primed_Smite_Corpus "Primed Smite Corpus")" is missing `DescriptionPlain`
+323. "[Primed Smite Grineer](/w/Primed_Smite_Grineer "Primed Smite Grineer")" is missing `DescriptionPlain`
+324. "[Primed Smite Infested](/w/Primed_Smite_Infested "Primed Smite Infested")" is missing `DescriptionPlain`
+325. "[Primed Smite Orokin](/w/Primed_Smite_Orokin "Primed Smite Orokin")" is missing `DescriptionPlain`
+326. "[Primed Smite The Murmur](/w/Primed_Smite_The_Murmur "Primed Smite The Murmur")" is missing `DescriptionPlain`
+327. "[Primed Sniper Ammo Mutation](/w/Primed_Sniper_Ammo_Mutation "Primed Sniper Ammo Mutation")" is missing `DescriptionPlain`
+328. "[Primed Stabilizer](/w/Primed_Stabilizer "Primed Stabilizer")" is missing `DescriptionPlain`
+329. "[Primed Steady Hands](/w/Primed_Steady_Hands "Primed Steady Hands")" is missing `DescriptionPlain`
+330. "[Primed Sure Footed](/w/Primed_Sure_Footed "Primed Sure Footed")" is missing `DescriptionPlain`
+331. "[Primed Tactical Pump](/w/Primed_Tactical_Pump "Primed Tactical Pump")" is missing `DescriptionPlain`
+332. "[Primed Target Cracker](/w/Primed_Target_Cracker "Primed Target Cracker")" is missing `DescriptionPlain`
+333. "[Primed Venomous Clip](/w/Primed_Venomous_Clip "Primed Venomous Clip")" is missing `DescriptionPlain`
+334. "[Primed Vigor](/w/Primed_Vigor "Primed Vigor")" is missing `DescriptionPlain`
+335. "[Primo Flair](/w/Primo_Flair "Primo Flair")" is missing `DescriptionPlain`
+336. "[Prism Guard](/w/Prism_Guard "Prism Guard")" is missing `DescriptionPlain`
+337. "[Prismatic Companion](/w/Prismatic_Companion "Prismatic Companion")" is missing `DescriptionPlain`
+338. "[Prize Kill](/w/Prize_Kill "Prize Kill")" is missing `DescriptionPlain`
+339. "[Proboscis](/w/Proboscis "Proboscis")" is missing `DescriptionPlain`
+340. "[Prolonged Paralysis](/w/Prolonged_Paralysis "Prolonged Paralysis")" is missing `DescriptionPlain`
+341. "[Prosperous Retriever](/w/Prosperous_Retriever "Prosperous Retriever")" is missing `DescriptionPlain`
+342. "[Protect](/w/Protect "Protect")" is missing `DescriptionPlain`
+343. "[Protective Shots](/w/Protective_Shots "Protective Shots")" is missing `DescriptionPlain`
+344. "[Protector Posture](/w/Protector_Posture "Protector Posture")" is missing `DescriptionPlain`
+345. "[Proton Jet](/w/Proton_Jet "Proton Jet")" is missing `DescriptionPlain`
+346. "[Proton Pulse](/w/Proton_Pulse "Proton Pulse")" is missing `DescriptionPlain`
+347. "[Proton Snap](/w/Proton_Snap "Proton Snap")" is missing `DescriptionPlain`
+348. "[Prototype Shock Coils](/w/Prototype_Shock_Coils "Prototype Shock Coils")" is missing `DescriptionPlain`
+349. "[Provoked](/w/Provoked "Provoked")" is missing `DescriptionPlain`
+350. "[Pummel](/w/Pummel "Pummel")" is missing `DescriptionPlain`
+351. "[Purging Slash](/w/Purging_Slash "Purging Slash")" is missing `DescriptionPlain`
+352. "[Purifying Flames](/w/Purifying_Flames "Purifying Flames")" is missing `DescriptionPlain`
+353. "[Push & Pull](/w/Push_%26_Pull "Push & Pull")" is missing `DescriptionPlain`
+354. "[Pyroclastic Flow](/w/Pyroclastic_Flow "Pyroclastic Flow")" is missing `DescriptionPlain`
+355. "[Quaking Hand](/w/Quaking_Hand "Quaking Hand")" is missing `DescriptionPlain`
+356. "[Quasar Drill](/w/Quasar_Drill "Quasar Drill")" is missing `DescriptionPlain`
+357. "[Quick Charge](/w/Quick_Charge "Quick Charge")" is missing `DescriptionPlain`
+358. "[Quick Correct](/w/Quick_Correct "Quick Correct")" is missing `DescriptionPlain`
+359. "[Quick Escape](/w/Quick_Escape "Quick Escape")" is missing `DescriptionPlain`
+360. "[Quick Reload](/w/Quick_Reload "Quick Reload")" is missing `DescriptionPlain`
+361. "[Quick Return](/w/Quick_Return "Quick Return")" is missing `DescriptionPlain`
+362. "[Quick Thinking](/w/Quick_Thinking "Quick Thinking")" is missing `DescriptionPlain`
+363. "[Quickdraw](/w/Quickdraw "Quickdraw")" is missing `DescriptionPlain`
+364. "[Quickening](/w/Quickening "Quickening")" is missing `DescriptionPlain`
+365. "[Quicklock](/w/Quicklock "Quicklock")" is missing `DescriptionPlain`
+366. "[Radiant Finish](/w/Radiant_Finish "Radiant Finish")" is missing `DescriptionPlain`
+367. "[Radiated Reload](/w/Radiated_Reload "Radiated Reload")" is missing `DescriptionPlain`
+368. "[Radon Claws](/w/Radon_Claws "Radon Claws")" is missing `DescriptionPlain`
+369. "[Rage](/w/Rage "Rage")" is missing `DescriptionPlain`
+370. "[Raider Matrix](/w/Raider_Matrix "Raider Matrix")" is missing `DescriptionPlain`
+371. "[Rail Guards](/w/Rail_Guards "Rail Guards")" is missing `DescriptionPlain`
+372. "[Rakhali's Charge](/w/Rakhali%27s_Charge "Rakhali's Charge")" is missing `DescriptionPlain`
+373. "[Range Advantage](/w/Range_Advantage "Range Advantage")" is missing `DescriptionPlain`
+374. "[Rapid Resilience](/w/Rapid_Resilience "Rapid Resilience")" is missing `DescriptionPlain`
+375. "[Ravage](/w/Ravage "Ravage")" is missing `DescriptionPlain`
+376. "[Ravenous Wraith](/w/Ravenous_Wraith "Ravenous Wraith")" is missing `DescriptionPlain`
+377. "[Razor Mortar](/w/Razor_Mortar "Razor Mortar")" is missing `DescriptionPlain`
+378. "[Razor Munitions](/w/Razor_Munitions "Razor Munitions")" is missing `DescriptionPlain`
+379. "[Razor Shot](/w/Razor_Shot "Razor Shot")" is missing `DescriptionPlain`
+380. "[Razorwing](/w/Razorwing "Razorwing")" is missing `DescriptionPlain`
+381. "[Razorwing Blitz](/w/Razorwing_Blitz "Razorwing Blitz")" is missing `DescriptionPlain`
+382. "[Reach](/w/Reach "Reach")" is missing `DescriptionPlain`
+383. "[Reactive Storm](/w/Reactive_Storm "Reactive Storm")" is missing `DescriptionPlain`
+384. "[Ready Steel](/w/Ready_Steel "Ready Steel")" is missing `DescriptionPlain`
+385. "[Reaping Chakram](/w/Reaping_Chakram "Reaping Chakram")" is missing `DescriptionPlain`
+386. "[Reaping Spiral](/w/Reaping_Spiral "Reaping Spiral")" is missing `DescriptionPlain`
+387. "[Reawaken](/w/Reawaken "Reawaken")" is missing `DescriptionPlain`
+388. "[Rebound](/w/Rebound "Rebound")" is missing `DescriptionPlain`
+389. "[Recharge Barrier](/w/Recharge_Barrier "Recharge Barrier")" is missing `DescriptionPlain`
+390. "[Recover](/w/Recover "Recover")" is missing `DescriptionPlain`
+391. "[Recrystalize](/w/Recrystalize "Recrystalize")" is missing `DescriptionPlain`
+392. "[Recuperate](/w/Recuperate "Recuperate")" is missing `DescriptionPlain`
+393. "[Redirection](/w/Redirection "Redirection")" is missing `DescriptionPlain`
+394. "[Redline Barrage](/w/Redline_Barrage "Redline Barrage")" is missing `DescriptionPlain`
+395. "[Reflect](/w/Reflect "Reflect")" is missing `DescriptionPlain`
+396. "[Reflection](/w/Reflection "Reflection")" is missing `DescriptionPlain`
+397. "[Reflex Coil](/w/Reflex_Coil "Reflex Coil")" is missing `DescriptionPlain`
+398. "[Reflex Denial](/w/Reflex_Denial "Reflex Denial")" is missing `DescriptionPlain`
+399. "[Reflex Draw](/w/Reflex_Draw "Reflex Draw")" is missing `DescriptionPlain`
+400. "[Reflex Guard](/w/Reflex_Guard "Reflex Guard")" is missing `DescriptionPlain`
+401. "[Regen](/w/Regen "Regen")" is missing `DescriptionPlain`
+402. "[Regenerating Vitality](/w/Regenerating_Vitality "Regenerating Vitality")" is missing `DescriptionPlain`
+403. "[Regenerative Molt](/w/Regenerative_Molt "Regenerative Molt")" is missing `DescriptionPlain`
+404. "[Reinforced Bond](/w/Reinforced_Bond "Reinforced Bond")" is missing `DescriptionPlain`
+405. "[Reinforcing Stomp](/w/Reinforcing_Stomp "Reinforcing Stomp")" is missing `DescriptionPlain`
+406. "[Rejuvenation](/w/Rejuvenation "Rejuvenation")" is missing `DescriptionPlain`
+407. "[Relentless Assault](/w/Relentless_Assault "Relentless Assault")" is missing `DescriptionPlain`
+408. "[Relentless Combination](/w/Relentless_Combination "Relentless Combination")" is missing `DescriptionPlain`
+409. "[Rending Crane](/w/Rending_Crane "Rending Crane")" is missing `DescriptionPlain`
+410. "[Rending Strike](/w/Rending_Strike "Rending Strike")" is missing `DescriptionPlain`
+411. "[Rending Turn](/w/Rending_Turn "Rending Turn")" is missing `DescriptionPlain`
+412. "[Rending Wind](/w/Rending_Wind "Rending Wind")" is missing `DescriptionPlain`
+413. "[Repair Dispensary](/w/Repair_Dispensary "Repair Dispensary")" is missing `DescriptionPlain`
+414. "[Repair Kit](/w/Repair_Kit "Repair Kit")" is missing `DescriptionPlain`
+415. "[Repeater Clip](/w/Repeater_Clip "Repeater Clip")" is missing `DescriptionPlain`
+416. "[Repo Audit](/w/Repo_Audit "Repo Audit")" is missing `DescriptionPlain`
+417. "[Reroot Rampage](/w/Reroot_Rampage "Reroot Rampage")" is missing `DescriptionPlain`
+418. "[Resolute Focus](/w/Resolute_Focus "Resolute Focus")" is missing `DescriptionPlain`
+419. "[Resonance](/w/Resonance "Resonance")" is missing `DescriptionPlain`
+420. "[Resonating Quake](/w/Resonating_Quake "Resonating Quake")" is missing `DescriptionPlain`
+421. "[Resourceful Retriever](/w/Resourceful_Retriever "Resourceful Retriever")" is missing `DescriptionPlain`
+422. "[Restorative Bond](/w/Restorative_Bond "Restorative Bond")" is missing `DescriptionPlain`
+423. "[Retribution](/w/Retribution "Retribution")" is missing `DescriptionPlain`
+424. "[Retrieve](/w/Retrieve "Retrieve")" is missing `DescriptionPlain`
+425. "[Revealing Spores](/w/Revealing_Spores "Revealing Spores")" is missing `DescriptionPlain`
+426. "[Revenge](/w/Revenge "Revenge")" is missing `DescriptionPlain`
+427. "[Reverse Rotorswell](/w/Reverse_Rotorswell "Reverse Rotorswell")" is missing `DescriptionPlain`
+428. "[Revo Reducer](/w/Revo_Reducer "Revo Reducer")" is missing `DescriptionPlain`
+429. "[Rhythm Guard](/w/Rhythm_Guard "Rhythm Guard")" is missing `DescriptionPlain`
+430. "[Rifle Ammo Mutation](/w/Rifle_Ammo_Mutation "Rifle Ammo Mutation")" is missing `DescriptionPlain`
+431. "[Rifle Amp](/w/Rifle_Amp "Rifle Amp")" is missing `DescriptionPlain`
+432. "[Rifle Aptitude](/w/Rifle_Aptitude "Rifle Aptitude")" is missing `DescriptionPlain`
+433. "[Rifle Elementalist](/w/Rifle_Elementalist "Rifle Elementalist")" is missing `DescriptionPlain`
+434. "[Rifle Scavenger](/w/Rifle_Scavenger "Rifle Scavenger")" is missing `DescriptionPlain`
+435. "[Rift Haven](/w/Rift_Haven "Rift Haven")" is missing `DescriptionPlain`
+436. "[Rift Strike](/w/Rift_Strike "Rift Strike")" is missing `DescriptionPlain`
+437. "[Rift Torrent](/w/Rift_Torrent "Rift Torrent")" is missing `DescriptionPlain`
+438. "[Rime Rounds](/w/Rime_Rounds "Rime Rounds")" is missing `DescriptionPlain`
+439. "[Rime Vault](/w/Rime_Vault "Rime Vault")" is missing `DescriptionPlain`
+440. "[Ripload](/w/Ripload "Ripload")" is missing `DescriptionPlain`
+441. "[Ripper Rounds](/w/Ripper_Rounds "Ripper Rounds")" is missing `DescriptionPlain`
+442. "[Ris](/w/Ris "Ris")" is missing `DescriptionPlain`
+443. "[Ris Invocation](/w/Ris_Invocation "Ris Invocation")" is missing `DescriptionPlain`
+444. "[Rising Skill](/w/Rising_Skill "Rising Skill")" is missing `DescriptionPlain`
+445. "[Rising Steel](/w/Rising_Steel "Rising Steel")" is missing `DescriptionPlain`
+446. "[Rising Storm](/w/Rising_Storm "Rising Storm")" is missing `DescriptionPlain`
+447. "[Rolling Guard](/w/Rolling_Guard "Rolling Guard")" is missing `DescriptionPlain`
+448. "[Rousing Plunder](/w/Rousing_Plunder "Rousing Plunder")" is missing `DescriptionPlain`
+449. "[Rubble Heap](/w/Rubble_Heap "Rubble Heap")" is missing `DescriptionPlain`
+450. "[Rubedo-Lined Barrel](/w/Rubedo-Lined_Barrel "Rubedo-Lined Barrel")" is missing `DescriptionPlain`
+451. "[Ruinous Extension](/w/Ruinous_Extension "Ruinous Extension")" is missing `DescriptionPlain`
+452. "[Rumbled](/w/Rumbled "Rumbled")" is missing `DescriptionPlain`
+453. "[Runtime](/w/Runtime "Runtime")" is missing `DescriptionPlain`
+454. "[Rupture](/w/Rupture "Rupture")" is missing `DescriptionPlain`
+455. "[Rush](/w/Rush "Rush")" is missing `DescriptionPlain`
+456. "[Sabot Rounds](/w/Sabot_Rounds "Sabot Rounds")" is missing `DescriptionPlain`
+457. "[Sacrifice](/w/Sacrifice "Sacrifice")" is missing `DescriptionPlain`
+458. "[Sacrificial Pressure](/w/Sacrificial_Pressure "Sacrificial Pressure")" is missing `DescriptionPlain`
+459. "[Sacrificial Steel](/w/Sacrificial_Steel "Sacrificial Steel")" is missing `DescriptionPlain`
+460. "[Safeguard](/w/Safeguard "Safeguard")" is missing `DescriptionPlain`
+461. "[Safeguard Switch](/w/Safeguard_Switch "Safeguard Switch")" is missing `DescriptionPlain`
+462. "[Sanctuary](/w/Sanctuary "Sanctuary")" is missing `DescriptionPlain`
+463. "[Sapping Reach](/w/Sapping_Reach "Sapping Reach")" is missing `DescriptionPlain`
+464. "[Savage Silence](/w/Savage_Silence "Savage Silence")" is missing `DescriptionPlain`
+465. "[Savagery](/w/Savagery "Savagery")" is missing `DescriptionPlain`
+466. "[Savior Decoy](/w/Savior_Decoy "Savior Decoy")" is missing `DescriptionPlain`
+467. "[Sawtooth Clip](/w/Sawtooth_Clip "Sawtooth Clip")" is missing `DescriptionPlain`
+468. "[Saxum Carapace](/w/Saxum_Carapace "Saxum Carapace")" is missing `DescriptionPlain`
+469. "[Saxum Spittle](/w/Saxum_Spittle "Saxum Spittle")" is missing `DescriptionPlain`
+470. "[Saxum Thorax](/w/Saxum_Thorax "Saxum Thorax")" is missing `DescriptionPlain`
+471. "[Scan Aquatic Lifeforms](/w/Scan_Aquatic_Lifeforms "Scan Aquatic Lifeforms")" is missing `DescriptionPlain`
+472. "[Scan Matter](/w/Scan_Matter "Scan Matter")" is missing `DescriptionPlain`
+473. "[Scarlet Hurricane](/w/Scarlet_Hurricane "Scarlet Hurricane")" is missing `DescriptionPlain`
+474. "[Scattered Justice](/w/Scattered_Justice "Scattered Justice")" is missing `DescriptionPlain`
+475. "[Scattering Inferno](/w/Scattering_Inferno "Scattering Inferno")" is missing `DescriptionPlain`
+476. "[Scavenge](/w/Scavenge "Scavenge")" is missing `DescriptionPlain`
+477. "[Scorch](/w/Scorch "Scorch")" is missing `DescriptionPlain`
+478. "[Scourging Warheads](/w/Scourging_Warheads "Scourging Warheads")" is missing `DescriptionPlain`
+479. "[Searing Leap](/w/Searing_Leap "Searing Leap")" is missing `DescriptionPlain`
+480. "[Searing Steel](/w/Searing_Steel "Searing Steel")" is missing `DescriptionPlain`
+481. "[Secondary Wind](/w/Secondary_Wind "Secondary Wind")" is missing `DescriptionPlain`
+482. "[Section Density](/w/Section_Density "Section Density")" is missing `DescriptionPlain`
+483. "[Security Override](/w/Security_Override "Security Override")" is missing `DescriptionPlain`
+484. "[Seeker](/w/Seeker "Seeker")" is missing `DescriptionPlain`
+485. "[Seeker Volley](/w/Seeker_Volley "Seeker Volley")" is missing `DescriptionPlain`
+486. "[Seeking Force](/w/Seeking_Force "Seeking Force")" is missing `DescriptionPlain`
+487. "[Seeking Fury](/w/Seeking_Fury "Seeking Fury")" is missing `DescriptionPlain`
+488. "[Seeking Shuriken](/w/Seeking_Shuriken "Seeking Shuriken")" is missing `DescriptionPlain`
+489. "[Seismic Bond](/w/Seismic_Bond "Seismic Bond")" is missing `DescriptionPlain`
+490. "[Seismic Palm](/w/Seismic_Palm "Seismic Palm")" is missing `DescriptionPlain`
+491. "[Seismic Wave](/w/Seismic_Wave "Seismic Wave")" is missing `DescriptionPlain`
+492. "[Self Destruct](/w/Self_Destruct "Self Destruct")" is missing `DescriptionPlain`
+493. "[Semi-Pistol Cannonade](/w/Semi-Pistol_Cannonade "Semi-Pistol Cannonade")" is missing `DescriptionPlain`
+494. "[Semi-Rifle Cannonade](/w/Semi-Rifle_Cannonade "Semi-Rifle Cannonade")" is missing `DescriptionPlain`
+495. "[Semi-Shotgun Cannonade](/w/Semi-Shotgun_Cannonade "Semi-Shotgun Cannonade")" is missing `DescriptionPlain`
+496. "[Sensate Barrel](/w/Sensate_Barrel "Sensate Barrel")" is missing `DescriptionPlain`
+497. "[Sensate Claws](/w/Sensate_Claws "Sensate Claws")" is missing `DescriptionPlain`
+498. "[Sensate Edge](/w/Sensate_Edge "Sensate Edge")" is missing `DescriptionPlain`
+499. "[Sensate Rounds](/w/Sensate_Rounds "Sensate Rounds")" is missing `DescriptionPlain`
+500. "[Sensate Shell](/w/Sensate_Shell "Sensate Shell")" is missing `DescriptionPlain`
+501. "[Sensate Shot](/w/Sensate_Shot "Sensate Shot")" is missing `DescriptionPlain`
+502. "[Sensate Strike](/w/Sensate_Strike "Sensate Strike")" is missing `DescriptionPlain`
+503. "[Sentient Barrage](/w/Sentient_Barrage "Sentient Barrage")" is missing `DescriptionPlain`
+504. "[Sentient Incision](/w/Sentient_Incision "Sentient Incision")" is missing `DescriptionPlain`
+505. "[Sentient Scalpel](/w/Sentient_Scalpel "Sentient Scalpel")" is missing `DescriptionPlain`
+506. "[Sentient Surge](/w/Sentient_Surge "Sentient Surge")" is missing `DescriptionPlain`
+507. "[Sentient Training](/w/Sentient_Training "Sentient Training")" is missing `DescriptionPlain`
+508. "[Sequence Burn](/w/Sequence_Burn "Sequence Burn")" is missing `DescriptionPlain`
+509. "[Serene Storm](/w/Serene_Storm "Serene Storm")" is missing `DescriptionPlain`
+510. "[Serrated Edges](/w/Serrated_Edges "Serrated Edges")" is missing `DescriptionPlain`
+511. "[Serrated Rounds](/w/Serrated_Rounds "Serrated Rounds")" is missing `DescriptionPlain`
+512. "[Serration](/w/Serration "Serration")" is missing `DescriptionPlain`
+513. "[Sey-Taph](/w/Sey-Taph "Sey-Taph")" is missing `DescriptionPlain`
+514. "[Shadow Harvest](/w/Shadow_Harvest "Shadow Harvest")" is missing `DescriptionPlain`
+515. "[Shadow Haze](/w/Shadow_Haze "Shadow Haze")" is missing `DescriptionPlain`
+516. "[Sharpened Blade](/w/Sharpened_Blade "Sharpened Blade")" is missing `DescriptionPlain`
+517. "[Sharpened Bullets](/w/Sharpened_Bullets "Sharpened Bullets")" is missing `DescriptionPlain`
+518. "[Sharpened Claws](/w/Sharpened_Claws "Sharpened Claws")" is missing `DescriptionPlain`
+519. "[Sharpshooter](/w/Sharpshooter "Sharpshooter")" is missing `DescriptionPlain`
+520. "[Shatter Burst](/w/Shatter_Burst "Shatter Burst")" is missing `DescriptionPlain`
+521. "[Shattered Lash](/w/Shattered_Lash "Shattered Lash")" is missing `DescriptionPlain`
+522. "[Shattered Storm](/w/Shattered_Storm "Shattered Storm")" is missing `DescriptionPlain`
+523. "[Shattering Impact](/w/Shattering_Impact "Shattering Impact")" is missing `DescriptionPlain`
+524. "[Shattering Justice](/w/Shattering_Justice "Shattering Justice")" is missing `DescriptionPlain`
+525. "[Shattering Storm](/w/Shattering_Storm "Shattering Storm")" is missing `DescriptionPlain`
+526. "[Shell Compression](/w/Shell_Compression "Shell Compression")" is missing `DescriptionPlain`
+527. "[Shell Rush](/w/Shell_Rush "Shell Rush")" is missing `DescriptionPlain`
+528. "[Shell Shock](/w/Shell_Shock "Shell Shock")" is missing `DescriptionPlain`
+529. "[Shelter](/w/Shelter "Shelter")" is missing `DescriptionPlain`
+530. "[Shepherd](/w/Shepherd "Shepherd")" is missing `DescriptionPlain`
+531. "[Shield Charger](/w/Shield_Charger "Shield Charger")" is missing `DescriptionPlain`
+532. "[Shield Disruption](/w/Shield_Disruption "Shield Disruption")" is missing `DescriptionPlain`
+533. "[Shield Overload](/w/Shield_Overload "Shield Overload")" is missing `DescriptionPlain`
+534. "[Shield of Shadows](/w/Shield_of_Shadows "Shield of Shadows")" is missing `DescriptionPlain`
+535. "[Shimmering Blight](/w/Shimmering_Blight "Shimmering Blight")" is missing `DescriptionPlain`
+536. "[Shivering Contagion](/w/Shivering_Contagion "Shivering Contagion")" is missing `DescriptionPlain`
+537. "[Shock Absorbers](/w/Shock_Absorbers "Shock Absorbers")" is missing `DescriptionPlain`
+538. "[Shock Collar](/w/Shock_Collar "Shock Collar")" is missing `DescriptionPlain`
+539. "[Shock Trooper](/w/Shock_Trooper "Shock Trooper")" is missing `DescriptionPlain`
+540. "[Shocking Speed](/w/Shocking_Speed "Shocking Speed")" is missing `DescriptionPlain`
+541. "[Shocking Touch](/w/Shocking_Touch "Shocking Touch")" is missing `DescriptionPlain`
+542. "[Shockwave Actuators](/w/Shockwave_Actuators "Shockwave Actuators")" is missing `DescriptionPlain`
+543. "[Shotgun Ammo Mutation](/w/Shotgun_Ammo_Mutation "Shotgun Ammo Mutation")" is missing `DescriptionPlain`
+544. "[Shotgun Amp](/w/Shotgun_Amp "Shotgun Amp")" is missing `DescriptionPlain`
+545. "[Shotgun Barrage](/w/Shotgun_Barrage "Shotgun Barrage")" is missing `DescriptionPlain`
+546. "[Shotgun Elementalist](/w/Shotgun_Elementalist "Shotgun Elementalist")" is missing `DescriptionPlain`
+547. "[Shotgun Savvy](/w/Shotgun_Savvy "Shotgun Savvy")" is missing `DescriptionPlain`
+548. "[Shotgun Scavenger](/w/Shotgun_Scavenger "Shotgun Scavenger")" is missing `DescriptionPlain`
+549. "[Shrapnel Rounds](/w/Shrapnel_Rounds "Shrapnel Rounds")" is missing `DescriptionPlain`
+550. "[Shrapnel Shot](/w/Shrapnel_Shot "Shrapnel Shot")" is missing `DescriptionPlain`
+551. "[Shred](/w/Shred "Shred")" is missing `DescriptionPlain`
+552. "[Shred Shot](/w/Shred_Shot "Shred Shot")" is missing `DescriptionPlain`
+553. "[Shredder](/w/Shredder "Shredder")" is missing `DescriptionPlain`
+554. "[Signal Flare](/w/Signal_Flare "Signal Flare")" is missing `DescriptionPlain`
+555. "[Sil-Tabol](/w/Sil-Tabol "Sil-Tabol")" is missing `DescriptionPlain`
+556. "[Silent Battery](/w/Silent_Battery "Silent Battery")" is missing `DescriptionPlain`
+557. "[Singularity](/w/Singularity "Singularity")" is missing `DescriptionPlain`
+558. "[Sinister Reach](/w/Sinister_Reach "Sinister Reach")" is missing `DescriptionPlain`
+559. "[Sinking Talon](/w/Sinking_Talon "Sinking Talon")" is missing `DescriptionPlain`
+560. "[Skull Shots](/w/Skull_Shots "Skull Shots")" is missing `DescriptionPlain`
+561. "[Slay Board](/w/Slay_Board "Slay Board")" is missing `DescriptionPlain`
+562. "[Slicing Feathers](/w/Slicing_Feathers "Slicing Feathers")" is missing `DescriptionPlain`
+563. "[Slip Magazine](/w/Slip_Magazine "Slip Magazine")" is missing `DescriptionPlain`
+564. "[Smite Corpus](/w/Smite_Corpus "Smite Corpus")" is missing `DescriptionPlain`
+565. "[Smite Grineer](/w/Smite_Grineer "Smite Grineer")" is missing `DescriptionPlain`
+566. "[Smite Infested](/w/Smite_Infested "Smite Infested")" is missing `DescriptionPlain`
+567. "[Smite Infusion](/w/Smite_Infusion "Smite Infusion")" is missing `DescriptionPlain`
+568. "[Smite Orokin](/w/Smite_Orokin "Smite Orokin")" is missing `DescriptionPlain`
+569. "[Smite The Murmur](/w/Smite_The_Murmur "Smite The Murmur")" is missing `DescriptionPlain`
+570. "[Smoke Shadow](/w/Smoke_Shadow "Smoke Shadow")" is missing `DescriptionPlain`
+571. "[Snap Shot](/w/Snap_Shot "Snap Shot")" is missing `DescriptionPlain`
+572. "[Sniper Ammo Mutation](/w/Sniper_Ammo_Mutation "Sniper Ammo Mutation")" is missing `DescriptionPlain`
+573. "[Sniper Scavenger](/w/Sniper_Scavenger "Sniper Scavenger")" is missing `DescriptionPlain`
+574. "[Soaring Strike](/w/Soaring_Strike "Soaring Strike")" is missing `DescriptionPlain`
+575. "[Soft Hands](/w/Soft_Hands "Soft Hands")" is missing `DescriptionPlain`
+576. "[Soft Safe](/w/Soft_Safe "Soft Safe")" is missing `DescriptionPlain`
+577. "[Sonic Boost](/w/Sonic_Boost "Sonic Boost")" is missing `DescriptionPlain`
+578. "[Sonic Siphon](/w/Sonic_Siphon "Sonic Siphon")" is missing `DescriptionPlain`
+579. "[Soul Survivor](/w/Soul_Survivor "Soul Survivor")" is missing `DescriptionPlain`
+580. "[Sovereign Outcast](/w/Sovereign_Outcast "Sovereign Outcast")" is missing `DescriptionPlain`
+581. "[Spare Parts](/w/Spare_Parts "Spare Parts")" is missing `DescriptionPlain`
+582. "[Spectral Serration](/w/Spectral_Serration "Spectral Serration")" is missing `DescriptionPlain`
+583. "[Spectral Spirit](/w/Spectral_Spirit "Spectral Spirit")" is missing `DescriptionPlain`
+584. "[Spectrosiphon](/w/Spectrosiphon "Spectrosiphon")" is missing `DescriptionPlain`
+585. "[Speed Drift](/w/Speed_Drift "Speed Drift")" is missing `DescriptionPlain`
+586. "[Speed Trigger](/w/Speed_Trigger "Speed Trigger")" is missing `DescriptionPlain`
+587. "[Spellbound Harvest](/w/Spellbound_Harvest "Spellbound Harvest")" is missing `DescriptionPlain`
+588. "[Spinning Needle](/w/Spinning_Needle "Spinning Needle")" is missing `DescriptionPlain`
+589. "[Split Chamber](/w/Split_Chamber "Split Chamber")" is missing `DescriptionPlain`
+590. "[Split Flights](/w/Split_Flights "Split Flights")" is missing `DescriptionPlain`
+591. "[Spoiled Strike](/w/Spoiled_Strike "Spoiled Strike")" is missing `DescriptionPlain`
+592. "[Spontaneous Singularity](/w/Spontaneous_Singularity "Spontaneous Singularity")" is missing `DescriptionPlain`
+593. "[Spring-Loaded Blade](/w/Spring-Loaded_Blade "Spring-Loaded Blade")" is missing `DescriptionPlain`
+594. "[Spring-Loaded Broadhead](/w/Spring-Loaded_Broadhead "Spring-Loaded Broadhead")" is missing `DescriptionPlain`
+595. "[Spring-Loaded Chamber](/w/Spring-Loaded_Chamber "Spring-Loaded Chamber")" is missing `DescriptionPlain`
+596. "[Sprint Boost](/w/Sprint_Boost "Sprint Boost")" is missing `DescriptionPlain`
+597. "[Spry Sights](/w/Spry_Sights "Spry Sights")" is missing `DescriptionPlain`
+598. "[Squad Renew](/w/Squad_Renew "Squad Renew")" is missing `BaseDrain`
+599. "[Squad Renew](/w/Squad_Renew "Squad Renew")" is missing `DescriptionPlain`
+600. "[Stabilizer](/w/Stabilizer "Stabilizer")" is missing `DescriptionPlain`
+601. "[Staggering Shield](/w/Staggering_Shield "Staggering Shield")" is missing `DescriptionPlain`
+602. "[Stalk](/w/Stalk "Stalk")" is missing `DescriptionPlain`
+603. "[Stalking Fan](/w/Stalking_Fan "Stalking Fan")" is missing `DescriptionPlain`
+604. "[Stand Ground](/w/Stand_Ground "Stand Ground")" is missing `DescriptionPlain`
+605. "[Stand United](/w/Stand_United "Stand United")" is missing `DescriptionPlain`
+606. "[Star Divide](/w/Star_Divide "Star Divide")" is missing `DescriptionPlain`
+607. "[Stasis Field](/w/Stasis_Field "Stasis Field")" is missing `DescriptionPlain`
+608. "[Static Alacrity](/w/Static_Alacrity "Static Alacrity")" is missing `DescriptionPlain`
+609. "[Static Discharge](/w/Static_Discharge "Static Discharge")" is missing `DescriptionPlain`
+610. "[Steady Hands](/w/Steady_Hands "Steady Hands")" is missing `DescriptionPlain`
+611. "[Stealth Drift](/w/Stealth_Drift "Stealth Drift")" is missing `DescriptionPlain`
+612. "[Steel Charge](/w/Steel_Charge "Steel Charge")" is missing `DescriptionPlain`
+613. "[Steel Fiber](/w/Steel_Fiber "Steel Fiber")" is missing `DescriptionPlain`
+614. "[Stinging Thorn](/w/Stinging_Thorn "Stinging Thorn")" is missing `DescriptionPlain`
+615. "[Stinging Truth](/w/Stinging_Truth "Stinging Truth")" is missing `DescriptionPlain`
+616. "[Stockpiled Blight](/w/Stockpiled_Blight "Stockpiled Blight")" is missing `DescriptionPlain`
+617. "[Stormbringer](/w/Stormbringer "Stormbringer")" is missing `DescriptionPlain`
+618. "[Strafing Slide](/w/Strafing_Slide "Strafing Slide")" is missing `DescriptionPlain`
+619. "[Strain Consume](/w/Strain_Consume "Strain Consume")" is missing `DescriptionPlain`
+620. "[Strain Eruption](/w/Strain_Eruption "Strain Eruption")" is missing `DescriptionPlain`
+621. "[Strain Fever](/w/Strain_Fever "Strain Fever")" is missing `DescriptionPlain`
+622. "[Strain Infection](/w/Strain_Infection "Strain Infection")" is missing `DescriptionPlain`
+623. "[Streamline](/w/Streamline "Streamline")" is missing `DescriptionPlain`
+624. "[Streamlined Form](/w/Streamlined_Form "Streamlined Form")" is missing `DescriptionPlain`
+625. "[Stretch](/w/Stretch "Stretch")" is missing `DescriptionPlain`
+626. "[Stunning Speed](/w/Stunning_Speed "Stunning Speed")" is missing `DescriptionPlain`
+627. "[Sudden Impact](/w/Sudden_Impact "Sudden Impact")" is missing `DescriptionPlain`
+628. "[Sudden Justice](/w/Sudden_Justice "Sudden Justice")" is missing `DescriptionPlain`
+629. "[Summoner's Wrath](/w/Summoner%27s_Wrath "Summoner's Wrath")" is missing `DescriptionPlain`
+630. "[Sundering Strike](/w/Sundering_Strike "Sundering Strike")" is missing `DescriptionPlain`
+631. "[Sundering Weave](/w/Sundering_Weave "Sundering Weave")" is missing `DescriptionPlain`
+632. "[Superior Defenses](/w/Superior_Defenses "Superior Defenses")" is missing `DescriptionPlain`
+633. "[Suppress](/w/Suppress "Suppress")" is missing `DescriptionPlain`
+634. "[Sure Footed](/w/Sure_Footed "Sure Footed")" is missing `DescriptionPlain`
+635. "[Sure Shot](/w/Sure_Shot "Sure Shot")" is missing `DescriptionPlain`
+636. "[Surging Blades](/w/Surging_Blades "Surging Blades")" is missing `DescriptionPlain`
+637. "[Surging Dash](/w/Surging_Dash "Surging Dash")" is missing `DescriptionPlain`
+638. "[Surplus Diverters](/w/Surplus_Diverters "Surplus Diverters")" is missing `DescriptionPlain`
+639. "[Survival Instinct](/w/Survival_Instinct "Survival Instinct")" is missing `DescriptionPlain`
+640. "[Sweeping Serration](/w/Sweeping_Serration "Sweeping Serration")" is missing `DescriptionPlain`
+641. "[Swift Bite](/w/Swift_Bite "Swift Bite")" is missing `DescriptionPlain`
+642. "[Swift Mercy](/w/Swift_Mercy "Swift Mercy")" is missing `DescriptionPlain`
+643. "[Swift Momentum](/w/Swift_Momentum "Swift Momentum")" is missing `DescriptionPlain`
+644. "[Swing Line](/w/Swing_Line "Swing Line")" is missing `DescriptionPlain`
+645. "[Swipe](/w/Swipe "Swipe")" is missing `DescriptionPlain`
+646. "[Swirling Tiger](/w/Swirling_Tiger "Swirling Tiger")" is missing `DescriptionPlain`
+647. "[Swooping Falcon](/w/Swooping_Falcon "Swooping Falcon")" is missing `DescriptionPlain`
+648. "[Sword Alone](/w/Sword_Alone "Sword Alone")" is missing `DescriptionPlain`
+649. "[Synergized Prospectus](/w/Synergized_Prospectus "Synergized Prospectus")" is missing `DescriptionPlain`
+650. "[Synth Charge](/w/Synth_Charge "Synth Charge")" is missing `DescriptionPlain`
+651. "[Synth Deconstruct](/w/Synth_Deconstruct "Synth Deconstruct")" is missing `DescriptionPlain`
+652. "[Synth Fiber](/w/Synth_Fiber "Synth Fiber")" is missing `DescriptionPlain`
+653. "[Synth Reflex](/w/Synth_Reflex "Synth Reflex")" is missing `DescriptionPlain`
+654. "[System Reroute](/w/System_Reroute "System Reroute")" is missing `DescriptionPlain`
+655. "[Tactical Pump](/w/Tactical_Pump "Tactical Pump")" is missing `DescriptionPlain`
+656. "[Tactical Reload](/w/Tactical_Reload "Tactical Reload")" is missing `DescriptionPlain`
+657. "[Tactical Retreat](/w/Tactical_Retreat "Tactical Retreat")" is missing `DescriptionPlain`
+658. "[Tainted Clip](/w/Tainted_Clip "Tainted Clip")" is missing `DescriptionPlain`
+659. "[Tainted Hydra](/w/Tainted_Hydra "Tainted Hydra")" is missing `DescriptionPlain`
+660. "[Tainted Mag](/w/Tainted_Mag "Tainted Mag")" is missing `DescriptionPlain`
+661. "[Tainted Shell](/w/Tainted_Shell "Tainted Shell")" is missing `DescriptionPlain`
+662. "[Talsek-An](/w/Talsek-An "Talsek-An")" is missing `DescriptionPlain`
+663. "[Tandem Bond](/w/Tandem_Bond "Tandem Bond")" is missing `DescriptionPlain`
+664. "[Target Acquired](/w/Target_Acquired "Target Acquired")" is missing `DescriptionPlain`
+665. "[Target Cracker](/w/Target_Cracker "Target Cracker")" is missing `DescriptionPlain`
+666. "[Target Fixation](/w/Target_Fixation "Target Fixation")" is missing `DescriptionPlain`
+667. "[Targeting Receptor](/w/Targeting_Receptor "Targeting Receptor")" is missing `DescriptionPlain`
+668. "[Targeting Subsystem](/w/Targeting_Subsystem "Targeting Subsystem")" is missing `DescriptionPlain`
+669. "[Tear Gas](/w/Tear_Gas "Tear Gas")" is missing `DescriptionPlain`
+670. "[Tectonic Fracture](/w/Tectonic_Fracture "Tectonic Fracture")" is missing `DescriptionPlain`
+671. "[Teeming Virulence](/w/Teeming_Virulence "Teeming Virulence")" is missing `DescriptionPlain`
+672. "[Tek Assault](/w/Tek_Assault "Tek Assault")" is missing `DescriptionPlain`
+673. "[Tek Collateral](/w/Tek_Collateral "Tek Collateral")" is missing `DescriptionPlain`
+674. "[Tek Enhance](/w/Tek_Enhance "Tek Enhance")" is missing `DescriptionPlain`
+675. "[Tek Gravity](/w/Tek_Gravity "Tek Gravity")" is missing `DescriptionPlain`
+676. "[Teleport Rush](/w/Teleport_Rush "Teleport Rush")" is missing `DescriptionPlain`
+677. "[Tempered Blade](/w/Tempered_Blade "Tempered Blade")" is missing `DescriptionPlain`
+678. "[Tempered Bound](/w/Tempered_Bound "Tempered Bound")" is missing `DescriptionPlain`
+679. "[Tempo Royale](/w/Tempo_Royale "Tempo Royale")" is missing `DescriptionPlain`
+680. "[Temporal Artillery](/w/Temporal_Artillery "Temporal Artillery")" is missing `DescriptionPlain`
+681. "[Temporal Erosion](/w/Temporal_Erosion "Temporal Erosion")" is missing `DescriptionPlain`
+682. "[Tenacious Bond](/w/Tenacious_Bond "Tenacious Bond")" is missing `DescriptionPlain`
+683. "[Terminal Velocity](/w/Terminal_Velocity "Terminal Velocity")" is missing `DescriptionPlain`
+684. "[Territorial Aggression](/w/Territorial_Aggression "Territorial Aggression")" is missing `DescriptionPlain`
+685. "[Tesla Bank](/w/Tesla_Bank "Tesla Bank")" is missing `DescriptionPlain`
+686. "[Tether](/w/Tether "Tether")" is missing `DescriptionPlain`
+687. "[Tether Grenades](/w/Tether_Grenades "Tether Grenades")" is missing `DescriptionPlain`
+688. "[Tharros Lethality](/w/Tharros_Lethality "Tharros Lethality")" is missing `DescriptionPlain`
+689. "[The Relentless Lost](/w/The_Relentless_Lost "The Relentless Lost")" is missing `DescriptionPlain`
+690. "[Thermagnetic Shells](/w/Thermagnetic_Shells "Thermagnetic Shells")" is missing `DescriptionPlain`
+691. "[Thermal Transfer](/w/Thermal_Transfer "Thermal Transfer")" is missing `DescriptionPlain`
+692. "[Thermite Rounds](/w/Thermite_Rounds "Thermite Rounds")" is missing `DescriptionPlain`
+693. "[Thief's Wit](/w/Thief%27s_Wit "Thief's Wit")" is missing `DescriptionPlain`
+694. "[Thrall Pact](/w/Thrall_Pact "Thrall Pact")" is missing `DescriptionPlain`
+695. "[Thrash Landing](/w/Thrash_Landing "Thrash Landing")" is missing `DescriptionPlain`
+696. "[Threat Blocker](/w/Threat_Blocker "Threat Blocker")" is missing `DescriptionPlain`
+697. "[Thumper](/w/Thumper "Thumper")" is missing `DescriptionPlain`
+698. "[Thunderbolt](/w/Thunderbolt "Thunderbolt")" is missing `DescriptionPlain`
+699. "[Thundermiter](/w/Thundermiter "Thundermiter")" is missing `DescriptionPlain`
+700. "[Tidal Impunity](/w/Tidal_Impunity "Tidal Impunity")" is missing `DescriptionPlain`
+701. "[Titanic Rumbler](/w/Titanic_Rumbler "Titanic Rumbler")" is missing `DescriptionPlain`
+702. "[Total Eclipse](/w/Total_Eclipse "Total Eclipse")" is missing `DescriptionPlain`
+703. "[Toxic Barrage](/w/Toxic_Barrage "Toxic Barrage")" is missing `DescriptionPlain`
+704. "[Toxic Blight](/w/Toxic_Blight "Toxic Blight")" is missing `DescriptionPlain`
+705. "[Toxic Flight](/w/Toxic_Flight "Toxic Flight")" is missing `DescriptionPlain`
+706. "[Toxic Sequence](/w/Toxic_Sequence "Toxic Sequence")" is missing `DescriptionPlain`
+707. "[Toxin Resistance](/w/Toxin_Resistance "Toxin Resistance")" is missing `DescriptionPlain`
+708. "[Tractor Beam](/w/Tractor_Beam "Tractor Beam")" is missing `DescriptionPlain`
+709. "[Trail Blazer](/w/Trail_Blazer "Trail Blazer")" is missing `DescriptionPlain`
+710. "[Trample](/w/Trample "Trample")" is missing `DescriptionPlain`
+711. "[Tranquil Cleave](/w/Tranquil_Cleave "Tranquil Cleave")" is missing `DescriptionPlain`
+712. "[Transfusion](/w/Transfusion "Transfusion")" is missing `DescriptionPlain`
+713. "[Transient Fortitude](/w/Transient_Fortitude "Transient Fortitude")" is missing `DescriptionPlain`
+714. "[Transistor Shield](/w/Transistor_Shield "Transistor Shield")" is missing `DescriptionPlain`
+715. "[Tribunal](/w/Tribunal "Tribunal")" is missing `DescriptionPlain`
+716. "[Trick Mag](/w/Trick_Mag "Trick Mag")" is missing `DescriptionPlain`
+717. "[Triple Tap](/w/Triple_Tap "Triple Tap")" is missing `DescriptionPlain`
+718. "[Trojan Tracker](/w/Trojan_Tracker "Trojan Tracker")" is missing `DescriptionPlain`
+719. "[True Punishment](/w/True_Punishment "True Punishment")" is missing `DescriptionPlain`
+720. "[True Steel](/w/True_Steel "True Steel")" is missing `DescriptionPlain`
+721. "[Truth's Flame](/w/Truth%27s_Flame "Truth's Flame")" is missing `DescriptionPlain`
+722. "[Turbo Protect](/w/Turbo_Protect "Turbo Protect")" is missing `DescriptionPlain`
+723. "[Turret Velocity](/w/Turret_Velocity "Turret Velocity")" is missing `DescriptionPlain`
+724. "[Twirling Spire](/w/Twirling_Spire "Twirling Spire")" is missing `DescriptionPlain`
+725. "[Twitch](/w/Twitch "Twitch")" is missing `DescriptionPlain`
+726. "[Ubri-Kaneph](/w/Ubri-Kaneph "Ubri-Kaneph")" is missing `DescriptionPlain`
+727. "[Ulashta-Shol](/w/Ulashta-Shol "Ulashta-Shol")" is missing `DescriptionPlain`
+728. "[Ulfrun's Endurance](/w/Ulfrun%27s_Endurance "Ulfrun's Endurance")" is missing `DescriptionPlain`
+729. "[Umbral Fiber](/w/Umbral_Fiber "Umbral Fiber")" is missing `DescriptionPlain`
+730. "[Umbral Intensify](/w/Umbral_Intensify "Umbral Intensify")" is missing `DescriptionPlain`
+731. "[Umbral Vitality](/w/Umbral_Vitality "Umbral Vitality")" is missing `DescriptionPlain`
+732. "[Undying Rampage](/w/Undying_Rampage "Undying Rampage")" is missing `DescriptionPlain`
+733. "[Undying Will](/w/Undying_Will "Undying Will")" is missing `DescriptionPlain`
+734. "[Unleashed](/w/Unleashed "Unleashed")" is missing `DescriptionPlain`
+735. "[Unseen Dread](/w/Unseen_Dread "Unseen Dread")" is missing `DescriptionPlain`
+736. "[Untime Rift](/w/Untime_Rift "Untime Rift")" is missing `DescriptionPlain`
+737. "[Untraceable](/w/Untraceable "Untraceable")" is missing `DescriptionPlain`
+738. "[Vacuum](/w/Vacuum "Vacuum")" is missing `DescriptionPlain`
+739. "[Valence Formation](/w/Valence_Formation "Valence Formation")" is missing `DescriptionPlain`
+740. "[Vampire Leech](/w/Vampire_Leech "Vampire Leech")" is missing `DescriptionPlain`
+741. "[Vampiric Grasp](/w/Vampiric_Grasp "Vampiric Grasp")" is missing `DescriptionPlain`
+742. "[Vanquished Prey](/w/Vanquished_Prey "Vanquished Prey")" is missing `DescriptionPlain`
+743. "[Vapor Trail](/w/Vapor_Trail "Vapor Trail")" is missing `DescriptionPlain`
+744. "[Vaporize](/w/Vaporize "Vaporize")" is missing `DescriptionPlain`
+745. "[Vazarin Transmute Core](/w/Vazarin_Transmute_Core "Vazarin Transmute Core")" is missing `DescriptionPlain`
+746. "[Velox Conclusion](/w/Velox_Conclusion "Velox Conclusion")" is missing `DescriptionPlain`
+747. "[Venari Bodyguard](/w/Venari_Bodyguard "Venari Bodyguard")" is missing `DescriptionPlain`
+748. "[Venerdo Hoverdrive](/w/Venerdo_Hoverdrive "Venerdo Hoverdrive")" is missing `DescriptionPlain`
+749. "[Vengeful Revenant](/w/Vengeful_Revenant "Vengeful Revenant")" is missing `DescriptionPlain`
+750. "[Venom Dose](/w/Venom_Dose "Venom Dose")" is missing `DescriptionPlain`
+751. "[Venom Teeth](/w/Venom_Teeth "Venom Teeth")" is missing `DescriptionPlain`
+752. "[Venomous Clip](/w/Venomous_Clip "Venomous Clip")" is missing `DescriptionPlain`
+753. "[Venomous Rise](/w/Venomous_Rise "Venomous Rise")" is missing `DescriptionPlain`
+754. "[Vermillion Storm](/w/Vermillion_Storm "Vermillion Storm")" is missing `DescriptionPlain`
+755. "[Vexing Retaliation](/w/Vexing_Retaliation "Vexing Retaliation")" is missing `DescriptionPlain`
+756. "[Vicious Approach](/w/Vicious_Approach "Vicious Approach")" is missing `DescriptionPlain`
+757. "[Vicious Bond](/w/Vicious_Bond "Vicious Bond")" is missing `DescriptionPlain`
+758. "[Vicious Frost](/w/Vicious_Frost "Vicious Frost")" is missing `DescriptionPlain`
+759. "[Vicious Spread](/w/Vicious_Spread "Vicious Spread")" is missing `DescriptionPlain`
+760. "[Vigilante Armaments](/w/Vigilante_Armaments "Vigilante Armaments")" is missing `DescriptionPlain`
+761. "[Vigilante Fervor](/w/Vigilante_Fervor "Vigilante Fervor")" is missing `DescriptionPlain`
+762. "[Vigilante Offense](/w/Vigilante_Offense "Vigilante Offense")" is missing `DescriptionPlain`
+763. "[Vigilante Pursuit](/w/Vigilante_Pursuit "Vigilante Pursuit")" is missing `DescriptionPlain`
+764. "[Vigilante Supplies](/w/Vigilante_Supplies "Vigilante Supplies")" is missing `DescriptionPlain`
+765. "[Vigilante Vigor](/w/Vigilante_Vigor "Vigilante Vigor")" is missing `DescriptionPlain`
+766. "[Vigor](/w/Vigor "Vigor")" is missing `DescriptionPlain`
+767. "[Vigorous Swap](/w/Vigorous_Swap "Vigorous Swap")" is missing `DescriptionPlain`
+768. "[Vik-Anam](/w/Vik-Anam "Vik-Anam")" is missing `DescriptionPlain`
+769. "[Vikla-Safor](/w/Vikla-Safor "Vikla-Safor")" is missing `DescriptionPlain`
+770. "[Vile Acceleration](/w/Vile_Acceleration "Vile Acceleration")" is missing `DescriptionPlain`
+771. "[Vile Discharge](/w/Vile_Discharge "Vile Discharge")" is missing `DescriptionPlain`
+772. "[Vile Precision](/w/Vile_Precision "Vile Precision")" is missing `DescriptionPlain`
+773. "[Viral Quills](/w/Viral_Quills "Viral Quills")" is missing `DescriptionPlain`
+774. "[Viral Tempest](/w/Viral_Tempest "Viral Tempest")" is missing `DescriptionPlain`
+775. "[Virulent Scourge](/w/Virulent_Scourge "Virulent Scourge")" is missing `DescriptionPlain`
+776. "[Vital Sense](/w/Vital_Sense "Vital Sense")" is missing `DescriptionPlain`
+777. "[Vital Systems Bypass](/w/Vital_Systems_Bypass "Vital Systems Bypass")" is missing `DescriptionPlain`
+778. "[Vitality](/w/Vitality "Vitality")" is missing `DescriptionPlain`
+779. "[Void Cloak](/w/Void_Cloak "Void Cloak")" is missing `DescriptionPlain`
+780. "[Void Hole](/w/Void_Hole "Void Hole")" is missing `DescriptionPlain`
+781. "[Volatile Parasite](/w/Volatile_Parasite "Volatile Parasite")" is missing `DescriptionPlain`
+782. "[Volatile Quick Return](/w/Volatile_Quick_Return "Volatile Quick Return")" is missing `DescriptionPlain`
+783. "[Volatile Rebound](/w/Volatile_Rebound "Volatile Rebound")" is missing `DescriptionPlain`
+784. "[Volatile Recompense](/w/Volatile_Recompense "Volatile Recompense")" is missing `DescriptionPlain`
+785. "[Volatile Variant](/w/Volatile_Variant "Volatile Variant")" is missing `DescriptionPlain`
+786. "[Volcanic Edge](/w/Volcanic_Edge "Volcanic Edge")" is missing `DescriptionPlain`
+787. "[Voltage Sequence](/w/Voltage_Sequence "Voltage Sequence")" is missing `DescriptionPlain`
+788. "[Voltaic Lance](/w/Voltaic_Lance "Voltaic Lance")" is missing `DescriptionPlain`
+789. "[Voltaic Strike](/w/Voltaic_Strike "Voltaic Strike")" is missing `DescriptionPlain`
+790. "[Vome](/w/Vome "Vome")" is missing `DescriptionPlain`
+791. "[Vome Invocation](/w/Vome_Invocation "Vome Invocation")" is missing `DescriptionPlain`
+792. "[Votive Onslaught](/w/Votive_Onslaught "Votive Onslaught")" is missing `DescriptionPlain`
+793. "[Vulcan Blitz](/w/Vulcan_Blitz "Vulcan Blitz")" is missing `DescriptionPlain`
+794. "[Vulpine Mask](/w/Vulpine_Mask "Vulpine Mask")" is missing `DescriptionPlain`
+795. "[Ward Recovery](/w/Ward_Recovery "Ward Recovery")" is missing `DescriptionPlain`
+796. "[Warding Thurible](/w/Warding_Thurible "Warding Thurible")" is missing `DescriptionPlain`
+797. "[Warhead](/w/Warhead "Warhead")" is missing `DescriptionPlain`
+798. "[Warm Coat](/w/Warm_Coat "Warm Coat")" is missing `DescriptionPlain`
+799. "[Warrior's Rest](/w/Warrior%27s_Rest "Warrior's Rest")" is missing `DescriptionPlain`
+800. "[Waveband Disruptor](/w/Waveband_Disruptor "Waveband Disruptor")" is missing `DescriptionPlain`
+801. "[Weeping Wounds](/w/Weeping_Wounds "Weeping Wounds")" is missing `DescriptionPlain`
+802. "[Whipclaw](/w/Whipclaw "Whipclaw")" is missing `DescriptionPlain`
+803. "[Whiplash Mine](/w/Whiplash_Mine "Whiplash Mine")" is missing `DescriptionPlain`
+804. "[Whirlwind](/w/Whirlwind "Whirlwind")" is missing `DescriptionPlain`
+805. "[Wild Frenzy](/w/Wild_Frenzy "Wild Frenzy")" is missing `DescriptionPlain`
+806. "[Wildfire](/w/Wildfire "Wildfire")" is missing `DescriptionPlain`
+807. "[Winds of Purity](/w/Winds_of_Purity "Winds of Purity")" is missing `DescriptionPlain`
+808. "[Wise Razor](/w/Wise_Razor "Wise Razor")" is missing `DescriptionPlain`
+809. "[Worm Away](/w/Worm_Away "Worm Away")" is missing `DescriptionPlain`
+810. "[Worm's Torment](/w/Worm%27s_Torment "Worm's Torment")" is missing `DescriptionPlain`
+811. "[Worthy Comradery](/w/Worthy_Comradery "Worthy Comradery")" is missing `DescriptionPlain`
+812. "[Wrath of Ukko](/w/Wrath_of_Ukko "Wrath of Ukko")" is missing `DescriptionPlain`
+813. "[Wrecking Wall](/w/Wrecking_Wall "Wrecking Wall")" is missing `DescriptionPlain`
+814. "[Xata](/w/Xata "Xata")" is missing `DescriptionPlain`
+815. "[Xata Invocation](/w/Xata_Invocation "Xata Invocation")" is missing `DescriptionPlain`
+816. "[Yar Dal](/w/Yar_Dal "Yar Dal")" is missing `DescriptionPlain`
+817. "[Zazvat-Kar](/w/Zazvat-Kar "Zazvat-Kar")" is missing `DescriptionPlain`
+818. "[Zodiac Shred](/w/Zodiac_Shred "Zodiac Shred")" is missing `DescriptionPlain`
 
 ### Validating data types of values
 
 [[edit](/w/Module:Mods/data/doc?action=edit&section=T-9 "Edit Section using Source Editor:
 Validating data types of values")]
 
-**p.validateDataTypes(frame): There are a total of 35 key-value errors**
-
-1. Amalgam Barrel Diffusion contains an unsupported key `IconsFoil`
-2. Amalgam Organ Shatter contains an unsupported key `IconsFoil`
-3. Amalgam Serration contains an unsupported key `IconsFoil`
-4. Animal Instinct contains an unsupported key `IconsFoil`
-5. Barrel Diffusion contains an unsupported key `IconsFoil`
-6. Berserker Fury contains an unsupported key `IconsFoil`
-7. Blood Forge contains an unsupported key `IconsFoil`
-8. Dread Ward contains an unsupported key `IconsFoil`
-9. Flawed Barrel Diffusion contains an unsupported key `IconsFoil`
-10. Flawed Berserker Fury contains an unsupported key `IconsFoil`
-11. Flawed Fury contains an unsupported key `IconsFoil`
-12. Flawed Hell's Chamber contains an unsupported key `IconsFoil`
-13. Flawed Hellfire contains an unsupported key `IconsFoil`
-14. Flawed Organ Shatter contains an unsupported key `IconsFoil`
-15. Flawed Serration contains an unsupported key `IconsFoil`
-16. Flawed Streamline contains an unsupported key `IconsFoil`
-17. Flawed Target Cracker contains an unsupported key `IconsFoil`
-18. Fury contains an unsupported key `IconsFoil`
-19. Galvanized Diffusion contains an unsupported key `IconsFoil`
-20. Galvanized Hell contains an unsupported key `IconsFoil`
-21. Hell's Chamber contains an unsupported key `IconsFoil`
-22. Hellfire contains an unsupported key `IconsFoil`
-23. Higasa Serration contains an unsupported key `IconsFoil`
-24. Organ Shatter contains an unsupported key `IconsFoil`
-25. Primed Animal Instinct contains an unsupported key `IconsFoil`
-26. Primed Fury contains an unsupported key `IconsFoil`
-27. Primed Target Cracker contains an unsupported key `IconsFoil`
-28. Reactive Storm contains an unsupported key `IconsFoil`
-29. Savage Silence contains an unsupported key `IconsFoil`
-30. Seeking Shuriken contains an unsupported key `IconsFoil`
-31. Serration contains an unsupported key `IconsFoil`
-32. Smoke Shadow contains an unsupported key `IconsFoil`
-33. Spectral Serration contains an unsupported key `IconsFoil`
-34. Streamline contains an unsupported key `IconsFoil`
-35. Target Cracker contains an unsupported key `IconsFoil`
+**p.validateDataTypes(frame): There are a total of 0 key-value errors**
 
 ### Checking naming scheme of image names
 
@@ -379,7 +1154,7 @@ Mod Data")]
 
 ```lua
 -- TODO: Add buff icons to certain conditional mods and show them in the mod infobox?
--- TODO: Migrate/add mod descriptions to these tables so we autogenerate them in the main module.
+-- TODO: Migrate/add mod descriptions to these tables as DescriptionPlain key so we autogenerate them in the main module.
 -- See https://wiki.warframe.com/w/Category:Companion_Mods
 -- https://wiki.warframe.com/w/Category:Warframe_Mods
 -- https://wiki.warframe.com/w/Category:Primary_Mods
@@ -1128,6 +1903,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Hawk/HawkSetMod",
 			Description = "Damage enemies while Aim Gliding and put up to 5 of them to Sleep for 3s on landing.",
+			DescriptionPlain = "Damaging enemies while Aim Gliding puts up to 5 of them to Sleep on landing",
 			Link = "Set Mods#Aero Mod Set",
 			Name = "Aero Set",
 			NumUpgradesInSet = 3,
@@ -1138,6 +1914,7 @@ local modData = {
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Amar/AmarSetMod",
 			Description = "Teleport to a target within 10m on using a Heavy Attack.",
+			DescriptionPlain = "Heavy Attacks teleport player to a nearby target",
 			Link = "Set Mods#Amar Mod Set",
 			Name = "Amar Set",
 			NumUpgradesInSet = 3,
@@ -1147,6 +1924,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Augur/AugurSetMod",
 			Description = "40% Energy spent on abilities is converted to Shields.",
+			DescriptionPlain = "Restores Shields based on Energy spent",
 			Link = "Set Mods#Augur Mod Set",
 			Name = "Augur Set",
 			NumUpgradesInSet = 6,
@@ -1158,6 +1936,7 @@ local modData = {
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Boreal/BorealSetMod",
 			Description = "Reduces damage by +20% when Airborne.",
+			DescriptionPlain = "Grants Damage Reduction while airborne",
 			Link = "Set Mods#Boreal Mod Set",
 			Name = "Boreal Set",
 			NumUpgradesInSet = 3,
@@ -1168,6 +1947,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Ashen/AshenSetMod",
 			Description = "Killing an enemy with a Heavy Attacks grants 10% Evasion and immunity to Status Effects for 2s",
+			DescriptionPlain = "Heavy Attack kills grant Evasion and Status Effect immunity",
 			Link = "Set Mods#Carnis Mod Set",
 			Name = "Carnis Set",
 			NumUpgradesInSet = 3,
@@ -1178,6 +1958,7 @@ local modData = {
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Augur/AugurSetMod",
 			Description = "10% Critical Chance per Combo Multiplier",
+			DescriptionPlain = "Grants Critical Chance per Combo Multiplier",
 			Link = "Set Mods#Gladiator Mod Set",
 			Name = "Gladiator Set",
 			NumUpgradesInSet = 6,
@@ -1188,6 +1969,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Hunter/HunterSetMod",
 			Description = "+25% Companion Damage on enemies affected by .",
+			DescriptionPlain = "Increases Companion Damage against enemies affected by Slash Status",
 			Link = "Set Mods#Hunter Mod Set",
 			Name = "Hunter Set",
 			NumUpgradesInSet = 6,
@@ -1199,6 +1981,7 @@ local modData = {
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Boneblade/BonebladeSetMod",
 			Description = "Slam attacks manifest Tendrils to lash enemies within 3m dealing 25 Puncture Damage. Cooldown: 12s",
+			DescriptionPlain = "Slam Attacks spawn Tendrils that lash nearby enemies with Puncture Damage",
 			Link = "Set Mods#Jugulus Mod Set",
 			Name = "Jugulus Set",
 			NumUpgradesInSet = 3,
@@ -1208,6 +1991,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Alliance/AllianceSetMod",
 			Description = "Enhance mods in this set.",
+			DescriptionPlain = "Enhances mods in this set",
 			Link = "Set Mods#Kinbound Mod Set",
 			Name = "Kinbound Set",
 			NumUpgradesInSet = 2,
@@ -1218,6 +2002,7 @@ local modData = {
 			IncompatibilityTags = { "HELMINTH_MOD" },
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Mecha/MechaSetMod",
 			Description = "Companion marks a target every 60s for 3s. Killing the target applies their Status Effects to all enemies within 7.5m.",
+			DescriptionPlain = "Companion marks a target; killing it spreads Status Effects to nearby enemies",
 			Link = "Set Mods#Mecha Mod Set",
 			Name = "Mecha Set",
 			NumUpgradesInSet = 4,
@@ -1227,6 +2012,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Raptor/RaptorSetMod",
 			Description = "+33% chance to become immune to Knockdown effects while airborne.",
+			DescriptionPlain = "Grants Knockdown immunity chance while airborne",
 			Link = "Set Mods#Motus Mod Set",
 			Name = "Motus Set",
 			NumUpgradesInSet = 3,
@@ -1238,6 +2024,7 @@ local modData = {
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Nira/NiraSetMod",
 			Description = "Increase damage from Slam Attacks by +100%.",
+			DescriptionPlain = "Increases Slam Attack Damage",
 			Link = "Set Mods#Nira Mod Set",
 			Name = "Nira Set",
 			NumUpgradesInSet = 3,
@@ -1248,6 +2035,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Spider/SpiderSetMod",
 			Description = "During a Wall Latch gain +17% Damage Reduction",
+			DescriptionPlain = "Grants Damage Reduction during a Wall Latch",
 			Link = "Set Mods#Proton Mod Set",
 			Name = "Proton Set",
 			NumUpgradesInSet = 3,
@@ -1258,6 +2046,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Sacrifice/SacrificeSetMod",
 			Description = "Enhance mods in this set.",
+			DescriptionPlain = "Enhances mods in this set",
 			Link = "Set Mods#Sacrificial Mod Set",
 			Name = "Sacrificial Set",
 			NumUpgradesInSet = 2,
@@ -1267,6 +2056,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Femur/FemurSetMod",
 			Description = "Lifted enemies explode on death, dealing 10% Enemy Max Health as Impact Damage in a 4m radius\r\nCooldown: 6s",
+			DescriptionPlain = "Lifted enemies explode on death for Impact Damage",
 			Link = "Set Mods#Saxum Mod Set",
 			Name = "Saxum Set",
 			NumUpgradesInSet = 3,
@@ -1276,6 +2066,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Strain/StrainSetMod",
 			Description = "Grows up to 2 Cysts over 6s that erupt every 25s to spawn a maggot.",
+			DescriptionPlain = "Grows Cysts that erupt to spawn maggots",
 			Link = "Set Mods#Strain Mod Set",
 			Name = "Strain Set",
 			NumUpgradesInSet = 4,
@@ -1285,6 +2076,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Synth/SynthSetMod",
 			Description = "Holstering Primary and Secondary weapons reload 5% of Magazine/s.",
+			DescriptionPlain = "Holstered Primary and Secondary weapons reload over time",
 			Link = "Set Mods#Synth Mod Set",
 			Name = "Synth Set",
 			NumUpgradesInSet = 4,
@@ -1294,6 +2086,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Tek/TekSetMod",
 			Description = "Mark a 3m zone every 60s that inflicts 50 Damage/s to enemies.",
+			DescriptionPlain = "Marks a zone that deals Damage Over Time to enemies",
 			Link = "Set Mods#Tek Mod Set",
 			Name = "Tek Set",
 			NumUpgradesInSet = 4,
@@ -1303,6 +2096,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Umbra/UmbraSetMod",
 			Description = "Enhance mods in this set.",
+			DescriptionPlain = "Enhances mods in this set",
 			Link = "Set Mods#Umbral Mod Set",
 			Name = "Umbral Set",
 			NumUpgradesInSet = 3,
@@ -1312,6 +2106,7 @@ local modData = {
 			_IgnoreEntry = true,
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Vigilante/VigilanteSetMod",
 			Description = "5% chance to enhance Critical Hits from Primary weapons",
+			DescriptionPlain = "Chance to increase Primary Critical Hits by one Crit Tier",
 			Link = "Set Mods#Vigilante Mod Set",
 			Name = "Vigilante Set",
 			NumUpgradesInSet = 6,
@@ -1320,9 +2115,11 @@ local modData = {
 		}
 	},
 	Mods = {
+		-- A
 		["Abating Link"] = {
 			BaseDrain = 6,
 			Description = "Link Augment: Reduces Armor Rating by 60% on enemies targeted by Link.",
+			DescriptionPlain = "Link Augment: Link reduces Armor on targeted enemies",
 			Image = "AbatingLinkMod.png",
 			InternalName = "/Lotus/Powersuits/Trinity/LinkAugmentCard",
 			Introduced = "15.6",
@@ -1341,6 +2138,7 @@ local modData = {
 		["Abundant Mutation"] = {
 			BaseDrain = 6,
 			Description = "Passive Augment: Nidus gains an additional 300 max stacks of Mutation. Undying has a 30s cooldown.",
+			DescriptionPlain = "Passive Augment: Nidus gains increased max stacks of Mutation. Undying has a cooldown.",
 			Image = "AbundantMutationMod.png",
 			InternalName = "/Lotus/Powersuits/Infestation/InfestPassiveAugmentCard",
 			Introduced = "27.5.4",
@@ -1359,6 +2157,7 @@ local modData = {
 		["Accelerated Blast"] = {
 			BaseDrain = 6,
 			Description = "+60% Fire Rate\r\n+60% Puncture",
+			DescriptionPlain = "Shotgun gains increased Fire Rate and Puncture Damage",
 			Image = "AcceleratedBlastMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/AcceleratedBlastMod",
 			Introduced = "9",
@@ -1377,6 +2176,7 @@ local modData = {
 		["Accelerated Deflection"] = {
 			BaseDrain = 4,
 			Description = "+90% Shield Recharge\r\n-45% Shield Recharge Delay",
+			DescriptionPlain = "Companion gains increased Shield Recharge Rate and decreased Shield Recharge Delay time",
 			Image = "AcceleratedDeflectionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/SentinelShieldRechargeRateMod",
 			Introduced = "Vanilla",
@@ -1396,6 +2196,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Radiation\r\n+40% Fire Rate",
+			DescriptionPlain = "Pistol gains Radiation Damage and increased Fire Rate",
 			Icon = "AcceleratedIsotope.png",
 			Image = "AcceleratedIsotopeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/RadiationFireratePistolMod",
@@ -1413,6 +2214,7 @@ local modData = {
 		["Accumulating Whipclaw"] = {
 			BaseDrain = 6,
 			Description = "Whipclaw Augment: Hitting 3 enemies will grant a 35% stacking Damage Bonus to subsequent Whipclaws. Bonus will decay after 10s.",
+			DescriptionPlain = "Whipclaw Augment: Hitting 3 enemies with Whipclaw grants a stacking Damage Bonus to subsequent Whipclaw casts. Bonus will decay after a period of time.",
 			Image = "AccumulatingWhipclawMod.png",
 			InternalName = "/Lotus/Powersuits/Khora/KhoraCrackAugmentCard",
 			Introduced = "23.7",
@@ -1431,6 +2233,7 @@ local modData = {
 		["Acid Shells"] = {
 			BaseDrain = 4,
 			Description = "Enemies explode on death, dealing 450 Corrosive Damage (+45% Enemy Max Health) in a 10m radius.",
+			DescriptionPlain = "Enemies killed by Sobek explode on death, dealing Corrosive Damage based on Enemy Max Health",
 			Image = "AcidShellsMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/Event/ProjectNightwatch/SobekNightwatchMod",
@@ -1451,6 +2254,7 @@ local modData = {
 		["Acidic Spittle"] = {
 			BaseDrain = 0,
 			Description = "Every 5s spit acidic tar at an enemy within 30m, blinding them for 12s and dealing 120 Corrosive Damage.",
+			DescriptionPlain = "Vizier Predasite will periodically spit acidic tar at nearby enemies, blinding them and dealing Corrosive Damage",
 			Image = "AcidicSpittleMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorSpitAcidPrecept",
 			Introduced = "29",
@@ -1468,6 +2272,7 @@ local modData = {
 		Adaptation = {
 			BaseDrain = 2,
 			Description = "When Damaged:\r\n+10% Resistance to that Damage Type for 20s. Stacks up to 90%.",
+			DescriptionPlain = "Warframe gains temporary Damage Resistance to that Damage Type on hit",
 			Image = "AdaptationMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarResistanceOnDamageMod",
 			Introduced = "23.10",
@@ -1486,6 +2291,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = true,
 			Description = "+10% Mobility\r\n-25 Health",
+			DescriptionPlain = "In PvP: Warframe gains increased Mobility but loses Max Health",
 			Image = "AdeptSurgeMod.png",
 			Incompatible = { "Air Thrusters", "Calculated Spring", "Rising Skill", "Tempered Bound" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/MoreBulletJumpLessHealthMod",
@@ -1507,6 +2313,7 @@ local modData = {
 			BaseDrain = 4,
 			CompatibilityTags = { "PROJECTILE" },
 			Description = "Grenades have 100% chance to stick to surfaces.",
+			DescriptionPlain = "Explosive projectiles will stick to surfaces and explode after 4 seconds",
 			Image = "AdhesiveBlastMod.png",
 			IncompatibilityTags = { "IMPACTEXPLODE" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponGrenadeStickyMod",
@@ -1528,6 +2335,7 @@ local modData = {
 			BaseDrain = 10,
 			Conclave = true,
 			Description = "+50% Energy\r\n-20% Health",
+			DescriptionPlain = "In PvP: Warframe gains increased Energy Capacity but loses Max Health",
 			Image = "AdrenalineBoostMod.png",
 			Incompatible = { "Heightened Reflexes" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/MoreEnergyLessHealthMod",
@@ -1549,6 +2357,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "Aegis Storm Augment: Balefire has an Alternate Fire during Aegis Storm. The blast deals 15% of Hildryn's Max Shield as additional damage.",
+			DescriptionPlain = "Aegis Storm Augment: Balefire has an Alternative Fire during Aegis Storm that deals a percentage of Hildryn's Max Shield as additional damage.",
 			Icon = "AegisGale.jpg",
 			Image = "AegisGaleMod.png",
 			InternalName = "/Lotus/Powersuits/IronFrame/IronFrameEruptionAugmentCard",
@@ -1566,6 +2375,7 @@ local modData = {
 		["Aerial Ace"] = {
 			BaseDrain = 4,
 			Description = "On Kill:\r\nRefresh Double Jump up to 6x while Airborne.",
+			DescriptionPlain = "On kill with rifle, refresh Double Jump and Bullet Jump and reset Aim Glide timer while Airborne",
 			Image = "AerialAceMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/Arbitration/JumpRefreshOnKillRifleMod",
@@ -1585,6 +2395,7 @@ local modData = {
 		["Aerial Bond"] = {
 			BaseDrain = 2,
 			Description = "Airborne kills decrease Companion Recovery Time by 3s and 9s for headshot kills. Companion creates a field of cold that increases up to 35% and 10m radius while Warframe is airborne, lasting for 3s after returning to ground.",
+			DescriptionPlain = "Airborne weapon kills decrease Companion Recovery Time. Companion creates a Cold status field while Warframe is airborne.",
 			Image = "AerialBondMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/Copilot",
 			Introduced = "34",
@@ -1603,6 +2414,7 @@ local modData = {
 			BaseDrain = 0,
 			Conclave = false,
 			Description = "Launches a beacon at an enemy within 27m that calls down an Orbital Strike dealing 1200 Blast Damage in a 7m radius.",
+			DescriptionPlain = "Hound launches a beacon at an enemy that calls down an Orbiter Strike dealing heavy Blast Damage.",
 			Image = "AerialProspectusMod.png",
 			Incompatible = { "Focused Prospectus", "Synergized Prospectus" },
 			InternalName = "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetPhotonStrikePrecept",
@@ -1623,6 +2435,7 @@ local modData = {
 		["Aero Agility"] = {
 			BaseDrain = 4,
 			Description = "100% Reload Speed while Aim Gliding",
+			DescriptionPlain = "Sniper gains double reload speed while Aim Gliding (Aero Set: Damaging enemies while Aim Gliding puts up to 5 of them to Sleep on landing)",
 			Image = "AeroAgilityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Hawk/HawkModB",
 			Introduced = "25",
@@ -1641,6 +2454,7 @@ local modData = {
 		["Aero Periphery"] = {
 			BaseDrain = 2,
 			Description = "-50% Zoom while Aim Gliding",
+			DescriptionPlain = "Primary Weapon gets half Zoom distance while Aim Gliding (Aero Set: Damaging enemies while Aim Gliding puts up to 5 of them to Sleep on landing)",
 			Image = "AeroPeripheryMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Hawk/HawkModC",
 			Introduced = "25",
@@ -1661,6 +2475,7 @@ local modData = {
 		["Aero Vantage"] = {
 			BaseDrain = 4,
 			Description = "-100% Gravity while Aim Gliding",
+			DescriptionPlain = "Warframe is not affected by Gravity while Aim Gliding (Aero Set: Damaging enemies while Aim Gliding puts up to 5 of them to Sleep on landing)",
 			Image = "AeroVantageMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Hawk/HawkModA",
 			Introduced = "25",
@@ -1681,6 +2496,7 @@ local modData = {
 		Aerodynamic = {
 			BaseDrain = -2,
 			Description = "Squad takes 24% reduced damage while airborne, gains +6s Aim Glide and +12s Wall Latch",
+			DescriptionPlain = "Squad takes reduced Damage while airborne and gain increased Aim Glide and Wall Latch time",
 			Image = "AerodynamicMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/WarframeAuraVerticalityMod",
 			Introduced = "25.7.6",
@@ -1700,6 +2516,7 @@ local modData = {
 			_IgnoreEntry = true,
 			BaseDrain = -2,
 			Description = "Affinity from kills increased\r\n+%d%% KILL XP AMOUNT",
+			DescriptionPlain = "Affinity from kills are increased",
 			Image = "AffinityAmpMod.png",
 			Link = "Affinity Amp",
 			MaxRank = 5,
@@ -1715,6 +2532,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "Spectral Scream Augment: Upon deactivation, Chroma will launch an elemental projectile dealing 100 Damage for each second the ability was active, to a maximum of 500 Damage.",
+			DescriptionPlain = "Spectral Scream Augment: Upon deactivation, Chroma launches a projectile dealing elemental damage that scales for each second Spectral Scream is active",
 			Image = "AfterburnMod.png",
 			InternalName = "/Lotus/Powersuits/Dragon/DragonBreathAugmentCard",
 			Introduced = "16",
@@ -1733,6 +2551,7 @@ local modData = {
 		Afterburner = {
 			BaseDrain = 6,
 			Description = "Core Vent Augment: Blast Damage ignites exhaust fumes for 12s. Enemies passing through the flames take 500 Heat Damage.",
+			DescriptionPlain = "Core Vent Augment: Blast Damage leaves a burning trail that deals Heat Damage",
 			Image = "AfterburnerMod.png",
 			InternalName = "/Lotus/Powersuits/Archwing/DemolitionJetPack/ExhaustTrailAugmentCard",
 			Introduced = "Specters of the Rail",
@@ -1752,6 +2571,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = true,
 			Description = "+20% Movement Speed when Aiming",
+			DescriptionPlain = "Increases Movement Speed while Aiming",
 			Image = "AgileAimMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/FasterMovementWhileAimingRifleMod",
 			Introduced = "17.2",
@@ -1771,6 +2591,7 @@ local modData = {
 		["Agility Drift"] = {
 			BaseDrain = 4,
 			Description = "Reduced damage by 12% while airborne\r\n-6% Enemy Accuracy when targeting Warframe",
+			DescriptionPlain = "Grants Damage Reduction while airborne and lowers Enemy Accuracy",
 			Image = "AgilityDriftMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/OrokinChallenge/OrokinChallengeModAgility",
 			Introduced = "18",
@@ -1791,6 +2612,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = true,
 			Description = "-60% Zoom while Aim Gliding",
+			DescriptionPlain = "Reduces Zoom while Aim Gliding",
 			Image = "AirReconMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Pistol/HigherAirAimFoVPistolMod",
 			Introduced = "17.4",
@@ -1811,6 +2633,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = true,
 			Description = "+100% Slide Boost when Airborne\r\n-20% Mobility",
+			DescriptionPlain = "PvP Only: Increases airborne slide boost at the cost of Mobility",
 			Image = "AirThrustersMod.png",
 			Incompatible = { "Adept Surge", "Calculated Spring", "Rising Skill", "Tempered Bound" },
 			IncompatibilityTags = { "SANDMAN" },
@@ -1832,6 +2655,7 @@ local modData = {
 		["Air Time"] = {
 			BaseDrain = 2,
 			Description = "-20% Gravity while Falling Down",
+			DescriptionPlain = "Reduces Gravity while falling on a K-Drive",
 			Image = "AirTimeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Hoverboard/HBAirGravMod",
 			Introduced = "24",
@@ -1850,6 +2674,7 @@ local modData = {
 		["Airburst Rounds"] = {
 			BaseDrain = 6,
 			Description = "Airburst Augment: Each enemy hit by Airburst increases secondary damage by 40% for 14s.",
+			DescriptionPlain = "Airburst Augment: Each enemy hit by Airburst temporarily boost Secondary Weapon Damage",
 			Image = "AirburstRoundsMod.png",
 			InternalName = "/Lotus/Powersuits/Tengu/TenguBurstAugmentCard",
 			Introduced = "30.2",
@@ -1870,6 +2695,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+15% to Parkour Velocity\r\n+15% Sprint Speed",
+			DescriptionPlain = "Increases Parkour Velocity and Sprint Speed (Amar Set: Heavy Attacks teleport player to a nearby target)",
 			Icon = "Amar'sAnguish.png",
 			Image = "Amar'sAnguishMod.png",
 			Incompatible = { "Boreal's Anguish", "Nira's Anguish" },
@@ -1894,6 +2720,7 @@ local modData = {
 			CompatibilityTags = { "DUAL_DAGGERS_STANCE" },
 			Conclave = false,
 			Description = "+90% Melee Damage\r\n+30% Slash",
+			DescriptionPlain = "Increases Melee Damage and Slash Damage (Amar Set: Heavy Attacks teleport player to a nearby target)",
 			Icon = "Amar'sContempt.png",
 			Image = "Amar'sContemptMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -1917,6 +2744,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+25% Armor\r\n+15% Ability Strength",
+			DescriptionPlain = "Increases Armor and Ability Strength (Amar Set: Heavy Attacks teleport player to a nearby target)",
 			Icon = "Amar'sHatred.png",
 			Image = "Amar'sHatredMod.png",
 			Incompatible = { "Boreal's Hatred", "Nira's Hatred" },
@@ -1939,6 +2767,7 @@ local modData = {
 			BaseDrain = 6,
 			Class = "Amalgam",
 			Description = "+3 Punch Through\r\nDamage from Daggers reduces Armor by 6.Enemies are revealed by Punch Through.",
+			DescriptionPlain = "Adds Punch Through, highlights enemies, and gives single-handed Daggers Armor Strip",
 			Image = "AmalgamArgonakMetalAugerMod.png",
 			Incompatible = { "Metal Auger", "Flawed Metal Auger" },
 			IncompatibilityTags = { "SENTINEL_WEAPON", "POWER_WEAPON" },
@@ -1961,6 +2790,7 @@ local modData = {
 			BaseDrain = 10,
 			Class = "Amalgam",
 			Description = "+110% Multishot\r\n+60% Dodge Speed",
+			DescriptionPlain = "Increases Multishot and Dodge Speed",
 			Image = "AmalgamBarrelDiffusionMod.png",
 			IconsFoil = { "AtragraphBarrelDiffusion.png", "AtragraphBarrelDiffusion_Opaque.png" },
 			Incompatible = { "Barrel Diffusion", "Flawed Barrel Diffusion", "Galvanized Diffusion" },
@@ -1983,6 +2813,7 @@ local modData = {
 			BaseDrain = 10,
 			Class = "Amalgam",
 			Description = "+75% to Headshot Multiplier\r\n+3% Life Steal on Nikanas60% chance to pickup used arrows.",
+			DescriptionPlain = "Boosts Headshot Multiplier, adds arrow recovery, and gives single-handed Nikanas Life Steal",
 			Image = "AmalgamDaikyuTargetAcquiredMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/DualSource/Rifle/DaikyuKatanaMod",
@@ -2004,6 +2835,7 @@ local modData = {
 			BaseDrain = 6,
 			Class = "Amalgam",
 			Description = "+15s Combo Duration\r\n+45% Fire Rate for Secondary WeaponsMelee kills Blast and stagger enemies in 15m",
+			DescriptionPlain = "Extends Combo Duration, increases Secondary Fire Rate, and grants Blast explosions on melee kills",
 			Image = "AmalgamFuraxBodyCountMod.png",
 			Incompatible = { "Body Count" },
 			IncompatibilityTags = { "SENTINEL_WEAPON", "POWER_WEAPON" },
@@ -2026,6 +2858,7 @@ local modData = {
 			BaseDrain = 6,
 			Class = "Amalgam",
 			Description = "+45% Magazine Capacity\r\n+100% Combo Count Chance while Blocking with a Shield",
+			DescriptionPlain = "Increases Magazine Capacity. Increases Combo gain while blocking with a Sword and Shield melee.",
 			Image = "AmalgamJavlokMagazineWarpMod.png",
 			Incompatible = { "Magazine Warp", "Flawed Magazine Warp", "Primed Magazine Warp" },
 			IncompatibilityTags = { "SENTINEL_WEAPON", "POWER_WEAPON" },
@@ -2048,6 +2881,7 @@ local modData = {
 			BaseDrain = 6,
 			Class = "Amalgam",
 			Description = "+85% Critical Damage\r\n+60% Heavy Attack Wind Up Speed",
+			DescriptionPlain = "Increases Critical Damage and Heavy Attack Wind Up Speed",
 			Image = "AmalgamOrganShatterMod.png",
 			Incompatible = { "Organ Shatter", "Flawed Organ Shatter" },
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON", "POWER_WEAPON" },
@@ -2070,6 +2904,7 @@ local modData = {
 			BaseDrain = 6,
 			Class = "Amalgam",
 			Description = "+187% Critical Chance (x2 for Heavy Attacks)\r\n+20% Reload Speed on Shotguns+100% Gore Chance",
+			DescriptionPlain = "Increases Critical Chance, Shotgun Reload Speed, and Gore Chance",
 			Image = "AmalgamRipkasTrueSteelMod.png",
 			Incompatible = { "True Steel", "Galvanized Steel", "Sacrificial Steel", "Flawed True Steel" },
 			IncompatibilityTags = { "SENTINEL_WEAPON", "POWER_WEAPON" },
@@ -2092,6 +2927,7 @@ local modData = {
 			BaseDrain = 6,
 			Class = "Amalgam",
 			Description = "+155% Damage\r\n+25% Sprint Speed",
+			DescriptionPlain = "Increases Damage and Sprint Speed",
 			Image = "AmalgamSerrationMod.png",
 			Incompatible = { "Serration", "Higasa Serration", "Flawed Serration", "Spectral Serration" },
 			IncompatibilityTags = { "SENTINEL_WEAPON", "POWER_WEAPON" },
@@ -2114,6 +2950,7 @@ local modData = {
 			BaseDrain = 6,
 			Class = "Amalgam",
 			Description = "+85% Fire Rate\r\n+45% Revive Speed",
+			DescriptionPlain = "Increases Fire Rate and Revive Speed",
 			Image = "AmalgamShotgunBarrageMod.png",
 			Incompatible = { "Shotgun Barrage", "Flawed Shotgun Barrage" },
 			IncompatibilityTags = { "SENTINEL_WEAPON", "POWER_WEAPON" },
@@ -2136,6 +2973,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "When Combo Multiplier reaches 8x, Heavy attacks apply a random Status Effect to enemies hit.\r\n+330% Melee Damage",
+			DescriptionPlain = "Increases Melee Damage. Heavy Attacks at high Combo Multiplier apply a random Status Effect.",
 			Icon = "AmanataPressure.jpg",
 			Image = "AmanataPressureMod.png",
 			Incompatible = { "Pressure Point", "Flawed Pressure Point", "Primed Pressure Point", "Sacrificial Pressure" },
@@ -2154,6 +2992,7 @@ local modData = {
 		Ambush = {
 			BaseDrain = 6,
 			Description = "When Ghost invisibility is broken, Shade's owner is granted +240% Weapon Damage for 3s.",
+			DescriptionPlain = "Breaking Ghost invisibility grants a temporary Weapon Damage buff",
 			Image = "AmbushMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/GhostAugmentCard",
 			Introduced = "23.10",
@@ -2172,6 +3011,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "-50% Zoom",
+			DescriptionPlain = "Reduces Zoom on Rubico",
 			Image = "AmbushOpticsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/RubicoLowZoom",
 			Introduced = "18.5",
@@ -2192,6 +3032,7 @@ local modData = {
 		["Ammo Case"] = {
 			BaseDrain = 2,
 			Description = "Increases Ammo Capacity by 25% and converts Ammo Pickups into ammo for equipped weapons after 2s.",
+			DescriptionPlain = "Increases Ammo Capacity and converts Ammo Pickups for equipped weapons",
 			Image = "AmmoCaseMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/ItemVacum",
 			Introduced = "The Vacuum Within",
@@ -2209,6 +3050,7 @@ local modData = {
 		["Ammo Chain"] = {
 			BaseDrain = 2,
 			Description = "+100% Ammo Maximum",
+			DescriptionPlain = "Increases Maximum Ammo Capacity",
 			Image = "AmmoChainMod.png",
 			Incompatible = { "Primed Ammo Chain" },
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleAmmoMaxMod",
@@ -2228,6 +3070,7 @@ local modData = {
 		["Ammo Drum"] = {
 			BaseDrain = 2,
 			Description = "+90% Ammo Maximum",
+			DescriptionPlain = "Increases Maximum Ammo Capacity",
 			Image = "AmmoDrumMod.png",
 			Incompatible = { "Flawed Ammo Drum" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponAmmoMaxMod",
@@ -2248,6 +3091,7 @@ local modData = {
 		["Ammo Stock"] = {
 			BaseDrain = 2,
 			Description = "+60% Magazine Capacity",
+			DescriptionPlain = "Increases Magazine Capacity",
 			Image = "AmmoStockMod.png",
 			Incompatible = { "Flawed Ammo Stock", "Primed Ammo Stock" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponClipMaxMod",
@@ -2267,6 +3111,7 @@ local modData = {
 		["Anabolic Pollination"] = {
 			BaseDrain = 0,
 			Description = "Release a cloud of spores that persists for 10s increasing Toxin Damage by +100% for 15s.",
+			DescriptionPlain = "Releases a spore cloud that grants bonus Toxin Damage",
 			Image = "AnabolicPollinationMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorBuffSporesPrecept",
 			Introduced = "29",
@@ -2284,6 +3129,7 @@ local modData = {
 		["Anchored Glide"] = {
 			BaseDrain = 2,
 			Description = "Disable Zephyr's reduced airborne gravity. Increase Ability Strength by 15%.",
+			DescriptionPlain = "Disables Zephyr's reduced Gravity passive in exchange for more Ability Strength",
 			Image = "AnchoredGlideMod.png",
 			InternalName = "/Lotus/Powersuits/Tengu/TenguDisablePassiveMod",
 			Introduced = "27.3",
@@ -2302,6 +3148,7 @@ local modData = {
 		},
 		["Ancient Fusion Core (Common)"] = {
 			Description = "Consumed in the fusion process to power up existing Mods.",
+			DescriptionPlain = "Deprecated Fusion material used to upgrade mods",
 			Image = "UncommonAncientFusionCore.png",
 			Introduced = "14.0.9",
 			CodexSecret = false,
@@ -2318,6 +3165,7 @@ local modData = {
 		},
 		["Ancient Fusion Core (Uncommon)"] = {
 			Description = "Consumed in the fusion process to power up existing Mods.",
+			DescriptionPlain = "Deprecated Fusion material used to upgrade mods",
 			Image = "UncommonAncientFusionCore.png",
 			Introduced = "14.0.9",
 			CodexSecret = false,
@@ -2334,6 +3182,7 @@ local modData = {
 		},
 		["Ancient Fusion Core (Rare)"] = {
 			Description = "Consumed in the fusion process to power up existing Mods.",
+			DescriptionPlain = "Deprecated Fusion material used to upgrade mods",
 			Image = "UncommonAncientFusionCore.png",
 			Introduced = "14.0.9",
 			CodexSecret = false,
@@ -2351,6 +3200,7 @@ local modData = {
 		["Anemic Agility"] = {
 			BaseDrain = 4,
 			Description = "+90% Fire Rate\r\n-15% Damage",
+			DescriptionPlain = "Increases Fire Rate at the cost of Damage",
 			Image = "AnemicAgilityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/CorruptedFireRateDamagePistol",
 			Introduced = "15",
@@ -2369,6 +3219,7 @@ local modData = {
 		["Animal Instinct"] = {
 			BaseDrain = 6,
 			Description = "+30m Loot Radar\r\n+18m Enemy Radar",
+			DescriptionPlain = "Adds Loot Radar and Enemy Radar",
 			Image = "AnimalInstinctMod.png",
 			Incompatible = { "Primed Animal Instinct" },
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/SentinelLootRadarEnemyRadarMod",
@@ -2390,6 +3241,7 @@ local modData = {
 			BaseDrain = 4,
 			Conclave = true,
 			Description = "+20 Blast Resistance\r\n-10% Mobility",
+			DescriptionPlain = "PvP Only: Adds Blast Damage Resistance at the cost of Mobility",
 			Image = "Anti-FlakPlatingMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/BlastResist",
 			Introduced = "18.5",
@@ -2408,6 +3260,7 @@ local modData = {
 		["Anti-Grav Array"] = {
 			BaseDrain = 4,
 			Description = "Increase height of owner's jumps by +40%.",
+			DescriptionPlain = "Increases owner's Jump Height",
 			Image = "Anti-GravArrayMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/AntigravDilator",
 			Introduced = "25",
@@ -2425,6 +3278,7 @@ local modData = {
 		["Anti-Grav Grenade"] = {
 			BaseDrain = 2,
 			Description = "A grenade that levitates enemies in a 6m. After 6s afflicted enemies come crashing down, causing  Impact Damage equal to 80% of the damage taken while floating.",
+			DescriptionPlain = "Levitates enemies before slamming them down for Impact Damage",
 			Image = "Anti-GravGrenadeMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetPrecept/MoaLiftBombPrecept",
 			Introduced = "24",
@@ -2444,6 +3298,7 @@ local modData = {
 			Class = "Antivirus",
 			CodexSecret = false,
 			Description = "Digital extremists stand no chance when you have Anti-V on your side",
+			DescriptionPlain = "Used to defeat a Technocyte Coda",
 			Icon = "Anti-V.png",
 			Image = "Anti-VMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Immortal/AntivirusSevenMod",
@@ -2462,6 +3317,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "Immune to Knockdown for an additional +4s after being knocked down.\r\nImmune to Stagger for an additional +4s after being Staggered.",
+			DescriptionPlain = "PvP Only: Extends Knockdown and Stagger immunity after being hit",
 			Image = "AnticipationMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/StaggerImmunityMod",
 			Introduced = "17",
@@ -2481,6 +3337,7 @@ local modData = {
 		["Antimatter Absorb"] = {
 			BaseDrain = 6,
 			Description = "Antimatter Drop Augment: Absorbs enemy bullets within 5m, increasing the power of the explosion from Nova's particle of antimatter.",
+			DescriptionPlain = "Antimatter Drop Augment: Absorbs nearby gunfire to increase explosion's damage",
 			Image = "AntimatterAbsorbMod.png",
 			InternalName = "/Lotus/Powersuits/AntiMatter/AntiMatterDropAugmentCard",
 			Introduced = "15.6",
@@ -2500,6 +3357,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "Antimatter Drop Augment: Creates a fully charged stationary orb that explodes after 6s or within enemy proximity.",
+			DescriptionPlain = "PvP Only: Antimatter Drop Augment: Deploys a charged stationary orb that detonates",
 			Image = "AntimatterMineMod.png",
 			InternalName = "/Lotus/Powersuits/AntiMatter/AntiMatterDropPvPAugmentCard",
 			Introduced = "18.5",
@@ -2518,6 +3376,7 @@ local modData = {
 		Antitoxin = {
 			BaseDrain = 2,
 			Description = "+45% Toxin Resistance",
+			DescriptionPlain = "Increases Toxin Damage Resistance",
 			Image = "AntitoxinMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarDamageResistancePoison",
 			Incompatible = { "Flawed Antitoxin" },
@@ -2538,6 +3397,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = true,
 			Description = "On Hit:\r\nReveals target on Minimap for +6s.",
+			DescriptionPlain = "PvP Only: Damaged targets are temporarily revealed on the minimap",
 			Image = "ApexPredatorMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/MarkTargetRifleMod",
 			Introduced = "16",
@@ -2557,6 +3417,7 @@ local modData = {
 		["Arc Coil"] = {
 			BaseDrain = 2,
 			Description = "Sentinel will zap up to 7 enemies within 10m, dealing 100 Electricity Damage with a 10% Status Chance.",
+			DescriptionPlain = "Periodically zaps nearby enemies with Electricity Damage",
 			Image = "ArcCoilMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/ArcTrap",
 			Introduced = "17.3",
@@ -2574,6 +3435,7 @@ local modData = {
 		["Archgun Ace"] = {
 			BaseDrain = 6,
 			Description = "On Headshot Kill:\r\n+50% Fire/Charge Rate\r\n+100% Reload Speed for 9s",
+			DescriptionPlain = "Headshot kills boost Fire Rate/Charge Rate and Reload Speed",
 			Image = "ArchgunAceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingHeadshotKillAmmoEfficiencyMod",
 			Introduced = "24.2",
@@ -2593,6 +3455,7 @@ local modData = {
 			BaseDrain = 6,
 			Class = "Archon",
 			Description = "+55% Ability Duration\r\nAbilities that inflict a Toxin status effect will also apply a Corrosive status effect.",
+			DescriptionPlain = "Increases Ability Duration. Abilities that apply Toxin Status also apply Corrosive Status",
 			Image = "ArchonContinuityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/Kahl/KahlAvatarAbilityDurationMod",
 			Incompatible = { "Continuity" , "Primed Continuity", "Flawed Continuity" },
@@ -2612,6 +3475,7 @@ local modData = {
 			BaseDrain = 6,
 			Class = "Archon",
 			Description = "+185% Energy Max\r\nEnemies killed by Cold Abilities have 10% chance to drop an Energy Orb. Cooldown: 10s",
+			DescriptionPlain = "Increases Max Energy. Cold Damage Ability kills can drop Energy Orbs",
 			Image = "ArchonFlowMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/Kahl/KahlAvatarPowerMaxMod",
 			Incompatible = { "Flow" , "Primed Flow", "Flawed Flow" },
@@ -2631,6 +3495,7 @@ local modData = {
 			BaseDrain = 6,
 			Class = "Archon",
 			Description = "+30% Ability Strength\r\nRestoring health with abilities grants +30% Ability Strength for 10s.",
+			DescriptionPlain = "Increases Ability Strength. Healing Abilities grants extra Ability Strength",
 			Image = "ArchonIntensifyMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/Kahl/KahlAvatarAbilityStrengthMod",
 			Incompatible = { "Intensify" , "Umbral Intensify" , "Flawed Intensify" ,"Precision Intensify" },
@@ -2646,10 +3511,40 @@ local modData = {
 			Type = "Warframe",
 			UpgradeTypes = { "AVATAR_ABILITY_STRENGTH" }
 		},
+		["Archgun Riven Mod"] = {
+			BaseDrain = 0,
+			Class = "Riven",
+			CodexSecret = true,
+			Description = "You will need to prove yourself before I reveal the beauty within this work.",
+			DescriptionPlain = "Veiled Riven Mod with randomized unlock challenge",
+			Icon = "ArchgunRivenMod.png",
+			Image = "ArchgunRivenMod.png",
+			Incompatible = {
+				"Rifle Riven Mod",
+				"Shotgun Riven Mod",
+				"Pistol Riven Mod",
+				"Melee Riven Mod",
+				"Zaw Riven Mod",
+				"Kitgun Riven Mod",
+				"Archgun Riven Mod",
+				"Companion Weapon Riven Mod" 
+			},
+			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusArchgunRandomModRare",
+			Introduced = "24.8",
+			Link = "Riven Mods",
+			MaxRank = 0,
+			Name = "Archgun Riven Mod",
+			Polarity = "Universal",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = true,
+			Type = "Archgun" 
+		},
 		["Archon Stretch"] = {
 			BaseDrain = 6,
 			Class = "Archon",
 			Description = "+45% Ability Range\r\nAbilities that deal Electricity Damage restore +2 Energy/s over 5s.",
+			DescriptionPlain = "Increases Ability Range. Electricity Damage Abilities regenerate Energy",
 			Image = "ArchonStretchMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/Kahl/KahlAvatarAbilityRangeMod",
 			Incompatible = { "Stretch", "Flawed Stretch" },
@@ -2669,6 +3564,7 @@ local modData = {
 			BaseDrain = 6,
 			Class = "Archon",
 			Description = "+100% Health\r\nStatus Effects from abilities that deal Heat Damage will be applied twice.",
+			DescriptionPlain = "Increases Health. Heat Damage Abilities apply Status Effects twice",
 			Image = "ArchonVitalityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/Kahl/KahlAvatarHealthMaxMod",
 			Incompatible = { "Vitality" , "Umbral Vitality", "Flawed Vitality", "Parasitic Vitality", "Regenerating Vitality" },
@@ -2689,6 +3585,7 @@ local modData = {
 			CompatibilityTags = { "POLEARMS_STANCE" },
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Conclave Polearm Stance",
 			Image = "ArgentScourgeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPPolearmStanceOne",
 			Introduced = "Specters of the Rail",
@@ -2706,6 +3603,7 @@ local modData = {
 		["Argon Plating"] = {
 			BaseDrain = 4,
 			Description = "+100% Armor",
+			DescriptionPlain = "Increases Armor",
 			Image = "ArgonPlatingMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingSuitArmourMod",
 			Introduced = "15",
@@ -2724,6 +3622,7 @@ local modData = {
 		["Argon Scope"] = {
 			BaseDrain = 2,
 			Description = "On Weak Point Hit:\r\n+135% Critical Chance when Aiming for 9s",
+			DescriptionPlain = "Weak Point hits grant temporary Critical Chance while Aiming",
 			Image = "ArgonScopeMod.png",
 			Incompatible = { "Galvanized Scope" },
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -2745,6 +3644,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "+20% Damage Resistance during Bullet Jump\r\n-10% Mobility",
+			DescriptionPlain = "PvP Only: Adds Bullet Jump Damage Resistance at the cost of Mobility",
 			Image = "ArmoredAcrobaticsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/DamageResistanceLessMobility",
 			Introduced = "18.2",
@@ -2763,6 +3663,7 @@ local modData = {
 		["Armored Agility"] = {
 			BaseDrain = 6,
 			Description = "+15% Sprint Speed\r\n+40% Armor",
+			DescriptionPlain = "Increases Sprint Speed and Armor",
 			Image = "ArmoredAgilityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/DualStat/RunSpeedArmorMod",
 			Introduced = "16.10.1",
@@ -2782,6 +3683,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "+40% Damage Resistance while Dodging\r\n-10% Mobility",
+			DescriptionPlain = "Adds Damage Resistance while Dodging at the cost of Mobility",
 			Image = "ArmoredEvadeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/DamageResistanceLessSlide",
 			Introduced = "18.2",
@@ -2801,6 +3703,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "+50% Damage Resistance when knocked down\r\n-20% Slide",
+			DescriptionPlain = "Adds Damage Resistance when knocked down at the cost of Slide distance",
 			Image = "ArmoredRecoveryMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/RagdollImmunityMod",
 			Introduced = "18.2",
@@ -2820,6 +3723,7 @@ local modData = {
 		["Arrow Mutation"] = {
 			BaseDrain = 2,
 			Description = "Converts Secondary ammo pickups to 50% of Ammo Pick Up.",
+			DescriptionPlain = "Converts Secondary Ammo Pickups into Bow Ammo",
 			Image = "ArrowMutationMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponBowConvertAmmoMod",
 			Introduced = "9.3",
@@ -2839,6 +3743,7 @@ local modData = {
 		["Artillery Cheap Shot"] = {
 			BaseDrain = 2,
 			Description = "Forward Artillery has a +60% chance to not consume Dome Charges",
+			DescriptionPlain = "Chance for Forward Artillery not to consume Dome Charges",
 			Image = "ArtilleryCheapShotMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Gunnery/ZektiFreeSuperWeaponAmmo",
 			Introduced = "27.4",
@@ -2856,6 +3761,7 @@ local modData = {
 		["Assault Mode"] = {
 			BaseDrain = 0,
 			Description = "Sentinel will attack the first visible enemy within 30m.",
+			DescriptionPlain = "Sentinel attacks nearby visible enemies",
 			Image = "AssaultModeMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/SentinelAttack",
 			Introduced = "24",
@@ -2875,6 +3781,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "The companion will prioritize Eximus and other high-ranking enemies. +300% Overguard Damage",
+			DescriptionPlain = "Companion prioritizes Eximus and high-value targets and deals bonus Overguard damage",
 			Icon = "AssassinPosture.jpg",
 			Image = "AssassinPostureMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastVIPStance",
@@ -2891,6 +3798,7 @@ local modData = {
 		Assimilate = {
 			BaseDrain = 6,
 			Description = "Absorb Augment: Nyx can use weapons during Absorb and its duration is infinite, but it consumes 6.5  Energy/s and its area of effect is halved.",
+			DescriptionPlain = "Absorb Augment: Allows weapon use and infinite duration with draining Energy and halved radius",
 			Image = "AssimilateMod.png",
 			Incompatible = { "Singularity" },
 			InternalName = "/Lotus/Powersuits/Jade/SelfBulletAttractorAugmentCard",
@@ -2910,6 +3818,7 @@ local modData = {
 		["Astral Autopsy"] = {
 			BaseDrain = 10,
 			Description = "Fatal strikes against an enemy also perform a Codex Scan. Scans require an equipped Codex Scanner and an available charge.",
+			DescriptionPlain = "Archmelee kills perform a Codex Scan",
 			Image = "AstralAutopsyMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingMeleeScanOnKillMod",
 			Introduced = "19.8",
@@ -2928,6 +3837,7 @@ local modData = {
 		["Astral Bond"] = {
 			BaseDrain = 2,
 			Description = "Damage dealt by Operator or Drifter grants 60% damage and 30% Void Damage to your Companion's attacks for 10s. Companion Void Damage adds +30% Amp and Energy Efficiency to Operator or Drifter for 5s.",
+			DescriptionPlain = "Operator/Drifter damage buffs Companion damage and adds Void Damage; Companion Void Damage buffs Operator/Drifter Amp Damage and Energy Efficiency",
 			Image = "AstralBondMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/VoidVinculum",
 			Introduced = "34",
@@ -2945,6 +3855,7 @@ local modData = {
 		["Astral Slash"] = {
 			BaseDrain = 2,
 			Description = "+90% Slash",
+			DescriptionPlain = "Increases Slash Damage",
 			Image = "AstralSlashMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingDualStatSlashStatusMeleeMod",
 			Introduced = "Specters of the Rail",
@@ -2964,6 +3875,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "GLAIVES_STANCE" },
 			Description = "Orbiting slashes and lashing strikes.",
+			DescriptionPlain = "Glaive Stance with orbiting slashes",
 			Image = "AstralTwilightMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/GlaiveCmbTwoMeleeTree",
 			Introduced = "15.11",
@@ -2982,6 +3894,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "NUNCHAKU_STANCE" },
 			Description = "Rapid strikes, deceptive movements.",
+			DescriptionPlain = "Nunchaku Stance with rapid strikes",
 			Image = "AtlantisVulcanMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/NunchakuCmbOneMeleeTree",
 			Introduced = "17.4",
@@ -3000,6 +3913,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Radiation\r\n+40% Magazine Capacity",
+			DescriptionPlain = "Increases Radiation Damage and Magazine Capacity",
 			Icon = "AtomicFallout.png",
 			Image = "AtomicFalloutMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/RadiationClipShotgunMod",
@@ -3017,6 +3931,7 @@ local modData = {
 		["Auger Strike"] = {
 			BaseDrain = 6,
 			Description = "+120% Puncture",
+			DescriptionPlain = "Increases Puncture Damage",
 			Image = "AugerStrikeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponEventPunctureDamageMod",
 			Introduced = "15.5",
@@ -3035,6 +3950,7 @@ local modData = {
 		["Augur Accord"] = {
 			BaseDrain = 2,
 			Description = "+70% Shield Capacity",
+			DescriptionPlain = "Increases Shield Capacity (Augur Set: Restores Shields based on Energy spent)",
 			Image = "AugurAccordMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Augur/WarframeAugurAccordMod",
 			Introduced = "22",
@@ -3054,6 +3970,7 @@ local modData = {
 		["Augur Message"] = {
 			BaseDrain = 2,
 			Description = "+24% Ability Duration",
+			DescriptionPlain = "Increases Ability Duration (Augur Set: Restores Shields based on Energy spent)",
 			Image = "AugurMessageMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Augur/WarframeAugurMessageMod",
 			Introduced = "22",
@@ -3073,6 +3990,7 @@ local modData = {
 		["Augur Pact"] = {
 			BaseDrain = 2,
 			Description = "+90% Damage",
+			DescriptionPlain = "Increases Damage (Augur Set: Restores Shields based on Energy spent)",
 			Image = "AugurPactMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Augur/SecondaryAugurPactMod",
 			Introduced = "22",
@@ -3092,6 +4010,7 @@ local modData = {
 		["Augur Reach"] = {
 			BaseDrain = 2,
 			Description = "+30% Ability Range",
+			DescriptionPlain = "Increases Ability Range (Augur Set: Restores Shields based on Energy spent)",
 			Image = "AugurReachMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Augur/WarframeAugurReachMod",
 			Introduced = "22",
@@ -3111,6 +4030,7 @@ local modData = {
 		["Augur Secrets"] = {
 			BaseDrain = 2,
 			Description = "+24% Ability Strength",
+			DescriptionPlain = "Increases Ability Strength (Augur Set: Restores Shields based on Energy spent)",
 			Image = "AugurSecretsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Augur/WarframeAugurSecretsMod",
 			Introduced = "22",
@@ -3130,6 +4050,7 @@ local modData = {
 		["Augur Seeker"] = {
 			BaseDrain = 2,
 			Description = "+90% Status Duration",
+			DescriptionPlain = "Increases Status Duration (Augur Set: Restores Shields based on Energy spent)",
 			Image = "AugurSeekerMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Augur/SecondaryAugurSeekerMod",
 			Introduced = "22",
@@ -3149,6 +4070,7 @@ local modData = {
 		["Auto Breach"] = {
 			BaseDrain = 0,
 			Description = "+30% chance to auto complete Hacking",
+			DescriptionPlain = "Chance to auto-complete Hacking minigame",
 			Image = "AutoBreachMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Cipher/AutoHackMod",
 			Introduced = "26",
@@ -3167,6 +4089,7 @@ local modData = {
 		["Auto Omni"] = {
 			BaseDrain = 2,
 			Description = "Nautilus has 100% chance to repair nearby Railjack hull damages and extinguishes fires on Railjack. Cooldown: 20s.",
+			DescriptionPlain = "Periodically repairs Railjack hull breaches and extinguishes fires",
 			Image = "AutoOmniMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/RepairShip",
 			Introduced = "29.10",
@@ -3184,6 +4107,7 @@ local modData = {
 		["Automatic Trigger"] = {
 			BaseDrain = 10,
 			Description = "+60% Fire Rate",
+			DescriptionPlain = "Increases Fire Rate",
 			Image = "AutomaticTriggerMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleFireRateMod",
 			Introduced = "15",
@@ -3202,6 +4126,7 @@ local modData = {
 		["Auxiliary Power"] = {
 			BaseDrain = 6,
 			Description = "+100% Energy Max",
+			DescriptionPlain = "Increases Maximum Energy",
 			Image = "AuxiliaryPowerMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingSuitPowerMaxMod",
 			Introduced = "15",
@@ -3220,6 +4145,7 @@ local modData = {
 		["Avenging Truth"] = {
 			BaseDrain = 4,
 			Description = "Blocking absorbs 50% of incoming damage, stored as Extra Damage for the next charge attack.\r\n+1 'Truth'",
+			DescriptionPlain = "Blocking stores damage for the next Heavy Attack. Grants Syndicate Radial Effect",
 			Image = "AvengingTruthMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/SilvaAegisMod",
 			Introduced = "20.4",
@@ -3239,6 +4165,7 @@ local modData = {
 		Aviator = {
 			BaseDrain = 4,
 			Description = "Reduced damage by 40% while airborne",
+			DescriptionPlain = "Grants Damage Reduction while airborne",
 			Image = "AviatorMod.png",
 			Incompatible = { "Ironclad Flight" },
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarDamageReductionInAir",
@@ -3259,6 +4186,7 @@ local modData = {
 		["Axios Javelineers"] = {
 			BaseDrain = 6,
 			Description = "Axios Javelin Augment: A pair of Styanax Specters spawn to throw javelins, creating vortexes on impact. Impale an enemy to increase vortex duration by 5s.",
+			DescriptionPlain = "Axios Javelin Augment: Summons specters that throw vortex-creating javelins",
 			Image = "AxiosJavelineersMod.png",
 			InternalName = "/Lotus/Powersuits/Hoplite/HopliteImpaleAugmentCard",
 			Introduced = "35.5",
@@ -3274,11 +4202,13 @@ local modData = {
 			Transmutable = false,
 			Type = "Styanax" 
 		},
+		-- B
 		["Balanced Posture"] = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Conclave = false,
 			Description = "The companion acts freely as they see fit. Staggers enemies within 2m while moving.",
+			DescriptionPlain = "Neutral Beast Stance that staggers nearby enemies while moving",
 			Icon = "BalancedPosture.png",
 			Image = "BalancedPostureMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastNeutralStance",
@@ -3295,6 +4225,7 @@ local modData = {
 		["Balefire Surge"] = {
 			BaseDrain = 6,
 			Description = "Balefire Augment: Fully charged direct hits restore 250 Shield to Hildryn. Impact with Nullifier Shields will destroy them and restore 750 Shield.",
+			DescriptionPlain = "Balefire Augment: Charged hits restore Shields and break Nullifier bubbles",
 			Image = "BalefireSurgeMod.png",
 			InternalName = "/Lotus/Powersuits/IronFrame/IronFrameBlastAugmentCard",
 			Introduced = "27.1",
@@ -3313,6 +4244,7 @@ local modData = {
 		["Ballista Measure"] = {
 			BaseDrain = 6,
 			Description = "+20% Range",
+			DescriptionPlain = "Increases Range",
 			Image = "BallistaMeasureMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleRangeMod",
 			Introduced = "27.4",
@@ -3331,6 +4263,7 @@ local modData = {
 		["Ballistic Bullseye"] = {
 			BaseDrain = 6,
 			Description = "Ballistic Battery Augment: The shot gains a +50% Final Critical Chance bonus, based on the amount charged.",
+			DescriptionPlain = "Ballistic Battery Augment: Adds Final Critical Chance based stored damage",
 			Image = "BallisticBullseyeMod.png",
 			InternalName = "/Lotus/Powersuits/Cowgirl/BallisticBatteryAugmentCard",
 			Introduced = "15.6",
@@ -3349,6 +4282,7 @@ local modData = {
 		["Bane of Corpus"] = {
 			BaseDrain = 4,
 			Description = "x1.3 Damage to Corpus",
+			DescriptionPlain = "Increases Damage against Corpus Faction",
 			Image = "BaneofCorpusMod.png",
 			Incompatible = { "Primed Bane of Corpus", "Flawed Bane of Corpus" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponFactionDamageCorpus",
@@ -3368,6 +4302,7 @@ local modData = {
 		["Bane of Orokin"] = {
 			BaseDrain = 4,
 			Description = "x1.3 Damage to Orokin",
+			DescriptionPlain = "Increases Damage against Orokin Faction",
 			Image = "BaneofOrokinMod.png",
 			Incompatible = { "Primed Bane of Orokin" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponFactionDamageCorrupted",
@@ -3387,6 +4322,7 @@ local modData = {
 		["Bane of Grineer"] = {
 			BaseDrain = 4,
 			Description = "x1.3 Damage to Grineer",
+			DescriptionPlain = "Increases Damage against Grineer Faction",
 			Image = "BaneofGrineerMod.png",
 			Incompatible = { "Primed Bane of Grineer", "Flawed Bane of Grineer" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponFactionDamageGrineer",
@@ -3406,6 +4342,7 @@ local modData = {
 		["Bane of Infested"] = {
 			BaseDrain = 4,
 			Description = "x1.3 Damage to Infested",
+			DescriptionPlain = "Increases Damage against Infested Faction",
 			Image = "BaneofInfestedMod.png",
 			Incompatible = { "Primed Bane of Infested", "Flawed Bane of Infested" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponFactionDamageInfested",
@@ -3426,6 +4363,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "x1.3 Damage to Murmur",
+			DescriptionPlain = "Increases Damage against The Murmur Faction",
 			Icon = "BaneofTheMurmur.png",
 			Image = "BaneofTheMurmurMod.png",
 			Incompatible = { "Primed Bane of The Murmur" },
@@ -3444,6 +4382,7 @@ local modData = {
 		["Barrel Diffusion"] = {
 			BaseDrain = 4,
 			Description = "+120% Multishot",
+			DescriptionPlain = "Increases Multishot",
 			Image = "BarrelDiffusionMod.png",
 			Incompatible = { "Flawed Barrel Diffusion", "Amalgam Barrel Diffusion", "Galvanized Diffusion" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponFireIterationsMod",
@@ -3464,6 +4403,7 @@ local modData = {
 		["Battering Maneuver"] = {
 			BaseDrain = 4,
 			Description = "+18% to Bullet Jump\r\n+18% Aim Glide/Wall Latch Duration\r\n+60% Impact on Bullet Jump",
+			DescriptionPlain = "Boosts Bullet Jump, Aim Glide/Wall Latch duration, and Bullet Jump Impact Damage",
 			Image = "BatteringManeuverMod.png",
 			Incompatible = {
 				"Mobilize",
@@ -3493,6 +4433,7 @@ local modData = {
 		["Battle Forge"] = {
 			BaseDrain = 0,
 			Description = "Reduce Forge Cooldown by 100s\r\nCooldown: 480s",
+			DescriptionPlain = "Reduces Railjack forge cooldown",
 			Image = "BattleForgeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Tactical/CrewShipBattleCraftingAbilityCard",
 			Introduced = "27.0",
@@ -3510,6 +4451,7 @@ local modData = {
 		["Battle Stations"] = {
 			BaseDrain = 0,
 			Description = "Boost Turret Damage by 65% for 26s\r\nCooldown: 240s",
+			DescriptionPlain = "Temporarily boosts Railjack turret damage",
 			Image = "BattleStationsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Tactical/CrewShipQuadDamageAbilityCard",
 			Introduced = "27.0",
@@ -3527,6 +4469,7 @@ local modData = {
 		["Beguiling Lantern"] = {
 			BaseDrain = 6,
 			Description = "Lantern Augment: Attracted enemies take 100% more Weapon Damage.",
+			DescriptionPlain = "Lantern Augment: Attracted enemies take increased Weapon Damage",
 			Image = "BeguilingLanternMod.png",
 			InternalName = "/Lotus/Powersuits/Fairy/FairyLightAugmentCard",
 			Introduced = "20.2",
@@ -3546,7 +4489,8 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Conclave = false,
-			Description = "Melee attacks knock down enemies and apply +4 Impact Status Effects",
+			Description = "Companion Melee attacks knock down enemies and apply +4 Impact Status Effects",
+			DescriptionPlain = "Melee attacks knock down enemies and apply Impact Status stacks",
 			Icon = "BellRinger.jpg",
 			Image = "BellRingerMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastKnockdownWeaponMod",
@@ -3563,6 +4507,7 @@ local modData = {
 		["Berserker Fury"] = {
 			BaseDrain = 4,
 			Description = "On Melee Kill:\r\n+35% Attack Speed for 10s. Stacks up to 2x.",
+			DescriptionPlain = "Melee kills grant stacking Attack Speed",
 			Image = "BerserkerFuryMod.png",
 			Incompatible = { "Flawed Berserker Fury", "Fury", "Flawed Fury", "Primed Fury" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponCritFireRateBonusMod",
@@ -3583,6 +4528,7 @@ local modData = {
 		["Bhisaj-Bal"] = {
 			BaseDrain = 2,
 			Description = "Restore 300 Health for every 3 Status effects.\r\n+90% Status Chance",
+			DescriptionPlain = "Restores Health every 3 Status Effects applied by Paris Prime and increases Status Chance",
 			Image = "Bhisaj-BalMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/ParisHealOnStatusMod",
 			Introduced = "29",
@@ -3604,6 +4550,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = false,
 			Description = "On Weak Point Kill:\r\n+150% Viral and Magnetic Damage and Status Chance for 15s",
+			DescriptionPlain = "Weak Point kills grant Viral Damage, Magnetic Damage, and Status Chance bonuses",
 			Icon = "BioticRounds.png",
 			Image = "BioticRoundsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Nightwave/NightwaveTC2024AK47AugmentMod",
@@ -3622,6 +4569,7 @@ local modData = {
 		Bite = {
 			BaseDrain = 6,
 			Description = "+330% Critical Chance\r\n+220% Critical Damage",
+			DescriptionPlain = "Increases Critical Chance and Critical Damage",
 			Image = "BiteMod.png",
 			IncompatibilityTags = { "SENTINEL_MOD", "MOA_MOD" },
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowCritMod",
@@ -3641,6 +4589,7 @@ local modData = {
 		["Biting Frost"] = {
 			BaseDrain = 6,
 			Description = "Frost gains +200% Critical Chance and +200% Critical Damage against frozen enemies.",
+			DescriptionPlain = "Grants bonus Critical Chance and Critical Damage against frozen enemies",
 			Image = "BitingFrostMod.png",
 			InternalName = "/Lotus/Powersuits/Frost/FrostPassiveAugmentCard",
 			Introduced = "31.1",
@@ -3661,6 +4610,7 @@ local modData = {
 			CompatibilityTags = { "DUAL_DAGGERS_STANCE" },
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Dual Daggers Stance",
 			Image = "BitingPiranhaMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPDualDaggersStanceOne",
 			Introduced = "Specters of the Rail",
@@ -3678,6 +4628,7 @@ local modData = {
 		["Blackout Pulse"] = {
 			BaseDrain = 0,
 			Description = "Electro-Magnetic Pulse that damages enemies and disables them temporarily.",
+			DescriptionPlain = "Launch a Railjack EMP pulse that deals Electricity Damage and disables enemies",
 			Image = "BlackoutPulseMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipEMPAbilityCard",
 			Introduced = "27.0",
@@ -3695,6 +4646,7 @@ local modData = {
 		["Blade of Truth"] = {
 			BaseDrain = 4,
 			Description = "+100% Melee Damage\r\n+1 'Truth'",
+			DescriptionPlain = "Increases Melee Damage. Grants Syndicate Radial Effect",
 			Image = "BladeofTruthMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/JawSwordMod",
 			Introduced = "15",
@@ -3715,6 +4667,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Stance: Project fierce Shadow Clones of Ash upon groups of distant enemies. Join the fray using Teleport. The Shadow Clones can be upgraded with mods.",
+			DescriptionPlain = "Exalted Stance with Shadow Clones",
 			Icon = "BladeStormModx256.png",
 			Image = "BladeStormStanceMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/NinjaStormMeleeTree",
@@ -3732,6 +4685,7 @@ local modData = {
 		["Bladed Rounds"] = {
 			BaseDrain = 4,
 			Description = "On Kill:\r\n+120% Critical Damage when Aiming for 9s",
+			DescriptionPlain = "Kills grant temporary Critical Damage bonus while Aiming",
 			Image = "BladedRoundsMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/CritDamageWhileAimingRifleMod",
@@ -3751,6 +4705,7 @@ local modData = {
 		["Blast Shield"] = {
 			BaseDrain = 2,
 			Description = "Overshields increased by +3000. Leap at an enemy within 10m dealing 30 Impact Damage and knocking down other enemies within 5m and resets Overshields.",
+			DescriptionPlain = "Increases Overshields. MOA can perform a leaping slam to knock down enemies and refill Overshields",
 			Image = "BlastShieldMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetPrecept/MoaChargePrecept",
 			Introduced = "28",
@@ -3768,6 +4723,7 @@ local modData = {
 		Blaze = {
 			BaseDrain = 6,
 			Description = "+60% Damage\r\n+60% Heat",
+			DescriptionPlain = "Increases Damage and adds Heat Damage",
 			Image = "BlazeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/BlazeMod",
 			Introduced = "9",
@@ -3787,6 +4743,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Glory On High Augment: Glory on High kills add 10% Melee Heat Damage for 25s after Glory ends, using Melee ends it immediately. While Blazing Glory is active Melee kills while buffed increase Glory's Fire Rate by 10%.",
+			DescriptionPlain = "Glory On High Augment: Converts kills into Heat Damage buffs and increases Fire Rate",
 			Icon = "BlazingGlory.jpg",
 			Image = "BlazingGloryMod.png",
 			InternalName = "/Lotus/Powersuits/Choir/ChoirEruptAugmentCard",
@@ -3803,6 +4760,7 @@ local modData = {
 		["Blazing Pillage"] = {
 			BaseDrain = 6,
 			Description = "Pillage Augment: Enemies affected by Haven will be set ablaze for 200 Heat Damage and restore 50 additional Shields to Hildryn.",
+			DescriptionPlain = "Pillage Augment: Haven targets are inflicted Heat Damage and Hildryn restores extra Shields",
 			Image = "BlazingPillageMod.png",
 			InternalName = "/Lotus/Powersuits/IronFrame/IronFrameStripAugmentCard",
 			Introduced = "27.3.14",
@@ -3821,6 +4779,7 @@ local modData = {
 		["Blazing Steel"] = {
 			BaseDrain = 4,
 			Description = "+120% Heat",
+			DescriptionPlain = "Adds Heat Damage",
 			Image = "BlazingSteelMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponFireDamageMod",
 			Introduced = "15",
@@ -3839,6 +4798,7 @@ local modData = {
 		["Bleeding Edge"] = {
 			BaseDrain = 4,
 			Description = "+110% Critical Damage",
+			DescriptionPlain = "Increases Critical Damage",
 			Image = "BleedingEdgeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingMeleeCritDamageMod",
 			Introduced = "15",
@@ -3858,6 +4818,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "POLEARMS_STANCE" },
 			Description = "A blend of strong and rapid strikes with leaping combos.",
+			DescriptionPlain = "Polearm Stance with leaping combos",
 			Image = "BleedingWillowMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/PolearmCmbTwoMeleeTree",
 			Introduced = "13",
@@ -3875,6 +4836,7 @@ local modData = {
 		["Blending Talons"] = {
 			BaseDrain = 6,
 			Description = "Seeking Talons Augment: Tap to perform a 9m AoE around Garuda. Garuda's Talons gain 100% additional Combo Count Chance when hitting targets affected by Slash Status.",
+			DescriptionPlain = "Seeking Talons Augment: Adds an AoE pulse and extra Combo Count Chance on targets with Slash Status",
 			Image = "BlendingTalonsMod.png",
 			InternalName = "/Lotus/Powersuits/Garuda/GarudaUnstoppableAugmentCard",
 			Introduced = "29.5",
@@ -3894,6 +4856,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "NIKANAS_STANCE" },
 			Description = "Reverse grip style emphasizing slashing and impaling strikes.",
+			DescriptionPlain = "Nikana Stance with reverse-grip strikes",
 			Image = "BlindJusticeMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/KatanaCmbThreeMeleeTree",
 			Introduced = "14.10",
@@ -3911,6 +4874,7 @@ local modData = {
 		["Blind Rage"] = {
 			BaseDrain = 6,
 			Description = "+99% Ability Strength\r\n-55% Ability Efficiency",
+			DescriptionPlain = "Increases Ability Strength at the cost of Ability Efficiency",
 			Image = "BlindRageMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/DualStat/CorruptedPowerEfficiencyWarframe",
 			Introduced = "10.3",
@@ -3931,6 +4895,7 @@ local modData = {
 			Conclave = true,
 			CompatibilityTags = { "PROJECTILE" },
 			Description = "+40% Projectile Speed\r\n-4% Accuracy",
+			DescriptionPlain = "PvP Only: Increases Projectile Speed at the cost of Accuracy",
 			Image = "BlindShotMod.png",
 			IncompatibilityTags = { "AOE", "SECONDARYSHOTGUN" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Pistol/HigherVelocityLessAccuratePistolMod",
@@ -3950,6 +4915,7 @@ local modData = {
 		["Blinding Reave"] = {
 			BaseDrain = 6,
 			Description = "Reave Augment: Reave gains +40% range and enemies are blinded by its fog for 10s.",
+			DescriptionPlain = "Reave Augment: Expands Range and blinds enemies",
 			Image = "BlindingReaveMod.png",
 			InternalName = "/Lotus/Powersuits/Revenant/RevenantAfflictionAugmentCard",
 			Introduced = "24.7",
@@ -3968,6 +4934,7 @@ local modData = {
 		["Blood For Ammo"] = {
 			BaseDrain = 0,
 			Description = "Mercy Kill refills Primary and Secondary Magazine by 100%",
+			DescriptionPlain = "Mercy Kills refill Primary and Secondary magazines",
 			Image = "BloodForAmmoMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionAmmoMod",
 			Introduced = "26",
@@ -3985,6 +4952,7 @@ local modData = {
 		["Blood For Energy"] = {
 			BaseDrain = 0,
 			Description = "50% chance to drop an Energy Orb on Mercy",
+			DescriptionPlain = "Grants a chance to drop an Energy Orb on Mercy Kill",
 			Image = "BloodForEnergyMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionEnergyDropMod",
 			Introduced = "26",
@@ -4002,6 +4970,7 @@ local modData = {
 		["Blood For Life"] = {
 			BaseDrain = 0,
 			Description = "100% chance to drop a Health Orb on Mercy",
+			DescriptionPlain = "Grants a chance to drop a Health Orb on Mercy Kill",
 			Image = "BloodForLifeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionHealthDropMod",
 			Introduced = "26",
@@ -4019,6 +4988,7 @@ local modData = {
 		["Blood Forge"] = {
 			BaseDrain = 6,
 			Description = "Bloodletting Augment: Garuda's equipped weapon is reloaded up to 100%.",
+			DescriptionPlain = "Bloodletting Augment: Reloads the equipped weapon",
 			Image = "BloodForgeMod.png",
 			InternalName = "/Lotus/Powersuits/Garuda/GarudaBloodAugmentCard",
 			Introduced = "27.1",
@@ -4038,6 +5008,7 @@ local modData = {
 		["Blood Rush"] = {
 			BaseDrain = 4,
 			Description = "+40% Critical Chance stacks with Combo Multiplier",
+			DescriptionPlain = "Critical Chance scales with Combo Multiplier",
 			Image = "BloodRushMod.png",
 			IncompatibilityTags = { "POWER_WEAPON", "SENTINEL_WEAPON", "HOUND_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/Event/ComboCritChanceMod",
@@ -4059,6 +5030,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "100 health stolen each hit per stack of Slash.",
+			DescriptionPlain = "Steals Health per hit based on Slash Status stacks",
 			Icon = "Bloodthirst.jpg",
 			Image = "BloodthirstMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastDrainingBiteMod",
@@ -4075,6 +5047,7 @@ local modData = {
 		Blunderbuss = {
 			BaseDrain = 4,
 			Description = "+90% Critical Chance",
+			DescriptionPlain = "Increases Critical Chance",
 			Image = "BlunderbussMod.png",
 			Incompatible = { "Flawed Blunderbuss", "Critical Deceleration" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponCritChanceMod",
@@ -4094,6 +5067,7 @@ local modData = {
 		["Body Count"] = {
 			BaseDrain = 4,
 			Description = "+12s Combo Duration",
+			DescriptionPlain = "Increases Melee Combo Duration",
 			Image = "BodyCountMod.png",
 			Incompatible = { "Amalgam Furax Body Count" },
 			IncompatibilityTags = { "POWER_WEAPON", "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -4114,6 +5088,7 @@ local modData = {
 		["Bomb The Landin'"] = {
 			BaseDrain = 6,
 			Description = "Tap and hold Grind in the air to execute a 20m radius Slam Shockwave that deals 300 damage.",
+			DescriptionPlain = "K-Drive air grinding triggers a slamming shockwave",
 			Image = "BombTheLandin'Mod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Hoverboard/HBGrindSlamMod",
 			Introduced = "29",
@@ -4131,6 +5106,7 @@ local modData = {
 		Bore = {
 			BaseDrain = 6,
 			Description = "+120% Puncture",
+			DescriptionPlain = "Increases Puncture Damage",
 			Image = "BoreMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponEventPunctureDamageMod",
 			Introduced = "15.5",
@@ -4151,6 +5127,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "-75% Gravity while Aim Gliding\r\n+60% Aim Glide/Wall Latch Duration",
+			DescriptionPlain = "Reduces Aim Gliding gravity and extends glide/latch duration (Boreal Set: Grants Damage Reduction while airborne)",
 			Icon = "Boreal'sAnguish.png",
 			Image = "Boreal'sAnguishMod.png",
 			Incompatible = { "Amar's Anguish", "Nira's Anguish" },
@@ -4175,6 +5152,7 @@ local modData = {
 			CompatibilityTags = { "POLEARMS_STANCE" },
 			Conclave = false,
 			Description = "+90% Melee Damage\r\n+60% Status Damage",
+			DescriptionPlain = "Increases Melee Damage and Status Damage (Boreal Set: Grants Damage Reduction while airborne)",
 			Icon = "Boreal'sContempt.png",
 			Image = "Boreal'sContemptMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -4198,6 +5176,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+65% Shield Capacity\r\n+15% Ability Efficiency",
+			DescriptionPlain = "Increases Shield Capacity and Ability Efficiency (Boreal Set: Grants Damage Reduction while airborne)",
 			Icon = "Boreal'sHatred.png",
 			Image = "Boreal'sHatredMod.png",
 			Incompatible = { "Amar's Hatred", "Nira's Hatred" },
@@ -4219,6 +5198,7 @@ local modData = {
 		Botanist = {
 			BaseDrain = 4,
 			Description = "Oxylus Sentinel will automatically pick any plants within 50m over 2.0s.",
+			DescriptionPlain = "Automatically harvests nearby plant resources",
 			Image = "BotanistMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/PlantScannerPrecept",
 			Introduced = "29",
@@ -4237,6 +5217,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = true,
 			Description = "On Hit:\r\nReveals target on Minimap for +6s.",
+			DescriptionPlain = "PvP Only: Damaged targets are temporarily revealed on the minimap",
 			Image = "BountyHunterMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Shotgun/MarkTargetShotgunMod",
 			Introduced = "16",
@@ -4256,6 +5237,7 @@ local modData = {
 			BaseDrain = 10,
 			Conclave = true,
 			Description = "On Headshot:\r\n40% chance for Infinite Ammo for 2s",
+			DescriptionPlain = "Headshots grant a chance for brief Infinite Ammo",
 			Image = "BrainStormMod.png",
 			IncompatibilityTags = { "AOE" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/GrakataUnlimitedAmmo",
@@ -4276,6 +5258,7 @@ local modData = {
 		["Breach Loader"] = {
 			BaseDrain = 6,
 			Description = "+120% Puncture",
+			DescriptionPlain = "Increases Puncture Damage",
 			Image = "BreachLoaderMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponEventPunctureDamageMod",
 			Introduced = "15.5",
@@ -4294,6 +5277,7 @@ local modData = {
 		["Breach Quanta"] = {
 			BaseDrain = 0,
 			Description = "Temporarily stall Hull Breach for 45s\r\nCooldown: 300s",
+			DescriptionPlain = "Temporarily stalls Railjack Hull Breaches",
 			Image = "BreachQuantaMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Tactical/BreachRepair",
 			Introduced = "27.0",
@@ -4311,6 +5295,7 @@ local modData = {
 		["Brief Respite"] = {
 			BaseDrain = -2,
 			Description = "On Ability Cast:\r\nSquad converts 150% of Energy spent to Shields while Overshields are inactive",
+			DescriptionPlain = "Ability casts restore Shields for the squad based on Energy spent",
 			Image = "BriefRespiteMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/FairyQuest/FairyQuestAbilityToShieldsAuraMod",
 			Introduced = "The Silver Grove",
@@ -4329,6 +5314,7 @@ local modData = {
 		["Bright Purity"] = {
 			BaseDrain = 4,
 			Description = "+100% Melee Damage\r\n+1 'Purity'",
+			DescriptionPlain = "Increases Melee Damage. Grants Syndicate Radial Effect",
 			Image = "BrightPurityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/SkanaMod",
 			Introduced = "15",
@@ -4349,6 +5335,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = true,
 			Description = "-60% Zoom while Aim Gliding",
+			DescriptionPlain = "Reduces Zoom while Aim Gliding",
 			Image = "BroadEyeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Shotgun/HigherAirAimFoVShotgunMod",
 			Introduced = "17.4",
@@ -4370,6 +5357,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "Widow's Brood Augment: Scuttlers are galvanized with Electricity. Hold to direct all Scuttlers at the aimed target, inflicting 2000  Electricity Damage and Status Effect in a radius.",
+			DescriptionPlain = "Widow's Brood Augment: Electrifies scuttlers for targeted AoE Electricity Damage",
 			Icon = "Brood'sOversurge.jpg",
 			Image = "Brood'sOversurgeMod.png",
 			InternalName = "/Lotus/Powersuits/Oraxia/OraxiaSpidersAugmentCard",
@@ -4388,6 +5376,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "SPARRING_STANCE" },
 			Description = "Round-house attacks and leaping fists.",
+			DescriptionPlain = "Sparring Stance with roundhouse attacks",
 			Image = "BrutalTideMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/PunchKickCmbTwoMeleeTree",
 			Introduced = "13",
@@ -4407,6 +5396,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+385% Melee Damage\r\nConvert all base Physical Damage to Impact Damage",
+			DescriptionPlain = "Increases Melee Damage and converts base Physical Damage to Impact Damage",
 			Icon = "BruteConditioning.png",
 			Image = "BruteConditioningMod.png",
 			Incompatible = { "Disabling Conditioning", "Precision Conditioning" },
@@ -4425,6 +5415,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "GUNBLADE_STANCE" },
 			Description = "Sharpened blades dance with gunfire.",
+			DescriptionPlain = "Gunblade Stance with mixed blades and gunfire",
 			Image = "BulletDanceMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/GunbladeCmbTwoMeleeTree",
 			Introduced = "The Silver Grove",
@@ -4442,6 +5433,7 @@ local modData = {
 		["Burdened Magazine"] = {
 			BaseDrain = 6,
 			Description = "+60% Magazine Capacity\r\n-18% Reload Speed",
+			DescriptionPlain = "Increases Magazine Capacity at the cost of Reload Speed",
 			Image = "BurdenedMagazineMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/CorruptedMaxClipReloadSpeedShotgun",
 			Introduced = "10.3",
@@ -4462,6 +5454,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+330% Heat\r\n+330% Status Chance\r\nConverts all elemental damage from these claws to Heat damage",
+			DescriptionPlain = "Adds Heat Damage, Status Chance, and converts all Elemental Damage on these claws to Heat Damage",
 			Icon = "BurningClaws.jpg",
 			Image = "BurningClawsMod.png",
 			Incompatible = { "Chilling Claws", "Sepsis Claws", "Shocking Claws" },
@@ -4480,6 +5473,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "When Hate damages enemies inflicted with Heat Status, they become vulnerable to 120% more Status Damage.",
+			DescriptionPlain = "Enemies with Heat Status take increased Status Damage from Hate",
 			Icon = "BurningHate.jpg",
 			Image = "BurningHateMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/Event/Nightwave/NightwaveStalkerScytheAugmentMod",
@@ -4498,6 +5492,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "WHIPS_STANCE" },
 			Description = "Chaining combos.",
+			DescriptionPlain = "Whip Stance with chaining combos",
 			Image = "BurningWaspMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/WhipCmbOneMeleeTree",
 			Introduced = "13",
@@ -4515,6 +5510,7 @@ local modData = {
 		["Bursting Mass"] = {
 			BaseDrain = 4,
 			Description = "The infested mass accumulates 200% of the damage that goes through it and deals it in 15m radius when it expires. Secondary fire will manually detonate an existing mass.",
+			DescriptionPlain = "Infested mass stores pass-through damage and detonates",
 			Image = "BurstingMassMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/Arbitration/InfCrpShockSwarmRifleArbitrationMod",
@@ -4535,6 +5531,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "BLADESAW_STANCE" },
 			Description = "Stance: Rip and rend with this Assault Saw stance.",
+			DescriptionPlain = "Assault Saw Stance with aggressive strikes",
 			Image = "Butcher'sRevelryMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/AssaultSawMeleeTree",
 			Introduced = "30.7",
@@ -4552,6 +5549,7 @@ local modData = {
 		["Buzz Kill"] = {
 			BaseDrain = 6,
 			Description = "+120% Slash",
+			DescriptionPlain = "Increases Slash Damage",
 			Image = "BuzzKillMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponEventSlashDamageMod",
 			Introduced = "14.7",
@@ -4572,6 +5570,7 @@ local modData = {
 			Class = "Antivirus",
 			CodexSecret = false,
 			Description = "Keeps your bytes tight and your bits fit",
+			DescriptionPlain = "Used to defeat a Technocyte Coda",
 			Icon = "ByteRyte.png",
 			Image = "ByteRyteMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Immortal/AntivirusOneMod",
@@ -4586,9 +5585,11 @@ local modData = {
 			Transmutable = true,
 			Type = "Parazon" 
 		},
+		-- C
 		["Calculated Redirection"] = {
 			BaseDrain = 4,
 			Description = "+250% Shield Capacity",
+			DescriptionPlain = "Increases Shield Capacity",
 			Image = "CalculatedRedirectionMod.png",
 			Incompatible = { "Link Redirection" },
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/SentinelShieldMaxMod",
@@ -4608,6 +5609,7 @@ local modData = {
 		["Calculated Shot"] = {
 			BaseDrain = 0,
 			Description = "Sentinel charges a powerful shot and fires at the first enemy within 70m.",
+			DescriptionPlain = "Grants a Sentinel precept that fires a charged shot at a nearby enemy",
 			Image = "CalculatedShotMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/HeadShot",
 			Introduced = "17.3",
@@ -4626,6 +5628,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = true,
 			Description = "-10% Mobility\r\n+25% Health",
+			DescriptionPlain = "PvP Only: Reduces Mobility and increases Health",
 			Image = "CalculatedSpringMod.png",
 			Incompatible = { "Adept Surge", "Air Thrusters", "Rising Skill", "Tempered Bound" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/MoreHealthLessBulletJumpMod",
@@ -4647,6 +5650,7 @@ local modData = {
 			BaseDrain = 10,
 			Conclave = true,
 			Description = "On Kill:\r\n-100% Shield Recharge Delay for 10s\r\n-25% from Health Orbs",
+			DescriptionPlain = "PvP Only: On Kill, reduces Shield Recharge Delay. Reduces healing from Health Orbs",
 			Image = "CalculatedVictoryMod.png",
 			IncompatibilityTags = { "POWER_WEAPON", "SANDMAN" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Pistol/RestoreShieldsOnKillMod",
@@ -4666,6 +5670,7 @@ local modData = {
 		["Calm & Frenzy"] = {
 			BaseDrain = 6,
 			Description = "Rest & Rage Augment: Killing an affected enemy causes the effect to spread to enemies within 5m for 100% of the remaining duration.",
+			DescriptionPlain = "Rest & Rage Augment: Killing an affected enemy spreads the Rest & Rage effect to nearby enemies",
 			Image = "Calm&FrenzyMod.png",
 			InternalName = "/Lotus/Powersuits/YinYang/YinYangTargetAugmentCard",
 			Introduced = "18.4.7",
@@ -4685,6 +5690,7 @@ local modData = {
 			_IgnoreEntry = true,
 			BaseDrain = 6,
 			Description = "+30% Chance to Explode (Use with Caution)",
+			DescriptionPlain = "Adds a chance to deal AoE Blast Damage on impact",
 			Image = "CannonadeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/ProjectileExplosionChanceMod",
 			Link = "Cannonade",
@@ -4701,6 +5707,7 @@ local modData = {
 		Capacitance = {
 			BaseDrain = 6,
 			Description = "Discharge Augment: Converts 3% of Damage dealt into Shields split between Volt and Squadmates.",
+			DescriptionPlain = "Discharge Augment: Converts damage dealt into Shields for Volt and the squad",
 			Image = "CapacitanceMod.png",
 			InternalName = "/Lotus/Powersuits/Volt/OverloadAugmentCard",
 			Introduced = "16.2",
@@ -4719,6 +5726,7 @@ local modData = {
 		["Carnis Carapace"] = {
 			BaseDrain = 4,
 			Description = "+55% Armor\r\n+20% Health",
+			DescriptionPlain = "Increases Armor and Health (Carnis Set: Heavy Attack kills grant Evasion and Status Effect immunity)",
 			Image = "CarnisCarapaceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Ashen/AshenCarapaceMod",
 			Introduced = "29",
@@ -4738,6 +5746,7 @@ local modData = {
 		["Carnis Mandible"] = {
 			BaseDrain = 4,
 			Description = "+90% Slash\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Slash Damage and Status Chance (Carnis Set: Heavy Attack kills grant Evasion and Status Effect immunity)",
 			Image = "CarnisMandibleMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Ashen/AshenMandibleMod",
@@ -4758,6 +5767,7 @@ local modData = {
 		["Carnis Stinger"] = {
 			BaseDrain = 4,
 			Description = "+90% Slash\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Slash Damage and Status Chance (Carnis Set: Heavy Attack kills grant Evasion and Status Effect immunity)",
 			Image = "CarnisStingerMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Ashen/AshenStingerMod",
 			Introduced = "29",
@@ -4778,6 +5788,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "DUAL_SWORDS_STANCE" },
 			Description = "Strong slashes and quick stabs that keeps momentum forward.",
+			DescriptionPlain = "Dual Swords Stance with strong slashes and quick stabs",
 			Image = "CarvingMantisMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/DualSwordCmbThreeMeleeTree",
 			Introduced = "22",
@@ -4795,6 +5806,7 @@ local modData = {
 		["Cat's Eye"] = {
 			BaseDrain = 0,
 			Description = "Adarza Kavat grants 60% increased critical chance for 10s to allies within 25m every 20s.",
+			DescriptionPlain = "Grants nearby allies increased Critical Chance periodically",
 			Image = "Cat'sEyeMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowCatsEyePrecept",
 			Introduced = "Specters of the Rail",
@@ -4812,6 +5824,7 @@ local modData = {
 		["Cataclysmic Continuum"] = {
 			BaseDrain = 6,
 			Description = "Cataclysm Augment: Duration increased by 1s for each enemy killed.",
+			DescriptionPlain = "Cataclysm Augment: Increases Cataclysm duration per enemy killed",
 			Image = "CataclysmicContinuumMod.png",
 			InternalName = "/Lotus/Powersuits/Magician/TearInSpaceAugmentCard",
 			Introduced = "16.7",
@@ -4831,6 +5844,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Sol Gate Augment : Wisp and 2 spectral images cast a single blast of Sol Gate, leaving an area with 500 Heat Damage / Second with guaranteed Heat and Radiation Status Effects for 10s. ",
+			DescriptionPlain = "Sol Gate Augment: Wisp and spectral images fire a Sol Gate blast leaving a Heat and Radiation Status hazard",
 			Icon = "CataclysmicGate.jpg",
 			Image = "CataclysmicGateMod.png",
 			InternalName = "/Lotus/Powersuits/Wisp/WispSunAugmentCard",
@@ -4848,6 +5862,7 @@ local modData = {
 		["Catalyzer Link"] = {
 			BaseDrain = 4,
 			Description = "On Ability Cast:\r\n+60% Status Chance when Aiming for 9s",
+			DescriptionPlain = "On Ability Cast, grants Status Chance while Aiming",
 			Image = "CatalyzerLinkMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/StatusProcWhileAimingRifleMod",
@@ -4868,6 +5883,7 @@ local modData = {
 			BaseDrain = 10,
 			Conclave = false,
 			Description = "x0.20 Max Shield Capacity\r\n1.33s Full Shield Gate immunity duration",
+			DescriptionPlain = "Reduces Max Shield Capacity and grants Shield Gate immunity",
 			Icon = "CatalyzingShields.png",
 			Image = "CatalyzingShieldsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/DualStat/FixedShieldAndShieldGatingDuration",
@@ -4885,6 +5901,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = false,
 			Description = "Cathode Grace Augment: Eliminating an enemy while Cathode Grace is active will release an additional discharge from Rotorswell with 200% Damage and extend its duration by the same amount.",
+			DescriptionPlain = "Cathode Grace Augment: Kills trigger an extra Rotorswell discharge and extend Rotorswell's duration",
 			Icon = "CathodeCurrent.png",
 			Image = "CathodeCurrentMod.png",
 			InternalName = "/Lotus/Powersuits/Gyre/GyreEnergizedAugmentCard",
@@ -4904,6 +5921,7 @@ local modData = {
 		Catapult = {
 			BaseDrain = 6,
 			Description = "Pulverize Augment:  to launch Grendel in your aim direction. Costs 5. Crouch to slow down.",
+			DescriptionPlain = "Pulverize Augment: Alternative Fire launches Grendel to your reticle",
 			Image = "CatapultMod.png",
 			InternalName = "/Lotus/Powersuits/Devourer/DevourerBowlAugmentCard",
 			Introduced = "27.3.14",
@@ -4924,6 +5942,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Corrosive\r\n+40% Critical Damage",
+			DescriptionPlain = "Adds Corrosive Damage and increases Critical Damage",
 			Icon = "CausticRuinate.jpg",
 			Image = "CausticRuinateMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/CorrosiveCritDamageShotgunMod",
@@ -4942,6 +5961,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Corrosive\r\n+40% Fire Rate",
+			DescriptionPlain = "Adds Corrosive Damage and increases Fire Rate",
 			Icon = "CausticInduction.jpg",
 			Image = "CausticInductionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/DualStat/CorrosiveFireRateRifleMod",
@@ -4960,6 +5980,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Corrosive\r\n+40% Critical Chance",
+			DescriptionPlain = "Adds Corrosive Damage and increases Critical Chance",
 			Icon = "CausticFortuity.jpg",
 			Image = "CausticFortuityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/CorrosiveCritChancePistolMod",
@@ -4978,6 +5999,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Corrosive\r\n+1 Range",
+			DescriptionPlain = "Adds Corrosive Damage and adds Range",
 			Icon = "CausticSpan.jpg",
 			Image = "CausticSpanMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/DualStat/CorrosiveRangeMeleeMod",
@@ -4996,6 +6018,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Corrosive\r\n+40% Ammo Maximum",
+			DescriptionPlain = "Adds Corrosive Damage and increases Ammo Maximum",
 			Icon = "CausticBarillet.jpg",
 			Image = "CausticBarilletMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventCorrosiveAmmoMaxRifleMod",
@@ -5014,6 +6037,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Corrosive\r\n+40% Melee Damage",
+			DescriptionPlain = "Adds Corrosive Damage and increases Melee Damage",
 			Icon = "CausticSeverity.jpg",
 			Image = "CausticSeverityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventCorrosiveMeleeDamageMeleeMod",
@@ -5032,6 +6056,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Corrosive\r\n+10% Attack Speed",
+			DescriptionPlain = "Adds Corrosive Damage and increases Attack Speed",
 			Icon = "CausticBloodlust.jpg",
 			Image = "CausticBloodlustMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowCorrosiveEventMeleeMod",
@@ -5049,6 +6074,7 @@ local modData = {
 		["Cautious Shot"] = {
 			BaseDrain = 0,
 			Description = "+100% chance to reduce the Stagger effect from self-imposed Radial Attacks",
+			DescriptionPlain = "Grants chance to reduce Stagger from self-imposed AoE Attacks",
 			Image = "CautiousShotMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponResistSelfDamageMod",
 			Introduced = "23.10",
@@ -5070,6 +6096,7 @@ local modData = {
 			CompatibilityTags = { "GLAIVES_STANCE" },
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Glaives Stance designed for Conclave",
 			Image = "CelestialNightfallMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPGlaiveStanceOne",
 			Introduced = "Specters of the Rail",
@@ -5087,6 +6114,7 @@ local modData = {
 		["Celestial Stomp"] = {
 			BaseDrain = 6,
 			Description = "Celestial Twin Augment: Hold to command the twin to perform a slam attack suspending enemies in the air within 20m for 25 Energy.",
+			DescriptionPlain = "Celestial Twin Augment: Hold to command the twin to slam and suspend nearby enemies",
 			Image = "CelestialStompMod.png",
 			InternalName = "/Lotus/Powersuits/MonkeyKing/MonkeyPokeAugmentCard",
 			Introduced = "25.2",
@@ -5105,6 +6133,7 @@ local modData = {
 		["Champion's Blessing"] = {
 			BaseDrain = 6,
 			Description = "Blessing Augment: Gain Primary and Secondary Critical Chance for 30s for each percent you heal on allies up to 350%.",
+			DescriptionPlain = "Blessing Augment: Grants Primary and Secondary Critical Chance based on Health healed on allies",
 			Image = "Champion'sBlessingMod.png",
 			InternalName = "/Lotus/Powersuits/Trinity/BlessingAugmentCard",
 			Introduced = "30.9",
@@ -5123,6 +6152,7 @@ local modData = {
 		["Chaos Sphere"] = {
 			BaseDrain = 6,
 			Description = "Chaos Augment: Enemies entering the Effect Range will be inflicted with Chaos. Effect Range lasts for 50% of the ability duration and shrinks over time.",
+			DescriptionPlain = "Chaos Augment: Enemies entering the shrinking Effect Range are inflicted with Chaos",
 			Image = "ChaosSphereMod.png",
 			InternalName = "/Lotus/Powersuits/Jade/ChaosAugmentCard",
 			Introduced = "16.6",
@@ -5141,6 +6171,7 @@ local modData = {
 		["Charged Bullets"] = {
 			BaseDrain = 4,
 			Description = "+60% Electricity\r\n+60% Status Chance",
+			DescriptionPlain = "Adds Electricity Damage and increases Status Chance",
 			Image = "ChargedBulletsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventElectricStatusRifleMod",
 			Introduced = "24",
@@ -5159,6 +6190,7 @@ local modData = {
 		["Charged Chamber"] = {
 			BaseDrain = 6,
 			Description = "+40% Damage on first shot in Magazine",
+			DescriptionPlain = "Increases Damage on the first shot in the magazine",
 			Image = "ChargedChamberMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/SniperReloadDamageMod",
 			Introduced = "8",
@@ -5177,6 +6209,7 @@ local modData = {
 		["Charged Shell"] = {
 			BaseDrain = 4,
 			Description = "+90% Electricity",
+			DescriptionPlain = "Adds Electricity Damage",
 			Image = "ChargedShellMod.png",
 			Incompatible = { "Primed Charged Shell", "Flawed Charged Shell" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponElectricityDamageMod",
@@ -5196,6 +6229,7 @@ local modData = {
 		Charm = {
 			BaseDrain = 0,
 			Description = "Smeeta Kavat has a 40% chance every 27s to bestow its owner with good fortune.",
+			DescriptionPlain = "Grants a periodic chance for one of these buffs: Critical Chance Bonus, Energy Refund, Tripled Affinity, Instant Reload, Reinforced Shields, or Rare Resource",
 			Image = "CharmMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowLuckPrecept",
 			Introduced = "Specters of the Rail",
@@ -5215,6 +6249,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+330% Cold\r\n+330% Status Chance\r\nConverts all elemental damage from these claws to Cold damage",
+			DescriptionPlain = "Adds Cold Damage, increases Status Chance, and converts all Elemental Damage on these claws to Cold Damage",
 			Icon = "ChillingClaws.jpg",
 			Image = "ChillingClawsMod.png",
 			Incompatible = { "Burning Claws", "Sepsis Claws", "Shocking Claws" },
@@ -5232,6 +6267,7 @@ local modData = {
 		["Chilling Globe"] = {
 			BaseDrain = 6,
 			Description = "Snow Globe Augment: Enemies that enter have a 50% chance to become frozen solid for 10s.",
+			DescriptionPlain = "Snow Globe Augment: Entering enemies have a chance to freeze",
 			Image = "ChillingGlobeMod.png",
 			Incompatible = { "Cold Front" },
 			InternalName = "/Lotus/Powersuits/Frost/IceShieldAugmentCard",
@@ -5251,6 +6287,7 @@ local modData = {
 		["Chilling Grasp"] = {
 			BaseDrain = 2,
 			Description = "+90% Cold",
+			DescriptionPlain = "Adds Cold Damage",
 			Image = "ChillingGraspMod.png",
 			Incompatible = { "Flawed Chilling Grasp", "Primed Chilling Grasp" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponFreezeDamageMod",
@@ -5270,6 +6307,7 @@ local modData = {
 		["Chilling Reload"] = {
 			BaseDrain = 2,
 			Description = "+60% Cold\r\n+40% Reload Speed",
+			DescriptionPlain = "Adds Cold Damage and increases Reload Speed",
 			Image = "ChillingReloadMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/ColdDmgReloadSpeedMod",
 			Introduced = "Recurring Nightmares",
@@ -5288,6 +6326,7 @@ local modData = {
 		["Chromatic Blade"] = {
 			BaseDrain = 6,
 			Description = "Exalted Blade Augment: Exalted Blade's Damage Type changes depending on Excalibur's Emissive Color, and Status Chance is increased by 300%.",
+			DescriptionPlain = "Exalted Blade Augment: Matches Damage Type to Emissive Color and increases Status Chance",
 			Image = "ChromaticBladeMod.png",
 			InternalName = "/Lotus/Powersuits/Excalibur/SwordOfDoomAugmentCard",
 			Introduced = "20.7",
@@ -5307,6 +6346,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "STAVES_STANCE" },
 			Description = "Arcing strikes and focused combos.",
+			DescriptionPlain = "Staves Stance with arcing strikes and focused combos",
 			Image = "ClashingForestMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/StaffCmbOneMeleeTree",
 			Introduced = "13",
@@ -5324,6 +6364,7 @@ local modData = {
 		["Cleanse Corpus"] = {
 			BaseDrain = 2,
 			Description = "x1.3 Damage to Corpus",
+			DescriptionPlain = "Increases Damage to Corpus Faction",
 			Image = "CleanseCorpusMod.png",
 			Incompatible = { "Flawed Cleanse Corpus", "Primed Cleanse Corpus" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunFactionDamageCorpus",
@@ -5343,6 +6384,7 @@ local modData = {
 		["Cleanse Orokin"] = {
 			BaseDrain = 4,
 			Description = "x1.3 Damage to Orokin",
+			DescriptionPlain = "Increases Damage to Orokin Faction",
 			Image = "CleanseOrokinMod.png",
 			Incompatible = { "Primed Cleanse Orokin" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunFactionDamageCorrupted",
@@ -5362,6 +6404,7 @@ local modData = {
 		["Cleanse Grineer"] = {
 			BaseDrain = 2,
 			Description = "x1.3 Damage to Grineer",
+			DescriptionPlain = "Increases Damage to Grineer Faction",
 			Image = "CleanseGrineerMod.png",
 			Incompatible = { "Flawed Cleanse Grineer", "Primed Cleanse Grineer" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunFactionDamageGrineer",
@@ -5381,6 +6424,7 @@ local modData = {
 		["Cleanse Infested"] = {
 			BaseDrain = 2,
 			Description = "x1.3 Damage to Infested",
+			DescriptionPlain = "Increases Damage to Infested Faction",
 			Image = "CleanseInfestedMod.png",
 			Incompatible = { "Flawed Cleanse Infested", "Primed Cleanse Infested" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunFactionDamageInfested",
@@ -5401,6 +6445,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "x1.3 Damage to Murmur",
+			DescriptionPlain = "Increases Damage to The Murmur Faction",
 			Icon = "CleanseTheMurmur.png",
 			Image = "CleanseTheMurmurMod.png",
 			Incompatible = { "Primed Cleanse The Murmur" },
@@ -5420,6 +6465,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "HEAVY_BLADE_STANCE" },
 			Description = "Arcing cuts with spinning finish.",
+			DescriptionPlain = "Heavy Blade Stance with arcing cuts and a spinning finish",
 			Image = "CleavingWhirlwindMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/AxeCmbTwoMeleeTree",
 			Introduced = "13",
@@ -5438,6 +6484,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = false,
 			Description = "On Reload: Next Magazine has Status Chance and Multishot increased by 15% per shot landed with current Magazine. Max 15 stacks.",
+			DescriptionPlain = "On Reload, grants the next magazine Status Chance and Multishot based on shots landed",
 			Icon = "ClipDelegation.jpg",
 			Image = "ClipDelegationMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Nightwave/SobekNightwaveMod",
@@ -5456,6 +6503,7 @@ local modData = {
 		["Coaction Drift"] = {
 			BaseDrain = 4,
 			Description = "Squad benefits +15% more from Auras\r\nYou benefit an additional +15% from Auras",
+			DescriptionPlain = "Increases squad Aura effectiveness and grants extra benefit from Auras",
 			Image = "CoactionDriftMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/OrokinChallenge/OrokinChallengeModCollaboration",
 			Introduced = "18",
@@ -5477,6 +6525,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "Coil Horizon Augment: Gyratory Sphere can be recalled. Enemies in its radius suffer 500  Electricity Damage and chain other enemies. Enemies pulled into detonation suffer additional discharges.",
+			DescriptionPlain = "Coil Horizon Augment: Recalling Gyratory Sphere deals chaining Electricity Damage",
 			Icon = "CoilRecharge.jpg",
 			Image = "CoilRechargeMod.png",
 			InternalName = "/Lotus/Powersuits/Gyre/GyreSphereAugmentCard",
@@ -5495,6 +6544,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "WHIPS_STANCE" },
 			Description = "Powerful arcing strikes with energetic flips.",
+			DescriptionPlain = "Whips Stance with powerful arcing strikes and flips",
 			Image = "CoilingViperMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/WhipCmbTwoMeleeTree",
 			Introduced = "13",
@@ -5512,6 +6562,7 @@ local modData = {
 		["Cold Arrival"] = {
 			BaseDrain = 4,
 			Description = "Dismounting deals 400 Cold Damage to enemies within 4m.",
+			DescriptionPlain = "Dismounting K-Drive adds Cold Damage to nearby enemies",
 			Image = "ColdArrivalMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Hoverboard/HBColdLeakMod",
 			Introduced = "24.2",
@@ -5529,6 +6580,7 @@ local modData = {
 		["Cold Front"] = {
 			BaseDrain = 6,
 			Description = "Snow Globe Augment: Snow Globe is now attached to Frost with a smaller radius while increasing your mobility. Kills on frozen enemies increase the Globe health by 4% per kill.",
+			DescriptionPlain = "Snow Globe Augment: Attaches a smaller Snow Globe to Frost, increasing Parkour Velocity and Health on frozen kills",
 			Icon = "ColdFront.jpg",
 			Image = "ColdFrontMod.png",
 			Incompatible = { "Chilling Globe" },
@@ -5549,6 +6601,7 @@ local modData = {
 		["Cold Snap"] = {
 			BaseDrain = 6,
 			Description = "Cosmic Crush Augment: The black hole saps the area of heat, freezing enemies in range. Enemies near the black hole are completely frozen for 5s.",
+			DescriptionPlain = "Cosmic Crush Augment: Black hole applies Cold Status and freezes nearby enemies",
 			Image = "ColdSnapMod.png",
 			InternalName = "/Lotus/Powersuits/Archwing/StealthJetPack/GravInstabilityAugmentCard",
 			Introduced = "Specters of the Rail",
@@ -5567,6 +6620,7 @@ local modData = {
 		["Collision Force"] = {
 			BaseDrain = 6,
 			Description = "+120% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Image = "CollisionForceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponEventMeleeImpactDamageMod",
 			Introduced = "16.4",
@@ -5585,6 +6639,7 @@ local modData = {
 		["Combat Discipline"] = {
 			BaseDrain = -2,
 			Description = "You lose 10 Health on kill\r\nSquadmates gain 20 Health on kill",
+			DescriptionPlain = "Reduces Health on kill while granting squadmates Health on kill",
 			Image = "CombatDisciplineMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/WarframeAuraBloodLetterMod",
 			Introduced = "25.7.6",
@@ -5602,6 +6657,7 @@ local modData = {
 		["Combat Reload"] = {
 			BaseDrain = 4,
 			Description = "If 5 pellets are headshots, increase reload speed by +120% for 3s.",
+			DescriptionPlain = "Grants temporary Reload Speed after headshots",
 			Image = "CombatReloadMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveTigrisAugmentMod",
@@ -5622,6 +6678,7 @@ local modData = {
 		["Combo Fury"] = {
 			BaseDrain = 4,
 			Description = "On Melee Kill:\r\n+100% Reload Speed\r\n+100% Magazine Capacity for 12s on Secondary Weapon",
+			DescriptionPlain = "On Melee Kill, grants temporary Secondary Weapon Reload Speed and Magazine Capacity",
 			Image = "ComboFuryMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponGlaiveOnKillBuffSecondary",
@@ -5641,6 +6698,7 @@ local modData = {
 		["Combo Killer"] = {
 			BaseDrain = 2,
 			Description = "+5s Combo Duration\r\nOn Kill with Secondary Weapon:\r\nReset Melee Combo Timer",
+			DescriptionPlain = "Increases Combo Duration and resets Melee Combo Timer on Secondary Weapon kills",
 			Image = "ComboKillerMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponGlaiveSecondaryHeadshotKillMod",
@@ -5661,6 +6719,7 @@ local modData = {
 			BaseDrain = 4,
 			CompatibilityTags = { "BEAM" },
 			Description = "Enemies killed explode, dealing 600 Damage shortly after death.",
+			DescriptionPlain = "Killed enemies explode and deal Blast Damage after death",
 			Image = "CombustionBeamMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponBeamExplodeOnDeath",
 			Introduced = "17",
@@ -5679,6 +6738,7 @@ local modData = {
 		["Combustion Rounds"] = {
 			BaseDrain = 4,
 			Description = "+120% Heat",
+			DescriptionPlain = "Adds Heat Damage",
 			Image = "CombustionRoundsMod.png",
 			Incompatible = { "Primed Combustion Rounds" },
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingWeaponFireDamageMod",
@@ -5698,6 +6758,7 @@ local modData = {
 		["Comet Blast"] = {
 			BaseDrain = 2,
 			Description = "+90% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Image = "CometBlastMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingDualStatImpactStatusMod",
 			Introduced = "Specters of the Rail",
@@ -5717,6 +6778,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = true,
 			Description = "20% of Damage converted into Impact",
+			DescriptionPlain = "PvP Only: Converts percentage of Damage into Impact Damage",
 			Image = "CometRoundsMod.png",
 			Incompatible = { "Ripper Rounds", "Serrated Rounds" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/DamageBiasImpactRifleMod",
@@ -5733,11 +6795,41 @@ local modData = {
 			Type = "Rifle",
 			UpgradeTypes = { "WEAPON_DAMAGE_TYPE_BIAS" }
 		},
+		["Companion Weapon Riven Mod"] = {
+			BaseDrain = 0,
+			Class = "Riven",
+			CodexSecret = true,
+			Description = "You will need to prove yourself before I reveal the beauty within this work.",
+			DescriptionPlain = "Veiled Riven Mod with randomized unlock challenge",
+			Icon = "CompanionWeaponRivenMod.png",
+			Image = "CompanionWeaponRivenMod.png",
+			Incompatible = {
+				"Rifle Riven Mod",
+				"Shotgun Riven Mod",
+				"Pistol Riven Mod",
+				"Melee Riven Mod",
+				"Zaw Riven Mod",
+				"Kitgun Riven Mod",
+				"Archgun Riven Mod",
+				"Companion Weapon Riven Mod" 
+			},
+			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusRifleRandomModRare",
+			Introduced = "25.7",
+			Link = "Riven Mods",
+			MaxRank = 0,
+			Name = "Companion Weapon Riven Mod",
+			Polarity = "Universal",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = true,
+			Type = "Robotic Weapon" 
+		},
 		["Computer Cop"] = {
 			BaseDrain = 0,
 			Class = "Antivirus",
 			CodexSecret = false,
 			Description = "Stopping cyber-crime in its tracks",
+			DescriptionPlain = "Used to defeat a Technocyte Coda",
 			Icon = "ComputerCop.png",
 			Image = "ComputerCopMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Immortal/AntivirusEightMod",
@@ -5756,6 +6848,7 @@ local modData = {
 			BaseDrain = 6,
 			CompatibilityTags = { "THROWN" },
 			Description = "+80% Chance to Explode (Use with Caution)",
+			DescriptionPlain = "Adds a chance to deal AoE Blast Damage on impact",
 			Image = "ConcealedExplosivesMod.png",
 			Incompatible = { "Energizing Shot" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/ThrowingExplosionChanceMod",
@@ -5775,6 +6868,7 @@ local modData = {
 		["Concentrated Arrow"] = {
 			BaseDrain = 6,
 			Description = "Artemis Bow Augment: Fires a single arrow with +25% Base Critical Chance on full charge, additional +50% Chance and explodes in a 7m radius on Weak Points. Removes Punch Through.",
+			DescriptionPlain = "Artemis Bow Augment: Fires a single arrow with increased Base Critical Chance that explodes on Weak Points and removes Punch Through",
 			Image = "ConcentratedArrowMod.png",
 			InternalName = "/Lotus/Powersuits/Ranger/RangerBowAugmentCard",
 			Introduced = "22.17.3",
@@ -5793,6 +6887,7 @@ local modData = {
 		["Concussion Rounds"] = {
 			BaseDrain = 2,
 			Description = "+90% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Image = "ConcussionRoundsMod.png",
 			Incompatible = { "Flawed Concussion Rounds" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponImpactDamageMod",
@@ -5812,6 +6907,7 @@ local modData = {
 		["Condition Overload"] = {
 			BaseDrain = 10,
 			Description = "+80% Melee Damage per Status Type affecting the target",
+			DescriptionPlain = "Increases Melee Damage per unique Status Effect Type affecting the target",
 			Image = "ConditionOverloadMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponDamageIfVictimProcActive",
 			Introduced = "19.2",
@@ -5831,6 +6927,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Enables Tennokai. Increases status chance by +100% on Tennokai attacks.",
+			DescriptionPlain = "Enables Tennokai and increases Status Chance on Tennokai attacks",
 			Icon = "Condition'sPerfection.png",
 			Image = "Condition'sPerfectionMod.png",
 			IncompatibilityTags = { "POWER_WEAPON_LITE", "NO_HEAVY_ATTACK" },
@@ -5850,6 +6947,7 @@ local modData = {
 		["Conductive Blade"] = {
 			BaseDrain = 6,
 			Description = "+120% Electricity",
+			DescriptionPlain = "Adds Electricity Damage",
 			Image = "ConductiveBladeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponElectricityDamageMod",
 			Introduced = "15",
@@ -5869,6 +6967,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Arcsphere Augment: Projectiles that pass through Arcsphere have guaranteed Electricity Status Effect and +75% Electricity Damage.",
+			DescriptionPlain = "Arcsphere Augment: Projectiles passing through gain guaranteed Electricity Status and Electricity Damage",
 			Icon = "ConductiveSphere.jpg",
 			Image = "ConductiveSphereMod.png",
 			InternalName = "/Lotus/Powersuits/Gyre/GyrePulseAugmentCard",
@@ -5886,6 +6985,7 @@ local modData = {
 		Conductor = {
 			BaseDrain = 6,
 			Description = "Resonator Augment: Reactivate the ability to command Resonator to move to your aim point at 150% Speed.",
+			DescriptionPlain = "Resonator Augment: Reactivating commands Resonator to move to your aim point at increased Speed",
 			Image = "ConductorMod.png",
 			InternalName = "/Lotus/Powersuits/Bard/BardCharmAugmentCard",
 			Introduced = "23.7",
@@ -5905,6 +7005,7 @@ local modData = {
 		["Conic Nozzle"] = {
 			BaseDrain = 6,
 			Description = "+25.5% Speed",
+			DescriptionPlain = "Increases Railjack Speed while piloting",
 			Image = "ConicNozzleMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Piloting/ZektiSpeed",
 			Introduced = "27.0",
@@ -5922,6 +7023,7 @@ local modData = {
 		Constitution = {
 			BaseDrain = 10,
 			Description = "+40% Faster Knockdown Recovery\r\n+28% Ability Duration",
+			DescriptionPlain = "Increases Knockdown Recovery speed and Ability Duration",
 			Image = "ConstitutionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/DualStat/ConstitutionMod",
 			Introduced = "9",
@@ -5940,6 +7042,7 @@ local modData = {
 		["Contagion Cloud"] = {
 			BaseDrain = 6,
 			Description = "Toxic Lash Augment: Create 5m toxic clouds, dealing 300 Toxin Damage/s for 12s with every kill. Damage is twice as strong for Melee kills.",
+			DescriptionPlain = "Toxic Lash Augment: Kills create Toxin clouds, stronger for Melee kills",
 			Image = "ContagionCloudMod.png",
 			InternalName = "/Lotus/Powersuits/Saryn/WeaponPoisonAugmentCard",
 			Introduced = "16.7",
@@ -5958,6 +7061,7 @@ local modData = {
 		["Contagious Bond"] = {
 			BaseDrain = 4,
 			Description = "When your Companion kills an enemy afflicted with a Status Effect, 50% of the Status Effect spreads to other enemies within 9m. Max 100 stacks.",
+			DescriptionPlain = "Companion kills spread Status Effects to nearby enemies",
 			Image = "ContagiousBondMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/Proliferation",
 			Introduced = "34",
@@ -5975,6 +7079,7 @@ local modData = {
 		["Contagious Spread"] = {
 			BaseDrain = 4,
 			Description = "+90% Toxin",
+			DescriptionPlain = "Adds Toxin Damage",
 			Image = "ContagiousSpreadMod.png",
 			Incompatible = { "Flawed Contagious Spread" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponToxinDamageMod",
@@ -5995,6 +7100,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Radiation\r\n+30% Multishot",
+			DescriptionPlain = "Adds Radiation Damage and increases Multishot",
 			Icon = "ContainmentBreach.png",
 			Image = "ContainmentBreachMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventRadiationFireIterationRifleMod",
@@ -6012,6 +7118,7 @@ local modData = {
 		["Contamination Casing"] = {
 			BaseDrain = 4,
 			Description = "+60% Toxin\r\n+60% Status Chance",
+			DescriptionPlain = "Adds Toxin Damage and increases Status Chance",
 			Image = "ContaminationCasingMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventToxinStatusRifleMod",
 			Introduced = "24",
@@ -6030,6 +7137,7 @@ local modData = {
 		Continuity = {
 			BaseDrain = 2,
 			Description = "+30% Ability Duration",
+			DescriptionPlain = "Increases Ability Duration",
 			Image = "ContinuityMod.png",
 			Incompatible = { "Archon Continuity" , "Primed Continuity", "Flawed Continuity" },
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarAbilityDurationMod",
@@ -6049,6 +7157,7 @@ local modData = {
 		["Continuous Misery"] = {
 			BaseDrain = 4,
 			Description = "+100% Status Duration",
+			DescriptionPlain = "Increases Status Duration",
 			Image = "ContinuousMiseryMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponProcTimeMod",
 			Introduced = "15",
@@ -6067,6 +7176,7 @@ local modData = {
 		["Controlled Slide"] = {
 			BaseDrain = 2,
 			Description = "Disable Nezha's passive ability. Increase Ability Strength by 15%.",
+			DescriptionPlain = "Disables Nezha's passive ability and increases Ability Strength",
 			Image = "ControlledSlideMod.png",
 			InternalName = "/Lotus/Powersuits/Nezha/NezhaDisablePassiveMod",
 			Introduced = "27.3",
@@ -6086,6 +7196,7 @@ local modData = {
 		Convulsion = {
 			BaseDrain = 4,
 			Description = "+90% Electricity",
+			DescriptionPlain = "Adds Electricity Damage",
 			Image = "ConvulsionMod.png",
 			Incompatible = { "Flawed Convulsion", "Primed Convulsion" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponElectricityDamageMod",
@@ -6105,6 +7216,7 @@ local modData = {
 		["Coolant Leak"] = {
 			BaseDrain = 2,
 			Description = "Unleashes a 10m radial blast of Cold when multiple enemies are nearby. Add 3 stacks. 10s cooldown.",
+			DescriptionPlain = "Unleashes a radial blast of Cold Damage and Status stacks when enemies are nearby",
 			Image = "CoolantLeakMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/CoolantLeak",
 			Introduced = "10",
@@ -6122,6 +7234,7 @@ local modData = {
 		Cordon = {
 			BaseDrain = 2,
 			Description = "Nautilus forces enemies within 30m of the target into clusters for easier targeting. Cooldown: 15s.",
+			DescriptionPlain = "Pulls nearby enemies into clusters for easier targeting",
 			Image = "CordonMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/GatherEnemies",
 			Introduced = "29.10",
@@ -6139,6 +7252,7 @@ local modData = {
 		["Corroding Barrage"] = {
 			BaseDrain = 6,
 			Description = "Tempest Barrage Augment: Each projectile has a 100% chance of inflicting a Corrosive Status Effect. Tempest Barrage gains 100% Ability Strength.",
+			DescriptionPlain = "Tempest Barrage Augment: Projectiles apply Corrosive Status and increase Ability Strength",
 			Image = "CorrodingBarrageMod.png",
 			InternalName = "/Lotus/Powersuits/Pirate/CannonBarrageAugmentCard",
 			Introduced = "19.2",
@@ -6157,6 +7271,7 @@ local modData = {
 		["Corrosive Projection"] = {
 			BaseDrain = -2,
 			Description = "Enemies lose -18% Armor",
+			DescriptionPlain = "Reduces enemy Armor for the squad",
 			Image = "CorrosiveProjectionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/EnemyArmorReductionAuraMod",
 			Introduced = "8",
@@ -6175,6 +7290,7 @@ local modData = {
 		["Corrupt Charge"] = {
 			BaseDrain = 4,
 			Description = "+30 Initial Combo\r\n-50% Combo Duration",
+			DescriptionPlain = "Adds Initial Combo and reduces Combo Duration",
 			Image = "CorruptChargeMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/DualStat/CorruptedHeavyDamageChargeSpeedMod",
@@ -6194,6 +7310,7 @@ local modData = {
 		["Counter Pulse"] = {
 			BaseDrain = 6,
 			Description = "Polarize Augment: Enemy weapons are jammed and robotics are disabled for 4s when hit by Polarize.",
+			DescriptionPlain = "Polarize Augment: Jams enemy weapons and disables robotic enemies hit by Polarize",
 			Image = "CounterPulseMod.png",
 			InternalName = "/Lotus/Powersuits/Mag/ShieldRegenAugmentCard",
 			Introduced = "22.12",
@@ -6212,6 +7329,7 @@ local modData = {
 		Counterbalance = {
 			BaseDrain = 6,
 			Description = "-60% Weapon Recoil",
+			DescriptionPlain = "Reduces Weapon Recoil",
 			Image = "CounterbalanceMod.png",
 			Incompatible = { "Primed Counterbalance" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponRecoilReductionMod",
@@ -6232,6 +7350,7 @@ local modData = {
 		Countermeasures = {
 			BaseDrain = 0,
 			Description = "Flares that distract enemy guided projectiles.",
+			DescriptionPlain = "Deploys flares that distract enemy guided projectiles",
 			Image = "CountermeasuresMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipFlaresAbilityCard",
 			Introduced = "27.0",
@@ -6250,6 +7369,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = true,
 			Description = "20% of Damage converted into Impact",
+			DescriptionPlain = "PvP Only: Converts a percentage of Damage into Impact Damage",
 			Image = "CounterweightMod.png",
 			Incompatible = { "Serrated Edges", "Sharpened Blade" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Melee/DamageBiasImpactMeleeMod",
@@ -6269,6 +7389,7 @@ local modData = {
 		["Covert Bond"] = {
 			BaseDrain = 2,
 			Description = "Finisher and Mercy Kills grant your Companion 10s of stealth that attacks will not disrupt. Max 60s.",
+			DescriptionPlain = "Finisher and Mercy Kills grant your Companion Stealth (not invisibility)",
 			Image = "CovertBondMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/PredatoryResponse",
 			Introduced = "34",
@@ -6286,6 +7407,7 @@ local modData = {
 		["Covert Lethality"] = {
 			BaseDrain = 10,
 			Description = "+16 Initial Combo\r\n+100% Finisher Damage",
+			DescriptionPlain = "Adds Initial Combo and increases Finisher Damage",
 			Image = "CovertLethalityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponMeleeStealthLethalMod",
 			Introduced = "17",
@@ -6305,6 +7427,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+180% Weak Point Damage\r\n+60% Cold",
+			DescriptionPlain = "Increases Weak Point Damage and adds Cold Damage",
 			Icon = "CrackShot.jpg",
 			Image = "CrackShotMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponPistolWeakpointDamageMod",
@@ -6322,6 +7445,7 @@ local modData = {
 		["Crash Course"] = {
 			BaseDrain = 6,
 			Description = "+120% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Image = "CrashCourseMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponEventRifleImpactDamageMod",
 			Introduced = "16.4",
@@ -6341,6 +7465,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = true,
 			Description = "20% of Damage converted into Impact",
+			DescriptionPlain = "PvP Only: Converts a percentage of Damage into Impact Damage",
 			Image = "CrashShotMod.png",
 			Incompatible = { "Flak Shot", "Shred Shot" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Shotgun/DamageBiasImpactShotgunMod",
@@ -6362,6 +7487,7 @@ local modData = {
 			CompatibilityTags = { "HAMMERS_STANCE" },
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Hammers Stance designed for Conclave",
 			Image = "CrashingHavocMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPHammerStanceOne",
 			Introduced = "Specters of the Rail",
@@ -6381,6 +7507,7 @@ local modData = {
 			CompatibilityTags = { "STAVES_STANCE" },
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Staves Stance designed for Conclave",
 			Image = "CrashingTimberMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPStavesStanceOne",
 			Introduced = "Specters of the Rail",
@@ -6398,6 +7525,7 @@ local modData = {
 		["Creeping Bullseye"] = {
 			BaseDrain = 4,
 			Description = "+200% Critical Chance\r\n-20% Fire Rate",
+			DescriptionPlain = "Increases Critical Chance and reduces Fire Rate",
 			Image = "CreepingBullseyeMod.png",
 			Incompatible = { "Pistol Gambit", "Primed Pistol Gambit", "Flawed Pistol Gambit" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/CorruptedCritChanceFireRatePistol",
@@ -6417,6 +7545,7 @@ local modData = {
 		["Creeping Terrify"] = {
 			BaseDrain = 6,
 			Description = "Terrify Augment: Affected enemies have 60% reduced Movement Speed.",
+			DescriptionPlain = "Terrify Augment: Reduces Movement Speed of affected enemies",
 			Image = "CreepingTerrifyMod.png",
 			InternalName = "/Lotus/Powersuits/Necro/TerrorTotemAugmentCard",
 			Introduced = "18.14",
@@ -6435,6 +7564,7 @@ local modData = {
 		["Crescent Charge"] = {
 			BaseDrain = 0,
 			Description = "Charges an enemy within 25m dealing Puncture Damage and lifting them. While lifted, enemy is flung at nearby foes dealing an additional 20% of the thrown enemy's health and adding 5 Puncture Status to enemies within 5m.",
+			DescriptionPlain = "Charges and lifts an enemy to fling at nearby foes, dealing Puncture Damage and Puncture Status",
 			Image = "CrescentChargeMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedCatbrowGoreTossPrecept",
 			Introduced = "29",
@@ -6452,6 +7582,7 @@ local modData = {
 		["Crescent Devolution"] = {
 			BaseDrain = 0,
 			Description = "Devolves into its larval form when downed and charges at enemies, dealing 100 Puncture Damage. Regains true form after 30s.",
+			DescriptionPlain = "Devolves into larval form when downed to attack before reviving",
 			Image = "CrescentDevolutionMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/HornedInfestedCatbrowRespawn",
 			Introduced = "29",
@@ -6470,6 +7601,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "SWORDS_STANCE" },
 			Description = "Strong whirlwind attacks.",
+			DescriptionPlain = "Swords Stance with strong whirlwind attacks",
 			Image = "CrimsonDervishMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/CrimsonDervishMeleeTree",
 			Introduced = "13",
@@ -6487,6 +7619,7 @@ local modData = {
 		["Crimson Fugue"] = {
 			BaseDrain = 10,
 			Description = "+27.5% Turret Damage per enemy destroyed, for 8s (Maximum 5 stacks)",
+			DescriptionPlain = "Grants temporary Turret Damage per enemy destroyed",
 			Image = "CrimsonFugueMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanDamageOnKill",
 			Introduced = "29.10",
@@ -6504,6 +7637,7 @@ local modData = {
 		["Critical Deceleration"] = {
 			BaseDrain = 4,
 			Description = "+200% Critical Chance\r\n-20% Fire Rate",
+			DescriptionPlain = "Increases Critical Chance and reduces Fire Rate",
 			Image = "CriticalDecelerationMod.png",
 			Incompatible = { "Blunderbuss", "Flawed Blunderbuss" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/CorruptedCritChanceFireRateShotgun",
@@ -6523,6 +7657,7 @@ local modData = {
 		["Critical Delay"] = {
 			BaseDrain = 4,
 			Description = "+200% Critical Chance\r\n-20% Fire Rate (x2 for Bows)",
+			DescriptionPlain = "Increases Critical Chance and reduces Fire Rate",
 			Image = "CriticalDelayMod.png",
 			Incompatible = { "Point Strike", "Flawed Point Strike" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/DualStat/CorruptedCritRateFireRateRifle",
@@ -6542,6 +7677,7 @@ local modData = {
 		["Critical Focus"] = {
 			BaseDrain = 6,
 			Description = "+60% Critical Chance and Damage when Aiming",
+			DescriptionPlain = "Increases Critical Chance and Critical Damage while Aiming",
 			Image = "CriticalFocusMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleCritChanceDamageAimingMod",
 			Introduced = "24.2",
@@ -6561,6 +7697,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Radiation\r\n+60% Critical Chance",
+			DescriptionPlain = "Adds Radiation Damage and increases Critical Chance",
 			Icon = "CriticalMeltdown.png",
 			Image = "CriticalMeltdownMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventRadiationCritChanceMeleeMod",
@@ -6579,6 +7716,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = false,
 			Description = "Each kill increases Critical Chance and Critical Damage by 30% up to 300%. Reduce by 30% when fewer than 3 enemies are struck by the grenade explosion.",
+			DescriptionPlain = "Kills increase Critical Chance and Critical Damage, reduced if fewer enemies are hit by the grenade explosion",
 			Icon = "CriticalMutation.jpg",
 			Image = "CriticalMutationMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/Event/Nightwave/NightwaveCatabolystAugmentMod",
@@ -6598,6 +7736,7 @@ local modData = {
 		["Critical Precision"] = {
 			BaseDrain = 2,
 			Description = "Burst Fire Only: Headshots increase Critical Chance by 10% up to 500%. Missing with all shots in a burst removes up to 100% of this bonus Critical Chance.",
+			DescriptionPlain = "Burst Fire Only: Headshots grant stacking Critical Chance, reduced when a burst misses all shots",
 			Image = "CriticalPrecisionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveTiberonAugmentMod",
 			Introduced = "31.6.4",
@@ -6616,6 +7755,7 @@ local modData = {
 		["Critical Surge"] = {
 			BaseDrain = 6,
 			Description = "Breach Surge Augment: Teleporting to a Reservoir costs 50% Energy and grants 10% Critical Chance to Primary Weapons per meter traveled for 9s. Maximum 250% Critical Chance.",
+			DescriptionPlain = "Breach Surge Augment: Teleporting to a Reservoir costs Energy and grants temporary Primary Weapon Critical Chance based on distance traveled",
 			Image = "CriticalSurgeMod.png",
 			InternalName = "/Lotus/Powersuits/Wisp/WispHarnessAugmentCard",
 			Introduced = "29.5",
@@ -6635,6 +7775,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "DUAL_SWORDS_STANCE" },
 			Description = "Multi-angle strikes and deadly thrust attacks.",
+			DescriptionPlain = "Dual Swords Stance with multi-angle strikes and thrust attacks",
 			Image = "CrossingSnakesMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/DualSwordCmbTwoMeleeTree",
 			Introduced = "13",
@@ -6652,6 +7793,7 @@ local modData = {
 		["Crowd Dispersion"] = {
 			BaseDrain = 2,
 			Description = "Unleashes a 10.0m radial knockdown when multiple enemies are nearby, dealing 10.0 Damage.",
+			DescriptionPlain = "Unleashes a radial knockdown and Damage when enemies are nearby",
 			Image = "CrowdDispersionMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/CrowdDispersion",
 			Introduced = "7",
@@ -6669,6 +7811,7 @@ local modData = {
 		["Cruising Speed"] = {
 			BaseDrain = 4,
 			Description = "+100% Speed when no enemies within 3000m",
+			DescriptionPlain = "Increases Railjack Speed when no enemies are nearby",
 			Image = "CruisingSpeedMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Piloting/ZektiNonCombatSpeed",
 			Introduced = "27.4",
@@ -6687,6 +7830,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "HAMMERS_STANCE" },
 			Description = "Aerial attacks with Crowd Control combos.",
+			DescriptionPlain = "Hammers Stance with aerial attacks and Crowd Control combos",
 			Image = "CrushingRuinMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/HammerCmbTwoMeleeTree",
 			Introduced = "13",
@@ -6704,6 +7848,7 @@ local modData = {
 		["Cryo Coating"] = {
 			BaseDrain = 4,
 			Description = "+60% Cold\r\n+60% Status Chance",
+			DescriptionPlain = "Adds Cold Damage and increases Status Chance",
 			Image = "CryoCoatingMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventColdStatusMeleeMod",
 			Introduced = "24",
@@ -6722,6 +7867,7 @@ local modData = {
 		["Cryo Rounds"] = {
 			BaseDrain = 2,
 			Description = "+90% Cold",
+			DescriptionPlain = "Adds Cold Damage",
 			Image = "CryoRoundsMod.png",
 			Incompatible = { "Flawed Cryo Rounds", "Primed Cryo Rounds" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponFreezeDamageMod",
@@ -6743,6 +7889,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+60% Melee Damage per Status Type affecting the target\r\nNon-Critical hits deal +240% damage",
+			DescriptionPlain = "Increases Melee Damage per Status Type and increases non-Critical hit Damage",
 			Icon = "CulltheWeak.jpg",
 			Image = "CulltheWeakMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastCullTheWeakMod",
@@ -6761,6 +7908,7 @@ local modData = {
 			CompatibilityTags = { "RAPIER_STANCE" },
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Rapiers Stance designed for Conclave",
 			Image = "CunningAspectMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPRapierStanceOne",
 			Introduced = "Specters of the Rail",
@@ -6778,6 +7926,7 @@ local modData = {
 		["Cunning Drift"] = {
 			BaseDrain = 4,
 			Description = "+12% Slide\r\n-30% Friction\r\n+15% Ability Range",
+			DescriptionPlain = "Increases Slide distance, reduces Slide Friction, and increases Ability Range",
 			Image = "CunningDriftMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/OrokinChallenge/OrokinChallengeModCunning",
 			Introduced = "18",
@@ -6797,6 +7946,7 @@ local modData = {
 		["Curative Undertow"] = {
 			BaseDrain = 6,
 			Description = "Undertow Augment: Allies can stand in the pool to regain 30% Health every 1.5s. Hydroid will restore 10% Health.",
+			DescriptionPlain = "Undertow Augment: Allies in the pool periodically restore Health, with Hydroid restoring a smaller amount",
 			Image = "CurativeUndertowMod.png",
 			InternalName = "/Lotus/Powersuits/Pirate/LiquifyAugmentCard",
 			Introduced = "15",
@@ -6815,6 +7965,7 @@ local modData = {
 		["Cutting Edge"] = {
 			BaseDrain = 6,
 			Description = "+110% Melee Damage",
+			DescriptionPlain = "Increases Archmelee Damage",
 			Image = "CuttingEdgeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingMeleeDamageMod",
 			Introduced = "15",
@@ -6834,6 +7985,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "MACHETES_STANCE" },
 			Description = "Brutal strikes with deft movement.",
+			DescriptionPlain = "Machetes Stance with brutal strikes and deft movement",
 			Image = "CycloneKrakenMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/MacheteCmbTwoMeleeTree",
 			Introduced = "20.6",
@@ -6848,11 +8000,13 @@ local modData = {
 			Transmutable = true,
 			Type = "Machetes" 
 		},
+		-- D
 		["Da-Ren"] = {
 			BaseDrain = 0,
 			Class = "Vazarin",
 			Conclave = false,
 			Description = "+300 Operator Shields\r\n+30 bonus for each Unairu School Mod",
+			DescriptionPlain = "Increases Operator Max Shields with additional bonus for each Unairu School Mod equipped",
 			Icon = "Da-Ren.jpg",
 			Image = "Da-RenMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/ShieldSchool",
@@ -6870,6 +8024,7 @@ local modData = {
 		["Damage Decoy"] = {
 			BaseDrain = 6,
 			Description = "Decoy Augment: Decoy can be cast on enemies. Enemies who attack that decoy receive 5 random Status Effects, and the reflected damage is increased by 350%.",
+			DescriptionPlain = "Decoy Augment: Allows Decoy to be cast on enemies, applying random Status Effects and increasing reflected Damage against attackers",
 			Image = "DamageDecoyMod.png",
 			InternalName = "/Lotus/Powersuits/Loki/DecoyAugmentTwoCard",
 			Introduced = "35.5",
@@ -6888,6 +8043,7 @@ local modData = {
 		["Damzav-Vati"] = {
 			BaseDrain = 2,
 			Description = "+240% Viral",
+			DescriptionPlain = "Adds Viral Damage",
 			Image = "Damzav-VatiMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/Event/AkbroncoViralDamageMod",
 			Introduced = "29",
@@ -6908,6 +8064,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Sow Augment: Enemies killed while inflicted with Sow spread its effect in a 15m radius. Shadow's Death Harvest also inflicts Sow.",
+			DescriptionPlain = "Sow Augment: Enemies killed while inflicted with Sow spread its effect. Shadow's Death Harvest also inflicts Sow",
 			Icon = "DarkPropagation.jpg",
 			Image = "DarkPropagationMod.png",
 			InternalName = "/Lotus/Powersuits/Wraith/WraithSowAugmentCard",
@@ -6925,6 +8082,7 @@ local modData = {
 		["Dead Eye"] = {
 			BaseDrain = -2,
 			Description = "Squad receives +52.5% Sniper Rifle Damage",
+			DescriptionPlain = "Increases Sniper Rifle Damage for the squad",
 			Image = "DeadEyeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/PlayerSniperDamageAuraMod",
 			Introduced = "12",
@@ -6943,6 +8101,7 @@ local modData = {
 		["Deadly Efficiency"] = {
 			BaseDrain = 4,
 			Description = "On Reload From Empty:\r\n+120% Damage for 9s",
+			DescriptionPlain = "Grants temporary Damage after Reloading from empty magazine",
 			Image = "DeadlyEfficiencyMod.png",
 			Incompatible = { "Primed Deadly Efficiency" },
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingDamageAfterReloadMod",
@@ -6962,6 +8121,7 @@ local modData = {
 		["Deadly Maneuvers"] = {
 			BaseDrain = 4,
 			Description = "On Dodge, gain 400% Headshot Critical Chance for your next 2 shots.",
+			DescriptionPlain = "Grants temporary Headshot Critical Chance on Dodge",
 			Image = "DeadlyManeuversMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Nightwave/MagnusNightwaveMod",
@@ -6982,6 +8142,7 @@ local modData = {
 		["Deadly Sequence"] = {
 			BaseDrain = 4,
 			Description = "+200% Critical Chance\r\n+1 'Sequence'",
+			DescriptionPlain = "Increases Critical Chance. Grants Syndicate Radial Effect",
 			Image = "DeadlySequenceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/GrinlokMod",
 			Introduced = "15",
@@ -7001,6 +8162,7 @@ local modData = {
 		["Death Blossom"] = {
 			BaseDrain = 0,
 			Description = "Turret Cooldowns removed for 25s\r\nCooldown: 300s",
+			DescriptionPlain = "Temporarily removes Turret Cooldowns",
 			Image = "DeathBlossomMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Tactical/CrewShipDeathBlossomAbilityCard",
 			Introduced = "27.0",
@@ -7019,6 +8181,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+300% Weakpoint Damage to enemies open to Mercy Kills",
+			DescriptionPlain = "Increases Weakpoint Damage to enemies open to Mercy Kills",
 			Icon = "DeathSender.jpg",
 			Image = "DeathSenderMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponWeakpointMercyKillShotgunMod",
@@ -7036,6 +8199,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "Decoy Augment: 50% of damage Loki takes is transferred to Decoy, and vice versa.",
+			DescriptionPlain = "Decoy Augment: Transfers a portion of Damage taken between Loki and Decoy",
 			Image = "DeceptiveBondMod.png",
 			Incompatible = { "Savior Decoy" },
 			InternalName = "/Lotus/Powersuits/Loki/DecoyPvPAugmentCard",
@@ -7056,6 +8220,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "NIKANAS_STANCE" },
 			Description = "Fierce, double-handed strikes.",
+			DescriptionPlain = "Nikana Stance with fierce double-handed strikes",
 			Image = "DecisiveJudgementMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/KatanaCmbTwoMeleeTree",
 			Introduced = "13.1.2",
@@ -7073,6 +8238,7 @@ local modData = {
 		["Deep Freeze"] = {
 			BaseDrain = 2,
 			Description = "+90% Cold",
+			DescriptionPlain = "Adds Cold Damage",
 			Image = "DeepFreezeMod.png",
 			Incompatible = { "Flawed Deep Freeze" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponFreezeDamageMod",
@@ -7092,6 +8258,7 @@ local modData = {
 		["Defensive Fire"] = {
 			BaseDrain = 6,
 			Description = "+9% Maximum Shields per enemy killed for 10s (Maximum 10 stacks)",
+			DescriptionPlain = "Grants stacking temporary Maximum Shields per enemy killed",
 			Image = "DefensiveFireMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Engineering/LavanMaxShieldOnKill",
 			Introduced = "29.10",
@@ -7110,6 +8277,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "Reckoning Augment: Health Orbs become unusable by enemies for 10s.",
+			DescriptionPlain = "PvP Only: Reckoning Augment: Makes Health Orbs temporarily unusable by enemies",
 			Image = "DefiledReckoningMod.png",
 			InternalName = "/Lotus/Powersuits/Paladin/ReckoningPvPAugmentCard",
 			Introduced = "16.5",
@@ -7129,6 +8297,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "BLADE_AND_WHIP_STANCE" },
 			Description = "Sudden lashes, lethal slashes.",
+			DescriptionPlain = "Blade And Whip Stance with sudden lashes and lethal slashes",
 			Image = "DefiledSnapdragonMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/SwordWhipCmbOneMeleeTree",
 			Introduced = "17.11",
@@ -7147,6 +8316,7 @@ local modData = {
 			BaseDrain = 10,
 			Conclave = true,
 			Description = "On Headshot:\r\n+10% Mobility for 4s",
+			DescriptionPlain = "PvP Only: Grants temporary Mobility on Headshot",
 			Image = "DeftTempoMod.png",
 			IncompatibilityTags = { "AOE" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/FasterBulletJumponHeadshotRifleMod",
@@ -7166,6 +8336,7 @@ local modData = {
 		["Depleted Reload"] = {
 			BaseDrain = 2,
 			Description = "-60% Magazine Capacity\r\n+48% Reload Speed",
+			DescriptionPlain = "Reduces Magazine Capacity and increases Reload Speed",
 			Image = "DepletedReloadMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/DualStat/CorruptedReloadSpeedMaxClipRifle",
 			Introduced = "17",
@@ -7184,6 +8355,7 @@ local modData = {
 		["Desiccation's Curse"] = {
 			BaseDrain = 6,
 			Description = "Desiccation Augment: Killing a blinded enemy with a Finisher has a 100% chance to summon a Swarm Kavat that will spread Scarab Swarm. Maximum Swarm Kavats +2.",
+			DescriptionPlain = "Desiccation Augment: Grants a chance to summon a Swarm Kavat that spreads Scarab Swarm when killing a blinded enemy with a Finisher, and increases Maximum Swarm Kavats",
 			Image = "Desiccation'sCurseMod.png",
 			InternalName = "/Lotus/Powersuits/Sandman/SandmanBlastAugmentCard",
 			Introduced = "24.2.7",
@@ -7202,6 +8374,7 @@ local modData = {
 		Despoil = {
 			BaseDrain = 6,
 			Description = "Desecrate Augment: No longer consumes Energy, but consumes 10 Health per corpse instead.",
+			DescriptionPlain = "Desecrate Augment: Consumes Health per corpse instead of Energy",
 			Image = "DespoilMod.png",
 			InternalName = "/Lotus/Powersuits/Necro/SearchTheDeadAugmentCard",
 			Introduced = "15.6",
@@ -7220,6 +8393,7 @@ local modData = {
 		["Detect Vulnerability"] = {
 			BaseDrain = 6,
 			Description = "Upon completing research on an enemy, subsequent scans will reveal their weak points.",
+			DescriptionPlain = "Scans reveal Weak Points on enemies with completed research",
 			Image = "DetectVulnerabilityMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/WeaknessScanPrecept",
 			Introduced = "16",
@@ -7238,6 +8412,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Enemies dispatched with Mercy Kills explode in a 9m radius for 45% of their remaining health dealing Blast Damage.",
+			DescriptionPlain = "Enemies killed by Mercy Kills explode, applying Blast Damage based on remaining Health",
 			Icon = "DetonationInjector.jpg",
 			Image = "DetonationInjectorMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/ExplodeOnExecutionMod",
@@ -7254,6 +8429,7 @@ local modData = {
 		["Diamond Skin"] = {
 			BaseDrain = 4,
 			Description = "+45% Radiation Resistance",
+			DescriptionPlain = "Increases Radiation Damage Resistance",
 			Image = "DiamondSkinMod.png",
 			Incompatible = { "Flawed Diamond Skin" },
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarDamageResistanceLaser",
@@ -7274,6 +8450,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Enables Tennokai. Opportunities occur every 4 melee hits instead of at random.",
+			DescriptionPlain = "Enables Tennokai with Opportunities occurring at a fixed melee hit interval",
 			Icon = "Discipline'sMerit.png",
 			Image = "Discipline'sMeritMod.png",
 			IncompatibilityTags = { "POWER_WEAPON_LITE", "NO_HEAVY_ATTACK" },
@@ -7292,6 +8469,7 @@ local modData = {
 		Dig = {
 			BaseDrain = 0,
 			Description = "The kubrow sniffs out buried objects and digs them up.\r\n+270% Success Chance",
+			DescriptionPlain = "Kubrow digs up buried objects and increases its Success Chance",
 			Image = "DigMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowDigPrecept",
 			Introduced = "14",
@@ -7311,6 +8489,7 @@ local modData = {
 			BaseDrain = 10,
 			Conclave = true,
 			Description = "+100% Accuracy when Aiming",
+			DescriptionPlain = "Increases Accuracy when Aiming",
 			Image = "DirectedConvergenceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/SupraHigherAccuracyAiming",
 			Introduced = "17.10",
@@ -7333,6 +8512,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+385% Melee Damage\r\nConvert all base Physical Damage to Puncture Damage",
+			DescriptionPlain = "Increases Companion Melee Damage and converts all base Physical Damage to Puncture Damage",
 			Icon = "DisablingConditioning.jpg",
 			Image = "DisablingConditioningMod.png",
 			Incompatible = { "Brute Conditioning", "Precision Conditioning" },
@@ -7350,6 +8530,7 @@ local modData = {
 		["Disarming Purity"] = {
 			BaseDrain = 4,
 			Description = "Secondary Fire mode has a 40% chance to disarm enemies.\r\n+1 'Purity'",
+			DescriptionPlain = "Grants Alternative Fire a chance to disarm enemies. Grants Syndicate Radial Effect",
 			Image = "DisarmingPurityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/PantheraMod",
 			Introduced = "20.4",
@@ -7370,6 +8551,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "Soul Punch Augment: Depletes up to 25 Energy from the target.",
+			DescriptionPlain = "PvP Only: Soul Punch Augment: Depletes Energy from the target",
 			Image = "DischargeStrikeMod.png",
 			InternalName = "/Lotus/Powersuits/Necro/SoulPunchPvPAugmentCard",
 			Introduced = "18.5",
@@ -7388,6 +8570,7 @@ local modData = {
 		["Dispatch Overdrive"] = {
 			BaseDrain = 4,
 			Description = "On Heavy Attack Hit:\r\n+60% Movement Speed for 15s",
+			DescriptionPlain = "Grants temporary Movement Speed on Heavy Attack hit",
 			Image = "DispatchOverdriveMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON", "POWER_WEAPON_LITE", "NO_HEAVY_ATTACK" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/MoveSpeedOnChannelKillMod",
@@ -7408,6 +8591,7 @@ local modData = {
 		Disruptor = {
 			BaseDrain = 2,
 			Description = "+90% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Image = "DisruptorMod.png",
 			Incompatible = { "Flawed Disruptor" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponImpactDamageMod",
@@ -7427,6 +8611,7 @@ local modData = {
 		["Divine Retribution"] = {
 			BaseDrain = 6,
 			Description = "Divine Spears Augment: Status Effects spread to all speared enemies. Spear explosions scale by 1.5x of remaining Slash, Toxin and Heat Status Effects. Base Radius is 14m.",
+			DescriptionPlain = "Divine Spears Augment: Spreads Status Effects to speared enemies and scales spear explosions from remaining Slash, Toxin, and Heat Status Effects",
 			Image = "DivineRetributionMod.png",
 			InternalName = "/Lotus/Powersuits/Nezha/NezhaSpearAugmentTwoCard",
 			Introduced = "35.5",
@@ -7446,6 +8631,7 @@ local modData = {
 			_IgnoreEntry = true,
 			BaseDrain = 6,
 			Description = "Dive Bomb Augment - Enemies within 12 meters of the point of impact are dragged into it.",
+			DescriptionPlain = "Dive Bomb Augment: Drags nearby enemies into the point of impact",
 			Image = "DivebombVortexMod.png",
 			Introduced = "15",
 			CodexSecret = false,
@@ -7464,6 +8650,7 @@ local modData = {
 			BaseDrain = 0,
 			Conclave = false,
 			Description = "Fabricate 3 Specters that fight for 30s. Each deals 85% of the Hound's damage and cannot use Abilities.",
+			DescriptionPlain = "Create temporary Specters that deal a portion of the Hound's Damage. Specters cannot use Abilities",
 			Image = "DiversifiedDenialMod.png",
 			Incompatible = { "Reflex Denial", "Evasive Denial" },
 			InternalName = "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetClonePrecept",
@@ -7486,6 +8673,7 @@ local modData = {
 			CompatibilityTags = { "DUAL_DAGGERS_STANCE" },
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Dual Swords Stance",
 			Image = "DividingBladesMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPDualSwordStanceOne",
 			Introduced = "Specters of the Rail",
@@ -7503,6 +8691,7 @@ local modData = {
 		["Dizzying Rounds"] = {
 			BaseDrain = 4,
 			Description = "Shots from less than 8m stun enemies and open them to finishers.\r\n+200% Status Chance",
+			DescriptionPlain = "Close-range shots stun enemies and open them to Finishers. Increases Status Chance",
 			Image = "DizzyingRoundsMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Nightwave/BroncoNightwaveMod",
@@ -7524,6 +8713,7 @@ local modData = {
 			BaseDrain = 10,
 			Conclave = true,
 			Description = "ON HIT:\r\n20% Bonus Damage on next Shot for 2s.\r\nStacks up to 20x outside of Conclave.",
+			DescriptionPlain = "Grants stacking temporary bonus Damage on next shot on hit",
 			Image = "DoubleTapMod.png",
 			Incompatible = { "Hydraulic Gauge", "Loose Hatch", "Maximum Capacity" },
 			IncompatibilityTags = { "SINGLESHOT" },
@@ -7545,6 +8735,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "-20% Weapon Recoil\r\nand +20% Accuracy when Sliding",
+			DescriptionPlain = "Reduces Weapon Recoil and increases Accuracy when Sliding",
 			Image = "Double-BarrelDriftMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Shotgun/MoreAccuracyLessRecoilSlidingShotgunMod",
 			Introduced = "17",
@@ -7564,6 +8755,7 @@ local modData = {
 		["Draining Bite"] = {
 			BaseDrain = 0,
 			Description = "Vasca Kavat inflicts 5 stacks of Slash at 150% of its melee damage and restores 10% Health to itself.",
+			DescriptionPlain = "Vasca Kavat applies Slash Status and restores Health to itself",
 			Image = "DrainingBiteMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowVampireBitePrecept",
 			Introduced = "26",
@@ -7582,6 +8774,7 @@ local modData = {
 			BaseDrain = 10,
 			Conclave = true,
 			Description = "+100% chance of Energy Drain explosion\r\n-60% Magazine Capacity\r\n-60% Ammo Maximum",
+			DescriptionPlain = "PvP Only: Grants a chance for an Energy Drain explosion. Reduces Magazine Capacity and Ammo Maximum",
 			Image = "DrainingGloomMod.png",
 			IncompatibilityTags = { "SINGLESHOT" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Pistol/DespairEnergyDrainAoE",
@@ -7602,6 +8795,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Increased Damage and Status Chance by +20% for every 75 Warframe Health. Capped at 360%",
+			DescriptionPlain = "Increases Damage and Status Chance scaling with Warframe Health",
 			Icon = "DreadfulKillshot.jpg",
 			Image = "DreadfulKillshotMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveBasmuAugmentMod",
@@ -7618,6 +8812,7 @@ local modData = {
 		["Dread Ward"] = {
 			BaseDrain = 6,
 			Description = "Dread Mirror Augment: Become unkillable for 8s when Dread Mirror kills a target by ripping its life force.",
+			DescriptionPlain = "Dread Mirror Augment: Grants temporary Invulnerability when Dread Mirror kills a target",
 			Image = "DreadWardMod.png",
 			InternalName = "/Lotus/Powersuits/Garuda/GarudaShieldAugmentCard",
 			Introduced = "24.7",
@@ -7638,6 +8833,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "Squad receives +0.3 Energy Regen/s and +1.5 Health Regen/s",
+			DescriptionPlain = "Grants Energy Regen and Health Regen for the squad",
 			Icon = "Dreamer'sBond.jpg",
 			Image = "Dreamer'sBondMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/PlayerEnergyHealthRegenAuraMod",
@@ -7656,6 +8852,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Enables Tennokai. Increases opportunity chance by 50% and critical damage by 32% for Tennokai attacks.",
+			DescriptionPlain = "Enables Tennokai and increases Opportunity Chance and Critical Damage for Tennokai attacks",
 			Icon = "Dreamer'sWrath.png",
 			Image = "Dreamer'sWrathMod.png",
 			IncompatibilityTags = { "POWER_WEAPON_LITE", "NO_HEAVY_ATTACK" },
@@ -7675,6 +8872,7 @@ local modData = {
 		["Drifting Contact"] = {
 			BaseDrain = 2,
 			Description = "+10s Combo Duration\r\n+40% Status Chance",
+			DescriptionPlain = "Increases Combo Duration and Status Chance",
 			Image = "DriftingContactMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/DualStat/ComboTimeStatusChanceMod",
@@ -7696,6 +8894,7 @@ local modData = {
 			Class = "Antivirus",
 			CodexSecret = false,
 			Description = "Your digital virus buster",
+			DescriptionPlain = "Used to defeat a Technocyte Coda",
 			Icon = "Drive-Duster.png",
 			Image = "Drive-DusterMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Immortal/AntivirusFiveMod",
@@ -7713,6 +8912,7 @@ local modData = {
 		["Dual Rounds"] = {
 			BaseDrain = 6,
 			Description = "+60% Multishot",
+			DescriptionPlain = "Increases Multishot",
 			Image = "DualRoundsMod.png",
 			Incompatible = { "Primed Dual Rounds" },
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleFireIterationsMod",
@@ -7732,6 +8932,7 @@ local modData = {
 		Duality = {
 			BaseDrain = 6,
 			Description = "Metamorphosis Augment: Equinox's other half breaks free for 10s, dealing 300% Damage.",
+			DescriptionPlain = "Metamorphosis Augment: Spawns an Equinox Specter of the opposite form that deals increased Damage",
 			Image = "DualityMod.png",
 			InternalName = "/Lotus/Powersuits/YinYang/YinYangSwitchAugmentCard",
 			Introduced = "18.4.7",
@@ -7750,6 +8951,7 @@ local modData = {
 		["Duplex Bond"] = {
 			BaseDrain = 4,
 			Description = "Companion will clone itself each time you expend 100 energy, up to 3 clones. Clones live 30s and cannot use Abilities. Their kills have a 50% chance of dropping Energy Orbs.",
+			DescriptionPlain = "Companion clones itself when spending Energy; clones cannot use Abilities and have a chance to drop Energy Orbs on kill",
 			Image = "DuplexBondMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/VoidClone",
 			Introduced = "34",
@@ -7764,28 +8966,11 @@ local modData = {
 			Transmutable = false,
 			Type = "Companion" 
 		},
-		["Empazu-Shol"] = {
-			BaseDrain = 0,
-			Class = "Zenurik",
-			Conclave = false,
-			Description = "+12% Tauron Strike Initial Charge.\r\n+2% bonus for each Mod from a unique School",
-			Icon = "Empazu-Shol.jpg",
-			Image = "Empazu-SholMod.png",
-			InternalName = "/Lotus/Upgrades/Mods/Antiques/UltimateInitialChargeSchools",
-			--Incompatible = { "" },
-			Introduced = "41",
-			Link = "Empazu-Shol",
-			MaxRank = 5,
-			Name = "Empazu-Shol",
-			Polarity = "Universal",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = false,
-			Type = "Antique",
-		},
+		-- E
 		["EMP Aura"] = {
 			BaseDrain = -2,
 			Description = "Enemy Corpus lose -15% Accuracy",
+			DescriptionPlain = "Enemy Corpus lose Accuracy for the squad",
 			Image = "EMPAuraMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/RobotPoorAimAuraMod",
 			Introduced = "18.13",
@@ -7805,6 +8990,7 @@ local modData = {
 			BaseDrain = 4,
 			Conclave = true,
 			Description = "+40% Zoom",
+			DescriptionPlain = "Increases Zoom",
 			Image = "EagleEyeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponZoomFovMod",
 			Introduced = "8",
@@ -7824,6 +9010,7 @@ local modData = {
 		["Efficient Beams"] = {
 			BaseDrain = 4,
 			Description = "Only consume ammo when dealing damage.\r\n+150% Status Chance",
+			DescriptionPlain = "Only consume ammo when dealing damage. Increases Status Chance",
 			Image = "EfficientBeamsMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/Event/Arbitration/CrpSplitLaserArbitrationMod",
@@ -7844,6 +9031,7 @@ local modData = {
 		["Efficient Transferral"] = {
 			BaseDrain = 4,
 			Description = "+30% Ability Duration",
+			DescriptionPlain = "Increases Ability Duration",
 			Image = "EfficientTransferralMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingSuitAbilityDurationMod",
 			Introduced = "15",
@@ -7863,6 +9051,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "+20% Magazine Reloaded/s when Holstered",
+			DescriptionPlain = "Increases Magazine Reloaded Per Second when Holstered",
 			Image = "EjectMagazineMod.png",
 			IncompatibilityTags = { "AOE", "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Pistol/PassiveReloadMod",
@@ -7884,6 +9073,7 @@ local modData = {
 			_IgnoreEntry = true,
 			BaseDrain = -2,
 			Description = "Reduced damage from electrical attacks +%d DAMAGE RESISTANCE",
+			DescriptionPlain = "Grants Electric Damage Resistance for the squad",
 			Image = "Electrical Resistance.jpg",
 			Link = "Electrical Resistance",
 			MaxRank = 5,
@@ -7898,6 +9088,7 @@ local modData = {
 		["Electrified Barrel"] = {
 			BaseDrain = 4,
 			Description = "+120% Electricity",
+			DescriptionPlain = "Increases Electricity Damage",
 			Image = "ElectrifiedBarrelMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingWeaponElectricityDamageMod",
 			Introduced = "15",
@@ -7916,6 +9107,7 @@ local modData = {
 		["Electro Pulse"] = {
 			BaseDrain = 2,
 			Description = "Every 5s, Sentinel will continually zap an enemy within 15m, trapping them in a stunned state.",
+			DescriptionPlain = "Every 5s, Sentinel will continually zap a nearby enemy and stun them",
 			Image = "ElectroPulseMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/TaserStun",
 			Introduced = "17.3",
@@ -7933,6 +9125,7 @@ local modData = {
 		["Electromagnetic Shielding"] = {
 			BaseDrain = 4,
 			Description = "While blocking, redirect 50% of damage taken by allies within 12m to yourself.",
+			DescriptionPlain = "While blocking, redirect damage taken by nearby allies to yourself",
 			Image = "ElectromagneticShieldingMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/Event/ProjectNightwatch/AckBruntNightwatchMod",
@@ -7954,6 +9147,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "Squad Receives +12% Status Chance",
+			DescriptionPlain = "Increases Status Chance for the squad",
 			Icon = "ElementalFocus.jpg",
 			Image = "ElementalFocusMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/PlayerStatusChanceAuraMod",
@@ -7971,6 +9165,7 @@ local modData = {
 		["Elemental Sandstorm"] = {
 			BaseDrain = 6,
 			Description = "Sandstorm Augment: Sandstorm gains 50% Ability Range and has a 100% chance of inflicting Status Effects based on the Damage Types on the equipped Melee Weapon.",
+			DescriptionPlain = "Sandstorm Augment: Sandstorm gains increased Ability Range and inflicts Status Effects based on the Damage Types on the equipped Melee Weapon",
 			Image = "ElementalSandstormMod.png",
 			InternalName = "/Lotus/Powersuits/Sandman/SandmanStormAugmentCard",
 			Introduced = "The Silver Grove",
@@ -7990,6 +9185,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "SWORDS_AND_SHIELD_STANCE" },
 			Description = "Rapid attacks using sword and shield.",
+			DescriptionPlain = "Sword And Shield Stance with rapid attacks using sword and shield",
 			Image = "EleventhStormMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/SwordShieldCmbOneMeleeTree",
 			Introduced = "14",
@@ -8009,6 +9205,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "The companion will avoid attacking. +50% Evasion",
+			DescriptionPlain = "The companion will avoid attacking. Increases Evasion",
 			Icon = "ElusivePosture.jpg",
 			Image = "ElusivePostureMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastPacifistStance",
@@ -8025,6 +9222,7 @@ local modData = {
 		["Elusive Retribution"] = {
 			BaseDrain = 6,
 			Description = "Elude Augment: Every attack Baruuk Eludes increases his Melee Attack Speed and Melee Critical Damage by 5% up to 6 stacks. Stacks last 6s.",
+			DescriptionPlain = "Elude Augment: Every attack Baruuk Eludes temporarily increases his Melee Attack Speed and Melee Critical Damage",
 			Image = "ElusiveRetributionMod.png",
 			InternalName = "/Lotus/Powersuits/Pacifist/PacifistDodgeAugmentCard",
 			Introduced = "35.5",
@@ -8043,6 +9241,7 @@ local modData = {
 		["Embedded Catalyzer"] = {
 			BaseDrain = 4,
 			Description = "On Ability Cast:\r\n+90% Status Chance when Aiming for 9s",
+			DescriptionPlain = "On Ability Cast, grants temporary Status Chance when Aiming",
 			Image = "EmbeddedCatalyzerMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/Event/StatusProcWhileAimingPistolMod",
 			Introduced = "18.4.1",
@@ -8062,6 +9261,7 @@ local modData = {
 			BaseDrain = 10,
 			Conclave = true,
 			Description = "On Kill:\r\n+50% Reload Speed for 3s",
+			DescriptionPlain = "On kill, grants temporary Reload Speed bonus",
 			Image = "EmergentAftermathMod.png",
 			IncompatibilityTags = { "Vectis" },
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/FasterReloadOnKillSniperMod",
@@ -8078,9 +9278,29 @@ local modData = {
 			Type = "Sniper",
 			UpgradeTypes = { "WEAPON_RELOAD_SPEED" }
 		},
+		["Empazu-Shol"] = {
+			BaseDrain = 0,
+			Class = "Zenurik",
+			Conclave = false,
+			Description = "+12% Tauron Strike Initial Charge.\r\n+2% bonus for each Mod from a unique School",
+			DescriptionPlain = "Increases Tauron Strike Initial Charge. Initial Charge bonus increases for each Mod from a unique Focus School",
+			Icon = "Empazu-Shol.jpg",
+			Image = "Empazu-SholMod.png",
+			InternalName = "/Lotus/Upgrades/Mods/Antiques/UltimateInitialChargeSchools",
+			Introduced = "41",
+			Link = "Empazu-Shol",
+			MaxRank = 5,
+			Name = "Empazu-Shol",
+			Polarity = "Universal",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Antique",
+		},
 		["Empowered Blades"] = {
 			BaseDrain = -2,
 			Description = "Squad receives +60% Status Chance and Status Damage on Heavy Attacks, but lose 90 Shields per hit.",
+			DescriptionPlain = "Squad gets increased Status Chance and Status Damage on Heavy Attacks, but lose Shields per hit",
 			Image = "EmpoweredBladesMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/FairyQuest/FairyQuestShieldsToCritAuraMod",
 			Introduced = "The Silver Grove",
@@ -8098,6 +9318,7 @@ local modData = {
 		["Empowered Quiver"] = {
 			BaseDrain = 6,
 			Description = "Quiver Augment: Dashwire grants allies 100% Critical Damage. Cloak arrow has a 100% chance to prevent Status Effects.",
+			DescriptionPlain = "Quiver Augment: Dashwire grants allies Critical Damage. Cloak arrow has a chance to prevent Status Effects",
 			Image = "EmpoweredQuiverMod.png",
 			Incompatible = { "Power of Three" },
 			InternalName = "/Lotus/Powersuits/Ranger/RangerQuiverAugmentCard",
@@ -8117,6 +9338,7 @@ local modData = {
 		["Endless Lullaby"] = {
 			BaseDrain = 6,
 			Description = "Lull Augment: Performing a finisher on or killing a sleeping enemy will retrigger Lull for 100% of the remaining duration.\r\nPassive: +50% Lull Duration.",
+			DescriptionPlain = "Lull Augment: Performing a finisher on or killing a sleeping enemy will retrigger Lull for the remaining duration. Increases Lull Ability Duration",
 			Image = "EndlessLullabyMod.png",
 			InternalName = "/Lotus/Powersuits/Pacifist/PacifistWaveAugmentCard",
 			Introduced = "27.1",
@@ -8135,6 +9357,7 @@ local modData = {
 		["Endoparasitic Vector"] = {
 			BaseDrain = 0,
 			Description = "Transmit an endoparasite to an enemy within 30m. Tentacles spawn from it, clinging to enemies within 10m slowing them as they move further from the parasite, and dealing 20 Viral Damage/sec over 5s.",
+			DescriptionPlain = "Send a parasite that spawn tentacles to cling to enemies, slowing them and dealing Viral Damage Over Time",
 			Image = "EndoparasiticVectorMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorSpitParasitePrecept",
 			Introduced = "29",
@@ -8152,6 +9375,7 @@ local modData = {
 		["Endurance Drift"] = {
 			BaseDrain = 4,
 			Description = "+10% Energy Max\r\n+12% Parkour Velocity",
+			DescriptionPlain = "Increases Energy Max and increases Parkour Velocity",
 			Image = "EnduranceDriftMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/OrokinChallenge/OrokinChallengeModEndurance",
 			Introduced = "18",
@@ -8171,6 +9395,7 @@ local modData = {
 		["Enduring Affliction"] = {
 			BaseDrain = 4,
 			Description = "+100% Status Chance on Lifted enemies",
+			DescriptionPlain = "Increases Status Chance on Lifted enemies",
 			Image = "EnduringAfflictionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/Channel/ChannelProcTimeExtendOnHitMod",
 			Introduced = "19.2",
@@ -8186,9 +9411,29 @@ local modData = {
 			Type = "Melee",
 			UpgradeTypes = { "WEAPON_PROC_CHANCE" }
 		},
+		["Enduring Bastille"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "Bastille Augment: Killing an enemy in Bastille extends the duration by 2s. Vortex's duration is increased by 70% of its Maximum Duration for each additional Vortex thrown into it.",
+			DescriptionPlain = "Bastille Augment: Killing an enemy in Bastille extends its duration. Vortex duration is increased for each additional Vortex thrown into it",
+			Icon = "EnduringBastille.png",
+			Image = "EnduringBastilleMod.png",
+			InternalName = "/Lotus/Powersuits/Trapper/LevTrapAugmentCard",
+			Introduced = "15.6",
+			IsAbilityAugment = true,
+			Link = "Enduring Bastille",
+			MaxRank = 3,
+			Name = "Enduring Bastille",
+			Polarity = "Zenurik",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Vauban" 
+		},
 		["Enduring Strike"] = {
 			BaseDrain = 4,
 			Description = "+20% Additional Combo Count Chance on Lifted enemies",
+			DescriptionPlain = "Increases Additional Combo Count Chance on Lifted enemies",
 			Image = "EnduringStrikeMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/Channel/ChannelStatusMod",
@@ -8207,6 +9452,7 @@ local modData = {
 		["Enemy Radar"] = {
 			BaseDrain = -2,
 			Description = "Highlights enemies on the Minimap\r\nSquad receives +30 Enemy Radar",
+			DescriptionPlain = "Highlights enemies on the Minimap and increases Enemy Radar for the squad",
 			Image = "EnemyRadarMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/PlayerEnemyRadarAuraMod",
 			Introduced = "5",
@@ -8225,6 +9471,7 @@ local modData = {
 		["Enemy Sense"] = {
 			BaseDrain = 2,
 			Description = "+30m Enemy Radar",
+			DescriptionPlain = "Adds Enemy Radar",
 			Image = "EnemySenseMod.png",
 			Incompatible = { "Flawed Enemy Sense" },
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarEnemyRadarMod",
@@ -8245,6 +9492,7 @@ local modData = {
 		["Energizing Shot"] = {
 			BaseDrain = 0,
 			Description = "Shoot Energy Orbs to obtain them with +110% extra effect.",
+			DescriptionPlain = "Shoot Energy Orbs to obtain them with increased Energy gain",
 			Image = "EnergizingShotMod.png",
 			Incompatible = { "Concealed Explosives" },
 			IncompatibilityTags = { "POWER_WEAPON", "AOE" },
@@ -8266,6 +9514,7 @@ local modData = {
 		["Energy Amplifier"] = {
 			BaseDrain = 6,
 			Description = "+60% Ability Range",
+			DescriptionPlain = "Increases Ability Range",
 			Image = "EnergyAmplifierMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingSuitAbilityRangeMod",
 			Introduced = "15.1",
@@ -8284,6 +9533,7 @@ local modData = {
 		["Energy Channel"] = {
 			BaseDrain = 4,
 			Description = "Converts 200% of Energy used to up to 200 Bonus Damage on next Melee Attack.",
+			DescriptionPlain = "Converts Energy used into minor Bonus Damage on next Melee Attack",
 			Image = "EnergyChannelMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponPowerDamageMod",
@@ -8303,6 +9553,7 @@ local modData = {
 		["Energy Conversion"] = {
 			BaseDrain = 10,
 			Description = "Energy Orbs grant 50% more Ability Strength to your next cast.",
+			DescriptionPlain = "Energy Orbs grant more Ability Strength to your next cast",
 			Image = "EnergyConversionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/EnergyPickupGivesStrengthMod",
 			Introduced = "18.5",
@@ -8320,6 +9571,7 @@ local modData = {
 		["Energy Field"] = {
 			BaseDrain = 6,
 			Description = "Energy Shell Augment: Energy Shell applies to allies within 140m.",
+			DescriptionPlain = "Energy Shell Augment: Energy Shell applies to nearby allies",
 			Image = "EnergyFieldMod.png",
 			InternalName = "/Lotus/Powersuits/Archwing/StandardJetPack/FireShieldAugmentCard",
 			Introduced = "Specters of the Rail",
@@ -8338,6 +9590,7 @@ local modData = {
 		["Energy Generator"] = {
 			BaseDrain = 4,
 			Description = "Dethcube drops an Energy Orb after assisting in 10 kills.",
+			DescriptionPlain = "Dethcube drops an Energy Orb after assisting in 10 kills",
 			Image = "EnergyGeneratorMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/ItemDropOnAssist",
 			Introduced = "23.10",
@@ -8355,6 +9608,7 @@ local modData = {
 		["Energy Inversion"] = {
 			BaseDrain = 2,
 			Description = "+100% Shield Capacity",
+			DescriptionPlain = "Increases Shield Capacity",
 			Image = "EnergyInversionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingSuitShieldMaxMod",
 			Introduced = "15.1",
@@ -8374,6 +9628,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Warframe receives +3 Energy Regen/s",
+			DescriptionPlain = "Adds passive Energy Regen",
 			Icon = "EnergyNexus.png",
 			Image = "EnergyNexusMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarEnergyRegenMod",
@@ -8391,6 +9646,7 @@ local modData = {
 		["Energy Siphon"] = {
 			BaseDrain = -2,
 			Description = "Squad receives +0.6 Energy Regen/s",
+			DescriptionPlain = "Adds passive Energy Regen for the squad",
 			Image = "EnergySiphonMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/PlayerEnergyRegenAuraMod",
 			Introduced = "5",
@@ -8409,6 +9665,7 @@ local modData = {
 		["Energy Transfer"] = {
 			BaseDrain = 6,
 			Description = "Mend & Maim Augment: 100% of charge is conserved when switching between forms.",
+			DescriptionPlain = "Mend & Maim Augment: Conserve Mend & Maim charge when switching between forms",
 			Image = "EnergyTransferMod.png",
 			InternalName = "/Lotus/Powersuits/YinYang/YinYangBurstAugmentCard",
 			Introduced = "22.17.3",
@@ -8427,6 +9684,7 @@ local modData = {
 		["Enhanced Durability"] = {
 			BaseDrain = 4,
 			Description = "+100% Health",
+			DescriptionPlain = "Increases Health",
 			Image = "EnhancedDurabilityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingSuitHealthMaxMod",
 			Introduced = "15",
@@ -8445,6 +9703,7 @@ local modData = {
 		["Enhanced Vitality"] = {
 			BaseDrain = 2,
 			Description = "+250% Health",
+			DescriptionPlain = "Increases Health",
 			Image = "EnhancedVitalityMod.png",
 			Incompatible = { "Link Vitality" },
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/SentinelHealthMaxMod",
@@ -8464,6 +9723,7 @@ local modData = {
 		Enraged = {
 			BaseDrain = 6,
 			Description = "Hysteria Augment: Damage increased by 350%, Critical Chance increased by 350%. Hysteria lasts for 15s, and receives a matching cooldown.",
+			DescriptionPlain = "Hysteria Augment: Increases Damage and Critical Chance. Hysteria lasts temporarily with a matching cooldown",
 			Image = "EnragedMod.png",
 			Incompatible = { "Hysterical Assault" },
 			InternalName = "/Lotus/Powersuits/Berserker/LastStandAugmentTwoCard",
@@ -8483,6 +9743,7 @@ local modData = {
 		["Entropy Burst"] = {
 			BaseDrain = 4,
 			Description = "+20 Final Status Chance\r\n+1 'Entropy'",
+			DescriptionPlain = "Increases Final Status Chance. Grants Syndicate Radial Effect",
 			Image = "EntropyBurstMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/SupraMod",
 			Introduced = "15",
@@ -8502,6 +9763,7 @@ local modData = {
 		["Entropy Detonation"] = {
 			BaseDrain = 4,
 			Description = "Lethal ground attacks cause enemies to explode dealing +1,000\r\n(+20% Enemy Max Health) Blast Damage\r\nin a 10m radius.\r\n+1 'Entropy'",
+			DescriptionPlain = "Lethal ground attacks cause enemies to explode dealing Blast Damage based on Enemy Max Health. Grants Syndicate Radial Effect",
 			Image = "EntropyDetonationMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/ObexMod",
 			Introduced = "20.4",
@@ -8521,6 +9783,7 @@ local modData = {
 		["Entropy Flight"] = {
 			BaseDrain = 4,
 			Description = "+140% Projectile Speed\r\n+1 'Entropy'",
+			DescriptionPlain = "Increases Projectile Speed. Grants Syndicate Radial Effect",
 			Image = "EntropyFlightMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/KestrelMod",
 			Introduced = "15",
@@ -8540,6 +9803,7 @@ local modData = {
 		["Entropy Spike"] = {
 			BaseDrain = 4,
 			Description = "+20% Chance to Explode (Use with Caution)\r\n+1 'Entropy'",
+			DescriptionPlain = "Adds chance to deal AoE Blast Damage on hit. Grants Syndicate Radial Effect",
 			Image = "EntropySpikeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/BoltoMod",
 			Introduced = "15",
@@ -8559,6 +9823,7 @@ local modData = {
 		["Enveloping Cloud"] = {
 			BaseDrain = 6,
 			Description = "Cloud Walker Augment: Allies within 4m of the cloud become invisible to enemies for 14s.",
+			DescriptionPlain = "Cloud Walker Augment: Allies nearby become temporarily invisible to enemies",
 			Image = "EnvelopingCloudMod.png",
 			InternalName = "/Lotus/Powersuits/MonkeyKing/MonkeyCloudAugmentCard",
 			Introduced = "23.7",
@@ -8577,6 +9842,7 @@ local modData = {
 		Equilibrium = {
 			BaseDrain = 4,
 			Description = "Health pickups give +110% Energy. Energy pickups give +110% Health.",
+			DescriptionPlain = "Health pickups give Energy. Energy pickups give Health",
 			Image = "EquilibriumMod.png",
 			Incompatible = { "Flawed Equilibrium", "Pinnacle Pack Equilibrium" },
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarPickupBonusMod",
@@ -8597,6 +9863,7 @@ local modData = {
 			BaseDrain = 0,
 			Conclave = false,
 			Description = "Unleashes a series of shockwaves that knockdown enemies within 15m and deal 300 damage.",
+			DescriptionPlain = "Unleashes a series of shockwaves that knockdown enemies and deal damage",
 			Image = "EquilibriumAuditMod.png",
 			Incompatible = { "Null Audit", "Repo Audit" },
 			InternalName = "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetAntiMeleePrecept",
@@ -8617,6 +9884,7 @@ local modData = {
 		["Eroding Blight"] = {
 			BaseDrain = 4,
 			Description = "+200% Magazine Capacity\r\n+1 'Blight'",
+			DescriptionPlain = "Increases Magazine Capacity. Grants Syndicate Radial Effect",
 			Image = "ErodingBlightMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/EmbolistMod",
 			Introduced = "15",
@@ -8636,6 +9904,7 @@ local modData = {
 		["Escape Velocity"] = {
 			BaseDrain = 6,
 			Description = "Worm Hole Augment: Allies that travel through wormhole gain a 50% Speed bonus for 7s.",
+			DescriptionPlain = "Worm Hole Augment: Allies that travel through wormhole gain a temporary Movement Speed bonus",
 			Image = "EscapeVelocityMod.png",
 			InternalName = "/Lotus/Powersuits/AntiMatter/WormHoleAugmentCard",
 			Introduced = "16.2",
@@ -8656,6 +9925,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Eximus Mercy Kills refill Primary and Secondary magazines with randomly selected Elemental Ammo for 10s",
+			DescriptionPlain = "Eximus Mercy Kills refill Primary and Secondary magazines with randomly selected Elemental Ammo",
 			Icon = "EssenceSiphon.jpg",
 			Image = "EssenceSiphonMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/ElementalAmmoOnEximusExecutionMod",
@@ -8674,10 +9944,10 @@ local modData = {
 			Class = "Zenurik",
 			Conclave = false,
 			Description = "Increases maximum Void Sling distance by +30%.\r\n+10% Void Sling radius for each Mod from a unique School",
+			DescriptionPlain = "Increases maximum Void Sling distance. Increases Void Sling radius for each Mod from a unique School",
 			Icon = "EstiVel-Ikha.jpg",
 			Image = "EstiVel-IkhaMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/DashDistanceSchools",
-			--Incompatible = { "" },
 			Introduced = "41",
 			Link = "Esti Vel-Ikha",
 			MaxRank = 5,
@@ -8691,6 +9961,7 @@ local modData = {
 		["Eternal War"] = {
 			BaseDrain = 6,
 			Description = "Warcry Augment: While active, Warcry's duration is increased by 2s for each Melee Kill.",
+			DescriptionPlain = "Warcry Augment: While active, Warcry's duration increases for each Melee Kill",
 			Image = "EternalWarMod.png",
 			InternalName = "/Lotus/Powersuits/Berserker/IntimidateAugmentCard",
 			Introduced = "16.2",
@@ -8710,6 +9981,7 @@ local modData = {
 			BaseDrain = 0,
 			Conclave = false,
 			Description = "Teleports a safe distance away and engages a displacement field gaining 75% chance to dodge enemy fire for 8s.",
+			DescriptionPlain = "After taking heavy damage, Hound teleports a safe distance away and increases its Dodge Chance",
 			Image = "EvasiveDenialMod.png",
 			Incompatible = { "Reflex Denial", "Diversified Denial" },
 			InternalName = "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetEvasionPrecept",
@@ -8731,6 +10003,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+450 Armor and +30 Health Regen for 5s after parkour move",
+			DescriptionPlain = "Temporarily increases Armor and grants Health Regen after parkour move",
 			Icon = "EvasiveRecovery.jpg",
 			Image = "EvasiveRecoveryMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarParkourArmorRegenMod",
@@ -8748,6 +10021,7 @@ local modData = {
 		["Everlasting Ward"] = {
 			BaseDrain = 6,
 			Description = "Elemental Ward Augment: Allies that leave the radius will retain the effect for 100% of the remaining duration.",
+			DescriptionPlain = "Elemental Ward Augment: Allies that leave the radius will retain the effect for the remaining duration",
 			Image = "EverlastingWardMod.png",
 			InternalName = "/Lotus/Powersuits/Dragon/DragonLuckAugmentCard",
 			Introduced = "18.11",
@@ -8768,10 +10042,10 @@ local modData = {
 			Class = "Naramon",
 			Conclave = false,
 			Description = "+60% Operator Jump Height",
+			DescriptionPlain = "Increases Operator Jump Height",
 			Icon = "Evir-Ti.jpg",
 			Image = "Evir-TiMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/JumpHeight",
-			--Incompatible = { "" },
 			Introduced = "41",
 			Link = "Evir-Ti",
 			MaxRank = 3,
@@ -8785,6 +10059,7 @@ local modData = {
 		["Exalted Blade"] = {
 			BaseDrain = 0,
 			Description = "Stance: Summon a sword of pure light and immense power.",
+			DescriptionPlain = "Exalted Blade Stance",
 			Image = "ExaltedBladeStanceMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/DoomSwordMeleeTree",
 			Introduced = "23",
@@ -8803,6 +10078,7 @@ local modData = {
 		["Eximus Advantage"] = {
 			BaseDrain = 2,
 			Description = "Headshots on Eximus enemies increase Secondary Damage by +600% for 10 secs.",
+			DescriptionPlain = "Headshots on Eximus enemies increase Secondary Damage temporarily",
 			Image = "EximusAdvantageMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveZylokAugmentMod",
 			Introduced = "32.2",
@@ -8821,6 +10097,7 @@ local modData = {
 		Exothermic = {
 			BaseDrain = 6,
 			Description = "Inferno Augment: Enemies killed while under the effect of Inferno have a 15% chance to drop an energy orb.",
+			DescriptionPlain = "Inferno Augment: Enemies killed under the effect of Inferno have a chance to drop an Energy Orb",
 			Image = "ExothermicMod.png",
 			InternalName = "/Lotus/Powersuits/Ember/WorldOnFireAugmentCard",
 			Introduced = "26",
@@ -8839,6 +10116,7 @@ local modData = {
 		["Expel Corpus"] = {
 			BaseDrain = 4,
 			Description = "x1.3 Damage to Corpus",
+			DescriptionPlain = "Increases Damage to Corpus Faction",
 			Image = "ExpelCorpusMod.png",
 			Incompatible = { "Flawed Expel Corpus", "Primed Expel Corpus" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponPistolFactionDamageCorpus",
@@ -8858,6 +10136,7 @@ local modData = {
 		["Expel Orokin"] = {
 			BaseDrain = 4,
 			Description = "x1.3 Damage to Orokin",
+			DescriptionPlain = "Increases Damage to Orokin Faction",
 			Image = "ExpelOrokinMod.png",
 			Incompatible = { "Primed Expel Orokin" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponPistolFactionDamageCorrupted",
@@ -8877,6 +10156,7 @@ local modData = {
 		["Expel Grineer"] = {
 			BaseDrain = 4,
 			Description = "x1.3 Damage to Grineer",
+			DescriptionPlain = "Increases Damage to Grineer Faction",
 			Image = "ExpelGrineerMod.png",
 			Incompatible = { "Flawed Expel Grineer", "Primed Expel Grineer" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponPistolFactionDamageGrineer",
@@ -8896,6 +10176,7 @@ local modData = {
 		["Expel Infested"] = {
 			BaseDrain = 4,
 			Description = "x1.3 Damage to Infested",
+			DescriptionPlain = "Increases Damage to Infested Faction",
 			Image = "ExpelInfestedMod.png",
 			Incompatible = { "Flawed Expel Infested", "Primed Expel Infested" },
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponPistolFactionDamageInfested",
@@ -8916,6 +10197,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "x1.3 Damage to Murmur",
+			DescriptionPlain = "Increases Damage to The Murmur Faction",
 			Icon = "ExpelTheMurmur.png",
 			Image = "ExpelTheMurmurMod.png",
 			Incompatible = { "Primed Expel The Murmur" },
@@ -8935,6 +10217,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+300% Weakpoint Damage to enemies open to Mercy Kills",
+			DescriptionPlain = "Increases Weakpoint Damage to enemies open to Mercy Kills",
 			Icon = "Exploitation.jpg",
 			Image = "ExploitationMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponWeakpointMercyKillRifleMod",
@@ -8952,6 +10235,7 @@ local modData = {
 			BaseDrain = 4,
 			Conclave = true,
 			Description = "Enemies killed explode, dealing 300 Damage shortly after death.",
+			DescriptionPlain = "PvP Only: Enemies killed will explode shortly after death",
 			Image = "ExplosiveDemiseMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Melee/ExplodeOnMeleeDeath",
 			Introduced = "16",
@@ -8970,6 +10254,7 @@ local modData = {
 		["Explosive Legerdemain"] = {
 			BaseDrain = 6,
 			Description = "Sleight of Hand Augment: Ammo and Orbs pickups are turned into proximity mines that deal 1000 Damage with a 100% Status Chance.",
+			DescriptionPlain = "Sleight of Hand Augment: Ammo and Orbs Pickups are turned into proximity mines that can deal damage and inflict Status Effects",
 			Image = "ExplosiveLegerdemainMod.png",
 			InternalName = "/Lotus/Powersuits/Harlequin/ObjectChangeAugmentCard",
 			Introduced = "16.3",
@@ -8988,6 +10273,7 @@ local modData = {
 		["Exposing Harpoon"] = {
 			BaseDrain = 4,
 			Description = "Pulling an enemy will give +300% Critical Chance for 15s.",
+			DescriptionPlain = "Pulling an enemy will give Critical Chance temporarily",
 			Image = "ExposingHarpoonMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/Arbitration/GrnHarpoonGunArbitrationMod",
@@ -9007,6 +10293,7 @@ local modData = {
 		Extend = {
 			BaseDrain = 6,
 			Description = "+100 Attraction Range (In Space)\r\n+3 Melee Range",
+			DescriptionPlain = "Increases Attraction Range (In Space). Increases Melee Range",
 			Image = "ExtendMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingMeleeRangeIncMod",
 			Introduced = "15",
@@ -9025,6 +10312,7 @@ local modData = {
 		["Extreme Velocity"] = {
 			BaseDrain = 4,
 			Description = "+30% K-Drive Speed",
+			DescriptionPlain = "Increases K-Drive Speed",
 			Image = "ExtremeVelocityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Hoverboard/HBSpeedMod",
 			Introduced = "24",
@@ -9040,27 +10328,11 @@ local modData = {
 			Type = "K-Drive",
 			UpgradeTypes = { "VEHICLE_SPEED" }
 		},
-		["Razorwing"] = {
-			BaseDrain = 0,
-			Description = "Stance: Shrink down and take flight, while razorflies attack nearby enemies and amplify the damage they take.",
-			Image = "RazorwingMod.png",
-			InternalName = "/Lotus/Animations/FlightSuit/TestMeleeAttacks/FairyMeleeTree",
-			Introduced = "29.10",
-			CodexSecret = false,
-			Link = "Razorwing (Stance)",
-			MaxRank = 3,
-			Name = "Razorwing",
-			Icon = "RazorwingModx256.png",
-			NotUpgradable = true,
-			Polarity = "Zenurik",
-			Rarity = "Common",
-			Tradable = false,
-			Transmutable = false,
-			Type = "Diwata" 
-		},
+		-- F
 		Failsafe = {
 			BaseDrain = 0,
 			Description = "+50% to retry on Hacking failure",
+			DescriptionPlain = "Chance to retry on Hacking minigame failure",
 			Image = "FailsafeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Cipher/OnFailHackResetMod",
 			Introduced = "26",
@@ -9079,6 +10351,7 @@ local modData = {
 		["Fanged Fusillade"] = {
 			BaseDrain = 6,
 			Description = "+120% Slash",
+			DescriptionPlain = "Increases Slash Damage",
 			Image = "FangedFusilladeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponEventSlashDamageMod",
 			Introduced = "14.7",
@@ -9098,6 +10371,7 @@ local modData = {
 			BaseDrain = 0,
 			Class = "Requiem",
 			Description = "Roiling, moaning, this realm of ours\r\n\r\nIn madness lost shall die",
+			DescriptionPlain = "Used to defeat a Kuva Lich or Sister of Parvos",
 			Image = "FassMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Immortal/ImmortalSixMod",
 			Introduced = "26",
@@ -9117,6 +10391,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Killing enemies grants Allies in Affinity Range 40% Shield Recharge Rate and -28% Shield Recharge Delay for 15s.",
+			DescriptionPlain = "Killing enemies grants Allies in Affinity Range Shield Recharge Rate and Shield Recharge Delay temporarily",
 			Icon = "FassCanticle.png",
 			Image = "FassCanticleMod.png",
 			Incompatible = { "Jahu Canticle", "Khra Canticle", "Lohk Canticle" },
@@ -9136,6 +10411,7 @@ local modData = {
 		["Fast Deflection"] = {
 			BaseDrain = 2,
 			Description = "+90% Shield Recharge\r\n-45% Shield Recharge Delay",
+			DescriptionPlain = "Increases Shield Recharge. Reduces Shield Recharge Delay",
 			Image = "FastDeflectionMod.png",
 			Incompatible = { "Flawed Fast Deflection" },
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarShieldRechargeRateMod",
@@ -9155,6 +10431,7 @@ local modData = {
 		["Fast Hands"] = {
 			BaseDrain = 2,
 			Description = "+30% Reload Speed",
+			DescriptionPlain = "Increases Reload Speed",
 			Image = "FastHandsMod.png",
 			Incompatible = { "Primed Fast Hands", "Flawed Fast Hands" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponReloadSpeedMod",
@@ -9174,6 +10451,7 @@ local modData = {
 		["Fatal Acceleration"] = {
 			BaseDrain = 4,
 			Description = "+40% Projectile Speed",
+			DescriptionPlain = "Increases Projectile Speed",
 			Image = "FatalAccelerationMod.png",
 			Incompatible = { "Galvanized Acceleration" },
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponProjectileSpeedMod",
@@ -9194,6 +10472,7 @@ local modData = {
 		["Fatal Attraction"] = {
 			BaseDrain = 2,
 			Description = "Enemies within 20m are drawn to you. Once they are within 6m, they detonate for 250 Damage. Kill them before detonation to increase lure time and reduce cooldown.",
+			DescriptionPlain = "Enemies nearby are drawn to you. Once they are nearby, they detonate dealing Corrosive Damage with guaranteed Corrosive Status. Kill them before detonation to increase lure time and reduce cooldown",
 			Image = "FatalAttractionMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/Bait",
 			Introduced = "10",
@@ -9211,6 +10490,7 @@ local modData = {
 		["Fatal Teleport"] = {
 			BaseDrain = 6,
 			Description = "Teleport Augment: Teleport will perform a Finisher on the target, dealing 200% Extra Damage. 50% of Energy cost is refunded on a kill.",
+			DescriptionPlain = "Teleport Augment: Teleport will perform a Finisher on the target, dealing Extra Damage. Half of Energy cost is refunded on a kill",
 			Image = "FatalTeleportMod.png",
 			InternalName = "/Lotus/Powersuits/Ninja/TeleportToAugmentCard",
 			Introduced = "18.11",
@@ -9231,6 +10511,7 @@ local modData = {
 			CompatibilityTags = { "NIKANAS_STANCE" },
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Nikana Stance",
 			Image = "FatefulTruthMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPKatanaStanceOne",
 			Introduced = "Specters of the Rail",
@@ -9250,6 +10531,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "The Kavat senses the weaknesses of enemies within 25m. For 25s, its attacks deal +200% damage and stagger with a 30% chance of knockdown.",
+			DescriptionPlain = "Kavat highlights nearby enemies. For 25s, its attacks deal damage and staggers, with a chance of knockdown",
 			Icon = "FearSense.png",
 			Image = "FearSenseMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowTremorSensePrecept",
@@ -9268,6 +10550,7 @@ local modData = {
 			CompatibilityTags = { "PROJECTILE" },
 			Conclave = true,
 			Description = "+60% Projectile Speed\r\n-20% Damage",
+			DescriptionPlain = "PvP Only: Increases Projectile Speed. Reduces Damage",
 			Image = "FeatheredArrowsMod.png",
 			Incompatible = { "Lucky Shot" },
 			IncompatibilityTags = { "MITER", "AOE" },
@@ -9288,6 +10571,7 @@ local modData = {
 		Ferocity = {
 			BaseDrain = 0,
 			Description = "Kubrow attacks an enemy open to finishers with +300% crit chance. If the enemy dies during the attack, enemies within 6m have a 30% chance to be knocked down and opened to finishers.",
+			DescriptionPlain = "Kubrow attacks open an enemy to Finishers with increased Critical Chance. If the enemy dies during the attack, enemies nearby have a chance to be knocked down and opened to Finishers",
 			Image = "FerocityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowFinisherMod",
 			Introduced = "14",
@@ -9306,6 +10590,7 @@ local modData = {
 		Fetch = {
 			BaseDrain = 2,
 			Description = "13.5m Companion Gather-Link. Detects and collects items, including mods.",
+			DescriptionPlain = "Adds Companion Gather-Link. Companion detects and collects items, including mods",
 			Image = "FetchMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/BeastUniversalVacuum",
 			Introduced = "24",
@@ -9323,6 +10608,7 @@ local modData = {
 		["Fever Strike"] = {
 			BaseDrain = 6,
 			Description = "+90% Toxin",
+			DescriptionPlain = "Increases Toxin Damage",
 			Image = "FeverStrikeMod.png",
 			Incompatible = { "Primed Fever Strike", "Flawed Fever Strike" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponToxinDamageMod",
@@ -9343,6 +10629,7 @@ local modData = {
 			BaseDrain = 10,
 			Conclave = true,
 			Description = "On Low Health:\r\n+30% Ability Strength\r\n+30% Casting Speed for 8s",
+			DescriptionPlain = "PvP Only: On Low Health:. Increases Ability Strength. Increases Casting Speed temporarily",
 			Image = "FinalActMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/IncreasedEfficiencyOnLowHealth",
 			Introduced = "18",
@@ -9362,6 +10649,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "SWORDS_AND_SHIELD_STANCE" },
 			Description = "Powerful slashes and shield attacks.",
+			DescriptionPlain = "Sword And Shield Stance with powerful slashes and shield attacks",
 			Image = "FinalHarbingerMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/RegorSwordShieldMeleeTree",
 			Introduced = "17",
@@ -9380,6 +10668,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+300% Weakpoint Damage to enemies open to Mercy Kills",
+			DescriptionPlain = "Increases Weakpoint Damage to enemies open to Mercy Kills",
 			Icon = "FinalMercy.jpg",
 			Image = "FinalMercyMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponWeakpointMercyKillPistolMod",
@@ -9397,6 +10686,7 @@ local modData = {
 			BaseDrain = 10,
 			Conclave = true,
 			Description = "On 4 Hits within 0.05s:\r\n+100% Damage for 0.2s",
+			DescriptionPlain = "PvP Only: On 4 Hits within 0.05s, grants increased Damage for less than half a second",
 			Image = "FinalTapMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/HindDamageonFifthHit",
 			Introduced = "17.10",
@@ -9415,6 +10705,7 @@ local modData = {
 		["Finishing Touch"] = {
 			BaseDrain = 2,
 			Description = "+60% Finisher Damage",
+			DescriptionPlain = "Increases Finisher Damage",
 			Image = "FinishingTouchMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponMeleeFinisherDamageMod",
@@ -9435,6 +10726,7 @@ local modData = {
 			_IgnoreEntry = true,
 			BaseDrain = -2,
 			Description = "Damage from heat reduced +%d DAMAGE RESISTANCE",
+			DescriptionPlain = "Grants Fire Damage Resistance for the squad",
 			Image = "FireResistance_Rank0_cropped.jpg",
 			Link = "Fire Resistance",
 			MaxRank = 5,
@@ -9449,6 +10741,7 @@ local modData = {
 		["Fire Suppression"] = {
 			BaseDrain = 0,
 			Description = "Extinquish 1 fire\r\nCooldown: 230s",
+			DescriptionPlain = "Extinquish 1 fire hazard on Railjack",
 			Image = "FireSuppressionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Tactical/FireExtinguish",
 			Introduced = "27.0",
@@ -9466,6 +10759,7 @@ local modData = {
 		["Fireball Frenzy"] = {
 			BaseDrain = 6,
 			Description = "Fireball Augment: Hold to cast will grant all allies within 15m an additional 100% Heat Damage to their attacks for 40s.",
+			DescriptionPlain = "Fireball Augment: Hold to cast grants all nearby allies additional Heat Damage to their attacks temporarily",
 			Image = "FireballFrenzyMod.png",
 			InternalName = "/Lotus/Powersuits/Ember/FireBallAugmentCard",
 			Introduced = "15",
@@ -9484,6 +10778,7 @@ local modData = {
 		["Fired Up"] = {
 			BaseDrain = 6,
 			Description = "5% Heat Damage on weapon per hit. Stacks up to 100%. Resets after 5s with no hits.",
+			DescriptionPlain = "Increases Heat Damage on weapon per hit. Resets after a period of time",
 			Image = "FiredUpMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/SentinelOverheatDamageMod",
 			Introduced = "10",
@@ -9502,6 +10797,7 @@ local modData = {
 		Firestorm = {
 			BaseDrain = 6,
 			Description = "Improves the Blast Radius of weapons with Radial Attacks.\r\n+24% Blast Range",
+			DescriptionPlain = "Improves the Blast Radius of weapons with Radial Attacks. Increases Blast Range",
 			Image = "FirestormMod.png",
 			Incompatible = { "Primed Firestorm" },
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponIncreaseRadialExplosionMod",
@@ -9520,6 +10816,7 @@ local modData = {
 		Firewalker = {
 			BaseDrain = 2,
 			Description = "+24.2% to Bullet Jump\r\n+24.2% Aim Glide/Wall Latch Duration\r\n+275% Heat on Bullet Jump",
+			DescriptionPlain = "Increase Bullet Jump distance. Increases Aim Glide/Wall Latch Duration. Add Heat Damage on Bullet Jump",
 			Image = "FirewalkerMod.png",
 			Incompatible = {
 				"Mobilize",
@@ -9549,6 +10846,7 @@ local modData = {
 		Firewall = {
 			BaseDrain = 0,
 			Description = "Reduces damage by 75% while hacking",
+			DescriptionPlain = "Reduces damage while hacking",
 			Image = "FirewallMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Cipher/DamageReductionOnHackMod",
 			Introduced = "30.5",
@@ -9567,6 +10865,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "STAVES_STANCE" },
 			Description = "Lifting strikes and whirlwind combos.",
+			DescriptionPlain = "Staff Stance with lifting strikes and whirlwind combos",
 			Image = "FlailingBranchMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/StaffCmbTwoMeleeTree",
 			Introduced = "13",
@@ -9586,6 +10885,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "20% of Damage converted into Slash",
+			DescriptionPlain = "PvP Only: Portion of Damage converted into Slash Damage",
 			Icon = "FlakShot.png",
 			Image = "FlakShotMod.png",
 			Incompatible = { "Crash Shot", "Shred Shot" },
@@ -9605,6 +10905,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Heat\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Heat Damage. Increases Status Chance",
 			Icon = "FlameGland.png",
 			Image = "FlameGlandMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowFireEventMeleeMod",
@@ -9623,6 +10924,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Heat Resistance",
+			DescriptionPlain = "Increases Heat Damage Resistance",
 			Icon = "FlameRepellent.png",
 			Image = "FlameRepellentMod.png",
 			Incompatible = { "Flawed Flame Repellent" },
@@ -9642,6 +10944,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+10% Ammo Maximum",
+			DescriptionPlain = "Increases Ammo Maximum",
 			Icon = "AmmoDrum.png",
 			Image = "FlawedAmmoDrumMod.png",
 			Incompatible = { "Ammo Drum" },
@@ -9663,6 +10966,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Magazine Capacity",
+			DescriptionPlain = "Increases Magazine Capacity",
 			Icon = "AmmoStock.png",
 			Image = "FlawedAmmoStockMod.png",
 			Incompatible = { "Ammo Stock", "Primed Ammo Stock" },
@@ -9683,6 +10987,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Toxin Resistance",
+			DescriptionPlain = "Increases Toxin Damage Resistance",
 			Icon = "Antitoxin.png",
 			Image = "FlawedAntitoxinMod.png",
 			Incompatible = { "Antitoxin" },
@@ -9703,6 +11008,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "x1.1 Damage to Corpus",
+			DescriptionPlain = "Increases Damage to Corpus Faction",
 			Icon = "BaneofCorpus.png",
 			Image = "FlawedBaneofCorpusMod.png",
 			Incompatible = { "Bane of Corpus", "Primed Bane of Corpus" },
@@ -9723,6 +11029,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "x1.1 Damage to Grineer",
+			DescriptionPlain = "Increases Damage to Grineer Faction",
 			Icon = "BaneofGrineer.png",
 			Image = "FlawedBaneofGrineerMod.png",
 			Incompatible = { "Bane of Grineer", "Primed Bane of Grineer" },
@@ -9743,6 +11050,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "x1.1 Damage to Infested",
+			DescriptionPlain = "Increases Damage to Infested Faction",
 			Icon = "BaneofInfested.png",
 			Image = "FlawedBaneofInfestedMod.png",
 			Incompatible = { "Bane of Infested", "Primed Bane of Infested" },
@@ -9763,6 +11071,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Multishot",
+			DescriptionPlain = "Increases Multishot",
 			Icon = "BarrelDiffusion.png",
 			IconsFoil = { "AtragraphBarrelDiffusion.png", "AtragraphBarrelDiffusion_Opaque.png" },
 			Image = "FlawedBarrelDiffusionMod.png",
@@ -9784,6 +11093,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "On Melee Kill:\r\n+23.3% Attack Speed for 10s. Stacks up to 2x.",
+			DescriptionPlain = "On Melee Kill, grants temporary Attack Speed",
 			Icon = "BerserkerFury.png",
 			IconsFoil = { "AtragraphFury.png", "AtragraphFury_Opaque.png" },
 			Image = "FlawedBerserkerFuryMod.png",
@@ -9805,6 +11115,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+40% Critical Chance",
+			DescriptionPlain = "Increases Critical Chance",
 			Icon = "Blunderbuss.png",
 			Image = "FlawedBlunderbussMod.png",
 			Incompatible = { "Blunderbuss", "Critical Deceleration" },
@@ -9825,6 +11136,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Electricity",
+			DescriptionPlain = "Increases Electricity Damage",
 			Icon = "ChargedShell.png",
 			Image = "FlawedChargedShellMod.png",
 			Incompatible = { "Charged Shell", "Primed Charged Shell" },
@@ -9845,6 +11157,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Cold",
+			DescriptionPlain = "Increases Cold Damage",
 			Icon = "ChillingGrasp.png",
 			Image = "FlawedChillingGraspMod.png",
 			Incompatible = { "Chilling Grasp", "Primed Chilling Grasp" },
@@ -9865,6 +11178,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "x1.12 Damage to Corpus",
+			DescriptionPlain = "Increases Damage to Corpus Faction",
 			Icon = "CleanseCorpus.png",
 			Image = "FlawedCleanseCorpusMod.png",
 			Incompatible = { "Cleanse Corpus", "Primed Cleanse Corpus" },
@@ -9885,6 +11199,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "x1.12 Damage to Grineer",
+			DescriptionPlain = "Increases Damage to Grineer Faction",
 			Icon = "CleanseGrineer.png",
 			Image = "FlawedCleanseGrineerMod.png",
 			Incompatible = { "Cleanse Grineer", "Primed Cleanse Grineer" },
@@ -9905,6 +11220,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "x1.12 Damage to Infested",
+			DescriptionPlain = "Increases Damage to Infested Faction",
 			Icon = "CleanseInfested.png",
 			Image = "FlawedCleanseInfestedMod.png",
 			Incompatible = { "Cleanse Infested", "Primed Cleanse Infested" },
@@ -9925,6 +11241,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+32% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Icon = "ConcussionRounds.png",
 			Image = "FlawedConcussionRoundsMod.png",
 			Incompatible = { "Concussion Rounds" },
@@ -9945,6 +11262,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Toxin",
+			DescriptionPlain = "Increases Toxin Damage",
 			Icon = "ContagiousSpread.png",
 			Image = "FlawedContagiousSpreadMod.png",
 			Incompatible = { "Contagious Spread" },
@@ -9965,6 +11283,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Ability Duration",
+			DescriptionPlain = "Increases Ability Duration",
 			Icon = "Continuity.png",
 			Image = "FlawedContinuityMod.png",
 			Incompatible = { "Continuity", "Archon Continuity", "Primed Continuity" },
@@ -9985,6 +11304,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Electricity",
+			DescriptionPlain = "Increases Electricity Damage",
 			Icon = "Convulsion.png",
 			Image = "FlawedConvulsionMod.png",
 			Incompatible = { "Convulsion", "Primed Convulsion" },
@@ -10005,6 +11325,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+40% Cold",
+			DescriptionPlain = "Increases Cold Damage",
 			Icon = "CryoRounds.png",
 			Image = "FlawedCryoRoundsMod.png",
 			Incompatible = { "Cryo Rounds", "Primed Cryo Rounds" },
@@ -10025,6 +11346,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Cold",
+			DescriptionPlain = "Increases Cold Damage",
 			Icon = "DeepFreeze.png",
 			Image = "FlawedDeepFreezeMod.png",
 			Incompatible = { "Deep Freeze" },
@@ -10045,6 +11367,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Radiation Resistance",
+			DescriptionPlain = "Increases Radiation Damage Resistance",
 			Icon = "DiamondSkin.png",
 			Image = "FlawedDiamondSkinMod.png",
 			Incompatible = { "Diamond Skin" },
@@ -10065,6 +11388,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Icon = "Disruptor.png",
 			Image = "FlawedDisruptorMod.png",
 			Incompatible = { "Disruptor" },
@@ -10085,6 +11409,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12m Enemy Radar",
+			DescriptionPlain = "Increases Enemy Radar",
 			Icon = "EnemySense.png",
 			Image = "FlawedEnemySenseMod.png",
 			Incompatible = { "Enemy Sense" },
@@ -10106,6 +11431,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "Health pickups give +32% Energy. Energy pickups give +32% Health.",
+			DescriptionPlain = "Health pickups give Energy. Energy pickups give Health",
 			Icon = "Equilibrium.png",
 			Image = "FlawedEquilibriumMod.png",
 			Incompatible = { "Equilibrium", "Pinnacle Pack Equilibrium" },
@@ -10126,6 +11452,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "x1.1 Damage to Corpus",
+			DescriptionPlain = "Increases Damage to Corpus Faction",
 			Icon = "ExpelCorpus.png",
 			Image = "FlawedExpelCorpusMod.png",
 			Incompatible = { "Expel Corpus", "Primed Expel Corpus" },
@@ -10146,6 +11473,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "x1.1 Damage to Grineer",
+			DescriptionPlain = "Increases Damage to Grineer Faction",
 			Icon = "ExpelGrineer.png",
 			Image = "FlawedExpelGrineerMod.png",
 			Incompatible = { "Expel Grineer", "Primed Expel Grineer" },
@@ -10166,6 +11494,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "x1.1 Damage to Infested",
+			DescriptionPlain = "Increases Damage to Infested Faction",
 			Icon = "ExpelInfested.png",
 			Image = "FlawedExpelInfestedMod.png",
 			Incompatible = { "Expel Infested", "Primed Expel Infested" },
@@ -10186,6 +11515,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Shield Recharge",
+			DescriptionPlain = "Increases Shield Recharge",
 			Icon = "FastDeflection.png",
 			Image = "FlawedFastDeflectionMod.png",
 			Incompatible = { "Fast Deflection" },
@@ -10206,6 +11536,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Reload Speed",
+			DescriptionPlain = "Increases Reload Speed",
 			Icon = "FastHands.png",
 			Image = "FlawedFastHandsMod.png",
 			Incompatible = { "Fast Hands", "Primed Fast Hands" },
@@ -10226,6 +11557,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = true,
 			Description = "+60% Toxin",
+			DescriptionPlain = "Increases Toxin Damage",
 			Icon = "FeverStrike.png",
 			Image = "FlawedFeverStrikeMod.png",
 			Incompatible = { "Fever Strike", "Primed Fever Strike" },
@@ -10246,6 +11578,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Heat Resistance",
+			DescriptionPlain = "Increases Heat Damage Resistance",
 			Icon = "FlameRepellent.png",
 			Image = "FlawedFlameRepellentMod.png",
 			Incompatible = { "Flame Repellent" },
@@ -10266,6 +11599,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Puncture",
+			DescriptionPlain = "Increases Puncture Damage",
 			Icon = "Flechette.png",
 			Image = "FlawedFlechetteMod.png",
 			Incompatible = { "Flechette" },
@@ -10286,6 +11620,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+50% Energy Max",
+			DescriptionPlain = "Increases Energy Max",
 			Icon = "Flow.png",
 			Image = "FlawedFlowMod.png",
 			Incompatible = { "Flow", "Archon Flow", "Primed Flow" },
@@ -10306,6 +11641,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+20% Attack Speed",
+			DescriptionPlain = "Increases Attack Speed",
 			Icon = "Fury.png",
 			IconsFoil = { "AtragraphFury.png", "AtragraphFury_Opaque.png" },
 			Image = "FlawedFuryMod.png",
@@ -10327,6 +11663,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+30% Fire Rate",
+			DescriptionPlain = "Increases Fire Rate",
 			Icon = "Gunslinger.png",
 			Image = "FlawedGunslingerMod.png",
 			Incompatible = { "Gunslinger", "Kinbound Gunslinger" },
@@ -10347,6 +11684,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Heat",
+			DescriptionPlain = "Increases Heat Damage",
 			Icon = "HeatedCharge.png",
 			Image = "FlawedHeatedChargeMod.png",
 			Incompatible = { "Heated Charge", "Primed Heated Charge" },
@@ -10367,6 +11705,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "Create 2m seismic shockwaves from heavy landings, dealing 200 Damage and knocking foes off their feet.",
+			DescriptionPlain = "Create shockwaves from Hard Landings, dealing damage and knocking down enemies",
 			Icon = "HeavyImpact.png",
 			Image = "FlawedHeavyImpactMod.png",
 			Incompatible = { "Heavy Impact" },
@@ -10387,6 +11726,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+60% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Icon = "HeavyTrauma.png",
 			Image = "FlawedHeavyTraumaMod.png",
 			Incompatible = { "Heavy Trauma", "Primed Heavy Trauma" },
@@ -10407,6 +11747,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Multishot",
+			DescriptionPlain = "Increases Multishot",
 			Icon = "Hell'sChamber.png",
 			IconsFoil = { "AtragraphHell'sChamber.png", "AtragraphHell'sChamber_Opaque.png" },
 			Image = "FlawedHell'sChamberMod.png",
@@ -10428,6 +11769,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Heat",
+			DescriptionPlain = "Increases Heat Damage",
 			Icon = "Hellfire.png",
 			IconsFoil = { "AtragraphHellfire.png", "AtragraphHellfire_Opaque.png" },
 			Image = "FlawedHellfireMod.png",
@@ -10449,6 +11791,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+40% Damage",
+			DescriptionPlain = "Increases Damage",
 			Icon = "HornetStrike.png",
 			Image = "FlawedHornetStrikeMod.png",
 			Incompatible = { "Hornet Strike", "Kinbound Hornet Strike" },
@@ -10469,6 +11812,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Heat",
+			DescriptionPlain = "Increases Heat Damage",
 			Icon = "IncendiaryCoat.png",
 			Image = "FlawedIncendiaryCoatMod.png",
 			Incompatible = { "Incendiary Coat" },
@@ -10489,6 +11833,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Toxin",
+			DescriptionPlain = "Increases Toxin Damage",
 			Icon = "InfectedClip.png",
 			Image = "FlawedInfectedClipMod.png",
 			Incompatible = { "Infected Clip" },
@@ -10509,6 +11854,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = true,
 			Description = "+2s to Hacking",
+			DescriptionPlain = "Adds more time to Hacking minigame",
 			Icon = "Intruder.png",
 			Image = "FlawedIntruderMod.png",
 			Incompatible = { "Intruder" },
@@ -10529,6 +11875,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Cold Resistance",
+			DescriptionPlain = "Increases Cold Damage Resistance",
 			Icon = "Insulation.png",
 			Image = "FlawedInsulationMod.png",
 			Incompatible = { "Insulation" },
@@ -10549,6 +11896,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+12% Ability Strength",
+			DescriptionPlain = "Increases Ability Strength",
 			Icon = "Intensify.png",
 			Image = "FlawedIntensifyMod.png",
 			Incompatible = { "Intensify", "Archon Intensify", "Umbral Intensify", "Precision Intensify" },
@@ -10569,6 +11917,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+60% Slash",
+			DescriptionPlain = "Increases Slash Damage",
 			Icon = "JaggedEdge.png",
 			Image = "FlawedJaggedEdgeMod.png",
 			Incompatible = { "Jagged Edge" },
@@ -10589,6 +11938,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Electricity Resistance",
+			DescriptionPlain = "Increases Electricity Damage Resistance",
 			Icon = "LightningRod.png",
 			Image = "FlawedLightningRodMod.png",
 			Incompatible = { "Lightning Rod" },
@@ -10609,6 +11959,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Magazine Capacity",
+			DescriptionPlain = "Increases Magazine Capacity",
 			Icon = "MagazineWarp.png",
 			Image = "FlawedMagazineWarpMod.png",
 			Incompatible = { "Magazine Warp", "Amalgam Javlok Magazine Warp", "Primed Magazine Warp" },
@@ -10629,6 +11980,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = true,
 			Description = "+20% Slide\r\n-20% Friction",
+			DescriptionPlain = "Increases Slide distance. Reduces Slide Friction",
 			Icon = "Maglev.png",
 			Image = "FlawedMaglevMod.png",
 			Incompatible = { "Maglev" },
@@ -10649,6 +12001,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+60% Status Chance",
+			DescriptionPlain = "Increases Status Chance",
 			Icon = "MeleeProwess.png",
 			Image = "FlawedMeleeProwessMod.png",
 			Incompatible = { "Melee Prowess" },
@@ -10669,6 +12022,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = true,
 			Description = "+1 Punch Through",
+			DescriptionPlain = "Adds Punch Through",
 			Icon = "MetalAuger.png",
 			Image = "FlawedMetalAugerMod.png",
 			Incompatible = { "Metal Auger", "Amalgam Argonak Metal Auger" },
@@ -10689,6 +12043,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = true,
 			Description = "+60% Heat",
+			DescriptionPlain = "Increases Heat Damage",
 			Icon = "MoltenImpact.png",
 			Image = "FlawedMoltenImpactMod.png",
 			Incompatible = { "Molten Impact" },
@@ -10709,6 +12064,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Puncture",
+			DescriptionPlain = "Increases Puncture Damage",
 			Icon = "NoReturn.png",
 			Image = "FlawedNoReturnMod.png",
 			Incompatible = { "No Return" },
@@ -10729,6 +12085,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = true,
 			Description = "+60% Cold",
+			DescriptionPlain = "Increases Cold Damage",
 			Icon = "NorthWind.png",
 			Image = "FlawedNorthWindMod.png",
 			Incompatible = { "North Wind" },
@@ -10749,6 +12106,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+60% Critical Damage",
+			DescriptionPlain = "Increases Critical Damage",
 			Icon = "OrganShatter.png",
 			IconsFoil = { "AtragraphOrganShatter.png", "AtragraphOrganShatter_Opaque.png" },
 			Image = "FlawedOrganShatterMod.png",
@@ -10770,6 +12128,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+48% chance to open enemies to Finisher Attacks after Warframe blocks Melee",
+			DescriptionPlain = "Increases chance to open enemies to Finisher Attacks after Warframe blocks Melee",
 			Icon = "Parry.png",
 			Image = "FlawedParryMod.png",
 			Incompatible = { "Parry" },
@@ -10791,6 +12150,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Toxin",
+			DescriptionPlain = "Increases Toxin Damage",
 			Icon = "PathogenRounds.png",
 			Image = "FlawedPathogenRoundsMod.png",
 			Incompatible = { "Pathogen Rounds" },
@@ -10811,6 +12171,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Puncture",
+			DescriptionPlain = "Increases Puncture Damage",
 			Icon = "PiercingHit.png",
 			Image = "FlawedPiercingHitMod.png",
 			Incompatible = { "Piercing Hit" },
@@ -10831,6 +12192,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+60% Critical Chance",
+			DescriptionPlain = "Increases Critical Chance",
 			Icon = "PistolGambit.png",
 			Image = "FlawedPistolGambitMod.png",
 			Incompatible = { "Pistol Gambit", "Primed Pistol Gambit", "Creeping Bullseye" },
@@ -10851,6 +12213,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Damage",
+			DescriptionPlain = "Increases Damage",
 			Icon = "PointBlank.png",
 			Image = "FlawedPointBlankMod.png",
 			Incompatible = { "Point Blank", "Primed Point Blank" },
@@ -10871,6 +12234,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+60% Critical Chance",
+			DescriptionPlain = "Increases Critical Chance",
 			Icon = "PointStrike.png",
 			Image = "FlawedPointStrikeMod.png",
 			Incompatible = { "Point Strike", "Critical Delay" },
@@ -10891,6 +12255,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+1.3 Punch Through\r\nOn Consecutive throw (Max stacks 3):\r\n+66.7% Throw Damage",
+			DescriptionPlain = "Adds Punch Through. Increases Throw Damage that scales with consecutive throws",
 			Icon = "PowerThrow.png",
 			Image = "FlawedPowerThrowMod.png",
 			Incompatible = { "Power Throw" },
@@ -10911,6 +12276,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+80% Melee Damage",
+			DescriptionPlain = "Increases Melee Damage",
 			Icon = "PressurePoint.png",
 			Image = "FlawedPressurePointMod.png",
 			Incompatible = { "Pressure Point", "Primed Pressure Point", "Sacrificial Pressure", "Amanata Pressure" },
@@ -10931,6 +12297,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Damage during Bleedout",
+			DescriptionPlain = "Increases Damage during Bleedout",
 			Icon = "Provoked.png",
 			Image = "FlawedProvokedMod.png",
 			Incompatible = { "Provoked" },
@@ -10951,6 +12318,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "Drains Energy to stop Lethal Damage with 80% Efficiency.",
+			DescriptionPlain = "Drains Energy to stop Lethal Damage",
 			Icon = "QuickThinking.png",
 			Image = "FlawedQuickThinkingMod.png",
 			Incompatible = { "Quick Thinking" },
@@ -10971,6 +12339,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Reload Speed",
+			DescriptionPlain = "Increases Reload Speed",
 			Icon = "Quickdraw.png",
 			Image = "FlawedQuickdrawMod.png",
 			Incompatible = { "Quickdraw", "Primed Quickdraw" },
@@ -10991,6 +12360,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+30% Critical Damage",
+			DescriptionPlain = "Increases Critical Damage",
 			Icon = "Ravage.png",
 			Image = "FlawedRavageMod.png",
 			Incompatible = { "Ravage", "Primed Ravage" },
@@ -11012,6 +12382,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+30% Slash",
+			DescriptionPlain = "Increases Slash Damage",
 			Icon = "RazorShot.png",
 			Image = "FlawedRazorShotMod.png",
 			Incompatible = { "Razor Shot" },
@@ -11032,6 +12403,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+25% Shield Capacity",
+			DescriptionPlain = "Increases Shield Capacity",
 			Icon = "Redirection.png",
 			Image = "FlawedRedirectionMod.png",
 			Incompatible = { "Redirection", "Primed Redirection" },
@@ -11052,6 +12424,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+48% Damage taken is reflected when Blocking attacks while Channeling",
+			DescriptionPlain = "Adds Damage Reflection when Blocking attacks while Channeling",
 			Icon = "Reflection.png",
 			Image = "FlawedReflectionMod.png",
 			Incompatible = { "Reflection" },
@@ -11072,6 +12445,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+40% Heavy Attack Efficiency",
+			DescriptionPlain = "Increases Heavy Attack Efficiency",
 			Icon = "ReflexCoil.png",
 			Image = "FlawedReflexCoilMod.png",
 			Incompatible = { "Reflex Coil", "Galvanized Reflex" },
@@ -11092,6 +12466,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+60% Status Chance",
+			DescriptionPlain = "Increases Status Chance",
 			Icon = "RifleAptitude.png",
 			Image = "FlawedRifleAptitudeMod.png",
 			Incompatible = { "Rifle Aptitude", "Galvanized Aptitude" },
@@ -11112,6 +12487,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Icon = "Rupture.png",
 			Image = "FlawedRuptureMod.png",
 			Incompatible = { "Rupture" },
@@ -11132,6 +12508,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+10% Sprint Speed",
+			DescriptionPlain = "Increases Sprint Speed",
 			Icon = "Rush.png",
 			Image = "FlawedRushMod.png",
 			Incompatible = { "Rush" },
@@ -11153,6 +12530,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+10% Slash",
+			DescriptionPlain = "Increases Slash Damage",
 			Icon = "SawtoothClip.png",
 			Image = "FlawedSawtoothClipMod.png",
 			Incompatible = { "Sawtooth Clip" },
@@ -11173,6 +12551,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+0.6 Punch Through",
+			DescriptionPlain = "Adds Punch Through",
 			Icon = "Seeker.png",
 			Image = "FlawedSeekerMod.png",
 			Incompatible = { "Seeker" },
@@ -11193,6 +12572,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = true,
 			Description = "+0.8 Punch Through",
+			DescriptionPlain = "Adds Punch Through",
 			Icon = "SeekingForce.png",
 			Image = "FlawedSeekingForceMod.png",
 			Incompatible = { "Seeking Force" },
@@ -11213,6 +12593,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+40% Damage",
+			DescriptionPlain = "Increases Damage",
 			Icon = "Serration.png",
 			IconsFoil = { "AtragraphSerration.png", "AtragraphSerration_Opaque.png" },
 			Image = "FlawedSerrationMod.png",
@@ -11234,6 +12615,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Ammo Maximum",
+			DescriptionPlain = "Increases Ammo Maximum",
 			Icon = "ShellCompression.png",
 			Image = "FlawedShellCompressionMod.png",
 			Incompatible = { "Shell Compression" },
@@ -11255,6 +12637,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Slash",
+			DescriptionPlain = "Increases Slash Damage",
 			Icon = "Shredder.png",
 			Image = "FlawedShredderMod.png",
 			Incompatible = { "Shredder" },
@@ -11275,6 +12658,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = true,
 			Description = "+60% Electricity",
+			DescriptionPlain = "Increases Electricity Damage",
 			Icon = "ShockingTouch.png",
 			Image = "FlawedShockingTouchMod.png",
 			Incompatible = { "Shocking Touch" },
@@ -11295,6 +12679,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+40% Fire Rate",
+			DescriptionPlain = "Increases Fire Rate",
 			Icon = "ShotgunBarrage.png",
 			Image = "FlawedShotgunBarrageMod.png",
 			Incompatible = { "Shotgun Barrage", "Amalgam Shotgun Barrage" },
@@ -11315,6 +12700,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Status Chance",
+			DescriptionPlain = "Increases Status Chance",
 			Icon = "ShotgunSavvy.png",
 			Image = "FlawedShotgunSavvyMod.png",
 			Incompatible = { "Shotgun Savvy", "Galvanized Savvy" },
@@ -11335,6 +12721,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+10% Magazine Capacity",
+			DescriptionPlain = "Increases Magazine Capacity",
 			Icon = "SlipMagazine.png",
 			Image = "FlawedSlipMagazineMod.png",
 			Incompatible = { "Slip Magazine", "Primed Slip Magazine" },
@@ -11355,6 +12742,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "x1.2 Damage to Corpus",
+			DescriptionPlain = "Increases Damage to Corpus Faction",
 			Icon = "SmiteCorpus.png",
 			Image = "FlawedSmiteCorpusMod.png",
 			Incompatible = { "Smite Corpus", "Primed Smite Corpus" },
@@ -11375,6 +12763,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "x1.2 Damage to Grineer",
+			DescriptionPlain = "Increases Damage to Grineer Faction",
 			Icon = "SmiteGrineer.png",
 			Image = "FlawedSmiteGrineerMod.png",
 			Incompatible = { "Smite Grineer", "Primed Smite Grineer" },
@@ -11395,6 +12784,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "x1.2 Damage to Infested",
+			DescriptionPlain = "Increases Damage to Infested Faction",
 			Icon = "SmiteInfested.png",
 			Image = "FlawedSmiteInfestedMod.png",
 			Incompatible = { "Smite Infested", "Primed Smite Infested" },
@@ -11415,6 +12805,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Fire Rate (x2 for Bows)",
+			DescriptionPlain = "Increases Fire Rate (x2 for Bows)",
 			Icon = "SpeedTrigger.png",
 			Image = "FlawedSpeedTriggerMod.png",
 			Incompatible = { "Speed Trigger" },
@@ -11435,6 +12826,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+20% Multishot",
+			DescriptionPlain = "Increases Multishot",
 			Icon = "SplitChamber.png",
 			Image = "FlawedSplitChamberMod.png",
 			Incompatible = { "Split Chamber", "Split Flights", "Galvanized Chamber" },
@@ -11455,6 +12847,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+32% Armor",
+			DescriptionPlain = "Increases Armor",
 			Icon = "SteelFiber.png",
 			Image = "FlawedSteelFiberMod.png",
 			Incompatible = { "Steel Fiber", "Umbral Fiber" },
@@ -11475,6 +12868,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+40% Electricity",
+			DescriptionPlain = "Increases Electricity Damage",
 			Icon = "Stormbringer.png",
 			Image = "FlawedStormbringerMod.png",
 			Incompatible = { "Stormbringer" },
@@ -11495,6 +12889,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Ability Efficiency",
+			DescriptionPlain = "Increases Ability Efficiency",
 			Icon = "Streamline.png",
 			IconsFoil = { "AtragraphStreamline.png", "AtragraphStreamline_Opaque.png" },
 			Image = "FlawedStreamlineMod.png",
@@ -11516,6 +12911,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+20% Ability Range",
+			DescriptionPlain = "Increases Ability Range",
 			Icon = "Stretch.png",
 			Image = "FlawedStretchMod.png",
 			Incompatible = { "Stretch", "Archon Stretch" },
@@ -11536,6 +12932,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+60% Puncture",
+			DescriptionPlain = "Increases Puncture Damage",
 			Icon = "SunderingStrike.png",
 			Image = "FlawedSunderingStrikeMod.png",
 			Incompatible = { "Sundering Strike" },
@@ -11556,6 +12953,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+4% Status Chance",
+			DescriptionPlain = "Increases Status Chance",
 			Icon = "SureShot.png",
 			Image = "FlawedSureShotMod.png",
 			Incompatible = { "Sure Shot", "Galvanized Shot" },
@@ -11576,6 +12974,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+12% Reload Speed",
+			DescriptionPlain = "Increases Reload Speed",
 			Icon = "TacticalPump.png",
 			Image = "FlawedTacticalPumpMod.png",
 			Incompatible = { "Tactical Pump", "Primed Tactical Pump" },
@@ -11596,6 +12995,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+30% Critical Damage",
+			DescriptionPlain = "Increases Critical Damage",
 			Icon = "TargetCracker.png",
 			IconsFoil = { "AtragraphTargetCracker.png", "AtragraphTargetCracker_Opaque.png" },
 			Image = "FlawedTargetCrackerMod.png",
@@ -11617,6 +13017,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "Minimap shows loot crates.\r\n+20m Loot Radar",
+			DescriptionPlain = "Minimap shows loot crates. Adds Loot Radar",
 			Icon = "Thief'sWit.png",
 			Image = "FlawedThief'sWitMod.png",
 			Incompatible = { "Thief's Wit" },
@@ -11638,6 +13039,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+40% Ammo Maximum",
+			DescriptionPlain = "Increases Ammo Maximum",
 			Icon = "TrickMag.png",
 			Image = "FlawedTrickMagMod.png",
 			Incompatible = { "Trick Mag" },
@@ -11659,6 +13061,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+80% Critical Chance (x2 for Heavy Attacks)",
+			DescriptionPlain = "Increases Critical Chance (x2 for Heavy Attacks)",
 			Icon = "TrueSteel.png",
 			Image = "FlawedTrueSteelMod.png",
 			Incompatible = { "True Steel", "Galvanized Steel", "Sacrificial Steel", "Amalgam Ripkas True Steel" },
@@ -11679,6 +13082,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+60% Critical Damage",
+			DescriptionPlain = "Increases Critical Damage",
 			Icon = "VitalSense.png",
 			Image = "FlawedVitalSenseMod.png",
 			Incompatible = { "Vital Sense" },
@@ -11699,6 +13103,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+25% Health",
+			DescriptionPlain = "Increases Health",
 			Icon = "Vitality.png",
 			Image = "FlawedVitalityMod.png",
 			Incompatible = { "Vitality", "Archon Vitality", "Umbral Vitality", "Parasitic Vitality", "Regenerating Vitality" },
@@ -11719,6 +13124,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+120% Projectile Speed",
+			DescriptionPlain = "Increases Projectile Speed",
 			Icon = "Whirlwind.png",
 			Image = "FlawedWhirlwindMod.png",
 			Incompatible = { "Whirlwind" },
@@ -11739,6 +13145,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+90% Puncture",
+			DescriptionPlain = "Increases Puncture Damage",
 			Icon = "Flechette.png",
 			Image = "FlechetteMod.png",
 			Incompatible = { "Flawed Flechette" },
@@ -11758,6 +13165,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+60% Ability Efficiency\r\n-60% Ability Duration",
+			DescriptionPlain = "Increases Ability Efficiency. Reduces Ability Duration",
 			Icon = "FleetingExpertise.png",
 			Image = "FleetingExpertiseMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/DualStat/CorruptedEfficiencyDurationWarframe",
@@ -11776,6 +13184,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+100% Energy Max",
+			DescriptionPlain = "Increases Energy Max",
 			Icon = "Flow.png",
 			Image = "FlowMod.png",
 			Incompatible = { "Archon Flow", "Primed Flow", "Flawed Flow" },
@@ -11795,6 +13204,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "+38% Speed and Boost Speed for 13s\r\nCooldown: 240s",
+			DescriptionPlain = "Increases Railjack Speed and Boost Speed temporarily",
 			Icon = "FlowBurn.png",
 			Image = "FlowBurnMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Tactical/CrewShipAfterBurnersAbilityCard",
@@ -11812,6 +13222,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Status Chance fluctuates between +150% and +250% over 5s while the beam is fired.",
+			DescriptionPlain = "Increases Status Chance. Status Chance fluctuates while the beam is fired",
 			Icon = "FluxOverdrive.png",
 			Image = "FluxOverdriveMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -11831,6 +13242,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+40% Heavy Attack Efficiency\r\n+60% Electricity",
+			DescriptionPlain = "Increases Heavy Attack Efficiency. Increases Electricity Damage",
 			Icon = "FocusEnergy.png",
 			Image = "FocusEnergyMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -11850,6 +13262,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+180% Weak Point Damage\r\n+60% Electricity",
+			DescriptionPlain = "Increases Weak Point Damage. Increases Electricity Damage",
 			Icon = "FocusFire.jpg",
 			Image = "FocusFireMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponRifleWeakpointDamageMod",
@@ -11868,6 +13281,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Radiation\r\n+40% Heavy Attack Efficiency",
+			DescriptionPlain = "Increases Radiation Damage. Increases Heavy Attack Efficiency",
 			Icon = "FocusRadon.png",
 			Image = "FocusRadonMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/DualStat/RadiationEfficiencyMeleeMod",
@@ -11887,6 +13301,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "When Aiming:\r\n+80% Projectile Speed",
+			DescriptionPlain = "PvP Only: When Aiming, increases Projectile Speed",
 			Icon = "FocusedAcceleration.png",
 			Image = "FocusedAccelerationMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/TetraFasterProjAiming",
@@ -11907,6 +13322,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+20 Parry Angle",
+			DescriptionPlain = "Increases Parry Angle",
 			Icon = "FocusedDefense.png",
 			Image = "FocusedDefenseMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/Channel/ChannelArmourMod",
@@ -11927,6 +13343,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "Fires a beam of energy that deals 900 Heat Damage over 4.5s.",
+			DescriptionPlain = "Fires a beam of energy that deals Heat Damage",
 			Icon = "FocusedProspectus.png",
 			Image = "FocusedProspectusMod.png",
 			Incompatible = { "Synergized Prospectus", "Aerial Prospectus" },
@@ -11948,6 +13365,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "On Respawn:\r\n+10 Energy",
+			DescriptionPlain = "PvP Only: On Respawn, increases Energy",
 			Icon = "FollowThrough.png",
 			Image = "FollowThroughMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/EnergyOnKill",
@@ -11966,6 +13384,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Flak now bounces up to 4x and travels 60% faster.",
+			DescriptionPlain = "Projectiles now Bounce and has increased Projectile Speed",
 			Icon = "FomorianAccelerant.png",
 			Image = "FomorianAccelerantMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -11987,6 +13406,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Recall all Crew Members to the Railjack and Heal them for 75%\r\nCooldown: 240s",
+			DescriptionPlain = "Recall all Crew Members to the Railjack and heal them",
 			Icon = "FormUp.png",
 			Image = "FormUpMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Tactical/CrewShipMassRecallAbilityCard",
@@ -12004,6 +13424,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "ON CRITICAL HIT: Replenish 3% of Shields",
+			DescriptionPlain = "Restore Railjack Shields on Critical Hit",
 			Icon = "FortifyingFire.png",
 			Image = "FortifyingFireMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Engineering/LavanShieldOnCrit",
@@ -12021,6 +13442,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+40% Chance to Resist Knockdown\r\n+100% Shield Recharge",
+			DescriptionPlain = "Increases Chance to Resist Knockdown. Increases Shield Recharge",
 			Icon = "Fortitude.png",
 			Image = "FortitudeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/DualStat/FortitudeMod",
@@ -12039,6 +13461,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+100% Forward Artillery Damage",
+			DescriptionPlain = "Increases Forward Artillery Damage",
 			Icon = "ForwardArtillery.png",
 			Image = "ForwardArtilleryMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Gunnery/ZektiSuperWeaponDamage",
@@ -12057,6 +13480,7 @@ local modData = {
 			CompatibilityTags = { "CLAWS_STANCE_STANCE" },
 			CodexSecret = false,
 			Description = "Fast strikes, powerful slams.",
+			DescriptionPlain = "Claws Stance with fast strikes, powerful slams",
 			Icon = "FourRiders.png",
 			Image = "FourRidersMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/ClawCmbThreeMeleeTree",
@@ -12074,6 +13498,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Crush Augment: Crush gains +50% casting speed. The armor of surviving enemies decreases by 75% and they are unable to move for 7s.",
+			DescriptionPlain = "Crush Augment: Crush has faster Casting Speed. The armor of surviving enemies decreases and they are unable to move temporarily",
 			Icon = "FracturingCrush.png",
 			Image = "FracturingCrushMod.png",
 			InternalName = "/Lotus/Powersuits/Mag/CrushAugmentCard",
@@ -12093,6 +13518,7 @@ local modData = {
 			CompatibilityTags = { "FIST_STANCE" },
 			CodexSecret = false,
 			Description = "Fast, multi-hit strikes with powerful finishers.",
+			DescriptionPlain = "Fists Stance with fast, multi-hit strikes",
 			Icon = "FracturingWind.png",
 			Image = "FracturingWindMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/FistCmbOneMeleeTree",
@@ -12110,6 +13536,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Fire Rate\r\n-15% Damage",
+			DescriptionPlain = "Increases Fire Rate. Reduces Damage",
 			Icon = "FrailMomentum.png",
 			Image = "FrailMomentumMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/CorruptedFireRateDamageShotgun",
@@ -12128,6 +13555,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Freeze Augment: Hold to cast will grant all allies within 15m an additional 100% Cold Damage to their attacks for 40s.",
+			DescriptionPlain = "Freeze Augment: Hold to cast grants all nearby allies additional Cold Damage to their attacks temporarily",
 			Icon = "FreezeForce.png",
 			Image = "FreezeForceMod.png",
 			InternalName = "/Lotus/Powersuits/Frost/IcicleAugmentCard",
@@ -12147,6 +13575,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "The companion prefers to change its target after each attack. +80% Status Duration",
+			DescriptionPlain = "Companion prefers to change its target after each attack. Increases Status Duration",
 			Icon = "FrenziedPosture.jpg",
 			Image = "FrenziedPostureMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastSpreadAttacksStance",
@@ -12164,6 +13593,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Cold\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Cold Damage. Increases Status Chance",
 			Icon = "FrigidBlast.png",
 			Image = "FrigidBlastMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/IceEventShotgunMod",
@@ -12181,6 +13611,7 @@ local modData = {
 		["Frost Insulation"] = {
 			BaseDrain = -2,
 			Description = "Reduced damage from freeze attacks +%d DAMAGE RESISTANCE",
+			DescriptionPlain = "Grants Freeze Damage Resistance for the squad",
 			Icon = "FrostInsulation.png",
 			Image = "Frost_Insulation.png",
 			Link = "Frost Insulation",
@@ -12197,6 +13628,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Cold\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Cold Damage. Increases Status Chance",
 			Icon = "FrostJaw.png",
 			Image = "FrostJawMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowIceEventMeleeMod",
@@ -12215,6 +13647,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Cold\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Cold Damage. Increases Status Chance",
 			Icon = "Frostbite.png",
 			Image = "FrostbiteMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/IceEventPistolMod",
@@ -12234,6 +13667,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+30% Magazine Capacity\r\n-15% Reload Speed",
+			DescriptionPlain = "PvP Only: Increases Magazine Capacity. Reduces Reload Speed",
 			Icon = "FullCapacity.png",
 			Image = "FullCapacityMod.png",
 			Incompatible = { "Hydraulic Barrel", "Loose Magazine" },
@@ -12254,6 +13688,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+120% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Icon = "FullContact.png",
 			Image = "FullContactMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponEventShotgunImpactDamageMod",
@@ -12272,6 +13707,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Improves the Blast Radius of weapons with Radial Attacks.\r\n+24% Blast Range",
+			DescriptionPlain = "Improves the Blast Radius of weapons with Radial Attacks. Increases Blast Range",
 			Icon = "Fulmination.png",
 			Image = "FulminationMod.png",
 			Incompatible = { "Primed Fulmination" },
@@ -12290,6 +13726,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Tornado Augment: Creates 8 additional tornadoes. All tornadoes are 50% their original size and won't pick up enemies.",
+			DescriptionPlain = "Tornado Augment: Creates 8 additional tornadoes. All tornadoes are half their original size and won't pick up enemies",
 			Icon = "FunnelClouds.png",
 			Image = "FunnelCloudsMod.png",
 			InternalName = "/Lotus/Powersuits/Tengu/TornadoAugmentCard",
@@ -12308,6 +13745,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Radial Javelin Augment: Each enemy hit will increase Excalibur's Melee Damage by 15% for 16s.",
+			DescriptionPlain = "Radial Javelin Augment: Each enemy hit will increase Excalibur's Melee Damage temporarily",
 			Icon = "FuriousJavelin.png",
 			Image = "FuriousJavelinMod.png",
 			InternalName = "/Lotus/Powersuits/Excalibur/RadialJavelinAugmentCard",
@@ -12326,6 +13764,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+10% Attack Speed",
+			DescriptionPlain = "Increases Attack Speed",
 			Icon = "Furor.png",
 			Image = "FurorMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingMeleeFireRateMod",
@@ -12344,6 +13783,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+30% Attack Speed",
+			DescriptionPlain = "Increases Attack Speed",
 			Icon = "Fury.png",
 			IconsFoil = { "AtragraphFury.png", "AtragraphFury_Opaque.png" },
 			Image = "FuryMod.png",
@@ -12364,6 +13804,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Crucible Blast Augment: Becomes a channeled ability consuming 20  Energy/s that ramps up. While active Chyrinka Pillars trigger chain reactions and their duration is frozen. Mobility is greatly reduced.",
+			DescriptionPlain = "Crucible Blast Augment: Becomes a channeled ability. While active Chyrinka Pillars trigger chain reactions and their duration is frozen. Mobility is greatly reduced",
 			Icon = "FusedCrucible.jpg",
 			Image = "FusedCrucibleMod.png",
 			InternalName = "/Lotus/Powersuits/ConcreteFrame/ConcreteLaserAugmentCard",
@@ -12382,6 +13823,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Reservoirs Augment: Adds a fourth reservoir that gives the effects of all three. Costs 200% more Energy.",
+			DescriptionPlain = "Reservoirs Augment: Adds a fourth reservoir that gives the effects of all three. Costs more Energy",
 			Icon = "FusedReservoir.png",
 			Image = "FusedReservoirMod.png",
 			InternalName = "/Lotus/Powersuits/Wisp/WispReservoirAugmentCard",
@@ -12400,6 +13842,7 @@ local modData = {
 		["Fusion Core"] = {
 			CodexSecret = false,
 			Description = "Consumed in the fusion process to power up existing Mods.",
+			DescriptionPlain = "Deprecated mod used for Fusion",
 			Icon = "FusionCore.png",
 			Image = "FusionCoreMod.png",
 			Introduced = "0",
@@ -12413,11 +13856,13 @@ local modData = {
 			Transmutable = false,
 			Type = "Mod" 
 		},
+		-- G
 		["Gaia's Tragedy"] = {
 			BaseDrain = -2,
 			CompatibilityTags = { "FIST_STANCE" },
 			CodexSecret = false,
 			Description = "Slow, powerful strikes.",
+			DescriptionPlain = "Fists Stance with slow, powerful strikes",
 			Icon = "Gaia'sTragedy.png",
 			Image = "Gaia'sTragedyMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/FistCmbThreeMeleeTree",
@@ -12435,6 +13880,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+100% of Melee Damage converted to Impact Damage on Jump Kick, knocking down nearby enemies on kill.",
+			DescriptionPlain = "Jump Kick gains additional Impact Damage based on Melee Damage while knocking down nearby enemies on kill",
 			Icon = "GaleKick.png",
 			Image = "GaleKickMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/WarframeMightyKickMod",
@@ -12455,6 +13901,7 @@ local modData = {
 			CompatibilityTags = { "HEAVY SCYTHE_STANCE" },
 			CodexSecret = false,
 			Description = "Wide slashes and heavy strikes.",
+			DescriptionPlain = "Heavy Scythe Stance with wide slashes and heavy strikes",
 			Icon = "GaleforceDawn.png",
 			Image = "GaleforceDawnMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/HeavyScytheCmbOneMeleeTree",
@@ -12474,6 +13921,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+30% Projectile Speed and +30% Beam Range\r\nOn Kill:\r\n+30% Projectile Speed and +30% Beam Range for 10s. Stacks up to 2x.",
+			DescriptionPlain = "Increases Projectile Speed and Beam Range. On Kill, increases Projectile Speed and Beam Range temporarily",
 			Icon = "GalvanizedAcceleration.png",
 			Image = "GalvanizedAccelerationMod.png",
 			Incompatible = { "Fatal Acceleration" },
@@ -12497,6 +13945,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+80% Status Chance\r\nOn Kill:\r\n+40% Direct Damage per Status Type affecting the target for 20s. Stacks up to 2x.",
+			DescriptionPlain = "Increases Status Chance. On Kill, increases Direct Damage per Status Type affecting the target temporarily",
 			Icon = "GalvanizedAptitude.png",
 			Image = "GalvanizedAptitudeMod.png",
 			Incompatible = { "Rifle Aptitude", "Flawed Rifle Aptitude" },
@@ -12520,6 +13969,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+80% Multishot\r\nOn Kill:\r\n+30% Multishot for 20s. Stacks up to 5x.",
+			DescriptionPlain = "Increases Multishot. On Kill, increases Multishot temporarily",
 			Icon = "GalvanizedChamber.png",
 			Image = "GalvanizedChamberMod.png",
 			Incompatible = { "Split Chamber", "Flawed Split Chamber", "Split Flights" },
@@ -12543,6 +13993,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "On Weak Point Hit:\r\n+120% Critical Chance when Aiming for 12s\r\nOn Weak Point Kill:\r\n+40% Critical Chance when Aiming for 12s. Stacks up to 5x.",
+			DescriptionPlain = "On Weak Point Hit, increases Critical Chance when Aiming temporarily. On Weak Point Kill, increases Critical Chance when Aiming temporarily",
 			Icon = "GalvanizedCrosshairs.png",
 			Image = "GalvanizedCrosshairsMod.png",
 			Incompatible = { "Hydraulic Crosshairs" },
@@ -12567,6 +14018,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+110% Multishot\r\nOn Kill:\r\n+30% Multishot for 20s. Stacks up to 4x.",
+			DescriptionPlain = "Increases Multishot. On Kill, increases Multishot temporarily",
 			Icon = "GalvanizedDiffusion.png",
 			IconsFoil = { "AtragraphBarrelDiffusion.png", "AtragraphBarrelDiffusion_Opaque.png" },
 			Image = "GalvanizedDiffusionMod.png",
@@ -12591,6 +14043,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+80% Status Damage\r\nOn Melee Kill:\r\n+30% Status Chance for 20s. Stacks up to 4x.",
+			DescriptionPlain = "Increases Status Damage. On Melee Kill, increases Status Chance temporarily",
 			Icon = "GalvanizedElementalist.jpg",
 			Image = "GalvanizedElementalistMod.png",
 			Incompatible = { "Melee Elementalist" },
@@ -12611,6 +14064,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+110% Multishot\r\nOn Kill:\r\n+30% Multishot for 20s. Stacks up to 4x.",
+			DescriptionPlain = "Increases Multishot. On Kill, increases Multishot temporarily",
 			Icon = "GalvanizedHell.png",
 			IconsFoil = { "AtragraphHell'sChamber.png", "AtragraphHell'sChamber_Opaque.png" },
 			Image = "GalvanizedHellMod.png",
@@ -12635,6 +14089,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+50% Heavy Attack Efficiency\r\nOn Melee Kill:\r\n+20 Initial Combo for 20s. Stacks up to 4x.",
+			DescriptionPlain = "Increases Heavy Attack Efficiency. On Melee Kill, increases Initial Combo temporarily",
 			Icon = "GalvanizedReflex.jpg",
 			Image = "GalvanizedReflexMod.png",
 			Incompatible = { "Reflex Coil", "Flawed Reflex Coil" },
@@ -12655,6 +14110,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+80% Status Chance\r\nOn Kill:\r\n+40% Direct Damage per Status Type affecting the target for 20s. Stacks up to 2x.",
+			DescriptionPlain = "Increases Status Chance. On Kill, increases Direct Damage per Status Type affecting the target temporarily",
 			Icon = "GalvanizedSavvy.png",
 			Image = "GalvanizedSavvyMod.png",
 			Incompatible = { "Shotgun Savvy", "Flawed Shotgun Savvy" },
@@ -12678,6 +14134,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "On Weak Point Hit:\r\n+120% Critical Chance when Aiming for 12s\r\nOn Weak Point Kill:\r\n+40% Critical Chance when Aiming for 12s. Stacks up to 5x.",
+			DescriptionPlain = "On Weak Point Hit, increases Critical Chance when Aiming temporarily. On Weak Point Kill, increases Critical Chance when Aiming temporarily",
 			Icon = "GalvanizedScope.png",
 			Image = "GalvanizedScopeMod.png",
 			Incompatible = { "Argon Scope" },
@@ -12702,6 +14159,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+80% Status Chance\r\nOn Kill:\r\n+40% Direct Damage per Status Type affecting the target for 14s. Stacks up to 3x.",
+			DescriptionPlain = "Increases Status Chance. On Kill, Increases Direct Damage per Status Type affecting the target temporarily",
 			Icon = "GalvanizedShot.png",
 			Image = "GalvanizedShotMod.png",
 			Incompatible = { "Sure Shot", "Flawed Sure Shot" },
@@ -12725,6 +14183,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+110% Critical Chance (x2 for Heavy Attacks)\r\nOn Melee Kill:\r\n+30% Critical Damage for 20s. Stacks up to 4x.",
+			DescriptionPlain = "Increases Critical Chance (x2 for Heavy Attacks). On Melee Kill, increases Critical Damage temporarily",
 			Icon = "GalvanizedSteel.jpg",
 			Image = "GalvanizedSteelMod.png",
 			Incompatible = { "True Steel", "Sacrificial Steel", "Amalgam Ripkas True Steel", "Flawed True Steel" },
@@ -12739,29 +14198,12 @@ local modData = {
 			Transmutable = false,
 			Type = "Melee" 
 		},
-			["Gaseous Quake"] = {
-			BaseDrain = 6,
-			CodexSecret = false,
-			Description = "Sound Quake Augment: Channel  Gas Damage and Status Effect leaks with a 2.75x Damage Multiplier that increases every second on enemies in your sight.",
-			Icon = "ResonatingQuake.png", --Mod icon didn't change, only description--
-			Image = "GaseousQuakeMod.png",
-			InternalName = "/Lotus/Powersuits/Banshee/EarthQuakeAugmentCard",
-			Introduced = "44",
-			IsAbilityAugment = true,
-			Link = "Gaseous Quake",
-			MaxRank = 3,
-			Name = "Gaseous Quake",
-			Polarity = "Zenurik",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = false,
-			Type = "Banshee" 
-		},
 		Gastro = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Conclave = false,
 			Description = "Regurgitate Augment: Regurgitated enemies bounce up to 3 times, creating gas clouds that last 8s and inflict nearby enemies with  Gas Status Effect.",
+			DescriptionPlain = "Regurgitate Augment: Regurgitated enemies bounce up to 3 times, creating gas clouds that last 8s and inflict nearby enemies with Gas Status Effect",
 			Icon = "Gastro.jpg",
 			Image = "GastroMod.png",
 			InternalName = "/Lotus/Powersuits/Devourer/DevourerRegurgitateAugmentCard",
@@ -12781,6 +14223,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "Passive Augment: Each enemy consumed adds 15%  Extra Gas Damage to Primary and Secondary Weapons",
+			DescriptionPlain = "Passive Augment: Each enemy consumed adds Gas Extra Gas Damage to Primary and Secondary Weapons",
 			Icon = "Gastroparesis.jpg",
 			Image = "GastroparesisMod.png",
 			InternalName = "/Lotus/Powersuits/Devourer/DevourerPassiveAugmentCard",
@@ -12800,6 +14243,7 @@ local modData = {
 			CompatibilityTags = { "TONFA_STANCE" },
 			CodexSecret = false,
 			Description = "A style exhibiting sweeping slash attacks and swift jabs.",
+			DescriptionPlain = "Tonfa Stance with a style exhibiting sweeping slash attacks and swift jabs",
 			Icon = "GeminiCross.png",
 			Image = "GeminiCrossMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/TonfaCmbOneMeleeTree",
@@ -12817,6 +14261,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Cloaks owner when enemies are within 24m. The cloak is disrupted if owner attacks.",
+			DescriptionPlain = "Grants owner Invisibility when enemies are nearby. Invisibility is disrupted if owner attacks",
 			Icon = "Ghost.png",
 			Image = "GhostMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/Ghost",
@@ -12834,6 +14279,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+80% Fire Rate\r\n+1 'Truth'",
+			DescriptionPlain = "Increases Fire Rate. Grants Syndicate Radial Effect",
 			Icon = "GildedTruth.png",
 			Image = "GildedTruthMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/BurstonPrimeMod",
@@ -12853,6 +14299,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+120% Cold",
+			DescriptionPlain = "Increases Cold Damage",
 			Icon = "GlacialEdge.png",
 			Image = "GlacialEdgeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponFreezeDamageMod",
@@ -12871,6 +14318,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+40% Armor",
+			DescriptionPlain = "Increases Armor (Gladiator Set: Grants Critical Chance per Combo Multiplier)",
 			Icon = "GladiatorAegis.png",
 			Image = "GladiatorAegisMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Gladiator/WarframeGladiatorAegisMod",
@@ -12890,6 +14338,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Drains Energy to stop Lethal Damage with 60% Efficiency.",
+			DescriptionPlain = "Drains Energy to stop Lethal Damage (Gladiator Set: Grants Critical Chance per Combo Multiplier)",
 			Icon = "GladiatorFinesse.png",
 			Image = "GladiatorFinesseMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Gladiator/WarframeGladiatorFinesseMod",
@@ -12909,6 +14358,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Critical Damage",
+			DescriptionPlain = "Increases Critical Damage (Gladiator Set: Grants Critical Chance per Combo Multiplier)",
 			Icon = "GladiatorMight.png",
 			Image = "GladiatorMightMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -12929,6 +14379,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+40% Health",
+			DescriptionPlain = "Increases Health (Gladiator Set: Grants Critical Chance per Combo Multiplier)",
 			Icon = "GladiatorResolve.png",
 			Image = "GladiatorResolveMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Gladiator/WarframeGladiatorResolveMod",
@@ -12948,6 +14399,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+6s Combo Duration",
+			DescriptionPlain = "+6s Combo Duration (Gladiator Set: Grants Critical Chance per Combo Multiplier)",
 			Icon = "GladiatorRush.png",
 			Image = "GladiatorRushMod.png",
 			IncompatibilityTags = { "POWER_WEAPON", "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -12968,6 +14420,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+30% Attack Speed",
+			DescriptionPlain = "Increases Attack Speed (Gladiator Set: Grants Critical Chance per Combo Multiplier)",
 			Icon = "GladiatorVice.png",
 			Image = "GladiatorViceMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -12988,6 +14441,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+100% Status Chance\r\n+1 'Blight'",
+			DescriptionPlain = "Increases Status Chance. Grants Syndicate Radial Effect",
 			Icon = "GleamingBlight.png",
 			Image = "GleamingBlightMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/DarkDaggerMod",
@@ -13008,6 +14462,7 @@ local modData = {
 			CompatibilityTags = { "GLAIVES_STANCE" },
 			CodexSecret = false,
 			Description = "Fast arcing strikes.",
+			DescriptionPlain = "Glaive Stance with fast arcing strikes",
 			Icon = "GleamingTalon.png",
 			Image = "GleamingTalonMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/GlaiveCmbOneMeleeTree",
@@ -13026,6 +14481,7 @@ local modData = {
 			CompatibilityTags = { "DUAL_DAGGERS_STANCE" },
 			CodexSecret = false,
 			Description = "Lunging punctures with impaling spirals.",
+			DescriptionPlain = "Dual Daggers Stance with lunging punctures with impaling spirals",
 			Icon = "GnashingPayara.png",
 			Image = "GnashingPayaraMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/DualDaggerCmbTwoMeleeTree",
@@ -13044,6 +14500,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "On Kill:\r\n+30% Fire Rate for 3s",
+			DescriptionPlain = "PvP Only: On Kill, grants temporary Fire Rate bonus",
 			Icon = "GorgonFrenzy.png",
 			Image = "GorgonFrenzyMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/FasterRoFonKillGorgonMod",
@@ -13061,6 +14518,7 @@ local modData = {
 		["Gourmand"] = {
 			BaseDrain = 6,
 			Description = "Feast Augment: Instead of Energy, consumes 200 Health on cast. Glutton grants an additional 150 Armor per enemy.",
+			DescriptionPlain = "Feast Augment: Instead of Energy, consumes Health on cast. Glutton grants an additional Armor per enemy",
 			Image = "GourmandMod.png",
 			InternalName = "/Lotus/Powersuits/Devourer/DevourerDevourAugmentCard",
 			Introduced = "31.1",
@@ -13080,6 +14538,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "x1.27 Turret Damage vs Corpus",
+			DescriptionPlain = "Increases Turret Damage against Corpus Faction",
 			Icon = "Granum'sNemesis.png",
 			Image = "Granum'sNemesisMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Gunnery/VidarCorpusKiller",
@@ -13097,6 +14556,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Pull Augment: Adds 100% chance to pull pickups towards Mag.",
+			DescriptionPlain = "Pull Augment: Pull pickups towards Mag",
 			Icon = "GreedyPull.png",
 			Image = "GreedyPullMod.png",
 			InternalName = "/Lotus/Powersuits/Mag/PullAugmentCard",
@@ -13116,6 +14576,7 @@ local modData = {
 			CompatibilityTags = { "SPARRING_STANCE" },
 			CodexSecret = false,
 			Description = "Lightning fast hit chains and hard-hitting combos.",
+			DescriptionPlain = "Sparring Stance with lightning fast hit chains and hard-hitting combos",
 			Icon = "GrimFury.png",
 			Image = "GrimFuryMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/PunchKickCmbOneMeleeTree",
@@ -13134,6 +14595,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+60% Accuracy when Aiming",
+			DescriptionPlain = "PvP Only: Increases Accuracy when Aiming",
 			Icon = "Grinloked.png",
 			Image = "GrinlokedMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/MoreAccuracyOnHitGrinlokMod",
@@ -13152,6 +14614,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "On Status Effect with Weapon: Squad increases personal Ability Strength by 25% for 6s.",
+			DescriptionPlain = "On Status Effect with Weapon, Squad increases personal Ability Strength temporarily",
 			Icon = "GrowingPower.png",
 			Image = "GrowingPowerMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/FairyQuest/FairyQuestCritToAbilityAuraMod",
@@ -13169,6 +14632,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Boosts owner's shield by 100% when it runs out.",
+			DescriptionPlain = "Restores owner's Shield to full when it is 0",
 			Icon = "Guardian.png",
 			Image = "GuardianMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/Guardian",
@@ -13185,6 +14649,7 @@ local modData = {
 		["Guardian Armor"] = {
 			BaseDrain = 6,
 			Description = "Vex Armor Augment: Chroma reduces the damage his squadmates within Affinity Range take by 75%. Squad kills restore 5% of his Health over 3s and increases Vex Armor duration by 1s.",
+			DescriptionPlain = "Vex Armor Augment: Chroma grants Damage Reduction to his squadmates within Affinity Range. Squad kills restore of his Health and increases Vex Armor duration",
 			Image = "GuardianArmorMod.png",
 			InternalName = "/Lotus/Powersuits/Dragon/DragonScalesAugmentTwoCard",
 			Introduced = "35.5",
@@ -13204,6 +14669,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Blocking taunts enemies within 15 meters to target you instead of allies.\r\n+30% Combo Count Chance while Blocking",
+			DescriptionPlain = "Blocking taunts nearby enemies to target you instead of allies. Increases Combo Count Chance while Blocking",
 			Icon = "GuardianDerision.png",
 			Image = "GuardianDerisionMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -13223,6 +14689,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Effigy Augment: Cast and hold to make Effigy move to your aim point. Deals 4000 Damage/s and restores 5 Energy for each enemy in its path. Roars on arrival, stunning nearby enemies.",
+			DescriptionPlain = "Effigy Augment: Cast and hold to make Effigy move to your aim point. Deals Damage and restores Energy for each enemy in its path. Roars on arrival, stunning nearby enemies",
 			Icon = "GuidedEffigy.png",
 			Image = "GuidedEffigyMod.png",
 			InternalName = "/Lotus/Powersuits/Dragon/DragonPeltAugmentCard",
@@ -13241,6 +14708,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "On Hit:\r\n+30% Accuracy when Aiming for 9s",
+			DescriptionPlain = "On Hit, grants temporary Accuracy when Aiming",
 			Icon = "GuidedOrdnance.png",
 			Image = "GuidedOrdnanceMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -13262,6 +14730,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "-20% Weapon Recoil\r\nand +20% Accuracy when Sliding",
+			DescriptionPlain = "PvP Only: Reduces Weapon Recoil and Accuracy when Sliding",
 			Icon = "GunGlide.png",
 			Image = "GunGlideMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/MoreAccuracyLessRecoilSlidingMod",
@@ -13281,6 +14750,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+72% Fire Rate",
+			DescriptionPlain = "Increases Fire Rate",
 			Icon = "Gunslinger.png",
 			Image = "GunslingerMod.png",
 			Incompatible = { "Flawed Gunslinger", "Kinbound Gunslinger" },
@@ -13296,10 +14766,12 @@ local modData = {
 			Type = "Pistol",
 			UpgradeTypes = { "WEAPON_FIRE_RATE" }
 		},
+		-- H
 		["Hall of Malevolence"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Hall of Mirrors Augment: The damage of your doppelgangers is increased by 5% every time you kill an enemy.",
+			DescriptionPlain = "Hall of Mirrors Augment: The damage of your doppelgangers is increased every time you kill an enemy",
 			Icon = "HallofMalevolence.png",
 			Image = "HallofMalevolenceMod.png",
 			InternalName = "/Lotus/Powersuits/Harlequin/IllusionAugmentCard",
@@ -13318,6 +14790,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Hallowed Ground Augment: Reactivate to deal all Remaining Damage and Radiation Status.\r\nPassive: +200% Hallowed Ground Duration.",
+			DescriptionPlain = "Hallowed Ground Augment: Reactivate to deal all Remaining Damage and Radiation Status. Increases Hallowed Ground Duration",
 			Icon = "HallowedEruption.png",
 			Image = "HallowedEruptionMod.png",
 			InternalName = "/Lotus/Powersuits/Paladin/StairwayToHeavenAugmentCard",
@@ -13336,6 +14809,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Reckoning Augment: Reckoning gains +40% range. A 3m radius around each affected enemy grants bonus armor to allies and deals 300 damage per second to enemies.",
+			DescriptionPlain = "Reckoning Augment: Reckoning gains more range. A radius around each affected enemy grants bonus Armor to allies and deals damage to enemies",
 			Icon = "HallowedReckoning.png",
 			Image = "HallowedReckoningMod.png",
 			InternalName = "/Lotus/Powersuits/Paladin/ReckoningAugmentCard",
@@ -13354,6 +14828,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+60% Critical Damage\r\n+80% Status Chance",
+			DescriptionPlain = "Increases Critical Damage. Increases Status Chance",
 			Icon = "HammerShot.png",
 			Image = "HammerShotMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/DualStat/HammerShotMod",
@@ -13372,6 +14847,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+160% Faster Knockdown Recovery",
+			DescriptionPlain = "Reduces Knockdown Recovery time",
 			Icon = "Handspring.png",
 			Image = "HandspringMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarKnockdownRecoveryMod",
@@ -13390,6 +14866,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Engages enemies within 10m with melee attacks, dealing 90 Impact Damage. Melee attacks are enhanced by Mods equipped in the Moa's weapon.",
+			DescriptionPlain = "Engages enemies nearby with melee attacks, dealing Impact Damage. Melee attacks are enhanced by Mods equipped in the MOA's weapon",
 			Icon = "HardEngage.png",
 			Image = "HardEngageMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Moa/MoaMeleeMod",
@@ -13407,6 +14884,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Mercy Kills reduce Companion Recovery by 15s",
+			DescriptionPlain = "Mercy Kills reduce Companion Recovery by 15s",
 			Icon = "HardReset.png",
 			Image = "HardResetMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionReviveCompanionMod",
@@ -13424,6 +14902,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+12s Combo Duration",
+			DescriptionPlain = "Increases Sniper Combo Duration",
 			Icon = "HarkonarScope.png",
 			Image = "HarkonarScopeMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -13445,6 +14924,7 @@ local modData = {
 			CompatibilityTags = { "BAYONET" },
 			CodexSecret = false,
 			Description = "Relentless jabs and powerful sweeping lunges.",
+			DescriptionPlain = "Bayonet Stance with relentless jabs and powerful sweeping lunges",
 			Icon = "HarrowingSpire.jpg",
 			Image = "HarrowingSpireMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/BayonetCmbOneMeleeTree",
@@ -13462,6 +14942,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Shield Recharge\r\n-45% Shield Recharge Delay",
+			DescriptionPlain = "Increases Shield Recharge Rate. Reduces Shield Recharge Delay",
 			Icon = "HastenedDeflection.png",
 			Image = "HastenedDeflectionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowShieldRechargeRateMod",
@@ -13481,6 +14962,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+20% Sprint Speed\r\n-20% Shield Capacity",
+			DescriptionPlain = "PvP Only: Increases Sprint Speed. Reduces Shield Capacity",
 			Icon = "HastenedSteps.png",
 			Image = "HastenedStepsMod.png",
 			IncompatibilityTags = { "SANDMAN" },
@@ -13500,6 +14982,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Each hit increases Critical Chance by 1.2%. Resets upon reloading or holstering.",
+			DescriptionPlain = "Each hit increases Critical Chance. Resets upon reloading or holstering",
 			Icon = "Hata-Satya.png",
 			Image = "Hata-SatyaMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/SomaCritChanceOnHitMod",
@@ -13519,6 +15002,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+80% Zoom",
+			DescriptionPlain = "Increases Zoom",
 			Icon = "HawkEye.png",
 			Image = "HawkEyeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponPistolZoomFovMod",
@@ -13539,6 +15023,7 @@ local modData = {
 			Class = "Madurai",
 			Conclave = false,
 			Description = "+60% Amp Multishot",
+			DescriptionPlain = "Increases Amp Multishot",
 			Icon = "Hayan-Dabor.jpg",
 			Image = "Hayan-DaborMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/Multishot",
@@ -13557,6 +15042,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Fire Blast Augment: Each enemy hit heals by 25 to 50 depending on current Immolation level. With Ember, over healing grants you Overguard.",
+			DescriptionPlain = "Fire Blast Augment: Each enemy hit heals depending on current Immolation level. With Ember, over healing grants you Overguard",
 			Icon = "HealingFlame.png",
 			Image = "HealingFlameMod.png",
 			Incompatible = { "Purifying Flames" },
@@ -13576,6 +15062,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Restores 11 Health per Status Type affecting the target",
+			DescriptionPlain = "Restores Health per Status Type affecting the target",
 			Icon = "HealingReturn.png",
 			Image = "HealingReturnMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponHealOnHitEnemyWithProc",
@@ -13594,6 +15081,7 @@ local modData = {
 			BaseDrain = 10,
 			CodexSecret = false,
 			Description = "Health Orbs grant 450 Armor, stacking up to 3x. Taking damage will consume a stack after 3s.",
+			DescriptionPlain = "Health Orbs grant Armor, stacking up to 3x. Taking damage will consume a stack after 3s",
 			Icon = "HealthConversion.png",
 			Image = "HealthConversionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/HealthPickupGivesArmourMod",
@@ -13612,6 +15100,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Lock onto targets within 1m, but reduces blocking effectiveness.\r\n-50% Damage Block",
+			DescriptionPlain = "PvP Only: Lock onto targets nearby. Reduces Damage Block",
 			Icon = "Heartseeker.png",
 			Image = "HeartseekerMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Melee/DaggerMeleeAutoTargetBonus",
@@ -13630,6 +15119,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Nourish Augment: Clear Status Effects and gain 5s of Status Immunity for each victim in Grendel's stomach.",
+			DescriptionPlain = "Nourish Augment: Clear Status Effects and gain temporary Status Immunity for each victim in Grendel's stomach",
 			Icon = "HeartyNourishment.png",
 			Image = "HeartyNourishmentMod.png",
 			InternalName = "/Lotus/Powersuits/Devourer/DevourerConsumeAugmentCard",
@@ -13648,6 +15138,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+90% Heat",
+			DescriptionPlain = "Increases Heat Damage",
 			Icon = "HeatedCharge.png",
 			Image = "HeatedChargeMod.png",
 			Incompatible = { "Primed Heated Charge", "Flawed Heated Charge" },
@@ -13667,6 +15158,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+165% Damage\r\n-55% Accuracy",
+			DescriptionPlain = "Increases Damage. Reduces Accuracy",
 			Icon = "HeavyCaliber.png",
 			Image = "HeavyCaliberMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/DualStat/CorruptedDamageRecoilRifle",
@@ -13685,6 +15177,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Create 6m seismic shockwaves from heavy landings, dealing 300 Damage and knocking foes off their feet.",
+			DescriptionPlain = "Create shockwaves from Hard Landings, dealing Damage and knocking down enemies",
 			Icon = "HeavyImpact.png",
 			Image = "HeavyImpactMod.png",
 			Incompatible = { "Flawed Heavy Impact" },
@@ -13705,6 +15198,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+90% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Icon = "HeavyTrauma.png",
 			Image = "HeavyTraumaMod.png",
 			Incompatible = { "Flawed Heavy Trauma", "Primed Heavy Trauma" },
@@ -13726,6 +15220,7 @@ local modData = {
 			CompatibilityTags = { "PROJECTILE" },
 			Conclave = true,
 			Description = "+100% Blast Radius\r\n-50% Projectile Speed",
+			DescriptionPlain = "PvP Only: Increases Blast Radius. Reduces Projectile Speed",
 			Icon = "HeavyWarhead.png",
 			Image = "HeavyWarheadMod.png",
 			IncompatibilityTags = { "DEPLOYABLE", "SECONDARYSHOTGUN" },
@@ -13746,6 +15241,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+20% Casting Speed\r\n-20% Ability Efficiency",
+			DescriptionPlain = "PvP Only: Increases Casting Speed. Reduces Ability Efficiency",
 			Icon = "HeightenedReflexes.png",
 			Image = "HeightenedReflexesMod.png",
 			Incompatible = { "Adrenaline Boost" },
@@ -13765,6 +15261,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+120% Multishot",
+			DescriptionPlain = "Increases Multishot",
 			Icon = "Hell'sChamber.png",
 			IconsFoil = { "AtragraphHell'sChamber.png", "AtragraphHell'sChamber_Opaque.png" },
 			Image = "Hell'sChamberMod.png",
@@ -13785,6 +15282,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+90% Heat",
+			DescriptionPlain = "Increases Heat Damage",
 			Icon = "Hellfire.png",
 			IconsFoil = { "AtragraphHellfire.png", "AtragraphHellfire_Opaque.png" },
 			Image = "HellfireMod.png",
@@ -13805,6 +15303,7 @@ local modData = {
 			BaseDrain = 10,
 			CodexSecret = false,
 			Description = " Impact Status Effects have 35% chance to apply a Slash Status Effect (x2 when Fire Rate is below 2.5)",
+			DescriptionPlain = "Impact Status Effects have chance to apply a Slash Status Effect (x2 when Fire Rate is below 2.5)",
 			Icon = "Hemorrhage.png",
 			Image = "HemorrhageMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponBleedOnImpactPistolMod",
@@ -13823,6 +15322,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "Alternate Fire applies a random Status Effect to enemies hit.\r\n+450% Damage",
+			DescriptionPlain = "Alternate Fire applies a random Status Effect to enemies hit. Increases Damage",
 			Icon = "HigasaSerration.jpg",
 			IconsFoil = { "AtragraphSerration.png", "AtragraphSerration_Opaque.png" },
 			Image = "HigasaSerrationMod.png",
@@ -13844,6 +15344,7 @@ local modData = {
 			CompatibilityTags = { "GUNBLADE_STANCE" },
 			CodexSecret = false,
 			Description = "Bullets spray between wicked slash attacks.",
+			DescriptionPlain = "Gunblade Stance with bullets spray between wicked slash attacks",
 			Icon = "HighNoon.png",
 			Image = "HighNoonMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/GunbladeCmbOneMeleeTree",
@@ -13861,6 +15362,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Electricity\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Electricity Damage. Increases Status Chance",
 			Icon = "HighVoltage.png",
 			Image = "HighVoltageMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/DualStat/ElectEventRifleMod",
@@ -13879,6 +15381,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "+60% Parkour Speed after a Mercy for 15s",
+			DescriptionPlain = "Increases Parkour Speed temporarily after a Mercy Kill",
 			Icon = "HitAndRun.png",
 			Image = "HitAndRunMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionParkourSpeedMod",
@@ -13897,6 +15400,7 @@ local modData = {
 			Class = "Naramon",
 			Conclave = false,
 			Description = "After using Void Mode, the next Amp attack deals x3.0 bonus damage (cooldown 5s)",
+			DescriptionPlain = "After using Void Mode, the next Amp attack deals triple bonus damage",
 			Icon = "Hok-Kaal.jpg",
 			Image = "Hok-KaalMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/DamageWhileInvisible",
@@ -13915,6 +15419,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Critical Damage\r\n-15% Damage",
+			DescriptionPlain = "Increases Critical Damage. Reduces Damage",
 			Icon = "HollowPoint.png",
 			Image = "HollowPointMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/CorruptedCritDamagePistol",
@@ -13933,6 +15438,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+80% Critical Damage",
+			DescriptionPlain = "Increases Critical Damage",
 			Icon = "HollowedBullets.png",
 			Image = "HollowedBulletsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleCritDamageMod",
@@ -13951,6 +15457,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "On Equip:\r\nSquad gains 60% Weapon Damage for 3s",
+			DescriptionPlain = "On Holster, squad gains Weapon Damage temporarily",
 			Icon = "HolsterAmp.png",
 			Image = "HolsterAmpMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/PlayerHolsterSpeedAuraMod",
@@ -13969,6 +15476,7 @@ local modData = {
 			CompatibilityTags = { "DAGGERS_STANCE" },
 			CodexSecret = false,
 			Description = "Fast strikes, many hits.",
+			DescriptionPlain = "Dagger Stance with fast strikes, many hits",
 			Icon = "HomingFang.png",
 			Image = "HomingFangMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/DaggerCmbOneMeleeTree",
@@ -13986,6 +15494,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+220% Damage",
+			DescriptionPlain = "Increases Damage",
 			Icon = "HornetStrike.png",
 			Image = "HornetStrikeMod.png",
 			Incompatible = { "Flawed Hornet Strike", "Kinbound Hornet Strike" },
@@ -14005,6 +15514,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "The kubrow cries out with a blood-curdling howl that strikes fear into 15 enemies within 24m for 16s.",
+			DescriptionPlain = "The Kubrow howls to temporarily slow up to 15 enemies nearby",
 			Icon = "Howl.png",
 			Image = "HowlMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowFearPrecept",
@@ -14022,6 +15532,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "The kubrow charges at a target, dragging them and dealing 120% damage to all in its path.",
+			DescriptionPlain = "The Kubrow charges at a target, dragging them and dealing damage to all in its path",
 			Icon = "Hunt.png",
 			Image = "HuntMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowChargePrecept",
@@ -14039,6 +15550,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Convert +45% of Damage on Health to Energy. Without Shields, ally Overguard imitates Health.",
+			DescriptionPlain = "Convert of Damage on Health to Energy. Without Shields, ally Overguard imitates Health (Hunter Set: Increases Companion Damage against enemies affected by Slash Status)",
 			Icon = "HunterAdrenaline.png",
 			Image = "HunterAdrenalineMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Hunter/WarframeHunterAdrenalineMod",
@@ -14058,6 +15570,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Applying a Slash Status to an enemy causes the Companion to attack them for 6s.",
+			DescriptionPlain = "Applying a Slash Status to an enemy causes the Companion to attack them (Hunter Set: Increases Companion Damage against enemies affected by Slash Status)",
 			Icon = "HunterCommand.png",
 			Image = "HunterCommandMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Hunter/CompanionHunterCommandMod",
@@ -14076,6 +15589,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+30% chance to apply  on Critical",
+			DescriptionPlain = "Increases chance to apply Slash Status on Critical Hit (Hunter Set: Increases Companion Damage against enemies affected by Slash Status)",
 			Icon = "HunterMunitions.png",
 			Image = "HunterMunitionsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Hunter/PrimaryHunterMunitionsMod",
@@ -14095,6 +15609,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Warframe healed for +30% Companion Damage dealt",
+			DescriptionPlain = "Warframe is healed based on Companion Damage dealt (Hunter Set: Increases Companion Damage against enemies affected by Slash Status)",
 			Icon = "HunterRecovery.png",
 			Image = "HunterRecoveryMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Hunter/CompanionHunterRecoveryMod",
@@ -14114,6 +15629,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+30% Primary Weapon Critical Chance added to Companion",
+			DescriptionPlain = "A portion of Primary Weapon Critical Chance is added to Companion (Hunter Set: Increases Companion Damage against enemies affected by Slash Status)",
 			Icon = "HunterSynergy.png",
 			Image = "HunterSynergyMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Hunter/CompanionHunterSynergyMod",
@@ -14133,6 +15649,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Status Duration",
+			DescriptionPlain = "Increases Status Duration (Hunter Set: Increases Companion Damage against enemies affected by Slash Status)",
 			Icon = "HunterTrack.png",
 			Image = "HunterTrackMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Hunter/PrimaryHunterTrackMod",
@@ -14152,6 +15669,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Increase Finisher Damage by 120% against prone enemies.",
+			DescriptionPlain = "Increase Finisher Damage against prone enemies",
 			Icon = "Hunter'sBonesaw.png",
 			Image = "Hunter'sBonesawMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -14172,6 +15690,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Reduces the chance an enemy will hear gunfire by 100%.",
+			DescriptionPlain = "Weapon has Silent Noise Level",
 			Icon = "Hush.png",
 			Image = "HushMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponNoiseReductionMod",
@@ -14191,6 +15710,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Invisibility Augment: Weapon noise is reduced by 100% while invisible.",
+			DescriptionPlain = "Invisibility Augment: Weapon has Silent Noise Level while Invisible",
 			Icon = "HushedInvisibility.png",
 			Image = "HushedInvisibilityMod.png",
 			InternalName = "/Lotus/Powersuits/Loki/InvisibilityAugmentCard",
@@ -14210,6 +15730,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "-40% Weapon Recoil\r\n-20% Magazine Capacity",
+			DescriptionPlain = "PvP Only: Reduces Weapon Recoil. Reduces Magazine Capacity",
 			Icon = "HydraulicBarrel.png",
 			Image = "HydraulicBarrelMod.png",
 			Incompatible = { "Full Capacity", "Loose Magazine" },
@@ -14231,6 +15752,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "-60% Weapon Recoil\r\n-10% Magazine Capacity",
+			DescriptionPlain = "PvP Only: Reduces Weapon Recoil. Reduces Magazine Capacity",
 			Icon = "HydraulicChamber.png",
 			Image = "HydraulicChamberMod.png",
 			Incompatible = { "Loaded Capacity", "Loose Chamber" },
@@ -14251,6 +15773,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "On Weak Point Hit:\r\n+135% Critical Chance when Aiming for 9s",
+			DescriptionPlain = "On Weak Point Hit, grants temporary Critical Chance when Aiming",
 			Icon = "HydraulicCrosshairs.png",
 			Image = "HydraulicCrosshairsMod.png",
 			Incompatible = { "Galvanized Crosshairs" },
@@ -14272,6 +15795,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "-60% Weapon Recoil\r\n-10% Magazine Capacity",
+			DescriptionPlain = "PvP Only: Reduces Weapon Recoil. Reduces Magazine Capacity",
 			Icon = "HydraulicGauge.png",
 			Image = "HydraulicGaugeMod.png",
 			Incompatible = { "Double Tap", "Loose Hatch", "Maximum Capacity", "Precision Munition" },
@@ -14292,6 +15816,7 @@ local modData = {
 			BaseDrain = 10,
 			CodexSecret = false,
 			Description = "+27.5% Flight Speed",
+			DescriptionPlain = "Increases Archwing Flight Speed",
 			Icon = "HyperionThrusters.png",
 			Image = "HyperionThrustersMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingSuitSprintSpeedMod",
@@ -14310,6 +15835,7 @@ local modData = {
 			BaseDrain = 10,
 			CodexSecret = false,
 			Description = "+75% Turret Damage",
+			DescriptionPlain = "Increases Turret Damage",
 			Icon = "Hyperstrike.png",
 			Image = "HyperstrikeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Gunnery/VidarGunnerWeaponDamage",
@@ -14327,6 +15853,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Cold\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Cold Damage. Increases Status Chance",
 			Icon = "HypothermicShell.png",
 			Image = "HypothermicShellMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventColdStatusRifleMod",
@@ -14345,6 +15872,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Stance: Valkyr is imbued with energy and becomes a ball of vicious rage, capable of unleashing a torrent of deadly claw attacks on unsuspecting foes.",
+			DescriptionPlain = "Valkyr Talons Stance",
 			Icon = "HysteriaModx256.png",
 			Image = "HysteriaStanceMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/BerserkerMeleeTree",
@@ -14363,6 +15891,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Hysteria Augment: Attack with Valkyr's Talons to leap onto targeted enemies up to 50m away. Gain +50% Parkour Velocity and +50% Sprint Speed for 5s.",
+			DescriptionPlain = "Hysteria Augment: Attack with Valkyr's Talons to leap onto targeted enemies. Gain Parkour Velocity and Sprint Speed temporarily",
 			Icon = "HystericalAssault.png",
 			Image = "HystericalAssaultMod.png",
 			Incompatible = { "Enraged" },
@@ -14384,6 +15913,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Hysteria Augment: While Hysteria is active, each kill restores 20% Maximum Shields.",
+			DescriptionPlain = "Hysteria Augment: While Hysteria is active, each kill restores Maximum Shields",
 			Icon = "HystericalFixation.png",
 			Image = "HystericalFixationMod.png",
 			InternalName = "/Lotus/Powersuits/Berserker/LastStandPvPAugmentCard",
@@ -14398,10 +15928,12 @@ local modData = {
 			Transmutable = false,
 			Type = "Warframe" 
 		},
+		-- I
 		["Iatric Mycelium"] = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Release a trail of spores every 8s that heal the companion and its allies for 300 health over 5s.",
+			DescriptionPlain = "Release a trail of spores that heal the companion and its allies",
 			Icon = "IatricMycelium.png",
 			Image = "IatricMyceliumMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorHealingSporesPrecept",
@@ -14419,6 +15951,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+24.2% to Bullet Jump\r\n+24.2% Aim Glide/Wall Latch Duration\r\n+275% Cold on Bullet Jump",
+			DescriptionPlain = "Increases Bullet Jump distance. Increases Aim Glide/Wall Latch Duration. Adds Cold Damage on Bullet Jump",
 			Icon = "IceSpring.png",
 			Image = "IceSpringMod.png",
 			Incompatible = {
@@ -14448,6 +15981,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+40% Magazine Capacity\r\n+40% Cold",
+			DescriptionPlain = "Increases Magazine Capacity. Increases Cold Damage",
 			Icon = "IceStorm.png",
 			Image = "IceStormMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/IceStormMod",
@@ -14467,6 +16001,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Ice Wave Augment: Create a frozen trail for 12 seconds. Enemies that touch it are inflicted with Cold Status every second.",
+			DescriptionPlain = "Ice Wave Augment: Create a frozen trail. Enemies that touch it are inflicted with Cold Status every second",
 			Icon = "IceWaveImpedance.png",
 			Image = "IceWaveImpedanceMod.png",
 			InternalName = "/Lotus/Powersuits/Frost/IceSpikeAugmentCard",
@@ -14485,6 +16020,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Avalanche Augment: Allies within Affinity Range are coated in ice that grants 60 Overguard per enemy hit. Overguard increases by 20% of your Armor once per enemy.",
+			DescriptionPlain = "Avalanche Augment: Allies within Affinity Range are coated in ice that grants Overguard per enemy hit. Overguard added scales off your Armor once per enemy",
 			Icon = "IcyAvalanche.png",
 			Image = "IcyAvalancheMod.png",
 			InternalName = "/Lotus/Powersuits/Frost/AvalancheAugmentCard",
@@ -14503,6 +16039,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Immolation Augment: Allies within Affinity range will receive 50% of Immolation's Damage Reduction.",
+			DescriptionPlain = "Immolation Augment: Allies within Affinity range will receive half of Immolation's Damage Reduction",
 			Icon = "ImmolatedRadiance.png",
 			Image = "ImmolatedRadianceMod.png",
 			InternalName = "/Lotus/Powersuits/Ember/FireSkinAugmentCard",
@@ -14522,6 +16059,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+50% Status Damage",
+			DescriptionPlain = "Increases Status Damage",
 			Icon = "ImmunityResistance.jpg",
 			Image = "ImmunityResistanceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastWeakenedImmunityMod",
@@ -14540,6 +16078,7 @@ local modData = {
 			Class = "Potency",
 			CodexSecret = false,
 			Description = "Gain 15% Disinfection and gain 5000 Affinity",
+			DescriptionPlain = "Gain Disinfection and gain 5000 Affinity",
 			Icon = "ImmunoShield.jpg",
 			Image = "ImmunoShieldMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusOnUseMod",
@@ -14559,6 +16098,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "20% of Damage converted into Puncture",
+			DescriptionPlain = "PvP Only: Portion of Damage converted into Puncture Damage",
 			Icon = "ImpalerMunitions.png",
 			Image = "ImpalerMunitionsMod.png",
 			Incompatible = { "Meteor Munitions", "Razor Munitions" },
@@ -14579,6 +16119,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+30% Damage Block\r\n-10% Melee Damage",
+			DescriptionPlain = "PvP Only: Increases Damage Block. Reduces Melee Damage",
 			Icon = "ImpenetrableOffense.png",
 			Image = "ImpenetrableOffenseMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Melee/BlockMoreAttackSlowerMeleeMod",
@@ -14597,6 +16138,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+90% Heat",
+			DescriptionPlain = "Increases Heat Damage",
 			Icon = "IncendiaryCoat.png",
 			Image = "IncendiaryCoatMod.png",
 			Incompatible = { "Flawed Incendiary Coat" },
@@ -14616,6 +16158,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "-12% Breach Chance\r\n+15% Shield Regen during Breach\r\n+30% Armor when below 36% Hull",
+			DescriptionPlain = "Reduces Breach Chance. Increases Shield Regen during Breach. Increases Armor at low Hull",
 			Icon = "IndomitableMatrix.png",
 			Image = "IndomitableMatrixMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Piloting/ZektiSiegeMatrixAura",
@@ -14633,6 +16176,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+4 Point Multiplier to Trick Score",
+			DescriptionPlain = "Increases K-Drive Point Multiplier to Trick Score",
 			Icon = "InertiaDampeners.png",
 			Image = "InertiaDampenersMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Hoverboard/HBPointsMultiplierMod",
@@ -14651,6 +16195,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Toxin",
+			DescriptionPlain = "Increases Toxin Damage",
 			Icon = "InfectedClip.png",
 			Image = "InfectedClipMod.png",
 			Incompatible = { "Flawed Infected Clip" },
@@ -14670,6 +16215,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "An attack that deals +200% Finisher Damage and infects the target with a Virus that grows 4 volatile pustules that react to damage and explode.",
+			DescriptionPlain = "Adds an attack that deals Finisher Damage and infects the target with a Virus that grows 4 volatile pustules that react to damage and explode",
 			Icon = "InfectiousBite.png",
 			Image = "InfectiousBiteMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorInfectiousBitePrecept",
@@ -14687,6 +16233,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Toxin\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Toxin Damage. Increases Status Chance",
 			Icon = "InfectiousInjection.png",
 			Image = "InfectiousInjectionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventToxinStatusMeleeMod",
@@ -14705,6 +16252,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "Enemy Infested lose -18% Speed",
+			DescriptionPlain = "Enemy Infested lose Speed",
 			Icon = "InfestedImpedance.png",
 			Image = "InfestedImpedanceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/InfestationSpeedReductionAuraMod",
@@ -14723,6 +16271,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "Infernalis Augment: Release Fireballs for 1500  Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone.",
+			DescriptionPlain = "Infernalis Augment: Release Fireballs that deal Heat Damage with larger volleys when grabbing Vythelas' Runes during flight. Hits from Fireballs slowly charge Brimstone",
 			Icon = "Infernum.jpg",
 			Image = "InfernumMod.png",
 			InternalName = "/Lotus/Powersuits/DemonFrame/DemonFrameFireBallAugmentCard",
@@ -14741,6 +16290,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Prowl Augment: Ivara is able to bypass laser barriers and gains 25% Movement Speed.",
+			DescriptionPlain = "Prowl Augment: Ivara is able to bypass laser barriers and gains Movement Speed",
 			Icon = "Infiltrate.png",
 			Image = "InfiltrateMod.png",
 			InternalName = "/Lotus/Powersuits/Ranger/RangerStealAugmentCard",
@@ -14759,6 +16309,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Ravenous Augment: Nidus has a chance for additional Mutation stacks while in the infestation. The base 60% chance increases with power strength, and multiple stacks are possible above 100%.",
+			DescriptionPlain = "Ravenous Augment: Nidus has a chance for additional Mutation stacks while in the Ravenous Infestation. The base chance increases with Ability Strength, and multiple stacks are possible",
 			Icon = "Insatiable.png",
 			Image = "InsatiableMod.png",
 			InternalName = "/Lotus/Powersuits/Infestation/InfestPodsAugmentCard",
@@ -14778,6 +16329,7 @@ local modData = {
 			Class = "Potency",
 			CodexSecret = false,
 			Description = "Gain 15% Disinfection and gain 10,000 Höllars",
+			DescriptionPlain = "Gain Disinfection and gain 10,000 Höllars",
 			Icon = "InstantSecure.jpg",
 			Image = "InstantSecureMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusLargeOnSingleUseMod",
@@ -14796,6 +16348,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Cold Resistance",
+			DescriptionPlain = "Increases Cold Damage Resistance",
 			Icon = "Insulation.png",
 			Image = "InsulationMod.png",
 			Incompatible = { "Flawed Insulation" },
@@ -14815,6 +16368,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+30% Ability Strength",
+			DescriptionPlain = "Increases Ability Strength",
 			Icon = "Intensify.png",
 			Image = "IntensifyMod.png",
 			Incompatible = { "Archon Intensify", "Umbral Intensify", "Flawed Intensify", "Precision Intensify" },
@@ -14834,6 +16388,7 @@ local modData = {
 			BaseDrain = 10,
 			CodexSecret = false,
 			Description = " Impact Status Effects have 35% chance to apply a Slash Status Effect (x2 when Fire Rate is below 2.5)",
+			DescriptionPlain = "Impact Status Effects have chance to apply a Slash Status Effect (x2 when Fire Rate is below 2.5)",
 			Icon = "InternalBleeding.png",
 			Image = "InternalBleedingMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponBleedOnImpactProcRifleMod",
@@ -14852,6 +16407,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "Final Stand Augment: Each javelin that damages an enemy grants 60 Overguard to Styanax and 30 Overguard to his allies within Affinity Range.",
+			DescriptionPlain = "Final Stand Augment: Each javelin that damages an enemy grants Overguard to Styanax and Overguard to his allies within Affinity Range",
 			Icon = "IntrepidStand.png",
 			Image = "IntrepidStandMod.png",
 			InternalName = "/Lotus/Powersuits/Hoplite/HopliteArmyAugmentCard",
@@ -14871,6 +16427,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "+8s to Hacking",
+			DescriptionPlain = "Adds more time to Hacking minigame",
 			Icon = "Intruder.png",
 			Image = "IntruderMod.png",
 			Incompatible = { "Flawed Intruder" },
@@ -14890,6 +16447,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Freeze all Enemy Boarding Parties for 35s\r\nCooldown: 300s",
+			DescriptionPlain = "Freeze all Enemy Boarding Parties temporarily",
 			Icon = "IntruderStasis.png",
 			Image = "IntruderStasisMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Tactical/CrewShipStasisAbilityCard",
@@ -14907,6 +16465,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Helios Sentinel will scan objects and enemies within 50m over 2.0s. This consumes Codex Scanner charges.",
+			DescriptionPlain = "Helios Sentinel will scan objects and enemies nearby. This consumes Codex Scanner charges",
 			Icon = "Investigator.png",
 			Image = "InvestigatorMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/CodexScannerPrecept",
@@ -14924,6 +16483,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+45% Boost Speed",
+			DescriptionPlain = "Increases Railjack Boost Speed",
 			Icon = "IonBurn.png",
 			Image = "IonBurnMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Piloting/ZektiBoostSpeed",
@@ -14941,6 +16501,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Electricity\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Electricity Damage. Increases Status Chance",
 			Icon = "IonInfusion.png",
 			Image = "IonInfusionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventElectricStatusMeleeMod",
@@ -14960,6 +16521,7 @@ local modData = {
 			CompatibilityTags = { "SWORDS_STANCE" },
 			CodexSecret = false,
 			Description = "Fast cutting attacks with puncture finish.",
+			DescriptionPlain = "Sword Stance with fast cutting attacks with puncture finish",
 			Icon = "IronPhoenix.png",
 			Image = "IronPhoenixMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/IronPhoenixMeleeTree",
@@ -14978,6 +16540,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Iron Skin Augment: Recasting Iron Skin will cause it to detonate, dealing 100% of its remaining Health as Puncture Damage, and knocking down enemies.",
+			DescriptionPlain = "Iron Skin Augment: Recasting Iron Skin will cause it to detonate, dealing of its remaining Health as Puncture Damage, and knocking down enemies",
 			Icon = "IronShrapnel.png",
 			Image = "IronShrapnelMod.png",
 			InternalName = "/Lotus/Powersuits/Rhino/IronSkinAugmentCard",
@@ -14996,6 +16559,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Iron Jab Augment: Aiming Iron Jab at the ground launches Wukong into the air. Executing a slam attack increases range by 15m and applies 300% extra damage.",
+			DescriptionPlain = "Iron Jab Augment: Aiming Iron Jab at the ground launches Wukong into the air. Executing a slam attack increases its range and applies extra damage",
 			Icon = "IronVault.png",
 			Image = "IronVaultMod.png",
 			Introduced = "18.14",
@@ -15014,6 +16578,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Rhino Charge Augment: Each enemy hit increases Rhino's Armor Rating by 50% for 10s.",
+			DescriptionPlain = "Rhino Charge Augment: Each enemy hit increases Rhino's Armor Rating temporarily",
 			Icon = "IroncladCharge.png",
 			Image = "IroncladChargeMod.png",
 			InternalName = "/Lotus/Powersuits/Rhino/RhinoChargeAugmentCard",
@@ -15032,6 +16597,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Disable vacuum in Razorwing. Reduced Damage by 40% while Airborne.",
+			DescriptionPlain = "Disable Loot Vacuum in Razorwing. Reduced Damage while Airborne",
 			Icon = "IroncladFlight.png",
 			Image = "IroncladFlightMod.png",
 			Incompatible = { "Aviator" },
@@ -15052,6 +16618,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "+22.5% Hull and Armor\r\n+25.5% Max Shields and Shield Regen",
+			DescriptionPlain = "Increases Hull and Armor. Increases Max Shields and Shield Regen",
 			Icon = "IroncladMatrix.png",
 			Image = "IroncladMatrixMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Engineering/VidarDefensiveMatrix",
@@ -15069,6 +16636,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Radial Disarm Augment: Enemies will be affected by Radiation Status for 9s",
+			DescriptionPlain = "Radial Disarm Augment: Enemies will be affected by Radiation Status temporarily",
 			Icon = "IrradiatingDisarm.png",
 			Image = "IrradiatingDisarmMod.png",
 			InternalName = "/Lotus/Powersuits/Loki/DisarmAugmentCard",
@@ -15083,10 +16651,12 @@ local modData = {
 			Transmutable = false,
 			Type = "Loki" 
 		},
+		-- J
 		["Jade's Judgment"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Light's Judgment Augment: Enemies damaged by the well have a 5% chance per hit to spawn a Jade Light above them, damaging them for 3s.",
+			DescriptionPlain = "Light's Judgment Augment: Enemies damaged by the well have a chance per hit to spawn a Jade Light above them, damaging them temporarily",
 			Icon = "Jade'sJudgment.jpg",
 			Image = "Jade'sJudgmentMod.png",
 			InternalName = "/Lotus/Powersuits/Choir/ChoirPoolAugmentCard",
@@ -15105,6 +16675,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+90% Slash",
+			DescriptionPlain = "Increases Slash Damage",
 			Icon = "JaggedEdge.png",
 			Image = "JaggedEdgeMod.png",
 			Incompatible = { "Flawed Jagged Edge" },
@@ -15125,6 +16696,7 @@ local modData = {
 			Class = "Requiem",
 			CodexSecret = false,
 			Description = "Corporeal laws are unwrit\r\n\r\nAs suns and love retreat",
+			DescriptionPlain = "Used to defeat a Kuva Lich or Sister of Parvos",
 			Icon = "Jahu.png",
 			Image = "JahuMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Immortal/ImmortalThreeMod",
@@ -15143,6 +16715,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Killing enemies reduces the Armor and Shields of other enemies within Affinity Range by 5%.",
+			DescriptionPlain = "Killing enemies reduces the Armor and Shields of other enemies within Affinity Range",
 			Icon = "JahuCanticle.png",
 			Image = "JahuCanticleMod.png",
 			Incompatible = { "Fass Canticle", "Khra Canticle", "Lohk Canticle" },
@@ -15163,6 +16736,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Turbulence Augment: Turbulence increases Movement Speed by 40% and Projectile Speed by 100% for Zephyr and her allies.",
+			DescriptionPlain = "Turbulence Augment: Turbulence increases Movement Speed and Projectile Speed for Zephyr and her allies",
 			Icon = "JetStream.png",
 			Image = "JetStreamMod.png",
 			InternalName = "/Lotus/Powersuits/Tengu/TurbulenceAugmentCard",
@@ -15181,6 +16755,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Electricity\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Electricity Damage. Increases Status Chance",
 			Icon = "Jolt.png",
 			Image = "JoltMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/ElectEventPistolMod",
@@ -15199,6 +16774,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Puncture\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Puncture Damage. Increases Status Chance (Jugulus Set: Slam Attacks spawn Tendrils that lash nearby enemies with Puncture Damage)",
 			Icon = "JugulusBarbs.png",
 			Image = "JugulusBarbsMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -15219,6 +16795,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+55% Armor\r\n+20% Health",
+			DescriptionPlain = "Increases Armor. Increases Health (Jugulus Set: Slam Attacks spawn Tendrils that lash nearby enemies with Puncture Damage)",
 			Icon = "JugulusCarapace.png",
 			Image = "JugulusCarapaceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Boneblade/BonebladeCarapaceMod",
@@ -15238,6 +16815,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Puncture\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Puncture Damage. Increases Status Chance (Jugulus Set: Slam Attacks spawn Tendrils that lash nearby enemies with Puncture Damage)",
 			Icon = "JugulusSpines.png",
 			Image = "JugulusSpinesMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Boneblade/BonebladeSpinesMod",
@@ -15257,6 +16835,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Executing tricks charges Energy: 55 Energy per 100 Trick Points.",
+			DescriptionPlain = "Executing K-Drive tricks restores Energy",
 			Icon = "Juice.png",
 			Image = "JuiceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Hoverboard/HBEnergyTricksMod",
@@ -15274,6 +16853,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+100% Melee Damage\r\n+1 'Justice'",
+			DescriptionPlain = "Increases Melee Damage. Grants Syndicate Radial Effect",
 			Icon = "JusticeBlades.png",
 			Image = "JusticeBladesMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/DualCleaversMod",
@@ -15289,15 +16869,16 @@ local modData = {
 			Type = "Dual Cleavers",
 			UpgradeTypes = { "WEAPON_MELEE_DAMAGE", "WEAPON_SYNDICATE_POWER" }
 		},
+		-- K
 		["Kaal-zidi"] = { -- modData.Mods['Kaal-Zidi'] = modData.Mods['Kaal-zidi'] at the end of the table
 			BaseDrain = 0,
 			Class = "Unairu",
 			Conclave = false,
 			Description = "+30% Void Mode efficiency\r\n+5% Movement Speed in Void Mode for each Naramon School Mod",
+			DescriptionPlain = "Increases Void Mode efficiency. Increases Movement Speed in Void Mode for each Naramon School Mod",
 			Icon = "Kaal-zidi.jpg",
 			Image = "Kaal-zidiMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/Ghostwalk",
-			--Incompatible = { "" },
 			Introduced = "41",
 			Link = "Kaal-zidi",
 			MaxRank = 5,
@@ -15312,6 +16893,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Falling is 100% less likely to result in a hard landing.",
+			DescriptionPlain = "Falling will not cause a Hard Landing",
 			Icon = "Kavat'sGrace.png",
 			Image = "Kavat'sGraceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/WarframeCatMod",
@@ -15332,6 +16914,7 @@ local modData = {
 			Class = "Antivirus",
 			CodexSecret = false,
 			Description = "There's no Clean like Keep-Clean",
+			DescriptionPlain = "Used to defeat a Technocyte Coda",
 			Icon = "Keep-Clean.png",
 			Image = "Keep-CleanMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Immortal/AntivirusFourMod",
@@ -15351,6 +16934,7 @@ local modData = {
 			Class = "Requiem",
 			CodexSecret = false,
 			Description = "To cosmic forms from tangent planes\r\n\r\nWe end as we began",
+			DescriptionPlain = "Used to defeat a Kuva Lich or Sister of Parvos",
 			Icon = "Khra.png",
 			Image = "KhraMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Immortal/ImmortalEightMod",
@@ -15369,6 +16953,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Enemies have a 12% chance to drop a Universal Orb on death.",
+			DescriptionPlain = "Enemies have a chance to drop a Universal Orb on death",
 			Icon = "KhraCanticle.png",
 			Image = "KhraCanticleMod.png",
 			Incompatible = { "Fass Canticle", "Jahu Canticle", "Lohk Canticle" },
@@ -15389,6 +16974,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "On Kill:\r\n+50% Reload Speed for 3s",
+			DescriptionPlain = "PvP Only: On Kill, grants temporary Reload Speed",
 			Icon = "KillSwitch.png",
 			Image = "KillSwitchMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Shotgun/FasterReloadOnKillShotgunMod",
@@ -15407,6 +16993,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+120% Melee Damage On Heavy Attack\r\n+60% Heavy Attack Wind Up Speed",
+			DescriptionPlain = "Increases Melee Damage on Heavy Attack. Increases Heavy Attack Wind Up Speed",
 			Icon = "KillingBlow.png",
 			Image = "KillingBlowMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -15426,6 +17013,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = true,
 			Description = "+132% Fire Rate\r\nx1.33 Damage to Sentients",
+			DescriptionPlain = "Increases Fire Rate. Increases Damage to Sentients Faction",
 			Icon = "KinboundGunslinger.png",
 			Image = "KinboundGunslingerMod.png",
 			Incompatible = { "Flawed Gunslinger", "Gunslinger" },
@@ -15445,6 +17033,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = true,
 			Description = "+220% Damage\r\nx1.33 Damage to Sentients",
+			DescriptionPlain = "Increases Damage. Increases Damage to Sentients Faction",
 			Icon = "KinboundHornetStrike.png",
 			Image = "KinboundHornetStrikeMod.png",
 			Incompatible = { "Flawed Hornet Strike", "Hornet Strike" },
@@ -15465,6 +17054,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Speed Augment: Running into an opponent increases the duration of Speed by 4s.",
+			DescriptionPlain = "PvP Only: Speed Augment: Running into an opponent increases the duration of Speed by 4s",
 			Icon = "KineticCollision.png",
 			Image = "KineticCollisionMod.png",
 			InternalName = "/Lotus/Powersuits/Volt/SpeedPvPAugmentCard",
@@ -15483,6 +17073,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Convert +40% of Damage on Health to Energy. Without Shields, ally Overguard imitates Health.",
+			DescriptionPlain = "Convert Damage on Health to Energy. Without Shields, ally Overguard imitates Health",
 			Icon = "KineticDiversion.png",
 			Image = "KineticDiversionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingDamageToEnergyMod",
@@ -15501,6 +17092,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Grinding builds up a charge that is released when landing the trick, dealing 400 Electricity Damage to enemies within 4m.",
+			DescriptionPlain = "K-Drive grinding builds up a charge that is released when landing the trick, dealing Electricity Damage to nearby enemies",
 			Icon = "KineticFriction.png",
 			Image = "KineticFrictionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Hoverboard/HBGrindStaticMod",
@@ -15518,6 +17110,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Shots now bounce up to 6x and travel 30% further.",
+			DescriptionPlain = "Shots now Bounce up to and travel further",
 			Icon = "KineticRicochet.png",
 			Image = "KineticRicochetMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -15535,6 +17128,55 @@ local modData = {
 			Type = "Tetra",
 			UpgradeTypes = { "WEAPON_PROJECTILE_BOUNCES", "WEAPON_RANGE" }
 		},
+		["Kitgun Riven Mod"] = {
+			BaseDrain = 0,
+			Class = "Riven",
+			CodexSecret = true,
+			Description = "You will need to prove yourself before I reveal the beauty within this work.",
+			DescriptionPlain = "Veiled Riven Mod with randomized unlock challenge",
+			Icon = "KitgunRivenMod.png",
+			Image = "KitgunRivenMod.png",
+			Incompatible = {
+				"Rifle Riven Mod",
+				"Shotgun Riven Mod",
+				"Pistol Riven Mod",
+				"Melee Riven Mod",
+				"Zaw Riven Mod",
+				"Kitgun Riven Mod",
+				"Archgun Riven Mod",
+				"Companion Weapon Riven Mod" 
+			},
+			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusModularPistolRandomModRare",
+			Introduced = "24",
+			Link = "Riven Mods",
+			MaxRank = 0,
+			Name = "Kitgun Riven Mod",
+			Polarity = "Universal",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = true,
+			Type = "Rifle or Pistol" 
+		},
+		["Kumihimo Loading"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "Kumihimo Augment: 6 kills with weapons affected by Koumei's Passive give a loaded die that always rolls 6. Hold to cast empowered Kumihimo and consume all dice.",
+			DescriptionPlain = "Kumihimo Augment: 6 kills with weapons affected by Koumei's Passive give a loaded die that always rolls 6. Hold to cast empowered Kumihimo and consume all dice",
+			Icon = "KumihimoLoading.jpg",
+			Image = "KumihimoLoadingMod.png",
+			InternalName = "/Lotus/Powersuits/Koumei/KoumeiStringsAugmentCard", 
+			Introduced = "43.0",
+			IsAbilityAugment = true,
+			Link = "Kumihimo Loading",
+			MaxRank = 3,
+			Name = "Kumihimo Loading",
+			Polarity = "Zenurik",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Koumei" 
+		},
+		-- L
 		Landslide = {
 			BaseDrain = 0,
 			CodexSecret = false,
@@ -16267,6 +17909,7 @@ local modData = {
 			Type = "Rifle",
 			UpgradeTypes = { "WEAPON_PROJECTILE_SPEED", "WEAPON_SPREAD" }
 		},
+		-- M
 		["Mach Crash"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
@@ -17095,6 +18738,35 @@ local modData = {
 			Type = "Melee",
 			UpgradeTypes = { "WEAPON_PROC_CHANCE" }
 		},
+		["Melee Riven Mod"] = {
+			BaseDrain = 0,
+			Class = "Riven",
+			CodexSecret = true,
+			Description = "You will need to prove yourself before I reveal the beauty within this work.",
+			DescriptionPlain = "Veiled Riven Mod with randomized unlock challenge",
+			Icon = "MeleeRivenMod.png",
+			Image = "MeleeRivenMod.png",
+			Incompatible = {
+				"Rifle Riven Mod",
+				"Shotgun Riven Mod",
+				"Pistol Riven Mod",
+				"Melee Riven Mod",
+				"Zaw Riven Mod",
+				"Kitgun Riven Mod",
+				"Archgun Riven Mod",
+				"Companion Weapon Riven Mod" 
+			},
+			InternalName = "/Lotus/Upgrades/Mods/Randomized/PlayerMeleeWeaponRandomModRare",
+			Introduced = "21",
+			Link = "Riven Mods",
+			MaxRank = 0,
+			Name = "Melee Riven Mod",
+			Polarity = "Universal",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = true,
+			Type = "Melee" 
+		},
 		["Mending Shot"] = {
 			BaseDrain = 0,
 			CodexSecret = false,
@@ -17721,6 +19393,7 @@ local modData = {
 			Transmutable = false,
 			Type = "Companion" 
 		},
+		-- N
 		["Nano-Applicator"] = {
 			BaseDrain = 4,
 			CodexSecret = false,
@@ -18742,6 +20415,7 @@ local modData = {
 			Transmutable = false,
 			Type = "Hound" 
 		},
+		-- O
 		Odomedic = {
 			BaseDrain = 2,
 			CodexSecret = false,
@@ -19088,6 +20762,7 @@ local modData = {
 			Type = "Assault Rifle",
 			UpgradeTypes = { "WEAPON_ZOOM" }
 		},
+		-- P
 		["Pacifying Bolts"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
@@ -19167,6 +20842,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Devolves into its larval form when downed and attacks enemies with quills, dealing 60 Viral Damage each. Regains true form after 30s.",
+			DescriptionPlain = "Devolves into larval form when downed to attack before reviving",
 			Icon = "PanzerDevolution.png",
 			Image = "PanzerDevolutionMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/ArmoredInfestedCatbrowRespawn",
@@ -19883,6 +21559,35 @@ local modData = {
 			Transmutable = false,
 			Type = "Pistol",
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_PROC_CHANCE" }
+		},
+		["Pistol Riven Mod"] = {
+			BaseDrain = 0,
+			Class = "Riven",
+			CodexSecret = true,
+			Description = "You will need to prove yourself before I reveal the beauty within this work.",
+			DescriptionPlain = "Veiled Riven Mod with randomized unlock challenge",
+			Icon = "PistolRivenMod.png",
+			Image = "PistolRivenMod.png",
+			Incompatible = {
+				"Rifle Riven Mod",
+				"Shotgun Riven Mod",
+				"Pistol Riven Mod",
+				"Melee Riven Mod",
+				"Zaw Riven Mod",
+				"Kitgun Riven Mod",
+				"Archgun Riven Mod",
+				"Companion Weapon Riven Mod" 
+			},
+			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusPistolRandomModRare",
+			Introduced = "19.5",
+			Link = "Riven Mods",
+			MaxRank = 0,
+			Name = "Pistol Riven Mod",
+			Polarity = "Universal",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = true,
+			Type = "Pistol" 
 		},
 		["Pistol Scavenger"] = {
 			BaseDrain = -2,
@@ -22113,6 +23818,7 @@ local modData = {
 			Transmutable = false,
 			Type = "Nezha" 
 		},
+		-- Q
 		["Quaking Hand"] = {
 			BaseDrain = -2,
 			CompatibilityTags = { "FIST_STANCE" },
@@ -22317,6 +24023,7 @@ local modData = {
 			Transmutable = false,
 			Type = "Plexus" 
 		},
+		-- R
 		["Radiant Finish"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
@@ -22573,6 +24280,24 @@ local modData = {
 			Transmutable = true,
 			Type = "Pistol",
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
+		},
+		["Razorwing"] = {
+			BaseDrain = 0,
+			Description = "Stance: Shrink down and take flight, while razorflies attack nearby enemies and amplify the damage they take.",
+			Image = "RazorwingMod.png",
+			InternalName = "/Lotus/Animations/FlightSuit/TestMeleeAttacks/FairyMeleeTree",
+			Introduced = "29.10",
+			CodexSecret = false,
+			Link = "Razorwing (Stance)",
+			MaxRank = 3,
+			Name = "Razorwing",
+			Icon = "RazorwingModx256.png",
+			NotUpgradable = true,
+			Polarity = "Zenurik",
+			Rarity = "Common",
+			Tradable = false,
+			Transmutable = false,
+			Type = "Diwata" 
 		},
 		["Razorwing Blitz"] = {
 			BaseDrain = 6,
@@ -23233,24 +24958,6 @@ local modData = {
 			Type = "Shotgun",
 			UpgradeTypes = { "WEAPON_FIRE_RATE" }
 		},
-		["Enduring Bastille"] = {
-			BaseDrain = 6,
-			CodexSecret = false,
-			Description = "Bastille Augment: Killing an enemy in Bastille extends the duration by 2s. Vortex's duration is increased by 70% of its Maximum Duration for each additional Vortex thrown into it.",
-			Icon = "EnduringBastille.png",
-			Image = "EnduringBastilleMod.png",
-			InternalName = "/Lotus/Powersuits/Trapper/LevTrapAugmentCard",
-			Introduced = "15.6",
-			IsAbilityAugment = true,
-			Link = "Enduring Bastille",
-			MaxRank = 3,
-			Name = "Enduring Bastille",
-			Polarity = "Zenurik",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = false,
-			Type = "Vauban" 
-		},
 		["Repo Audit"] = {
 			BaseDrain = 0,
 			CodexSecret = false,
@@ -23612,6 +25319,35 @@ local modData = {
 			Rarity = "Uncommon",
 			Tradable = true,
 			Transmutable = false,
+			Type = "Rifle" 
+		},
+		["Rifle Riven Mod"] = {
+			BaseDrain = 0,
+			Class = "Riven",
+			CodexSecret = true,
+			Description = "You will need to prove yourself before I reveal the beauty within this work.",
+			DescriptionPlain = "Veiled Riven Mod with randomized unlock challenge",
+			Icon = "RifleRivenMod.png",
+			Image = "RifleRivenMod.png",
+			Incompatible = {
+				"Rifle Riven Mod",
+				"Shotgun Riven Mod",
+				"Pistol Riven Mod",
+				"Melee Riven Mod",
+				"Zaw Riven Mod",
+				"Kitgun Riven Mod",
+				"Archgun Riven Mod",
+				"Companion Weapon Riven Mod" 
+			},
+			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusRifleRandomModRare",
+			Introduced = "19",
+			Link = "Riven Mods",
+			MaxRank = 0,
+			Name = "Rifle Riven Mod",
+			Polarity = "Universal",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = true,
 			Type = "Rifle" 
 		},
 		["Rifle Scavenger"] = {
@@ -24027,6 +25763,7 @@ local modData = {
 			Type = "Warframe",
 			UpgradeTypes = { "AVATAR_SPRINT_SPEED" }
 		},
+		-- S
 		["Sabot Rounds"] = {
 			BaseDrain = 10,
 			CodexSecret = false,
@@ -24962,6 +26699,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+330% Toxin\r\n+330% Status Chance\r\nConverts all elemental damage from these claws to Toxin damage",
+			DescriptionPlain = "Adds Toxin Damage, increases Status Chance, and converts all Elemental Damage on these claws to Toxin Damage",
 			Icon = "SepsisClaws.jpg",
 			Image = "SepsisClawsMod.png",
 			Incompatible = { "Burning Claws", "Chilling Claws", "Shocking Claws" },
@@ -25584,6 +27322,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+330% Electricity\r\n+330% Status Chance\r\nConverts all elemental damage from these claws to Electricity damage",
+			DescriptionPlain = "Adds Electricity Damage, increases Status Chance, and converts all Elemental Damage on these claws to Electricity Damage",
 			Icon = "ShockingClaws.jpg",
 			Image = "ShockingClawsMod.png",
 			Incompatible = { "Burning Claws", "Chilling Claws", "Sepsis Claws" },
@@ -25689,6 +27428,35 @@ local modData = {
 			Transmutable = true,
 			Type = "Shotgun",
 			UpgradeTypes = { "WEAPON_FIRE_RATE" }
+		},
+		["Shotgun Riven Mod"] = {
+			BaseDrain = 0,
+			Class = "Riven",
+			CodexSecret = true,
+			Description = "You will need to prove yourself before I reveal the beauty within this work.",
+			DescriptionPlain = "Veiled Riven Mod with randomized unlock challenge",
+			Icon = "ShotgunRivenMod.png",
+			Image = "ShotgunRivenMod.png",
+			Incompatible = {
+				"Rifle Riven Mod",
+				"Shotgun Riven Mod",
+				"Pistol Riven Mod",
+				"Melee Riven Mod",
+				"Zaw Riven Mod",
+				"Kitgun Riven Mod",
+				"Archgun Riven Mod",
+				"Companion Weapon Riven Mod" 
+			},
+			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusShotgunRandomModRare",
+			Introduced = "19.5",
+			Link = "Riven Mods",
+			MaxRank = 0,
+			Name = "Shotgun Riven Mod",
+			Polarity = "Universal",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = true,
+			Type = "Shotgun" 
 		},
 		["Semi-Shotgun Cannonade"] = {
 			BaseDrain = 4,
@@ -26071,6 +27839,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Devolves into its larval form when downed and regains its true form after 30s. Your kills reduce enemy accuracy against Warframes by 20% for 8s.",
+			DescriptionPlain = "Devolves into larval form when downed to attack before reviving",
 			Icon = "SlyDevolution.png",
 			Image = "SlyDevolutionMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/VulpineInfestedCatbrowRespawn",
@@ -27796,6 +29565,7 @@ local modData = {
 			Type = "Archwing",
 			UpgradeTypes = { "AVATAR_ABILITY_EFFICIENCY" }
 		},
+		-- T
 		["Tactical Pump"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
@@ -29119,6 +30889,7 @@ local modData = {
 			Transmutable = false,
 			Type = "Rifle" 
 		},
+		-- U
 		["Ubri-Kaneph"] = {
 			BaseDrain = 0,
 			Class = "Madurai",
@@ -29127,7 +30898,6 @@ local modData = {
 			Icon = "Ubri-Kaneph.jpg",
 			Image = "Ubri-KanephMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/WeaponDamageSchools",
-			--Incompatible = { "" },
 			Introduced = "41",
 			Link = "Ubri-Kaneph",
 			MaxRank = 5,
@@ -29340,6 +31110,7 @@ local modData = {
 			Transmutable = true,
 			Type = "Parazon" 
 		},
+		-- V
 		Vacuum = {
 			BaseDrain = 2,
 			CodexSecret = false,
@@ -29480,248 +31251,6 @@ local modData = {
 			Tradable = true,
 			Transmutable = false,
 			Type = "Mod" 
-		},
-		["Archgun Riven Mod"] = {
-			BaseDrain = 0,
-			Class = "Riven",
-			CodexSecret = true,
-			Description = "You will need to prove yourself before I reveal the beauty within this work.",
-			Icon = "ArchgunRivenMod.png",
-			Image = "ArchgunRivenMod.png",
-			Incompatible = {
-				"Rifle Riven Mod",
-				"Shotgun Riven Mod",
-				"Pistol Riven Mod",
-				"Melee Riven Mod",
-				"Zaw Riven Mod",
-				"Kitgun Riven Mod",
-				"Archgun Riven Mod",
-				"Companion Weapon Riven Mod" 
-			},
-			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusArchgunRandomModRare",
-			Introduced = "24.8",
-			Link = "Riven Mods",
-			MaxRank = 0,
-			Name = "Archgun Riven Mod",
-			Polarity = "Universal",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = true,
-			Type = "Archgun" 
-		},
-		["Companion Weapon Riven Mod"] = {
-			BaseDrain = 0,
-			Class = "Riven",
-			CodexSecret = true,
-			Description = "You will need to prove yourself before I reveal the beauty within this work.",
-			Icon = "CompanionWeaponRivenMod.png",
-			Image = "CompanionWeaponRivenMod.png",
-			Incompatible = {
-				"Rifle Riven Mod",
-				"Shotgun Riven Mod",
-				"Pistol Riven Mod",
-				"Melee Riven Mod",
-				"Zaw Riven Mod",
-				"Kitgun Riven Mod",
-				"Archgun Riven Mod",
-				"Companion Weapon Riven Mod" 
-			},
-			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusRifleRandomModRare",
-			Introduced = "25.7",
-			Link = "Riven Mods",
-			MaxRank = 0,
-			Name = "Companion Weapon Riven Mod",
-			Polarity = "Universal",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = true,
-			Type = "Robotic Weapon" 
-		},
-		["Kitgun Riven Mod"] = {
-			BaseDrain = 0,
-			Class = "Riven",
-			CodexSecret = true,
-			Description = "You will need to prove yourself before I reveal the beauty within this work.",
-			Icon = "KitgunRivenMod.png",
-			Image = "KitgunRivenMod.png",
-			Incompatible = {
-				"Rifle Riven Mod",
-				"Shotgun Riven Mod",
-				"Pistol Riven Mod",
-				"Melee Riven Mod",
-				"Zaw Riven Mod",
-				"Kitgun Riven Mod",
-				"Archgun Riven Mod",
-				"Companion Weapon Riven Mod" 
-			},
-			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusModularPistolRandomModRare",
-			Introduced = "24",
-			Link = "Riven Mods",
-			MaxRank = 0,
-			Name = "Kitgun Riven Mod",
-			Polarity = "Universal",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = true,
-			Type = "Rifle or Pistol" 
-		},
-		["Kumihimo Loading"] = {
-			BaseDrain = 6,
-			CodexSecret = false,
-			Description = "Kumihimo Augment: 6 kills with weapons affected by Koumei's Passive give a loaded die that always rolls 6. Hold to cast empowered Kumihimo and consume all dice.",
-			Icon = "KumihimoLoading.jpg",
-			Image = "KumihimoLoadingMod.png",
-			InternalName = "/Lotus/Powersuits/Koumei/KoumeiStringsAugmentCard", 
-			Introduced = "43.0",
-			IsAbilityAugment = true,
-			Link = "Kumihimo Loading",
-			MaxRank = 3,
-			Name = "Kumihimo Loading",
-			Polarity = "Zenurik",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = false,
-			Type = "Koumei" 
-		},
-		["Melee Riven Mod"] = {
-			BaseDrain = 0,
-			Class = "Riven",
-			CodexSecret = true,
-			Description = "You will need to prove yourself before I reveal the beauty within this work.",
-			Icon = "MeleeRivenMod.png",
-			Image = "MeleeRivenMod.png",
-			Incompatible = {
-				"Rifle Riven Mod",
-				"Shotgun Riven Mod",
-				"Pistol Riven Mod",
-				"Melee Riven Mod",
-				"Zaw Riven Mod",
-				"Kitgun Riven Mod",
-				"Archgun Riven Mod",
-				"Companion Weapon Riven Mod" 
-			},
-			InternalName = "/Lotus/Upgrades/Mods/Randomized/PlayerMeleeWeaponRandomModRare",
-			Introduced = "21",
-			Link = "Riven Mods",
-			MaxRank = 0,
-			Name = "Melee Riven Mod",
-			Polarity = "Universal",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = true,
-			Type = "Melee" 
-		},
-		["Pistol Riven Mod"] = {
-			BaseDrain = 0,
-			Class = "Riven",
-			CodexSecret = true,
-			Description = "You will need to prove yourself before I reveal the beauty within this work.",
-			Icon = "PistolRivenMod.png",
-			Image = "PistolRivenMod.png",
-			Incompatible = {
-				"Rifle Riven Mod",
-				"Shotgun Riven Mod",
-				"Pistol Riven Mod",
-				"Melee Riven Mod",
-				"Zaw Riven Mod",
-				"Kitgun Riven Mod",
-				"Archgun Riven Mod",
-				"Companion Weapon Riven Mod" 
-			},
-			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusPistolRandomModRare",
-			Introduced = "19.5",
-			Link = "Riven Mods",
-			MaxRank = 0,
-			Name = "Pistol Riven Mod",
-			Polarity = "Universal",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = true,
-			Type = "Pistol" 
-		},
-		["Rifle Riven Mod"] = {
-			BaseDrain = 0,
-			Class = "Riven",
-			CodexSecret = true,
-			Description = "You will need to prove yourself before I reveal the beauty within this work.",
-			Icon = "RifleRivenMod.png",
-			Image = "RifleRivenMod.png",
-			Incompatible = {
-				"Rifle Riven Mod",
-				"Shotgun Riven Mod",
-				"Pistol Riven Mod",
-				"Melee Riven Mod",
-				"Zaw Riven Mod",
-				"Kitgun Riven Mod",
-				"Archgun Riven Mod",
-				"Companion Weapon Riven Mod" 
-			},
-			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusRifleRandomModRare",
-			Introduced = "19",
-			Link = "Riven Mods",
-			MaxRank = 0,
-			Name = "Rifle Riven Mod",
-			Polarity = "Universal",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = true,
-			Type = "Rifle" 
-		},
-		["Shotgun Riven Mod"] = {
-			BaseDrain = 0,
-			Class = "Riven",
-			CodexSecret = true,
-			Description = "You will need to prove yourself before I reveal the beauty within this work.",
-			Icon = "ShotgunRivenMod.png",
-			Image = "ShotgunRivenMod.png",
-			Incompatible = {
-				"Rifle Riven Mod",
-				"Shotgun Riven Mod",
-				"Pistol Riven Mod",
-				"Melee Riven Mod",
-				"Zaw Riven Mod",
-				"Kitgun Riven Mod",
-				"Archgun Riven Mod",
-				"Companion Weapon Riven Mod" 
-			},
-			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusShotgunRandomModRare",
-			Introduced = "19.5",
-			Link = "Riven Mods",
-			MaxRank = 0,
-			Name = "Shotgun Riven Mod",
-			Polarity = "Universal",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = true,
-			Type = "Shotgun" 
-		},
-		["Zaw Riven Mod"] = {
-			BaseDrain = 0,
-			Class = "Riven",
-			CodexSecret = true,
-			Description = "You will need to prove yourself before I reveal the beauty within this work.",
-			Icon = "ZawRivenMod.png",
-			Image = "ZawRivenMod.png",
-			Incompatible = {
-				"Rifle Riven Mod",
-				"Shotgun Riven Mod",
-				"Pistol Riven Mod",
-				"Melee Riven Mod",
-				"Zaw Riven Mod",
-				"Kitgun Riven Mod",
-				"Archgun Riven Mod",
-				"Companion Weapon Riven Mod" 
-			},
-			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusModularMeleeRandomModRare",
-			Introduced = "21",
-			Link = "Riven Mods",
-			MaxRank = 0,
-			Name = "Zaw Riven Mod",
-			Polarity = "Universal",
-			Rarity = "Rare",
-			Tradable = true,
-			Transmutable = true,
-			Type = "Melee" 
 		},
 		["Velox Conclusion"] = {
 			BaseDrain = 2,
@@ -30628,6 +32157,7 @@ local modData = {
 			Transmutable = true,
 			Type = "Rapiers" 
 		},
+		-- W
 		["Ward Recovery"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
@@ -30991,6 +32521,7 @@ local modData = {
 			Transmutable = false,
 			Type = "Qorvex" 
 		},
+		-- X
 		Xata = {
 			BaseDrain = 0,
 			Class = "Requiem",
@@ -31029,6 +32560,7 @@ local modData = {
 			Type = "Tome",
 			UpgradeTypes = { "AVATAR_POWER_RATE" }
 		},
+		-- Y
 		["Yar Dal"] = {
 			BaseDrain = 0,
 			Class = "Vazarin",
@@ -31047,6 +32579,36 @@ local modData = {
 			Tradable = true,
 			Transmutable = false,
 			Type = "Antique",
+		},
+		-- Z
+		["Zaw Riven Mod"] = {
+			BaseDrain = 0,
+			Class = "Riven",
+			CodexSecret = true,
+			Description = "You will need to prove yourself before I reveal the beauty within this work.",
+			DescriptionPlain = "Veiled Riven Mod with randomized unlock challenge",
+			Icon = "ZawRivenMod.png",
+			Image = "ZawRivenMod.png",
+			Incompatible = {
+				"Rifle Riven Mod",
+				"Shotgun Riven Mod",
+				"Pistol Riven Mod",
+				"Melee Riven Mod",
+				"Zaw Riven Mod",
+				"Kitgun Riven Mod",
+				"Archgun Riven Mod",
+				"Companion Weapon Riven Mod" 
+			},
+			InternalName = "/Lotus/Upgrades/Mods/Randomized/LotusModularMeleeRandomModRare",
+			Introduced = "21",
+			Link = "Riven Mods",
+			MaxRank = 0,
+			Name = "Zaw Riven Mod",
+			Polarity = "Universal",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = true,
+			Type = "Melee" 
 		},
 		["Zazvat-Kar"] = {
 			BaseDrain = 2,

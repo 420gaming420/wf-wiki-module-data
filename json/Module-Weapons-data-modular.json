@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-10-25T07:24:30.490Z"
+    "converted_at": "2026-12-26T08:21:09.225Z"
   },
   "_comments": "\t------------------------------------Amps----------------------------------------\n\t------------------------------------Kitguns-------------------------------------\n\t---------------------------------Zaws-------------------------------------------",
   "Pencha Scaffold": {
@@ -1598,9 +1598,9 @@
         "IsSilent": true,
         "StatusChance": 0.18,
         "Damage": {
-          "Puncture": 108.1,
+          "Puncture": 108.15,
           "Slash": 154.5,
-          "Impact": 46.4
+          "Impact": 46.35
         },
         "CritMultiplier": 2
       }

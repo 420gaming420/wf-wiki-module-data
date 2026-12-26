@@ -1,13 +1,13 @@
 {
   "page": "Module:Baro/data",
-  "wiki_timestamp": "2026-12-11T14:05:49Z",
-  "extracted_at": "2026-12-11T17:49:13.561548+00:00",
+  "wiki_timestamp": "2026-12-25T14:02:51Z",
+  "extracted_at": "2026-12-26T08:20:56.530198+00:00",
   "lua_files": [
     "Module-Baro-data_0.lua",
     "Module-Baro-data_1.lua"
   ],
   "lua_block_count": 2,
-  "file_size": 399317,
+  "file_size": 400913,
   "comment_count": 6,
   "status": "success"
 }

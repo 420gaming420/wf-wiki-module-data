@@ -111,7 +111,7 @@ InfoboxBuilder.label = function(self, label, i18nMsgKey)
 	return self:tag('div'):addClass('label'):addClass('left'):wikitext(translate(label,i18nMsgKey)):done() -- h3
 end
 
-local function getvalue(default, source)
+local function getValue(default, source)
 	local v = source and frame.args and frame.args[source]
 	if not v or v == '' then v = source and frameparent.args and frameparent.args[source] end
 	if not v or v == '' then v = default end
@@ -128,7 +128,7 @@ InfoboxBuilder.value = function(self, default, source, id, append)
 	elseif id then self=self
 		:tag('span'):attr('id',id)
 	end self=self
-		:wikitext(getvalue(default,source))
+		:wikitext(getValue(default,source))
 	if id and id~=true then self=self
 		:done():wikitext(append)
 	end self=self
@@ -137,7 +137,7 @@ InfoboxBuilder.value = function(self, default, source, id, append)
 end
 
 InfoboxBuilder.image = function(self, default, source, class)
-	if type(default) == 'table' and not getvalue(nil,source) then
+	if type(default) == 'table' and not getValue(nil,source) then
 		self=self:addClass('tabber-borderless')
 		local t = {wikitext=function(self,...)
 			for _,v in ipairs{...} do
@@ -150,7 +150,7 @@ InfoboxBuilder.image = function(self, default, source, class)
 		end
 		return self:wikitext( frame:callParserFunction('#tag:tabber', table.concat(t)) )
 	end
-	local v = getvalue(default,source);
+	local v = getValue(default,source);
 	if v:find('UNIQ%-%-gallery') then return self:wikitext(v..'['..'[Category:Unconverted Infobox Gallery]]') end
 	if v:find('^[ \t]*%-[ \t]*[\n|]') then -- gallery-as-string syntax is -(\nlabel=image)* and |s work as \ns
 		-- TODO: move to TInfobox()
@@ -192,11 +192,12 @@ end
 --	@param			{string} label Infobox row label
 --	@param			{string} id Id attribute
 --	@param			{string} default Infobox row wikitext content
+--	@param			{string} append Additional content to be appended after the default value
 --	@param[opt]		{string} i18nMsgKey I18n key of label message
 --	@param[opt]		{string} category Wikitext of category link (e.g. `"[[Category:Weapons]]"`)
 --	@return			{InfoboxBuilder} InfoboxBuilder object reference
 InfoboxBuilder.srow = function(self, source, label, id, default, append, i18nMsgKey, category)
-	if not getvalue(default,source) then return self end
+	if not getValue(default,source) then return self end
 	return self:_row()
 		:label(label, i18nMsgKey)
 		:value(default, source, id, append)

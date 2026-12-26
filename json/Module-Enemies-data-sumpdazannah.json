@@ -4,9 +4,9 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-20T07:45:43.190Z"
+    "converted_at": "2026-12-26T08:21:06.590Z"
   },
-  "_comments": "\t\t\t--Scans = 20,\n\t\t\t--Health = 150,\n\t\t\t--EximusHealth = 262,\n\t\t\t--Armor = 35,\n\t\t\t-- Health = 150,\n\t\t\t-- EximusHealth = 262,\n\t\t\t-- Armor = 35,\n\t\t\t-- Scans = 20,\n\t\t\t-- Affinity = 50,",
+  "_comments": "\t\t\t-- Health = 12500,\n\t\t\t-- Armor = 100,\n\t\t\t-- Health = 1000,\n\t\t\t-- Armor = 600,\n\t\t\t-- Affinity = 500,\n\t\t\t-- Health = 150,\n\t\t\t-- EximusHealth = 262,\n\t\t\t-- Armor = 35,\n\t\t\t--Scans = 20,\n\t\t\t--Health = 150,\n\t\t\t--EximusHealth = 262,\n\t\t\t--Armor = 35,\n\t\t\t-- Health = 325,\n\t\t\t-- EximusHealth = 357,\n\t\t\t-- Armor = 150,\n\t\t\t-- Health = 175,\n\t\t\t-- EximusHealth = 268,\n\t\t\t-- Armor = 125,\n\t\t\t-- Health = 5000,\n\t\t\t-- Overguard = 4,\n\t\t\t-- Health = 250,\n\t\t\t-- Overguard = 12,\n\t\t\t-- Health = 75,\n\t\t\t-- EximusHealth = 243,\n\t\t\t-- Armor = 20,\n\t\t\t-- Health = 100,\n\t\t\t-- EximusHealth = 250,\n\t\t\t-- Scans = 3,\n\t\t\t-- Health = 200,\n\t\t\t-- Affinity = 50,\n\t\t\t-- Scans = 20,\n\t\t\t-- Armor = 50,",
   "Ancient Thumper": {
     "General": {
       "ExcludedFromSimulacrum": true,
@@ -30,9 +30,7 @@
       "Introduced": "45"
     },
     "Stats": {
-      "Armor": 100,
       "BaseLevel": 1,
-      "Health": 12500,
       "Affinity": 0
     }
   },
@@ -46,8 +44,9 @@
       "TileSets": [
         "Perita"
       ],
+      "Description": "A Dazannah - a Peritan Dax Anarch - who serves the Sump. Fiercely armed and armored, these bloodthirsty heavy cavalry knock their enemies back and press the assault as they charge forward",
       "Link": "Sump Cataphract",
-      "Scans": 20,
+      "Scans": 3,
       "Type": "",
       "Image": "SumpCataphract.png",
       "Name": "Sump Cataphract",
@@ -85,10 +84,7 @@
       "Introduced": "45"
     },
     "Stats": {
-      "Health": 325,
       "BaseLevel": 1,
-      "Armor": 150,
-      "EximusHealth": 357,
       "Affinity": 1500
     }
   },
@@ -166,10 +162,7 @@
       "Introduced": "45"
     },
     "Stats": {
-      "Health": 100,
       "BaseLevel": 1,
-      "Armor": 50,
-      "EximusHealth": 250,
       "Affinity": 75
     }
   },
@@ -195,10 +188,7 @@
       "Introduced": "45"
     },
     "Stats": {
-      "Health": 175,
       "BaseLevel": 1,
-      "Armor": 125,
-      "EximusHealth": 268,
       "Affinity": 50
     }
   },
@@ -224,9 +214,7 @@
       "Introduced": "45"
     },
     "Stats": {
-      "Armor": 150,
       "BaseLevel": 1,
-      "Health": 250,
       "Affinity": 50
     }
   },
@@ -252,10 +240,7 @@
       "Introduced": "45"
     },
     "Stats": {
-      "Health": 150,
       "BaseLevel": 1,
-      "Armor": 35,
-      "EximusHealth": 262,
       "Affinity": 50
     }
   },
@@ -306,9 +291,7 @@
       "Introduced": "45"
     },
     "Stats": {
-      "Armor": 20,
       "BaseLevel": 1,
-      "Health": 75,
       "Affinity": 75
     }
   },
@@ -317,6 +300,7 @@
       "TileSets": [
         "Perita"
       ],
+      "Description": "A Dazannah - a Peritan Dax Anarch - who serves the Sump. This mounted terror will target and neutralize priority targets, like engineers.",
       "Link": "Sump Captor",
       "Scans": 20,
       "Type": "Ranged",
@@ -333,9 +317,7 @@
       "Introduced": "45"
     },
     "Stats": {
-      "Armor": 150,
       "BaseLevel": 1,
-      "Health": 5000,
       "Affinity": 50
     }
   },
@@ -362,10 +344,7 @@
       "Introduced": "45"
     },
     "Stats": {
-      "Armor": 600,
-      "BaseLevel": 1,
-      "Health": 1000,
-      "Affinity": 500
+      "BaseLevel": 1
     }
   },
   "Sump Fusilier": {
@@ -390,10 +369,7 @@
       "Introduced": "45"
     },
     "Stats": {
-      "Health": 100,
       "BaseLevel": 1,
-      "Armor": 35,
-      "EximusHealth": 250,
       "Affinity": 50
     }
   },
@@ -419,10 +395,7 @@
       "Introduced": "45"
     },
     "Stats": {
-      "Health": 325,
       "BaseLevel": 1,
-      "Armor": 150,
-      "EximusHealth": 357,
       "Affinity": 150
     }
   },

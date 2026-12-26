@@ -1,7 +1,7 @@
 ---
 title: "Module:Enemies/data/fornaxdrowners"
 wiki_url: "https://wiki.warframe.com/w/Module/Enemies/data/fornaxdrowners"
-wiki_timestamp: "2026-12-23T13:40:22Z"
+wiki_timestamp: "2026-12-25T18:53:13Z"
 ---
 
 *Documentation for this module may be created at [Module:Enemies/data/fornaxdrowners/doc](/w/Module:Enemies/data/fornaxdrowners/doc?action=edit&redlink=1 "Module:Enemies/data/fornaxdrowners/doc (page does not exist)")*
@@ -440,9 +440,9 @@ return{
     ["Hokra-Zef's Drone"] = {
         General = {
             ExcludedFromSimulacrum = true,
-            Description = "",
+            Description = "Zef’s drone head is semi-autonomous, only able to go where Zef sends it. It dreams of the day that it might be able to strike out on its own and drop some of its own explosives on its former body.",
             Faction = "Fornax Drowners",
-            Image = "HokraZefDrone.png",
+            Image = "HokraZef'sDrone.png",
             InternalName = "/Lotus/Types/Enemies/TauFornax/Sentients/TscEsoptrolyst/TscEsoptrolystDroneAgent",
             Introduced = "45",
             Link = "Hokra-Zef's Drone",
@@ -454,8 +454,8 @@ return{
             Weapons = { "" },
         },
         Stats = {
-            -- Health = 10000,
-            -- Armor = 1000,
+            Health = 5000,
+            Armor = 1000,
             Affinity = 200,
             BaseLevel = 1,
         }
