@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-24T08:29:19.480Z"
+    "converted_at": "2026-12-27T08:28:52.717Z"
   },
   "_comments": "\t------------------------------------Robotic-------------------------------------\n\t------------------------------------Hound---------------------------------------\n\t------------------------------------Beasts---------------------------------------",
   "Sunika Claws": {
@@ -361,7 +361,7 @@
       "PROJECTILE",
       "SENTINEL_WEAPON"
     ],
-    "Reload": 1.2,
+    "Reload": 1,
     "Attacks": [
       {
         "CritChance": 0.17,
@@ -415,7 +415,7 @@
       "PROJECTILE",
       "SENTINEL_WEAPON"
     ],
-    "Reload": 1.2,
+    "Reload": 1,
     "Attacks": [
       {
         "CritChance": 0.2,
@@ -663,7 +663,7 @@
     "Slot": "Robotic",
     "_RetiredDisposition": 1,
     "Accuracy": 2.5,
-    "Trigger": "Semi",
+    "Trigger": "Semi-Auto",
     "Magazine": 3,
     "CompatibilityTags": [
       "PROJECTILE",

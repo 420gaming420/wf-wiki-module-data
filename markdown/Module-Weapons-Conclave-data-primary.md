@@ -1,18 +1,16 @@
 ---
 title: "Module:Weapons/Conclave/data/primary"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons/Conclave/data/primary"
-wiki_timestamp: "2026-06-13T20:57:13Z"
+wiki_timestamp: "2026-12-26T19:37:47Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [Primary Weapons](/w/Primary_Weapon "Primary Weapon") in [Conclave](/w/Conclave "Conclave") (PvP).
-
-*This section is [transcluded](https://en.wikipedia.org/wiki/Help:Transclusion "wikipedia:Help:Transclusion") from [Module:Weapons/Conclave/data/doc](/w/Module:Weapons/Conclave/data/doc "Module:Weapons/Conclave/data/doc"). To change it, please [edit the transcluded page](https://wiki.warframe.com/w/Module:Weapons/Conclave/data/doc?action=edit).*
 
 Database for [WARFRAME](/w/WARFRAME "WARFRAME")'s [Conclave](/w/Conclave "Conclave") weapon stat data.
 
 Google docs on Conclave weapon stats: <https://docs.google.com/spreadsheets/d/1q2BcFDKtIz_P5RC1b0cH0JUVP_UEgyDasjQq9Ck4kV0/edit?usp=sharing>
 
-:   *Last updated: Sat, 13 Jun 2026 20:57:13 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Weapons/Conclave/data/primary?diff=0))*
+:   *Last updated: Sat, 26 Dec 2026 19:37:47 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Weapons/Conclave/data/primary?diff=0))*
 
 ## Contents
 
@@ -21,11 +19,11 @@ Google docs on Conclave weapon stats: <https://docs.google.com/spreadsheets/d/1q
 * [3 Gun Entry Schema](#Gun_Entry_Schema)
 * [4 Melee Entry Schema](#Melee_Entry_Schema)
 * [5 For Module Use](#For_Module_Use)
-* [6 Weapon Data](#Weapon_Data)
 
 ## Horizontal Partitions (and where to update data)
 
-[[edit source](/w/Module:Weapons/Conclave/data/doc?action=edit&section=T-1 "Edit section's source code: Horizontal Partitions (and where to update data)")]
+[[edit](/w/Module:Weapons/Conclave/data/doc?action=edit&section=T-1 "Edit Section using Source Editor:
+Horizontal Partitions (and where to update data)")]
 
 * Module:Weapons/Conclave/data/primary - primary guns
 * [Module:Weapons/Conclave/data/secondary](/w/Module:Weapons/Conclave/data/secondary "Module:Weapons/Conclave/data/secondary") - secondary guns
@@ -33,7 +31,8 @@ Google docs on Conclave weapon stats: <https://docs.google.com/spreadsheets/d/1q
 
 ## Attack Data Schema
 
-[[edit source](/w/Module:Weapons/Conclave/data/doc?action=edit&section=T-2 "Edit section's source code: Attack Data Schema")]
+[[edit](/w/Module:Weapons/Conclave/data/doc?action=edit&section=T-2 "Edit Section using Source Editor:
+Attack Data Schema")]
 
 ```lua
 	{
@@ -75,7 +74,8 @@ Google docs on Conclave weapon stats: <https://docs.google.com/spreadsheets/d/1q
 
 ## Gun Entry Schema
 
-[[edit source](/w/Module:Weapons/Conclave/data/doc?action=edit&section=T-3 "Edit section's source code: Gun Entry Schema")]
+[[edit](/w/Module:Weapons/Conclave/data/doc?action=edit&section=T-3 "Edit Section using Source Editor:
+Gun Entry Schema")]
 
 ```lua
 ["Long Gun Weapon Name"] = {
@@ -140,7 +140,8 @@ Google docs on Conclave weapon stats: <https://docs.google.com/spreadsheets/d/1q
 
 ## Melee Entry Schema
 
-[[edit source](/w/Module:Weapons/Conclave/data/doc?action=edit&section=T-4 "Edit section's source code: Melee Entry Schema")]
+[[edit](/w/Module:Weapons/Conclave/data/doc?action=edit&section=T-4 "Edit Section using Source Editor:
+Melee Entry Schema")]
 
 ```lua
 ["Melee Weapon Name"] = {
@@ -200,7 +201,8 @@ Google docs on Conclave weapon stats: <https://docs.google.com/spreadsheets/d/1q
 
 ## For Module Use
 
-[[edit source](/w/Module:Weapons/Conclave/data/doc?action=edit&section=T-5 "Edit section's source code: For Module Use")]
+[[edit](/w/Module:Weapons/Conclave/data/doc?action=edit&section=T-5 "Edit Section using Source Editor:
+For Module Use")]
 
 | Key/Column Name | Data Type | Required? | Explanation/Description | Example(s) |
 | --- | --- | --- | --- | --- |
@@ -208,9 +210,9 @@ Google docs on Conclave weapon stats: <https://docs.google.com/spreadsheets/d/1q
 | `_IgnoreInCSV` | Boolean | ❌ | For module use, indicates that this weapon table entry should be ignored when outputting CSV (via [Module:Weapons/csv](/w/Module:Weapons/csv "Module:Weapons/csv")) | `true` |
 | `_TooltipAttackDisplay` | Number | ❌ | For module use, tells what table entry in `Attack` table to use when processing weapon tooltips and comparing weapon variants in Comparison sections; `1` will be used if no value is assigned | `4` |
 
-## Weapon Data
+==Weapon Data==
 
-[[edit source](/w/Module:Weapons/Conclave/data/doc?action=edit&section=T-6 "Edit section's source code: Weapon Data")]
+*This section is [transcluded](https://en.wikipedia.org/wiki/Help:Transclusion "wikipedia:Help:Transclusion") from [Module:Weapons/Conclave/data/doc](/w/Module:Weapons/Conclave/data/doc "Module:Weapons/Conclave/data/doc"). To change it, please [edit the transcluded page](https://wiki.warframe.com/w/Module:Weapons/Conclave/data/doc?action=edit).*
 
 ---
 
@@ -1276,7 +1278,7 @@ return {
 				Damage = { Impact = 14.094, Puncture = 9.396, Slash = 7.83 },
 				FireRate = 11.67,
 				HeadshotMultiplier = 1.2,
-				PvPDamageMultipler = 1.08,
+				PvPDamageMultiplier = 1.08,
 				ShotType = "Hit-Scan" 
 			} 
 		},
@@ -1825,7 +1827,7 @@ return {
 				Damage = { Impact = 17.25, Puncture = 3.45, Slash = 2.3 },
 				FireRate = 14.17,
 				HeadshotMultiplier = 1.2,
-				PvPDamageMultipler = 1,
+				PvPDamageMultiplier = 1,
 				ShotType = "Hit-Scan" 
 			} 
 		},
@@ -2268,7 +2270,7 @@ return {
 				AttackName = "Full Auto Mode",
 				Damage = { Impact = 9.18, Puncture = 9.18, Slash = 8.1 },
 				FireRate = 10,
-				HeadshotMultipier = 1.2,
+				HeadshotMultiplier = 1.2,
 				PvPDamageMultiplier = 0.9,
 				ShotType = "Hit-Scan",
 				Trigger = "Auto" 

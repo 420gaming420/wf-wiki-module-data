@@ -327,6 +327,7 @@ return {
 			},
 			{
 				AttackName = "Explosion",
+				AttackParentIndex = 1,
 				CritChance = 0,
 				CritMultiplier = 1,
 				Damage = { Impact = 1000000, Puncture = 1000000, Blast = 1000000 },
@@ -600,7 +601,7 @@ return {
 				CritMultiplier = 2,
 				Damage = { Impact = 3.5, Puncture = 0.75, Slash = 0.75 },
 				FireRate = 1,
-				IsSlilent = true,
+				IsSilent = true,
 				StatusChance = 0.1,
 			},
 		},

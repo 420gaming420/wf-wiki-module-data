@@ -1,7 +1,7 @@
 ---
 title: "Module:Missions/data/doc"
 wiki_url: "https://wiki.warframe.com/w/Module/Missions/data/doc"
-wiki_timestamp: "2025-11-25T03:43:42Z"
+wiki_timestamp: "2026-12-27T04:29:57Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Some junctions have moved around. Reflect on node progression changes. E.g. Plut
 
 Database of [Star Chart](/w/Star_Chart "Star Chart") mission nodes.
 
-:   *Last updated: Tue, 25 Nov 2025 03:43:42 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Missions/data/doc?diff=0))*
+:   *Last updated: Sun, 27 Dec 2026 04:29:56 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Missions/data/doc?diff=0))*
 
 ## Contents
 
@@ -30,7 +30,8 @@ Database of [Star Chart](/w/Star_Chart "Star Chart") mission nodes.
 
 ## Mission Node Entry Schema
 
-[[edit source](/w/Module:Missions/data/doc?action=edit&section=1 "Edit section's source code: Mission Node Entry Schema")]
+[[edit](/w/Module:Missions/data/doc?action=edit&section=1 "Edit Section using Source Editor:
+Mission Node Entry Schema")]
 
 ```lua
 {
@@ -86,7 +87,7 @@ Database of [Star Chart](/w/Star_Chart "Star Chart") mission nodes.
 | `Pic` | String | ❌ | For [Assassination](/w/Assassination "Assassination") missions, the file name of the corresponding boss' sigil drop or the file name of the image associated with the mission node | `"CaptainVor_sigil_b.png"` or `"SolarisUnitedSigil.png"` |
 | `Planet` | String | ✔️ | Name of region that node is on | `"Kuva Fortress"` |
 | `PreviousNodes` | Table (of strings) | ❌ | Name of the node(s) before current node on the Star Chart | `{ "Stöfler", "Pavlov" }` |
-| `Quotes` | String | ❌ | Name of the article containing transcriptions and audio of dialogue spoken in that mission | "Captain Vor/Quotes" |
+| `Quotes` | String | ❌ | Name of the article containing transcriptions and audio of dialogue spoken in that mission | `"Captain Vor/Quotes"` |
 | `RegionResources` | Table (of strings) | ❌ | An array of resource names that are possible drops from enemies and containers in that region. Automatically added to mission entries when script is executed so no need to add this key directly. | `{ "Ferrite", "Alloy Plate", "Argon Crystal", "Control Module" }` |
 | `Requirements` | String | ❌ | Wikitext that describes a unique conditional that players have to meet before gaining access to a mission node (other than completing previous nodes) | `"Completion of [[The War Within]]"` or `"Must have [[Mutalist Alad V Assassinate Key]]"` |
 | `Tileset` | String | ✔️ | [Tile set](/w/Tile_Sets "Tile Sets") that is used in mission | `"Grineer Forest"` |
@@ -94,7 +95,8 @@ Database of [Star Chart](/w/Star_Chart "Star Chart") mission nodes.
 
 ## Mission Type Entry Schema
 
-[[edit source](/w/Module:Missions/data/doc?action=edit&section=2 "Edit section's source code: Mission Type Entry Schema")]
+[[edit](/w/Module:Missions/data/doc?action=edit&section=2 "Edit Section using Source Editor:
+Mission Type Entry Schema")]
 
 ```lua
 		Assassination = {
@@ -120,7 +122,8 @@ Database of [Star Chart](/w/Star_Chart "Star Chart") mission nodes.
 
 ## Mission Modifier Entry Schema
 
-[[edit source](/w/Module:Missions/data/doc?action=edit&section=3 "Edit section's source code: Mission Modifier Entry Schema")]
+[[edit](/w/Module:Missions/data/doc?action=edit&section=3 "Edit Section using Source Editor:
+Mission Modifier Entry Schema")]
 
 ```lua
 		["Arcana Isolation Vault Bounty"] = {
@@ -138,7 +141,8 @@ Database of [Star Chart](/w/Star_Chart "Star Chart") mission nodes.
 
 ## Different Methods Of Indexing Data
 
-[[edit source](/w/Module:Missions/data/doc?action=edit&section=4 "Edit section's source code: Different Methods Of Indexing Data")]
+[[edit](/w/Module:Missions/data/doc?action=edit&section=4 "Edit Section using Source Editor:
+Different Methods Of Indexing Data")]
 
 This module will also provide additional subtables under the `p.by` key that help developers access one or more mission nodes' data entries based on certain key-value matches:
 
@@ -163,7 +167,8 @@ MissionData.by.Name["Hydron"]
 
 ## Node Mastery EXP Research
 
-[[edit source](/w/Module:Missions/data/doc?action=edit&section=5 "Edit section's source code: Node Mastery EXP Research")]
+[[edit](/w/Module:Missions/data/doc?action=edit&section=5 "Edit Section using Source Editor:
+Node Mastery EXP Research")]
 
 Some sources for research on Mastery EXP given by each node on first completion:
 
@@ -172,21 +177,25 @@ Some sources for research on Mastery EXP given by each node on first completion:
 
 ## Data Validation
 
-[[edit source](/w/Module:Missions/data/doc?action=edit&section=6 "Edit section's source code: Data Validation")]
+[[edit](/w/Module:Missions/data/doc?action=edit&section=6 "Edit Section using Source Editor:
+Data Validation")]
 
 ### Checking for required keys
 
-[[edit source](/w/Module:Missions/data/doc?action=edit&section=7 "Edit section's source code: Checking for required keys")]
+[[edit](/w/Module:Missions/data/doc?action=edit&section=7 "Edit Section using Source Editor:
+Checking for required keys")]
 
 **Script error: No such module "Missions/data/validate".**
 
 ### Validating data types of values
 
-[[edit source](/w/Module:Missions/data/doc?action=edit&section=8 "Edit section's source code: Validating data types of values")]
+[[edit](/w/Module:Missions/data/doc?action=edit&section=8 "Edit Section using Source Editor:
+Validating data types of values")]
 
 **Script error: No such module "Missions/data/validate".**
 
 ## Mission Node Data
 
-[[edit source](/w/Module:Missions/data/doc?action=edit&section=9 "Edit section's source code: Mission Node Data")]
+[[edit](/w/Module:Missions/data/doc?action=edit&section=9 "Edit Section using Source Editor:
+Mission Node Data")]
 

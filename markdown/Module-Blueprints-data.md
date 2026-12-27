@@ -1,7 +1,7 @@
 ---
 title: "Module:Blueprints/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Blueprints/data"
-wiki_timestamp: "2026-12-12T20:51:46Z"
+wiki_timestamp: "2026-12-26T19:29:13Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Database for blueprint recipes. Includes crafting requirements for [Railjack](/w
 
 Costs for Dojo [Decorations](/w/Decorations "Decorations") can be found in [Module:Decorations/data](/w/Module:Decorations/data "Module:Decorations/data") instead.
 
-:   *Last updated: Sat, 12 Dec 2026 20:51:46 +0000 (UTC) by [User:-BH-Queen](/w/User:-BH-Queen?action=edit&redlink=1 "User:-BH-Queen (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Blueprints/data?diff=0))*
+:   *Last updated: Sat, 26 Dec 2026 19:29:13 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Blueprints/data?diff=0))*
 
 ## Contents
 
@@ -369,7 +369,7 @@ return {
 			},
 			Result = "Aeolak",
 			Rush = 50,
-			Time = 86400 
+			Time = 43200 
 		},
 		Afentis = {
 			Credits = 20000,
@@ -677,7 +677,7 @@ return {
 				} 
 			},
 			Result = "Aksondol",
-			Rush = 35,
+			Rush = 25,
 			Time = 43200 
 		},
 		Akstiletto = {
@@ -760,7 +760,7 @@ return {
 			},
 			Result = "Alternox",
 			Rush = 35,
-			Time = 86400 
+			Time = 43200 
 		},
 		["Alternox Prime"] = {
 			Credits = 15000,
@@ -875,7 +875,7 @@ return {
 			},
 			Result = "Ambassador",
 			Rush = 35,
-			Time = 86400 
+			Time = 43200 
 		},
 		Amphis = {
 			BPCost = 15000,
@@ -1056,8 +1056,8 @@ return {
 				{ Count = 5, Name = "Dull Button", Type = "Resource" } 
 			},
 			Result = "Arbucep",
-			Rush = 35,
-			Time = 86400 
+			Rush = 50,
+			Time = 43200 
 		},
 		["Arca Plasmor"] = {
 			BPCost = 15000,
@@ -1115,7 +1115,7 @@ return {
 				{ Count = 150, Name = "Aggristone", Type = "Resource" } 
 			},
 			Result = "Argo & Vel",
-			Rush = 35,
+			Rush = 40,
 			Time = 86400 
 		},
 		Argonak = {
@@ -1143,7 +1143,7 @@ return {
 				{ Count = 1, Name = "Cabochon Embolos", Type = "Resource" } 
 			},
 			Result = "Arum Spinosa",
-			Rush = 35,
+			Rush = 50,
 			Time = 43200 
 		},
 		Astilla = {
@@ -1158,11 +1158,11 @@ return {
 				{ Count = 7500, Name = "Ferrite", Type = "Resource" } 
 			},
 			Result = "Astilla",
-			Rush = 45,
+			Rush = 35,
 			Time = 43200 
 		},
 		["Astilla Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Astilla Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Barrel", Type = "PrimePart" },
@@ -1171,11 +1171,11 @@ return {
 				{ Count = 10, Name = "Orokin Cell", Type = "Resource" } 
 			},
 			Result = "Astilla Prime",
-			Rush = 45,
+			Rush = 50,
 			Time = 43200 
 		},
 		Athodai = {
-			Credits = 20000,
+			Credits = 30000,
 			Name = "Athodai Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Barrel", Type = "Item" },
@@ -1282,7 +1282,7 @@ return {
 				{ Count = 100, Name = "Saggen Pearl", Type = "Resource" } 
 			},
 			Result = "Azothane",
-			Rush = 35,
+			Rush = 40,
 			Time = 86400 
 		},
 		Ballistica = {
@@ -1464,7 +1464,7 @@ return {
 				{ Count = 600, Name = "Polymer Bundle", Type = "Resource" } 
 			},
 			Result = "Boltor",
-			Rush = 35,
+			Rush = 25,
 			Time = 86400 
 		},
 		["Boltor Prime"] = {
@@ -1539,7 +1539,7 @@ return {
 				{ Count = 2, Name = "Blade", Type = "Item" } 
 			},
 			Result = "Broken War",
-			Rush = 25,
+			Rush = 35,
 			Time = 43200 
 		},
 		Bronco = {
@@ -2031,7 +2031,7 @@ return {
 				{ Count = 725, Name = "Cryotic", Type = "Resource" } 
 			},
 			Result = "Corinth",
-			Rush = 40,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Corinth Prime"] = {
@@ -2187,8 +2187,8 @@ return {
 				{ Count = 10, Name = "Orokin Cell", Type = "Resource" } 
 			},
 			Result = "Corvas Prime",
-			Rush = 25,
-			Time = 86400 
+			Rush = 50,
+			Time = 43200 
 		},
 		Cronus = {
 			Credits = 15000,
@@ -2624,7 +2624,7 @@ return {
 				} 
 			},
 			Result = "Dorrclave",
-			Rush = 50,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Dragon Nikana"] = {
@@ -2804,7 +2804,7 @@ return {
 				{ Count = 2, Name = "Handle", Type = "PrimePart" } 
 			},
 			Result = "Dual Kamas Prime",
-			Rush = 50,
+			Rush = 10,
 			Time = 43200 
 		},
 		["Dual Keres"] = {
@@ -2922,7 +2922,7 @@ return {
 				} 
 			},
 			Result = "Dual Viciss",
-			Rush = 25,
+			Rush = 45,
 			Time = 43200 
 		},
 		["Dual Zoren"] = {
@@ -3022,7 +3022,7 @@ return {
 				} 
 			},
 			Result = "EFV-5 Jupiter",
-			Rush = 25,
+			Rush = 45,
 			Time = 43200 
 		},
 		["EFV-8 Mars"] = {
@@ -3080,7 +3080,7 @@ return {
 				} 
 			},
 			Result = "EFV-8 Mars",
-			Rush = 25,
+			Rush = 45,
 			Time = 43200 
 		},
 		Ekhein = {
@@ -3094,7 +3094,7 @@ return {
 				{ Count = 3, Name = "Entrati Lanthorn", Type = "Resource" } 
 			},
 			Result = "Ekhein",
-			Rush = 35,
+			Rush = 50,
 			Time = 43200 
 		},
 		Embolist = {
@@ -3130,7 +3130,7 @@ return {
 		},
 		Enkaus= {
 			MarketCost = 235,
-			Credits = 15000,
+			Credits = 30000,
 			Name = "Enkaus Blueprint",
 			Parts = {
 				{
@@ -3187,7 +3187,7 @@ return {
 			Time = 86400 
 		},
 		Epitaph = {
-			Credits = 20000,
+			Credits = 15000,
 			InternalName = "/Lotus/Types/Recipes/Weapons/WraithSidearmBlueprint",
 			MarketCost = 225,
 			Name = "Epitaph Blueprint",
@@ -3354,7 +3354,7 @@ return {
 				{ Count = 8000, Name = "Alloy Plate", Type = "Resource" } 
 			},
 			Result = "Felarx",
-			Rush = 50,
+			Rush = 25,
 			Time = 86400,
 			Tradable = true 
 		},
@@ -3539,7 +3539,7 @@ return {
 				{ Count = 2, Name = "Nitain Extract", Type = "Resource" } 
 			},
 			Result = "Fusilai",
-			Rush = 45,
+			Rush = 35,
 			Time = 43200 
 		},
 		["Galariak Prime"] = {
@@ -3579,7 +3579,7 @@ return {
 				} 
 			},
 			Result = "Galariak Prime",
-			Rush = 50,
+			Rush = 25,
 			Time = 43200 
 		},
 		Galatine = {
@@ -3684,7 +3684,7 @@ return {
 				{ Count = 2, Name = "Argon Crystal", Type = "Resource" } 
 			},
 			Result = "Gammacor",
-			Rush = 45,
+			Rush = 35,
 			Time = 43200 
 		},
 		["Gazal Machete"] = {
@@ -4011,7 +4011,7 @@ return {
 			Time = 43200 
 		},
 		["Guandao Prime"] = {
-			Credits = 5000,
+			Credits = 15000,
 			Name = "Guandao Prime Blueprint",
 			Parts = {
 				{ Count = 2, Name = "Blade", Type = "PrimePart" },
@@ -4019,7 +4019,7 @@ return {
 				{ Count = 15, Name = "Orokin Cell", Type = "Resource" } 
 			},
 			Result = "Guandao Prime",
-			Rush = 35,
+			Rush = 50,
 			Time = 43200 
 		},
 		Gunsen = {
@@ -4176,7 +4176,7 @@ return {
 			},
 			Result = "Hema",
 			Rush = 35,
-			Time = 43200 
+			Time = 86400 
 		},
 		Hespar = {
 			Credits = 15000,
@@ -4577,11 +4577,11 @@ return {
 				{ Count = 1, Name = "Argon Crystal", Type = "Resource" } 
 			},
 			Result = "Karyst",
-			Rush = 35,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Karyst Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Karyst Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Blade", Type = "PrimePart" },
@@ -4647,7 +4647,7 @@ return {
 			},
 
 			Result = "Keratinos",
-			Rush = 35,
+			Rush = 25,
 			Time = 43200 
 		},
 		Kesheg = {
@@ -4677,7 +4677,7 @@ return {
 				{ Count = 4000, Name = "Salvage", Type = "Resource" } 
 			},
 			Result = "Kestrel",
-			Rush = 50,
+			Rush = 35,
 			Time = 43200 
 		},
 		["Kestrel Prime"] = {
@@ -4747,7 +4747,7 @@ return {
 				{ Count = 500, Name = "Alloy Plate", Type = "Resource" } 
 			},
 			Result = "Kogake",
-			Rush = 45,
+			Rush = 30,
 			Time = 43200 
 		},
 		["Kogake Prime"] = {
@@ -4809,7 +4809,7 @@ return {
 		},
 		Kompressa = {
 			BPStanding = 25000,
-			Credits = 25000,
+			Credits = 20000,
 			MarketCost = 120,
 			Name = "Kompressa Blueprint",
 			Parts = {
@@ -4850,8 +4850,8 @@ return {
 				} 
 			},
 			Result = "Kompressa",
-			Rush = 35,
-			Time = 43200 
+			Rush = 25,
+			Time = 86400 
 		},
 		["Kompressa Prime"] = {
 			Credits = 15000,
@@ -4935,7 +4935,7 @@ return {
 				{ Count = 4375, Name = "Alloy Plate", Type = "Resource" } 
 			},
 			Result = "Krohkur",
-			Rush = 45,
+			Rush = 35,
 			Time = 86400 
 		},
 		Kronen = {
@@ -4954,7 +4954,7 @@ return {
 			Time = 43200 
 		},
 		["Kronen Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Kronen Prime Blueprint",
 			Parts = {
 				{ Count = 2, Name = "Blade", Type = "PrimePart" },
@@ -5127,9 +5127,9 @@ return {
 			},
 			Result = "Larkspur Prime",
 			Rush = 50,
-			Time = 86400 
+			Time = 43200 
 		},
-		Lato = { Credits = 10000, Name = "Lato", Result = "Lato" },
+		Lato = { Credits = 15000, Name = "Lato", Result = "Lato" },
 		["Lato Vandal"] = {
 			Credits = 25000,
 			Name = "Lato Vandal Blueprint",
@@ -5756,7 +5756,7 @@ return {
 				{ Count = 900, Name = "Alloy Plate", Type = "Resource" } 
 			},
 			Result = "Machete",
-			Rush = 40,
+			Rush = 25,
 			Time = 43200 
 		},
 		Magistar = {
@@ -6076,7 +6076,7 @@ return {
 				{ Count = 10, Name = "Orokin Cell", Type = "Resource" } 
 			},
 			Result = "Nagantaka Prime",
-			Rush = 25,
+			Rush = 50,
 			Time = 43200 
 		},
 		["Nami Skyla"] = {
@@ -6302,7 +6302,7 @@ return {
 				} 
 			},
 			Result = "Nunchasa",
-			Rush = 35,
+			Rush = 25,
 			Time = 86400 
 		},
 		Obex = {
@@ -6389,11 +6389,11 @@ return {
 				} 
 			},
 			Result = "Odonata",
-			Rush = 1,
+			Rush = 5,
 			Time = 60
 		},
 		["Odonata Prime"] = {
-			Credits = 15000,
+			Credits = 25000,
 			Name = "Odonata Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Orokin Cell", Type = "Resource" },
@@ -6537,7 +6537,7 @@ return {
 				{ Count = 6, Name = "Entrati Lanthorn", Type = "Resource" }
 			},
 			Result = "Onos",
-			Rush = 50,
+			Rush = 35,
 			Time = 43200 
 		},
 		Opticor = {
@@ -6612,7 +6612,7 @@ return {
 			Time = 43200 
 		},
 		["Pandero Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Pandero Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Barrel", Type = "PrimePart" },
@@ -6620,7 +6620,7 @@ return {
 				{ Count = 10, Name = "Orokin Cell", Type = "Resource" } 
 			},
 			Result = "Pandero Prime",
-			Rush = 35,
+			Rush = 50,
 			Time = 43200 
 		},
 		["Pangolin Prime"] = {
@@ -6664,7 +6664,7 @@ return {
 			Time = 43200 
 		},
 		["Panthera Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Panthera Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Barrel", Type = "PrimePart" },
@@ -6884,7 +6884,7 @@ return {
 				{ Count = 15, Name = "Entrati Lanthorn", Type = "Resource" } 
 			},
 			Result = "Phenmor",
-			Rush = 35,
+			Rush = 25,
 			Time = 86400,
 			Tradable = true 
 		},
@@ -7048,8 +7048,8 @@ return {
 				}
 			},
 			Result = "Pride",
-			Rush = 10,
-			Time = 82800
+			Rush = 50,
+			Time = 43200
 		},
 		["Prisma Dual Decurions"] = {
 			BPCost = 35000,
@@ -7211,7 +7211,7 @@ return {
 				} 
 			},
 			Result = "Purgator 1",
-			Rush = 25,
+			Rush = 45,
 			Time = 43200 
 		},
 		Pyrana = {
@@ -7281,7 +7281,7 @@ return {
 				{ Count = 1, Name = "Seriglass Shard", Type = "Resource" } 
 			},
 			Result = "Quassus",
-			Rush = 35,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Quassus Prime"] = {
@@ -7307,7 +7307,7 @@ return {
 				{ Count = 12750, Name = "Salvage", Type = "Resource" } 
 			},
 			Result = "Quatz",
-			Rush = 50,
+			Rush = 25,
 			Time = 86400 
 		},
 		Quellor = {
@@ -7644,7 +7644,7 @@ return {
 				}
 			},
 			Result = "Ruvox",
-			Rush = 35,
+			Rush = 25,
 			Time = 43200
 		},
 		["Sagek Prime"] = {
@@ -7683,7 +7683,7 @@ return {
 				} 
 			},
 			Result = "Sagek Prime",
-			Rush = 35,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Sampotes"] = {
@@ -7698,7 +7698,7 @@ return {
 				{ Count = 150, Name = "Aggristone", Type = "Resource" } 
 			},
 			Result = "Sampotes",
-			Rush = 35,
+			Rush = 40,
 			Time = 86400 
 		},
 		Sarofang = {
@@ -7848,7 +7848,7 @@ return {
 				} 
 			},
 			Result = "Scyotid",
-			Rush = 25,
+			Rush = 50,
 			Time = 43200 
 		},
 		["Secura Penta"] = {
@@ -7912,7 +7912,7 @@ return {
 				} 
 			},
 			Result = "Sepulcrum",
-			Rush = 35,
+			Rush = 25,
 			Time = 43200 
 		},
 		Serro = {
@@ -8183,7 +8183,7 @@ return {
 			Time = 43200 
 		},
 		["Silva & Aegis Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Silva & Aegis Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Blade", Type = "PrimePart" },
@@ -8253,7 +8253,7 @@ return {
 			Time = 43200 
 		},
 		["Snipetron Vandal"] = {
-			Credits = 25000,
+			Credits = 20000,
 			Name = "Snipetron Vandal Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Barrel", Type = "Item" },
@@ -8429,7 +8429,7 @@ return {
 				} 
 			},
 			Result = "Spinnerex",
-			Rush = 25,
+			Rush = 45,
 			Time = 43200 
 		},
 		Sporothrix = {
@@ -8442,7 +8442,7 @@ return {
 				{ Count = 2, Name = "Cranial Foremount", Type = "Resource" } 
 			},
 			Result = "Sporothrix",
-			Rush = 35,
+			Rush = 50,
 			Time = 43200 
 		},
 		Stahlta = {
@@ -8455,7 +8455,7 @@ return {
 				{ Count = 1, Name = "Stock", Type = "Item" } 
 			},
 			Result = "Stahlta",
-			Rush = 35,
+			Rush = 25,
 			Time = 86400 
 		},
 		Staticor = {
@@ -8516,7 +8516,7 @@ return {
 			Time = 43200 
 		},
 		["Stradavar Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Stradavar Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Barrel", Type = "PrimePart" },
@@ -8543,7 +8543,7 @@ return {
 			Time = 86400 
 		},
 		["Strun Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Strun Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Barrel", Type = "PrimePart" },
@@ -8637,7 +8637,7 @@ return {
 				{ Count = 30, Name = "Eevani", Type = "Resource" } 
 			},
 			Result = "Syam",
-			Rush = 35,
+			Rush = 30,
 			Time = 86400 
 		},
 		Sybaris = {
@@ -8831,7 +8831,7 @@ return {
 			Time = 43200 
 		},
 		["Tekko Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Tekko Prime Blueprint",
 			Parts = {
 				{ Count = 2, Name = "Blade", Type = "PrimePart" },
@@ -8839,7 +8839,7 @@ return {
 				{ Count = 15, Name = "Orokin Cell", Type = "Resource" } 
 			},
 			Result = "Tekko Prime",
-			Rush = 30,
+			Rush = 50,
 			Time = 43200 
 		},
 		Tenora = {
@@ -8896,8 +8896,8 @@ return {
 				{ Count = 150, Name = "Rune Marrow", Type = "Resource" } 
 			},
 			Result = "Thalys",
-			Rush = 35,
-			Time = 86400 
+			Rush = 25,
+			Time = 43200 
 		},
 		Tiberon = {
 			BPCost = 20000,
@@ -8915,7 +8915,7 @@ return {
 			Time = 43200 
 		},
 		["Tiberon Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Tiberon Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Barrel", Type = "PrimePart" },
@@ -8971,7 +8971,7 @@ return {
 			Time = 43200 
 		},
 		["Tipedo Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Tipedo Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Handle", Type = "PrimePart" },
@@ -9413,7 +9413,7 @@ return {
 				{ Count = 3, Name = "Orokin Cell", Type = "Resource" } 
 			},
 			Result = "Velox",
-			Rush = 35,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Velox Prime"] = {
@@ -9440,7 +9440,7 @@ return {
 				{ Count = 60, Name = "Iradite", Type = "Resource" } 
 			},
 			Result = "Venato",
-			Rush = 35,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Venato Prime"] = {
@@ -10140,8 +10140,8 @@ return {
 				} 
 			},
 			Result = "Vinquibus",
-			Rush = 35,
-			Time = 86400 
+			Rush = 25,
+			Time = 43200 
 		},
 		Viper = {
 			BPCost = 20000,
@@ -10168,7 +10168,7 @@ return {
 				{ Count = 10, Name = "Purified Heciphron", Type = "Resource" } 
 			},
 			Result = "Vitrica",
-			Rush = 35,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Vitrica Prime"] = {
@@ -10180,7 +10180,7 @@ return {
 				{ Count = 1, Name = "Blade", Type = "PrimePart" },
 			},
 			Result = "Vitrica Prime",
-			Rush = 35,
+			Rush = 50,
 			Time = 43200 
 		},
 		Volnus = {
@@ -10195,11 +10195,11 @@ return {
 				{ Count = 875, Name = "Cryotic", Type = "Resource" } 
 			},
 			Result = "Volnus",
-			Rush = 45,
+			Rush = 35,
 			Time = 43200 
 		},
 		["Volnus Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Volnus Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Head", Type = "PrimePart" },
@@ -10207,7 +10207,7 @@ return {
 				{ Count = 15, Name = "Orokin Cell", Type = "Resource" } 
 			},
 			Result = "Volnus Prime",
-			Rush = 45,
+			Rush = 50,
 			Time = 43200 
 		},
 		Vondar = {
@@ -10354,7 +10354,7 @@ return {
 				{ Count = 1, Name = "Broken War", Type = "Weapon" } 
 			},
 			Result = "War",
-			Rush = 45,
+			Rush = 35,
 			Time = 43200 
 		},
 		["Wolf Sledge"] = {
@@ -10424,11 +10424,11 @@ return {
 				}
 			},
 			Result = "Wrath",
-			Rush = 10,
-			Time = 82800
+			Rush = 50,
+			Time = 43200
 		},
 		Xoris = {
-			Credits = 5000,
+			Credits = 15000,
 			Name = "Xoris Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Core", Type = "Item" },
@@ -10455,7 +10455,7 @@ return {
 			Time = 43200 
 		},
 		["Zakti Prime"] = {
-			Credits = 20000,
+			Credits = 15000,
 			Name = "Zakti Prime Blueprint",
 			Parts = {
 				{ Count = 1, Name = "Barrel", Type = "PrimePart" },
@@ -11096,7 +11096,7 @@ return {
 				} 
 			},
 			Result = "Zymos",
-			Rush = 35,
+			Rush = 25,
 			Time = 43200 
 		} 
 	},
@@ -11338,7 +11338,7 @@ return {
 			},
 			ProductCategory = "Suits",
 			Result = "Atlas Prime Chassis",
-			Rush = 50,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Atlas Prime Neuroptics"] = {
@@ -11352,7 +11352,7 @@ return {
 			},
 			ProductCategory = "Suits",
 			Result = "Atlas Prime Neuroptics",
-			Rush = 50,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Atlas Prime Systems"] = {
@@ -11868,7 +11868,7 @@ return {
 			},
 			ProductCategory = "Suits",
 			Result = "Chroma Chassis",
-			Rush = 50,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Chroma Neuroptics"] = {
@@ -11882,7 +11882,7 @@ return {
 			},
 			ProductCategory = "Suits",
 			Result = "Chroma Neuroptics",
-			Rush = 50,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Cyte-09"] = {
@@ -11913,7 +11913,7 @@ return {
 			},
 			ProductCategory = "Suits",
 			Result = "Cyte-09 Chassis",
-			Rush = 50,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Cyte-09 Neuroptics"] = {
@@ -11928,7 +11928,7 @@ return {
 			},
 			ProductCategory = "Suits",
 			Result = "Cyte-09 Neuroptics",
-			Rush = 50,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Cyte-09 Systems"] = {
@@ -11943,7 +11943,7 @@ return {
 			},
 			ProductCategory = "Suits",
 			Result = "Cyte-09 Systems",
-			Rush = 50,
+			Rush = 25,
 			Time = 43200 
 		},
 		["Chroma Prime"] = {
@@ -12217,7 +12217,7 @@ return {
 			Credits = 15000,
 			Name = "Equinox Day Chassis Blueprint",
 			Parts = {
-				{ Count = 150, Name = "Gallium", Type = "Resource" },
+				{ Count = 1, Name = "Gallium", Type = "Resource" },
 				{ Count = 1000, Name = "Ferrite", Type = "Resource" },
 				{ Count = 300, Name = "Rubedo", Type = "Resource" } 
 			},
@@ -12436,7 +12436,7 @@ return {
 			Time = 10 
 		},
 		Follie = {
-			Credits = 30000,
+			Credits = 25000,
 			MarketCost = 370,
 			Name = "Follie Blueprint",
 			Parts = {
@@ -13400,7 +13400,7 @@ return {
 		},
 		Hydroid = {
 			BPCost = 50000,
-			Credits = 25000,
+			Credits = 30000,
 			MarketCost = 300,
 			Name = "Hydroid Blueprint",
 			Parts = {
@@ -15021,7 +15021,7 @@ return {
 			Credits = 15000,
 			Name = "Nezha Prime Systems Blueprint",
 			Parts = {
-				{ Count = 1, Name = "Control Module", Type = "Resource" },
+				{ Count = 10, Name = "Control Module", Type = "Resource" },
 				{ Count = 3, Name = "Tellurium", Type = "Resource" },
 				{ Count = 4300, Name = "Ferrite", Type = "Resource" },
 				{ Count = 1450, Name = "Circuits", Type = "Resource" } 
@@ -15442,7 +15442,7 @@ return {
 		},
 		Oberon = {
 			BPCost = 30000,
-			Credits = 25000,
+			Credits = 30000,
 			MarketCost = 325,
 			Name = "Oberon Blueprint",
 			Parts = {
@@ -16420,7 +16420,7 @@ return {
 			Name = "Styanax Prime Chassis Blueprint",
 			Parts = {
 				{ Count = 2, Name = "Nitain Extract", Type = "Resource" },
-				{ Count = 4750, Name = "Alloy Plate", Type = "Resource" },
+				{ Count = 4700, Name = "Alloy Plate", Type = "Resource" },
 				{ Count = 1450, Name = "Circuits", Type = "Resource" },
 				{ Count = 8, Name = "Morphics", Type = "Resource" },
 			},
@@ -16688,7 +16688,7 @@ return {
 			Credits = 15000,
 			Name = "Trinity Prime Chassis Blueprint",
 			Parts = {
-				{ Count = 1, Name = "Argon Crystal", Type = "Resource" },
+				{ Count = 2, Name = "Argon Crystal", Type = "Resource" },
 				{ Count = 500, Name = "Oxium", Type = "Resource" },
 				{ Count = 1200, Name = "Circuits", Type = "Resource" } 
 			},

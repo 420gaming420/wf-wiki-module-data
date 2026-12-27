@@ -1,4 +1,3 @@
-
 return {
 	["Aerial Commander"] = {
 		General = {
@@ -939,7 +938,7 @@ return {
 						Slash = 0.6,
 					},
 					TotalDamage = 10,
-					statusChance = 0,
+					StatusChance = 0,
 				},
 			},
 			Health = 200,
@@ -5384,7 +5383,7 @@ return {
 	["Instigator Ghoul"] = {
 		General = {
 			Description = "",
-			ExcludeFromSimulacrum = true,
+			ExcludedFromSimulacrum = true,
 			Faction = "Grineer",
 			Image = "InstigatorGhoul.png",
 			InternalName = "/Lotus/Types/Enemies/CaptureTargets/CaptureTargetGrineerGhoulShip",

@@ -1,4 +1,3 @@
-
 return {
 	["Symbols"] = {
 		["Focus Points"]= {
@@ -2160,7 +2159,7 @@ return {
 			Description = "Summon forth Lorak from the Void and conjure its ruinous spells, calling forth a beam of energy from within. Enemies pierced by the beam have a 100% chance to drop Energy Orbs if killed within 10s.",
 			ExcludeFromCodex = true,
 			Image = "FocusLorakTauronStrike.png",
-			InternalName = "/Lotus/Upgrades/Focus/Power/Active/PowerUltimateUpgrade",
+			InternalName = "/Lotus/Upgrades/Focus/Power/Ultimate/PowerUltimateUpgrade",
 			LevelStats = {
 				{
 					Stats = "Summon forth Lorak from the Void and conjure its ruinous spells, calling forth a beam of energy from within. Enemies pierced by the beam have a |PERCENT|% chance to drop Energy Orbs if killed within 10s." 
@@ -2188,7 +2187,7 @@ return {
 			Description = "Summon forth Nidri from the Void and plant the noble staff into the ground, creating a titanic splash of water that becomes a lingering vortex. 50% of damage dealt to enemies caught in the vortex is also inflicted upon all other enemies within it.",
 			ExcludeFromCodex = true,
 			Image = "FocusNidriTauronStrike.png",
-			InternalName = "/Lotus/Upgrades/Focus/Defence/Active/DefenseUltimateUpgrade",
+			InternalName = "/Lotus/Upgrades/Focus/Defense/Ultimate/DefenseUltimateUpgrade",
 			LevelStats = {
 				{
 					Stats = "Summon forth Nidri from the Void and plant the noble staff into the ground, creating a titanic splash of water that becomes a lingering vortex. |PERCENT|% of damage dealt to enemies caught in the vortex is also inflicted upon all other enemies within it." 
@@ -2207,7 +2206,7 @@ return {
 			MaxRank = 3,
 			Name = "Nidri Tauron Strike",
 			NodeDistance = 2,
-			Polarity = "AP_DEFENCE",
+			Polarity = "AP_DEFENSE",
 			Rarity = "RARE" 
 		},
 		["Cogron Tauron Strike"] = {
@@ -2216,7 +2215,7 @@ return {
 			Description = "Summon forth Cogron from the Void and brandish the mighty hammer, slamming it into the ground to create a cataclysmic shockwave that ripples 4 times.",
 			ExcludeFromCodex = true,
 			Image = "FocusCogronTauronStrike.png",
-			InternalName = "/Lotus/Upgrades/Focus/Ward/Active/WardUltimateUpgrade",
+			InternalName = "/Lotus/Upgrades/Focus/Ward/Ultimate/WardUltimateUpgrade",
 			LevelStats = {
 				{
 					Stats = "Summon forth Cogron from the Void and brandish the mighty hammer, slamming it into the ground to create a cataclysmic shockwave that ripples |NUM| times." 
@@ -2244,7 +2243,7 @@ return {
 			Description = "Summon forth Thara from the Void and fire the great bow into the air, blanketing the area with a rain of explosive arrows for 7s.",
 			ExcludeFromCodex = true,
 			Image = "FocusTharaTauronStrike.png",
-			InternalName = "/Lotus/Upgrades/Focus/Attack/Active/AttackUltimateUpgrade",
+			InternalName = "/Lotus/Upgrades/Focus/Attack/Ultimate/AttackUltimateUpgrade",
 			LevelStats = {
 				{
 					Stats = "Summon forth Thara from the Void and fire the great bow into the air, blanketing the area with a rain of explosive arrows for |DURATION|s." 

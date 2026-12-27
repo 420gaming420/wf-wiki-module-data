@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-23T08:30:14.808Z"
+    "converted_at": "2026-12-27T08:28:15.706Z"
   },
   "_comments": "\t\t\t\t--\"Sirocco Amp Skin\",\n\t\t\t\t--\"Tempera Amp Skin\",\n\t\t\t\t--\"Vacis Amp Skin\",",
   "Heavy Scythe": {
@@ -3004,6 +3004,40 @@
       ]
     }
   },
+  "Wukong": {
+    "Equipments": {
+      "Armor": [
+        "Xulatu Chest Armor"
+      ],
+      "Helmet": [
+        "Wukong Auman Helmet",
+        "Wukong Dasheng Helmet",
+        "Wukong Helmet",
+        "Wukong Macak Helmet",
+        "Wukong Mithra Helmet",
+        "Wukong Piercing Eye Helmet",
+        "Wukong Prime Helmet",
+        "Wukong Qitian Helmet",
+        "Wukong Samadhi Helmet",
+        "Wukong Voidshell Helmet",
+        "Wukong Xingzhe Helmet"
+      ],
+      "Skin": [
+        "Wukong Auman Skin",
+        "Wukong Mithra Skin",
+        "Wukong Piercing Eye Skin",
+        "Wukong Prime Skin",
+        "Wukong Qitian Skin",
+        "Wukong Samadhi Skin",
+        "Wukong Skin",
+        "Wukong Voidshell Skin"
+      ]
+    },
+    "Variants": [
+      "Wukong Prime"
+    ],
+    "Type": "Warframe"
+  },
   "Wyrm": {
     "Equipments": {
       "Skin": [
@@ -3045,52 +3079,14 @@
     ],
     "Type": "Warframe"
   },
-  "Wukong": {
-    "Equipments": {
-      "Armor": [
-        "Xulatu Chest Armor"
-      ],
-      "Helmet": [
-        "Wukong Auman Helmet",
-        "Wukong Dasheng Helmet",
-        "Wukong Helmet",
-        "Wukong Macak Helmet",
-        "Wukong Mithra Helmet",
-        "Wukong Piercing Eye Helmet",
-        "Wukong Prime Helmet",
-        "Wukong Qitian Helmet",
-        "Wukong Samadhi Helmet",
-        "Wukong Voidshell Helmet",
-        "Wukong Xingzhe Helmet"
-      ],
-      "Skin": [
-        "Wukong Auman Skin",
-        "Wukong Mithra Skin",
-        "Wukong Piercing Eye Skin",
-        "Wukong Prime Skin",
-        "Wukong Qitian Skin",
-        "Wukong Samadhi Skin",
-        "Wukong Skin",
-        "Wukong Voidshell Skin"
-      ]
-    },
-    "Variants": [
-      "Wukong Prime"
-    ],
-    "Type": "Warframe"
-  },
-  "Venari": {
+  "Flamethrower": {
+    "Type": "Weapon Class",
     "Equipments": {
       "Skin": [
-        "Maculatia Venari Skin",
-        "Venari Prime Skin",
-        "Venari Skin"
+        "Flamethrower Plazm Skin",
+        "Freedom Flamethrower Skin"
       ]
-    },
-    "Variants": [
-      "Venari Prime"
-    ],
-    "Type": "Companion"
+    }
   },
   "Nukor": {
     "ExcludeWeaponTypeSkins": 1,
@@ -3246,18 +3242,30 @@
       ]
     }
   },
-  "Strun": {
+  "Rifle": {
+    "Type": "Weapon Class",
     "Equipments": {
       "Skin": [
-        "Strun Conclave Skin"
+        "Dazannah Lever Rifle Skin",
+        "Justice Rifle Skin",
+        "Oscira Rifle Skin",
+        "Soaktron Rifle Skin",
+        "Tau Dax Rifle Skin"
+      ]
+    }
+  },
+  "Venari": {
+    "Equipments": {
+      "Skin": [
+        "Maculatia Venari Skin",
+        "Venari Prime Skin",
+        "Venari Skin"
       ]
     },
     "Variants": [
-      "Strun Prime",
-      "Strun Wraith",
-      "Mk1-Strun"
+      "Venari Prime"
     ],
-    "Type": "Weapon"
+    "Type": "Companion"
   },
   "Dethcube": {
     "Equipments": {
@@ -3329,15 +3337,6 @@
     ],
     "Type": "Warframe"
   },
-  "Flamethrower": {
-    "Type": "Weapon Class",
-    "Equipments": {
-      "Skin": [
-        "Flamethrower Plazm Skin",
-        "Freedom Flamethrower Skin"
-      ]
-    }
-  },
   "Vasto": {
     "Equipments": {
       "Skin": [
@@ -3350,6 +3349,19 @@
     },
     "Variants": [
       "Vasto Prime"
+    ],
+    "Type": "Weapon"
+  },
+  "Guandao": {
+    "Equipments": {
+      "Skin": [
+        "Guandao Opal Skin",
+        "Guandao Solstice Skin",
+        "Guandao Synoid Skin"
+      ]
+    },
+    "Variants": [
+      "Guandao Prime"
     ],
     "Type": "Weapon"
   },
@@ -3450,84 +3462,6 @@
       ]
     }
   },
-  "Speargun": {
-    "Type": "Weapon Class",
-    "Equipments": {
-      "Skin": [
-        "Ascension Speargun Skin",
-        "Carcinus Speargun Skin",
-        "Renuntio Speargun Skin"
-      ]
-    }
-  },
-  "Cernos": {
-    "Equipments": {
-      "Skin": [
-        "Cernos Lunaeus Skin"
-      ]
-    },
-    "Variants": [
-      "Cernos Prime",
-      "Rakta Cernos"
-    ],
-    "Type": "Weapon"
-  },
-  "Twin Rogga": {
-    "Type": "Weapon",
-    "Equipments": {
-      "Skin": [
-        "Twin Rogga Towsun Skin"
-      ]
-    }
-  },
-  "Dex Dakra": {
-    "Type": "Weapon",
-    "Equipments": {
-      "Skin": [
-        "Dex Dakra Jade Skin",
-        "Dex Dakra Obsidian Skin",
-        "Dex Dakra Opal Skin"
-      ]
-    }
-  },
-  "Dark Sword": {
-    "Type": "Weapon",
-    "Equipments": {
-      "Skin": [
-        "Dark Sword Day of the Dead Skin",
-        "Niveus Dark Sword Skin"
-      ]
-    }
-  },
-  "Twin Vipers": {
-    "Equipments": {
-      "Skin": [
-        "Twin Vipers Conclave Skin",
-        "Twin Vipers Desert-Camo Skin",
-        "Twin Vipers Obsidian Skin",
-        "Twin Vipers Rubedo Plated Skin"
-      ]
-    },
-    "Variants": [
-      "Twin Vipers Wraith"
-    ],
-    "Type": "Weapon"
-  },
-  "Brysko": {
-    "Equipments": {
-      "Helmet": [
-        "Brysko Helmet",
-        "Brysko Chimera Helmet",
-        "Brysko Quarryhunter Helmet"
-      ],
-      "Skin": [
-        "Brysko Skin",
-        "Brysko Chimera Skin"
-      ]
-    },
-    "Variants": {},
-    "Type": "Warframe"
-  },
   "Rhino": {
     "Equipments": {
       "Auxiliary": [
@@ -3586,6 +3520,74 @@
     ],
     "Type": "Warframe"
   },
+  "Twin Rogga": {
+    "Type": "Weapon",
+    "Equipments": {
+      "Skin": [
+        "Twin Rogga Towsun Skin"
+      ]
+    }
+  },
+  "Cernos": {
+    "Equipments": {
+      "Skin": [
+        "Cernos Lunaeus Skin"
+      ]
+    },
+    "Variants": [
+      "Cernos Prime",
+      "Rakta Cernos"
+    ],
+    "Type": "Weapon"
+  },
+  "Dex Dakra": {
+    "Type": "Weapon",
+    "Equipments": {
+      "Skin": [
+        "Dex Dakra Jade Skin",
+        "Dex Dakra Obsidian Skin",
+        "Dex Dakra Opal Skin"
+      ]
+    }
+  },
+  "Dark Sword": {
+    "Type": "Weapon",
+    "Equipments": {
+      "Skin": [
+        "Dark Sword Day of the Dead Skin",
+        "Niveus Dark Sword Skin"
+      ]
+    }
+  },
+  "Twin Vipers": {
+    "Equipments": {
+      "Skin": [
+        "Twin Vipers Conclave Skin",
+        "Twin Vipers Desert-Camo Skin",
+        "Twin Vipers Obsidian Skin",
+        "Twin Vipers Rubedo Plated Skin"
+      ]
+    },
+    "Variants": [
+      "Twin Vipers Wraith"
+    ],
+    "Type": "Weapon"
+  },
+  "Brysko": {
+    "Equipments": {
+      "Helmet": [
+        "Brysko Helmet",
+        "Brysko Chimera Helmet",
+        "Brysko Quarryhunter Helmet"
+      ],
+      "Skin": [
+        "Brysko Skin",
+        "Brysko Chimera Skin"
+      ]
+    },
+    "Variants": {},
+    "Type": "Warframe"
+  },
   "Trinity": {
     "Equipments": {
       "Helmet": [
@@ -3618,17 +3620,6 @@
     ],
     "Type": "Warframe"
   },
-  "Baza": {
-    "Equipments": {
-      "Skin": [
-        "Baza Tekelu Skin"
-      ]
-    },
-    "Variants": [
-      "Baza Prime"
-    ],
-    "Type": "Weapon"
-  },
   "Tonfa": {
     "Type": "Weapon Class",
     "Equipments": {
@@ -3646,15 +3637,14 @@
       ]
     }
   },
-  "Arca Plasmor": {
+  "Baza": {
     "Equipments": {
       "Skin": [
-        "Arcosolium Arca Plasmor Skin",
-        "Arca Plasmor Solstice Skin"
+        "Baza Tekelu Skin"
       ]
     },
     "Variants": [
-      "Tenet Arca Plasmor"
+      "Baza Prime"
     ],
     "Type": "Weapon"
   },
@@ -3691,14 +3681,15 @@
     ],
     "Type": "Warframe"
   },
-  "Pandero": {
+  "Arca Plasmor": {
     "Equipments": {
       "Skin": [
-        "Pandero Ceramica Skin"
+        "Arcosolium Arca Plasmor Skin",
+        "Arca Plasmor Solstice Skin"
       ]
     },
     "Variants": [
-      "Pandero Prime"
+      "Tenet Arca Plasmor"
     ],
     "Type": "Weapon"
   },
@@ -3714,13 +3705,16 @@
     ],
     "Type": "Weapon"
   },
-  "Halberd": {
-    "Type": "Weapon Class",
+  "Pandero": {
     "Equipments": {
-      "Holster": [
-        "Halberd Standard Holster"
+      "Skin": [
+        "Pandero Ceramica Skin"
       ]
-    }
+    },
+    "Variants": [
+      "Pandero Prime"
+    ],
+    "Type": "Weapon"
   },
   "Tigris": {
     "Equipments": {
@@ -3738,45 +3732,58 @@
     ],
     "Type": "Weapon"
   },
-  "Kahl-175": {
-    "Type": "Avatar",
+  "Halberd": {
+    "Type": "Weapon Class",
+    "Equipments": {
+      "Holster": [
+        "Halberd Standard Holster"
+      ]
+    }
+  },
+  "Sevagoth": {
     "Equipments": {
       "Armor": [
-        "Aridkref Chest Armor",
-        "Aridkref Shoulder Plates",
-        "Arktuk Back Armor",
-        "Arktuk Shoulder Guard",
-        "Brauld Gaiters",
-        "Grearlance Back Armor",
-        "Grearlance Chest Armor",
-        "Grearlance Leg Guard",
-        "Grearlance Shoulder Plates",
-        "Rekk Back Armor",
-        "Rekk Leg Guard",
-        "Rekk Shoulder Plates",
-        "Rhunr Back Armor",
-        "Rhunr Shoulder Plate",
-        "Sorex Back Armor"
+        "Sevagoth Glaukus Shoulder Armor"
+      ],
+      "Auxiliary": [
+        "Glaukus Halyard"
       ],
       "Helmet": [
-        "Aridkref Helmet",
-        "Comorre Helmet",
-        "Grearlance Helmet",
-        "Rafellion Helmet",
-        "Regrevis Helmet",
-        "Rekk Helmet",
-        "Rekk Visor Helmet",
-        "Sorex Helmet",
-        "Ukstru Helmet",
-        "Xiel Helmet"
+        "Sevagoth Ezriel Helmet",
+        "Sevagoth Glaukus Helmet",
+        "Sevagoth Helmet",
+        "Sevagoth Lucifuge Helmet",
+        "Sevagoth Prime Helmet",
+        "Sevagoth Glaukus Shadow Helmet",
+        "Sevagoth's Shadow Ezriel Helmet",
+        "Sevagoth's Shadow Helmet",
+        "Sevagoth Prime's Shadow Helmet"
       ],
-      "Eye-Guard": [
-        "Aegrae Eye-Guard",
-        "Krunan Eye-Guard",
-        "Massehtt Mask",
-        "Okt Mask",
-        "Resalv Eye-Guard",
-        "Tchertu Mask"
+      "Skin": [
+        "Sevagoth Ezriel Skin",
+        "Sevagoth Glaukus Skin",
+        "Sevagoth Prime Skin",
+        "Sevagoth Skin",
+        "Sevagoth's Shadow Ezriel Skin",
+        "Sevagoth Glaukus Shadow Skin",
+        "Sevagoth's Shadow Skin",
+        "Sevagoth Prime's Shadow Skin"
+      ]
+    },
+    "Variants": [
+      "Sevagoth Prime"
+    ],
+    "Type": "Warframe"
+  },
+  "Thrown": {
+    "Type": "Weapon Class",
+    "Equipments": {
+      "Skin": [
+        "Monitivus Thrown Weapon Skin",
+        "Oscira Thrown Weapon Skin",
+        "Protokol Hira Thrown Weapon Skin",
+        "Tarock Thrown Weapon Skin",
+        "Tau Dax Thrown Weapon Skin"
       ]
     }
   },
@@ -3792,18 +3799,6 @@
       "Corinth Prime"
     ],
     "Type": "Weapon"
-  },
-  "Thrown": {
-    "Type": "Weapon Class",
-    "Equipments": {
-      "Skin": [
-        "Monitivus Thrown Weapon Skin",
-        "Oscira Thrown Weapon Skin",
-        "Protokol Hira Thrown Weapon Skin",
-        "Tarock Thrown Weapon Skin",
-        "Tau Dax Thrown Weapon Skin"
-      ]
-    }
   },
   "Tetra": {
     "Equipments": {
@@ -3830,20 +3825,20 @@
       ]
     }
   },
-  "Cortege": {
-    "Type": "Weapon",
-    "Equipments": {
-      "Skin": [
-        "Cortege Supulchrax Skin"
-      ]
-    }
-  },
   "Taxon": {
     "Type": "Companion",
     "Equipments": {
       "Skin": [
         "Taxon Desert-Camo Skin",
         "Taxon Skin"
+      ]
+    }
+  },
+  "Cortege": {
+    "Type": "Weapon",
+    "Equipments": {
+      "Skin": [
+        "Cortege Supulchrax Skin"
       ]
     }
   },
@@ -4218,6 +4213,14 @@
       ]
     }
   },
+  "Sun & Moon": {
+    "Type": "Weapon",
+    "Equipments": {
+      "Skin": [
+        "Tiandi Sun & Moon Skin"
+      ]
+    }
+  },
   "Dual Swords": {
     "Type": "Weapon Class",
     "Equipments": {
@@ -4243,14 +4246,6 @@
       ]
     }
   },
-  "Sun & Moon": {
-    "Type": "Weapon",
-    "Equipments": {
-      "Skin": [
-        "Tiandi Sun & Moon Skin"
-      ]
-    }
-  },
   "Stubba": {
     "Type": "Weapon",
     "Equipments": {
@@ -4258,6 +4253,19 @@
         "Stubba Towsun Skin"
       ]
     }
+  },
+  "Strun": {
+    "Equipments": {
+      "Skin": [
+        "Strun Conclave Skin"
+      ]
+    },
+    "Variants": [
+      "Strun Prime",
+      "Strun Wraith",
+      "Mk1-Strun"
+    ],
+    "Type": "Weapon"
   },
   "Viper": {
     "Equipments": {
@@ -4288,18 +4296,6 @@
       "Kuva Ogris"
     ],
     "Type": "Weapon"
-  },
-  "Rifle": {
-    "Type": "Weapon Class",
-    "Equipments": {
-      "Skin": [
-        "Dazannah Lever Rifle Skin",
-        "Justice Rifle Skin",
-        "Oscira Rifle Skin",
-        "Soaktron Rifle Skin",
-        "Tau Dax Rifle Skin"
-      ]
-    }
   },
   "Staff": {
     "Type": "Weapon Class",
@@ -4332,6 +4328,16 @@
     ],
     "Type": "Weapon"
   },
+  "Speargun": {
+    "Type": "Weapon Class",
+    "Equipments": {
+      "Skin": [
+        "Ascension Speargun Skin",
+        "Carcinus Speargun Skin",
+        "Renuntio Speargun Skin"
+      ]
+    }
+  },
   "Two-Handed Nikana": {
     "Type": "Weapon Class",
     "Equipments": {
@@ -4347,16 +4353,15 @@
       ]
     }
   },
-  "Guandao": {
+  "Sobek": {
     "Equipments": {
       "Skin": [
-        "Guandao Opal Skin",
-        "Guandao Solstice Skin",
-        "Guandao Synoid Skin"
+        "Sobek Day of the Dead Skin",
+        "Sobek Desert-Camo Skin"
       ]
     },
     "Variants": [
-      "Guandao Prime"
+      "Kuva Sobek"
     ],
     "Type": "Weapon"
   },
@@ -4421,17 +4426,13 @@
     ],
     "Type": "Warframe"
   },
-  "Sobek": {
+  "Quellor": {
+    "Type": "Weapon",
     "Equipments": {
       "Skin": [
-        "Sobek Day of the Dead Skin",
-        "Sobek Desert-Camo Skin"
+        "Niveus Quellor Skin"
       ]
-    },
-    "Variants": [
-      "Kuva Sobek"
-    ],
-    "Type": "Weapon"
+    }
   },
   "Orthos": {
     "Equipments": {
@@ -4450,20 +4451,21 @@
     ],
     "Type": "Weapon"
   },
-  "Quellor": {
-    "Type": "Weapon",
-    "Equipments": {
-      "Skin": [
-        "Niveus Quellor Skin"
-      ]
-    }
-  },
   "Sniper Rifle": {
     "Type": "Weapon Class",
     "Equipments": {
       "Skin": [
         "Alamos Sniper Skin",
         "Avex Sniper Skin"
+      ]
+    }
+  },
+  "Skiajati": {
+    "Type": "Weapon",
+    "Equipments": {
+      "Skin": [
+        "Skiajati Day of the Dead Skin",
+        "Skiajati Solstice Skin"
       ]
     }
   },
@@ -4495,12 +4497,11 @@
     ],
     "Type": "Warframe"
   },
-  "Skiajati": {
-    "Type": "Weapon",
+  "Skaut": {
+    "Type": "Landing Craft",
     "Equipments": {
       "Skin": [
-        "Skiajati Day of the Dead Skin",
-        "Skiajati Solstice Skin"
+        "Skaut Skin"
       ]
     }
   },
@@ -4529,14 +4530,6 @@
       "Noctua"
     ],
     "Type": "Weapon"
-  },
-  "Skaut": {
-    "Type": "Landing Craft",
-    "Equipments": {
-      "Skin": [
-        "Skaut Skin"
-      ]
-    }
   },
   "Skana": {
     "Equipments": {
@@ -4594,6 +4587,48 @@
         "Vauban Heirloom Signa",
         "Vizor Signa",
         "Zamariu Signa"
+      ]
+    }
+  },
+  "Kahl-175": {
+    "Type": "Avatar",
+    "Equipments": {
+      "Armor": [
+        "Aridkref Chest Armor",
+        "Aridkref Shoulder Plates",
+        "Arktuk Back Armor",
+        "Arktuk Shoulder Guard",
+        "Brauld Gaiters",
+        "Grearlance Back Armor",
+        "Grearlance Chest Armor",
+        "Grearlance Leg Guard",
+        "Grearlance Shoulder Plates",
+        "Rekk Back Armor",
+        "Rekk Leg Guard",
+        "Rekk Shoulder Plates",
+        "Rhunr Back Armor",
+        "Rhunr Shoulder Plate",
+        "Sorex Back Armor"
+      ],
+      "Helmet": [
+        "Aridkref Helmet",
+        "Comorre Helmet",
+        "Grearlance Helmet",
+        "Rafellion Helmet",
+        "Regrevis Helmet",
+        "Rekk Helmet",
+        "Rekk Visor Helmet",
+        "Sorex Helmet",
+        "Ukstru Helmet",
+        "Xiel Helmet"
+      ],
+      "Eye-Guard": [
+        "Aegrae Eye-Guard",
+        "Krunan Eye-Guard",
+        "Massehtt Mask",
+        "Okt Mask",
+        "Resalv Eye-Guard",
+        "Tchertu Mask"
       ]
     }
   },
@@ -4694,40 +4729,15 @@
     ],
     "Type": "Warframe"
   },
-  "Sevagoth": {
+  "Scythe": {
+    "Type": "Weapon Class",
     "Equipments": {
-      "Armor": [
-        "Sevagoth Glaukus Shoulder Armor"
-      ],
-      "Auxiliary": [
-        "Glaukus Halyard"
-      ],
-      "Helmet": [
-        "Sevagoth Ezriel Helmet",
-        "Sevagoth Glaukus Helmet",
-        "Sevagoth Helmet",
-        "Sevagoth Lucifuge Helmet",
-        "Sevagoth Prime Helmet",
-        "Sevagoth Glaukus Shadow Helmet",
-        "Sevagoth's Shadow Ezriel Helmet",
-        "Sevagoth's Shadow Helmet",
-        "Sevagoth Prime's Shadow Helmet"
-      ],
       "Skin": [
-        "Sevagoth Ezriel Skin",
-        "Sevagoth Glaukus Skin",
-        "Sevagoth Prime Skin",
-        "Sevagoth Skin",
-        "Sevagoth's Shadow Ezriel Skin",
-        "Sevagoth Glaukus Shadow Skin",
-        "Sevagoth's Shadow Skin",
-        "Sevagoth Prime's Shadow Skin"
+        "Seighe Scythe Skin",
+        "Spearmint Scythe Skin",
+        "Thanatos Scythe Skin"
       ]
-    },
-    "Variants": [
-      "Sevagoth Prime"
-    ],
-    "Type": "Warframe"
+    }
   },
   "Kaithe": {
     "Type": "Vehicle",
@@ -4812,21 +4822,19 @@
     ],
     "Type": "Warframe"
   },
-  "Scythe": {
-    "Type": "Weapon Class",
-    "Equipments": {
-      "Skin": [
-        "Seighe Scythe Skin",
-        "Spearmint Scythe Skin",
-        "Thanatos Scythe Skin"
-      ]
-    }
-  },
   "Scoliac": {
     "Type": "Weapon",
     "Equipments": {
       "Skin": [
         "Scoliac Obsidian Skin"
+      ]
+    }
+  },
+  "Mandonel": {
+    "Type": "Weapon",
+    "Equipments": {
+      "Skin": [
+        "Mandonel Chythedra Skin"
       ]
     }
   },

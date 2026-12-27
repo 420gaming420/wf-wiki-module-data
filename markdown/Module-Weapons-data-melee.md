@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons/data/melee"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons/data/melee"
-wiki_timestamp: "2026-12-15T14:45:50Z"
+wiki_timestamp: "2026-12-26T19:17:31Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [melee](/w/Melee "Melee") [weapons](/w/Weapons "Weapons").
@@ -52,7 +52,7 @@ Thanks, you're awesome!
 * [11 Weapon Data](#Weapon_Data)
 * [12 References](#References)
 
-:   *Last updated: Tue, 15 Dec 2026 14:45:50 +0000 (UTC) by [User:Praske](/w/User:Praske?action=edit&redlink=1 "User:Praske (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/melee?diff=0))*
+:   *Last updated: Sat, 26 Dec 2026 19:17:31 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/melee?diff=0))*
 
 ## Horizontal Partitions (and where to update data)
 
@@ -121,7 +121,7 @@ Attack Data Schema")]
 | `IsSilent` | Noise | `noise` | `IsSilenced` or `SilentProjectile` | Boolean | ❌ | Whether or not an attack has a silent [Noise Level](/w/Noise_Level "Noise Level"); defaults to false | `true` |
 | `MaxSpread` | Max Deviation | N/A | `AIMED_ACCURACY.Spread.SHOOTING.range[1]` | Number (float) | ❌ | Attack's maximum spread range. Arsenal accuracy is calculated as the inverse of the average spread multiplied by 100. | `16` |
 | `MinSpread` | Deviation With Aim | N/A | `AIMED_ACCURACY.Spread.SHOOTING.range[0]` | Number (float) | ❌ | Attack's minimum spread range. Arsenal accuracy is calculated as the inverse of the average spread multiplied by 100. | `6` |
-| `Multishot` | Multishot | `multishot` | `fireIterations` | Number (integer) | ❌ | Attack's base [Multishot](/w/Multishot "Multishot") value; defaults to 1 | `10` |
+| `Multishot` | Multishot | `multishot` | `fireIterations` | Number (integer) | ❌ | Attack's base [Multishot](/w/Multishot "Multishot") value; defaults to 1. For an attack that another one causes (see `AttackParentIndex`), how many of it a single shot makes in total, e.g. 3 for  [Kulstar](/w/Kulstar "Kulstar")'s cluster bombs and also 3 for their explosions | `10` |
 | `PunchThrough` | Punch Through | N/A | `PunctureDepth` or `tracePunctureDepth` | Number (float) | ❌ | Attack's base [Punch Through](/w/Punch_Through "Punch Through") value in meters; defaults to 0 | `1.5` |
 | `Range` | Range | N/A | `traceDistance` or `DamageRadius` | Number (float) | ❌ | For maximum range of a particular attack in meters. For AoE attacks, the base radius of area of effect in meters. | `40` |
 | `ShotType` | N/A | N/A | `HitType` | String | ✔️ | Attack's shot type (e.g. "Hit-Scan", "Projectile", and "AoE" for area of effects) | `Projectile` |
@@ -701,7 +701,7 @@ Validate Attack tables")]
 [[edit](/w/Module:Weapons/data/doc?action=edit&section=T-15 "Edit Section using Source Editor:
 Validate required weapon table keys")]
 
-**p.validateRequiredKeys(frame): There are a total of 695 key-value errors**
+**p.validateRequiredKeys(frame): There are a total of 693 key-value errors**
 
 1. "[Adarza Claws](/w/Adarza_Claws?action=edit&redlink=1 "Adarza Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
 2. "[Adarza Claws](/w/Adarza_Claws?action=edit&redlink=1 "Adarza Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
@@ -978,426 +978,424 @@ Validate required weapon table keys")]
 273. "[Lob Blobs](/w/Lob_Blobs "Lob Blobs")" Missing InternalName
 274. "[Lob Blobs](/w/Lob_Blobs "Lob Blobs")" Missing reload time or reload time has to be above 0
 275. "[Mandonel](/w/Mandonel "Mandonel")" AmmoPickup must be a value greater than or equal to 0
-276. "[Mandonel](/w/Mandonel "Mandonel")" Missing InternalName
-277. "[Mandonel (Atmosphere)](/w/Mandonel_(Atmosphere)?action=edit&redlink=1 "Mandonel (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Mandonel.png
-278. "[Mandonel (Atmosphere)](/w/Mandonel_(Atmosphere)?action=edit&redlink=1 "Mandonel (Atmosphere) (page does not exist)")" Missing InternalName
-279. "[Mausolon](/w/Mausolon "Mausolon")" AmmoPickup must be a value greater than or equal to 0
-280. "[Mausolon (Atmosphere)](/w/Mausolon_(Atmosphere)?action=edit&redlink=1 "Mausolon (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Mausolon.png
-281. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-282. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-283. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Missing GripType
-284. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-285. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Magazine must be a value above 0
-286. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-287. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Missing trigger type of weapon
-288. "[Milati](/w/Milati "Milati")" Missing GripType
-289. "[Milati](/w/Milati "Milati")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
-290. "[Milati Mk I](/w/Milati_Mk_I "Milati Mk I")" Missing GripType
-291. "[Milati Mk I](/w/Milati_Mk_I "Milati Mk I")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
-292. "[Milati Mk II](/w/Milati_Mk_II "Milati Mk II")" Missing GripType
-293. "[Milati Mk II](/w/Milati_Mk_II "Milati Mk II")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
-294. "[Milati Mk III](/w/Milati_Mk_III "Milati Mk III")" Missing GripType
-295. "[Milati Mk III](/w/Milati_Mk_III "Milati Mk III")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
-296. "[Mk1-Braton](/w/Mk1-Braton "Mk1-Braton")" Image should be in the form of "WeaponName.png"; current value: Braton.png
-297. "[Mk1-Furis](/w/Mk1-Furis "Mk1-Furis")" Image should be in the form of "WeaponName.png"; current value: Furis.png
-298. "[Mk1-Kunai](/w/Mk1-Kunai "Mk1-Kunai")" Image should be in the form of "WeaponName.png"; current value: Kunai.png
-299. "[Mk1-Paris](/w/Mk1-Paris "Mk1-Paris")" Image should be in the form of "WeaponName.png"; current value: Paris.png
-300. "[Mk1-Strun](/w/Mk1-Strun "Mk1-Strun")" Image should be in the form of "WeaponName.png"; current value: Strun.png
-301. "[Morgha](/w/Morgha "Morgha")" AmmoPickup must be a value greater than or equal to 0
-302. "[Morgha (Atmosphere)](/w/Morgha_(Atmosphere)?action=edit&redlink=1 "Morgha (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Morgha.png
-303. "[Mote Amp](/w/Mote_Amp "Mote Amp")" AmmoPickup must be a value greater than or equal to 0
-304. "[Mote Amp](/w/Mote_Amp "Mote Amp")" Missing GripType
-305. "[Multron](/w/Multron "Multron")" AmmoPickup must be a value greater than or equal to 0
-306. "[Multron](/w/Multron "Multron")" Missing GripType
-307. "[Noodletron](/w/Noodletron "Noodletron")" AmmoPickup must be a value greater than or equal to 0
-308. "[Noodletron](/w/Noodletron "Noodletron")" Missing GripType
-309. "[Noodletron](/w/Noodletron "Noodletron")" Missing InternalName
-310. "[Noodletron](/w/Noodletron "Noodletron")" Magazine must be a value above 0
-311. "[Noodletron](/w/Noodletron "Noodletron")" Missing reload time or reload time has to be above 0
-312. "[Orvius](/w/Orvius "Orvius")" Heavy attack must be greater than 0
-313. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-314. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-315. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Missing GripType
-316. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-317. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Magazine must be a value above 0
-318. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-319. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Missing trigger type of weapon
-320. "[Parazon](/w/Parazon "Parazon")" AmmoMax must be a value greater than or equal to 0
-321. "[Parazon](/w/Parazon "Parazon")" AmmoPickup must be a value greater than or equal to 0
-322. "[Parazon](/w/Parazon "Parazon")" Missing GripType
-323. "[Parazon](/w/Parazon "Parazon")" Magazine must be a value above 0
-324. "[Parazon](/w/Parazon "Parazon")" Missing reload time or reload time has to be above 0
-325. "[Parazon](/w/Parazon "Parazon")" Missing trigger type of weapon
-326. "[Pathocyst](/w/Pathocyst "Pathocyst")" Heavy attack must be greater than 0
-327. "[Pencha Scaffold](/w/Pencha_Scaffold "Pencha Scaffold")" AmmoPickup must be a value greater than or equal to 0
-328. "[Pencha Scaffold](/w/Pencha_Scaffold "Pencha Scaffold")" Missing GripType
-329. "[Phaedra](/w/Phaedra "Phaedra")" AmmoPickup must be a value greater than or equal to 0
-330. "[Phaedra (Atmosphere)](/w/Phaedra_(Atmosphere)?action=edit&redlink=1 "Phaedra (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Phaedra.png
-331. "[Phahd Scaffold](/w/Phahd_Scaffold "Phahd Scaffold")" AmmoPickup must be a value greater than or equal to 0
-332. "[Phahd Scaffold](/w/Phahd_Scaffold "Phahd Scaffold")" Missing GripType
-333. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-334. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-335. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Missing GripType
-336. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-337. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Magazine must be a value above 0
-338. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-339. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Missing trigger type of weapon
-340. "[Photor](/w/Photor "Photor")" Missing GripType
-341. "[Photor](/w/Photor "Photor")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-342. "[Photor Mk I](/w/Photor_Mk_I "Photor Mk I")" Missing GripType
-343. "[Photor Mk I](/w/Photor_Mk_I "Photor Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-344. "[Photor Mk II](/w/Photor_Mk_II "Photor Mk II")" Missing GripType
-345. "[Photor Mk II](/w/Photor_Mk_II "Photor Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-346. "[Photor Mk III](/w/Photor_Mk_III "Photor Mk III")" Missing GripType
-347. "[Photor Mk III](/w/Photor_Mk_III "Photor Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-348. "[Prime Laser Rifle](/w/Prime_Laser_Rifle "Prime Laser Rifle")" AmmoPickup must be a value greater than or equal to 0
-349. "[Prime Laser Rifle](/w/Prime_Laser_Rifle "Prime Laser Rifle")" Missing GripType
-350. "[Prisma Burst Laser](/w/Prisma_Burst_Laser "Prisma Burst Laser")" AmmoPickup must be a value greater than or equal to 0
-351. "[Prisma Burst Laser](/w/Prisma_Burst_Laser "Prisma Burst Laser")" Missing GripType
-352. "[Prisma Dual Decurions](/w/Prisma_Dual_Decurions "Prisma Dual Decurions")" AmmoPickup must be a value greater than or equal to 0
-353. "[Prisma Dual Decurions (Atmosphere)](/w/Prisma_Dual_Decurions_(Atmosphere)?action=edit&redlink=1 "Prisma Dual Decurions (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: PrismaDualDecurions.png
-354. "[Propa Scaffold](/w/Propa_Scaffold "Propa Scaffold")" AmmoPickup must be a value greater than or equal to 0
-355. "[Propa Scaffold](/w/Propa_Scaffold "Propa Scaffold")" Missing GripType
-356. "[Pugil](/w/Pugil "Pugil")" AmmoMax must be a value greater than or equal to 0
-357. "[Pugil](/w/Pugil "Pugil")" AmmoPickup must be a value greater than or equal to 0
-358. "[Pugil](/w/Pugil "Pugil")" Missing GripType
-359. "[Pugil](/w/Pugil "Pugil")" Missing InternalName
-360. "[Pugil](/w/Pugil "Pugil")" Magazine must be a value above 0
-361. "[Pugil](/w/Pugil "Pugil")" Missing reload time or reload time has to be above 0
-362. "[Pugil](/w/Pugil "Pugil")" Missing trigger type of weapon
-363. "[Pulsar](/w/Pulsar "Pulsar")" Missing GripType
-364. "[Pulsar](/w/Pulsar "Pulsar")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-365. "[Pulsar Mk I](/w/Pulsar_Mk_I "Pulsar Mk I")" Missing GripType
-366. "[Pulsar Mk I](/w/Pulsar_Mk_I "Pulsar Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-367. "[Pulsar Mk II](/w/Pulsar_Mk_II "Pulsar Mk II")" Missing GripType
-368. "[Pulsar Mk II](/w/Pulsar_Mk_II "Pulsar Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-369. "[Pulsar Mk III](/w/Pulsar_Mk_III "Pulsar Mk III")" Missing GripType
-370. "[Pulsar Mk III](/w/Pulsar_Mk_III "Pulsar Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-371. "[Rahn Prism](/w/Rahn_Prism "Rahn Prism")" AmmoPickup must be a value greater than or equal to 0
-372. "[Rahn Prism](/w/Rahn_Prism "Rahn Prism")" Missing GripType
-373. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-374. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-375. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Missing GripType
-376. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-377. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Magazine must be a value above 0
-378. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-379. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Missing trigger type of weapon
-380. "[Rampart](/w/Rampart "Rampart")" AmmoPickup must be a value greater than or equal to 0
-381. "[Rampart](/w/Rampart "Rampart")" Disposition must be between 0.5-1.55; default should be 0.5
-382. "[Rampart](/w/Rampart "Rampart")" Missing GripType
-383. "[Rampart](/w/Rampart "Rampart")" Missing InternalName
-384. "[Rampart](/w/Rampart "Rampart")" Missing mastery rank unlock and mastery has to between 0 and 17 inclusive
-385. "[Raplak Prism](/w/Raplak_Prism "Raplak Prism")" AmmoPickup must be a value greater than or equal to 0
-386. "[Raplak Prism](/w/Raplak_Prism "Raplak Prism")" Missing GripType
-387. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Missing GripType
-388. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Image should be in the form of "WeaponName.png"; current value: Rattleguts.png
-389. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Magazine must be a value above 0
-390. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Missing reload time or reload time has to be above 0
-391. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Missing GripType
-392. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Rattleguts.png
-393. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Magazine must be a value above 0
-394. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Missing reload time or reload time has to be above 0
-395. "[Razorflies](/w/Razorflies "Razorflies")" AmmoMax must be a value greater than or equal to 0
-396. "[Razorflies](/w/Razorflies "Razorflies")" AmmoPickup must be a value greater than or equal to 0
-397. "[Razorflies](/w/Razorflies "Razorflies")" Missing GripType
-398. "[Razorflies](/w/Razorflies "Razorflies")" Image should be in the form of "WeaponName.png"; current value: Razorfly.png
-399. "[Razorflies](/w/Razorflies "Razorflies")" Magazine must be a value above 0
-400. "[Razorflies](/w/Razorflies "Razorflies")" Missing reload time or reload time has to be above 0
-401. "[Razorflies](/w/Razorflies "Razorflies")" Missing trigger type of weapon
-402. "[Sagek Prime](/w/Sagek_Prime "Sagek Prime")" Missing GripType
-403. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-404. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-405. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Missing GripType
-406. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-407. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Magazine must be a value above 0
-408. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-409. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Missing trigger type of weapon
-410. "[Shraksun Scaffold](/w/Shraksun_Scaffold "Shraksun Scaffold")" AmmoPickup must be a value greater than or equal to 0
-411. "[Shraksun Scaffold](/w/Shraksun_Scaffold "Shraksun Scaffold")" Missing GripType
-412. "[Shwaak Prism](/w/Shwaak_Prism "Shwaak Prism")" AmmoPickup must be a value greater than or equal to 0
-413. "[Shwaak Prism](/w/Shwaak_Prism "Shwaak Prism")" Missing GripType
-414. "[Sirocco](/w/Sirocco "Sirocco")" AmmoPickup must be a value greater than or equal to 0
-415. "[Sirocco](/w/Sirocco "Sirocco")" Missing GripType
-416. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-417. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-418. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Missing GripType
-419. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-420. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Magazine must be a value above 0
-421. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-422. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Missing trigger type of weapon
-423. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" AmmoMax must be a value greater than or equal to 0
-424. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" AmmoPickup must be a value greater than or equal to 0
-425. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Missing GripType
-426. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-427. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Magazine must be a value above 0
-428. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Missing reload time or reload time has to be above 0
-429. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Missing trigger type of weapon
-430. "[Soaktron](/w/Soaktron "Soaktron")" AmmoPickup must be a value greater than or equal to 0
-431. "[Soaktron](/w/Soaktron "Soaktron")" Missing GripType
-432. "[Soaktron](/w/Soaktron "Soaktron")" Missing InternalName
-433. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Missing GripType
-434. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Image should be in the form of "WeaponName.png"; current value: Sporelacer.png
-435. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Magazine must be a value above 0
-436. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Missing reload time or reload time has to be above 0
-437. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Missing GripType
-438. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Sporelacer.png
-439. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Magazine must be a value above 0
-440. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Missing reload time or reload time has to be above 0
-441. "[Stinger](/w/Stinger "Stinger")" AmmoPickup must be a value greater than or equal to 0
-442. "[Stinger](/w/Stinger "Stinger")" Missing GripType
-443. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-444. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-445. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Missing GripType
-446. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-447. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Magazine must be a value above 0
-448. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-449. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Missing trigger type of weapon
-450. "[Sweeper](/w/Sweeper "Sweeper")" AmmoPickup must be a value greater than or equal to 0
-451. "[Sweeper](/w/Sweeper "Sweeper")" Missing GripType
-452. "[Sweeper Prime](/w/Sweeper_Prime "Sweeper Prime")" AmmoPickup must be a value greater than or equal to 0
-453. "[Sweeper Prime](/w/Sweeper_Prime "Sweeper Prime")" Missing GripType
-454. "[Talyn](/w/Talyn "Talyn")" Missing GripType
-455. "[Talyn](/w/Talyn "Talyn")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-456. "[Talyn Mk I](/w/Talyn_Mk_I "Talyn Mk I")" Missing GripType
-457. "[Talyn Mk I](/w/Talyn_Mk_I "Talyn Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-458. "[Talyn Mk II](/w/Talyn_Mk_II "Talyn Mk II")" Missing GripType
-459. "[Talyn Mk II](/w/Talyn_Mk_II "Talyn Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-460. "[Talyn Mk III](/w/Talyn_Mk_III "Talyn Mk III")" Missing GripType
-461. "[Talyn Mk III](/w/Talyn_Mk_III "Talyn Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-462. "[Tazicor](/w/Tazicor "Tazicor")" AmmoPickup must be a value greater than or equal to 0
-463. "[Tazicor](/w/Tazicor "Tazicor")" Missing GripType
-464. "[Thermian RPG](/w/Thermian_RPG "Thermian RPG")" Disposition must be between 0.5-1.55; default should be 0.5
-465. "[Thermian RPG](/w/Thermian_RPG "Thermian RPG")" Missing GripType
-466. "[Thermian RPG](/w/Thermian_RPG "Thermian RPG")" Missing mastery rank unlock and mastery has to between 0 and 17 inclusive
-467. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Missing GripType
-468. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Image should be in the form of "WeaponName.png"; current value: Tombfinger.png
-469. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Magazine must be a value above 0
-470. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Missing reload time or reload time has to be above 0
-471. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Missing GripType
-472. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Tombfinger.png
-473. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Magazine must be a value above 0
-474. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Missing reload time or reload time has to be above 0
-475. "[Tunguska Cannon](/w/Tunguska_Cannon "Tunguska Cannon")" Missing GripType
-476. "[Tycho Seeker](/w/Tycho_Seeker "Tycho Seeker")" Missing GripType
-477. "[Tycho Seeker](/w/Tycho_Seeker "Tycho Seeker")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
-478. "[Tycho Seeker Mk I](/w/Tycho_Seeker_Mk_I "Tycho Seeker Mk I")" Missing GripType
-479. "[Tycho Seeker Mk I](/w/Tycho_Seeker_Mk_I "Tycho Seeker Mk I")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
-480. "[Tycho Seeker Mk II](/w/Tycho_Seeker_Mk_II "Tycho Seeker Mk II")" Missing GripType
-481. "[Tycho Seeker Mk II](/w/Tycho_Seeker_Mk_II "Tycho Seeker Mk II")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
-482. "[Tycho Seeker Mk III](/w/Tycho_Seeker_Mk_III "Tycho Seeker Mk III")" Missing GripType
-483. "[Tycho Seeker Mk III](/w/Tycho_Seeker_Mk_III "Tycho Seeker Mk III")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
-484. "[Unarmed](/w/Unarmed "Unarmed")" AmmoMax must be a value greater than or equal to 0
-485. "[Unarmed](/w/Unarmed "Unarmed")" AmmoPickup must be a value greater than or equal to 0
-486. "[Unarmed](/w/Unarmed "Unarmed")" Missing GripType
-487. "[Unarmed](/w/Unarmed "Unarmed")" Image should be in the form of "WeaponName.png"; current value: Blank.png
-488. "[Unarmed](/w/Unarmed "Unarmed")" Missing InternalName
-489. "[Unarmed](/w/Unarmed "Unarmed")" Magazine must be a value above 0
-490. "[Unarmed](/w/Unarmed "Unarmed")" Missing reload time or reload time has to be above 0
-491. "[Unarmed](/w/Unarmed "Unarmed")" Missing trigger type of weapon
-492. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-493. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-494. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Missing GripType
-495. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-496. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Magazine must be a value above 0
-497. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-498. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Missing trigger type of weapon
-499. "[Velocitus](/w/Velocitus "Velocitus")" AmmoPickup must be a value greater than or equal to 0
-500. "[Velocitus (Atmosphere)](/w/Velocitus_(Atmosphere)?action=edit&redlink=1 "Velocitus (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Velocitus.png
-501. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-502. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-503. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Missing GripType
-504. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-505. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Magazine must be a value above 0
-506. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-507. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Missing trigger type of weapon
-508. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-509. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-510. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Missing GripType
-511. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-512. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Magazine must be a value above 0
-513. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-514. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Missing trigger type of weapon
-515. "[Verglas](/w/Verglas "Verglas")" AmmoPickup must be a value greater than or equal to 0
-516. "[Verglas](/w/Verglas "Verglas")" Missing GripType
-517. "[Verglas Prime](/w/Verglas_Prime "Verglas Prime")" AmmoPickup must be a value greater than or equal to 0
-518. "[Verglas Prime](/w/Verglas_Prime "Verglas Prime")" Missing GripType
-519. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Missing GripType
-520. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Image should be in the form of "WeaponName.png"; current value: Vermisplicer.png
-521. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Magazine must be a value above 0
-522. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Missing reload time or reload time has to be above 0
-523. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Missing GripType
-524. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Vermisplicer.png
-525. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Magazine must be a value above 0
-526. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Missing reload time or reload time has to be above 0
-527. "[Vidar Apoc Mk I](/w/Vidar_Apoc_Mk_I "Vidar Apoc Mk I")" Missing GripType
-528. "[Vidar Apoc Mk I](/w/Vidar_Apoc_Mk_I "Vidar Apoc Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-529. "[Vidar Apoc Mk II](/w/Vidar_Apoc_Mk_II "Vidar Apoc Mk II")" Missing GripType
-530. "[Vidar Apoc Mk II](/w/Vidar_Apoc_Mk_II "Vidar Apoc Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-531. "[Vidar Apoc Mk III](/w/Vidar_Apoc_Mk_III "Vidar Apoc Mk III")" Missing GripType
-532. "[Vidar Apoc Mk III](/w/Vidar_Apoc_Mk_III "Vidar Apoc Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-533. "[Vidar Apoc Mk IV](/w/Vidar_Apoc_Mk_IV?action=edit&redlink=1 "Vidar Apoc Mk IV (page does not exist)")" Missing GripType
-534. "[Vidar Apoc Mk IV](/w/Vidar_Apoc_Mk_IV?action=edit&redlink=1 "Vidar Apoc Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-535. "[Vidar Carcinnox Mk I](/w/Vidar_Carcinnox_Mk_I "Vidar Carcinnox Mk I")" Missing GripType
-536. "[Vidar Carcinnox Mk I](/w/Vidar_Carcinnox_Mk_I "Vidar Carcinnox Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-537. "[Vidar Carcinnox Mk II](/w/Vidar_Carcinnox_Mk_II "Vidar Carcinnox Mk II")" Missing GripType
-538. "[Vidar Carcinnox Mk II](/w/Vidar_Carcinnox_Mk_II "Vidar Carcinnox Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-539. "[Vidar Carcinnox Mk III](/w/Vidar_Carcinnox_Mk_III "Vidar Carcinnox Mk III")" Missing GripType
-540. "[Vidar Carcinnox Mk III](/w/Vidar_Carcinnox_Mk_III "Vidar Carcinnox Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-541. "[Vidar Carcinnox Mk IV](/w/Vidar_Carcinnox_Mk_IV?action=edit&redlink=1 "Vidar Carcinnox Mk IV (page does not exist)")" Missing GripType
-542. "[Vidar Carcinnox Mk IV](/w/Vidar_Carcinnox_Mk_IV?action=edit&redlink=1 "Vidar Carcinnox Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-543. "[Vidar Cryophon Mk I](/w/Vidar_Cryophon_Mk_I "Vidar Cryophon Mk I")" Missing GripType
-544. "[Vidar Cryophon Mk I](/w/Vidar_Cryophon_Mk_I "Vidar Cryophon Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-545. "[Vidar Cryophon Mk II](/w/Vidar_Cryophon_Mk_II "Vidar Cryophon Mk II")" Missing GripType
-546. "[Vidar Cryophon Mk II](/w/Vidar_Cryophon_Mk_II "Vidar Cryophon Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-547. "[Vidar Cryophon Mk III](/w/Vidar_Cryophon_Mk_III "Vidar Cryophon Mk III")" Missing GripType
-548. "[Vidar Cryophon Mk III](/w/Vidar_Cryophon_Mk_III "Vidar Cryophon Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-549. "[Vidar Cryophon Mk IV](/w/Vidar_Cryophon_Mk_IV?action=edit&redlink=1 "Vidar Cryophon Mk IV (page does not exist)")" Missing GripType
-550. "[Vidar Cryophon Mk IV](/w/Vidar_Cryophon_Mk_IV?action=edit&redlink=1 "Vidar Cryophon Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-551. "[Vidar Glazio Mk I](/w/Vidar_Glazio_Mk_I "Vidar Glazio Mk I")" Missing GripType
-552. "[Vidar Glazio Mk I](/w/Vidar_Glazio_Mk_I "Vidar Glazio Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-553. "[Vidar Glazio Mk II](/w/Vidar_Glazio_Mk_II "Vidar Glazio Mk II")" Missing GripType
-554. "[Vidar Glazio Mk II](/w/Vidar_Glazio_Mk_II "Vidar Glazio Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-555. "[Vidar Glazio Mk III](/w/Vidar_Glazio_Mk_III "Vidar Glazio Mk III")" Missing GripType
-556. "[Vidar Glazio Mk III](/w/Vidar_Glazio_Mk_III "Vidar Glazio Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-557. "[Vidar Glazio Mk IV](/w/Vidar_Glazio_Mk_IV?action=edit&redlink=1 "Vidar Glazio Mk IV (page does not exist)")" Missing GripType
-558. "[Vidar Glazio Mk IV](/w/Vidar_Glazio_Mk_IV?action=edit&redlink=1 "Vidar Glazio Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-559. "[Vidar Laith Mk I](/w/Vidar_Laith_Mk_I "Vidar Laith Mk I")" Missing GripType
-560. "[Vidar Laith Mk I](/w/Vidar_Laith_Mk_I "Vidar Laith Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-561. "[Vidar Laith Mk II](/w/Vidar_Laith_Mk_II "Vidar Laith Mk II")" Missing GripType
-562. "[Vidar Laith Mk II](/w/Vidar_Laith_Mk_II "Vidar Laith Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-563. "[Vidar Laith Mk III](/w/Vidar_Laith_Mk_III "Vidar Laith Mk III")" Missing GripType
-564. "[Vidar Laith Mk III](/w/Vidar_Laith_Mk_III "Vidar Laith Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-565. "[Vidar Laith Mk IV](/w/Vidar_Laith_Mk_IV?action=edit&redlink=1 "Vidar Laith Mk IV (page does not exist)")" Missing GripType
-566. "[Vidar Laith Mk IV](/w/Vidar_Laith_Mk_IV?action=edit&redlink=1 "Vidar Laith Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-567. "[Vidar Photor Mk I](/w/Vidar_Photor_Mk_I "Vidar Photor Mk I")" Missing GripType
-568. "[Vidar Photor Mk I](/w/Vidar_Photor_Mk_I "Vidar Photor Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-569. "[Vidar Photor Mk II](/w/Vidar_Photor_Mk_II "Vidar Photor Mk II")" Missing GripType
-570. "[Vidar Photor Mk II](/w/Vidar_Photor_Mk_II "Vidar Photor Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-571. "[Vidar Photor Mk III](/w/Vidar_Photor_Mk_III "Vidar Photor Mk III")" Missing GripType
-572. "[Vidar Photor Mk III](/w/Vidar_Photor_Mk_III "Vidar Photor Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-573. "[Vidar Photor Mk IV](/w/Vidar_Photor_Mk_IV?action=edit&redlink=1 "Vidar Photor Mk IV (page does not exist)")" Missing GripType
-574. "[Vidar Photor Mk IV](/w/Vidar_Photor_Mk_IV?action=edit&redlink=1 "Vidar Photor Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-575. "[Vidar Pulsar Mk I](/w/Vidar_Pulsar_Mk_I "Vidar Pulsar Mk I")" Missing GripType
-576. "[Vidar Pulsar Mk I](/w/Vidar_Pulsar_Mk_I "Vidar Pulsar Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-577. "[Vidar Pulsar Mk II](/w/Vidar_Pulsar_Mk_II "Vidar Pulsar Mk II")" Missing GripType
-578. "[Vidar Pulsar Mk II](/w/Vidar_Pulsar_Mk_II "Vidar Pulsar Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-579. "[Vidar Pulsar Mk III](/w/Vidar_Pulsar_Mk_III "Vidar Pulsar Mk III")" Missing GripType
-580. "[Vidar Pulsar Mk III](/w/Vidar_Pulsar_Mk_III "Vidar Pulsar Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-581. "[Vidar Pulsar Mk IV](/w/Vidar_Pulsar_Mk_IV?action=edit&redlink=1 "Vidar Pulsar Mk IV (page does not exist)")" Missing GripType
-582. "[Vidar Pulsar Mk IV](/w/Vidar_Pulsar_Mk_IV?action=edit&redlink=1 "Vidar Pulsar Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-583. "[Vidar Talyn Mk I](/w/Vidar_Talyn_Mk_I "Vidar Talyn Mk I")" Missing GripType
-584. "[Vidar Talyn Mk I](/w/Vidar_Talyn_Mk_I "Vidar Talyn Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-585. "[Vidar Talyn Mk II](/w/Vidar_Talyn_Mk_II "Vidar Talyn Mk II")" Missing GripType
-586. "[Vidar Talyn Mk II](/w/Vidar_Talyn_Mk_II "Vidar Talyn Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-587. "[Vidar Talyn Mk III](/w/Vidar_Talyn_Mk_III "Vidar Talyn Mk III")" Missing GripType
-588. "[Vidar Talyn Mk III](/w/Vidar_Talyn_Mk_III "Vidar Talyn Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-589. "[Vidar Talyn Mk IV](/w/Vidar_Talyn_Mk_IV?action=edit&redlink=1 "Vidar Talyn Mk IV (page does not exist)")" Missing GripType
-590. "[Vidar Talyn Mk IV](/w/Vidar_Talyn_Mk_IV?action=edit&redlink=1 "Vidar Talyn Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-591. "[Vidar Vort Mk I](/w/Vidar_Vort_Mk_I "Vidar Vort Mk I")" Missing GripType
-592. "[Vidar Vort Mk I](/w/Vidar_Vort_Mk_I "Vidar Vort Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-593. "[Vidar Vort Mk II](/w/Vidar_Vort_Mk_II "Vidar Vort Mk II")" Missing GripType
-594. "[Vidar Vort Mk II](/w/Vidar_Vort_Mk_II "Vidar Vort Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-595. "[Vidar Vort Mk III](/w/Vidar_Vort_Mk_III "Vidar Vort Mk III")" Missing GripType
-596. "[Vidar Vort Mk III](/w/Vidar_Vort_Mk_III "Vidar Vort Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-597. "[Vidar Vort Mk IV](/w/Vidar_Vort_Mk_IV?action=edit&redlink=1 "Vidar Vort Mk IV (page does not exist)")" Missing GripType
-598. "[Vidar Vort Mk IV](/w/Vidar_Vort_Mk_IV?action=edit&redlink=1 "Vidar Vort Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-599. "[Vinquibus (Melee)](/w/Vinquibus_(Melee) "Vinquibus (Melee)")" Block angle must be a value between 0 exclusive and 100 inclusive
-600. "[Vinquibus (Primary)](/w/Vinquibus_(Primary) "Vinquibus (Primary)")" Image should be in the form of "WeaponName.png"; current value: Vinquibus.png
-601. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-602. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-603. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Missing GripType
-604. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-605. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Magazine must be a value above 0
-606. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-607. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Missing trigger type of weapon
-608. "[Vondar](/w/Vondar "Vondar")" Missing GripType
-609. "[Vort](/w/Vort "Vort")" Missing GripType
-610. "[Vort](/w/Vort "Vort")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-611. "[Vort Mk I](/w/Vort_Mk_I "Vort Mk I")" Missing GripType
-612. "[Vort Mk I](/w/Vort_Mk_I "Vort Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-613. "[Vort Mk II](/w/Vort_Mk_II "Vort Mk II")" Missing GripType
-614. "[Vort Mk II](/w/Vort_Mk_II "Vort Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-615. "[Vort Mk III](/w/Vort_Mk_III "Vort Mk III")" Missing GripType
-616. "[Vort Mk III](/w/Vort_Mk_III "Vort Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-617. "[Vulcax](/w/Vulcax "Vulcax")" AmmoPickup must be a value greater than or equal to 0
-618. "[Vulcax](/w/Vulcax "Vulcax")" Missing GripType
-619. "[Vulklok](/w/Vulklok "Vulklok")" AmmoPickup must be a value greater than or equal to 0
-620. "[Vulklok](/w/Vulklok "Vulklok")" Missing GripType
-621. "[War](/w/War "War")" Slide attack must be greater than 0
-622. "[War Prime](/w/War_Prime "War Prime")" Slide attack must be greater than 0
-623. "[Xoris](/w/Xoris "Xoris")" Heavy attack must be greater than 0
-624. "[Zetki Apoc Mk I](/w/Zetki_Apoc_Mk_I "Zetki Apoc Mk I")" Missing GripType
-625. "[Zetki Apoc Mk I](/w/Zetki_Apoc_Mk_I "Zetki Apoc Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-626. "[Zetki Apoc Mk II](/w/Zetki_Apoc_Mk_II "Zetki Apoc Mk II")" Missing GripType
-627. "[Zetki Apoc Mk II](/w/Zetki_Apoc_Mk_II "Zetki Apoc Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-628. "[Zetki Apoc Mk III](/w/Zetki_Apoc_Mk_III "Zetki Apoc Mk III")" Missing GripType
-629. "[Zetki Apoc Mk III](/w/Zetki_Apoc_Mk_III "Zetki Apoc Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-630. "[Zetki Apoc Mk IV](/w/Zetki_Apoc_Mk_IV?action=edit&redlink=1 "Zetki Apoc Mk IV (page does not exist)")" Missing GripType
-631. "[Zetki Apoc Mk IV](/w/Zetki_Apoc_Mk_IV?action=edit&redlink=1 "Zetki Apoc Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-632. "[Zetki Carcinnox Mk I](/w/Zetki_Carcinnox_Mk_I "Zetki Carcinnox Mk I")" Missing GripType
-633. "[Zetki Carcinnox Mk I](/w/Zetki_Carcinnox_Mk_I "Zetki Carcinnox Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-634. "[Zetki Carcinnox Mk II](/w/Zetki_Carcinnox_Mk_II "Zetki Carcinnox Mk II")" Missing GripType
-635. "[Zetki Carcinnox Mk II](/w/Zetki_Carcinnox_Mk_II "Zetki Carcinnox Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-636. "[Zetki Carcinnox Mk III](/w/Zetki_Carcinnox_Mk_III "Zetki Carcinnox Mk III")" Missing GripType
-637. "[Zetki Carcinnox Mk III](/w/Zetki_Carcinnox_Mk_III "Zetki Carcinnox Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-638. "[Zetki Carcinnox Mk IV](/w/Zetki_Carcinnox_Mk_IV?action=edit&redlink=1 "Zetki Carcinnox Mk IV (page does not exist)")" Missing GripType
-639. "[Zetki Carcinnox Mk IV](/w/Zetki_Carcinnox_Mk_IV?action=edit&redlink=1 "Zetki Carcinnox Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-640. "[Zetki Cryophon Mk I](/w/Zetki_Cryophon_Mk_I "Zetki Cryophon Mk I")" Missing GripType
-641. "[Zetki Cryophon Mk I](/w/Zetki_Cryophon_Mk_I "Zetki Cryophon Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-642. "[Zetki Cryophon Mk II](/w/Zetki_Cryophon_Mk_II "Zetki Cryophon Mk II")" Missing GripType
-643. "[Zetki Cryophon Mk II](/w/Zetki_Cryophon_Mk_II "Zetki Cryophon Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-644. "[Zetki Cryophon Mk III](/w/Zetki_Cryophon_Mk_III "Zetki Cryophon Mk III")" Missing GripType
-645. "[Zetki Cryophon Mk III](/w/Zetki_Cryophon_Mk_III "Zetki Cryophon Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-646. "[Zetki Cryophon Mk IV](/w/Zetki_Cryophon_Mk_IV?action=edit&redlink=1 "Zetki Cryophon Mk IV (page does not exist)")" Missing GripType
-647. "[Zetki Cryophon Mk IV](/w/Zetki_Cryophon_Mk_IV?action=edit&redlink=1 "Zetki Cryophon Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-648. "[Zetki Glazio Mk I](/w/Zetki_Glazio_Mk_I "Zetki Glazio Mk I")" Missing GripType
-649. "[Zetki Glazio Mk I](/w/Zetki_Glazio_Mk_I "Zetki Glazio Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-650. "[Zetki Glazio Mk II](/w/Zetki_Glazio_Mk_II "Zetki Glazio Mk II")" Missing GripType
-651. "[Zetki Glazio Mk II](/w/Zetki_Glazio_Mk_II "Zetki Glazio Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-652. "[Zetki Glazio Mk III](/w/Zetki_Glazio_Mk_III "Zetki Glazio Mk III")" Missing GripType
-653. "[Zetki Glazio Mk III](/w/Zetki_Glazio_Mk_III "Zetki Glazio Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-654. "[Zetki Glazio Mk IV](/w/Zetki_Glazio_Mk_IV?action=edit&redlink=1 "Zetki Glazio Mk IV (page does not exist)")" Missing GripType
-655. "[Zetki Glazio Mk IV](/w/Zetki_Glazio_Mk_IV?action=edit&redlink=1 "Zetki Glazio Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-656. "[Zetki Laith Mk I](/w/Zetki_Laith_Mk_I "Zetki Laith Mk I")" Missing GripType
-657. "[Zetki Laith Mk I](/w/Zetki_Laith_Mk_I "Zetki Laith Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-658. "[Zetki Laith Mk II](/w/Zetki_Laith_Mk_II "Zetki Laith Mk II")" Missing GripType
-659. "[Zetki Laith Mk II](/w/Zetki_Laith_Mk_II "Zetki Laith Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-660. "[Zetki Laith Mk III](/w/Zetki_Laith_Mk_III "Zetki Laith Mk III")" Missing GripType
-661. "[Zetki Laith Mk III](/w/Zetki_Laith_Mk_III "Zetki Laith Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-662. "[Zetki Laith Mk IV](/w/Zetki_Laith_Mk_IV?action=edit&redlink=1 "Zetki Laith Mk IV (page does not exist)")" Missing GripType
-663. "[Zetki Laith Mk IV](/w/Zetki_Laith_Mk_IV?action=edit&redlink=1 "Zetki Laith Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-664. "[Zetki Photor Mk I](/w/Zetki_Photor_Mk_I "Zetki Photor Mk I")" Missing GripType
-665. "[Zetki Photor Mk I](/w/Zetki_Photor_Mk_I "Zetki Photor Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-666. "[Zetki Photor Mk II](/w/Zetki_Photor_Mk_II "Zetki Photor Mk II")" Missing GripType
-667. "[Zetki Photor Mk II](/w/Zetki_Photor_Mk_II "Zetki Photor Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-668. "[Zetki Photor Mk III](/w/Zetki_Photor_Mk_III "Zetki Photor Mk III")" Missing GripType
-669. "[Zetki Photor Mk III](/w/Zetki_Photor_Mk_III "Zetki Photor Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-670. "[Zetki Photor Mk IV](/w/Zetki_Photor_Mk_IV?action=edit&redlink=1 "Zetki Photor Mk IV (page does not exist)")" Missing GripType
-671. "[Zetki Photor Mk IV](/w/Zetki_Photor_Mk_IV?action=edit&redlink=1 "Zetki Photor Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-672. "[Zetki Pulsar Mk I](/w/Zetki_Pulsar_Mk_I "Zetki Pulsar Mk I")" Missing GripType
-673. "[Zetki Pulsar Mk I](/w/Zetki_Pulsar_Mk_I "Zetki Pulsar Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-674. "[Zetki Pulsar Mk II](/w/Zetki_Pulsar_Mk_II "Zetki Pulsar Mk II")" Missing GripType
-675. "[Zetki Pulsar Mk II](/w/Zetki_Pulsar_Mk_II "Zetki Pulsar Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-676. "[Zetki Pulsar Mk III](/w/Zetki_Pulsar_Mk_III "Zetki Pulsar Mk III")" Missing GripType
-677. "[Zetki Pulsar Mk III](/w/Zetki_Pulsar_Mk_III "Zetki Pulsar Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-678. "[Zetki Pulsar Mk IV](/w/Zetki_Pulsar_Mk_IV?action=edit&redlink=1 "Zetki Pulsar Mk IV (page does not exist)")" Missing GripType
-679. "[Zetki Pulsar Mk IV](/w/Zetki_Pulsar_Mk_IV?action=edit&redlink=1 "Zetki Pulsar Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-680. "[Zetki Talyn Mk I](/w/Zetki_Talyn_Mk_I "Zetki Talyn Mk I")" Missing GripType
-681. "[Zetki Talyn Mk I](/w/Zetki_Talyn_Mk_I "Zetki Talyn Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-682. "[Zetki Talyn Mk II](/w/Zetki_Talyn_Mk_II "Zetki Talyn Mk II")" Missing GripType
-683. "[Zetki Talyn Mk II](/w/Zetki_Talyn_Mk_II "Zetki Talyn Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-684. "[Zetki Talyn Mk III](/w/Zetki_Talyn_Mk_III "Zetki Talyn Mk III")" Missing GripType
-685. "[Zetki Talyn Mk III](/w/Zetki_Talyn_Mk_III "Zetki Talyn Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-686. "[Zetki Talyn Mk IV](/w/Zetki_Talyn_Mk_IV?action=edit&redlink=1 "Zetki Talyn Mk IV (page does not exist)")" Missing GripType
-687. "[Zetki Talyn Mk IV](/w/Zetki_Talyn_Mk_IV?action=edit&redlink=1 "Zetki Talyn Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-688. "[Zetki Vort Mk I](/w/Zetki_Vort_Mk_I "Zetki Vort Mk I")" Missing GripType
-689. "[Zetki Vort Mk I](/w/Zetki_Vort_Mk_I "Zetki Vort Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-690. "[Zetki Vort Mk II](/w/Zetki_Vort_Mk_II "Zetki Vort Mk II")" Missing GripType
-691. "[Zetki Vort Mk II](/w/Zetki_Vort_Mk_II "Zetki Vort Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-692. "[Zetki Vort Mk III](/w/Zetki_Vort_Mk_III "Zetki Vort Mk III")" Missing GripType
-693. "[Zetki Vort Mk III](/w/Zetki_Vort_Mk_III "Zetki Vort Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-694. "[Zetki Vort Mk IV](/w/Zetki_Vort_Mk_IV?action=edit&redlink=1 "Zetki Vort Mk IV (page does not exist)")" Missing GripType
-695. "[Zetki Vort Mk IV](/w/Zetki_Vort_Mk_IV?action=edit&redlink=1 "Zetki Vort Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+276. "[Mandonel (Atmosphere)](/w/Mandonel_(Atmosphere)?action=edit&redlink=1 "Mandonel (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Mandonel.png
+277. "[Mausolon](/w/Mausolon "Mausolon")" AmmoPickup must be a value greater than or equal to 0
+278. "[Mausolon (Atmosphere)](/w/Mausolon_(Atmosphere)?action=edit&redlink=1 "Mausolon (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Mausolon.png
+279. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
+280. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
+281. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Missing GripType
+282. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+283. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Magazine must be a value above 0
+284. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Missing reload time or reload time has to be above 0
+285. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Missing trigger type of weapon
+286. "[Milati](/w/Milati "Milati")" Missing GripType
+287. "[Milati](/w/Milati "Milati")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
+288. "[Milati Mk I](/w/Milati_Mk_I "Milati Mk I")" Missing GripType
+289. "[Milati Mk I](/w/Milati_Mk_I "Milati Mk I")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
+290. "[Milati Mk II](/w/Milati_Mk_II "Milati Mk II")" Missing GripType
+291. "[Milati Mk II](/w/Milati_Mk_II "Milati Mk II")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
+292. "[Milati Mk III](/w/Milati_Mk_III "Milati Mk III")" Missing GripType
+293. "[Milati Mk III](/w/Milati_Mk_III "Milati Mk III")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
+294. "[Mk1-Braton](/w/Mk1-Braton "Mk1-Braton")" Image should be in the form of "WeaponName.png"; current value: Braton.png
+295. "[Mk1-Furis](/w/Mk1-Furis "Mk1-Furis")" Image should be in the form of "WeaponName.png"; current value: Furis.png
+296. "[Mk1-Kunai](/w/Mk1-Kunai "Mk1-Kunai")" Image should be in the form of "WeaponName.png"; current value: Kunai.png
+297. "[Mk1-Paris](/w/Mk1-Paris "Mk1-Paris")" Image should be in the form of "WeaponName.png"; current value: Paris.png
+298. "[Mk1-Strun](/w/Mk1-Strun "Mk1-Strun")" Image should be in the form of "WeaponName.png"; current value: Strun.png
+299. "[Morgha](/w/Morgha "Morgha")" AmmoPickup must be a value greater than or equal to 0
+300. "[Morgha (Atmosphere)](/w/Morgha_(Atmosphere)?action=edit&redlink=1 "Morgha (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Morgha.png
+301. "[Mote Amp](/w/Mote_Amp "Mote Amp")" AmmoPickup must be a value greater than or equal to 0
+302. "[Mote Amp](/w/Mote_Amp "Mote Amp")" Missing GripType
+303. "[Multron](/w/Multron "Multron")" AmmoPickup must be a value greater than or equal to 0
+304. "[Multron](/w/Multron "Multron")" Missing GripType
+305. "[Noodletron](/w/Noodletron "Noodletron")" AmmoPickup must be a value greater than or equal to 0
+306. "[Noodletron](/w/Noodletron "Noodletron")" Missing GripType
+307. "[Noodletron](/w/Noodletron "Noodletron")" Missing InternalName
+308. "[Noodletron](/w/Noodletron "Noodletron")" Magazine must be a value above 0
+309. "[Noodletron](/w/Noodletron "Noodletron")" Missing reload time or reload time has to be above 0
+310. "[Orvius](/w/Orvius "Orvius")" Heavy attack must be greater than 0
+311. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
+312. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
+313. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Missing GripType
+314. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+315. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Magazine must be a value above 0
+316. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Missing reload time or reload time has to be above 0
+317. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Missing trigger type of weapon
+318. "[Parazon](/w/Parazon "Parazon")" AmmoMax must be a value greater than or equal to 0
+319. "[Parazon](/w/Parazon "Parazon")" AmmoPickup must be a value greater than or equal to 0
+320. "[Parazon](/w/Parazon "Parazon")" Missing GripType
+321. "[Parazon](/w/Parazon "Parazon")" Magazine must be a value above 0
+322. "[Parazon](/w/Parazon "Parazon")" Missing reload time or reload time has to be above 0
+323. "[Parazon](/w/Parazon "Parazon")" Missing trigger type of weapon
+324. "[Pathocyst](/w/Pathocyst "Pathocyst")" Heavy attack must be greater than 0
+325. "[Pencha Scaffold](/w/Pencha_Scaffold "Pencha Scaffold")" AmmoPickup must be a value greater than or equal to 0
+326. "[Pencha Scaffold](/w/Pencha_Scaffold "Pencha Scaffold")" Missing GripType
+327. "[Phaedra](/w/Phaedra "Phaedra")" AmmoPickup must be a value greater than or equal to 0
+328. "[Phaedra (Atmosphere)](/w/Phaedra_(Atmosphere)?action=edit&redlink=1 "Phaedra (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Phaedra.png
+329. "[Phahd Scaffold](/w/Phahd_Scaffold "Phahd Scaffold")" AmmoPickup must be a value greater than or equal to 0
+330. "[Phahd Scaffold](/w/Phahd_Scaffold "Phahd Scaffold")" Missing GripType
+331. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
+332. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
+333. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Missing GripType
+334. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+335. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Magazine must be a value above 0
+336. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Missing reload time or reload time has to be above 0
+337. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Missing trigger type of weapon
+338. "[Photor](/w/Photor "Photor")" Missing GripType
+339. "[Photor](/w/Photor "Photor")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+340. "[Photor Mk I](/w/Photor_Mk_I "Photor Mk I")" Missing GripType
+341. "[Photor Mk I](/w/Photor_Mk_I "Photor Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+342. "[Photor Mk II](/w/Photor_Mk_II "Photor Mk II")" Missing GripType
+343. "[Photor Mk II](/w/Photor_Mk_II "Photor Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+344. "[Photor Mk III](/w/Photor_Mk_III "Photor Mk III")" Missing GripType
+345. "[Photor Mk III](/w/Photor_Mk_III "Photor Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+346. "[Prime Laser Rifle](/w/Prime_Laser_Rifle "Prime Laser Rifle")" AmmoPickup must be a value greater than or equal to 0
+347. "[Prime Laser Rifle](/w/Prime_Laser_Rifle "Prime Laser Rifle")" Missing GripType
+348. "[Prisma Burst Laser](/w/Prisma_Burst_Laser "Prisma Burst Laser")" AmmoPickup must be a value greater than or equal to 0
+349. "[Prisma Burst Laser](/w/Prisma_Burst_Laser "Prisma Burst Laser")" Missing GripType
+350. "[Prisma Dual Decurions](/w/Prisma_Dual_Decurions "Prisma Dual Decurions")" AmmoPickup must be a value greater than or equal to 0
+351. "[Prisma Dual Decurions (Atmosphere)](/w/Prisma_Dual_Decurions_(Atmosphere)?action=edit&redlink=1 "Prisma Dual Decurions (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: PrismaDualDecurions.png
+352. "[Propa Scaffold](/w/Propa_Scaffold "Propa Scaffold")" AmmoPickup must be a value greater than or equal to 0
+353. "[Propa Scaffold](/w/Propa_Scaffold "Propa Scaffold")" Missing GripType
+354. "[Pugil](/w/Pugil "Pugil")" AmmoMax must be a value greater than or equal to 0
+355. "[Pugil](/w/Pugil "Pugil")" AmmoPickup must be a value greater than or equal to 0
+356. "[Pugil](/w/Pugil "Pugil")" Missing GripType
+357. "[Pugil](/w/Pugil "Pugil")" Missing InternalName
+358. "[Pugil](/w/Pugil "Pugil")" Magazine must be a value above 0
+359. "[Pugil](/w/Pugil "Pugil")" Missing reload time or reload time has to be above 0
+360. "[Pugil](/w/Pugil "Pugil")" Missing trigger type of weapon
+361. "[Pulsar](/w/Pulsar "Pulsar")" Missing GripType
+362. "[Pulsar](/w/Pulsar "Pulsar")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+363. "[Pulsar Mk I](/w/Pulsar_Mk_I "Pulsar Mk I")" Missing GripType
+364. "[Pulsar Mk I](/w/Pulsar_Mk_I "Pulsar Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+365. "[Pulsar Mk II](/w/Pulsar_Mk_II "Pulsar Mk II")" Missing GripType
+366. "[Pulsar Mk II](/w/Pulsar_Mk_II "Pulsar Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+367. "[Pulsar Mk III](/w/Pulsar_Mk_III "Pulsar Mk III")" Missing GripType
+368. "[Pulsar Mk III](/w/Pulsar_Mk_III "Pulsar Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+369. "[Rahn Prism](/w/Rahn_Prism "Rahn Prism")" AmmoPickup must be a value greater than or equal to 0
+370. "[Rahn Prism](/w/Rahn_Prism "Rahn Prism")" Missing GripType
+371. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
+372. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
+373. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Missing GripType
+374. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+375. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Magazine must be a value above 0
+376. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Missing reload time or reload time has to be above 0
+377. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Missing trigger type of weapon
+378. "[Rampart](/w/Rampart "Rampart")" AmmoPickup must be a value greater than or equal to 0
+379. "[Rampart](/w/Rampart "Rampart")" Disposition must be between 0.5-1.55; default should be 0.5
+380. "[Rampart](/w/Rampart "Rampart")" Missing GripType
+381. "[Rampart](/w/Rampart "Rampart")" Missing InternalName
+382. "[Rampart](/w/Rampart "Rampart")" Missing mastery rank unlock and mastery has to between 0 and 17 inclusive
+383. "[Raplak Prism](/w/Raplak_Prism "Raplak Prism")" AmmoPickup must be a value greater than or equal to 0
+384. "[Raplak Prism](/w/Raplak_Prism "Raplak Prism")" Missing GripType
+385. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Missing GripType
+386. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Image should be in the form of "WeaponName.png"; current value: Rattleguts.png
+387. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Magazine must be a value above 0
+388. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Missing reload time or reload time has to be above 0
+389. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Missing GripType
+390. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Rattleguts.png
+391. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Magazine must be a value above 0
+392. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Missing reload time or reload time has to be above 0
+393. "[Razorflies](/w/Razorflies "Razorflies")" AmmoMax must be a value greater than or equal to 0
+394. "[Razorflies](/w/Razorflies "Razorflies")" AmmoPickup must be a value greater than or equal to 0
+395. "[Razorflies](/w/Razorflies "Razorflies")" Missing GripType
+396. "[Razorflies](/w/Razorflies "Razorflies")" Image should be in the form of "WeaponName.png"; current value: Razorfly.png
+397. "[Razorflies](/w/Razorflies "Razorflies")" Magazine must be a value above 0
+398. "[Razorflies](/w/Razorflies "Razorflies")" Missing reload time or reload time has to be above 0
+399. "[Razorflies](/w/Razorflies "Razorflies")" Missing trigger type of weapon
+400. "[Sagek Prime](/w/Sagek_Prime "Sagek Prime")" Missing GripType
+401. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
+402. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
+403. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Missing GripType
+404. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+405. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Magazine must be a value above 0
+406. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Missing reload time or reload time has to be above 0
+407. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Missing trigger type of weapon
+408. "[Shraksun Scaffold](/w/Shraksun_Scaffold "Shraksun Scaffold")" AmmoPickup must be a value greater than or equal to 0
+409. "[Shraksun Scaffold](/w/Shraksun_Scaffold "Shraksun Scaffold")" Missing GripType
+410. "[Shwaak Prism](/w/Shwaak_Prism "Shwaak Prism")" AmmoPickup must be a value greater than or equal to 0
+411. "[Shwaak Prism](/w/Shwaak_Prism "Shwaak Prism")" Missing GripType
+412. "[Sirocco](/w/Sirocco "Sirocco")" AmmoPickup must be a value greater than or equal to 0
+413. "[Sirocco](/w/Sirocco "Sirocco")" Missing GripType
+414. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
+415. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
+416. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Missing GripType
+417. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+418. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Magazine must be a value above 0
+419. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Missing reload time or reload time has to be above 0
+420. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Missing trigger type of weapon
+421. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" AmmoMax must be a value greater than or equal to 0
+422. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" AmmoPickup must be a value greater than or equal to 0
+423. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Missing GripType
+424. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+425. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Magazine must be a value above 0
+426. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Missing reload time or reload time has to be above 0
+427. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Missing trigger type of weapon
+428. "[Soaktron](/w/Soaktron "Soaktron")" AmmoPickup must be a value greater than or equal to 0
+429. "[Soaktron](/w/Soaktron "Soaktron")" Missing GripType
+430. "[Soaktron](/w/Soaktron "Soaktron")" Missing InternalName
+431. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Missing GripType
+432. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Image should be in the form of "WeaponName.png"; current value: Sporelacer.png
+433. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Magazine must be a value above 0
+434. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Missing reload time or reload time has to be above 0
+435. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Missing GripType
+436. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Sporelacer.png
+437. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Magazine must be a value above 0
+438. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Missing reload time or reload time has to be above 0
+439. "[Stinger](/w/Stinger "Stinger")" AmmoPickup must be a value greater than or equal to 0
+440. "[Stinger](/w/Stinger "Stinger")" Missing GripType
+441. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
+442. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
+443. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Missing GripType
+444. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+445. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Magazine must be a value above 0
+446. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Missing reload time or reload time has to be above 0
+447. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Missing trigger type of weapon
+448. "[Sweeper](/w/Sweeper "Sweeper")" AmmoPickup must be a value greater than or equal to 0
+449. "[Sweeper](/w/Sweeper "Sweeper")" Missing GripType
+450. "[Sweeper Prime](/w/Sweeper_Prime "Sweeper Prime")" AmmoPickup must be a value greater than or equal to 0
+451. "[Sweeper Prime](/w/Sweeper_Prime "Sweeper Prime")" Missing GripType
+452. "[Talyn](/w/Talyn "Talyn")" Missing GripType
+453. "[Talyn](/w/Talyn "Talyn")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+454. "[Talyn Mk I](/w/Talyn_Mk_I "Talyn Mk I")" Missing GripType
+455. "[Talyn Mk I](/w/Talyn_Mk_I "Talyn Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+456. "[Talyn Mk II](/w/Talyn_Mk_II "Talyn Mk II")" Missing GripType
+457. "[Talyn Mk II](/w/Talyn_Mk_II "Talyn Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+458. "[Talyn Mk III](/w/Talyn_Mk_III "Talyn Mk III")" Missing GripType
+459. "[Talyn Mk III](/w/Talyn_Mk_III "Talyn Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+460. "[Tazicor](/w/Tazicor "Tazicor")" AmmoPickup must be a value greater than or equal to 0
+461. "[Tazicor](/w/Tazicor "Tazicor")" Missing GripType
+462. "[Thermian RPG](/w/Thermian_RPG "Thermian RPG")" Disposition must be between 0.5-1.55; default should be 0.5
+463. "[Thermian RPG](/w/Thermian_RPG "Thermian RPG")" Missing GripType
+464. "[Thermian RPG](/w/Thermian_RPG "Thermian RPG")" Missing mastery rank unlock and mastery has to between 0 and 17 inclusive
+465. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Missing GripType
+466. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Image should be in the form of "WeaponName.png"; current value: Tombfinger.png
+467. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Magazine must be a value above 0
+468. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Missing reload time or reload time has to be above 0
+469. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Missing GripType
+470. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Tombfinger.png
+471. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Magazine must be a value above 0
+472. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Missing reload time or reload time has to be above 0
+473. "[Tunguska Cannon](/w/Tunguska_Cannon "Tunguska Cannon")" Missing GripType
+474. "[Tycho Seeker](/w/Tycho_Seeker "Tycho Seeker")" Missing GripType
+475. "[Tycho Seeker](/w/Tycho_Seeker "Tycho Seeker")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
+476. "[Tycho Seeker Mk I](/w/Tycho_Seeker_Mk_I "Tycho Seeker Mk I")" Missing GripType
+477. "[Tycho Seeker Mk I](/w/Tycho_Seeker_Mk_I "Tycho Seeker Mk I")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
+478. "[Tycho Seeker Mk II](/w/Tycho_Seeker_Mk_II "Tycho Seeker Mk II")" Missing GripType
+479. "[Tycho Seeker Mk II](/w/Tycho_Seeker_Mk_II "Tycho Seeker Mk II")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
+480. "[Tycho Seeker Mk III](/w/Tycho_Seeker_Mk_III "Tycho Seeker Mk III")" Missing GripType
+481. "[Tycho Seeker Mk III](/w/Tycho_Seeker_Mk_III "Tycho Seeker Mk III")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
+482. "[Unarmed](/w/Unarmed "Unarmed")" AmmoMax must be a value greater than or equal to 0
+483. "[Unarmed](/w/Unarmed "Unarmed")" AmmoPickup must be a value greater than or equal to 0
+484. "[Unarmed](/w/Unarmed "Unarmed")" Missing GripType
+485. "[Unarmed](/w/Unarmed "Unarmed")" Image should be in the form of "WeaponName.png"; current value: Blank.png
+486. "[Unarmed](/w/Unarmed "Unarmed")" Missing InternalName
+487. "[Unarmed](/w/Unarmed "Unarmed")" Magazine must be a value above 0
+488. "[Unarmed](/w/Unarmed "Unarmed")" Missing reload time or reload time has to be above 0
+489. "[Unarmed](/w/Unarmed "Unarmed")" Missing trigger type of weapon
+490. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
+491. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
+492. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Missing GripType
+493. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+494. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Magazine must be a value above 0
+495. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Missing reload time or reload time has to be above 0
+496. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Missing trigger type of weapon
+497. "[Velocitus](/w/Velocitus "Velocitus")" AmmoPickup must be a value greater than or equal to 0
+498. "[Velocitus (Atmosphere)](/w/Velocitus_(Atmosphere)?action=edit&redlink=1 "Velocitus (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Velocitus.png
+499. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
+500. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
+501. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Missing GripType
+502. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+503. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Magazine must be a value above 0
+504. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Missing reload time or reload time has to be above 0
+505. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Missing trigger type of weapon
+506. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
+507. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
+508. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Missing GripType
+509. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+510. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Magazine must be a value above 0
+511. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Missing reload time or reload time has to be above 0
+512. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Missing trigger type of weapon
+513. "[Verglas](/w/Verglas "Verglas")" AmmoPickup must be a value greater than or equal to 0
+514. "[Verglas](/w/Verglas "Verglas")" Missing GripType
+515. "[Verglas Prime](/w/Verglas_Prime "Verglas Prime")" AmmoPickup must be a value greater than or equal to 0
+516. "[Verglas Prime](/w/Verglas_Prime "Verglas Prime")" Missing GripType
+517. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Missing GripType
+518. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Image should be in the form of "WeaponName.png"; current value: Vermisplicer.png
+519. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Magazine must be a value above 0
+520. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Missing reload time or reload time has to be above 0
+521. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Missing GripType
+522. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Vermisplicer.png
+523. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Magazine must be a value above 0
+524. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Missing reload time or reload time has to be above 0
+525. "[Vidar Apoc Mk I](/w/Vidar_Apoc_Mk_I "Vidar Apoc Mk I")" Missing GripType
+526. "[Vidar Apoc Mk I](/w/Vidar_Apoc_Mk_I "Vidar Apoc Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
+527. "[Vidar Apoc Mk II](/w/Vidar_Apoc_Mk_II "Vidar Apoc Mk II")" Missing GripType
+528. "[Vidar Apoc Mk II](/w/Vidar_Apoc_Mk_II "Vidar Apoc Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
+529. "[Vidar Apoc Mk III](/w/Vidar_Apoc_Mk_III "Vidar Apoc Mk III")" Missing GripType
+530. "[Vidar Apoc Mk III](/w/Vidar_Apoc_Mk_III "Vidar Apoc Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
+531. "[Vidar Apoc Mk IV](/w/Vidar_Apoc_Mk_IV?action=edit&redlink=1 "Vidar Apoc Mk IV (page does not exist)")" Missing GripType
+532. "[Vidar Apoc Mk IV](/w/Vidar_Apoc_Mk_IV?action=edit&redlink=1 "Vidar Apoc Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
+533. "[Vidar Carcinnox Mk I](/w/Vidar_Carcinnox_Mk_I "Vidar Carcinnox Mk I")" Missing GripType
+534. "[Vidar Carcinnox Mk I](/w/Vidar_Carcinnox_Mk_I "Vidar Carcinnox Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
+535. "[Vidar Carcinnox Mk II](/w/Vidar_Carcinnox_Mk_II "Vidar Carcinnox Mk II")" Missing GripType
+536. "[Vidar Carcinnox Mk II](/w/Vidar_Carcinnox_Mk_II "Vidar Carcinnox Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
+537. "[Vidar Carcinnox Mk III](/w/Vidar_Carcinnox_Mk_III "Vidar Carcinnox Mk III")" Missing GripType
+538. "[Vidar Carcinnox Mk III](/w/Vidar_Carcinnox_Mk_III "Vidar Carcinnox Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
+539. "[Vidar Carcinnox Mk IV](/w/Vidar_Carcinnox_Mk_IV?action=edit&redlink=1 "Vidar Carcinnox Mk IV (page does not exist)")" Missing GripType
+540. "[Vidar Carcinnox Mk IV](/w/Vidar_Carcinnox_Mk_IV?action=edit&redlink=1 "Vidar Carcinnox Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
+541. "[Vidar Cryophon Mk I](/w/Vidar_Cryophon_Mk_I "Vidar Cryophon Mk I")" Missing GripType
+542. "[Vidar Cryophon Mk I](/w/Vidar_Cryophon_Mk_I "Vidar Cryophon Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
+543. "[Vidar Cryophon Mk II](/w/Vidar_Cryophon_Mk_II "Vidar Cryophon Mk II")" Missing GripType
+544. "[Vidar Cryophon Mk II](/w/Vidar_Cryophon_Mk_II "Vidar Cryophon Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
+545. "[Vidar Cryophon Mk III](/w/Vidar_Cryophon_Mk_III "Vidar Cryophon Mk III")" Missing GripType
+546. "[Vidar Cryophon Mk III](/w/Vidar_Cryophon_Mk_III "Vidar Cryophon Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
+547. "[Vidar Cryophon Mk IV](/w/Vidar_Cryophon_Mk_IV?action=edit&redlink=1 "Vidar Cryophon Mk IV (page does not exist)")" Missing GripType
+548. "[Vidar Cryophon Mk IV](/w/Vidar_Cryophon_Mk_IV?action=edit&redlink=1 "Vidar Cryophon Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
+549. "[Vidar Glazio Mk I](/w/Vidar_Glazio_Mk_I "Vidar Glazio Mk I")" Missing GripType
+550. "[Vidar Glazio Mk I](/w/Vidar_Glazio_Mk_I "Vidar Glazio Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
+551. "[Vidar Glazio Mk II](/w/Vidar_Glazio_Mk_II "Vidar Glazio Mk II")" Missing GripType
+552. "[Vidar Glazio Mk II](/w/Vidar_Glazio_Mk_II "Vidar Glazio Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
+553. "[Vidar Glazio Mk III](/w/Vidar_Glazio_Mk_III "Vidar Glazio Mk III")" Missing GripType
+554. "[Vidar Glazio Mk III](/w/Vidar_Glazio_Mk_III "Vidar Glazio Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
+555. "[Vidar Glazio Mk IV](/w/Vidar_Glazio_Mk_IV?action=edit&redlink=1 "Vidar Glazio Mk IV (page does not exist)")" Missing GripType
+556. "[Vidar Glazio Mk IV](/w/Vidar_Glazio_Mk_IV?action=edit&redlink=1 "Vidar Glazio Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
+557. "[Vidar Laith Mk I](/w/Vidar_Laith_Mk_I "Vidar Laith Mk I")" Missing GripType
+558. "[Vidar Laith Mk I](/w/Vidar_Laith_Mk_I "Vidar Laith Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
+559. "[Vidar Laith Mk II](/w/Vidar_Laith_Mk_II "Vidar Laith Mk II")" Missing GripType
+560. "[Vidar Laith Mk II](/w/Vidar_Laith_Mk_II "Vidar Laith Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
+561. "[Vidar Laith Mk III](/w/Vidar_Laith_Mk_III "Vidar Laith Mk III")" Missing GripType
+562. "[Vidar Laith Mk III](/w/Vidar_Laith_Mk_III "Vidar Laith Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
+563. "[Vidar Laith Mk IV](/w/Vidar_Laith_Mk_IV?action=edit&redlink=1 "Vidar Laith Mk IV (page does not exist)")" Missing GripType
+564. "[Vidar Laith Mk IV](/w/Vidar_Laith_Mk_IV?action=edit&redlink=1 "Vidar Laith Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
+565. "[Vidar Photor Mk I](/w/Vidar_Photor_Mk_I "Vidar Photor Mk I")" Missing GripType
+566. "[Vidar Photor Mk I](/w/Vidar_Photor_Mk_I "Vidar Photor Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+567. "[Vidar Photor Mk II](/w/Vidar_Photor_Mk_II "Vidar Photor Mk II")" Missing GripType
+568. "[Vidar Photor Mk II](/w/Vidar_Photor_Mk_II "Vidar Photor Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+569. "[Vidar Photor Mk III](/w/Vidar_Photor_Mk_III "Vidar Photor Mk III")" Missing GripType
+570. "[Vidar Photor Mk III](/w/Vidar_Photor_Mk_III "Vidar Photor Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+571. "[Vidar Photor Mk IV](/w/Vidar_Photor_Mk_IV?action=edit&redlink=1 "Vidar Photor Mk IV (page does not exist)")" Missing GripType
+572. "[Vidar Photor Mk IV](/w/Vidar_Photor_Mk_IV?action=edit&redlink=1 "Vidar Photor Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+573. "[Vidar Pulsar Mk I](/w/Vidar_Pulsar_Mk_I "Vidar Pulsar Mk I")" Missing GripType
+574. "[Vidar Pulsar Mk I](/w/Vidar_Pulsar_Mk_I "Vidar Pulsar Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+575. "[Vidar Pulsar Mk II](/w/Vidar_Pulsar_Mk_II "Vidar Pulsar Mk II")" Missing GripType
+576. "[Vidar Pulsar Mk II](/w/Vidar_Pulsar_Mk_II "Vidar Pulsar Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+577. "[Vidar Pulsar Mk III](/w/Vidar_Pulsar_Mk_III "Vidar Pulsar Mk III")" Missing GripType
+578. "[Vidar Pulsar Mk III](/w/Vidar_Pulsar_Mk_III "Vidar Pulsar Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+579. "[Vidar Pulsar Mk IV](/w/Vidar_Pulsar_Mk_IV?action=edit&redlink=1 "Vidar Pulsar Mk IV (page does not exist)")" Missing GripType
+580. "[Vidar Pulsar Mk IV](/w/Vidar_Pulsar_Mk_IV?action=edit&redlink=1 "Vidar Pulsar Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+581. "[Vidar Talyn Mk I](/w/Vidar_Talyn_Mk_I "Vidar Talyn Mk I")" Missing GripType
+582. "[Vidar Talyn Mk I](/w/Vidar_Talyn_Mk_I "Vidar Talyn Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+583. "[Vidar Talyn Mk II](/w/Vidar_Talyn_Mk_II "Vidar Talyn Mk II")" Missing GripType
+584. "[Vidar Talyn Mk II](/w/Vidar_Talyn_Mk_II "Vidar Talyn Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+585. "[Vidar Talyn Mk III](/w/Vidar_Talyn_Mk_III "Vidar Talyn Mk III")" Missing GripType
+586. "[Vidar Talyn Mk III](/w/Vidar_Talyn_Mk_III "Vidar Talyn Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+587. "[Vidar Talyn Mk IV](/w/Vidar_Talyn_Mk_IV?action=edit&redlink=1 "Vidar Talyn Mk IV (page does not exist)")" Missing GripType
+588. "[Vidar Talyn Mk IV](/w/Vidar_Talyn_Mk_IV?action=edit&redlink=1 "Vidar Talyn Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+589. "[Vidar Vort Mk I](/w/Vidar_Vort_Mk_I "Vidar Vort Mk I")" Missing GripType
+590. "[Vidar Vort Mk I](/w/Vidar_Vort_Mk_I "Vidar Vort Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+591. "[Vidar Vort Mk II](/w/Vidar_Vort_Mk_II "Vidar Vort Mk II")" Missing GripType
+592. "[Vidar Vort Mk II](/w/Vidar_Vort_Mk_II "Vidar Vort Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+593. "[Vidar Vort Mk III](/w/Vidar_Vort_Mk_III "Vidar Vort Mk III")" Missing GripType
+594. "[Vidar Vort Mk III](/w/Vidar_Vort_Mk_III "Vidar Vort Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+595. "[Vidar Vort Mk IV](/w/Vidar_Vort_Mk_IV?action=edit&redlink=1 "Vidar Vort Mk IV (page does not exist)")" Missing GripType
+596. "[Vidar Vort Mk IV](/w/Vidar_Vort_Mk_IV?action=edit&redlink=1 "Vidar Vort Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+597. "[Vinquibus (Melee)](/w/Vinquibus_(Melee) "Vinquibus (Melee)")" Block angle must be a value between 0 exclusive and 100 inclusive
+598. "[Vinquibus (Primary)](/w/Vinquibus_(Primary) "Vinquibus (Primary)")" Image should be in the form of "WeaponName.png"; current value: Vinquibus.png
+599. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
+600. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
+601. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Missing GripType
+602. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
+603. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Magazine must be a value above 0
+604. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Missing reload time or reload time has to be above 0
+605. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Missing trigger type of weapon
+606. "[Vondar](/w/Vondar "Vondar")" Missing GripType
+607. "[Vort](/w/Vort "Vort")" Missing GripType
+608. "[Vort](/w/Vort "Vort")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+609. "[Vort Mk I](/w/Vort_Mk_I "Vort Mk I")" Missing GripType
+610. "[Vort Mk I](/w/Vort_Mk_I "Vort Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+611. "[Vort Mk II](/w/Vort_Mk_II "Vort Mk II")" Missing GripType
+612. "[Vort Mk II](/w/Vort_Mk_II "Vort Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+613. "[Vort Mk III](/w/Vort_Mk_III "Vort Mk III")" Missing GripType
+614. "[Vort Mk III](/w/Vort_Mk_III "Vort Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+615. "[Vulcax](/w/Vulcax "Vulcax")" AmmoPickup must be a value greater than or equal to 0
+616. "[Vulcax](/w/Vulcax "Vulcax")" Missing GripType
+617. "[Vulklok](/w/Vulklok "Vulklok")" AmmoPickup must be a value greater than or equal to 0
+618. "[Vulklok](/w/Vulklok "Vulklok")" Missing GripType
+619. "[War](/w/War "War")" Slide attack must be greater than 0
+620. "[War Prime](/w/War_Prime "War Prime")" Slide attack must be greater than 0
+621. "[Xoris](/w/Xoris "Xoris")" Heavy attack must be greater than 0
+622. "[Zetki Apoc Mk I](/w/Zetki_Apoc_Mk_I "Zetki Apoc Mk I")" Missing GripType
+623. "[Zetki Apoc Mk I](/w/Zetki_Apoc_Mk_I "Zetki Apoc Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
+624. "[Zetki Apoc Mk II](/w/Zetki_Apoc_Mk_II "Zetki Apoc Mk II")" Missing GripType
+625. "[Zetki Apoc Mk II](/w/Zetki_Apoc_Mk_II "Zetki Apoc Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
+626. "[Zetki Apoc Mk III](/w/Zetki_Apoc_Mk_III "Zetki Apoc Mk III")" Missing GripType
+627. "[Zetki Apoc Mk III](/w/Zetki_Apoc_Mk_III "Zetki Apoc Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
+628. "[Zetki Apoc Mk IV](/w/Zetki_Apoc_Mk_IV?action=edit&redlink=1 "Zetki Apoc Mk IV (page does not exist)")" Missing GripType
+629. "[Zetki Apoc Mk IV](/w/Zetki_Apoc_Mk_IV?action=edit&redlink=1 "Zetki Apoc Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
+630. "[Zetki Carcinnox Mk I](/w/Zetki_Carcinnox_Mk_I "Zetki Carcinnox Mk I")" Missing GripType
+631. "[Zetki Carcinnox Mk I](/w/Zetki_Carcinnox_Mk_I "Zetki Carcinnox Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
+632. "[Zetki Carcinnox Mk II](/w/Zetki_Carcinnox_Mk_II "Zetki Carcinnox Mk II")" Missing GripType
+633. "[Zetki Carcinnox Mk II](/w/Zetki_Carcinnox_Mk_II "Zetki Carcinnox Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
+634. "[Zetki Carcinnox Mk III](/w/Zetki_Carcinnox_Mk_III "Zetki Carcinnox Mk III")" Missing GripType
+635. "[Zetki Carcinnox Mk III](/w/Zetki_Carcinnox_Mk_III "Zetki Carcinnox Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
+636. "[Zetki Carcinnox Mk IV](/w/Zetki_Carcinnox_Mk_IV?action=edit&redlink=1 "Zetki Carcinnox Mk IV (page does not exist)")" Missing GripType
+637. "[Zetki Carcinnox Mk IV](/w/Zetki_Carcinnox_Mk_IV?action=edit&redlink=1 "Zetki Carcinnox Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
+638. "[Zetki Cryophon Mk I](/w/Zetki_Cryophon_Mk_I "Zetki Cryophon Mk I")" Missing GripType
+639. "[Zetki Cryophon Mk I](/w/Zetki_Cryophon_Mk_I "Zetki Cryophon Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
+640. "[Zetki Cryophon Mk II](/w/Zetki_Cryophon_Mk_II "Zetki Cryophon Mk II")" Missing GripType
+641. "[Zetki Cryophon Mk II](/w/Zetki_Cryophon_Mk_II "Zetki Cryophon Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
+642. "[Zetki Cryophon Mk III](/w/Zetki_Cryophon_Mk_III "Zetki Cryophon Mk III")" Missing GripType
+643. "[Zetki Cryophon Mk III](/w/Zetki_Cryophon_Mk_III "Zetki Cryophon Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
+644. "[Zetki Cryophon Mk IV](/w/Zetki_Cryophon_Mk_IV?action=edit&redlink=1 "Zetki Cryophon Mk IV (page does not exist)")" Missing GripType
+645. "[Zetki Cryophon Mk IV](/w/Zetki_Cryophon_Mk_IV?action=edit&redlink=1 "Zetki Cryophon Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
+646. "[Zetki Glazio Mk I](/w/Zetki_Glazio_Mk_I "Zetki Glazio Mk I")" Missing GripType
+647. "[Zetki Glazio Mk I](/w/Zetki_Glazio_Mk_I "Zetki Glazio Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
+648. "[Zetki Glazio Mk II](/w/Zetki_Glazio_Mk_II "Zetki Glazio Mk II")" Missing GripType
+649. "[Zetki Glazio Mk II](/w/Zetki_Glazio_Mk_II "Zetki Glazio Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
+650. "[Zetki Glazio Mk III](/w/Zetki_Glazio_Mk_III "Zetki Glazio Mk III")" Missing GripType
+651. "[Zetki Glazio Mk III](/w/Zetki_Glazio_Mk_III "Zetki Glazio Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
+652. "[Zetki Glazio Mk IV](/w/Zetki_Glazio_Mk_IV?action=edit&redlink=1 "Zetki Glazio Mk IV (page does not exist)")" Missing GripType
+653. "[Zetki Glazio Mk IV](/w/Zetki_Glazio_Mk_IV?action=edit&redlink=1 "Zetki Glazio Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
+654. "[Zetki Laith Mk I](/w/Zetki_Laith_Mk_I "Zetki Laith Mk I")" Missing GripType
+655. "[Zetki Laith Mk I](/w/Zetki_Laith_Mk_I "Zetki Laith Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
+656. "[Zetki Laith Mk II](/w/Zetki_Laith_Mk_II "Zetki Laith Mk II")" Missing GripType
+657. "[Zetki Laith Mk II](/w/Zetki_Laith_Mk_II "Zetki Laith Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
+658. "[Zetki Laith Mk III](/w/Zetki_Laith_Mk_III "Zetki Laith Mk III")" Missing GripType
+659. "[Zetki Laith Mk III](/w/Zetki_Laith_Mk_III "Zetki Laith Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
+660. "[Zetki Laith Mk IV](/w/Zetki_Laith_Mk_IV?action=edit&redlink=1 "Zetki Laith Mk IV (page does not exist)")" Missing GripType
+661. "[Zetki Laith Mk IV](/w/Zetki_Laith_Mk_IV?action=edit&redlink=1 "Zetki Laith Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
+662. "[Zetki Photor Mk I](/w/Zetki_Photor_Mk_I "Zetki Photor Mk I")" Missing GripType
+663. "[Zetki Photor Mk I](/w/Zetki_Photor_Mk_I "Zetki Photor Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+664. "[Zetki Photor Mk II](/w/Zetki_Photor_Mk_II "Zetki Photor Mk II")" Missing GripType
+665. "[Zetki Photor Mk II](/w/Zetki_Photor_Mk_II "Zetki Photor Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+666. "[Zetki Photor Mk III](/w/Zetki_Photor_Mk_III "Zetki Photor Mk III")" Missing GripType
+667. "[Zetki Photor Mk III](/w/Zetki_Photor_Mk_III "Zetki Photor Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+668. "[Zetki Photor Mk IV](/w/Zetki_Photor_Mk_IV?action=edit&redlink=1 "Zetki Photor Mk IV (page does not exist)")" Missing GripType
+669. "[Zetki Photor Mk IV](/w/Zetki_Photor_Mk_IV?action=edit&redlink=1 "Zetki Photor Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
+670. "[Zetki Pulsar Mk I](/w/Zetki_Pulsar_Mk_I "Zetki Pulsar Mk I")" Missing GripType
+671. "[Zetki Pulsar Mk I](/w/Zetki_Pulsar_Mk_I "Zetki Pulsar Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+672. "[Zetki Pulsar Mk II](/w/Zetki_Pulsar_Mk_II "Zetki Pulsar Mk II")" Missing GripType
+673. "[Zetki Pulsar Mk II](/w/Zetki_Pulsar_Mk_II "Zetki Pulsar Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+674. "[Zetki Pulsar Mk III](/w/Zetki_Pulsar_Mk_III "Zetki Pulsar Mk III")" Missing GripType
+675. "[Zetki Pulsar Mk III](/w/Zetki_Pulsar_Mk_III "Zetki Pulsar Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+676. "[Zetki Pulsar Mk IV](/w/Zetki_Pulsar_Mk_IV?action=edit&redlink=1 "Zetki Pulsar Mk IV (page does not exist)")" Missing GripType
+677. "[Zetki Pulsar Mk IV](/w/Zetki_Pulsar_Mk_IV?action=edit&redlink=1 "Zetki Pulsar Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
+678. "[Zetki Talyn Mk I](/w/Zetki_Talyn_Mk_I "Zetki Talyn Mk I")" Missing GripType
+679. "[Zetki Talyn Mk I](/w/Zetki_Talyn_Mk_I "Zetki Talyn Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+680. "[Zetki Talyn Mk II](/w/Zetki_Talyn_Mk_II "Zetki Talyn Mk II")" Missing GripType
+681. "[Zetki Talyn Mk II](/w/Zetki_Talyn_Mk_II "Zetki Talyn Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+682. "[Zetki Talyn Mk III](/w/Zetki_Talyn_Mk_III "Zetki Talyn Mk III")" Missing GripType
+683. "[Zetki Talyn Mk III](/w/Zetki_Talyn_Mk_III "Zetki Talyn Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+684. "[Zetki Talyn Mk IV](/w/Zetki_Talyn_Mk_IV?action=edit&redlink=1 "Zetki Talyn Mk IV (page does not exist)")" Missing GripType
+685. "[Zetki Talyn Mk IV](/w/Zetki_Talyn_Mk_IV?action=edit&redlink=1 "Zetki Talyn Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
+686. "[Zetki Vort Mk I](/w/Zetki_Vort_Mk_I "Zetki Vort Mk I")" Missing GripType
+687. "[Zetki Vort Mk I](/w/Zetki_Vort_Mk_I "Zetki Vort Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+688. "[Zetki Vort Mk II](/w/Zetki_Vort_Mk_II "Zetki Vort Mk II")" Missing GripType
+689. "[Zetki Vort Mk II](/w/Zetki_Vort_Mk_II "Zetki Vort Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+690. "[Zetki Vort Mk III](/w/Zetki_Vort_Mk_III "Zetki Vort Mk III")" Missing GripType
+691. "[Zetki Vort Mk III](/w/Zetki_Vort_Mk_III "Zetki Vort Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+692. "[Zetki Vort Mk IV](/w/Zetki_Vort_Mk_IV?action=edit&redlink=1 "Zetki Vort Mk IV (page does not exist)")" Missing GripType
+693. "[Zetki Vort Mk IV](/w/Zetki_Vort_Mk_IV?action=edit&redlink=1 "Zetki Vort Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
 
 ## Weapon Data
 
@@ -1459,7 +1457,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2,
 				Damage = { Impact = 298 },
@@ -1474,7 +1471,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2,
 				Damage = { Blast = 447 },
@@ -1615,7 +1611,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.24,
 				CritMultiplier = 2,
-				Damage = { Electricity = 378 },
+				Damage = { Electricity = 390 },
 				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.25,
 				ForcedProcs = { "Lifted" },
@@ -1989,7 +1985,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.32,
 				CritMultiplier = 2.4,
 				Damage = { Slash = 600 },
@@ -2004,7 +1999,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.32,
 				CritMultiplier = 2.4,
 				Damage = { Slash = 900 },
@@ -2043,7 +2037,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Duviri" },
-		WindUp = 0.7,
+		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
 	["Arum Spinosa"] = {
@@ -2095,7 +2089,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.09,
 				CritMultiplier = 1.9,
 				Damage = { Impact = 594 },
@@ -2110,7 +2103,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.09,
 				CritMultiplier = 1.9,
 				Damage = { Blast = 891 },
@@ -2253,11 +2245,11 @@ return {
 				CritChance = 0.34,
 				CritMultiplier = 3,
 				Damage = { Blast = 510 },
-				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.17,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
-				Range = 7,
+				Range = 8,
 				ShotType = "AoE",
 				StatusChance = 0.1 
 			} 
@@ -2395,7 +2387,7 @@ return {
 				CritChance = 0.24,
 				CritMultiplier = 2.6,
 				Damage = { Blast = 528 },
-				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.08,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
@@ -2698,7 +2690,7 @@ return {
 		Family = "Cadus",
 		GripType = "MELEE_ONE_HAND",
 		FollowThrough = 0.5,
-		HeavyAttack = 850,
+		HeavyAttack = 650,
 		Image = "Cadus.png",
 		InternalName = "/Lotus/Weapons/Tenno/Melee/Staff/SingleStaff",
 		Introduced = "30.5",
@@ -2709,7 +2701,7 @@ return {
 		Name = "Cadus",
 		Polarities = { "Vazarin" },
 		SellPrice = 5000,
-		SlideAttack = 170,
+		SlideAttack = 130,
 		Slot = "Melee",
 		StancePolarity = "Unairu",
 		SweepRadius = 0.25,
@@ -2834,7 +2826,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.09,
 				CritMultiplier = 2,
 				Damage = { Impact = 520 },
@@ -2849,7 +2840,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.09,
 				CritMultiplier = 2,
 				Damage = { Blast = 780 },
@@ -2933,7 +2923,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.1,
 				CritMultiplier = 1.5,
 				Damage = { Impact = 280 },
@@ -2948,7 +2937,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.1,
 				CritMultiplier = 2,
 				Damage = { Blast = 420 },
@@ -3020,6 +3008,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Toxin = 333 },
@@ -3033,6 +3022,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Toxin = 666 },
@@ -3063,6 +3053,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
@@ -3077,6 +3068,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
@@ -3165,11 +3157,11 @@ return {
 				CritChance = 0.2,
 				CritMultiplier = 2,
 				Damage = { Electricity = 432 },
-				Falloff = { EndRange = 8, Reduction = 0.5, StartRange = 0 },
+				Falloff = { EndRange = 7, Reduction = 0.5, StartRange = 0 },
 				FireRate = 1.08,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
-				Range = 8,
+				Range = 7,
 				ShotType = "AoE",
 				StatusChance = 0.45 
 			},
@@ -3405,7 +3397,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.3,
 				Damage = { Impact = 570 },
@@ -3420,7 +3411,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.3,
 				Damage = { Blast = 855 },
@@ -3443,7 +3433,7 @@ return {
 		Family = "Caustacyst",
 		GripType = "MELEE_ONE_HAND",
 		FollowThrough = 0.6,
-		HeavyAttack = 1560,
+		HeavyAttack = 1710,
 		Image = "CodaCaustacyst.png",
 		InternalName = "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaCaustacyst/CodaCaustacyst",
 		Introduced = "38.5",
@@ -3455,7 +3445,7 @@ return {
 		Name = "Coda Caustacyst",
 		Polarities = { "Madurai" },
 		SellPrice = 5000,
-		SlideAttack = 520,
+		SlideAttack = 570,
 		Slot = "Melee",
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.2,
@@ -3708,6 +3698,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
 				Damage = { Viral = 405 },
@@ -3721,6 +3712,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.12,
 				CritMultiplier = 2.4,
 				Damage = { Viral = 810 },
@@ -3749,6 +3741,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.24,
 				CritMultiplier = 2.5,
@@ -3763,6 +3756,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.24,
 				CritMultiplier = 2.5,
@@ -3826,7 +3820,7 @@ return {
 		Name = "Coda Pathocyst",
 		Polarities = { "Madurai", "Vazarin" },
 		SellPrice = 5000,
-		SlideAttack = 524,
+		SlideAttack = 540,
 		Slot = "Melee",
 		StancePolarity = "Naramon",
 		SweepRadius = 0.25,
@@ -3864,7 +3858,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
 				Damage = { Blast = 400 },
@@ -3879,7 +3872,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
 				Damage = { Blast = 600 },
@@ -3951,7 +3943,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.30,
 				CritMultiplier = 2.5,
 				Damage = { Blast = 450 },
@@ -3966,7 +3957,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.30,
 				CritMultiplier = 2.5,
 				Damage = { Blast = 675 },
@@ -6117,7 +6107,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.34,
 				CritMultiplier = 2.6,
 				Damage = { Impact = 440 },
@@ -6132,15 +6121,14 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.34,
 				CritMultiplier = 2.6,
 				Damage = { Blast = 660 },
-				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
-				Range = 8,
+				Range = 9,
 				ShotType = "AoE",
 				StatusChance = 0.1 
 			} 
@@ -6179,7 +6167,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Duviri" },
-		WindUp = 0.7,
+		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
 	Ekhein = {
@@ -6771,6 +6759,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.14,
 				CritMultiplier = 1.8,
 				Damage = { Electricity = 345 },
@@ -6784,6 +6773,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.14,
 				CritMultiplier = 1.8,
 				Damage = { Electricity = 690 },
@@ -6814,6 +6804,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.16,
 				CritMultiplier = 2,
@@ -6828,6 +6819,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.16,
 				CritMultiplier = 2,
@@ -6859,7 +6851,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.12,
 				CritMultiplier = 1.6,
-				Damage = { Electricity = 750 },
+				Damage = { Electricity = 690 },
 				Falloff = { EndRange = 6, Reduction = 0.3, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = { "Lifted" },
@@ -7339,7 +7331,7 @@ return {
 				AttackName = "Slam Attack",
 				CritChance = 0.19,
 				CritMultiplier = 2.5,
-				Damage = { Impact = 702 },
+				Damage = { Impact = 468 },
 				Falloff = { EndRange = 8, Reduction = 0.5, StartRange = 0 },
 				FireRate = 1.083,
 				ForcedProcs = { "Impact" },
@@ -7353,7 +7345,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.19,
 				CritMultiplier = 2.5,
-				Damage = { Blast = 1170 },
+				Damage = { Blast = 702 },
 				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.083,
 				ForcedProcs = { "Lifted" },
@@ -7366,7 +7358,7 @@ return {
 		BlockAngle = 60,
 		Class = "Scythe",
 		ComboDur = 5,
-		CompatibilityTags = { "SCYTHE_STANCE" },
+		CompatibilityTags = { "SCYTHES_STANCE" },
 		Conclave = false,
 		Disposition = 1.2,
 		_RetiredDisposition = 0.9,
@@ -7912,6 +7904,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.14,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 190 },
@@ -7925,6 +7918,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.14,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 380 },
@@ -7955,6 +7949,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.16,
 				CritMultiplier = 2.2,
@@ -7969,6 +7964,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.16,
 				CritMultiplier = 2.2,
@@ -8068,6 +8064,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 296 },
@@ -8082,6 +8079,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 592 },
@@ -8112,6 +8110,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
@@ -8126,6 +8125,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
@@ -8439,11 +8439,11 @@ return {
 				CritChance = 0.32,
 				CritMultiplier = 2.4,
 				Damage = { Blast = 720 },
-				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
-				Range = 8,
+				Range = 9,
 				ShotType = "AoE",
 				StatusChance = 0.1 
 			} 
@@ -8648,6 +8648,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 450 },
@@ -8661,6 +8662,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 450 },
@@ -8691,6 +8693,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
@@ -8705,6 +8708,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
@@ -8804,6 +8808,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
 				Damage = { Blast = 329 },
@@ -8817,6 +8822,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
 				Damage = { Blast = 658 },
@@ -8847,6 +8853,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.5,
@@ -8861,6 +8868,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.5,
@@ -8919,7 +8927,7 @@ return {
 		Link = "Halikar Wraith",
 		Mastery = 13,
 		MaxRank = 30,
-		MeleeRange = 1.15,
+		MeleeRange = 1.2,
 		Name = "Halikar Wraith",
 		Polarities = { "Madurai", "Naramon", "Madurai" },
 		SellPrice = 5000,
@@ -9033,7 +9041,7 @@ return {
 				CritChance = 0.3,
 				CritMultiplier = 2.5,
 				Damage = { Heat = 130 },
-				EmbedDelay = 0.4,
+				ExplosionDelay = 0.4,
 				Falloff = { EndRange = 3, Reduction = 0.3, StartRange = 0 },
 				FireRate = 0.917,
 				IsSilent = true,
@@ -9044,7 +9052,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.5,
 				Damage = { Impact = 460 },
@@ -9059,7 +9066,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.5,
 				Damage = { Blast = 690 },
@@ -9489,7 +9495,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2,
 				Damage = { Impact = 720 },
@@ -9504,15 +9509,14 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2,
 				Damage = { Blast = 1080 },
-				Falloff = { EndRange = 6, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
 				FireRate = 0.75,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
-				Range = 6,
+				Range = 7,
 				ShotType = "AoE",
 				StatusChance = 0.1 
 			} 
@@ -10281,6 +10285,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.12,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 126 },
@@ -10294,6 +10299,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.12,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 252 },
@@ -10324,6 +10330,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.14,
 				CritMultiplier = 2.2,
@@ -10338,6 +10345,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.14,
 				CritMultiplier = 2.2,
@@ -10437,6 +10445,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 315 },
@@ -10450,6 +10459,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.12,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 630 },
@@ -10480,6 +10490,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
@@ -10494,6 +10505,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
@@ -11696,7 +11708,7 @@ return {
 				AttackName = "Slam Attack",
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
-				Damage = { Impact = 240 },
+				Damage = { Impact = 422 },
 				Falloff = { EndRange = 8, Reduction = 0.5, StartRange = 0 },
 				FireRate = 1.08,
 				ForcedProcs = { "Impact" },
@@ -11710,7 +11722,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
-				Damage = { Blast = 360 },
+				Damage = { Blast = 633 },
 				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.08,
 				ForcedProcs = { "Lifted" },
@@ -13009,7 +13021,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.16,
 				CritMultiplier = 2,
 				Damage = { Impact = 280 },
@@ -13024,7 +13035,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.16,
 				CritMultiplier = 2,
 				Damage = { Blast = 420 },
@@ -13110,7 +13120,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.6,
 				Damage = { Impact = 368 },
@@ -13125,7 +13134,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.6,
 				Damage = { Blast = 552 },
@@ -13337,6 +13345,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 293 },
@@ -13350,6 +13359,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 586 },
@@ -13379,6 +13389,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
@@ -13393,6 +13404,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
@@ -13578,7 +13590,7 @@ return {
 				CritChance = 0.08,
 				CritMultiplier = 1.5,
 				Damage = { Blast = 450 },
-				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
 				FireRate = 0.917,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
@@ -13714,6 +13726,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.17,
 				CritMultiplier = 2.3,
 				Damage = { Viral = 393 },
@@ -13727,6 +13740,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.17,
 				CritMultiplier = 2.3,
 				Damage = { Viral = 786 },
@@ -13755,6 +13769,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.5,
@@ -13769,6 +13784,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.5,
@@ -14255,7 +14271,7 @@ return {
 		Family = "Machete",
 		GripType = "MELEE_ONE_HAND",
 		FollowThrough = 0.7,
-		HeavyAttack = 756,
+		HeavyAttack = 1158,
 		Image = "PrismaMachete.png",
 		InternalName = "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/PrismaMachete",
 		Introduced = "30.3.5",
@@ -14819,7 +14835,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.3,
 				CritMultiplier = 2,
 				Damage = { Impact = 460 },
@@ -14834,7 +14849,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.3,
 				CritMultiplier = 2,
 				Damage = { Blast = 690 },
@@ -14930,7 +14944,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.35,
 				CritMultiplier = 2.5,
 				Damage = { Impact = 520 },
@@ -14945,7 +14958,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.35,
 				CritMultiplier = 2.5,
 				Damage = { Blast = 780 },
@@ -15262,7 +15274,7 @@ return {
 				StatusChance = 0.1 
 			} 
 		},
-		BlockAngle = 55,
+		BlockAngle = 45,
 		Class = "Gunblade",
 		ComboDur = 5,
 		CompatibilityTags = { "GUNBLADE_STANCE" },
@@ -15354,7 +15366,7 @@ return {
 				StatusChance = 0.1 
 			} 
 		},
-		BlockAngle = 55,
+		BlockAngle = 45,
 		Class = "Gunblade",
 		ComboDur = 5,
 		CompatibilityTags = { "GUNBLADE_STANCE" },
@@ -16920,6 +16932,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Shield Throw Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.28,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 50 },
@@ -17190,7 +17203,7 @@ return {
 		MeleeRange = 2.5,
 		Name = "Skana",
 		SellPrice = 5000,
-		SlideAttack = 75,
+		SlideAttack = 120,
 		Slot = "Melee",
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
@@ -17230,7 +17243,7 @@ return {
 				CritChance = 0.26,
 				CritMultiplier = 2.6,
 				Damage = { Blast = 630 },
-				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
@@ -17430,7 +17443,7 @@ return {
 				AttackName = "Slam Attack",
 				CritChance = 0.16,
 				CritMultiplier = 2.4,
-				Damage = { Toxin = 168 },
+				Damage = { Toxin = 336 },
 				Falloff = { EndRange = 5, Reduction = 0.5, StartRange = 0 },
 				FireRate = 1.36,
 				ForcedProcs = { "Impact" },
@@ -17454,7 +17467,7 @@ return {
 				StatusChance = 0.1 
 			} 
 		},
-		BlockAngle = 60,
+		BlockAngle = 45,
 		Class = "Whip",
 		ComboDur = 5,
 		CompatibilityTags = { "WHIPS_STANCE" },
@@ -17514,7 +17527,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.4,
 				Damage = { Impact = 440 },
@@ -17529,7 +17541,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.4,
 				Damage = { Blast = 660 },
@@ -17621,7 +17632,7 @@ return {
 		_RetiredDisposition = 0.8,
 		Family = "Sun & Moon",
 		GripType = "MELEE_ONE_HAND",
-		FollowThrough = 0.6,
+		FollowThrough = 0.55,
 		HeavyAttack = 1140,
 		Image = "Sun&Moon.png",
 		InternalName = "/Lotus/Types/Friendly/PlayerControllable/Weapons/DuviriDualSwordsWeapon",
@@ -17679,7 +17690,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.22,
 				CritMultiplier = 2,
 				Damage = { Impact = 540 },
@@ -17694,7 +17704,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.2,
 				CritMultiplier = 2,
 				Damage = { Blast = 810 },
@@ -17865,7 +17874,7 @@ return {
 		Link = "Synoid Heliocor",
 		Mastery = 11,
 		MaxRank = 30,
-		MeleeRange = 2.5,
+		MeleeRange = 2.6,
 		Name = "Synoid Heliocor",
 		SellPrice = 5000,
 		SlideAttack = 560,
@@ -17912,7 +17921,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.21,
 				CritMultiplier = 1.9,
-				Damage = { Blast = 522 },
+				Damage = { Blast = 591 },
 				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Lifted" },
@@ -17980,7 +17989,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.16,
 				CritMultiplier = 2,
 				Damage = { Impact = 428 },
@@ -17995,7 +18003,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.16,
 				CritMultiplier = 2,
 				Damage = { Blast = 642 },
@@ -18068,7 +18075,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
 				Damage = { Impact = 460 },
@@ -18083,7 +18089,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
 				Damage = { Blast = 690 },
@@ -18388,7 +18393,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 2,
 				Damage = { Electricity = 520 },
@@ -18403,7 +18407,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 2,
 				Damage = { Electricity = 780 },
@@ -18549,7 +18552,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 1.6,
 				Damage = { Impact = 456 },
@@ -18564,15 +18566,14 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 1.6,
 				Damage = { Blast = 684 },
-				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.08,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
-				Range = 9,
+				Range = 8,
 				ShotType = "AoE",
 				StatusChance = 0.1 
 			} 
@@ -18735,7 +18736,7 @@ return {
 		Family = "Thalys",
 		GripType = "MELEE_ONE_HAND",
 		FollowThrough = 0.4,
-		HeavyAttack = 800,
+		HeavyAttack = 5400,
 		Image = "Thalys.png",
 		InternalName = "/Lotus/Weapons/Tenno/Zariman/Melee/HeavyScythe/ZarimanHeavyScythe/ZarimanHeavyScytheWeapon",
 		Introduced = "39",
@@ -19793,6 +19794,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Energy Wave Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.5,
 				Damage = { Electricity = 2 },
@@ -19974,7 +19976,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.4,
 				CritMultiplier = 3.2,
 				Damage = { Impact = 440 },
@@ -19989,7 +19990,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.34,
 				CritMultiplier = 2.6,
 				Damage = { Blast = 660 },
@@ -20439,7 +20439,7 @@ return {
 				AttackName = "Slam Attack",
 				CritChance = 0.26,
 				CritMultiplier = 3.2,
-				Damage = { Impact = 500 },
+				Damage = { Impact = 540 },
 				Falloff = { EndRange = 8, Reduction = 0.5, StartRange = 0 },
 				FireRate = 0.917,
 				ForcedProcs = { "Impact" },
@@ -20625,6 +20625,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 777 },
@@ -20638,6 +20639,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 1554 },
@@ -20688,7 +20690,7 @@ return {
 		Family = "Wolf Sledge",
 		GripType = "MELEE_ONE_HAND",
 		FollowThrough = 0.4,
-		HeavyAttack = 1036,
+		HeavyAttack = 1554,
 		Image = "WolfSledge.png",
 		InternalName = "/Lotus/Weapons/Tenno/Melee/Hammer/ThrowingHammer",
 		Introduced = "24.3",
@@ -20770,7 +20772,7 @@ return {
 		Name = "Wrath",
 		Polarities = { "Madurai" },
 		SellPrice = 5000,
-		SlideAttack = 500,
+		SlideAttack = 440,
 		Slot = "Melee",
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
@@ -20808,6 +20810,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2.4,
 				Damage = { Electricity = 250 },
@@ -20821,6 +20824,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2.4,
 				Damage = { Electricity = 500 },
@@ -20850,6 +20854,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
@@ -20864,6 +20869,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
@@ -20979,6 +20985,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Disc Explosion",
+				AttackParentIndex = 3,
 				ChargeTime = 1.09,
 				CritChance = 0.1,
 				CritMultiplier = 2,
@@ -21052,7 +21059,7 @@ return {
 		MeleeRange = 2.6,
 		Name = "Zenistar",
 		Polarities = { "Madurai" },
-		SlideAttack = 260,
+		SlideAttack = 596,
 		Slot = "Melee",
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,

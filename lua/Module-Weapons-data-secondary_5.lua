@@ -1,4 +1,3 @@
-
 return {
 	Acrid = {
 		Accuracy = 100,
@@ -982,7 +981,7 @@ return {
 		_TooltipAttackDisplay = 1 
 	},
 	Aksondol = {
-		Accuracy = 23.5,
+		Accuracy = 26.7,
 		AmmoMax = 210,
 		AmmoPickup = 60,
 		AmmoType = "Secondary",
@@ -1800,8 +1799,7 @@ return {
 				Range = 3,
 				ShotSpeed = 80,
 				ShotType = "AoE",
-				StatusChance = 0.1,
-				Trigger = "Burst" 
+				StatusChance = 0.1 
 			},
 			{
 				AttackIndex = 2,
@@ -1839,7 +1837,8 @@ return {
 				Range = 3,
 				ShotSpeed = 80,
 				ShotType = "AoE",
-				StatusChance = 0.1 
+				StatusChance = 0.1,
+				Trigger = "Burst"
 			} 
 		},
 		Class = "Exalted Weapon",
@@ -1887,7 +1886,8 @@ return {
 				PunchThrough = 0,
 				ShotSpeed = 100,
 				ShotType = "Projectile",
-				StatusChance = 0.025 
+				StatusChance = 0.025,
+				Trigger = "Burst"
 			},
 			{
 				AmmoCost = 1,
@@ -1905,7 +1905,8 @@ return {
 				PunchThrough = 0,
 				ShotSpeed = 100,
 				ShotType = "Projectile",
-				StatusChance = 0.1 
+				StatusChance = 0.1,
+				Trigger = "Charge"
 			},
 			{
 				AmmoCost = 1,
@@ -2859,7 +2860,7 @@ return {
 			},
 			{
 				AmmoCost = 1,
-				AttackIndex = 1,
+				AttackIndex = 2,
 				AttackName = "Alt-Fire",
 				BurstDelay = 0.1,
 				BurstReloadDelay = 1,
@@ -2880,8 +2881,9 @@ return {
 			},
 			{
 				AmmoCost = 0,
-				AttackIndex = 1,
+				AttackIndex = 3,
 				AttackName = "Alt-Fire Radial Attack",
+				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 1.8,
 				Damage = { Impact = 50, Puncture = 25, Slash = 25 },
@@ -2938,7 +2940,8 @@ return {
 				PunchThrough = 0,
 				ShotSpeed = 24,
 				ShotType = "Projectile",
-				StatusChance = 0.32 
+				StatusChance = 0.32,
+				Trigger = "Auto"
 			},
 			{
 				AttackIndex = 2,
@@ -3381,7 +3384,7 @@ return {
 		_TooltipAttackDisplay = 1 
 	},
 	["Dual Coda Torxica"] = {
-		Accuracy = 100,
+		Accuracy = 30.8,
 		AmmoMax = 480,
 		AmmoPickup = 60,
 		AmmoType = "Secondary",
@@ -3497,7 +3500,7 @@ return {
 		_TooltipAttackDisplay = 1 
 	},
 	["EFV-8 Mars"] = {
-		Accuracy = 100,
+		Accuracy = 10,
 		AmmoMax = 210,
 		AmmoPickup = 60,
 		AmmoType = "Secondary",
@@ -3573,7 +3576,7 @@ return {
 		MaxRank = 30,
 		Name = "EFV-8 Mars",
 		Polarities = { "Madurai", "Vazarin" },
-		Reload = 1.7,
+		Reload = 1.667,
 		SellPrice = 2500,
 		Slot = "Secondary",
 		Traits = { "Scaldra" },
@@ -3966,7 +3969,8 @@ return {
 				PunchThrough = 0,
 				ShotSpeed = 50,
 				ShotType = "Projectile",
-				StatusChance = 0.29 
+				StatusChance = 0.29,
+				Trigger = "Auto"
 			},
 			{
 				AmmoCost = 3,
@@ -4854,7 +4858,7 @@ return {
 		Image = "KompressaPrime.png",
 		InternalName = "/Lotus/Weapons/Tenno/Pistols/PrimeKompressa/PrimeKompressa",
 		Introduced = "38.6",
-		Link = "Kompressa_Prime",
+		Link = "Kompressa Prime",
 		Magazine = 12,
 		Mastery = 13,
 		MaxRank = 30,
@@ -4960,6 +4964,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Cluster Bombs",
+				AttackParentIndex = 2,
 				CritChance = 0.17,
 				CritMultiplier = 2.3,
 				Damage = { Impact = 75 },
@@ -4981,7 +4986,7 @@ return {
 				Falloff = { EndRange = 3.9, Reduction = 0.4, StartRange = 0 },
 				FireRate = 2,
 				IsSilent = false,
-				Multishot = 1,
+				Multishot = 3,
 				PunchThrough = 0,
 				Range = 3.9,
 				ShotType = "AoE",
@@ -5158,7 +5163,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.29 
+				StatusChance = 0.29,
+				Trigger = "Burst"
 			},
 			{
 				Accuracy = 8.2,
@@ -6364,7 +6370,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Incarnon Form Charge Radial Attack",
-				AttackParentIndex = 2,
+				AttackParentIndex = 3,
 				CritChance = 0.38,
 				CritMultiplier = 3.2,
 				Damage = { Heat = 1100 },
@@ -6426,7 +6432,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.1 
+				StatusChance = 0.1,
+				Trigger = "Semi-Auto"
 			},
 			{
 				Accuracy = 8.2,
@@ -6494,7 +6501,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.24 
+				StatusChance = 0.24,
+				Trigger = "Semi-Auto"
 			},
 			{
 				Accuracy = 8.2,
@@ -6913,7 +6921,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.27 
+				StatusChance = 0.27,
+				Trigger = "Auto"
 			},
 			{
 				Accuracy = 90.9,
@@ -7202,7 +7211,7 @@ return {
 		MaxRank = 30,
 		Name = "Riot-848",
 		Polarities = { "Madurai" },
-		Reload = 1.2,
+		Reload = 1.24,
 		SellPrice = 5000,
 		Slot = "Secondary",
 		Tradable = 0,
@@ -7330,7 +7339,7 @@ return {
 		_TooltipAttackDisplay = 1 
 	},
 	Scyotid = {
-		Accuracy = 100,
+		Accuracy = 50,
 		AmmoMax = 320,
 		AmmoPickup = 80,
 		AmmoType = "Secondary",
@@ -7356,7 +7365,6 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Semi",
-				AttackParentIndex = 1,
 				CritChance = 0.08,
 				CritMultiplier = 2.4,
 				Damage = { Toxin = 40 },
@@ -7368,7 +7376,7 @@ return {
 				PunchThrough = 0,
 				ShotType = "AoE",
 				StatusChance = 0.32,
-				Trigger = "Semi" 
+				Trigger = "Semi-Auto" 
 			} 
 		},
 		Class = "Thrown",
@@ -8174,6 +8182,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Blob Explosion",
+				AttackParentIndex = 1,
 				CritChance = 0.05,
 				CritMultiplier = 1.5,
 				Damage = { Corrosive = 75 },
@@ -8209,6 +8218,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Incarnon Form Blob Explosion",
+				AttackParentIndex = 3,
 				CritChance = 0.15,
 				CritMultiplier = 2,
 				Damage = { Corrosive = 200 },
@@ -8225,6 +8235,7 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Incarnon Form Bounce Explosion",
+				AttackParentIndex = 4,
 				CritChance = 0.15,
 				CritMultiplier = 2,
 				Damage = { Corrosive = 200 },
@@ -8595,7 +8606,7 @@ return {
 		MaxRank = 40,
 		Name = "Tenet Detron",
 		Polarities = {  },
-		Reload = 1.05,
+		Reload = 1,
 		SellPrice = 5000,
 		Slot = "Secondary",
 		Tradable = 3,
@@ -8700,7 +8711,8 @@ return {
 				PunchThrough = 0,
 				Range = 100,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.12 
+				StatusChance = 0.12,
+				Trigger = "Semi-Auto"
 			},
 			{
 				Accuracy = 100,
@@ -8723,7 +8735,8 @@ return {
 				ReloadRate = 20,
 				ShotSpeed = 100,
 				ShotType = "Projectile",
-				StatusChance = 0.2 
+				StatusChance = 0.2,
+				Trigger = "Charge"
 			},
 			{
 				AttackIndex = 3,
@@ -8732,7 +8745,7 @@ return {
 				CritChance = 0.4,
 				CritMultiplier = 3,
 				Damage = { Radiation = 100 },
-				EmbedDelay = 0.8,
+				ExplosionDelay = 0.8,
 				Falloff = { EndRange = 6, Reduction = 0.4, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Ragdoll" },
@@ -9836,13 +9849,14 @@ return {
 				MinSpread = 0,
 				Multishot = 1,
 				PunchThrough = 0,
-				ShotType = "Hitscan",
+				ShotType = "Hit-Scan",
 				StatusChance = 0.4,
 				Trigger = "Charge" 
 			},
 			{
 				AttackIndex = 3,
 				AttackName = "Incarnon Form Radial Attack",
+				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2,
 				Damage = { Heat = 600 },
@@ -9919,13 +9933,14 @@ return {
 				MinSpread = 0,
 				Multishot = 1,
 				PunchThrough = 0,
-				ShotType = "Hitscan",
+				ShotType = "Hit-Scan",
 				StatusChance = 0.4,
 				Trigger = "Charge" 
 			},
 			{
 				AttackIndex = 3,
 				AttackName = "Incarnon Form Radial Attack",
+				AttackParentIndex = 2,
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
 				Damage = { Heat = 700 },

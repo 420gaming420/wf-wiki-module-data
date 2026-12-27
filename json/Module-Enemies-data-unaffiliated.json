@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-19T07:36:27.072Z"
+    "converted_at": "2026-12-27T08:28:34.130Z"
   },
   "_comments": "            -- Introduced = \"?\",\n                -- StatusChance = 0.,\n            -- Multis = { \"?\" },\n            -- Description = \"\",\n            -- InternalName = \"\",\n        -- missing data\n            --Description = \"\",\n\t\t\t--InternalName = \"\",\n\t\t\t--Multis = { \"?\" },\n            -- Health = ?, Armor = ?, Affinity = ?\n            -- Abilities = {},\n            -- Weapons = {},\n            -- Overguard = 0,\n            -- Affinity = 0,\n            -- Multis = {},\n            -- Scans = ?,\n            -- Multis = { \"\" },\n            -- Description = \"?\",\n            -- Introduced = \"\",\n            -- Affinity = ?,\n            -- Armor = 0,\n            -- BaseLevel = ?,\n            -- Multis\t= {},\n            -- ProcResists = {},\n            -- Shield = 0,\n            -- SpawnLevel = ?,\n            -- Health = -1,\n            -- Missions = { \"?\" },\n            -- Type = \"?\",\n            -- Weapons = { \"?\" },\n            -- Planets = { },\n            -- TileSets = { },",
   "Common Avichaea": {
@@ -2631,10 +2631,12 @@
   },
   "Syzygy Light Trencher": {
     "General": {
+      "TileSets": [
+        "Deepmines"
+      ],
       "Description": "A unit that has been exposed to the energy of the Syzygy, wields dual ice-picks and possess a flying charge attack. Explodes upon death.",
       "Link": "Syzygy Light Trencher",
       "Scans": 3,
-      "Introduced": "40",
       "Image": "NokkoInfMeleeHeavy.png",
       "Name": "Syzygy Light Trencher",
       "Faction": "Infested",
@@ -2645,7 +2647,7 @@
         ""
       ],
       "InternalName": "",
-      "Tileset": "Deepmines"
+      "Introduced": "40"
     },
     "Stats": {
       "Multis": [
@@ -2719,10 +2721,12 @@
   },
   "Syzygy Sniper Ranger": {
     "General": {
+      "TileSets": [
+        "Deepmines"
+      ],
       "Description": "A unit that has been exposed to the energy of Syzygy. Deploys turrets and fires deadly shots from afar using it's laser cannon.",
       "Link": "Syzygy Sniper Ranger",
       "Scans": 5,
-      "Introduced": "40",
       "Image": "NokkoInfSniper.png",
       "Name": "Syzygy Sniper Ranger",
       "Faction": "Infested",
@@ -2733,7 +2737,7 @@
         ""
       ],
       "InternalName": "",
-      "Tileset": "Deepmines"
+      "Introduced": "40"
     },
     "Stats": {
       "Multis": [
@@ -2915,10 +2919,12 @@
   },
   "Syzygy Denial Bursa": {
     "General": {
+      "TileSets": [
+        "Deepmines"
+      ],
       "Description": "A Bursa unit that has been exposed to the power of the Syzygy. Corrals it's prey for rapid destruction.",
       "Link": "Syzygy Denial Bursa",
       "Scans": 3,
-      "Introduced": "40",
       "Image": "NokkoInfRiotBipedControl.png",
       "Name": "Syzygy Denial Bursa",
       "Faction": "Infested",
@@ -2929,7 +2935,7 @@
         ""
       ],
       "InternalName": "",
-      "Tileset": "Deepmines"
+      "Introduced": "40"
     },
     "Stats": {
       "Multis": [
@@ -3049,10 +3055,12 @@
   },
   "Syzygy Shockwave Moa": {
     "General": {
+      "TileSets": [
+        "Deepmines"
+      ],
       "Description": "A Moa unit that has been exposed to the energy of the Syzygy. Capable of creating a powerful shockwave by stomping it's foot.",
       "Link": "Syzygy Shockwave Moa",
       "Scans": 5,
-      "Introduced": "40",
       "Image": "NokkoInfRangedLight.png",
       "Name": "Syzygy Shockwave Moa",
       "Faction": "Infested",
@@ -3063,7 +3071,7 @@
         ""
       ],
       "InternalName": "",
-      "Tileset": "Deepmines"
+      "Introduced": "40"
     },
     "Stats": {
       "Multis": [
@@ -3079,10 +3087,12 @@
   },
   "Syzygy Prod Crewman": {
     "General": {
+      "TileSets": [
+        "Deepmines"
+      ],
       "Description": "A seasoned combatant that has been exposed to the energy of the Syzygy. Engages targets with quick strikes from it's shock baton.",
       "Link": "Syzygy Prod Crewman",
       "Scans": 5,
-      "Introduced": "40",
       "Image": "NokkoInfSpaceman.png",
       "Name": "Syzygy Prod Crewman",
       "Faction": "Infested",
@@ -3093,7 +3103,7 @@
         ""
       ],
       "InternalName": "",
-      "Tileset": "Deepmines"
+      "Introduced": "40"
     },
     "Stats": {
       "Multis": [
@@ -3137,10 +3147,12 @@
   },
   "Syzygy Mite Raknoid": {
     "General": {
+      "TileSets": [
+        "Deepmines"
+      ],
       "Description": "A diminutive Raknoid that has been exposed to the energy of the Syzygy. Occasionally lays explosive mushrooms.",
       "Link": "Syzygy Mite Raknoid",
       "Scans": 20,
-      "Introduced": "40",
       "Image": "NokkoInfMini.png",
       "Name": "Syzygy Mite Raknoid",
       "Faction": "Infested",
@@ -3151,7 +3163,7 @@
         ""
       ],
       "InternalName": "",
-      "Tileset": "Deepmines"
+      "Introduced": "40"
     },
     "Stats": {
       "Multis": [
@@ -3196,10 +3208,12 @@
   },
   "Syzygy Attack Drone": {
     "General": {
+      "TileSets": [
+        "Deepmines"
+      ],
       "Description": "An attack drone that has been exposed to the energy of the Syzygy. Deploys a heat-based aerosol befor pummeling targets from range with energy shells.",
       "Link": "Syzygy Attack Drone",
       "Scans": 3,
-      "Introduced": "40",
       "Image": "NokkoInfFlyingAttack.png",
       "Name": "Syzygy Attack Drone",
       "Faction": "Infested",
@@ -3210,7 +3224,7 @@
         ""
       ],
       "InternalName": "",
-      "Tileset": "Deepmines"
+      "Introduced": "40"
     },
     "Stats": {
       "Attacks": [

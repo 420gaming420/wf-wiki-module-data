@@ -1,7 +1,7 @@
 ---
 title: "Module:Codex/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Codex/data"
-wiki_timestamp: "2026-12-20T01:11:54Z"
+wiki_timestamp: "2026-12-26T19:36:02Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -227,12 +227,12 @@ local CodexData = {
         },
         ["Anarch Grineer Trapper Eximus"] = {
             Image = "AnarchGrineerTrapper.png",
-            Name = "Anarch Grineer Trapper",
+            Name = "Anarch Grineer Trapper Eximus",
             Section = "Anarchs"
         },
         ["Anarch Grineer Trapper"] = {
             Image = "AnarchGrineerTrapper.png",
-            Name = "Anarch Grineer Trapper Eximus",
+            Name = "Anarch Grineer Trapper",
             Section = "Anarchs"
         },
         ["Anarch Libritor"] = {
@@ -7817,7 +7817,7 @@ local CodexData = {
         ["Inusitatus Hoard"] = {
             Image = "InusitatusHoard.png",
             Link = "Storage_Container#Reinforced_Storage_Containers",
-            Name = "Inustitatus Hoard",
+            Name = "Inusitatus Hoard",
             Section = "Miscellaneous" 
         },
         ["Iradite Formation"] = {
@@ -7836,7 +7836,7 @@ local CodexData = {
           	Image = "CodexOstronFishKarkina.png", 
           	Link = "Fishing",
           	Name = "Karkina", 
-          	ection = "Miscellaneous" 
+          	Section = "Miscellaneous" 
         },
         ["Khut-Khut"] = { 
           	Image = "CodexOstronFishKhutKhut.png", 
@@ -7922,7 +7922,7 @@ local CodexData = {
             Name = "Mining Machine",
             Section = "Miscellaneous" 
         },
-        ["Mirewinde"] = { 
+        ["Mirewinder"] = { 
          	Image = "CodexCorpusFishMirewinder.png", 
          	Link = "Fishing",
          	Name = "Mirewinder", 

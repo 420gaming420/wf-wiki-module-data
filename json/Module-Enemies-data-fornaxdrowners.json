@@ -4,9 +4,9 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-25T08:45:24.600Z"
+    "converted_at": "2026-12-27T08:28:26.233Z"
   },
-  "_comments": "            -- Affinity = -1,\n            --Scans = 3,\n            -- Health = 10000,\n            -- Armor = 1000,\n            -- InternalName = \"\",\n            -- Health = -1,\n            -- Armor = -1,",
+  "_comments": "            -- Affinity = -1,\n            --Scans = 3,\n            -- InternalName = \"\",\n            -- Health = -1,\n            -- Armor = -1,",
   "Drowner Vomvalyst": {
     "General": {
       "TileSets": [
@@ -300,10 +300,10 @@
       "TileSets": [
         "Fornax"
       ],
-      "Description": "",
+      "Description": "Zef’s drone head is semi-autonomous, only able to go where Zef sends it. It dreams of the day that it might be able to strike out on its own and drop some of its own explosives on its former body.",
       "Link": "Hokra-Zef's Drone",
       "Type": "",
-      "Image": "HokraZefDrone.png",
+      "Image": "HokraZef'sDrone.png",
       "Name": "Hokra-Zef's Drone",
       "Faction": "Fornax Drowners",
       "Planets": [
@@ -316,7 +316,9 @@
       "Introduced": "45"
     },
     "Stats": {
+      "Armor": 1000,
       "BaseLevel": 1,
+      "Health": 5000,
       "Affinity": 200
     }
   },

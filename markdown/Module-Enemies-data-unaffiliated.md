@@ -1,7 +1,7 @@
 ---
 title: "Module:Enemies/data/unaffiliated"
 wiki_url: "https://wiki.warframe.com/w/Module/Enemies/data/unaffiliated"
-wiki_timestamp: "2026-12-18T14:01:02Z"
+wiki_timestamp: "2026-12-26T19:33:51Z"
 ---
 
 Data for [![](/images/thumb/IconWild%28xWhite%29.png/32px-IconWild%28xWhite%29.png?e17ff)](/w/Wild "Wild") [Wild](/w/Wild "Wild") affiliated enemy units. Please also update [Module:Conservation/data](/w/Module:Conservation/data "Module:Conservation/data") with data specific to [Conservation](/w/Conservation "Conservation") for animals.
@@ -3055,7 +3055,7 @@ return {
             Name = "Syzygy Attack Drone",
             Planets = {"Venus"},
             Scans = 3,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3087,7 +3087,7 @@ return {
             Name = "Syzygy Denial Bursa",
             Planets = {"Venus"},
             Scans = 3,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3110,7 +3110,7 @@ return {
             Name = "Syzygy Light Trencher",
             Planets = {"Venus"},
             Scans = 3,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3134,7 +3134,7 @@ return {
             Name = "Syzygy Mite Raknoid",
             Planets = {"Venus"},
             Scans = 20,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3156,7 +3156,7 @@ return {
             Name = "Syzygy Prod Crewman",
             Planets = {"Venus"},
             Scans = 5,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3180,7 +3180,7 @@ return {
             Name = "Syzygy Shockwave Moa",
             Planets = {"Venus"},
             Scans = 5,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3204,7 +3204,7 @@ return {
             Name = "Syzygy Sniper Ranger",
             Planets = {"Venus"},
             Scans = 5,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {

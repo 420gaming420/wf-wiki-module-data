@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-20T07:45:33.547Z"
+    "converted_at": "2026-12-27T08:28:07.799Z"
   },
   "_comments": "--        [\"Captive Virmink\"] = {\n--            Image = \"NokkoCritterRescueTarget.png\",\n--            Name = \"Captive Virmink\",\n--            Section = \"Other\" \n--        },\n--       [\"Corrupted Ancient\"] = {\n--\t        Image = \"OrokinHealingAncientAvatar.png\",\n--          Name = \"Corrupted Ancient\",\n--          Section = \"Orokin\" \n--      },\n--       [\"Deimos Brood Mother\"] = {\n--           Image = \"DiseasedAncient.png\",\n--           Name = \"Deimos Brood Mother\",\n--           Section = \"Infestation\" \n--       },\n--        [\"Hollow Thrax Centurion\"] = {\n--            Image = \"EclipseThraxCenturion.png\",\n--            Name = \"Hollow Thrax Centurion\",\n--            Section = \"Unaffiliated\" \n--        [\"Hostage\"] = {\n--            Image = \"NokkoBaseCitizenRescueTarget.png\",\n--            Name = \"Hostage\",\n--        [\"Juno Geminex MOA (2)\"] = {\n--            Image = \"JunoGeminexMOA.png\",\n--            Caption = \"Duplicate entry\",\n--            Name = \"Juno Geminex MOA\",\n--            Section = \"Corpus\" \n--        [\"Narmer Militant\"] = {\n--            Image = \"NarmerOstronMilitant.png\",\n--            Name = \"Narmer Militant\",\n--            Section = \"Narmer\" \n--        [\"Scrofa Drone\"] = {\n--            Image = \"NokkoDroneDefenseTarget.png\",\n--            Name = \"Scrofa Drone\",\n--        [\"Scrofa Obviator Eximus\"] = {\n--            Image = \"NokkoFlyingNullify.png\",\n--            Name = \"Scrofa Obviator Eximus\",\n--        [\"Trapper Drone\"] = {\n--            Image = \"TrapperDrone.png\",\n--            Name = \"Trapper Drone\",\n--            Section = \"Anarch\" \n--        [\"Trapper Drone Eximus\"] = {\n--            Name = \"Trapper Drone Eximus\",\n--        [\"Miseria Vessel\"] = {\n--            Image = \"MiseriaVessel.png\",\n--            Link = \"Lockers\",\n--            Name = \"Miseria Vessel\",\n--            Section = \"Miscellaneous\" ",
   "Object": {
@@ -72,12 +72,6 @@
       "Image": "IraditeFormation.png",
       "Name": "Iradite Formation",
       "Link": "Iradite"
-    },
-    "Mirewinde": {
-      "Section": "Miscellaneous",
-      "Image": "CodexCorpusFishMirewinder.png",
-      "Name": "Mirewinder",
-      "Link": "Fishing"
     },
     "Forgotten Grineer Storage Container": {
       "Section": "Miscellaneous",
@@ -308,7 +302,7 @@
       "Link": "Mobile Defense"
     },
     "Karkina": {
-      "ection": "Miscellaneous",
+      "Section": "Miscellaneous",
       "Image": "CodexOstronFishKarkina.png",
       "Name": "Karkina",
       "Link": "Fishing"
@@ -359,6 +353,12 @@
       "Image": "MurmurSarcophage.png",
       "Name": "Murmur Sarcophage",
       "Link": "Stela#Murmur Sarcophage"
+    },
+    "Mirewinder": {
+      "Section": "Miscellaneous",
+      "Image": "CodexCorpusFishMirewinder.png",
+      "Name": "Mirewinder",
+      "Link": "Fishing"
     },
     "Abundant Prime Grineer Munitions Box": {
       "Section": "Miscellaneous",
@@ -982,7 +982,7 @@
     "Inusitatus Hoard": {
       "Section": "Miscellaneous",
       "Image": "InusitatusHoard.png",
-      "Name": "Inustitatus Hoard",
+      "Name": "Inusitatus Hoard",
       "Link": "Storage_Container#Reinforced_Storage_Containers"
     },
     "Core Pipe C": {
@@ -2499,7 +2499,7 @@
     },
     "Anarch Grineer Trapper Eximus": {
       "Image": "AnarchGrineerTrapper.png",
-      "Name": "Anarch Grineer Trapper",
+      "Name": "Anarch Grineer Trapper Eximus",
       "Section": "Anarchs"
     },
     "Garv": {
@@ -4611,7 +4611,7 @@
     },
     "Anarch Grineer Trapper": {
       "Image": "AnarchGrineerTrapper.png",
-      "Name": "Anarch Grineer Trapper Eximus",
+      "Name": "Anarch Grineer Trapper",
       "Section": "Anarchs"
     },
     "Vorac Nullifier Crewman": {

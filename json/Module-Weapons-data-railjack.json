@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-10-10T08:14:37.214Z"
+    "converted_at": "2026-12-27T08:29:06.066Z"
   },
   "_comments": "",
   "Vidar Apoc Mk IV": {
@@ -4839,7 +4839,7 @@
     "Image": "TurretLaith.png",
     "_IgnoreInMasteryCount": true,
     "Introduced": "29.10",
-    "InternalName": "/Lotus/Weapons/CrewShip/ShrapnelShotgun/ShrapnelShotgunTierA",
+    "InternalName": "/Lotus/Weapons/CrewShip/ShrapnelShotgun/ShrapnelShotgun",
     "Slot": "Railjack Turret",
     "Accuracy": 20,
     "Trigger": "Auto",
@@ -4871,9 +4871,9 @@
         "PunchThrough": 0,
         "ShotType": "Projectile",
         "Damage": {
-          "Puncture": 52,
-          "Slash": 52,
-          "Impact": 26
+          "Puncture": 28.8,
+          "Slash": 28.8,
+          "Impact": 14.4
         },
         "CritMultiplier": 2
       }

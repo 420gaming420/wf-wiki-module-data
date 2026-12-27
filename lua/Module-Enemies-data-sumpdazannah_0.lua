@@ -16,8 +16,8 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 12500,
-			-- Armor = 100,
+			Health = 12500,
+			Armor = 100,
 			Affinity = 0,
 			BaseLevel = 1,
 		}
@@ -39,9 +39,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 1000,
-			-- Armor = 600,
-			-- Affinity = 500,
+		    Health = 1000,
+			Armor = 600,
+		    Affinity = 500,
 			BaseLevel = 1,
 		}
 	},
@@ -61,9 +61,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 150,
-			-- EximusHealth = 262,
-			-- Armor = 35,
+			Health = 150,
+			EximusHealth = 262,
+			Armor = 35,
 			Affinity = 50,
 			BaseLevel = 1,
 		}
@@ -85,9 +85,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			--Health = 150,
-			--EximusHealth = 262,
-			--Armor = 35,
+			Health = 150,
+			EximusHealth = 262,
+			Armor = 35,
 			Affinity = 50,
 			BaseLevel = 1,
 		}
@@ -108,9 +108,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 325,
-			-- EximusHealth = 357,
-			-- Armor = 150,
+			Health = 325,
+			EximusHealth = 357,
+			Armor = 150,
 			Affinity = 150,
 			BaseLevel = 1,
 		}
@@ -131,9 +131,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 175,
-			-- EximusHealth = 268,
-			-- Armor = 125,
+			Health = 175,
+			EximusHealth = 268,
+			Armor = 125,
 			Affinity = 50,
 			BaseLevel = 1,
 		}
@@ -154,9 +154,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 5000,
-			-- Overguard = 4,
-			-- Armor = 150,
+			Health = 5000,
+			Overguard = 4,
+			Armor = 150,
 			Affinity = 50,
 			BaseLevel = 1,
 		}
@@ -179,10 +179,10 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 250,
-			-- EximusHealth = 262,
-			-- Overguard = 12,
-			-- Armor = 150,
+			Health = 250,
+			EximusHealth = 262,
+			Overguard = 12,
+			Armor = 150,
 			Affinity = 1500,
 			BaseLevel = 1,
 		}
@@ -203,9 +203,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 75,
-			-- EximusHealth = 243,
-			-- Armor = 20,
+		    Health = 75,
+		    EximusHealth = 243,
+			Armor = 20,
 			Affinity = 75,
 			BaseLevel = 1,
 		}
@@ -226,9 +226,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 100,
-			-- EximusHealth = 250,
-			-- Armor = 35,
+			Health = 100,
+			EximusHealth = 250,
+			Armor = 35,
 			Affinity = 50,
 			BaseLevel = 1,
 		}
@@ -250,11 +250,11 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 200,
-			-- EximusHealth = 262,
-			-- Overguard = 4,
-			-- Armor = 150,
-			-- Affinity = 50,
+			Health = 200,
+			EximusHealth = 262,
+			Overguard = 4,
+			Armor = 150,
+			Affinity = 50,
 			BaseLevel = 1,
 		}
 	},
@@ -275,9 +275,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 150,
-			-- EximusHealth = 262,
-			-- Armor = 35,
+			Health = 150,
+			EximusHealth = 262,
+			Armor = 35,
 			Affinity = 50,
 			BaseLevel = 1,
 		}
@@ -298,9 +298,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 325,
-			-- EximusHealth = 357,
-			-- Armor = 150,
+			Health = 325,
+			EximusHealth = 357,
+			Armor = 150,
 			Affinity = 1500,
 			BaseLevel = 1,
 		}
@@ -321,9 +321,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 100,
-			-- EximusHealth = 250,
-			-- Armor = 50,
+			Health = 100,
+			EximusHealth = 250,
+			Armor = 50,
 			Affinity = 75,
 			BaseLevel = 1,
 		}
@@ -345,9 +345,9 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 150,
-			-- EximusHealth = 262,
-			-- Armor = 35,
+			Health = 150,
+			EximusHealth = 262,
+			Armor = 35,
 			Affinity = 1500,
 			BaseLevel = 1,
 		}
@@ -368,8 +368,8 @@ return {
 			Weapons = { "" },
 		},
 		Stats = {
-			-- Health = 250,
-			-- Armor = 150,
+			Health = 250,
+			Armor = 150,
 			Affinity = 50,
 			BaseLevel = 1,
 		}

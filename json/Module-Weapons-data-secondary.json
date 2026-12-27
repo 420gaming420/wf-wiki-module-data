@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-14T17:01:53.193Z"
+    "converted_at": "2026-12-27T08:29:08.701Z"
   },
   "_comments": "\t\t\t\t--Range = 50,",
   "Castanas": {
@@ -1426,7 +1426,7 @@
         "Multishot": 1,
         "AttackIndex": 2,
         "AttackName": "Incarnon Form",
-        "ShotType": "Hitscan",
+        "ShotType": "Hit-Scan",
         "CritMultiplier": 2.4,
         "ChargeTime": 0.6,
         "Accuracy": 100,
@@ -1445,15 +1445,16 @@
       },
       {
         "CritChance": 0.26,
+        "StatusChance": 0.4,
+        "AttackParentIndex": 2,
+        "Range": 6,
+        "FireRate": 1,
+        "Multishot": 1,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.6,
           "StartRange": 0
         },
-        "Range": 6,
-        "FireRate": 1,
-        "Multishot": 1,
-        "StatusChance": 0.4,
         "AttackIndex": 3,
         "AttackName": "Incarnon Form Radial Attack",
         "IsSilent": false,
@@ -1497,10 +1498,11 @@
     "Name": "Quatz",
     "Attacks": [
       {
+        "MinSpread": 2,
         "CritChance": 0.13,
         "StatusChance": 0.27,
         "FireRate": 15,
-        "MinSpread": 2,
+        "Trigger": "Auto",
         "IsSilent": false,
         "Range": 300,
         "AmmoCost": 1,
@@ -2013,10 +2015,11 @@
     "Name": "Pandero Prime",
     "Attacks": [
       {
+        "MinSpread": 0.5,
         "CritChance": 0.3,
         "StatusChance": 0.24,
         "FireRate": 3,
-        "MinSpread": 0.5,
+        "Trigger": "Semi-Auto",
         "IsSilent": false,
         "Range": 300,
         "AmmoCost": 1,
@@ -2189,7 +2192,7 @@
         "CritChance": 0.2,
         "FireRate": 4.1667,
         "BurstReloadDelay": 1,
-        "AttackIndex": 1,
+        "AttackIndex": 2,
         "AttackName": "Alt-Fire",
         "ShotType": "Projectile",
         "CritMultiplier": 1.8,
@@ -2210,20 +2213,21 @@
         }
       },
       {
-        "CritChance": 0.2,
         "StatusChance": 0.4,
-        "IsSilent": false,
-        "MaxSpread": 0.5,
+        "CritChance": 0.2,
         "Falloff": {
           "EndRange": 4,
           "StartRange": 4,
           "Reduction": 0
         },
+        "MinSpread": 12,
+        "IsSilent": false,
+        "AttackParentIndex": 2,
         "Range": 4,
         "AmmoCost": 0,
         "Multishot": 1,
-        "MinSpread": 12,
-        "AttackIndex": 1,
+        "MaxSpread": 0.5,
+        "AttackIndex": 3,
         "AttackName": "Alt-Fire Radial Attack",
         "PunchThrough": 0,
         "ShotType": "AoE",
@@ -2426,7 +2430,7 @@
         "CritChance": 0.38,
         "StatusChance": 0.26,
         "Trigger": "Charge",
-        "AttackParentIndex": 2,
+        "AttackParentIndex": 3,
         "Range": 3,
         "FireRate": 0.25,
         "Multishot": 1,
@@ -2861,14 +2865,14 @@
     "Magazine": 15,
     "Image": "EFV-8Mars.png",
     "_RetiredDisposition": 1.05,
-    "Accuracy": 100,
+    "Accuracy": 10,
     "Trigger": "Semi-Auto / Charge",
     "ExilusPolarity": "Naramon",
     "CompatibilityTags": [
       "PROJECTILE",
       "AOE"
     ],
-    "Reload": 1.7,
+    "Reload": 1.667,
     "AmmoPickup": 60,
     "Link": "EFV-8 Mars",
     "Name": "EFV-8 Mars",
@@ -3612,6 +3616,7 @@
       {
         "CritChance": 0.17,
         "StatusChance": 0.19,
+        "AttackParentIndex": 2,
         "IsSilent": false,
         "FireRate": 2,
         "Multishot": 3,
@@ -3636,7 +3641,7 @@
         "AttackParentIndex": 3,
         "Range": 3.9,
         "FireRate": 2,
-        "Multishot": 1,
+        "Multishot": 3,
         "IsSilent": false,
         "AttackIndex": 4,
         "AttackName": "Cluster Bomb Explosion",
@@ -3680,26 +3685,27 @@
     "Name": "Pandero",
     "Attacks": [
       {
-        "StatusChance": 0.1,
         "CritChance": 0.3,
-        "FireRate": 3,
-        "Accuracy": 16,
-        "MinSpread": 0.5,
-        "IsSilent": false,
         "Range": 300,
-        "AmmoCost": 1,
+        "FireRate": 3,
         "Multishot": 1,
-        "MaxSpread": 12,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
+        "CritMultiplier": 2.8,
+        "Accuracy": 16,
+        "Trigger": "Semi-Auto",
+        "AmmoCost": 1,
+        "MaxSpread": 12,
+        "MinSpread": 0.5,
+        "PunchThrough": 0,
+        "StatusChance": 0.1,
+        "IsSilent": false,
         "Damage": {
           "Puncture": 18,
           "Slash": 36,
           "Impact": 18
-        },
-        "CritMultiplier": 2.8
+        }
       },
       {
         "CritChance": 0.3,
@@ -4127,7 +4133,7 @@
     "Magazine": 8,
     "Image": "Aksondol.png",
     "_RetiredDisposition": 0.5,
-    "Accuracy": 23.5,
+    "Accuracy": 26.7,
     "Trigger": "Semi-Auto",
     "ExilusPolarity": "Naramon",
     "CompatibilityTags": [
@@ -6671,6 +6677,7 @@
         "AttackName": "Normal Attack",
         "ShotType": "Hit-Scan",
         "CritMultiplier": 2.3,
+        "Trigger": "Burst",
         "BurstDelay": 0.03,
         "AmmoCost": 1,
         "MaxSpread": 12,
@@ -7071,7 +7078,7 @@
     "Magazine": 40,
     "Image": "Scyotid.png",
     "_RetiredDisposition": 0.75,
-    "Accuracy": 100,
+    "Accuracy": 50,
     "Trigger": "Auto / Semi",
     "ExilusPolarity": "Naramon",
     "CompatibilityTags": [
@@ -7105,10 +7112,9 @@
       },
       {
         "CritChance": 0.08,
-        "IsSilent": true,
         "StatusChance": 0.32,
-        "Trigger": "Semi",
-        "AttackParentIndex": 1,
+        "Trigger": "Semi-Auto",
+        "IsSilent": true,
         "MaxSpread": 3,
         "FireRate": 1.6,
         "Multishot": 1,
@@ -7183,7 +7189,7 @@
         "Multishot": 1,
         "AttackIndex": 2,
         "AttackName": "Incarnon Form",
-        "ShotType": "Hitscan",
+        "ShotType": "Hit-Scan",
         "CritMultiplier": 2,
         "ChargeTime": 0.6,
         "Accuracy": 100,
@@ -7202,15 +7208,16 @@
       },
       {
         "CritChance": 0.2,
+        "StatusChance": 0.4,
+        "AttackParentIndex": 2,
+        "Range": 6,
+        "FireRate": 1,
+        "Multishot": 1,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.6,
           "StartRange": 0
         },
-        "Range": 6,
-        "FireRate": 1,
-        "Multishot": 1,
-        "StatusChance": 0.4,
         "AttackIndex": 3,
         "AttackName": "Incarnon Form Radial Attack",
         "IsSilent": false,
@@ -7334,7 +7341,7 @@
     ],
     "SellPrice": 5000,
     "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeKompressa/PrimeKompressa",
-    "Link": "Kompressa_Prime",
+    "Link": "Kompressa Prime",
     "AmmoType": "Secondary",
     "Mastery": 13,
     "_RetiredDisposition": 0.6,
@@ -8047,10 +8054,11 @@
     "Name": "Fusilai",
     "Attacks": [
       {
+        "ShotSpeed": 50,
         "CritChance": 0.23,
         "StatusChance": 0.29,
         "FireRate": 2.83,
-        "ShotSpeed": 50,
+        "Trigger": "Auto",
         "IsSilent": true,
         "MinSpread": 0,
         "AmmoCost": 1,
@@ -8921,10 +8929,11 @@
     "IsLichWeapon": true,
     "Attacks": [
       {
+        "MinSpread": 1,
         "CritChance": 0.44,
         "StatusChance": 0.12,
         "FireRate": 3.33,
-        "MinSpread": 1,
+        "Trigger": "Semi-Auto",
         "IsSilent": false,
         "Range": 100,
         "AmmoCost": 1,
@@ -8951,6 +8960,7 @@
         "CritMultiplier": 3,
         "ChargeTime": 0.8,
         "Accuracy": 100,
+        "Trigger": "Charge",
         "IsSilent": false,
         "ShotSpeed": 100,
         "AmmoCost": 10,
@@ -8970,11 +8980,7 @@
       {
         "CritChance": 0.4,
         "StatusChance": 0.5,
-        "Falloff": {
-          "EndRange": 6,
-          "Reduction": 0.4,
-          "StartRange": 0
-        },
+        "ShotType": "AoE",
         "IsSilent": false,
         "AttackParentIndex": 2,
         "Range": 6,
@@ -8985,8 +8991,12 @@
         ],
         "AttackIndex": 3,
         "AttackName": "Alt-Fire AoE",
-        "EmbedDelay": 0.8,
-        "ShotType": "AoE",
+        "Falloff": {
+          "EndRange": 6,
+          "Reduction": 0.4,
+          "StartRange": 0
+        },
+        "ExplosionDelay": 0.8,
         "Damage": {
           "Radiation": 100
         },
@@ -9024,7 +9034,7 @@
       "PROJECTILE",
       "SECONDARYSHOTGUN"
     ],
-    "Reload": 1.05,
+    "Reload": 1,
     "AmmoPickup": 20,
     "Image": "TenetDetron.png",
     "Name": "Tenet Detron",
@@ -9203,7 +9213,6 @@
         "AttackName": "Uncharged Shot",
         "ShotType": "AoE",
         "CritMultiplier": 1.5,
-        "Trigger": "Burst",
         "AmmoCost": 100,
         "MaxSpread": 0,
         "ShotSpeed": 80,
@@ -9253,6 +9262,7 @@
         "AttackName": "Alt Fire Shot",
         "ShotType": "AoE",
         "CritMultiplier": 1.5,
+        "Trigger": "Burst",
         "BurstDelay": 0.4,
         "AmmoCost": 100,
         "MaxSpread": 0,
@@ -9289,7 +9299,7 @@
     "Link": "Dual Coda Torxica",
     "Image": "DualCodaTorxica.png",
     "_RetiredDisposition": 0.55,
-    "Accuracy": 100,
+    "Accuracy": 30.8,
     "Trigger": "Auto",
     "ExilusPolarity": "Madurai",
     "Magazine": 160,
@@ -9598,7 +9608,7 @@
     "Trigger": "Auto",
     "ExilusPolarity": "",
     "Mastery": 14,
-    "Reload": 1.2,
+    "Reload": 1.24,
     "AmmoPickup": 0,
     "Link": "Riot-848",
     "Name": "Riot-848",
@@ -9802,6 +9812,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "AttackParentIndex": 1,
         "Range": 0.3,
         "FireRate": 4,
         "Multishot": 1,
@@ -9849,6 +9860,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "AttackParentIndex": 3,
         "Range": 0.3,
         "FireRate": 4,
         "Multishot": 1,
@@ -9870,6 +9882,7 @@
           "Reduction": 0,
           "StartRange": 0
         },
+        "AttackParentIndex": 4,
         "Range": 1.5,
         "FireRate": 4,
         "Multishot": 1,
@@ -10376,10 +10389,11 @@
     "Name": "Cyanex",
     "Attacks": [
       {
+        "ShotSpeed": 24,
         "CritChance": 0.08,
         "StatusChance": 0.32,
         "FireRate": 4.67,
-        "ShotSpeed": 24,
+        "Trigger": "Auto",
         "IsSilent": false,
         "MinSpread": 50,
         "AmmoCost": 1,
@@ -12325,6 +12339,7 @@
         "ShotType": "Projectile",
         "CritMultiplier": 1.5,
         "Accuracy": 28.6,
+        "Trigger": "Burst",
         "BurstDelay": 0.05,
         "AmmoCost": 1,
         "MaxSpread": 5,
@@ -12340,26 +12355,27 @@
         }
       },
       {
-        "ChargeTime": 1,
         "CritChance": 0.15,
-        "StatusChance": 0.1,
         "FireRate": 3.33,
-        "ShotSpeed": 100,
-        "IsSilent": true,
-        "MinSpread": 0,
-        "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 50,
         "AttackIndex": 2,
         "AttackName": "Charged Shot",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 1.5,
+        "ChargeTime": 1,
+        "Trigger": "Charge",
+        "AmmoCost": 1,
+        "MaxSpread": 50,
+        "ShotSpeed": 100,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.1,
+        "IsSilent": true,
         "Damage": {
           "Puncture": 80,
           "Slash": 10,
           "Impact": 10
-        },
-        "CritMultiplier": 1.5
+        }
       },
       {
         "CritChance": 0.2,

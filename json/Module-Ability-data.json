@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-15T21:22:58.176Z"
+    "converted_at": "2026-12-27T08:27:54.604Z"
   },
   "_comments": "-- CTRL + F \"Warframe Name\" to immediately go to the location of that \n-- Warframe/Necramech/Helminth's abilities\n-- Note that [\"Warframe\"] subtable indexes ability by the Warframe they belong to\n-- You can define alternate cost ( ex shields , health , mutation etc using CostType = , its defined in Module:Ability/infobox)\n\t\t\t--Augments = { \"\" },\n\t\t\t-- Weapon = {\"Dex Pixia\", \"Diwata\"}\n\t\t\t-- Weapon = \"Exalted Blade\"\n--AbilityData.Powersuit = AbilityData[\"Warframe\"] -- TODO does this impact memory use behind mw.loadData? TODO rename all uses in other modules\n-- make lists of abilities for each Powersuit, sorted by Key if applicable\n    -- v.Name, v.Link = v.Name or k, v.Link or k -- unrelated\n            --mw.log('Module:Ability/data: canceling keyed table for', v.Powersuit, k)\n-- Collapse any gaps for powersuits whose abilities are keyed but not continuously\n        --local hadgap\n            --if not hadgap then hadgap=true; mw.log('Module:Ability/data: collapsing gaps for', k); mw.logObject(t) end\n        --if hadgap then mw.logObject(t) end",
   "Archived": {
@@ -769,7 +769,7 @@
       "CostType": "time"
     },
     "Minelayer": {
-      "Description": "Control the battelfield with masterful mines. Vauban's Tether-Flechette orb immobilizes and draws in enemies while launching deadly nails in all directions.\r\n\r\nHOLD to launch a Vector-Overdrive pad that accelerates foes and allies alike in the pad's direction, increasing ally Movement Speed and Weapon Damage.",
+      "Description": "Control the battlefield with masterful mines. Vauban's Tether-Flechette orb immobilizes and draws in enemies while launching deadly nails in all directions.\r\n\r\nHOLD to launch a Vector-Overdrive pad that accelerates foes and allies alike in the pad's direction, increasing ally Movement Speed and Weapon Damage.",
       "Cost": 25,
       "Powersuit": "Vauban",
       "Key": 2,
@@ -1103,7 +1103,7 @@
       "Icon": "BlessingIcon(xWhite).png"
     },
     "Nurinarim": {
-      "Description": "Requires full Ice to cast. An ancestral spirit descends upon Narin and she begins sword dancing for continuous nearby damage. Press Attack on the marked targets to launch shattering icy slashes that deplete Armor and Shields. Hitting Frozen enemies causes them to explode, dealing massive radial <DT_FREEZE_COLOR> Cold Damage.",
+      "Description": "Requires full Ice to cast. An ancestral spirit descends upon Narin and she begins sword dancing for continuous nearby damage. Press Attack to launch shattering icy slashes that deplete Armor and Shields. Hitting Frozen enemies causes them to explode, dealing massive radial <DT_FREEZE_COLOR> Cold Damage. Attacks on Marked Targets cost no Ice and do more damage.",
       "Cost": 25,
       "Powersuit": "Narin",
       "Key": 4,
@@ -2074,7 +2074,7 @@
       "Icon": "FusionStrikeIcon(xWhite).png"
     },
     "Haven": {
-      "Description": "Create a shield aura around allies. Enemies that approach shielded allies will take damage. ",
+      "Description": "Create a shield aura around allies. Enemies that approach Hildryn will take <DT_RADIATION_COLOR>Radiation Damage.",
       "Cost": 250,
       "Powersuit": "Hildryn",
       "Key": 3,
@@ -2222,7 +2222,7 @@
       "Icon": "PleinAirIcon(xWhite).png"
     },
     "Covenant": {
-      "Description": "Protect nearby allies with an energy force that absorbs all damage and converts it to a Critical Chance bonus for all those under the Covenant. Weak Points are amplified even further.",
+      "Description": "Protect nearby allies with an energy force that absorbs all damage and converts it to a Critical Chance bonus for all those under the Covenant. Weak Point hits are amplified even further.",
       "Cost": 100,
       "Augments": [
         "Lasting Covenant"
@@ -3008,7 +3008,7 @@
       "Icon": "OmamoriIcon(xWhite).png"
     },
     "Regurgitate": {
-      "Description": "Violently puke out a bile soaked enemy from Grendel's gut, turning the consumed into a toxic projectile. Nearby enemies are slowed and have their armor dissolved by the bile.",
+      "Description": "Violently puke out a bile soaked enemy from Grendel's gut, turning the consumed into a toxic projectile that does bonus damage based on the enemy's Max Health. Nearby enemies are slowed and have their armor dissolved by the bile.",
       "Cost": 0,
       "Augments": [
         "Gastro"
@@ -3085,7 +3085,7 @@
       "Icon": "WyrdScythesIcon(xWhite).png"
     },
     "Wrathful Advance": {
-      "Description": "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\r\n(HOLD) Teleport to any marked location.",
+      "Description": "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\r\n(HOLD) Teleport to any marked location. Teleport near an enemy to strike with a Heavy Attack.",
       "Cost": 25,
       "Subsumable": true,
       "Powersuit": "Kullervo",
@@ -3778,7 +3778,7 @@
       "Icon": "PrismaticGemIcon(xWhite).png"
     },
     "Thurible": {
-      "Description": "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Weak Points produce extra energy.",
+      "Description": "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Weak Point kills produce extra energy.",
       "Cost": 25,
       "Augments": [
         "Warding Thurible"
@@ -4703,7 +4703,7 @@
       "CardImage": "UrielRemedium.png",
       "Key": 2,
       "Introduced": "41",
-      "InternalName": "/Lotus/Powersuits/PowersuitAbilities/DemonFrameHealAbility",
+      "InternalName": "/Lotus/Powersuits/DemonFrame/Abilities/DemonFrameHealAbility",
       "Preview": "UrielRemediumPreview.webm",
       "PreviewFallback": "UrielRemediumPreview.jpg",
       "Icon": "RemediumIcon(xWhite).png"

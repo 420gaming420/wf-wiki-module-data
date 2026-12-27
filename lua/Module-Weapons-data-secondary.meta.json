@@ -1,7 +1,7 @@
 {
   "page": "Module:Weapons/data/secondary",
-  "wiki_timestamp": "2026-12-13T20:21:49Z",
-  "extracted_at": "2026-12-14T17:01:14.032869+00:00",
+  "wiki_timestamp": "2026-12-26T20:10:43Z",
+  "extracted_at": "2026-12-27T08:27:46.334024+00:00",
   "lua_files": [
     "Module-Weapons-data-secondary_0.lua",
     "Module-Weapons-data-secondary_1.lua",
@@ -11,7 +11,7 @@
     "Module-Weapons-data-secondary_5.lua"
   ],
   "lua_block_count": 6,
-  "file_size": 246803,
+  "file_size": 247203,
   "comment_count": 1,
   "status": "success"
 }

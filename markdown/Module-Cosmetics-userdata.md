@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/userdata"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/userdata"
-wiki_timestamp: "2026-12-22T23:28:42Z"
+wiki_timestamp: "2026-12-26T11:06:27Z"
 ---
 
 **Users** collection maps items to the cosmetics they can equip in the respective cosmetic slot.
@@ -4383,6 +4383,14 @@ return {
 		},
 		Variants = {
 			"Magnus Prime",
+		},
+		Type = "Weapon",
+	},
+	Mandonel = {
+		Equipments = {
+			Skin = {
+				"Mandonel Chythedra Skin",
+			},
 		},
 		Type = "Weapon",
 	},

@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons/comptable"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons/comptable"
-wiki_timestamp: "2026-10-24T10:11:17Z"
+wiki_timestamp: "2026-12-27T04:14:20Z"
 ---
 
 Weapon comparison table builders as seen on [Weapon Comparison](/w/Weapon_Comparison "Weapon Comparison") and [Projectile Speed](/w/Projectile_Speed "Projectile Speed").
@@ -286,6 +286,8 @@ Pickup]]")
 		:insert("AmmoMax", "[[Ammo Maximum|Ammo  
 Max]]")
 		:insert("PunchThrough", "[[Punch Through|PT]]")
+		:insert("ShotType", "[[Projectile]]  
+Type")
 		:insert("ShotSpeed", "[[Projectile Speed|Proj. Speed]]")
 		:insert("Accuracy", "[[Accuracy]]")
 		:insert("AvgSpread", "Avg. [[Spread]]")

@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-13T15:44:06.759Z"
+    "converted_at": "2026-12-27T08:28:05.168Z"
   },
   "_comments": "\t\t\t--BPCost = ,\n\t\t-- [Warframe Name Here] = {\n\t\t-- \tCredits = 25000,\n\t\t-- \tMarketCost = 0,\n\t\t-- \tName = \"[Warframe Name Here] Blueprint\",\n\t\t-- \tParts = {\n\t\t-- \t\t{ Count = 1, Name = \"Neuroptics\", Type = \"Item\" },\n\t\t-- \t\t{ Count = 1, Name = \"Chassis\", Type = \"Item\" },\n\t\t-- \t\t{ Count = 1, Name = \"Systems\", Type = \"Item\" },\n\t\t-- \t\t{ Count = 1, Name = \"[PH]\", Type = \"Resource\" }\n\t\t-- \t},\n\t\t-- \tProductCategory = \"Suits\",\n\t\t-- \tResult = \"[Warframe Name Here]\",\n\t\t-- \tRush = 50,\n\t\t-- \tTime = 259200\n\t\t-- },\n\t\t-- [\"[Warframe Name Here] Chassis\"] = {\n\t\t-- \tCredits = 15000,\n\t\t-- \tName = \"[Warframe Name Here] Chassis Blueprint\",\n\t\t-- \t\t{ Count = 3, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 3250, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 100, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 5, Name = \"[PH]\", Type = \"Resource\" }\n\t\t-- \tResult = \"[Warframe Name Here] Chassis\",\n\t\t-- \tRush = 25,\n\t\t-- \tTime = 43200\n\t\t-- [\"[Warframe Name Here] Neuroptics\"] = {\n\t\t-- \tName = \"[Warframe Name Here] Neuroptics Blueprint\",\n\t\t-- \t\t{ Count = 2850, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 50, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \tResult = \"[Warframe Name Here] Neuroptics\",\n\t\t-- [\"[Warframe Name Here] Systems\"] = {\n\t\t-- \tName = \"[Warframe Name Here] Systems Blueprint\",\n\t\t-- \t\t{ Count = 2500, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \t\t{ Count = 10, Name = \"[PH]\", Type = \"Resource\" },\n\t\t-- \tResult = \"[Warframe Name Here] Systems\",\n\t\t--please add the correct infos when we know more\n\t\t--added requirements :) --",
   "Blueprints": {
@@ -73,7 +73,7 @@
     "Odonata": {
       "Name": "Odonata Blueprint",
       "Time": 60,
-      "Rush": 1,
+      "Rush": 5,
       "Parts": [
         {
           "Type": "Resource",
@@ -628,7 +628,7 @@
         }
       ],
       "Result": "Stradavar Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Lex": {
       "Result": "Lex",
@@ -839,7 +839,7 @@
     "Guandao Prime": {
       "Name": "Guandao Prime Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 50,
       "Parts": [
         {
           "Type": "PrimePart",
@@ -858,7 +858,7 @@
         }
       ],
       "Result": "Guandao Prime",
-      "Credits": 5000
+      "Credits": 15000
     },
     "Ferrox": {
       "Time": 86400,
@@ -1686,7 +1686,7 @@
         }
       ],
       "Result": "Tiberon Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Fang Prime": {
       "Name": "Fang Prime Blueprint",
@@ -1708,9 +1708,9 @@
       "Credits": 15000
     },
     "Thalys": {
-      "Time": 86400,
+      "Time": 43200,
       "Name": "Thalys Blueprint",
-      "Rush": 35,
+      "Rush": 25,
       "Result": "Thalys",
       "Parts": [
         {
@@ -1850,7 +1850,7 @@
       "Time": 43200,
       "MarketCost": 120,
       "Name": "Velox Blueprint",
-      "Rush": 35,
+      "Rush": 25,
       "BPCost": 25000,
       "Parts": [
         {
@@ -2300,8 +2300,8 @@
       "BPStanding": 25000,
       "MarketCost": 120,
       "Name": "Kompressa Blueprint",
-      "Time": 43200,
-      "Rush": 35,
+      "Time": 86400,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -2376,7 +2376,7 @@
         }
       ],
       "Result": "Kompressa",
-      "Credits": 25000
+      "Credits": 20000
     },
     "Corufell Prime": {
       "Name": "Corufell Prime Blueprint",
@@ -2412,7 +2412,7 @@
       "MarketCost": 175,
       "Name": "Keratinos Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 25,
       "Parts": [
         {
           "Name": "Blade",
@@ -2516,8 +2516,8 @@
     "Vinquibus": {
       "MarketCost": 240,
       "Name": "Vinquibus Blueprint",
-      "Time": 86400,
-      "Rush": 35,
+      "Time": 43200,
+      "Rush": 25,
       "Parts": [
         {
           "Name": "Barrel",
@@ -3624,7 +3624,7 @@
         }
       ],
       "InternalName": "/Lotus/Types/Recipes/Weapons/WraithSidearmBlueprint",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Lavan Pulsar Mk III": {
       "Name": "Lavan Pulsar Mk III",
@@ -3688,7 +3688,7 @@
       "Time": 43200,
       "MarketCost": 95,
       "Name": "Karyst Blueprint",
-      "Rush": 35,
+      "Rush": 25,
       "BPCost": 20000,
       "Parts": [
         {
@@ -3780,7 +3780,7 @@
       "Time": 86400,
       "MarketCost": 150,
       "Name": "Boltor Blueprint",
-      "Rush": 35,
+      "Rush": 25,
       "BPCost": 15000,
       "Parts": [
         {
@@ -3834,7 +3834,7 @@
     "War": {
       "Name": "War Blueprint",
       "Time": 43200,
-      "Rush": 45,
+      "Rush": 35,
       "Parts": [
         {
           "Type": "Resource",
@@ -4038,7 +4038,7 @@
     "Tekko Prime": {
       "Name": "Tekko Prime Blueprint",
       "Time": 43200,
-      "Rush": 30,
+      "Rush": 50,
       "Parts": [
         {
           "Type": "PrimePart",
@@ -4057,7 +4057,7 @@
         }
       ],
       "Result": "Tekko Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Kogake Prime": {
       "Name": "Kogake Prime Blueprint",
@@ -4205,7 +4205,7 @@
       "MarketCost": 220,
       "Name": "EFV-5 Jupiter Blueprint",
       "Time": 43200,
-      "Rush": 25,
+      "Rush": 45,
       "Parts": [
         {
           "Name": "Barrel",
@@ -4311,7 +4311,7 @@
       "Time": 86400,
       "MarketCost": 150,
       "Name": "Quatz Blueprint",
-      "Rush": 50,
+      "Rush": 25,
       "BPCost": 40000,
       "Parts": [
         {
@@ -4342,7 +4342,7 @@
       "MarketCost": 190,
       "Name": "Quassus Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -4402,7 +4402,7 @@
       "BPStanding": 4000,
       "Name": "Sepulcrum Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -4619,13 +4619,13 @@
         }
       ],
       "Result": "Kronen Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Nunchasa": {
       "MarketCost": 230,
       "Name": "Nunchasa Blueprint",
       "Time": 86400,
-      "Rush": 35,
+      "Rush": 25,
       "Parts": [
         {
           "Name": "Upper Limb",
@@ -4762,7 +4762,7 @@
     "Pandero Prime": {
       "Name": "Pandero Prime Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 50,
       "Parts": [
         {
           "Type": "PrimePart",
@@ -4781,10 +4781,10 @@
         }
       ],
       "Result": "Pandero Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Hema": {
-      "Time": 43200,
+      "Time": 86400,
       "MarketCost": 225,
       "Name": "Hema Blueprint",
       "Rush": 35,
@@ -4926,7 +4926,7 @@
       "MarketCost": 190,
       "Name": "Zymos Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 25,
       "Parts": [
         {
           "Name": "Barrel",
@@ -5002,7 +5002,7 @@
       "Time": 86400,
       "MarketCost": 250,
       "Name": "Azothane Blueprint",
-      "Rush": 35,
+      "Rush": 40,
       "Result": "Azothane",
       "Parts": [
         {
@@ -5110,7 +5110,7 @@
         }
       ],
       "Result": "Silva & Aegis Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Dual Zoren Prime": {
       "Name": "Dual Zoren Prime Blueprint",
@@ -5267,7 +5267,7 @@
       "MarketCost": 175,
       "Name": "Ruvox Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 25,
       "Parts": [
         {
           "Name": "Blade",
@@ -5578,7 +5578,7 @@
       "Time": 43200,
       "MarketCost": 240,
       "Name": "Corinth Blueprint",
-      "Rush": 40,
+      "Rush": 25,
       "BPCost": 25000,
       "Parts": [
         {
@@ -5710,7 +5710,7 @@
       "MarketCost": 230,
       "Name": "Aksondol Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 25,
       "Parts": [
         {
           "Name": "Barrel",
@@ -5815,7 +5815,7 @@
     "Vitrica": {
       "Name": "Vitrica Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -5894,7 +5894,7 @@
         }
       ],
       "Result": "Athodai",
-      "Credits": 20000
+      "Credits": 30000
     },
     "Ogris": {
       "Time": 86400,
@@ -5930,7 +5930,7 @@
       "MarketCost": 225,
       "Name": "Argo & Vel Blueprint",
       "Time": 86400,
-      "Rush": 35,
+      "Rush": 40,
       "Parts": [
         {
           "Type": "Resource",
@@ -6038,7 +6038,7 @@
         }
       ],
       "Result": "Panthera Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Orthos": {
       "Time": 43200,
@@ -6159,7 +6159,7 @@
       "MarketCost": 240,
       "Name": "Ekhein Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 50,
       "Parts": [
         {
           "Type": "Resource",
@@ -6800,7 +6800,7 @@
       "Time": 43200,
       "MarketCost": 190,
       "Name": "Fusilai Blueprint",
-      "Rush": 45,
+      "Rush": 35,
       "BPCost": 20000,
       "Parts": [
         {
@@ -6885,7 +6885,7 @@
     "Lato": {
       "Result": "Lato",
       "Name": "Lato",
-      "Credits": 10000
+      "Credits": 15000
     },
     "Pulsar Mk I": {
       "Name": "Pulsar Mk I",
@@ -7382,7 +7382,7 @@
     "Galariak Prime": {
       "Name": "Galariak Prime Blueprint",
       "Time": 43200,
-      "Rush": 50,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -7603,7 +7603,7 @@
     "Broken War": {
       "Name": "Broken War Blueprint",
       "Time": 43200,
-      "Rush": 25,
+      "Rush": 35,
       "Parts": [
         {
           "Type": "Resource",
@@ -7663,7 +7663,7 @@
     "Ambassador": {
       "MarketCost": 225,
       "Name": "Ambassador Blueprint",
-      "Time": 86400,
+      "Time": 43200,
       "Rush": 35,
       "Parts": [
         {
@@ -8992,7 +8992,7 @@
       "MarketCost": 180,
       "Name": "Onos Blueprint",
       "Time": 43200,
-      "Rush": 50,
+      "Rush": 35,
       "Parts": [
         {
           "Type": "Resource",
@@ -9021,7 +9021,7 @@
     "Volnus Prime": {
       "Name": "Volnus Prime Blueprint",
       "Time": 43200,
-      "Rush": 45,
+      "Rush": 50,
       "Parts": [
         {
           "Type": "PrimePart",
@@ -9040,7 +9040,7 @@
         }
       ],
       "Result": "Volnus Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Tycho Seeker Mk I": {
       "Name": "Tycho Seeker Mk I",
@@ -9432,7 +9432,7 @@
     "Dual Kamas Prime": {
       "Time": 43200,
       "Name": "Dual Kamas Prime Blueprint",
-      "Rush": 50,
+      "Rush": 10,
       "Result": "Dual Kamas Prime",
       "Parts": [
         {
@@ -9480,8 +9480,8 @@
     },
     "Corvas Prime": {
       "Name": "Corvas Prime Blueprint",
-      "Time": 86400,
-      "Rush": 25,
+      "Time": 43200,
+      "Rush": 50,
       "Parts": [
         {
           "Type": "PrimePart",
@@ -9565,7 +9565,7 @@
     "Alternox": {
       "MarketCost": 225,
       "Name": "Alternox Blueprint",
-      "Time": 86400,
+      "Time": 43200,
       "Rush": 35,
       "Parts": [
         {
@@ -9650,7 +9650,7 @@
     "Machete": {
       "Name": "Machete Blueprint",
       "Time": 43200,
-      "Rush": 40,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -9956,7 +9956,7 @@
     "Arum Spinosa": {
       "Name": "Arum Spinosa Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 50,
       "Parts": [
         {
           "Type": "Item",
@@ -10266,7 +10266,7 @@
     "Nagantaka Prime": {
       "Name": "Nagantaka Prime Blueprint",
       "Time": 43200,
-      "Rush": 25,
+      "Rush": 50,
       "Parts": [
         {
           "Type": "PrimePart",
@@ -11572,8 +11572,8 @@
     "Arbucep": {
       "MarketCost": 240,
       "Name": "Arbucep Blueprint",
-      "Time": 86400,
-      "Rush": 35,
+      "Time": 43200,
+      "Rush": 50,
       "Parts": [
         {
           "Name": "Barrel",
@@ -11773,7 +11773,7 @@
       "Time": 86400,
       "Name": "Felarx Blueprint",
       "Tradable": true,
-      "Rush": 50,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -11908,13 +11908,13 @@
         }
       ],
       "Result": "Zakti Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Astilla": {
       "Time": 43200,
       "MarketCost": 240,
       "Name": "Astilla Blueprint",
-      "Rush": 45,
+      "Rush": 35,
       "BPCost": 20000,
       "Parts": [
         {
@@ -12019,7 +12019,7 @@
         }
       ],
       "Result": "Xoris",
-      "Credits": 5000
+      "Credits": 15000
     },
     "Lex Prime": {
       "Name": "Lex Prime Blueprint",
@@ -12121,7 +12121,7 @@
       "Time": 43200,
       "MarketCost": 200,
       "Name": "Volnus Blueprint",
-      "Rush": 45,
+      "Rush": 35,
       "BPCost": 20000,
       "Parts": [
         {
@@ -12151,7 +12151,7 @@
     "Vitrica Prime": {
       "Name": "Vitrica Prime Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 50,
       "Parts": [
         {
           "Type": "Resource",
@@ -12225,7 +12225,7 @@
         }
       ],
       "Result": "Snipetron Vandal",
-      "Credits": 25000
+      "Credits": 20000
     },
     "Vidar Vort Mk I": {
       "Name": "Vidar Vort Mk I",
@@ -13286,7 +13286,7 @@
       "Time": 43200,
       "MarketCost": 175,
       "Name": "Venato Blueprint",
-      "Rush": 35,
+      "Rush": 25,
       "BPCost": 15000,
       "Parts": [
         {
@@ -13806,7 +13806,7 @@
       "Time": 43200,
       "MarketCost": 175,
       "Name": "Dorrclave Blueprint",
-      "Rush": 50,
+      "Rush": 25,
       "BPCost": 15000,
       "Parts": [
         {
@@ -14398,7 +14398,7 @@
     "Sagek Prime": {
       "Name": "Sagek Prime Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 25,
       "Parts": [
         {
           "Name": "Prime Barrel",
@@ -14547,7 +14547,7 @@
     "Sporothrix": {
       "Name": "Sporothrix Blueprint",
       "Time": 43200,
-      "Rush": 35,
+      "Rush": 50,
       "Parts": [
         {
           "Type": "Item",
@@ -14595,7 +14595,7 @@
         }
       ],
       "Result": "Tipedo Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Tipedo": {
       "Time": 43200,
@@ -15357,7 +15357,7 @@
       "Time": 43200,
       "MarketCost": 150,
       "Name": "Kestrel Blueprint",
-      "Rush": 50,
+      "Rush": 35,
       "BPCost": 20000,
       "Parts": [
         {
@@ -15616,7 +15616,7 @@
         }
       ],
       "Result": "Strun Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Stradavar": {
       "Time": 43200,
@@ -15683,7 +15683,7 @@
       "MarketCost": 225,
       "Name": "Stahlta Blueprint",
       "Time": 86400,
-      "Rush": 35,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Item",
@@ -15764,7 +15764,7 @@
     "Spinnerex": {
       "Name": "Spinnerex Blueprint",
       "Time": 43200,
-      "Rush": 25,
+      "Rush": 45,
       "Parts": [
         {
           "Name": "Blade",
@@ -16138,7 +16138,7 @@
         }
       ],
       "Result": "Odonata Prime",
-      "Credits": 15000
+      "Credits": 25000
     },
     "Sobek": {
       "Time": 86400,
@@ -16498,8 +16498,8 @@
     },
     "Pride": {
       "Name": "Pride Blueprint",
-      "Time": 82800,
-      "Rush": 10,
+      "Time": 43200,
+      "Rush": 50,
       "Parts": [
         {
           "Name": "Blade",
@@ -16860,7 +16860,7 @@
     "Scyotid": {
       "Name": "Scyotid Blueprint",
       "Time": 43200,
-      "Rush": 25,
+      "Rush": 50,
       "Parts": [
         {
           "Name": "Barrel",
@@ -17165,7 +17165,7 @@
     "Astilla Prime": {
       "Name": "Astilla Prime Blueprint",
       "Time": 43200,
-      "Rush": 45,
+      "Rush": 50,
       "Parts": [
         {
           "Type": "PrimePart",
@@ -17189,7 +17189,7 @@
         }
       ],
       "Result": "Astilla Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Ripkas": {
       "Time": 43200,
@@ -17801,7 +17801,7 @@
       "MarketCost": 225,
       "Name": "Purgator 1 Blueprint",
       "Time": 43200,
-      "Rush": 25,
+      "Rush": 45,
       "Parts": [
         {
           "Name": "Barrel",
@@ -18031,7 +18031,7 @@
       "Time": 86400,
       "MarketCost": 150,
       "Name": "Krohkur Blueprint",
-      "Rush": 45,
+      "Rush": 35,
       "BPCost": 25000,
       "Parts": [
         {
@@ -18288,7 +18288,7 @@
       "Time": 86400,
       "Name": "Phenmor Blueprint",
       "Tradable": true,
-      "Rush": 35,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -19161,7 +19161,7 @@
       "MarketCost": 190,
       "Name": "Dual Viciss Blueprint",
       "Time": 43200,
-      "Rush": 25,
+      "Rush": 45,
       "Parts": [
         {
           "Name": "Blade",
@@ -19342,7 +19342,7 @@
     "Aeolak": {
       "MarketCost": 225,
       "Name": "Aeolak Blueprint",
-      "Time": 86400,
+      "Time": 43200,
       "Rush": 50,
       "Parts": [
         {
@@ -19578,7 +19578,7 @@
         }
       ],
       "Result": "Enkaus",
-      "Credits": 15000
+      "Credits": 30000
     },
     "Vectis Prime": {
       "Name": "Vectis Prime Blueprint",
@@ -19861,8 +19861,8 @@
     },
     "Wrath": {
       "Name": "Wrath Blueprint",
-      "Time": 82800,
-      "Rush": 10,
+      "Time": 43200,
+      "Rush": 50,
       "Parts": [
         {
           "Name": "Blade",
@@ -20600,7 +20600,7 @@
     },
     "Larkspur Prime": {
       "Name": "Larkspur Prime Blueprint",
-      "Time": 86400,
+      "Time": 43200,
       "Rush": 50,
       "Parts": [
         {
@@ -20745,7 +20745,7 @@
       "Time": 43200,
       "MarketCost": 200,
       "Name": "Gammacor Blueprint",
-      "Rush": 45,
+      "Rush": 35,
       "BPCost": 35000,
       "Parts": [
         {
@@ -20831,7 +20831,7 @@
       "Time": 43200,
       "MarketCost": 125,
       "Name": "Kogake Blueprint",
-      "Rush": 45,
+      "Rush": 30,
       "BPCost": 15000,
       "Parts": [
         {
@@ -20942,7 +20942,7 @@
       "Time": 86400,
       "MarketCost": 250,
       "Name": "Syam Blueprint",
-      "Rush": 35,
+      "Rush": 30,
       "Result": "Syam",
       "Parts": [
         {
@@ -20991,7 +20991,7 @@
         }
       ],
       "Result": "Karyst Prime",
-      "Credits": 20000
+      "Credits": 15000
     },
     "Kama": {
       "Time": 43200,
@@ -21081,7 +21081,7 @@
       "Time": 86400,
       "MarketCost": 275,
       "Name": "Sampotes Blueprint",
-      "Rush": 35,
+      "Rush": 40,
       "Result": "Sampotes",
       "Parts": [
         {
@@ -21712,7 +21712,7 @@
       "MarketCost": 200,
       "Name": "EFV-8 Mars Blueprint",
       "Time": 43200,
-      "Rush": 25,
+      "Rush": 45,
       "Parts": [
         {
           "Name": "Barrel",
@@ -23483,7 +23483,7 @@
       "ProductCategory": "Suits",
       "Name": "Chroma Chassis Blueprint",
       "Time": 43200,
-      "Rush": 50,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -24057,7 +24057,7 @@
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 150,
+          "Count": 1,
           "Name": "Gallium"
         },
         {
@@ -26177,7 +26177,7 @@
         },
         {
           "Type": "Resource",
-          "Count": 4750,
+          "Count": 4700,
           "Name": "Alloy Plate"
         },
         {
@@ -26232,7 +26232,7 @@
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 1,
+          "Count": 10,
           "Name": "Control Module"
         },
         {
@@ -26822,7 +26822,7 @@
       ],
       "ProductCategory": "Suits",
       "Result": "Follie",
-      "Credits": 30000
+      "Credits": 25000
     },
     "Citrine": {
       "Time": 259200,
@@ -28966,7 +28966,7 @@
       "ProductCategory": "Suits",
       "Name": "Atlas Prime Neuroptics Blueprint",
       "Time": 43200,
-      "Rush": 50,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -29202,7 +29202,7 @@
       "ProductCategory": "Suits",
       "Name": "Cyte-09 Neuroptics Blueprint",
       "Time": 43200,
-      "Rush": 50,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -29799,7 +29799,7 @@
       "Parts": [
         {
           "Type": "Resource",
-          "Count": 1,
+          "Count": 2,
           "Name": "Argon Crystal"
         },
         {
@@ -30215,7 +30215,7 @@
       "ProductCategory": "Suits",
       "Name": "Cyte-09 Chassis Blueprint",
       "Time": 43200,
-      "Rush": 50,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -32724,7 +32724,7 @@
       ],
       "ProductCategory": "Suits",
       "Result": "Oberon",
-      "Credits": 25000
+      "Credits": 30000
     },
     "Nyx Systems": {
       "ProductCategory": "Suits",
@@ -32790,7 +32790,7 @@
       "ProductCategory": "Suits",
       "Name": "Atlas Prime Chassis Blueprint",
       "Time": 43200,
-      "Rush": 50,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -33364,7 +33364,7 @@
       ],
       "ProductCategory": "Suits",
       "Result": "Hydroid",
-      "Credits": 25000
+      "Credits": 30000
     },
     "Garuda Neuroptics": {
       "ProductCategory": "Suits",
@@ -36069,7 +36069,7 @@
       "ProductCategory": "Suits",
       "Name": "Chroma Neuroptics Blueprint",
       "Time": 43200,
-      "Rush": 50,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",
@@ -36456,7 +36456,7 @@
       "ProductCategory": "Suits",
       "Name": "Cyte-09 Systems Blueprint",
       "Time": 43200,
-      "Rush": 50,
+      "Rush": 25,
       "Parts": [
         {
           "Type": "Resource",

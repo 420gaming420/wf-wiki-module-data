@@ -1997,7 +1997,7 @@ RelicData = {
 				Rarity = "Common",
 			},
 			{
-				Item = "Vadarya",
+				Item = "Vadarya Prime",
 				Part = "Stock",
 				Rarity = "Common",
 			},
@@ -10473,7 +10473,7 @@ RelicData = {
 			},
 			{
 				Item = "Burston Prime",
-				Part = "Receiver",
+				Part = "Blueprint",
 				Rarity = "Common",
 			},
 			{
@@ -12922,7 +12922,7 @@ RelicData = {
 			},
 			{
 				Item = "Acceltra Prime",
-				Part = "Blueprint",
+				Part = "Receiver",
 				Rarity = "Uncommon",
 			},
 			{

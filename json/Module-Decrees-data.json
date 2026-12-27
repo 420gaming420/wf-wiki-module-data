@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-08-30T18:56:05.997Z"
+    "converted_at": "2026-12-27T08:28:20.960Z"
   },
   "_comments": "\t\t--BaseWeight = ,\n\t\t--Tags = \"\" ",
   "Kexat's Pounce": {
@@ -147,6 +147,12 @@
     "MaxStacks": 3,
     "Icon": "DecreeSaltedWound.png",
     "InternalName": "/Lotus/Upgrades/Boons/Offensive/CorrosiveHitOnHeavyMelee"
+  },
+  "/Lotus/Upgrades/Boons/Offensive/AreaBlindChanceOnMeleeKill": {
+    "InternalName": "/Lotus/Upgrades/Boons/Offensive/AreaBlindChanceOnMeleeKill",
+    "MaxStacks": 1,
+    "BaseWeight": 10,
+    "Tags": ""
   },
   "/Lotus/Upgrades/Boons/Defensive/HealthPerBoon": {
     "InternalName": "/Lotus/Upgrades/Boons/Defensive/HealthPerBoon",

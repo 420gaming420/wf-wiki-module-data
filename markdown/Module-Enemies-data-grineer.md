@@ -1,7 +1,7 @@
 ---
 title: "Module:Enemies/data/grineer"
 wiki_url: "https://wiki.warframe.com/w/Module/Enemies/data/grineer"
-wiki_timestamp: "2026-11-26T18:10:46Z"
+wiki_timestamp: "2026-12-26T19:34:21Z"
 ---
 
 *Documentation for this module may be created at [Module:Enemies/data/grineer/doc](/w/Module:Enemies/data/grineer/doc?action=edit&redlink=1 "Module:Enemies/data/grineer/doc (page does not exist)")*
@@ -947,7 +947,7 @@ return {
 						Slash = 0.6,
 					},
 					TotalDamage = 10,
-					statusChance = 0,
+					StatusChance = 0,
 				},
 			},
 			Health = 200,
@@ -5392,7 +5392,7 @@ return {
 	["Instigator Ghoul"] = {
 		General = {
 			Description = "",
-			ExcludeFromSimulacrum = true,
+			ExcludedFromSimulacrum = true,
 			Faction = "Grineer",
 			Image = "InstigatorGhoul.png",
 			InternalName = "/Lotus/Types/Enemies/CaptureTargets/CaptureTargetGrineerGhoulShip",

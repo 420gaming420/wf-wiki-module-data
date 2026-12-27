@@ -1,4 +1,3 @@
-
 return {
     ["Arcane Aura Helmet"] = {
         CodexSecret = false,
@@ -3927,7 +3926,7 @@ return {
     ["Nokko Helmet"] = {
      	CodexSecret = false,
      	Description = "The standard issue helmet for the Nokko Warframe.",
-     	ExcludeFrlmCodex = true,
+     	ExcludeFromCodex = true,
      	Image = "NokkoHelmet.png",
      	InternalName = "/Lotus/Upgrades/Skins/Nokko/NokkoHelmet",
      	Link = "Nokko Helmet", 
@@ -3937,7 +3936,7 @@ return {
     ["Nokko Mycorrhiza Helmet"] = {
      	CodexSecret = false,
      	Description = "Nokko’s alternate helm proves that the style of a warrior doesn’t have to sacrifice function.",
-     	ExcludeFrlmCodex = false,
+     	ExcludeFromCodex = false,
      	Image = "NokkoMycorrhizaHelmet.png",
      	InternalName = "/Lotus/Upgrades/Skins/Nokko/NokkoAltHelmet",
      	Link = "Nokko Mycorrhiza Helmet", 

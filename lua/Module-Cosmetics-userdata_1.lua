@@ -4289,6 +4289,14 @@ return {
 		},
 		Type = "Weapon",
 	},
+	Mandonel = {
+		Equipments = {
+			Skin = {
+				"Mandonel Chythedra Skin",
+			},
+		},
+		Type = "Weapon",
+	},
 	Mantis = {
 		Equipments = {
 			Skin = {

@@ -1059,7 +1059,7 @@ return {
 				Damage = { Impact = 14.094, Puncture = 9.396, Slash = 7.83 },
 				FireRate = 11.67,
 				HeadshotMultiplier = 1.2,
-				PvPDamageMultipler = 1.08,
+				PvPDamageMultiplier = 1.08,
 				ShotType = "Hit-Scan" 
 			} 
 		},
@@ -1608,7 +1608,7 @@ return {
 				Damage = { Impact = 17.25, Puncture = 3.45, Slash = 2.3 },
 				FireRate = 14.17,
 				HeadshotMultiplier = 1.2,
-				PvPDamageMultipler = 1,
+				PvPDamageMultiplier = 1,
 				ShotType = "Hit-Scan" 
 			} 
 		},
@@ -2051,7 +2051,7 @@ return {
 				AttackName = "Full Auto Mode",
 				Damage = { Impact = 9.18, Puncture = 9.18, Slash = 8.1 },
 				FireRate = 10,
-				HeadshotMultipier = 1.2,
+				HeadshotMultiplier = 1.2,
 				PvPDamageMultiplier = 0.9,
 				ShotType = "Hit-Scan",
 				Trigger = "Auto" 

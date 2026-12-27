@@ -835,7 +835,7 @@ return {
 		MaxStacks = 3,
 		Tags = "Aura, Status" 
 	},
-	["/Lotus/Upgrades/Boons/Offensive/BlastOnCritical"] = {
+	["/Lotus/Upgrades/Boons/Offensive/AreaBlindChanceOnMeleeKill"] = {
 		BaseWeight = 10,
 		InternalName = "/Lotus/Upgrades/Boons/Offensive/AreaBlindChanceOnMeleeKill",
 		MaxStacks = 1,

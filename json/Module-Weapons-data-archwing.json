@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-11-03T09:11:31.442Z"
+    "converted_at": "2026-12-27T08:28:50.090Z"
   },
   "_comments": "\t----------------------------------Arch-Gun--------------------------------------\n\t\t\t\t--ShotSpeed = ,\n\t----------------------------------Archmelee------------------------------------",
   "Centaur": {
@@ -1571,7 +1571,7 @@
     "Traits": [
       "Prime"
     ],
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/LaunchGrenade/ArchCannon",
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/PrimeCorvas/PrimeCorvasWeapon",
     "Tradable": 2,
     "Slot": "Archgun",
     "SellPrice": 5000,
@@ -2186,6 +2186,7 @@
         "AttackName": "Auto",
         "ShotType": "Hit-Scan",
         "CritMultiplier": 2.2,
+        "Trigger": "Auto",
         "AmmoCost": 1,
         "IsSilent": false,
         "MaxSpread": 1.5,
@@ -2251,12 +2252,13 @@
       {
         "CritChance": 0.5,
         "StatusChance": 0.5,
-        "AttackParentIndex": 3,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "AttackParentIndex": 3,
+        "Range": 8,
         "FireRate": 0.5,
         "Multishot": 1,
         "IsSilent": false,
@@ -2823,6 +2825,7 @@
     "Traits": [
       "Entrati"
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/TnConcreteArchgun/TnConcreteArchgunWeapon",
     "SellPrice": 5000,
     "Tradable": 2,
     "Slot": "Archgun (Atmosphere)",
@@ -2977,10 +2980,11 @@
     "Disposition": 1.2,
     "Attacks": [
       {
+        "MinSpread": 1,
         "CritChance": 0.3,
         "StatusChance": 0.26,
         "FireRate": 8.33,
-        "MinSpread": 1,
+        "Trigger": "Auto",
         "IsSilent": false,
         "Range": 300,
         "AmmoCost": 1,
@@ -3046,9 +3050,10 @@
       },
       {
         "CritChance": 0.5,
+        "StatusChance": 0.5,
         "Trigger": "Semi-Auto",
         "AttackParentIndex": 3,
-        "StatusChance": 0.5,
+        "Range": 8,
         "FireRate": 0.5,
         "Multishot": 1,
         "IsSilent": false,
@@ -3418,17 +3423,18 @@
     "Class": "Archgun",
     "MaxRank": 30,
     "GripType": "",
+    "Traits": [
+      "Entrati"
+    ],
     "Introduced": "35",
     "Polarities": [
       "Madurai"
     ],
-    "Traits": [
-      "Entrati"
-    ],
     "ReloadStyle": "Regenerate",
-    "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/TnConcreteArchgun/TnConcreteArchgunWeapon",
     "Tradable": 2,
     "Slot": "Archgun",
+    "SellPrice": 5000,
     "_RetiredDisposition": 1.1,
     "Link": "Mandonel",
     "Trigger": "Charge",

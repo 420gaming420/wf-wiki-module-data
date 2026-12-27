@@ -1,7 +1,7 @@
 ---
 title: "Module:Decrees/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Decrees/data"
-wiki_timestamp: "2026-05-05T19:54:01Z"
+wiki_timestamp: "2026-12-26T19:36:50Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,11 +14,13 @@ Database for [Decrees](/w/Decree "Decree").
 
 ## Decree Entry Schema
 
-[[edit source](/w/Module:Decrees/data/doc?action=edit&section=T-1 "Edit section's source code: Decree Entry Schema")]
+[[edit](/w/Module:Decrees/data/doc?action=edit&section=T-1 "Edit Section using Source Editor:
+Decree Entry Schema")]
 
 ## Decree Data
 
-[[edit source](/w/Module:Decrees/data/doc?action=edit&section=T-2 "Edit section's source code: Decree Data")]
+[[edit](/w/Module:Decrees/data/doc?action=edit&section=T-2 "Edit Section using Source Editor:
+Decree Data")]
 
 ---
 
@@ -860,7 +862,7 @@ return {
 		MaxStacks = 3,
 		Tags = "Aura, Status" 
 	},
-	["/Lotus/Upgrades/Boons/Offensive/BlastOnCritical"] = {
+	["/Lotus/Upgrades/Boons/Offensive/AreaBlindChanceOnMeleeKill"] = {
 		BaseWeight = 10,
 		InternalName = "/Lotus/Upgrades/Boons/Offensive/AreaBlindChanceOnMeleeKill",
 		MaxStacks = 1,

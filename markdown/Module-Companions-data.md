@@ -1,12 +1,12 @@
 ---
 title: "Module:Companions/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Companions/data"
-wiki_timestamp: "2026-12-13T11:57:13Z"
+wiki_timestamp: "2026-12-26T19:34:37Z"
 ---
 
 Database for [WARFRAME](/w/WARFRAME "WARFRAME")'s [companions](/w/Companions "Companions") (pets).
 
-:   *Last updated: Sun, 13 Dec 2026 11:57:13 +0000 (UTC) by [User:Headbox8424](/w/User:Headbox8424 "User:Headbox8424") ([change log](https://wiki.warframe.com/w/Module:Companions/data?diff=0))*
+:   *Last updated: Sat, 26 Dec 2026 19:34:37 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Companions/data?diff=0))*
 
 ## Companion Entry Schema
 
@@ -87,7 +87,7 @@ return {
 			Polarities = { "Penjaga", "Penjaga" },
 			ProductCategory = "KubrowPets",
 			SellPrice = 0,
-			Shield = 230,
+			Shield = 270,
 			SquadPortrait = "AdarzaKavatLargePortrait.png",
 			Stamina = 8,
 			Tradable = false,
@@ -2221,7 +2221,7 @@ return {
 			Energy = 100,
 			Health = 450,
 			Image = "WyrmPrime.png",
-			InternalName = "/Lotus/Types/Sentinels/SentinelPowersuits/WyrmPowerSuit",
+			InternalName = "/Lotus/Types/Sentinels/SentinelPowersuits/PrimeWyrmPowerSuit",
 			Introduced = "13.7",
 			Link = "Wyrm/Prime",
 			Name = "Wyrm Prime",

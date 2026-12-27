@@ -1,7 +1,7 @@
 ---
 title: "Module:Arcane/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Arcane/data"
-wiki_timestamp: "2026-12-16T22:42:05Z"
+wiki_timestamp: "2026-12-26T19:27:00Z"
 ---
 
 Database of [Arcane Enhancements](/w/Arcane_Enhancement "Arcane Enhancement").
@@ -13,7 +13,7 @@ Database of [Arcane Enhancements](/w/Arcane_Enhancement "Arcane Enhancement").
   + [2.1 Checking for required keys](#Checking_for_required_keys)
   + [2.2 Validating data types of values](#Validating_data_types_of_values)
 
-:   *Last updated: Wed, 16 Dec 2026 22:42:05 +0000 (UTC) by [User:Queen](/w/User:Queen "User:Queen") ([change log](https://wiki.warframe.com/w/Module:Arcane/data?diff=0))*
+:   *Last updated: Sat, 26 Dec 2026 19:27:00 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Arcane/data?diff=0))*
 
 ## Arcane Entry Schema
 
@@ -203,6 +203,7 @@ return {
 			Dissolution = 24, -- confirmar con BREAK DOWN
 			Icon = "ArcaneBarricade64x.png",
 			Image = "ArcaneBarricade.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Defensive/DamageReductionWhileExalted",
 			Introduced = "45",
 			IsRefreshable = true,
 			Link = "Arcane Barricade",
@@ -489,6 +490,7 @@ return {
 			Dissolution = 24, -- confirmar con BREAK DOWN
 			Icon = "ArcaneExcision64x.png",
 			Image = "ArcaneExcision.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnAbilitySlash",
 			Introduced = "45",
 			IsRefreshable = true,
 			Link = "Arcane Excision",
@@ -537,6 +539,7 @@ return {
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "ArcaneGlacier64x.png",
 			Image = "ArcaneGlacier.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OnColdVulnerabilityAndDamage",
 			Introduced = "45",
 			IsRefreshable = true,
 			Link = "Arcane Glacier",
@@ -687,6 +690,7 @@ return {
 			Dissolution = 24, -- confirmar con BREAK DOWN
 			Icon = "ArcaneInvestment64x.png",
 			Image = "ArcaneInvestment.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Utility/EnergyPickupIncreaseMaxEnergy",
 			Introduced = "45",
 			IsRefreshable = true,
 			Link = "Arcane Investment",
@@ -869,6 +873,7 @@ return {
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "ArcaneRapport64x.png",
 			Image = "ArcaneRapport.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CompanionDamageOnAbilityBlast",
 			Introduced = "45",
 			IsRefreshable = true,
 			Link = "Arcane Rapport",
@@ -1019,6 +1024,7 @@ return {
 			Dissolution = 24, -- confirmar con BREAK DOWN
 			Icon = "ArcaneThermodynamic64x.png",
 			Image = "ArcaneThermodynamic.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PickupOrbDmgBuff",
 			Introduced = "45",
 			IsRefreshable = true,
 			Link = "Arcane Thermodynamic",
@@ -1033,6 +1039,7 @@ return {
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "ArcaneTransposition64x.png",
 			Image = "ArcaneTransposition.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Utility/ConvertHealthIntoEnergy",
 			Introduced = "45",
 			IsRefreshable = true,
 			Link = "Arcane Transposition",
@@ -1733,6 +1740,7 @@ return {
 			Dissolution = 24, -- confirmar con BREAK DOWN
 			Icon = "MagusPhase64x.png",
 			Image = "MagusPhase.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/VoidSlingDamageImpact",
 			Introduced = "45",
 			IsRefreshable = false,
 			Link = "Magus Phase",
@@ -1977,6 +1985,7 @@ return {
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "MeleeScourge64x.png",
 			Image = "MeleeScourge.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Offensive/RandomProcsOnCombo",
 			Introduced = "45",
 			IsRefreshable = false,
 			Link = "Melee Scourge",
@@ -2211,6 +2220,7 @@ return {
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "PrimaryDarkshot64x.png",
 			Image = "PrimaryDarkshot.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DamageOGWhileInvisIncreaseCrit",
 			Introduced = "45",
 			IsRefreshable = true,
 			Link = "Primary Darkshot",
@@ -2455,6 +2465,7 @@ return {
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "SecondaryDauntless64x.png",
 			Image = "SecondaryDauntless.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ConsumeOGtoIncreaseDamage",
 			Introduced = "45",
 			IsRefreshable = false,
 			Link = "Secondary Dauntless",
@@ -2649,6 +2660,7 @@ return {
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "SecondaryTarge64x.png",
 			Image = "SecondaryTarge.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ShieldBreakWeakpointKills",
 			Introduced = "45",
 			IsRefreshable = true,
 			Link = "Secondary Targe",
@@ -2663,6 +2675,7 @@ return {
 			Dissolution = 12,
 			Icon = "ShotgunChipflip64x.png",
 			Image = "ShotgunChipflip.png",
+			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ShotgunCrossBuff",
 			Introduced = "45",
 			IsRefreshable = true,
 			Link = "Shotgun Chipflip",

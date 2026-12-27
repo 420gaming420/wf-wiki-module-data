@@ -1,4 +1,3 @@
-
 return {
 	Apoc = {
 		Accuracy = 16.7,
@@ -827,7 +826,7 @@ return {
 				AttackName = "Normal Attack",
 				CritChance = 0.12,
 				CritMultiplier = 2,
-				Damage = { Impact = 26, Puncture = 52, Slash = 52 },
+				Damage = { Impact = 14.4, Puncture = 28.8, Slash = 28.8 },
 				Falloff = { EndRange = 1400, Reduction = 1, StartRange = 700 },
 				FireRate = 2.5,
 				IsSilent = false,
@@ -842,7 +841,7 @@ return {
 		Conclave = false,
 		Family = "Laith",
 		Image = "TurretLaith.png",
-		InternalName = "/Lotus/Weapons/CrewShip/ShrapnelShotgun/ShrapnelShotgunTierA",
+		InternalName = "/Lotus/Weapons/CrewShip/ShrapnelShotgun/ShrapnelShotgun",
 		Introduced = "29.10",
 		Link = "Laith",
 		Magazine = 1000,

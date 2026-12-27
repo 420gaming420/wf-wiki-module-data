@@ -505,7 +505,7 @@ local AcqData = {
 		{
 			{Part = "Main Blueprint", Chance = 0.0645, Unit = "Rotation B Caches"},
 			{Part = "Barrel", Chance = 0.0645, Unit = "Rotation B Caches"},
-			{Part = "Reciever", Chance = 0.0645, Unit = "Rotation B Caches"},
+			{Part = "Receiver", Chance = 0.0645, Unit = "Rotation B Caches"},
 		}
 	},
 	-- B --
@@ -686,13 +686,13 @@ local AcqData = {
 	-- L --
 	["Lato Vandal"] = {
 		{
-			{Part = "Receiver", Chance = 0.0201, Unit = "A Rotation"},
+			{Part = "Receiver", Chance = 0.0201, Unit = "A Rotations"},
 		},
 		{
-			{Part = "Main Blueprint", Chance = 0.0201, Unit = "B Rotation"},
+			{Part = "Main Blueprint", Chance = 0.0201, Unit = "B Rotations"},
 		},
 		{
-			{Part = "Barrel", Chance = 0.0201, Unit = "C Rotation"},
+			{Part = "Barrel", Chance = 0.0201, Unit = "C Rotations"},
 		},
 	},
 	-- M --

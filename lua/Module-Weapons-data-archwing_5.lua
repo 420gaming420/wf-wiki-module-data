@@ -1072,7 +1072,7 @@ return {
 		Family = "Corvas",
 		GripType = "",
 		Image = "CorvasPrime.png",
-		InternalName = "/Lotus/Weapons/Tenno/Archwing/Primary/LaunchGrenade/ArchCannon",
+		InternalName = "/Lotus/Weapons/Tenno/Archwing/Primary/PrimeCorvas/PrimeCorvasWeapon",
 		Introduced = "31.3",
 		Link = "Corvas Prime",
 		Magazine = 20,
@@ -2483,6 +2483,7 @@ return {
 		Family = "Mandonel",
 		GripType = "",
 		Image = "Mandonel.png",
+		InternalName = "/Lotus/Weapons/Tenno/Archwing/Primary/TnConcreteArchgun/TnConcreteArchgunWeapon",
 		Introduced = "35",
 		Link = "Mandonel",
 		Magazine = 30,
@@ -2542,6 +2543,7 @@ return {
 		Family = "Mandonel",
 		GripType = "",
 		Image = "Mandonel.png",
+		InternalName = "/Lotus/Weapons/Tenno/Archwing/Primary/TnConcreteArchgun/TnConcreteArchgunWeapon",
 		Introduced = "35",
 		Link = "Mandonel",
 		Magazine = 30,
@@ -2580,7 +2582,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.26
+				StatusChance = 0.26,
+				Trigger = "Auto"
 			},
 			{
 				AttackIndex = 2,
@@ -2628,6 +2631,7 @@ return {
 				IsSilent = false,
 				Multishot = 1,
 				PunchThrough = 0,
+				Range = 8,
 				ShotType = "AoE",
 				StatusChance = 0.5,
 				Trigger = "Semi-Auto"
@@ -2686,6 +2690,7 @@ return {
 				Range = 300,
 				ShotType = "Hit-Scan",
 				StatusChance = 0.26,
+				Trigger = "Auto",
 			},
 			{
 				AttackIndex = 2,
@@ -2752,6 +2757,7 @@ return {
 				IsSilent = false,
 				Multishot = 1,
 				PunchThrough = 0,
+				Range = 8,
 				ShotType = "AoE",
 				StatusChance = 0.5,
 			},

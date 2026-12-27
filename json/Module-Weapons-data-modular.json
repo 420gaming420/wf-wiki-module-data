@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-26T08:21:09.225Z"
+    "converted_at": "2026-12-27T08:29:00.793Z"
   },
   "_comments": "\t------------------------------------Amps----------------------------------------\n\t------------------------------------Kitguns-------------------------------------\n\t---------------------------------Zaws-------------------------------------------",
   "Pencha Scaffold": {
@@ -153,6 +153,7 @@
       },
       {
         "CritChance": 0.1,
+        "AttackParentIndex": 2,
         "Falloff": {
           "EndRange": 3,
           "Reduction": 1,
@@ -161,7 +162,7 @@
         "FireRate": 1,
         "Multishot": 9,
         "IsSilent": false,
-        "AttackIndex": 2,
+        "AttackIndex": 3,
         "AttackName": "Explosive Fragments",
         "PunchThrough": 0,
         "StatusChance": 0.37,
@@ -327,31 +328,31 @@
         "AttackName": "Direct Hit",
         "ShotType": "Projectile",
         "CritMultiplier": 2,
-        "ForcedProc": [
-          "Impact"
-        ],
         "AmmoCost": 10,
-        "ProjectileSpeed": 30,
+        "IsSilent": false,
+        "ShotSpeed": 30,
         "MaxSpread": 16,
         "MinSpread": 6,
         "PunchThrough": 0,
         "StatusChance": 0.2,
-        "IsSilent": false,
+        "ForcedProcs": [
+          "Impact"
+        ],
         "Damage": {
           "Void": 3000
         }
       },
       {
         "CritChance": 0.2,
-        "ForcedProc": [
-          "Impact"
-        ],
         "StatusChance": 0.3,
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "ForcedProcs": [
+          "Impact"
+        ],
         "AttackParentIndex": 1,
         "Range": 5,
         "FireRate": 1.33,
@@ -761,8 +762,8 @@
         "CritMultiplier": 2,
         "BurstDelay": 0.15,
         "AmmoCost": 5,
-        "ProjectileSpeed": 40,
         "MaxSpread": 0,
+        "ShotSpeed": 40,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.12,
@@ -1032,7 +1033,7 @@
           "Reduction": 0.7,
           "StartRange": 0
         },
-        "Range": 14,
+        "Range": 8,
         "AmmoCost": 40,
         "Multishot": 1,
         "MaxSpread": 16,
@@ -1982,7 +1983,7 @@
         "StatusChance": 0.12,
         "Falloff": {
           "EndRange": 5,
-          "Reduction": 0.3,
+          "Reduction": 0.4,
           "StartRange": 0
         },
         "AttackParentIndex": 1,

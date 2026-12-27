@@ -1,7 +1,7 @@
 ---
 title: "Module:Acquisition/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Acquisition/data"
-wiki_timestamp: "2025-12-14T15:01:31Z"
+wiki_timestamp: "2026-12-26T19:36:23Z"
 ---
 
 *Documentation for this module may be created at [Module:Acquisition/data/doc](/w/Module:Acquisition/data/doc?action=edit&redlink=1 "Module:Acquisition/data/doc (page does not exist)")*
@@ -516,7 +516,7 @@ Fenton's Field ([[Survival]]), [[Pluto Proxima]]", Unit = "C Rotations"},
 		{
 			{Part = "Main Blueprint", Chance = 0.0645, Unit = "Rotation B Caches"},
 			{Part = "Barrel", Chance = 0.0645, Unit = "Rotation B Caches"},
-			{Part = "Reciever", Chance = 0.0645, Unit = "Rotation B Caches"},
+			{Part = "Receiver", Chance = 0.0645, Unit = "Rotation B Caches"},
 		}
 	},
 	-- B --
@@ -697,13 +697,13 @@ Fenton's Field ([[Survival]]), [[Pluto Proxima]]", Unit = "C Rotations"},
 	-- L --
 	["Lato Vandal"] = {
 		{
-			{Part = "Receiver", Chance = 0.0201, Unit = "A Rotation"},
+			{Part = "Receiver", Chance = 0.0201, Unit = "A Rotations"},
 		},
 		{
-			{Part = "Main Blueprint", Chance = 0.0201, Unit = "B Rotation"},
+			{Part = "Main Blueprint", Chance = 0.0201, Unit = "B Rotations"},
 		},
 		{
-			{Part = "Barrel", Chance = 0.0201, Unit = "C Rotation"},
+			{Part = "Barrel", Chance = 0.0201, Unit = "C Rotations"},
 		},
 	},
 	-- M --

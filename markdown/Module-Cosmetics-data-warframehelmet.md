@@ -1,7 +1,7 @@
 ---
 title: "Module:Cosmetics/data/warframehelmet"
 wiki_url: "https://wiki.warframe.com/w/Module/Cosmetics/data/warframehelmet"
-wiki_timestamp: "2026-12-14T17:32:39Z"
+wiki_timestamp: "2026-12-26T19:38:02Z"
 ---
 
 *Documentation for this module may be created at [Module:Cosmetics/data/warframehelmet/doc](/w/Module:Cosmetics/data/warframehelmet/doc?action=edit&redlink=1 "Module:Cosmetics/data/warframehelmet/doc (page does not exist)")*
@@ -3935,7 +3935,7 @@ return {
     ["Nokko Helmet"] = {
      	CodexSecret = false,
      	Description = "The standard issue helmet for the Nokko Warframe.",
-     	ExcludeFrlmCodex = true,
+     	ExcludeFromCodex = true,
      	Image = "NokkoHelmet.png",
      	InternalName = "/Lotus/Upgrades/Skins/Nokko/NokkoHelmet",
      	Link = "Nokko Helmet", 
@@ -3945,7 +3945,7 @@ return {
     ["Nokko Mycorrhiza Helmet"] = {
      	CodexSecret = false,
      	Description = "Nokko’s alternate helm proves that the style of a warrior doesn’t have to sacrifice function.",
-     	ExcludeFrlmCodex = false,
+     	ExcludeFromCodex = false,
      	Image = "NokkoMycorrhizaHelmet.png",
      	InternalName = "/Lotus/Upgrades/Skins/Nokko/NokkoAltHelmet",
      	Link = "Nokko Mycorrhiza Helmet", 

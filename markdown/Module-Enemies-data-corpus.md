@@ -1,7 +1,7 @@
 ---
 title: "Module:Enemies/data/corpus"
 wiki_url: "https://wiki.warframe.com/w/Module/Enemies/data/corpus"
-wiki_timestamp: "2026-07-18T17:29:47Z"
+wiki_timestamp: "2026-12-26T19:33:02Z"
 ---
 
 *Documentation for this module may be created at [Module:Enemies/data/corpus/doc](/w/Module:Enemies/data/corpus/doc?action=edit&redlink=1 "Module:Enemies/data/corpus/doc (page does not exist)")*
@@ -4722,7 +4722,7 @@ return {
 			Health = 60,
 			EximusHealth = 60,
 			Shield = 200,
-			EximusHealth = 200,
+			EximusShield = 200,
 			Affinity = 250,
 			BaseLevel = 1,
 			Multis = { "Fanny Pack: 3.0x" },
@@ -10625,7 +10625,7 @@ return {
 			Health = 90,
 			EximusHealth = 90,
 			Shield = 120,
-			EximusHealth = 120,
+			EximusShield = 120,
 			Affinity = 100,
 			BaseLevel = 1,
 			Multis = { "Fanny Pack: 3.0x", "Gun: 0.5x" },
@@ -10702,7 +10702,7 @@ return {
 			Health = 750,
 			EximusHealth = 100,
 			Shield = 150,
-			EximusHealth = 150,
+			EximusShield = 150,
 			Affinity = -1,
 			BaseLevel = 1,
 			Multis = { "Head: 3.0x" },
@@ -11025,7 +11025,7 @@ return {
 			Health = 90,
 			EximusHealth = 90,
 			Shield = 170,
-			EximusSHield = 170,
+			EximusShield = 170,
 			Affinity = 300,
 			EximusAffinity = 600,
 			BaseLevel = 1,
@@ -11120,7 +11120,7 @@ return {
 						Impact = 1,
 					},
 					TotalDamage = 150,
-					StatusChange = 0.01,
+					StatusChance = 0.01,
 				},
 			},
 			Health = 500,
@@ -12142,7 +12142,7 @@ return {
 			Health = 60,
 			EximusHealth = 250,
 			Shield = 450,
-			EximusHealth = 450,
+			EximusShield = 450,
 			Affinity = 300,
 			BaseLevel = 1,
 			Multis = { "Head: 3.0x" },

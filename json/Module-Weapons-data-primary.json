@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-22T08:37:12.710Z"
+    "converted_at": "2026-12-27T08:29:03.430Z"
   },
   "_comments": "\t\t--Users = { },",
   "Tenet Tetra": {
@@ -42,10 +42,11 @@
     "Name": "Tenet Tetra",
     "Attacks": [
       {
+        "ShotSpeed": 100,
         "CritChance": 0.28,
         "StatusChance": 0.3,
         "FireRate": 5,
-        "ShotSpeed": 100,
+        "Trigger": "Auto",
         "IsSilent": false,
         "MinSpread": 3,
         "AmmoCost": 1,
@@ -195,6 +196,7 @@
           "Reduction": 0.5,
           "StartRange": 0
         },
+        "AttackParentIndex": 2,
         "Range": 6,
         "FireRate": 1,
         "Multishot": 1,
@@ -323,6 +325,7 @@
         "ForcedProcs": [
           "Stagger"
         ],
+        "AttackParentIndex": 3,
         "ShotSpeed": 6,
         "FireRate": 2,
         "Multishot": 5,
@@ -345,7 +348,7 @@
         "AttackParentIndex": 4,
         "Range": 2,
         "FireRate": 2,
-        "Multishot": 1,
+        "Multishot": 5,
         "IsSilent": false,
         "AttackIndex": 5,
         "AttackName": "Cluster Bombs Explosion",
@@ -429,6 +432,7 @@
           "Reduction": 0.15,
           "StartRange": 0
         },
+        "AttackParentIndex": 1,
         "Range": 1.6,
         "FireRate": 4.67,
         "Multishot": 1,
@@ -468,6 +472,7 @@
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "AttackParentIndex": 3,
         "Range": 6,
         "FireRate": 1.33,
         "Multishot": 1,
@@ -525,26 +530,27 @@
     "Disposition": 1.2,
     "Attacks": [
       {
-        "StatusChance": 0.12,
         "CritChance": 0.24,
-        "FireRate": 10,
-        "Accuracy": 14.3,
-        "MinSpread": 6,
-        "IsSilent": false,
         "Range": 300,
-        "AmmoCost": 1,
+        "FireRate": 10,
         "Multishot": 1,
-        "MaxSpread": 8,
         "AttackIndex": 1,
         "AttackName": "Full Auto Mode",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
+        "CritMultiplier": 2,
+        "Accuracy": 14.3,
+        "Trigger": "Auto",
+        "AmmoCost": 1,
+        "MaxSpread": 8,
+        "MinSpread": 6,
+        "PunchThrough": 0,
+        "StatusChance": 0.12,
+        "IsSilent": false,
         "Damage": {
           "Puncture": 9.8,
           "Slash": 8.4,
           "Impact": 9.8
-        },
-        "CritMultiplier": 2
+        }
       },
       {
         "CritChance": 0.28,
@@ -902,8 +908,9 @@
       {
         "ChargeTime": 0.4,
         "CritChance": 0.35,
-        "Trigger": "Charge",
         "StatusChance": 0.21,
+        "Trigger": "Charge",
+        "AttackParentIndex": 2,
         "IsSilent": false,
         "FireRate": 1,
         "Multishot": 3,
@@ -1029,6 +1036,7 @@
       {
         "CritChance": 0.15,
         "StatusChance": 0.2,
+        "AttackParentIndex": 2,
         "IsSilent": false,
         "FireRate": 1.67,
         "Multishot": 6,
@@ -1050,6 +1058,7 @@
           "Reduction": 0.9,
           "StartRange": 0
         },
+        "AttackParentIndex": 3,
         "Range": 3,
         "FireRate": 1.67,
         "Multishot": 6,
@@ -1177,7 +1186,7 @@
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "AttackParentIndex": 1,
+        "AttackParentIndex": 2,
         "Range": 3.4,
         "FireRate": 5,
         "Multishot": 1,
@@ -1322,7 +1331,7 @@
         "CritChance": 0.2,
         "StatusChance": 0.2,
         "FireRate": 3,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "IsSilent": false,
         "MinSpread": 2,
         "AmmoCost": 1,
@@ -1597,6 +1606,7 @@
         "AttackName": "Semi-Auto Mode",
         "ShotType": "Projectile",
         "CritMultiplier": 2.2,
+        "Trigger": "Semi-Auto",
         "AmmoCost": 10,
         "IsSilent": true,
         "ShotSpeed": 120,
@@ -1885,7 +1895,7 @@
         "AttackName": "Spear Throw",
         "ShotType": "Projectile",
         "CritMultiplier": 3,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "Reload": 1.8,
         "IsSilent": true,
         "ShotSpeed": 90,
@@ -2442,7 +2452,7 @@
         "AttackName": "Spear Throw",
         "ShotType": "Projectile",
         "CritMultiplier": 3,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "Reload": 1.8,
         "IsSilent": true,
         "ShotSpeed": 90,
@@ -2506,8 +2516,9 @@
     "Attacks": [
       {
         "CritChance": 0.20999999,
-        "StatusChance": 0.25,
         "FireRate": 7.8334,
+        "StatusChance": 0.25,
+        "Trigger": "Auto",
         "IsSilent": false,
         "MinSpread": 0.5,
         "AmmoCost": 1,
@@ -2922,26 +2933,27 @@
     "Disposition": 1.2,
     "Attacks": [
       {
-        "StatusChance": 0.12,
         "CritChance": 0.24,
-        "FireRate": 10,
-        "Accuracy": 25,
-        "MinSpread": 3,
-        "IsSilent": false,
         "Range": 300,
-        "AmmoCost": 1,
+        "FireRate": 10,
         "Multishot": 1,
-        "MaxSpread": 5,
         "AttackIndex": 1,
         "AttackName": "Full Auto Mode",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
+        "CritMultiplier": 2.6,
+        "Accuracy": 25,
+        "Trigger": "Auto",
+        "AmmoCost": 1,
+        "MaxSpread": 5,
+        "MinSpread": 3,
+        "PunchThrough": 0,
+        "StatusChance": 0.12,
+        "IsSilent": false,
         "Damage": {
           "Puncture": 10.5,
           "Slash": 9,
           "Impact": 10.5
-        },
-        "CritMultiplier": 2.6
+        }
       },
       {
         "CritChance": 0.3,
@@ -3276,7 +3288,7 @@
     "Magazine": 1,
     "Image": "Nunchasa.png",
     "_RetiredDisposition": 0.5,
-    "Accuracy": 100,
+    "Accuracy": 16.7,
     "Trigger": "Charge",
     "ExilusPolarity": "Naramon",
     "CompatibilityTags": [
@@ -3607,24 +3619,25 @@
         }
       },
       {
-        "StatusChance": 0.5,
         "CritChance": 0.02,
         "FireRate": 1,
-        "Accuracy": 80,
-        "ShotSpeed": 60,
-        "IsSilent": false,
-        "MinSpread": 1,
-        "AmmoCost": 0,
         "Multishot": 1,
-        "MaxSpread": 1.5,
         "AttackIndex": 2,
         "AttackName": "Alt-Fire Glaive",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 1.4,
+        "Accuracy": 80,
+        "Trigger": "Semi-Auto",
+        "AmmoCost": 0,
+        "MaxSpread": 1.5,
+        "ShotSpeed": 60,
+        "MinSpread": 1,
+        "PunchThrough": 0,
+        "StatusChance": 0.5,
+        "IsSilent": false,
         "Damage": {
           "Slash": 20
-        },
-        "CritMultiplier": 1.4
+        }
       },
       {
         "CritChance": 0.02,
@@ -3741,15 +3754,16 @@
       },
       {
         "CritChance": 0.38,
+        "StatusChance": 0.22,
+        "AttackParentIndex": 2,
+        "Range": 3,
+        "FireRate": 4.67,
+        "Multishot": 1,
         "Falloff": {
           "EndRange": 3,
           "Reduction": 0.1,
           "StartRange": 0
         },
-        "Range": 3,
-        "FireRate": 4.67,
-        "Multishot": 1,
-        "StatusChance": 0.22,
         "AttackIndex": 3,
         "AttackName": "Incarnon Form AoE",
         "IsSilent": false,
@@ -3849,13 +3863,14 @@
       },
       {
         "CritChance": 0.3,
-        "StatusChance": 0.3,
-        "Trigger": "Auto",
         "Falloff": {
           "EndRange": 2,
           "Reduction": 0,
           "StartRange": 0
         },
+        "StatusChance": 0.3,
+        "Trigger": "Auto",
+        "AttackParentIndex": 2,
         "Range": 2,
         "FireRate": 20,
         "Multishot": 1,
@@ -4155,6 +4170,7 @@
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "AttackParentIndex": 1,
         "Range": 3.6,
         "FireRate": 1.33,
         "Multishot": 1,
@@ -4176,7 +4192,7 @@
         "AttackName": "Spear Throw",
         "ShotType": "Projectile",
         "CritMultiplier": 2,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "Reload": 2,
         "IsSilent": false,
         "ShotSpeed": 90,
@@ -4421,10 +4437,11 @@
     "Name": "Quellor",
     "Attacks": [
       {
+        "MinSpread": 2,
         "CritChance": 0.12,
         "StatusChance": 0.38,
         "FireRate": 6,
-        "MinSpread": 2,
+        "Trigger": "Auto",
         "IsSilent": false,
         "Range": 300,
         "AmmoCost": 1,
@@ -4561,13 +4578,14 @@
       },
       {
         "CritChance": 0.28,
-        "StatusChance": 0.3,
-        "Trigger": "Auto",
         "Falloff": {
           "EndRange": 2,
           "Reduction": 1,
           "StartRange": 0
         },
+        "StatusChance": 0.3,
+        "Trigger": "Auto",
+        "AttackParentIndex": 2,
         "Range": 2,
         "FireRate": 20,
         "Multishot": 1,
@@ -4995,6 +5013,7 @@
       {
         "CritChance": 0.25,
         "StatusChance": 0.31,
+        "AttackParentIndex": 2,
         "IsSilent": false,
         "FireRate": 2.17,
         "Multishot": 3,
@@ -5127,24 +5146,24 @@
         "Range": 25,
         "FireRate": 1.67,
         "Multishot": 6,
-        "Ammocost": 4,
+        "AttackIndex": 2,
         "AttackName": "Alt-Fire",
         "ShotType": "Projectile",
         "CritMultiplier": 2.2,
-        "ForcedProcs": [
-          "Impact",
-          "Magnetic"
-        ],
-        "ShotSpeed": 40,
+        "AmmoCost": 4,
         "IsSilent": true,
+        "ShotSpeed": 40,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.4,
+        "ForcedProcs": [
+          "Impact",
+          "Magnetic"
+        ],
         "Damage": {
           "Blast": 303
-        },
-        "AttackIndex": 2
+        }
       }
     ],
     "Family": "Bassocyst",
@@ -5388,10 +5407,11 @@
         }
       },
       {
+        "MinSpread": 2,
         "CritChance": 0.09,
         "StatusChance": 0.27,
         "FireRate": 6,
-        "MinSpread": 2,
+        "Trigger": "Auto",
         "IsSilent": false,
         "Range": 300,
         "AmmoCost": 1,
@@ -5535,24 +5555,25 @@
     "Name": "Alternox",
     "Attacks": [
       {
-        "StatusChance": 0.3,
         "CritChance": 0.14,
-        "FireRate": 4.33,
-        "ShotSpeed": 60,
-        "IsSilent": false,
-        "MinSpread": 3,
         "ExtraHeadshotDmg": -2,
-        "AmmoCost": 1,
+        "FireRate": 4.33,
         "Multishot": 1,
-        "MaxSpread": 8,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2.2,
+        "Trigger": "Auto",
+        "AmmoCost": 1,
+        "MaxSpread": 8,
+        "ShotSpeed": 60,
+        "MinSpread": 3,
+        "PunchThrough": 0,
+        "StatusChance": 0.3,
+        "IsSilent": false,
         "Damage": {
           "Electricity": 62
-        },
-        "CritMultiplier": 2.2
+        }
       },
       {
         "ShotSpeed": 60,
@@ -6102,6 +6123,7 @@
         "ShotType": "Hit-Scan",
         "CritMultiplier": 1.5,
         "Accuracy": 33.33,
+        "Trigger": "Burst",
         "BurstDelay": 0.12,
         "AmmoCost": 1,
         "MaxSpread": 6,
@@ -6373,10 +6395,11 @@
     "Name": "Zenith",
     "Attacks": [
       {
+        "MinSpread": 2,
         "CritChance": 0.1,
         "StatusChance": 0.34,
         "FireRate": 10.83,
-        "MinSpread": 2,
+        "Trigger": "Auto",
         "IsSilent": false,
         "Range": 300,
         "AmmoCost": 1,
@@ -6848,24 +6871,25 @@
         }
       },
       {
-        "StatusChance": 0.5,
         "CritChance": 0.1,
         "FireRate": 1,
-        "Accuracy": 80,
-        "ShotSpeed": 75,
-        "IsSilent": false,
-        "MinSpread": 1,
-        "AmmoCost": 0,
         "Multishot": 1,
-        "MaxSpread": 1.5,
         "AttackIndex": 2,
         "AttackName": "Alt-Fire Glaive",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2,
+        "Accuracy": 80,
+        "Trigger": "Semi-Auto",
+        "AmmoCost": 0,
+        "MaxSpread": 1.5,
+        "ShotSpeed": 75,
+        "MinSpread": 1,
+        "PunchThrough": 0,
+        "StatusChance": 0.5,
+        "IsSilent": false,
         "Damage": {
           "Slash": 20
-        },
-        "CritMultiplier": 2
+        }
       },
       {
         "CritChance": 0.1,
@@ -7098,7 +7122,7 @@
         "ShotType": "Projectile",
         "CritMultiplier": 1.5,
         "Accuracy": 25,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "AmmoCost": 10,
         "MaxSpread": 6,
         "ShotSpeed": 25,
@@ -7203,6 +7227,7 @@
         "AttackName": "Burst",
         "ShotType": "Hit-Scan",
         "CritMultiplier": 3,
+        "Trigger": "Burst",
         "BurstDelay": 0.08,
         "AmmoCost": 1,
         "MaxSpread": 6,
@@ -7217,10 +7242,11 @@
         }
       },
       {
+        "MinSpread": 0,
         "CritChance": 0.42,
         "StatusChance": 0.18,
         "FireRate": 5,
-        "MinSpread": 0,
+        "Trigger": "Semi-Auto",
         "IsSilent": false,
         "Range": 300,
         "AmmoCost": 1,
@@ -7238,10 +7264,11 @@
         "CritMultiplier": 3.4
       },
       {
+        "MinSpread": 0,
         "CritChance": 0.16,
         "StatusChance": 0.32,
         "FireRate": 8.33,
-        "MinSpread": 0,
+        "Trigger": "Auto",
         "IsSilent": false,
         "Range": 300,
         "AmmoCost": 1,
@@ -7441,7 +7468,7 @@
     "Link": "Vinquibus",
     "AmmoType": "Primary",
     "_RetiredDisposition": 0.7,
-    "Accuracy": 33.6,
+    "Accuracy": 28.6,
     "Trigger": "Semi-Auto",
     "Magazine": 8,
     "CompatibilityTags": [
@@ -8427,24 +8454,25 @@
     "Name": "Alternox Prime",
     "Attacks": [
       {
-        "StatusChance": 0.4,
         "CritChance": 0.2,
-        "FireRate": 5.33,
-        "ShotSpeed": 60,
-        "IsSilent": false,
-        "MinSpread": 3,
         "ExtraHeadshotDmg": -2,
-        "AmmoCost": 1,
+        "FireRate": 5.33,
         "Multishot": 1,
-        "MaxSpread": 8,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2.2,
+        "Trigger": "Auto",
+        "AmmoCost": 1,
+        "MaxSpread": 8,
+        "ShotSpeed": 60,
+        "MinSpread": 3,
+        "PunchThrough": 0,
+        "StatusChance": 0.4,
+        "IsSilent": false,
         "Damage": {
           "Electricity": 75
-        },
-        "CritMultiplier": 2.2
+        }
       },
       {
         "ShotSpeed": 60,
@@ -8827,6 +8855,7 @@
           "Reduction": 0.15,
           "StartRange": 0
         },
+        "AttackParentIndex": 1,
         "Range": 1.6,
         "FireRate": 4.67,
         "Multishot": 1,
@@ -8866,6 +8895,7 @@
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "AttackParentIndex": 3,
         "Range": 6,
         "FireRate": 1.33,
         "Multishot": 1,
@@ -9847,7 +9877,7 @@
         "AttackName": "Cube (direct hit)",
         "ShotType": "Projectile",
         "CritMultiplier": 1.5,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "AmmoCost": 10,
         "MaxSpread": 6,
         "ShotSpeed": 25,
@@ -10226,15 +10256,16 @@
       },
       {
         "CritChance": 0.3,
+        "StatusChance": 0.12,
+        "AttackParentIndex": 2,
+        "Range": 3,
+        "FireRate": 5,
+        "Multishot": 1,
         "Falloff": {
           "EndRange": 3,
           "Reduction": 0.1,
           "StartRange": 0
         },
-        "Range": 3,
-        "FireRate": 5,
-        "Multishot": 1,
-        "StatusChance": 0.12,
         "AttackIndex": 3,
         "AttackName": "Incarnon Form AoE",
         "IsSilent": false,
@@ -10423,15 +10454,16 @@
       },
       {
         "CritChance": 0.3,
+        "StatusChance": 0.3,
+        "AttackParentIndex": 2,
+        "Range": 3,
+        "FireRate": 5.67,
+        "Multishot": 1,
         "Falloff": {
           "EndRange": 3,
           "Reduction": 0.1,
           "StartRange": 0
         },
-        "Range": 3,
-        "FireRate": 5.67,
-        "Multishot": 1,
-        "StatusChance": 0.3,
         "AttackIndex": 3,
         "AttackName": "Incarnon Form AoE",
         "IsSilent": false,
@@ -10978,12 +11010,12 @@
       "Naramon"
     ],
     "Slot": "Primary",
-    "InternalName": "Enkaus",
+    "InternalName": "/Lotus/Weapons/Tenno/LongGuns/TnInkRifle/TnInkRifleWeapon",
     "SellPrice": 5000,
     "Magazine": 60,
     "Image": "Enkaus.png",
     "_RetiredDisposition": 0.8,
-    "Accuracy": 1,
+    "Accuracy": 100,
     "Trigger": "Held / Semi",
     "ExilusPolarity": "Naramon",
     "CompatibilityTags": [
@@ -12156,14 +12188,14 @@
         }
       },
       {
-        "PunchThrough": 0,
-        "CritChance": 0.4,
-        "StatusChance": 0.5,
         "Falloff": {
           "EndRange": 7.2,
           "Reduction": 0.7,
           "StartRange": 0
         },
+        "CritChance": 0.4,
+        "StatusChance": 0.5,
+        "ShotType": "AoE",
         "Trigger": "Charge",
         "AttackParentIndex": 2,
         "Range": 7.2,
@@ -12172,8 +12204,8 @@
         "IsSilent": false,
         "AttackIndex": 3,
         "AttackName": "Alt-Fire AoE",
-        "EmbedDelay": 0.36,
-        "ShotType": "AoE",
+        "PunchThrough": 0,
+        "ExplosionDelay": 0.36,
         "Damage": {
           "Radiation": 1200
         },
@@ -12521,7 +12553,7 @@
     "Slot": "Primary",
     "Magazine": 4,
     "_RetiredDisposition": 1.1,
-    "Accuracy": 4,
+    "Accuracy": 4.8,
     "Trigger": "Semi-Auto",
     "ExilusPolarity": "Naramon",
     "Mastery": 8,
@@ -12631,6 +12663,11 @@
       },
       {
         "CritChance": 0.25,
+        "Falloff": {
+          "EndRange": 600,
+          "Reduction": 0.5,
+          "StartRange": 400
+        },
         "FireRate": 1,
         "Multishot": 1,
         "AttackIndex": 2,
@@ -12907,15 +12944,16 @@
       {
         "ChargeTime": 1.2,
         "CritChance": 0.25,
+        "StatusChance": 0.38,
+        "AttackParentIndex": 2,
+        "Range": 4,
+        "FireRate": 1,
+        "Multishot": 1,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.7,
           "StartRange": 0.9
         },
-        "Range": 4,
-        "FireRate": 1,
-        "Multishot": 1,
-        "StatusChance": 0.38,
         "AttackIndex": 3,
         "AttackName": "Charged Radial Attack",
         "IsSilent": false,
@@ -13199,7 +13237,7 @@
         "ShotType": "Projectile",
         "CritMultiplier": 2,
         "Accuracy": 16.7,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "Reload": 0.6,
         "MaxSpread": 12,
         "ShotSpeed": 150,
@@ -13557,7 +13595,7 @@
         "ShotType": "Projectile",
         "CritMultiplier": 2,
         "Accuracy": 16.7,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "Reload": 0.6,
         "MaxSpread": 12,
         "ShotSpeed": 150,
@@ -13747,15 +13785,16 @@
       },
       {
         "CritChance": 0.2,
+        "StatusChance": 0.1,
+        "AttackParentIndex": 2,
+        "Range": 3,
+        "FireRate": 5,
+        "Multishot": 1,
         "Falloff": {
           "EndRange": 3,
           "Reduction": 0.1,
           "StartRange": 0
         },
-        "Range": 3,
-        "FireRate": 5,
-        "Multishot": 1,
-        "StatusChance": 0.1,
         "AttackIndex": 3,
         "AttackName": "Incarnon Form AoE",
         "IsSilent": false,
@@ -13859,7 +13898,7 @@
     "Magazine": 200,
     "Image": "Reconifex.png",
     "_RetiredDisposition": 1,
-    "Accuracy": 13.3,
+    "Accuracy": 33.3,
     "Trigger": "Auto",
     "ExilusPolarity": "Naramon",
     "CompatibilityTags": [
@@ -13962,7 +14001,7 @@
         "ShotType": "Projectile",
         "CritMultiplier": 1.5,
         "Accuracy": 25,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "AmmoCost": 10,
         "MaxSpread": 6,
         "ShotSpeed": 25,
@@ -14637,6 +14676,7 @@
         "ForcedProcs": [
           "Stagger"
         ],
+        "AttackParentIndex": 3,
         "ShotSpeed": 6,
         "FireRate": 2,
         "Multishot": 5,
@@ -14659,7 +14699,7 @@
         "AttackParentIndex": 4,
         "Range": 2,
         "FireRate": 2,
-        "Multishot": 1,
+        "Multishot": 5,
         "IsSilent": false,
         "AttackIndex": 5,
         "AttackName": "Cluster Bombs Explosion",
@@ -14746,6 +14786,7 @@
         "AttackName": "Semi-Auto Mode",
         "ShotType": "Projectile",
         "CritMultiplier": 2.2,
+        "Trigger": "Semi-Auto",
         "AmmoCost": 10,
         "IsSilent": true,
         "ShotSpeed": 100,
@@ -14840,6 +14881,7 @@
           "Reduction": 0.6,
           "StartRange": 0
         },
+        "AttackParentIndex": 1,
         "Range": 6,
         "FireRate": 1,
         "Multishot": 1,
@@ -14881,6 +14923,7 @@
           "Reduction": 0.6,
           "StartRange": 0
         },
+        "AttackParentIndex": 3,
         "Range": 6,
         "FireRate": 1,
         "Multishot": 1,
@@ -15174,7 +15217,7 @@
         "ShotType": "Projectile",
         "CritMultiplier": 2,
         "Accuracy": 16.7,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "Reload": 0.6,
         "IsSilent": false,
         "ShotSpeed": 90,
@@ -15609,6 +15652,7 @@
           "Reduction": 0.6,
           "StartRange": 0
         },
+        "AttackParentIndex": 1,
         "Range": 4.6,
         "FireRate": 2,
         "Multishot": 1,
@@ -15650,6 +15694,7 @@
           "Reduction": 0.6,
           "StartRange": 0
         },
+        "AttackParentIndex": 3,
         "Range": 4.6,
         "FireRate": 2,
         "Multishot": 1,
@@ -15926,7 +15971,7 @@
         "AttackName": "Infested Orb",
         "ShotType": "Projectile",
         "CritMultiplier": 0,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "AmmoCost": 5,
         "IsSilent": false,
         "ShotSpeed": 5,
@@ -16833,6 +16878,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "AttackParentIndex": 1,
         "Range": 4,
         "FireRate": 2.67,
         "Multishot": 1,
@@ -16856,7 +16902,7 @@
         "AttackName": "Spear Throw",
         "ShotType": "Projectile",
         "CritMultiplier": 2,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "Reload": 2,
         "IsSilent": false,
         "ShotSpeed": 90,
@@ -17985,7 +18031,7 @@
         "ShotType": "Projectile",
         "CritMultiplier": 2.3,
         "Accuracy": 100,
-        "Trigger": "Semi",
+        "Trigger": "Semi-Auto",
         "AmmoCost": 1,
         "IsSilent": false,
         "ShotSpeed": 60,

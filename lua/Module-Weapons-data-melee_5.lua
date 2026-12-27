@@ -1,4 +1,3 @@
-
 return {
 	["Ack & Brunt"] = {
 		Attacks = {
@@ -42,7 +41,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2,
 				Damage = { Impact = 298 },
@@ -57,7 +55,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2,
 				Damage = { Blast = 447 },
@@ -198,7 +195,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.24,
 				CritMultiplier = 2,
-				Damage = { Electricity = 378 },
+				Damage = { Electricity = 390 },
 				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.25,
 				ForcedProcs = { "Lifted" },
@@ -572,7 +569,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.32,
 				CritMultiplier = 2.4,
 				Damage = { Slash = 600 },
@@ -587,7 +583,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.32,
 				CritMultiplier = 2.4,
 				Damage = { Slash = 900 },
@@ -626,7 +621,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Duviri" },
-		WindUp = 0.7,
+		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
 	["Arum Spinosa"] = {
@@ -678,7 +673,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.09,
 				CritMultiplier = 1.9,
 				Damage = { Impact = 594 },
@@ -693,7 +687,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.09,
 				CritMultiplier = 1.9,
 				Damage = { Blast = 891 },
@@ -836,11 +829,11 @@ return {
 				CritChance = 0.34,
 				CritMultiplier = 3,
 				Damage = { Blast = 510 },
-				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.17,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
-				Range = 7,
+				Range = 8,
 				ShotType = "AoE",
 				StatusChance = 0.1 
 			} 
@@ -978,7 +971,7 @@ return {
 				CritChance = 0.24,
 				CritMultiplier = 2.6,
 				Damage = { Blast = 528 },
-				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.08,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
@@ -1281,7 +1274,7 @@ return {
 		Family = "Cadus",
 		GripType = "MELEE_ONE_HAND",
 		FollowThrough = 0.5,
-		HeavyAttack = 850,
+		HeavyAttack = 650,
 		Image = "Cadus.png",
 		InternalName = "/Lotus/Weapons/Tenno/Melee/Staff/SingleStaff",
 		Introduced = "30.5",
@@ -1292,7 +1285,7 @@ return {
 		Name = "Cadus",
 		Polarities = { "Vazarin" },
 		SellPrice = 5000,
-		SlideAttack = 170,
+		SlideAttack = 130,
 		Slot = "Melee",
 		StancePolarity = "Unairu",
 		SweepRadius = 0.25,
@@ -1417,7 +1410,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.09,
 				CritMultiplier = 2,
 				Damage = { Impact = 520 },
@@ -1432,7 +1424,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.09,
 				CritMultiplier = 2,
 				Damage = { Blast = 780 },
@@ -1516,7 +1507,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.1,
 				CritMultiplier = 1.5,
 				Damage = { Impact = 280 },
@@ -1531,7 +1521,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.1,
 				CritMultiplier = 2,
 				Damage = { Blast = 420 },
@@ -1603,6 +1592,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Toxin = 333 },
@@ -1616,6 +1606,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Toxin = 666 },
@@ -1646,6 +1637,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
@@ -1660,6 +1652,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
@@ -1748,11 +1741,11 @@ return {
 				CritChance = 0.2,
 				CritMultiplier = 2,
 				Damage = { Electricity = 432 },
-				Falloff = { EndRange = 8, Reduction = 0.5, StartRange = 0 },
+				Falloff = { EndRange = 7, Reduction = 0.5, StartRange = 0 },
 				FireRate = 1.08,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
-				Range = 8,
+				Range = 7,
 				ShotType = "AoE",
 				StatusChance = 0.45 
 			},
@@ -1988,7 +1981,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.3,
 				Damage = { Impact = 570 },
@@ -2003,7 +1995,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.3,
 				Damage = { Blast = 855 },
@@ -2026,7 +2017,7 @@ return {
 		Family = "Caustacyst",
 		GripType = "MELEE_ONE_HAND",
 		FollowThrough = 0.6,
-		HeavyAttack = 1560,
+		HeavyAttack = 1710,
 		Image = "CodaCaustacyst.png",
 		InternalName = "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaCaustacyst/CodaCaustacyst",
 		Introduced = "38.5",
@@ -2038,7 +2029,7 @@ return {
 		Name = "Coda Caustacyst",
 		Polarities = { "Madurai" },
 		SellPrice = 5000,
-		SlideAttack = 520,
+		SlideAttack = 570,
 		Slot = "Melee",
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.2,
@@ -2291,6 +2282,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
 				Damage = { Viral = 405 },
@@ -2304,6 +2296,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.12,
 				CritMultiplier = 2.4,
 				Damage = { Viral = 810 },
@@ -2332,6 +2325,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.24,
 				CritMultiplier = 2.5,
@@ -2346,6 +2340,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.24,
 				CritMultiplier = 2.5,
@@ -2409,7 +2404,7 @@ return {
 		Name = "Coda Pathocyst",
 		Polarities = { "Madurai", "Vazarin" },
 		SellPrice = 5000,
-		SlideAttack = 524,
+		SlideAttack = 540,
 		Slot = "Melee",
 		StancePolarity = "Naramon",
 		SweepRadius = 0.25,
@@ -2447,7 +2442,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
 				Damage = { Blast = 400 },
@@ -2462,7 +2456,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
 				Damage = { Blast = 600 },
@@ -2534,7 +2527,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.30,
 				CritMultiplier = 2.5,
 				Damage = { Blast = 450 },
@@ -2549,7 +2541,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.30,
 				CritMultiplier = 2.5,
 				Damage = { Blast = 675 },
@@ -4700,7 +4691,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.34,
 				CritMultiplier = 2.6,
 				Damage = { Impact = 440 },
@@ -4715,15 +4705,14 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.34,
 				CritMultiplier = 2.6,
 				Damage = { Blast = 660 },
-				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
-				Range = 8,
+				Range = 9,
 				ShotType = "AoE",
 				StatusChance = 0.1 
 			} 
@@ -4762,7 +4751,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Duviri" },
-		WindUp = 0.7,
+		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
 	Ekhein = {
@@ -5354,6 +5343,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.14,
 				CritMultiplier = 1.8,
 				Damage = { Electricity = 345 },
@@ -5367,6 +5357,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.14,
 				CritMultiplier = 1.8,
 				Damage = { Electricity = 690 },
@@ -5397,6 +5388,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.16,
 				CritMultiplier = 2,
@@ -5411,6 +5403,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.16,
 				CritMultiplier = 2,
@@ -5442,7 +5435,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.12,
 				CritMultiplier = 1.6,
-				Damage = { Electricity = 750 },
+				Damage = { Electricity = 690 },
 				Falloff = { EndRange = 6, Reduction = 0.3, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = { "Lifted" },
@@ -5922,7 +5915,7 @@ return {
 				AttackName = "Slam Attack",
 				CritChance = 0.19,
 				CritMultiplier = 2.5,
-				Damage = { Impact = 702 },
+				Damage = { Impact = 468 },
 				Falloff = { EndRange = 8, Reduction = 0.5, StartRange = 0 },
 				FireRate = 1.083,
 				ForcedProcs = { "Impact" },
@@ -5936,7 +5929,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.19,
 				CritMultiplier = 2.5,
-				Damage = { Blast = 1170 },
+				Damage = { Blast = 702 },
 				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.083,
 				ForcedProcs = { "Lifted" },
@@ -5949,7 +5942,7 @@ return {
 		BlockAngle = 60,
 		Class = "Scythe",
 		ComboDur = 5,
-		CompatibilityTags = { "SCYTHE_STANCE" },
+		CompatibilityTags = { "SCYTHES_STANCE" },
 		Conclave = false,
 		Disposition = 1.2,
 		_RetiredDisposition = 0.9,
@@ -6495,6 +6488,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.14,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 190 },
@@ -6508,6 +6502,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.14,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 380 },
@@ -6538,6 +6533,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.16,
 				CritMultiplier = 2.2,
@@ -6552,6 +6548,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.16,
 				CritMultiplier = 2.2,
@@ -6651,6 +6648,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 296 },
@@ -6665,6 +6663,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 592 },
@@ -6695,6 +6694,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
@@ -6709,6 +6709,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
@@ -7022,11 +7023,11 @@ return {
 				CritChance = 0.32,
 				CritMultiplier = 2.4,
 				Damage = { Blast = 720 },
-				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
-				Range = 8,
+				Range = 9,
 				ShotType = "AoE",
 				StatusChance = 0.1 
 			} 
@@ -7231,6 +7232,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 450 },
@@ -7244,6 +7246,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 450 },
@@ -7274,6 +7277,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
@@ -7288,6 +7292,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
@@ -7387,6 +7392,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
 				Damage = { Blast = 329 },
@@ -7400,6 +7406,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
 				Damage = { Blast = 658 },
@@ -7430,6 +7437,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.5,
@@ -7444,6 +7452,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.5,
@@ -7502,7 +7511,7 @@ return {
 		Link = "Halikar Wraith",
 		Mastery = 13,
 		MaxRank = 30,
-		MeleeRange = 1.15,
+		MeleeRange = 1.2,
 		Name = "Halikar Wraith",
 		Polarities = { "Madurai", "Naramon", "Madurai" },
 		SellPrice = 5000,
@@ -7616,7 +7625,7 @@ return {
 				CritChance = 0.3,
 				CritMultiplier = 2.5,
 				Damage = { Heat = 130 },
-				EmbedDelay = 0.4,
+				ExplosionDelay = 0.4,
 				Falloff = { EndRange = 3, Reduction = 0.3, StartRange = 0 },
 				FireRate = 0.917,
 				IsSilent = true,
@@ -7627,7 +7636,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.5,
 				Damage = { Impact = 460 },
@@ -7642,7 +7650,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.5,
 				Damage = { Blast = 690 },
@@ -8072,7 +8079,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2,
 				Damage = { Impact = 720 },
@@ -8087,15 +8093,14 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2,
 				Damage = { Blast = 1080 },
-				Falloff = { EndRange = 6, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
 				FireRate = 0.75,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
-				Range = 6,
+				Range = 7,
 				ShotType = "AoE",
 				StatusChance = 0.1 
 			} 
@@ -8864,6 +8869,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.12,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 126 },
@@ -8877,6 +8883,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.12,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 252 },
@@ -8907,6 +8914,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.14,
 				CritMultiplier = 2.2,
@@ -8921,6 +8929,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.14,
 				CritMultiplier = 2.2,
@@ -9020,6 +9029,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 315 },
@@ -9033,6 +9043,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.12,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 630 },
@@ -9063,6 +9074,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
@@ -9077,6 +9089,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
@@ -10279,7 +10292,7 @@ return {
 				AttackName = "Slam Attack",
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
-				Damage = { Impact = 240 },
+				Damage = { Impact = 422 },
 				Falloff = { EndRange = 8, Reduction = 0.5, StartRange = 0 },
 				FireRate = 1.08,
 				ForcedProcs = { "Impact" },
@@ -10293,7 +10306,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
-				Damage = { Blast = 360 },
+				Damage = { Blast = 633 },
 				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.08,
 				ForcedProcs = { "Lifted" },
@@ -11592,7 +11605,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.16,
 				CritMultiplier = 2,
 				Damage = { Impact = 280 },
@@ -11607,7 +11619,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.16,
 				CritMultiplier = 2,
 				Damage = { Blast = 420 },
@@ -11693,7 +11704,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.6,
 				Damage = { Impact = 368 },
@@ -11708,7 +11718,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.6,
 				Damage = { Blast = 552 },
@@ -11920,6 +11929,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 293 },
@@ -11933,6 +11943,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 586 },
@@ -11962,6 +11973,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
@@ -11976,6 +11988,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
@@ -12161,7 +12174,7 @@ return {
 				CritChance = 0.08,
 				CritMultiplier = 1.5,
 				Damage = { Blast = 450 },
-				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
 				FireRate = 0.917,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
@@ -12297,6 +12310,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.17,
 				CritMultiplier = 2.3,
 				Damage = { Viral = 393 },
@@ -12310,6 +12324,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.17,
 				CritMultiplier = 2.3,
 				Damage = { Viral = 786 },
@@ -12338,6 +12353,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.5,
@@ -12352,6 +12368,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.5,
@@ -12838,7 +12855,7 @@ return {
 		Family = "Machete",
 		GripType = "MELEE_ONE_HAND",
 		FollowThrough = 0.7,
-		HeavyAttack = 756,
+		HeavyAttack = 1158,
 		Image = "PrismaMachete.png",
 		InternalName = "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/PrismaMachete",
 		Introduced = "30.3.5",
@@ -13402,7 +13419,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.3,
 				CritMultiplier = 2,
 				Damage = { Impact = 460 },
@@ -13417,7 +13433,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.3,
 				CritMultiplier = 2,
 				Damage = { Blast = 690 },
@@ -13513,7 +13528,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.35,
 				CritMultiplier = 2.5,
 				Damage = { Impact = 520 },
@@ -13528,7 +13542,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.35,
 				CritMultiplier = 2.5,
 				Damage = { Blast = 780 },
@@ -13845,7 +13858,7 @@ return {
 				StatusChance = 0.1 
 			} 
 		},
-		BlockAngle = 55,
+		BlockAngle = 45,
 		Class = "Gunblade",
 		ComboDur = 5,
 		CompatibilityTags = { "GUNBLADE_STANCE" },
@@ -13937,7 +13950,7 @@ return {
 				StatusChance = 0.1 
 			} 
 		},
-		BlockAngle = 55,
+		BlockAngle = 45,
 		Class = "Gunblade",
 		ComboDur = 5,
 		CompatibilityTags = { "GUNBLADE_STANCE" },
@@ -15503,6 +15516,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Shield Throw Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.28,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 50 },
@@ -15773,7 +15787,7 @@ return {
 		MeleeRange = 2.5,
 		Name = "Skana",
 		SellPrice = 5000,
-		SlideAttack = 75,
+		SlideAttack = 120,
 		Slot = "Melee",
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
@@ -15813,7 +15827,7 @@ return {
 				CritChance = 0.26,
 				CritMultiplier = 2.6,
 				Damage = { Blast = 630 },
-				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 7, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
@@ -16013,7 +16027,7 @@ return {
 				AttackName = "Slam Attack",
 				CritChance = 0.16,
 				CritMultiplier = 2.4,
-				Damage = { Toxin = 168 },
+				Damage = { Toxin = 336 },
 				Falloff = { EndRange = 5, Reduction = 0.5, StartRange = 0 },
 				FireRate = 1.36,
 				ForcedProcs = { "Impact" },
@@ -16037,7 +16051,7 @@ return {
 				StatusChance = 0.1 
 			} 
 		},
-		BlockAngle = 60,
+		BlockAngle = 45,
 		Class = "Whip",
 		ComboDur = 5,
 		CompatibilityTags = { "WHIPS_STANCE" },
@@ -16097,7 +16111,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.4,
 				Damage = { Impact = 440 },
@@ -16112,7 +16125,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.4,
 				Damage = { Blast = 660 },
@@ -16204,7 +16216,7 @@ return {
 		_RetiredDisposition = 0.8,
 		Family = "Sun & Moon",
 		GripType = "MELEE_ONE_HAND",
-		FollowThrough = 0.6,
+		FollowThrough = 0.55,
 		HeavyAttack = 1140,
 		Image = "Sun&Moon.png",
 		InternalName = "/Lotus/Types/Friendly/PlayerControllable/Weapons/DuviriDualSwordsWeapon",
@@ -16262,7 +16274,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.22,
 				CritMultiplier = 2,
 				Damage = { Impact = 540 },
@@ -16277,7 +16288,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 3,
 				CritChance = 0.2,
 				CritMultiplier = 2,
 				Damage = { Blast = 810 },
@@ -16448,7 +16458,7 @@ return {
 		Link = "Synoid Heliocor",
 		Mastery = 11,
 		MaxRank = 30,
-		MeleeRange = 2.5,
+		MeleeRange = 2.6,
 		Name = "Synoid Heliocor",
 		SellPrice = 5000,
 		SlideAttack = 560,
@@ -16495,7 +16505,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.21,
 				CritMultiplier = 1.9,
-				Damage = { Blast = 522 },
+				Damage = { Blast = 591 },
 				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Lifted" },
@@ -16563,7 +16573,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.16,
 				CritMultiplier = 2,
 				Damage = { Impact = 428 },
@@ -16578,7 +16587,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.16,
 				CritMultiplier = 2,
 				Damage = { Blast = 642 },
@@ -16651,7 +16659,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
 				Damage = { Impact = 460 },
@@ -16666,7 +16673,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
 				Damage = { Blast = 690 },
@@ -16971,7 +16977,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 2,
 				Damage = { Electricity = 520 },
@@ -16986,7 +16991,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 2,
 				Damage = { Electricity = 780 },
@@ -17132,7 +17136,6 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 1.6,
 				Damage = { Impact = 456 },
@@ -17147,15 +17150,14 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.24,
 				CritMultiplier = 1.6,
 				Damage = { Blast = 684 },
-				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
+				Falloff = { EndRange = 8, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.08,
 				ForcedProcs = { "Lifted" },
 				IsSilent = true,
-				Range = 9,
+				Range = 8,
 				ShotType = "AoE",
 				StatusChance = 0.1 
 			} 
@@ -17318,7 +17320,7 @@ return {
 		Family = "Thalys",
 		GripType = "MELEE_ONE_HAND",
 		FollowThrough = 0.4,
-		HeavyAttack = 800,
+		HeavyAttack = 5400,
 		Image = "Thalys.png",
 		InternalName = "/Lotus/Weapons/Tenno/Zariman/Melee/HeavyScythe/ZarimanHeavyScythe/ZarimanHeavyScytheWeapon",
 		Introduced = "39",
@@ -18376,6 +18378,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Energy Wave Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 2.5,
 				Damage = { Electricity = 2 },
@@ -18557,7 +18560,6 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.4,
 				CritMultiplier = 3.2,
 				Damage = { Impact = 440 },
@@ -18572,7 +18574,6 @@ return {
 			{
 				AttackIndex = 5,
 				AttackName = "Heavy Slam Attack",
-				AttackParentIndex = 2,
 				CritChance = 0.34,
 				CritMultiplier = 2.6,
 				Damage = { Blast = 660 },
@@ -19022,7 +19023,7 @@ return {
 				AttackName = "Slam Attack",
 				CritChance = 0.26,
 				CritMultiplier = 3.2,
-				Damage = { Impact = 500 },
+				Damage = { Impact = 540 },
 				Falloff = { EndRange = 8, Reduction = 0.5, StartRange = 0 },
 				FireRate = 0.917,
 				ForcedProcs = { "Impact" },
@@ -19208,6 +19209,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 777 },
@@ -19221,6 +19223,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 1554 },
@@ -19271,7 +19274,7 @@ return {
 		Family = "Wolf Sledge",
 		GripType = "MELEE_ONE_HAND",
 		FollowThrough = 0.4,
-		HeavyAttack = 1036,
+		HeavyAttack = 1554,
 		Image = "WolfSledge.png",
 		InternalName = "/Lotus/Weapons/Tenno/Melee/Hammer/ThrowingHammer",
 		Introduced = "24.3",
@@ -19353,7 +19356,7 @@ return {
 		Name = "Wrath",
 		Polarities = { "Madurai" },
 		SellPrice = 5000,
-		SlideAttack = 500,
+		SlideAttack = 440,
 		Slot = "Melee",
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
@@ -19391,6 +19394,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Throw Bounce Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2.4,
 				Damage = { Electricity = 250 },
@@ -19404,6 +19408,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
+				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2.4,
 				Damage = { Electricity = 500 },
@@ -19433,6 +19438,7 @@ return {
 			{
 				AttackIndex = 6,
 				AttackName = "Charged Throw Bounce Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
@@ -19447,6 +19453,7 @@ return {
 			{
 				AttackIndex = 7,
 				AttackName = "Charged Throw Recall Explosion",
+				AttackParentIndex = 5,
 				ChargeTime = 1.192,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
@@ -19562,6 +19569,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Disc Explosion",
+				AttackParentIndex = 3,
 				ChargeTime = 1.09,
 				CritChance = 0.1,
 				CritMultiplier = 2,
@@ -19635,7 +19643,7 @@ return {
 		MeleeRange = 2.6,
 		Name = "Zenistar",
 		Polarities = { "Madurai" },
-		SlideAttack = 260,
+		SlideAttack = 596,
 		Slot = "Melee",
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,

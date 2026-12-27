@@ -1,12 +1,12 @@
 {
   "page": "Module:Enemies/data/sumpdazannah",
-  "wiki_timestamp": "2026-12-25T18:57:07Z",
-  "extracted_at": "2026-12-26T08:20:56.534814+00:00",
+  "wiki_timestamp": "2026-12-26T15:27:42Z",
+  "extracted_at": "2026-12-27T08:27:46.172004+00:00",
   "lua_files": [
     "Module-Enemies-data-sumpdazannah_0.lua"
   ],
   "lua_block_count": 1,
-  "file_size": 10709,
-  "comment_count": 32,
+  "file_size": 10577,
+  "comment_count": 3,
   "status": "success"
 }

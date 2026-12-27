@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-08-30T19:00:56.839Z"
+    "converted_at": "2026-12-27T08:28:47.460Z"
   },
   "_comments": "",
   "Tiberon Prime": {
@@ -561,10 +561,10 @@
     "Reload": 2,
     "Attacks": [
       {
-        "PvPDamageMultipler": 1.08,
         "HeadshotMultiplier": 1.2,
-        "ShotType": "Hit-Scan",
         "FireRate": 11.67,
+        "ShotType": "Hit-Scan",
+        "PvPDamageMultiplier": 1.08,
         "Damage": {
           "Puncture": 9.396,
           "Slash": 7.83,
@@ -2018,7 +2018,7 @@
   "Stradavar Prime": {
     "Attacks": [
       {
-        "HeadshotMultipier": 1.2,
+        "HeadshotMultiplier": 1.2,
         "FireRate": 10,
         "AttackName": "Full Auto Mode",
         "Accuracy": 25,
@@ -2634,10 +2634,10 @@
     "Reload": 3,
     "Attacks": [
       {
-        "PvPDamageMultipler": 1,
         "HeadshotMultiplier": 1.2,
-        "ShotType": "Hit-Scan",
         "FireRate": 14.17,
+        "ShotType": "Hit-Scan",
+        "PvPDamageMultiplier": 1,
         "Damage": {
           "Puncture": 3.45,
           "Slash": 2.3,

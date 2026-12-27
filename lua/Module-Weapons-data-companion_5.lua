@@ -212,7 +212,7 @@ return {
 		Traits = {
 			"Corpus",
 		},
-		Trigger = "Semi",
+		Trigger = "Semi-Auto",
 		_TooltipAttackDisplay = 1,
 	},
 	Deconstructor = {
@@ -582,7 +582,7 @@ return {
 		MaxRank = 30,
 		AmmoMax = math.huge,
 		Name = "Laser Rifle",
-		Reload = 1.2,
+		Reload = 1,
 		SellPrice = 1250,
 		Slot = "Robotic",
 		Traits = {
@@ -697,7 +697,7 @@ return {
 		MaxRank = 30,
 		AmmoMax = math.huge,
 		Name = "Prime Laser Rifle",
-		Reload = 1.2,
+		Reload = 1,
 		SellPrice = 1250,
 		Slot = "Robotic",
 		Tradable = 5,

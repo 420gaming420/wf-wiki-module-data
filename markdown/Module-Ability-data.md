@@ -1,7 +1,7 @@
 ---
 title: "Module:Ability/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Ability/data"
-wiki_timestamp: "2026-12-15T13:28:15Z"
+wiki_timestamp: "2026-12-26T19:32:22Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Add [Railjack](/w/Railjack "Railjack") abilities like [Phoenix Blaze](/w/Phoenix
 
 Database of abilities in [WARFRAME](/w/WARFRAME "WARFRAME").
 
-:   *Last updated: Tue, 15 Dec 2026 13:28:15 +0000 (UTC) by [User:Violyse](/w/User:Violyse?action=edit&redlink=1 "User:Violyse (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Ability/data?diff=0))*
+:   *Last updated: Sat, 26 Dec 2026 19:32:22 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Ability/data?diff=0))*
 
 ## Contents
 
@@ -977,7 +977,7 @@ local AbilityData = {
 			Preview = "CovenantPreview.webm",
 			PreviewFallback = "CovenantPreview.jpg",
 			Cost = 100,
-			Description = "Protect nearby allies with an energy force that absorbs all damage and converts it to a Critical Chance bonus for all those under the Covenant. Weak Points are amplified even further.",
+			Description = "Protect nearby allies with an energy force that absorbs all damage and converts it to a Critical Chance bonus for all those under the Covenant. Weak Point hits are amplified even further.",
 			Icon = "CovenantIcon(xWhite).png",
 			InternalName = "/Lotus/Powersuits/Priest/Abilities/PriestPactAbility",
 			Introduced = "21",
@@ -1928,7 +1928,7 @@ Dante must compose two other Verses before his Final Verse.\r\n\r\nPAGEFLIGHT: A
 			PreviewFallback = "HavenPreview.jpg",
 			Cost = 250,
 			CostType = "shield",
-			Description = "Create a shield aura around allies. Enemies that approach shielded allies will take damage. ",
+			Description = "Create a shield aura around allies. Enemies that approach Hildryn will take Radiation Damage.",
 			Icon = "HavenIcon(xWhite).png",
 			InternalName = "/Lotus/Powersuits/IronFrame/Abilities/IronFrameAuraAbility",
 			Introduced = "24.4",
@@ -2498,7 +2498,7 @@ Dante must compose two other Verses before his Final Verse.\r\n\r\nPAGEFLIGHT: A
 			Preview = "MinelayerPreview.webm",
 			PreviewFallback = "MinelayerPreview.jpg",
 			Cost = 25,
-			Description = "Control the battelfield with masterful mines. Vauban's Tether-Flechette orb immobilizes and draws in enemies while launching deadly nails in all directions.\r\n\r\nHOLD to launch a Vector-Overdrive pad that accelerates foes and allies alike in the pad's direction, increasing ally Movement Speed and Weapon Damage.",
+			Description = "Control the battlefield with masterful mines. Vauban's Tether-Flechette orb immobilizes and draws in enemies while launching deadly nails in all directions.\r\n\r\nHOLD to launch a Vector-Overdrive pad that accelerates foes and allies alike in the pad's direction, increasing ally Movement Speed and Weapon Damage.",
 			Icon = "MinelayerIcon(xWhite).png",
 			InternalName = "/Lotus/Powersuits/Trapper/Abilities/TrapperMultinadeAbility",
 			Introduced = "18.12",
@@ -2667,7 +2667,7 @@ Dante must compose two other Verses before his Final Verse.\r\n\r\nPAGEFLIGHT: A
 			Preview = "NurinarimPreview.webm",
 			PreviewFallback = "NurinarimPreview.jpg",
 			Cost = 25,
-			Description = "Requires full Ice to cast. An ancestral spirit descends upon Narin and she begins sword dancing for continuous nearby damage. Press Attack on the marked targets to launch shattering icy slashes that deplete Armor and Shields. Hitting Frozen enemies causes them to explode, dealing massive radial  Cold Damage.",
+			Description = "Requires full Ice to cast. An ancestral spirit descends upon Narin and she begins sword dancing for continuous nearby damage. Press Attack to launch shattering icy slashes that deplete Armor and Shields. Hitting Frozen enemies causes them to explode, dealing massive radial  Cold Damage. Attacks on Marked Targets cost no Ice and do more damage.",
 			Icon = "Nurinarim(xWhite).png",
 			InternalName = "/Lotus/Powersuits/Duelist/Abilities/DuelistBladeDanceAbility",
 			Introduced = "44",
@@ -3348,7 +3348,7 @@ Dante must compose two other Verses before his Final Verse.\r\n\r\nPAGEFLIGHT: A
 			Preview = "RegurgitatePreview.webm",
 			PreviewFallback = "RegurgitatePreview.jpg",
 			Cost = 0,
-			Description = "Violently puke out a bile soaked enemy from Grendel's gut, turning the consumed into a toxic projectile. Nearby enemies are slowed and have their armor dissolved by the bile.",
+			Description = "Violently puke out a bile soaked enemy from Grendel's gut, turning the consumed into a toxic projectile that does bonus damage based on the enemy's Max Health. Nearby enemies are slowed and have their armor dissolved by the bile.",
 			Icon = "RegurgitateIcon(xWhite).png",
 			InternalName = "/Lotus/Powersuits/Devourer/Abilities/DevourerRegurgitateAbility",
 			Introduced = "26",
@@ -3362,7 +3362,7 @@ Dante must compose two other Verses before his Final Verse.\r\n\r\nPAGEFLIGHT: A
 			Cost = 50,
 			Description = "Uriel heals himself and his demons. If his demons are dead, they are resurrected.",
 			Icon = "RemediumIcon(xWhite).png",
-	  		InternalName = "/Lotus/Powersuits/PowersuitAbilities/DemonFrameHealAbility",
+	  		InternalName = "/Lotus/Powersuits/DemonFrame/Abilities/DemonFrameHealAbility",
 			Introduced = "41",
 			Key = 2,
 			Link = "Remedium",
@@ -4638,7 +4638,7 @@ Dante must compose two other Verses before his Final Verse.\r\n\r\nPAGEFLIGHT: A
 			Preview = "ThuriblePreview.webm",
 			PreviewFallback = "ThuriblePreview.jpg",
 			Cost = 25,
-			Description = "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Weak Points produce extra energy.",
+			Description = "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Weak Point kills produce extra energy.",
 			Icon = "ThuribleIcon(xWhite).png",
 			InternalName = "/Lotus/Powersuits/Priest/Abilities/PriestRavageAbility",
 			Introduced = "21",
@@ -5022,7 +5022,7 @@ Dante must compose two other Verses before his Final Verse.\r\n\r\nPAGEFLIGHT: A
 			Preview = "WrathfulAdvancePreview.webm",
 			PreviewFallback = "WrathfulAdvancePreview.jpg",
 			Cost = 25,
-			Description = "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\r\n(HOLD) Teleport to any marked location.",
+			Description = "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\r\n(HOLD) Teleport to any marked location. Teleport near an enemy to strike with a Heavy Attack.",
 			Icon = "WrathfulAdvanceIcon(xWhite).png",
 			InternalName = "/Lotus/Powersuits/PaxDuviricus/Abilities/PaxTeleportAbility",
 			Introduced = "33.5",

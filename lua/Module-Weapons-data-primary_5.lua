@@ -333,7 +333,7 @@ return {
 				ShotSpeed = 90,
 				ShotType = "Projectile",
 				StatusChance = 0.2,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			}
 		},
 		Class = "Speargun",
@@ -423,7 +423,7 @@ return {
 				ShotSpeed = 90,
 				ShotType = "Projectile",
 				StatusChance = 0.3,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			}
 		},
 		Class = "Speargun",
@@ -477,7 +477,8 @@ return {
 				PunchThrough = 0,
 				ShotSpeed = 60,
 				ShotType = "Projectile",
-				StatusChance = 0.3
+				StatusChance = 0.3,
+				Trigger = "Auto"
 			},
 			{
 				AmmoCost = 4,
@@ -577,7 +578,8 @@ return {
 				PunchThrough = 0,
 				ShotSpeed = 60,
 				ShotType = "Projectile",
-				StatusChance = 0.4
+				StatusChance = 0.4,
+				Trigger = "Auto"
 			},
 			{
 				AmmoCost = 4,
@@ -702,6 +704,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Charged AoE",
+				AttackParentIndex = 2,
 				ChargeTime = 0.65,
 				CritChance = 0.16,
 				CritMultiplier = 2.8,
@@ -881,7 +884,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.27
+				StatusChance = 0.27,
+				Trigger = "Auto"
 			}
 		},
 		Class = "Rifle",
@@ -1494,7 +1498,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Secondary Fire AoE",
-				AttackParentIndex = 1,
+				AttackParentIndex = 2,
 				CritChance = 0.34,
 				CritMultiplier = 3,
 				Damage = { Radiation = 208 },
@@ -1954,6 +1958,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Incarnon Form AoE",
+				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 3,
 				Damage = { Heat = 50 },
@@ -2035,6 +2040,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Incarnon Form AoE",
+				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 3,
 				Damage = { Heat = 70 },
@@ -2117,6 +2123,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Incarnon Form AoE",
+				AttackParentIndex = 2,
 				CritChance = 0.38,
 				CritMultiplier = 3.2,
 				Damage = { Heat = 65 },
@@ -2298,6 +2305,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Incarnon Form Radial Attack",
+				AttackParentIndex = 2,
 				CritChance = 0.3,
 				CritMultiplier = 3,
 				Damage = { Heat = 3 },
@@ -2388,6 +2396,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Incarnon Form Radial Attack",
+				AttackParentIndex = 2,
 				CritChance = 0.28,
 				CritMultiplier = 3,
 				Damage = { Heat = 13 },
@@ -2601,7 +2610,8 @@ return {
 				PunchThrough = 0,
 				ShotSpeed = 60,
 				ShotType = "Projectile",
-				StatusChance = 0.5
+				StatusChance = 0.5,
+				Trigger = "Semi-Auto"
 			},
 			{
 				AmmoCost = 0,
@@ -2691,7 +2701,8 @@ return {
 				PunchThrough = 0,
 				ShotSpeed = 75,
 				ShotType = "Projectile",
-				StatusChance = 0.5
+				StatusChance = 0.5,
+				Trigger = "Semi-Auto"
 			},
 			{
 				AmmoCost = 0,
@@ -2979,7 +2990,7 @@ return {
 				StatusChance = 0.4
 			},
 			{
-				Ammocost = 4,
+				AmmoCost = 4,
 				AttackIndex = 2,
 				AttackName = "Alt-Fire",
 				CritChance = 0.18,
@@ -4031,7 +4042,8 @@ return {
 				Multishot = 1,
 				PunchThrough = 0,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.25
+				StatusChance = 0.25,
+				Trigger = "Auto"
 			},
 			{
 				AmmoCost = 15,
@@ -4081,7 +4093,7 @@ return {
 		_TooltipAttackDisplay = 1
 	},
 	Enkaus = {
-		Accuracy = 1,
+		Accuracy = 100,
 		AmmoMax = 60,
 		AmmoPickup = 1,
 		AmmoType = "Primary",
@@ -4148,7 +4160,7 @@ return {
 		Family = "Enkaus",
 		GripType = "",
 		Image = "Enkaus.png",
-		InternalName = "Enkaus",
+		InternalName = "/Lotus/Weapons/Tenno/LongGuns/TnInkRifle/TnInkRifleWeapon",
 		Introduced = "42",
 		Link = "Enkaus",
 		Magazine = 60,
@@ -4207,6 +4219,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Charged Radial Attack",
+				AttackParentIndex = 2,
 				ChargeTime = 1.2,
 				CritChance = 0.25,
 				CritMultiplier = 2.2,
@@ -4394,6 +4407,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Radial Attack",
+				AttackParentIndex = 1,
 				CritChance = 0.32,
 				CritMultiplier = 2.8,
 				Damage = { Impact = 100 },
@@ -4423,7 +4437,7 @@ return {
 				ShotSpeed = 90,
 				ShotType = "Projectile",
 				StatusChance = 0.33,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			},
 			{
 				AttackIndex = 4,
@@ -4562,7 +4576,8 @@ return {
 				PunchThrough = 0,
 				ShotSpeed = 100,
 				ShotType = "Projectile",
-				StatusChance = 0.16
+				StatusChance = 0.16,
+				Trigger = "Semi-Auto"
 			}
 		},
 		Class = "Rifle",
@@ -4635,7 +4650,8 @@ return {
 				PunchThrough = 0,
 				ShotSpeed = 120,
 				ShotType = "Projectile",
-				StatusChance = 0.22
+				StatusChance = 0.22,
+				Trigger = "Semi-Auto"
 			}
 		},
 		Class = "Rifle",
@@ -5205,7 +5221,7 @@ return {
 				ShotSpeed = 60,
 				ShotType = "Projectile",
 				StatusChance = 0.13,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			}
 		},
 		Class = "Rifle",
@@ -5415,7 +5431,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.15
+				StatusChance = 0.15,
+				Trigger = "Burst"
 			},
 			{
 				Accuracy = 28.6,
@@ -5619,7 +5636,7 @@ return {
 				ShotSpeed = 90,
 				ShotType = "Projectile",
 				StatusChance = 0.25,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			},
 			{
 				AttackIndex = 4,
@@ -5952,6 +5969,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Cluster Bomb Contact",
+				AttackParentIndex = 2,
 				ChargeTime = 0.4,
 				CritChance = 0.35,
 				CritMultiplier = 2.1,
@@ -6742,6 +6760,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Cannon Mode Cluster Bomb Contact",
+				AttackParentIndex = 2,
 				CritChance = 0.25,
 				CritMultiplier = 2.5,
 				Damage = { Impact = 15 },
@@ -6851,6 +6870,7 @@ return {
 				CritChance = 0.25,
 				CritMultiplier = 2,
 				Damage = { Electricity = 525 },
+				Falloff = { EndRange = 600, Reduction = 0.5, StartRange = 400 },
 				FireRate = 1,
 				IsSilent = false,
 				MaxSpread = 0,
@@ -7500,6 +7520,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Incarnon Form AoE",
+				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2.4,
 				Damage = { Heat = 50 },
@@ -7837,7 +7858,7 @@ return {
 				ShotSpeed = 5,
 				ShotType = "Projectile",
 				StatusChance = 1,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			},
 			{
 				Accuracy = 25,
@@ -8188,7 +8209,7 @@ return {
 		_TooltipAttackDisplay = 1
 	},
 	Nunchasa = {
-		Accuracy = 100,
+		Accuracy = 16.7,
 		AmmoMax = 50,
 		AmmoPickup = 15,
 		AmmoType = "Primary",
@@ -8347,6 +8368,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Charged Shot AoE",
+				AttackParentIndex = 1,
 				CritChance = 0.2,
 				CritMultiplier = 2.5,
 				Damage = { Magnetic = 400 },
@@ -8378,6 +8400,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Quick Shot AoE",
+				AttackParentIndex = 3,
 				CritChance = 0.2,
 				CritMultiplier = 2.5,
 				Damage = { Magnetic = 200 },
@@ -8444,6 +8467,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Charged Shot AoE",
+				AttackParentIndex = 1,
 				CritChance = 0.24,
 				CritMultiplier = 2.6,
 				Damage = { Magnetic = 200 },
@@ -8475,6 +8499,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Quick Shot AoE",
+				AttackParentIndex = 3,
 				CritChance = 0.24,
 				CritMultiplier = 2.6,
 				Damage = { Magnetic = 100 },
@@ -9215,6 +9240,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Cluster Bombs Impact",
+				AttackParentIndex = 3,
 				CritChance = 0.03,
 				CritMultiplier = 1.5,
 				Damage = { Impact = 3 },
@@ -9237,7 +9263,7 @@ return {
 				FireRate = 2,
 				ForcedProcs = { "Impact" },
 				IsSilent = false,
-				Multishot = 1,
+				Multishot = 5,
 				PunchThrough = 0,
 				Range = 2,
 				ShotType = "AoE",
@@ -9333,6 +9359,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Cluster Bombs Impact",
+				AttackParentIndex = 3,
 				CritChance = 0.03,
 				CritMultiplier = 1.5,
 				Damage = { Impact = 3 },
@@ -9355,7 +9382,7 @@ return {
 				FireRate = 2,
 				ForcedProcs = { "Impact" },
 				IsSilent = false,
-				Multishot = 1,
+				Multishot = 5,
 				PunchThrough = 0,
 				Range = 2,
 				ShotType = "AoE",
@@ -9410,7 +9437,7 @@ return {
 				ShotSpeed = 120,
 				ShotType = "Projectile",
 				StatusChance = 0.2,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			},
 			{
 				Accuracy = 14.3,
@@ -9966,7 +9993,7 @@ return {
 				ShotSpeed = 25,
 				ShotType = "Projectile",
 				StatusChance = 0.26,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			},
 			{
 				AttackIndex = 3,
@@ -10065,7 +10092,7 @@ return {
 				ShotSpeed = 25,
 				ShotType = "Projectile",
 				StatusChance = 0.26,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			},
 			{
 				AttackIndex = 3,
@@ -10195,7 +10222,8 @@ return {
 				PunchThrough = 0.5,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.38
+				StatusChance = 0.38,
+				Trigger = "Auto"
 			},
 			{
 				AmmoCost = 50,
@@ -10313,7 +10341,7 @@ return {
 		_TooltipAttackDisplay = 2
 	},
 	Rauta = {
-		Accuracy = 4,
+		Accuracy = 4.8,
 		AmmoMax = 120,
 		AmmoPickup = 15,
 		AmmoType = "Primary",
@@ -10401,7 +10429,7 @@ return {
 		Trigger = "Semi-Auto"
 	},
 	Reconifex = {
-		Accuracy = 13.3,
+		Accuracy = 33.3,
 		AmmoMax = 1000,
 		AmmoPickup = 80,
 		AmmoType = "Primary",
@@ -10660,7 +10688,7 @@ return {
 				ShotSpeed = 150,
 				ShotType = "Projectile",
 				StatusChance = 0.3,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			},
 			{
 				AttackIndex = 4,
@@ -10761,7 +10789,7 @@ return {
 				ShotSpeed = 150,
 				ShotType = "Projectile",
 				StatusChance = 0.3,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			},
 			{
 				AttackIndex = 4,
@@ -11445,7 +11473,7 @@ return {
 				CritChance = 0.4,
 				CritMultiplier = 3,
 				Damage = { Radiation = 1200 },
-				EmbedDelay = 0.36,
+				ExplosionDelay = 0.36,
 				Falloff = { EndRange = 7.2, Reduction = 0.7, StartRange = 0 },
 				FireRate = 0.667,
 				IsSilent = false,
@@ -11603,7 +11631,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.12
+				StatusChance = 0.12,
+				Trigger = "Auto"
 			},
 			{
 				Accuracy = 28.6,
@@ -11670,7 +11699,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.12
+				StatusChance = 0.12,
+				Trigger = "Auto"
 			},
 			{
 				Accuracy = 66.7,
@@ -12593,6 +12623,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Radial Attack",
+				AttackParentIndex = 1,
 				CritChance = 0.34,
 				CritMultiplier = 3,
 				Damage = { Impact = 6, Puncture = 42, Slash = 12 },
@@ -12622,7 +12653,7 @@ return {
 				ShotSpeed = 90,
 				ShotType = "Projectile",
 				StatusChance = 0.4,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			},
 			{
 				AttackIndex = 4,
@@ -12813,7 +12844,7 @@ return {
 				ShotSpeed = 25,
 				ShotType = "Projectile",
 				StatusChance = 1,
-				Trigger = "Semi"
+				Trigger = "Semi-Auto"
 			},
 			{
 				AttackIndex = 3,
@@ -12894,7 +12925,8 @@ return {
 				PunchThrough = 0,
 				ShotSpeed = 100,
 				ShotType = "Projectile",
-				StatusChance = 0.3
+				StatusChance = 0.3,
+				Trigger = "Auto"
 			},
 			{
 				AmmoCost = 80,
@@ -13271,7 +13303,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.2
+				StatusChance = 0.2,
+				Trigger = "Burst"
 			},
 			{
 				AmmoCost = 1,
@@ -13288,7 +13321,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.18
+				StatusChance = 0.18,
+				Trigger = "Semi-Auto"
 			},
 			{
 				AmmoCost = 1,
@@ -13305,7 +13339,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.32
+				StatusChance = 0.32,
+				Trigger = "Auto"
 			}
 		},
 		Class = "Rifle",
@@ -13610,6 +13645,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Auto AoE",
+				AttackParentIndex = 1,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
 				Damage = { Heat = 50 },
@@ -13641,6 +13677,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Grenade Bounce AoE",
+				AttackParentIndex = 3,
 				CritChance = 0.38,
 				CritMultiplier = 2.4,
 				Damage = { Heat = 1000 },
@@ -13706,6 +13743,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Auto AoE",
+				AttackParentIndex = 1,
 				CritChance = 0.24,
 				CritMultiplier = 2.4,
 				Damage = { Heat = 50 },
@@ -13737,6 +13775,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Grenade Bounce AoE",
+				AttackParentIndex = 3,
 				CritChance = 0.38,
 				CritMultiplier = 2.4,
 				Damage = { Heat = 1150 },
@@ -14149,7 +14188,7 @@ return {
 		_TooltipAttackDisplay = 1
 	},
 	["Vinquibus (Primary)"] = {
-		Accuracy = 33.6,
+		Accuracy = 28.6,
 		AmmoMax = 80,
 		AmmoPickup = 8,
 		AmmoType = "Primary",
@@ -14413,6 +14452,7 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Cannon Mode Cluster Bomb Contact",
+				AttackParentIndex = 2,
 				CritChance = 0.15,
 				CritMultiplier = 2,
 				Damage = { Impact = 15 },
@@ -14427,6 +14467,7 @@ return {
 			{
 				AttackIndex = 4,
 				AttackName = "Cannon Mode Cluster Bomb Explosion",
+				AttackParentIndex = 3,
 				CritChance = 0.15,
 				CritMultiplier = 2,
 				Damage = { Blast = 50 },
@@ -14505,7 +14546,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.34
+				StatusChance = 0.34,
+				Trigger = "Auto"
 			},
 			{
 				AmmoCost = 3,

@@ -3041,7 +3041,7 @@ return {
             Name = "Syzygy Attack Drone",
             Planets = {"Venus"},
             Scans = 3,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3073,7 +3073,7 @@ return {
             Name = "Syzygy Denial Bursa",
             Planets = {"Venus"},
             Scans = 3,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3096,7 +3096,7 @@ return {
             Name = "Syzygy Light Trencher",
             Planets = {"Venus"},
             Scans = 3,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3120,7 +3120,7 @@ return {
             Name = "Syzygy Mite Raknoid",
             Planets = {"Venus"},
             Scans = 20,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3142,7 +3142,7 @@ return {
             Name = "Syzygy Prod Crewman",
             Planets = {"Venus"},
             Scans = 5,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3166,7 +3166,7 @@ return {
             Name = "Syzygy Shockwave Moa",
             Planets = {"Venus"},
             Scans = 5,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {
@@ -3190,7 +3190,7 @@ return {
             Name = "Syzygy Sniper Ranger",
             Planets = {"Venus"},
             Scans = 5,
-            Tileset = "Deepmines",
+            TileSets = {"Deepmines"},
             Weapons = {""}
         },
         Stats = {

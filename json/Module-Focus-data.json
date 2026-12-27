@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-08-30T18:57:50.311Z"
+    "converted_at": "2026-12-27T08:28:39.384Z"
   },
   "_comments": "",
   "Symbols": {
@@ -1061,7 +1061,7 @@
           "Stats": "Summon forth Thara from the Void and fire the great bow into the air, blanketing the area with a rain of explosive arrows for 7s."
         }
       ],
-      "InternalName": "/Lotus/Upgrades/Focus/Attack/Active/AttackUltimateUpgrade",
+      "InternalName": "/Lotus/Upgrades/Focus/Attack/Ultimate/AttackUltimateUpgrade",
       "CodexSecret": false
     },
     "Surging Storm": {
@@ -1287,7 +1287,7 @@
           "Stats": "Summon forth Cogron from the Void and brandish the mighty hammer, slamming it into the ground to create a cataclysmic shockwave that ripples 4 times."
         }
       ],
-      "InternalName": "/Lotus/Upgrades/Focus/Ward/Active/WardUltimateUpgrade",
+      "InternalName": "/Lotus/Upgrades/Focus/Ward/Ultimate/WardUltimateUpgrade",
       "CodexSecret": false
     },
     "Void Spines": {
@@ -2671,7 +2671,7 @@
           "Stats": "Summon forth Lorak from the Void and conjure its ruinous spells, calling forth a beam of energy from within. Enemies pierced by the beam have a 100% chance to drop Energy Orbs if killed within 10s."
         }
       ],
-      "InternalName": "/Lotus/Upgrades/Focus/Power/Active/PowerUltimateUpgrade",
+      "InternalName": "/Lotus/Upgrades/Focus/Power/Ultimate/PowerUltimateUpgrade",
       "CodexSecret": false
     },
     "Nidri Tauron Strike": {
@@ -2683,7 +2683,7 @@
       "Rarity": "RARE",
       "Image": "FocusNidriTauronStrike.png",
       "Name": "Nidri Tauron Strike",
-      "Polarity": "AP_DEFENCE",
+      "Polarity": "AP_DEFENSE",
       "MaxRank": 3,
       "LevelStats": [
         {
@@ -2699,7 +2699,7 @@
           "Stats": "Summon forth Nidri from the Void and plant the noble staff into the ground, creating a titanic splash of water that becomes a lingering vortex. 50% of damage dealt to enemies caught in the vortex is also inflicted upon all other enemies within it."
         }
       ],
-      "InternalName": "/Lotus/Upgrades/Focus/Defence/Active/DefenseUltimateUpgrade",
+      "InternalName": "/Lotus/Upgrades/Focus/Defense/Ultimate/DefenseUltimateUpgrade",
       "CodexSecret": false
     },
     "Boundless Energy": {

@@ -1,7 +1,7 @@
 ---
 title: "Module:Missions/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Missions/data"
-wiki_timestamp: "2026-12-24T04:47:15Z"
+wiki_timestamp: "2026-12-26T19:37:07Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -14,7 +14,7 @@ Some junctions have moved around. Reflect on node progression changes. E.g. Plut
 
 Database of [Star Chart](/w/Star_Chart "Star Chart") mission nodes.
 
-:   *Last updated: Thu, 24 Dec 2026 04:47:15 +0000 (UTC) by [User:Tangelor142](/w/User:Tangelor142?action=edit&redlink=1 "User:Tangelor142 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Missions/data?diff=0))*
+:   *Last updated: Sat, 26 Dec 2026 19:37:07 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Missions/data?diff=0))*
 
 ## Contents
 
@@ -87,7 +87,7 @@ Mission Node Entry Schema")]
 | `Pic` | String | ❌ | For [Assassination](/w/Assassination "Assassination") missions, the file name of the corresponding boss' sigil drop or the file name of the image associated with the mission node | `"CaptainVor_sigil_b.png"` or `"SolarisUnitedSigil.png"` |
 | `Planet` | String | ✔️ | Name of region that node is on | `"Kuva Fortress"` |
 | `PreviousNodes` | Table (of strings) | ❌ | Name of the node(s) before current node on the Star Chart | `{ "Stöfler", "Pavlov" }` |
-| `Quotes` | String | ❌ | Name of the article containing transcriptions and audio of dialogue spoken in that mission | "Captain Vor/Quotes" |
+| `Quotes` | String | ❌ | Name of the article containing transcriptions and audio of dialogue spoken in that mission | `"Captain Vor/Quotes"` |
 | `RegionResources` | Table (of strings) | ❌ | An array of resource names that are possible drops from enemies and containers in that region. Automatically added to mission entries when script is executed so no need to add this key directly. | `{ "Ferrite", "Alloy Plate", "Argon Crystal", "Control Module" }` |
 | `Requirements` | String | ❌ | Wikitext that describes a unique conditional that players have to meet before gaining access to a mission node (other than completing previous nodes) | `"Completion of [[The War Within]]"` or `"Must have [[Mutalist Alad V Assassinate Key]]"` |
 | `Tileset` | String | ✔️ | [Tile set](/w/Tile_Sets "Tile Sets") that is used in mission | `"Grineer Forest"` |
@@ -1298,7 +1298,7 @@ local MissionData = {
 		{ Name = "Titan", Link = "Titan", Planet = "Saturn", Type = "Survival", Quotes = "Survival/Quotes", Tileset = "Grineer Galleon", Enemy = "Grineer", MinLevel = 21, MaxLevel = 26, DropTableAlias = "Survival2", MasteryExp = 55, InternalName = "SolNode96", PreviousNodes = { "Enceladus" }, IsTracked = true },
 		{ Name = "Tethys", Link = "Tethys", Planet = "Saturn", Type = "Assassination", Quotes = "General Sargas Ruk/Quotes", Tileset = "Grineer Galleon", Enemy = "Grineer", MinLevel = 24, MaxLevel = 26, DropTableAlias = "Sargas Ruk", Boss = "General Sargas Ruk", Pic = "SargusRuk_sigil_b.png", Drops = {"Ember"}, MasteryExp = 55, InternalName = "SolNode32", NextNodes = { "Uranus Junction" }, PreviousNodes = { "Telesto", "Helene", "Keeler" }, IsTracked = true },
 		{ Name = "Uranus Junction", Planet = "Saturn", Type = "Solar Rail Junction", Quotes = "Junction/Quotes", Tileset = "Solar Rail", Enemy = "Tenno", MinLevel = 1, MaxLevel = 3, Link = "Uranus Junction", MasteryExp = 1000, InternalName = "SaturnToUranusJunction", Introduced = "Specters of the Rail 0.0", NextNodes = { "Sycorax" }, PreviousNodes = { "Tethys" }, IsTracked = true, CreditReward = 0 },
-		{ Name = "Kronia Relay", Planet = "Saturn", Type = "Relay", Quotes = "Relay/Quotes", Tileset = "Relay", Enemy = "Tenno", MinLevel = 0, MaxLevel = 0, Link = "Relay", MasteryExp = 0, InternalName = "SaturnHUB", Introduced = "15.6", PreviousNode = "Saturn Junction", Requirements = "Must be [[Mastery Rank]] 4 or higher to access", CreditReward = 0 },
+		{ Name = "Kronia Relay", Planet = "Saturn", Type = "Relay", Quotes = "Relay/Quotes", Tileset = "Relay", Enemy = "Tenno", MinLevel = 0, MaxLevel = 0, Link = "Relay", MasteryExp = 0, InternalName = "SaturnHUB", Introduced = "15.6", PreviousNodes = { "Saturn Junction" }, Requirements = "Must be [[Mastery Rank]] 4 or higher to access", CreditReward = 0 },
 		
 		{ Name = "Ariel", Link = "Ariel", Planet = "Uranus", Type = "Capture", Quotes = "Capture/Quotes", Tileset = "Grineer Sealab", Enemy = "Grineer", MinLevel = 25, MaxLevel = 27, DropTableAlias = "Capture", MasteryExp = 69, InternalName = "SolNode33", NextNodes = { "Cressida" }, PreviousNodes = { "Sycorax" }, IsTracked = true, CreditsReward = 3400 },
 		{ Name = "Assur", Link = "Assur", Planet = "Uranus", Type = "Survival", Quotes = "Survival/Quotes", IsDarkSector = true, Tileset = "Grineer Galleon", Enemy = "Infested", MinLevel = 25, MaxLevel = 35, DropTableAlias = "DSSurvival3", AdditionalCreditReward = 16000, DSResourceBonus = 0.25, DSXPBonus = 0.18, DSWeaponBonus = 0.13, DSWeapon = "Melee", MasteryExp = 0, InternalName = "ClanNode17", Introduced = "13", PreviousNodes = { "Puck" }, IsTracked = true },

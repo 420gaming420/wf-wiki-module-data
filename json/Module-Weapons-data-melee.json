@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-15T21:23:43.151Z"
+    "converted_at": "2026-12-27T08:28:55.540Z"
   },
   "_comments": "",
   "Dakra Prime": {
@@ -235,7 +235,7 @@
     "WindUp": 1.1,
     "_RetiredDisposition": 1.15,
     "Link": "Zenistar",
-    "SlideAttack": 260,
+    "SlideAttack": 596,
     "SweepRadius": 0.2,
     "CompatibilityTags": [
       "HEAVY_BLADE_STANCE"
@@ -287,14 +287,15 @@
       {
         "ChargeTime": 1.09,
         "CritChance": 0.1,
+        "AttackParentIndex": 3,
+        "Range": 4,
+        "FireRate": 0.909,
+        "StatusChance": 0.15,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4,
-        "FireRate": 0.909,
-        "StatusChance": 0.15,
         "AttackIndex": 4,
         "AttackName": "Disc Explosion",
         "IsSilent": true,
@@ -1070,7 +1071,7 @@
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/HeavyScythe/TnOrionSiriusScythe/TnOrionScytheWeapon",
     "Slot": "Melee",
-    "SlideAttack": 500,
+    "SlideAttack": 440,
     "WindUp": 1,
     "_RetiredDisposition": 0.7,
     "Link": "Wrath",
@@ -1153,7 +1154,7 @@
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Hammer",
-    "HeavyAttack": 1036,
+    "HeavyAttack": 1554,
     "Slot": "Melee",
     "Users": [
       "Wolf of Saturn Six"
@@ -1212,14 +1213,15 @@
       },
       {
         "CritChance": 0.19,
+        "AttackParentIndex": 2,
+        "Range": 5,
+        "FireRate": 1,
+        "StatusChance": 0.5,
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 5,
-        "FireRate": 1,
-        "StatusChance": 0.5,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -1231,20 +1233,21 @@
       },
       {
         "CritChance": 0.19,
+        "StatusChance": 0.5,
+        "AttackParentIndex": 2,
+        "Range": 5,
+        "FireRate": 1,
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 5,
-        "FireRate": 1,
-        "StatusChance": 0.5,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Ragdoll"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 1554
@@ -1314,7 +1317,7 @@
       "Mesa Specter"
     ],
     "GripType": "MELEE_ONE_HAND",
-    "BlockAngle": 55,
+    "BlockAngle": 45,
     "Introduced": "15.5",
     "SlideAttack": 360,
     "Traits": [
@@ -1795,7 +1798,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Impact": 500
+          "Impact": 540
         },
         "CritMultiplier": 3.2
       },
@@ -1891,14 +1894,15 @@
       },
       {
         "CritChance": 0.28,
+        "AttackParentIndex": 2,
+        "Range": 4,
+        "FireRate": 1.08,
+        "StatusChance": 0.16,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 1,
           "StartRange": 0
         },
-        "Range": 4,
-        "FireRate": 1.08,
-        "StatusChance": 0.16,
         "AttackIndex": 3,
         "AttackName": "Shield Throw Explosion",
         "IsSilent": true,
@@ -2575,7 +2579,7 @@
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Machete",
-    "HeavyAttack": 756,
+    "HeavyAttack": 1158,
     "Slot": "Melee",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 55,
@@ -2761,21 +2765,20 @@
       },
       {
         "CritChance": 0.4,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 7,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 7,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 7,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 440
@@ -2784,21 +2787,20 @@
       },
       {
         "CritChance": 0.34,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 8,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 660
@@ -3247,14 +3249,15 @@
       },
       {
         "CritChance": 0.2,
+        "AttackParentIndex": 2,
+        "Range": 4,
+        "FireRate": 0.75,
+        "StatusChance": 0.2,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 4,
-        "FireRate": 0.75,
-        "StatusChance": 0.2,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -3266,20 +3269,21 @@
       },
       {
         "CritChance": 0.2,
+        "StatusChance": 0.2,
+        "AttackParentIndex": 2,
+        "Range": 4,
+        "FireRate": 0.75,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4,
-        "FireRate": 0.75,
-        "StatusChance": 0.2,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Cold"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 586
@@ -3310,14 +3314,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.22,
+        "AttackParentIndex": 5,
+        "Range": 4,
+        "FireRate": 0.833,
+        "StatusChance": 0.22,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 4,
-        "FireRate": 0.833,
-        "StatusChance": 0.22,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -3330,20 +3335,21 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.22,
+        "StatusChance": 0.22,
+        "AttackParentIndex": 5,
+        "Range": 4,
+        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4,
-        "FireRate": 0.833,
-        "StatusChance": 0.22,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Cold"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Cold": 1170
@@ -4574,21 +4580,20 @@
       },
       {
         "CritChance": 0.3,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 3,
-        "Range": 5,
-        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 5,
+        "FireRate": 0.833,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 460
@@ -4597,21 +4602,20 @@
       },
       {
         "CritChance": 0.3,
-        "StatusChance": 0.28,
-        "AttackParentIndex": 3,
-        "Range": 6,
-        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 6,
+        "FireRate": 0.833,
+        "StatusChance": 0.28,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 690
@@ -4911,7 +4915,7 @@
     "Family": "Sun & Moon",
     "Image": "Sun&Moon.png",
     "Disposition": 1.2,
-    "FollowThrough": 0.6
+    "FollowThrough": 0.55
   },
   "Tenet Livia": {
     "Traits": [
@@ -5740,21 +5744,20 @@
       },
       {
         "CritChance": 0.2,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 7,
-        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 7,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 7,
+        "FireRate": 0.833,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 298
@@ -5763,21 +5766,20 @@
       },
       {
         "CritChance": 0.2,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 8,
+        "FireRate": 0.833,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 447
@@ -5881,7 +5883,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Electricity": 378
+          "Electricity": 390
         },
         "CritMultiplier": 2
       }
@@ -6451,21 +6453,20 @@
       },
       {
         "CritChance": 0.3,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 5,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 3,
-        "AttackName": "Slam Attack",
+        "Range": 5,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 3,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 440
@@ -6474,21 +6475,20 @@
       },
       {
         "CritChance": 0.3,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 8,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 660
@@ -7111,14 +7111,15 @@
       },
       {
         "CritChance": 0.22,
+        "AttackParentIndex": 2,
+        "Range": 3.6,
+        "FireRate": 1,
+        "StatusChance": 0.4,
         "Falloff": {
           "EndRange": 3.6,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 3.6,
-        "FireRate": 1,
-        "StatusChance": 0.4,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -7130,20 +7131,21 @@
       },
       {
         "CritChance": 0.12,
+        "StatusChance": 0.4,
+        "AttackParentIndex": 2,
+        "Range": 3.6,
+        "FireRate": 1,
         "Falloff": {
           "EndRange": 3.6,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 3.6,
-        "FireRate": 1,
-        "StatusChance": 0.4,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 630
@@ -7175,14 +7177,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.24,
+        "AttackParentIndex": 5,
+        "Range": 4,
+        "FireRate": 1,
+        "StatusChance": 0.4,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 4,
-        "FireRate": 1,
-        "StatusChance": 0.4,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -7195,20 +7198,21 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.24,
+        "StatusChance": 0.4,
+        "AttackParentIndex": 5,
+        "Range": 4,
+        "FireRate": 1,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4,
-        "FireRate": 1,
-        "StatusChance": 0.4,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 1260
@@ -7273,7 +7277,7 @@
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Scythe",
-    "HeavyAttack": 1560,
+    "HeavyAttack": 1710,
     "Traits": [
       "Infested",
       "Technocyte Coda"
@@ -7288,7 +7292,7 @@
     "StancePolarity": "Zenurik",
     "InternalName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaCaustacyst/CodaCaustacyst",
     "Slot": "Melee",
-    "SlideAttack": 520,
+    "SlideAttack": 570,
     "WindUp": 1,
     "_RetiredDisposition": 0.85,
     "Link": "Coda Caustacyst",
@@ -7360,21 +7364,20 @@
       },
       {
         "CritChance": 0.19,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 8,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 570
@@ -7383,21 +7386,20 @@
       },
       {
         "CritChance": 0.19,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 9,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 9,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 9,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 855
@@ -7578,21 +7580,20 @@
       },
       {
         "CritChance": 0.24,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 1.08,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 3,
-        "AttackName": "Slam Attack",
+        "Range": 8,
+        "FireRate": 1.08,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 3,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 456
@@ -7601,21 +7602,20 @@
       },
       {
         "CritChance": 0.24,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 9,
-        "FireRate": 1.08,
         "Falloff": {
-          "EndRange": 9,
+          "EndRange": 8,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 8,
+        "FireRate": 1.08,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 684
@@ -7794,11 +7794,11 @@
       {
         "CritChance": 0.34,
         "Falloff": {
-          "EndRange": 7,
+          "EndRange": 8,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "Range": 7,
+        "Range": 8,
         "FireRate": 1.17,
         "StatusChance": 0.1,
         "ForcedProcs": [
@@ -7991,11 +7991,11 @@
       {
         "CritChance": 0.32,
         "Falloff": {
-          "EndRange": 8,
+          "EndRange": 9,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "Range": 8,
+        "Range": 9,
         "FireRate": 1,
         "StatusChance": 0.1,
         "ForcedProcs": [
@@ -8086,21 +8086,20 @@
       },
       {
         "CritChance": 0.24,
-        "StatusChance": 0.3,
-        "AttackParentIndex": 2,
-        "Range": 6,
-        "FireRate": 1.08,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 3,
-        "AttackName": "Slam Attack",
+        "Range": 6,
+        "FireRate": 1.08,
+        "StatusChance": 0.3,
         "ForcedProcs": [
           "Ragdoll"
         ],
+        "AttackIndex": 3,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Electricity": 520
@@ -8109,21 +8108,20 @@
       },
       {
         "CritChance": 0.24,
-        "StatusChance": 0.3,
-        "AttackParentIndex": 2,
-        "Range": 10,
-        "FireRate": 0.917,
         "Falloff": {
           "EndRange": 10,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 10,
+        "FireRate": 0.917,
+        "StatusChance": 0.3,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Electricity": 780
@@ -8450,7 +8448,7 @@
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 55,
     "Introduced": "Vanilla",
-    "SlideAttack": 75,
+    "SlideAttack": 120,
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/LongSword/LongSword",
     "Slot": "Melee",
@@ -9021,21 +9019,20 @@
       },
       {
         "CritChance": 0.22,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 7,
-        "FireRate": 1.17,
         "Falloff": {
           "EndRange": 7,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 3,
-        "AttackName": "Slam Attack",
+        "Range": 7,
+        "FireRate": 1.17,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 3,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 460
@@ -9044,21 +9041,20 @@
       },
       {
         "CritChance": 0.22,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 1.17,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 8,
+        "FireRate": 1.17,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 690
@@ -9432,21 +9428,20 @@
       },
       {
         "CritChance": 0.16,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 7,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 7,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 3,
-        "AttackName": "Slam Attack",
+        "Range": 7,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 3,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 428
@@ -9455,21 +9450,20 @@
       },
       {
         "CritChance": 0.16,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 8,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 642
@@ -9570,7 +9564,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Blast": 522
+          "Blast": 591
         },
         "CritMultiplier": 1.9
       }
@@ -9668,21 +9662,20 @@
       },
       {
         "CritChance": 0.1,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 5,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 5,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 280
@@ -9691,21 +9684,20 @@
       },
       {
         "CritChance": 0.1,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 6,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 6,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 420
@@ -9725,8 +9717,8 @@
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Staff",
-    "HeavyAttack": 850,
-    "SlideAttack": 170,
+    "HeavyAttack": 650,
+    "SlideAttack": 130,
     "Traits": [
       "Tenno"
     ],
@@ -9832,7 +9824,7 @@
     "BlockAngle": 50,
     "Introduced": "Update: The Silver Grove 2.0",
     "SlideAttack": 560,
-    "MeleeRange": 2.5,
+    "MeleeRange": 2.6,
     "InternalName": "/Lotus/Weapons/Syndicates/CephalonSuda/Melee/CSHeliocor",
     "UniqueTrait": {
       "Description": "Fatal strikes with this weapon perform a Codex Scan. Enemies killed by Heavy Attacks are recomposed as spectral allies for 30 seconds if their Codex entry is completed",
@@ -10968,21 +10960,20 @@
       },
       {
         "CritChance": 0.22,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 3,
-        "Range": 6,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 6,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 540
@@ -10991,21 +10982,20 @@
       },
       {
         "CritChance": 0.2,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 3,
-        "Range": 7,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 7,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 7,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 810
@@ -11028,7 +11018,7 @@
     "HeavyAttack": 756,
     "SlideAttack": 336,
     "GripType": "MELEE_ONE_HAND",
-    "BlockAngle": 60,
+    "BlockAngle": 45,
     "Introduced": "39",
     "Polarities": [
       "Madurai"
@@ -11077,7 +11067,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Toxin": 168
+          "Toxin": 336
         },
         "CritMultiplier": 2.4
       },
@@ -11489,7 +11479,7 @@
       {
         "CritChance": 0.26,
         "Falloff": {
-          "EndRange": 8,
+          "EndRange": 7,
           "Reduction": 0.3,
           "StartRange": 0
         },
@@ -12729,6 +12719,7 @@
       },
       {
         "CritChance": 0.3,
+        "AttackParentIndex": 2,
         "Range": 2,
         "FireRate": 1,
         "AttackIndex": 3,
@@ -13405,7 +13396,7 @@
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Heavy Scythe",
-    "HeavyAttack": 800,
+    "HeavyAttack": 5400,
     "Tradable": 0,
     "MeleeRange": 2.8,
     "GripType": "MELEE_ONE_HAND",
@@ -13801,7 +13792,7 @@
     "InternalName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/DaxDuviriMaceShieldWeapon",
     "StancePolarity": "Madurai",
     "Slot": "Melee",
-    "WindUp": 0.7,
+    "WindUp": 1,
     "_RetiredDisposition": 1.15,
     "Link": "Argo & Vel",
     "SellPrice": 5000,
@@ -13862,21 +13853,20 @@
       },
       {
         "CritChance": 0.32,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 7,
-        "FireRate": 0.8,
         "Falloff": {
           "EndRange": 7,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 7,
+        "FireRate": 0.8,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Slash": 600
@@ -13885,21 +13875,20 @@
       },
       {
         "CritChance": 0.32,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 7,
-        "FireRate": 0.8,
         "Falloff": {
           "EndRange": 7,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 7,
+        "FireRate": 0.8,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Slash": 900
@@ -14101,21 +14090,20 @@
       },
       {
         "CritChance": 0.09,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 3,
-        "Range": 5,
-        "FireRate": 1.08,
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 5,
+        "FireRate": 1.08,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 594
@@ -14124,21 +14112,20 @@
       },
       {
         "CritChance": 0.09,
-        "StatusChance": 0.28,
-        "AttackParentIndex": 3,
-        "Range": 6,
-        "FireRate": 1.08,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 6,
+        "FireRate": 1.08,
+        "StatusChance": 0.28,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 891
@@ -14553,7 +14540,7 @@
     ],
     "Tradable": 2,
     "GripType": "MELEE_ONE_HAND",
-    "BlockAngle": 55,
+    "BlockAngle": 45,
     "Introduced": "24.2.2",
     "Polarities": [
       "Madurai",
@@ -14929,21 +14916,20 @@
       },
       {
         "CritChance": 0.22,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 5,
-        "FireRate": 0.75,
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 3,
-        "AttackName": "Slam Attack",
+        "Range": 5,
+        "FireRate": 0.75,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 3,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 720
@@ -14952,21 +14938,20 @@
       },
       {
         "CritChance": 0.22,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 6,
-        "FireRate": 0.75,
         "Falloff": {
-          "EndRange": 6,
+          "EndRange": 7,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 7,
+        "FireRate": 0.75,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 1080
@@ -15051,14 +15036,15 @@
       },
       {
         "CritChance": 0.12,
+        "AttackParentIndex": 2,
+        "Range": 3.6,
+        "FireRate": 1.08,
+        "StatusChance": 0.12,
         "Falloff": {
           "EndRange": 3.6,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 3.6,
-        "FireRate": 1.08,
-        "StatusChance": 0.12,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -15070,20 +15056,21 @@
       },
       {
         "CritChance": 0.12,
+        "StatusChance": 0.12,
+        "AttackParentIndex": 2,
+        "Range": 3.6,
+        "FireRate": 1.08,
         "Falloff": {
           "EndRange": 3.6,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 3.6,
-        "FireRate": 1.08,
-        "StatusChance": 0.12,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 252
@@ -15115,14 +15102,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.14,
+        "AttackParentIndex": 5,
+        "Range": 4,
+        "FireRate": 0.833,
+        "StatusChance": 0.14,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 4,
-        "FireRate": 0.833,
-        "StatusChance": 0.14,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -15135,20 +15123,21 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.14,
+        "StatusChance": 0.14,
+        "AttackParentIndex": 5,
+        "Range": 4,
+        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4,
-        "FireRate": 0.833,
-        "StatusChance": 0.14,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 504
@@ -15280,7 +15269,7 @@
       {
         "CritChance": 0.24,
         "Falloff": {
-          "EndRange": 8,
+          "EndRange": 7,
           "Reduction": 0.3,
           "StartRange": 0
         },
@@ -16063,14 +16052,15 @@
       },
       {
         "CritChance": 0.2,
+        "AttackParentIndex": 2,
+        "Range": 8,
+        "FireRate": 1.17,
+        "StatusChance": 0.18,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.7,
           "StartRange": 0
         },
-        "Range": 8,
-        "FireRate": 1.17,
-        "StatusChance": 0.18,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -16082,21 +16072,22 @@
       },
       {
         "CritChance": 0.2,
+        "StatusChance": 0.18,
+        "AttackParentIndex": 2,
+        "Range": 8,
+        "FireRate": 1.17,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 8,
-        "FireRate": 1.17,
-        "StatusChance": 0.18,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Impact",
           "Electricity"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Electricity": 500
@@ -16127,14 +16118,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.22,
+        "AttackParentIndex": 5,
+        "Range": 9,
+        "FireRate": 0.833,
+        "StatusChance": 0.2,
         "Falloff": {
           "EndRange": 9,
           "Reduction": 0.7,
           "StartRange": 0
         },
-        "Range": 9,
-        "FireRate": 0.833,
-        "StatusChance": 0.2,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -16147,21 +16139,22 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.22,
+        "StatusChance": 0.2,
+        "AttackParentIndex": 5,
+        "Range": 9,
+        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 9,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 9,
-        "FireRate": 0.833,
-        "StatusChance": 0.2,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Impact",
           "Electricity"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Electricity": 1000
@@ -16316,21 +16309,20 @@
       },
       {
         "CritChance": 0.35,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 3,
-        "Range": 5,
-        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 5,
+        "FireRate": 0.833,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 520
@@ -16339,21 +16331,20 @@
       },
       {
         "CritChance": 0.35,
-        "StatusChance": 0.34,
-        "AttackParentIndex": 3,
-        "Range": 6,
-        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 6,
+        "FireRate": 0.833,
+        "StatusChance": 0.34,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 780
@@ -16599,20 +16590,21 @@
       },
       {
         "CritChance": 0.24,
+        "StatusChance": 0.32,
+        "AttackParentIndex": 2,
+        "Range": 4.8,
+        "FireRate": 1.25,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 1.25,
-        "StatusChance": 0.32,
+        "IsSilent": true,
+        "AttackIndex": 3,
+        "AttackName": "Throw Bounce Explosion",
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 3,
-        "AttackName": "Throw Bounce Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 296
@@ -16621,21 +16613,22 @@
       },
       {
         "CritChance": 0.24,
+        "StatusChance": 0.32,
+        "AttackParentIndex": 2,
+        "Range": 4.8,
+        "FireRate": 1.25,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 1.25,
-        "StatusChance": 0.32,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Impact",
           "Slash"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 592
@@ -16668,14 +16661,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.26,
+        "AttackParentIndex": 5,
+        "Range": 4.8,
+        "FireRate": 1.25,
+        "StatusChance": 0.34,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 1.25,
-        "StatusChance": 0.34,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -16688,21 +16682,22 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.26,
+        "StatusChance": 0.34,
+        "AttackParentIndex": 5,
+        "Range": 4.8,
+        "FireRate": 1.25,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 1.25,
-        "StatusChance": 0.34,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Impact",
           "Slash"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 1184
@@ -16925,21 +16920,20 @@
       },
       {
         "CritChance": 0.26,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 3,
-        "AttackName": "Slam Attack",
+        "Range": 8,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 3,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 400
@@ -16948,21 +16942,20 @@
       },
       {
         "CritChance": 0.26,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 9,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 9,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 9,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 600
@@ -17419,11 +17412,11 @@
       {
         "CritChance": 0.2,
         "Falloff": {
-          "EndRange": 8,
+          "EndRange": 7,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "Range": 8,
+        "Range": 7,
         "FireRate": 1.08,
         "StatusChance": 0.45,
         "ForcedProcs": [
@@ -18434,21 +18427,20 @@
       },
       {
         "CritChance": 0.09,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 8,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 520
@@ -18457,21 +18449,20 @@
       },
       {
         "CritChance": 0.09,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 9,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 9,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 9,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 780
@@ -18550,14 +18541,15 @@
       },
       {
         "CritChance": 0.14,
+        "AttackParentIndex": 2,
+        "Range": 4.8,
+        "FireRate": 1,
+        "StatusChance": 0.14,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 1,
-        "StatusChance": 0.14,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -18569,20 +18561,21 @@
       },
       {
         "CritChance": 0.14,
+        "StatusChance": 0.14,
+        "AttackParentIndex": 2,
+        "Range": 4.8,
+        "FireRate": 1,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 1,
-        "StatusChance": 0.14,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 380
@@ -18614,14 +18607,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.16,
+        "AttackParentIndex": 5,
+        "Range": 4.8,
+        "FireRate": 0.833,
+        "StatusChance": 0.16,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 0.833,
-        "StatusChance": 0.16,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -18634,20 +18628,21 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.16,
+        "StatusChance": 0.16,
+        "AttackParentIndex": 5,
+        "Range": 4.8,
+        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 0.833,
-        "StatusChance": 0.16,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 756
@@ -18970,14 +18965,15 @@
       },
       {
         "CritChance": 0.17,
+        "AttackParentIndex": 2,
+        "Range": 4.9,
+        "FireRate": 0.667,
+        "StatusChance": 0.33,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 0.667,
-        "StatusChance": 0.33,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -18989,21 +18985,22 @@
       },
       {
         "CritChance": 0.17,
+        "StatusChance": 0.33,
+        "AttackParentIndex": 2,
+        "Range": 4.9,
+        "FireRate": 0.667,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 0.667,
-        "StatusChance": 0.33,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Impact",
           "Viral"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Viral": 786
@@ -19032,14 +19029,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "AttackParentIndex": 5,
+        "Range": 4.9,
+        "FireRate": 0.833,
+        "StatusChance": 0.35,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 0.833,
-        "StatusChance": 0.35,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -19052,21 +19050,22 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "StatusChance": 0.35,
+        "AttackParentIndex": 5,
+        "Range": 4.9,
+        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 0.833,
-        "StatusChance": 0.35,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Impact",
           "Viral"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Viral": 1572
@@ -19538,21 +19537,20 @@
       },
       {
         "CritChance": 0.3,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 1.0833334,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 3,
-        "AttackName": "Slam Attack",
+        "Range": 8,
+        "FireRate": 1.0833334,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 3,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 450
@@ -19561,21 +19559,20 @@
       },
       {
         "CritChance": 0.3,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 9,
-        "FireRate": 1.0833334,
         "Falloff": {
           "EndRange": 9,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 9,
+        "FireRate": 1.0833334,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 675
@@ -19660,7 +19657,7 @@
       {
         "CritChance": 0.08,
         "Falloff": {
-          "EndRange": 7,
+          "EndRange": 8,
           "Reduction": 0.3,
           "StartRange": 0
         },
@@ -20002,7 +19999,7 @@
     "Traits": [
       "Duviri"
     ],
-    "WindUp": 0.7,
+    "WindUp": 1,
     "SlideAttack": 440,
     "SlamForcedProcs": [
       "Impact"
@@ -20072,21 +20069,20 @@
       },
       {
         "CritChance": 0.34,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 7,
-        "FireRate": 1,
         "Falloff": {
           "EndRange": 7,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 7,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 440
@@ -20095,21 +20091,20 @@
       },
       {
         "CritChance": 0.34,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 1,
         "Falloff": {
-          "EndRange": 8,
+          "EndRange": 9,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 9,
+        "FireRate": 1,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 660
@@ -20300,21 +20295,20 @@
       },
       {
         "CritChance": 0.16,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 6,
-        "FireRate": 1.08,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 6,
+        "FireRate": 1.08,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 280
@@ -20323,21 +20317,20 @@
       },
       {
         "CritChance": 0.16,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 7,
-        "FireRate": 1.08,
         "Falloff": {
           "EndRange": 7,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 7,
+        "FireRate": 1.08,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 420
@@ -21069,7 +21062,7 @@
     "CompatibilityTags": [
       "GLAIVES_STANCE"
     ],
-    "MeleeRange": 1.15,
+    "MeleeRange": 1.2,
     "Attacks": [
       {
         "FireRate": 1.17,
@@ -21107,14 +21100,15 @@
       },
       {
         "CritChance": 0.21,
+        "AttackParentIndex": 2,
+        "Range": 5.1,
+        "FireRate": 1.17,
+        "StatusChance": 0.39,
         "Falloff": {
           "EndRange": 5.1,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 5.1,
-        "FireRate": 1.17,
-        "StatusChance": 0.39,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -21126,20 +21120,21 @@
       },
       {
         "CritChance": 0.21,
+        "StatusChance": 0.39,
+        "AttackParentIndex": 2,
+        "Range": 5.1,
+        "FireRate": 1.17,
         "Falloff": {
           "EndRange": 5.1,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 5.1,
-        "FireRate": 1.17,
-        "StatusChance": 0.39,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 658
@@ -21171,14 +21166,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "AttackParentIndex": 5,
+        "Range": 5.1,
+        "FireRate": 0.833,
+        "StatusChance": 0.41,
         "Falloff": {
           "EndRange": 5.1,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 5.1,
-        "FireRate": 0.833,
-        "StatusChance": 0.41,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -21191,20 +21187,21 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "StatusChance": 0.41,
+        "AttackParentIndex": 5,
+        "Range": 5.1,
+        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 5.1,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 5.1,
-        "FireRate": 0.833,
-        "StatusChance": 0.41,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 1314
@@ -22399,7 +22396,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Impact": 240
+          "Impact": 422
         },
         "CritMultiplier": 2.1
       },
@@ -22421,7 +22418,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Blast": 360
+          "Blast": 633
         },
         "CritMultiplier": 2.1
       }
@@ -24218,21 +24215,20 @@
       },
       {
         "CritChance": 0.3,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 6,
-        "FireRate": 1.17,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 6,
+        "FireRate": 1.17,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 368
@@ -24241,21 +24237,20 @@
       },
       {
         "CritChance": 0.3,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 7,
-        "FireRate": 1.17,
         "Falloff": {
           "EndRange": 7,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 7,
+        "FireRate": 1.17,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 552
@@ -24337,14 +24332,15 @@
       },
       {
         "CritChance": 0.19,
+        "AttackParentIndex": 2,
+        "Range": 4.9,
+        "FireRate": 1.17,
+        "StatusChance": 0.31,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 1.17,
-        "StatusChance": 0.31,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -24356,20 +24352,21 @@
       },
       {
         "CritChance": 0.19,
+        "StatusChance": 0.31,
+        "AttackParentIndex": 2,
+        "Range": 4.9,
+        "FireRate": 1.17,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 1.17,
-        "StatusChance": 0.31,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 450
@@ -24401,14 +24398,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "AttackParentIndex": 5,
+        "Range": 4.9,
+        "FireRate": 0.833,
+        "StatusChance": 0.33,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 0.833,
-        "StatusChance": 0.33,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -24421,20 +24419,21 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "StatusChance": 0.33,
+        "AttackParentIndex": 5,
+        "Range": 4.9,
+        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 0.833,
-        "StatusChance": 0.33,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 894
@@ -25559,14 +25558,15 @@
       },
       {
         "CritChance": 0.14,
+        "AttackParentIndex": 2,
+        "Range": 6,
+        "FireRate": 0.833,
+        "StatusChance": 0.36,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 6,
-        "FireRate": 0.833,
-        "StatusChance": 0.36,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -25578,20 +25578,21 @@
       },
       {
         "CritChance": 0.14,
+        "StatusChance": 0.36,
+        "AttackParentIndex": 2,
+        "Range": 6,
+        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 6,
-        "FireRate": 0.833,
-        "StatusChance": 0.36,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Electricity"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Electricity": 690
@@ -25624,14 +25625,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.16,
+        "AttackParentIndex": 5,
+        "Range": 6,
+        "FireRate": 0.833,
+        "StatusChance": 0.38,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.4,
           "StartRange": 0
         },
-        "Range": 6,
-        "FireRate": 0.833,
-        "StatusChance": 0.38,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -25644,20 +25646,21 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.16,
+        "StatusChance": 0.38,
+        "AttackParentIndex": 5,
+        "Range": 6,
+        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 6,
-        "FireRate": 0.833,
-        "StatusChance": 0.38,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Electricity"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Electricity": 1380
@@ -25704,7 +25707,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Electricity": 750
+          "Electricity": 690
         },
         "CritMultiplier": 1.6
       }
@@ -25745,7 +25748,7 @@
     "SellPrice": 5000,
     "SweepRadius": 0.25,
     "CompatibilityTags": [
-      "SCYTHE_STANCE"
+      "SCYTHES_STANCE"
     ],
     "MeleeRange": 2.8,
     "Attacks": [
@@ -25781,7 +25784,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Impact": 702
+          "Impact": 468
         },
         "CritMultiplier": 2.5
       },
@@ -25803,7 +25806,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Blast": 1170
+          "Blast": 702
         },
         "CritMultiplier": 2.5
       }
@@ -26139,16 +26142,16 @@
         "AttackParentIndex": 2,
         "Range": 3,
         "FireRate": 0.917,
+        "ShotType": "AoE",
+        "IsSilent": true,
+        "AttackIndex": 3,
+        "AttackName": "Spectral Blade Explosion",
         "Falloff": {
           "EndRange": 3,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 3,
-        "AttackName": "Spectral Blade Explosion",
-        "EmbedDelay": 0.4,
-        "ShotType": "AoE",
+        "ExplosionDelay": 0.4,
         "Damage": {
           "Heat": 130
         },
@@ -26156,21 +26159,20 @@
       },
       {
         "CritChance": 0.3,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 8,
-        "FireRate": 0.917,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Slam Attack",
+        "Range": 8,
+        "FireRate": 0.917,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Impact"
         ],
+        "AttackIndex": 4,
+        "AttackName": "Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Impact": 460
@@ -26179,21 +26181,20 @@
       },
       {
         "CritChance": 0.3,
-        "StatusChance": 0.1,
-        "AttackParentIndex": 2,
-        "Range": 9,
-        "FireRate": 0.917,
         "Falloff": {
           "EndRange": 9,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Heavy Slam Attack",
+        "Range": 9,
+        "FireRate": 0.917,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Lifted"
         ],
+        "AttackIndex": 5,
+        "AttackName": "Heavy Slam Attack",
+        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Blast": 690
@@ -26274,14 +26275,15 @@
       },
       {
         "CritChance": 0.19,
+        "AttackParentIndex": 2,
+        "Range": 4.8,
+        "FireRate": 1,
+        "StatusChance": 0.3,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 1,
-        "StatusChance": 0.3,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -26293,21 +26295,22 @@
       },
       {
         "CritChance": 0.19,
+        "StatusChance": 0.3,
+        "AttackParentIndex": 2,
+        "Range": 4.8,
+        "FireRate": 1,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 1,
-        "StatusChance": 0.3,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Toxin",
           "Impact"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Toxin": 666
@@ -26341,14 +26344,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "AttackParentIndex": 5,
+        "Range": 4.8,
+        "FireRate": 0.833,
+        "StatusChance": 0.3,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 0.833,
-        "StatusChance": 0.3,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -26361,21 +26365,22 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "StatusChance": 0.3,
+        "AttackParentIndex": 5,
+        "Range": 4.8,
+        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.8,
-        "FireRate": 0.833,
-        "StatusChance": 0.3,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Toxin",
           "Impact"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Toxin": 1318
@@ -26746,7 +26751,7 @@
     "StancePolarity": "Naramon",
     "InternalName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaPathocyst/CodaPathocyst",
     "Slot": "Melee",
-    "SlideAttack": 524,
+    "SlideAttack": 540,
     "WindUp": 1.2,
     "_RetiredDisposition": 0.65,
     "Link": "Coda Pathocyst",
@@ -26792,14 +26797,15 @@
       },
       {
         "CritChance": 0.22,
+        "AttackParentIndex": 2,
+        "Range": 4.9,
+        "FireRate": 0.667,
+        "StatusChance": 0.36,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 0.667,
-        "StatusChance": 0.36,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -26811,21 +26817,22 @@
       },
       {
         "CritChance": 0.12,
+        "StatusChance": 0.36,
+        "AttackParentIndex": 2,
+        "Range": 4.9,
+        "FireRate": 0.667,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 0.667,
-        "StatusChance": 0.36,
+        "IsSilent": true,
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "ForcedProcs": [
           "Impact",
           "Viral"
         ],
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Viral": 810
@@ -26854,14 +26861,15 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.24,
+        "AttackParentIndex": 5,
+        "Range": 4.9,
+        "FireRate": 0.833,
+        "StatusChance": 0.38,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0.5,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 0.833,
-        "StatusChance": 0.38,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -26874,21 +26882,22 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.24,
+        "StatusChance": 0.38,
+        "AttackParentIndex": 5,
+        "Range": 4.9,
+        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
-        "Range": 4.9,
-        "FireRate": 0.833,
-        "StatusChance": 0.38,
+        "IsSilent": true,
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "ForcedProcs": [
           "Impact",
           "Viral"
         ],
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
           "Viral": 1620

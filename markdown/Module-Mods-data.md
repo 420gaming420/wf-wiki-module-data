@@ -1,12 +1,12 @@
 ---
 title: "Module:Mods/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/data"
-wiki_timestamp: "2026-12-26T05:06:00Z"
+wiki_timestamp: "2026-12-27T05:41:07Z"
 ---
 
 Database for all [Mods](/w/Mod "Mod") in [WARFRAME](/w/WARFRAME "WARFRAME") (with the exception of unveiled [Riven Mods](/w/Riven_Mods "Riven Mods")). Preferably put new mods in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Sat, 26 Dec 2026 05:06:00 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
+:   *Last updated: Sun, 27 Dec 2026 05:41:07 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
 
 ## Contents
 
@@ -274,7 +274,7 @@ Data Validation")]
 [[edit](/w/Module:Mods/data/doc?action=edit&section=T-8 "Edit Section using Source Editor:
 Checking for required keys")]
 
-**p.checkRequiredKeysExist(frame): There are a total of 818 key-value errors**
+**p.checkRequiredKeysExist(frame): There are a total of 614 key-value errors**
 
 1. "[Ancient Fusion Core (Common)](/w/Ancient_Fusion_Core_(Common)?action=edit&redlink=1 "Ancient Fusion Core (Common) (page does not exist)")" is missing `BaseDrain`
 2. "[Ancient Fusion Core (Common)](/w/Ancient_Fusion_Core_(Common)?action=edit&redlink=1 "Ancient Fusion Core (Common) (page does not exist)")" is missing `InternalName`
@@ -284,816 +284,612 @@ Checking for required keys")]
 6. "[Ancient Fusion Core (Uncommon)](/w/Ancient_Fusion_Core_(Uncommon)?action=edit&redlink=1 "Ancient Fusion Core (Uncommon) (page does not exist)")" is missing `InternalName`
 7. "[Fusion Core](/w/Fusion_Core "Fusion Core")" is missing `BaseDrain`
 8. "[Fusion Core](/w/Fusion_Core "Fusion Core")" is missing `InternalName`
-9. "[Landslide](/w/Landslide "Landslide")" is missing `DescriptionPlain`
-10. "[Larva Burst](/w/Larva_Burst "Larva Burst")" is missing `DescriptionPlain`
-11. "[Laser Sight](/w/Laser_Sight "Laser Sight")" is missing `DescriptionPlain`
-12. "[Lashing Coil](/w/Lashing_Coil "Lashing Coil")" is missing `DescriptionPlain`
-13. "[Lashta-Vak](/w/Lashta-Vak "Lashta-Vak")" is missing `DescriptionPlain`
-14. "[Last Herald](/w/Last_Herald "Last Herald")" is missing `DescriptionPlain`
-15. "[Lasting Covenant](/w/Lasting_Covenant "Lasting Covenant")" is missing `DescriptionPlain`
-16. "[Lasting Purity](/w/Lasting_Purity "Lasting Purity")" is missing `DescriptionPlain`
-17. "[Lasting Sting](/w/Lasting_Sting "Lasting Sting")" is missing `DescriptionPlain`
-18. "[Leaded Gas](/w/Leaded_Gas "Leaded Gas")" is missing `DescriptionPlain`
-19. "[Legendary Core](/w/Legendary_Core "Legendary Core")" is missing `DescriptionPlain`
-20. "[Lethal Momentum](/w/Lethal_Momentum "Lethal Momentum")" is missing `DescriptionPlain`
-21. "[Lethal Torrent](/w/Lethal_Torrent "Lethal Torrent")" is missing `DescriptionPlain`
-22. "[Lie In Wait](/w/Lie_In_Wait "Lie In Wait")" is missing `DescriptionPlain`
-23. "[Life Strike](/w/Life_Strike "Life Strike")" is missing `DescriptionPlain`
-24. "[Lightning Dash](/w/Lightning_Dash "Lightning Dash")" is missing `DescriptionPlain`
-25. "[Lightning Rod](/w/Lightning_Rod "Lightning Rod")" is missing `DescriptionPlain`
-26. "[Lingering Torment](/w/Lingering_Torment "Lingering Torment")" is missing `DescriptionPlain`
-27. "[Lingering Transmutation](/w/Lingering_Transmutation "Lingering Transmutation")" is missing `DescriptionPlain`
-28. "[Link Fiber](/w/Link_Fiber "Link Fiber")" is missing `DescriptionPlain`
-29. "[Link Redirection](/w/Link_Redirection "Link Redirection")" is missing `DescriptionPlain`
-30. "[Link Vitality](/w/Link_Vitality "Link Vitality")" is missing `DescriptionPlain`
-31. "[Live Wire](/w/Live_Wire "Live Wire")" is missing `DescriptionPlain`
-32. "[Loaded Capacity](/w/Loaded_Capacity "Loaded Capacity")" is missing `DescriptionPlain`
-33. "[Lock and Load](/w/Lock_and_Load "Lock and Load")" is missing `DescriptionPlain`
-34. "[Lohk](/w/Lohk "Lohk")" is missing `DescriptionPlain`
-35. "[Lohk Canticle](/w/Lohk_Canticle "Lohk Canticle")" is missing `DescriptionPlain`
-36. "[Loose Chamber](/w/Loose_Chamber "Loose Chamber")" is missing `DescriptionPlain`
-37. "[Loose Hatch](/w/Loose_Hatch "Loose Hatch")" is missing `DescriptionPlain`
-38. "[Loose Magazine](/w/Loose_Magazine "Loose Magazine")" is missing `DescriptionPlain`
-39. "[Loot Detector](/w/Loot_Detector "Loot Detector")" is missing `DescriptionPlain`
-40. "[Looter](/w/Looter "Looter")" is missing `DescriptionPlain`
-41. "[Lorun-Tash](/w/Lorun-Tash "Lorun-Tash")" is missing `DescriptionPlain`
-42. "[Loyal Companion](/w/Loyal_Companion "Loyal Companion")" is missing `DescriptionPlain`
-43. "[Loyal Merulina](/w/Loyal_Merulina "Loyal Merulina")" is missing `DescriptionPlain`
-44. "[Loyal Retriever](/w/Loyal_Retriever "Loyal Retriever")" is missing `DescriptionPlain`
-45. "[Lucky Shot](/w/Lucky_Shot "Lucky Shot")" is missing `DescriptionPlain`
-46. "[Mach Crash](/w/Mach_Crash "Mach Crash")" is missing `DescriptionPlain`
-47. "[Mad Stack](/w/Mad_Stack "Mad Stack")" is missing `DescriptionPlain`
-48. "[Madurai Transmute Core](/w/Madurai_Transmute_Core "Madurai Transmute Core")" is missing `DescriptionPlain`
-49. "[Mafic Rain](/w/Mafic_Rain "Mafic Rain")" is missing `DescriptionPlain`
-50. "[Mag Locks](/w/Mag_Locks "Mag Locks")" is missing `DescriptionPlain`
-51. "[Magazine Extension](/w/Magazine_Extension "Magazine Extension")" is missing `DescriptionPlain`
-52. "[Magazine Warp](/w/Magazine_Warp "Magazine Warp")" is missing `DescriptionPlain`
-53. "[Maglev](/w/Maglev "Maglev")" is missing `DescriptionPlain`
-54. "[Magma Chamber](/w/Magma_Chamber "Magma Chamber")" is missing `DescriptionPlain`
-55. "[Magnetic Capacity](/w/Magnetic_Capacity "Magnetic Capacity")" is missing `DescriptionPlain`
-56. "[Magnetic Claws](/w/Magnetic_Claws "Magnetic Claws")" is missing `DescriptionPlain`
-57. "[Magnetic Might](/w/Magnetic_Might "Magnetic Might")" is missing `DescriptionPlain`
-58. "[Magnetic Rush](/w/Magnetic_Rush "Magnetic Rush")" is missing `DescriptionPlain`
-59. "[Magnetic Strafe](/w/Magnetic_Strafe "Magnetic Strafe")" is missing `DescriptionPlain`
-60. "[Magnetic Strike](/w/Magnetic_Strike "Magnetic Strike")" is missing `DescriptionPlain`
-61. "[Magnetic Welt](/w/Magnetic_Welt "Magnetic Welt")" is missing `DescriptionPlain`
-62. "[Magnetized Core](/w/Magnetized_Core "Magnetized Core")" is missing `DescriptionPlain`
-63. "[Magnetized Cycle](/w/Magnetized_Cycle "Magnetized Cycle")" is missing `DescriptionPlain`
-64. "[Magnetized Discharge](/w/Magnetized_Discharge "Magnetized Discharge")" is missing `DescriptionPlain`
-65. "[Magnum Force](/w/Magnum_Force "Magnum Force")" is missing `DescriptionPlain`
-66. "[Maim](/w/Maim "Maim")" is missing `DescriptionPlain`
-67. "[Maiming Strike](/w/Maiming_Strike "Maiming Strike")" is missing `DescriptionPlain`
-68. "[Malicious Code](/w/Malicious_Code "Malicious Code")" is missing `DescriptionPlain`
-69. "[Malicious Raptor](/w/Malicious_Raptor "Malicious Raptor")" is missing `DescriptionPlain`
-70. "[Malignant Force](/w/Malignant_Force "Malignant Force")" is missing `DescriptionPlain`
-71. "[Manifold Bond](/w/Manifold_Bond "Manifold Bond")" is missing `DescriptionPlain`
-72. "[Mark of the Beast](/w/Mark_of_the_Beast "Mark of the Beast")" is missing `DescriptionPlain`
-73. "[Marked Target](/w/Marked_Target "Marked Target")" is missing `DescriptionPlain`
-74. "[Martial Fury](/w/Martial_Fury "Martial Fury")" is missing `DescriptionPlain`
-75. "[Martyr Symbiosis](/w/Martyr_Symbiosis "Martyr Symbiosis")" is missing `DescriptionPlain`
-76. "[Master Key](/w/Master_Key "Master Key")" is missing `DescriptionPlain`
-77. "[Master Thief](/w/Master_Thief "Master Thief")" is missing `DescriptionPlain`
-78. "[Master's Edge](/w/Master%27s_Edge "Master's Edge")" is missing `DescriptionPlain`
-79. "[Maul](/w/Maul "Maul")" is missing `DescriptionPlain`
-80. "[Maximum Capacity](/w/Maximum_Capacity "Maximum Capacity")" is missing `DescriptionPlain`
-81. "[Measured Burst](/w/Measured_Burst "Measured Burst")" is missing `DescriptionPlain`
-82. "[Mecha Empowered](/w/Mecha_Empowered "Mecha Empowered")" is missing `DescriptionPlain`
-83. "[Mecha Overdrive](/w/Mecha_Overdrive "Mecha Overdrive")" is missing `DescriptionPlain`
-84. "[Mecha Pulse](/w/Mecha_Pulse "Mecha Pulse")" is missing `DescriptionPlain`
-85. "[Mecha Recharge](/w/Mecha_Recharge "Mecha Recharge")" is missing `DescriptionPlain`
-86. "[Medi-Pet Kit](/w/Medi-Pet_Kit "Medi-Pet Kit")" is missing `DescriptionPlain`
-87. "[Medi-Ray](/w/Medi-Ray "Medi-Ray")" is missing `DescriptionPlain`
-88. "[Melee Elementalist](/w/Melee_Elementalist "Melee Elementalist")" is missing `DescriptionPlain`
-89. "[Melee Guidance](/w/Melee_Guidance "Melee Guidance")" is missing `DescriptionPlain`
-90. "[Melee Prowess](/w/Melee_Prowess "Melee Prowess")" is missing `DescriptionPlain`
-91. "[Mending Shot](/w/Mending_Shot "Mending Shot")" is missing `DescriptionPlain`
-92. "[Mending Splinters](/w/Mending_Splinters "Mending Splinters")" is missing `DescriptionPlain`
-93. "[Mentor's Legacy](/w/Mentor%27s_Legacy "Mentor's Legacy")" is missing `DescriptionPlain`
-94. "[Merciless Gunfight](/w/Merciless_Gunfight "Merciless Gunfight")" is missing `DescriptionPlain`
-95. "[Merulina Guardian](/w/Merulina_Guardian "Merulina Guardian")" is missing `DescriptionPlain`
-96. "[Mesa's Waltz](/w/Mesa%27s_Waltz "Mesa's Waltz")" is missing `DescriptionPlain`
-97. "[Mesmer Shield](/w/Mesmer_Shield "Mesmer Shield")" is missing `DescriptionPlain`
-98. "[Metal Auger](/w/Metal_Auger "Metal Auger")" is missing `DescriptionPlain`
-99. "[Metal Fiber](/w/Metal_Fiber "Metal Fiber")" is missing `DescriptionPlain`
-100. "[Metamorphic Magazine](/w/Metamorphic_Magazine "Metamorphic Magazine")" is missing `DescriptionPlain`
-101. "[Metem-Erun](/w/Metem-Erun "Metem-Erun")" is missing `DescriptionPlain`
-102. "[Metem-Hakh](/w/Metem-Hakh "Metem-Hakh")" is missing `DescriptionPlain`
-103. "[Meteor Crash](/w/Meteor_Crash "Meteor Crash")" is missing `DescriptionPlain`
-104. "[Meteor Munitions](/w/Meteor_Munitions "Meteor Munitions")" is missing `DescriptionPlain`
-105. "[Meticulous Aim](/w/Meticulous_Aim "Meticulous Aim")" is missing `DescriptionPlain`
-106. "[Mind Freak](/w/Mind_Freak "Mind Freak")" is missing `DescriptionPlain`
-107. "[Mischief](/w/Mischief "Mischief")" is missing `DescriptionPlain`
-108. "[Mobilize](/w/Mobilize "Mobilize")" is missing `DescriptionPlain`
-109. "[Modified Munitions](/w/Modified_Munitions "Modified Munitions")" is missing `DescriptionPlain`
-110. "[Molecular Conversion](/w/Molecular_Conversion "Molecular Conversion")" is missing `DescriptionPlain`
-111. "[Molecular Fission](/w/Molecular_Fission "Molecular Fission")" is missing `DescriptionPlain`
-112. "[Molten Impact](/w/Molten_Impact "Molten Impact")" is missing `DescriptionPlain`
-113. "[Momentary Pause](/w/Momentary_Pause "Momentary Pause")" is missing `DescriptionPlain`
-114. "[Momentous Bond](/w/Momentous_Bond "Momentous Bond")" is missing `DescriptionPlain`
-115. "[Morphic Transformer](/w/Morphic_Transformer "Morphic Transformer")" is missing `DescriptionPlain`
-116. "[Mortal Conduct](/w/Mortal_Conduct "Mortal Conduct")" is missing `DescriptionPlain`
-117. "[Motus Impact](/w/Motus_Impact "Motus Impact")" is missing `DescriptionPlain`
-118. "[Motus Setup](/w/Motus_Setup "Motus Setup")" is missing `DescriptionPlain`
-119. "[Motus Signal](/w/Motus_Signal "Motus Signal")" is missing `DescriptionPlain`
-120. "[Mountain's Edge](/w/Mountain%27s_Edge "Mountain's Edge")" is missing `DescriptionPlain`
-121. "[Munitions Vortex](/w/Munitions_Vortex "Munitions Vortex")" is missing `DescriptionPlain`
-122. "[Muzzle Flash](/w/Muzzle_Flash "Muzzle Flash")" is missing `DescriptionPlain`
-123. "[Mystic Bond](/w/Mystic_Bond "Mystic Bond")" is missing `DescriptionPlain`
-124. "[Nano-Applicator](/w/Nano-Applicator "Nano-Applicator")" is missing `DescriptionPlain`
-125. "[Napalm Grenades](/w/Napalm_Grenades "Napalm Grenades")" is missing `DescriptionPlain`
-126. "[Naramon Transmute Core](/w/Naramon_Transmute_Core "Naramon Transmute Core")" is missing `DescriptionPlain`
-127. "[Narrow Barrel](/w/Narrow_Barrel "Narrow Barrel")" is missing `DescriptionPlain`
-128. "[Narrow Minded](/w/Narrow_Minded "Narrow Minded")" is missing `DescriptionPlain`
-129. "[Natural Talent](/w/Natural_Talent "Natural Talent")" is missing `DescriptionPlain`
-130. "[Nebula Bore](/w/Nebula_Bore "Nebula Bore")" is missing `DescriptionPlain`
-131. "[Necramech Augur](/w/Necramech_Augur "Necramech Augur")" is missing `DescriptionPlain`
-132. "[Necramech Aviator](/w/Necramech_Aviator "Necramech Aviator")" is missing `DescriptionPlain`
-133. "[Necramech Blitz](/w/Necramech_Blitz "Necramech Blitz")" is missing `DescriptionPlain`
-134. "[Necramech Continuity](/w/Necramech_Continuity "Necramech Continuity")" is missing `DescriptionPlain`
-135. "[Necramech Deflection](/w/Necramech_Deflection "Necramech Deflection")" is missing `DescriptionPlain`
-136. "[Necramech Drift](/w/Necramech_Drift "Necramech Drift")" is missing `DescriptionPlain`
-137. "[Necramech Efficiency](/w/Necramech_Efficiency "Necramech Efficiency")" is missing `DescriptionPlain`
-138. "[Necramech Enemy Sense](/w/Necramech_Enemy_Sense "Necramech Enemy Sense")" is missing `DescriptionPlain`
-139. "[Necramech Flow](/w/Necramech_Flow "Necramech Flow")" is missing `DescriptionPlain`
-140. "[Necramech Friction](/w/Necramech_Friction "Necramech Friction")" is missing `DescriptionPlain`
-141. "[Necramech Fury](/w/Necramech_Fury "Necramech Fury")" is missing `DescriptionPlain`
-142. "[Necramech Hydraulics](/w/Necramech_Hydraulics "Necramech Hydraulics")" is missing `DescriptionPlain`
-143. "[Necramech Intensify](/w/Necramech_Intensify "Necramech Intensify")" is missing `DescriptionPlain`
-144. "[Necramech Pressure Point](/w/Necramech_Pressure_Point "Necramech Pressure Point")" is missing `DescriptionPlain`
-145. "[Necramech Rage](/w/Necramech_Rage "Necramech Rage")" is missing `DescriptionPlain`
-146. "[Necramech Reach](/w/Necramech_Reach "Necramech Reach")" is missing `DescriptionPlain`
-147. "[Necramech Rebuke](/w/Necramech_Rebuke "Necramech Rebuke")" is missing `DescriptionPlain`
-148. "[Necramech Redirection](/w/Necramech_Redirection "Necramech Redirection")" is missing `DescriptionPlain`
-149. "[Necramech Refuel](/w/Necramech_Refuel "Necramech Refuel")" is missing `DescriptionPlain`
-150. "[Necramech Repair](/w/Necramech_Repair "Necramech Repair")" is missing `DescriptionPlain`
-151. "[Necramech Seismic Wave](/w/Necramech_Seismic_Wave "Necramech Seismic Wave")" is missing `DescriptionPlain`
-152. "[Necramech Slipstream](/w/Necramech_Slipstream "Necramech Slipstream")" is missing `DescriptionPlain`
-153. "[Necramech Steel Fiber](/w/Necramech_Steel_Fiber "Necramech Steel Fiber")" is missing `DescriptionPlain`
-154. "[Necramech Streamline](/w/Necramech_Streamline "Necramech Streamline")" is missing `DescriptionPlain`
-155. "[Necramech Stretch](/w/Necramech_Stretch "Necramech Stretch")" is missing `DescriptionPlain`
-156. "[Necramech Thrusters](/w/Necramech_Thrusters "Necramech Thrusters")" is missing `DescriptionPlain`
-157. "[Necramech Vitality](/w/Necramech_Vitality "Necramech Vitality")" is missing `DescriptionPlain`
-158. "[Necrophagic Vigor](/w/Necrophagic_Vigor "Necrophagic Vigor")" is missing `DescriptionPlain`
-159. "[Negate](/w/Negate "Negate")" is missing `DescriptionPlain`
-160. "[Negation Armor](/w/Negation_Armor "Negation Armor")" is missing `DescriptionPlain`
-161. "[Negation Swarm](/w/Negation_Swarm "Negation Swarm")" is missing `DescriptionPlain`
-162. "[Netra](/w/Netra "Netra")" is missing `DescriptionPlain`
-163. "[Netra Invocation](/w/Netra_Invocation "Netra Invocation")" is missing `DescriptionPlain`
-164. "[Neutralize](/w/Neutralize "Neutralize")" is missing `DescriptionPlain`
-165. "[Neutralizing Justice](/w/Neutralizing_Justice "Neutralizing Justice")" is missing `DescriptionPlain`
-166. "[Neutron Star](/w/Neutron_Star "Neutron Star")" is missing `DescriptionPlain`
-167. "[Night Stalker](/w/Night_Stalker "Night Stalker")" is missing `DescriptionPlain`
-168. "[Nightwatch Napalm](/w/Nightwatch_Napalm "Nightwatch Napalm")" is missing `DescriptionPlain`
-169. "[Nira's Anguish](/w/Nira%27s_Anguish "Nira's Anguish")" is missing `DescriptionPlain`
-170. "[Nira's Contempt](/w/Nira%27s_Contempt "Nira's Contempt")" is missing `DescriptionPlain`
-171. "[Nira's Hatred](/w/Nira%27s_Hatred "Nira's Hatred")" is missing `DescriptionPlain`
-172. "[Nitro Boost](/w/Nitro_Boost "Nitro Boost")" is missing `DescriptionPlain`
-173. "[No Current Leap](/w/No_Current_Leap "No Current Leap")" is missing `DescriptionPlain`
-174. "[No Return](/w/No_Return "No Return")" is missing `DescriptionPlain`
-175. "[Noble Cadence](/w/Noble_Cadence "Noble Cadence")" is missing `DescriptionPlain`
-176. "[Noctua Swarm](/w/Noctua_Swarm "Noctua Swarm")" is missing `DescriptionPlain`
-177. "[North Wind](/w/North_Wind "North Wind")" is missing `DescriptionPlain`
-178. "[Null Audit](/w/Null_Audit "Null Audit")" is missing `DescriptionPlain`
-179. "[Odomedic](/w/Odomedic "Odomedic")" is missing `DescriptionPlain`
-180. "[Omikuji's Fortune](/w/Omikuji%27s_Fortune "Omikuji's Fortune")" is missing `DescriptionPlain`
-181. "[Omn-Evi](/w/Omn-Evi "Omn-Evi")" is missing `DescriptionPlain`
-182. "[Onslaught Matrix](/w/Onslaught_Matrix "Onslaught Matrix")" is missing `DescriptionPlain`
-183. "[Opportunity's Reach](/w/Opportunity%27s_Reach "Opportunity's Reach")" is missing `DescriptionPlain`
-184. "[Ordnance Cheap Shot](/w/Ordnance_Cheap_Shot "Ordnance Cheap Shot")" is missing `DescriptionPlain`
-185. "[Ordnance Velocity](/w/Ordnance_Velocity "Ordnance Velocity")" is missing `DescriptionPlain`
-186. "[Ore Gaze](/w/Ore_Gaze "Ore Gaze")" is missing `DescriptionPlain`
-187. "[Organ Shatter](/w/Organ_Shatter "Organ Shatter")" is missing `DescriptionPlain`
-188. "[Orgone Tuning Matrix](/w/Orgone_Tuning_Matrix "Orgone Tuning Matrix")" is missing `DescriptionPlain`
-189. "[Oull](/w/Oull "Oull")" is missing `DescriptionPlain`
-190. "[Out Of Sight](/w/Out_Of_Sight "Out Of Sight")" is missing `DescriptionPlain`
-191. "[Overcharge Detectors](/w/Overcharge_Detectors "Overcharge Detectors")" is missing `DescriptionPlain`
-192. "[Overcharged](/w/Overcharged "Overcharged")" is missing `DescriptionPlain`
-193. "[Overextended](/w/Overextended "Overextended")" is missing `DescriptionPlain`
-194. "[Overkill](/w/Overkill "Overkill")" is missing `DescriptionPlain`
-195. "[Overloader](/w/Overloader "Overloader")" is missing `DescriptionPlain`
-196. "[Overpressured Rounds](/w/Overpressured_Rounds "Overpressured Rounds")" is missing `DescriptionPlain`
-197. "[Overview](/w/Overview "Overview")" is missing `DescriptionPlain`
-198. "[Pacifying Bolts](/w/Pacifying_Bolts "Pacifying Bolts")" is missing `DescriptionPlain`
-199. "[Pack Leader](/w/Pack_Leader "Pack Leader")" is missing `DescriptionPlain`
-200. "[Pain Points](/w/Pain_Points "Pain Points")" is missing `DescriptionPlain`
-201. "[Pain Threshold](/w/Pain_Threshold "Pain Threshold")" is missing `DescriptionPlain`
-202. "[Parallax Scope](/w/Parallax_Scope "Parallax Scope")" is missing `DescriptionPlain`
-203. "[Paralytic Spores](/w/Paralytic_Spores "Paralytic Spores")" is missing `DescriptionPlain`
-204. "[Parasitic Vitality](/w/Parasitic_Vitality "Parasitic Vitality")" is missing `DescriptionPlain`
-205. "[Parry](/w/Parry "Parry")" is missing `DescriptionPlain`
-206. "[Particle Ram](/w/Particle_Ram "Particle Ram")" is missing `DescriptionPlain`
-207. "[Partitioned Mallet](/w/Partitioned_Mallet "Partitioned Mallet")" is missing `DescriptionPlain`
-208. "[Patagium](/w/Patagium "Patagium")" is missing `DescriptionPlain`
-209. "[Path of Statues](/w/Path_of_Statues "Path of Statues")" is missing `DescriptionPlain`
-210. "[Pathogen Rounds](/w/Pathogen_Rounds "Pathogen Rounds")" is missing `DescriptionPlain`
-211. "[Peaceful Provocation](/w/Peaceful_Provocation "Peaceful Provocation")" is missing `DescriptionPlain`
-212. "[Peculiar Audience](/w/Peculiar_Audience "Peculiar Audience")" is missing `DescriptionPlain`
-213. "[Peculiar Bloom](/w/Peculiar_Bloom "Peculiar Bloom")" is missing `DescriptionPlain`
-214. "[Peculiar End](/w/Peculiar_End "Peculiar End")" is missing `DescriptionPlain`
-215. "[Peculiar Growth](/w/Peculiar_Growth "Peculiar Growth")" is missing `DescriptionPlain`
-216. "[Perfect Balance](/w/Perfect_Balance "Perfect Balance")" is missing `DescriptionPlain`
-217. "[Perpetual Agony](/w/Perpetual_Agony "Perpetual Agony")" is missing `DescriptionPlain`
-218. "[Persistent Posture](/w/Persistent_Posture "Persistent Posture")" is missing `DescriptionPlain`
-219. "[Phoenix Blaze](/w/Phoenix_Blaze "Phoenix Blaze")" is missing `DescriptionPlain`
-220. "[Phoenix Renewal](/w/Phoenix_Renewal "Phoenix Renewal")" is missing `DescriptionPlain`
-221. "[Photon Overcharge](/w/Photon_Overcharge "Photon Overcharge")" is missing `DescriptionPlain`
-222. "[Photon Repeater](/w/Photon_Repeater "Photon Repeater")" is missing `DescriptionPlain`
-223. "[Physique](/w/Physique "Physique")" is missing `DescriptionPlain`
-224. "[Piercing Caliber](/w/Piercing_Caliber "Piercing Caliber")" is missing `DescriptionPlain`
-225. "[Piercing Fury](/w/Piercing_Fury "Piercing Fury")" is missing `DescriptionPlain`
-226. "[Piercing Hit](/w/Piercing_Hit "Piercing Hit")" is missing `DescriptionPlain`
-227. "[Piercing Navigator](/w/Piercing_Navigator "Piercing Navigator")" is missing `DescriptionPlain`
-228. "[Piercing Roar](/w/Piercing_Roar "Piercing Roar")" is missing `DescriptionPlain`
-229. "[Piercing Step](/w/Piercing_Step "Piercing Step")" is missing `DescriptionPlain`
-230. "[Pilfering Strangledome](/w/Pilfering_Strangledome "Pilfering Strangledome")" is missing `DescriptionPlain`
-231. "[Pilfering Swarm](/w/Pilfering_Swarm "Pilfering Swarm")" is missing `DescriptionPlain`
-232. "[Pinnacle Pack Equilibrium](/w/Pinnacle_Pack_Equilibrium?action=edit&redlink=1 "Pinnacle Pack Equilibrium (page does not exist)")" is missing `DescriptionPlain`
-233. "[Pistol Acuity](/w/Pistol_Acuity "Pistol Acuity")" is missing `DescriptionPlain`
-234. "[Pistol Ammo Mutation](/w/Pistol_Ammo_Mutation "Pistol Ammo Mutation")" is missing `DescriptionPlain`
-235. "[Pistol Amp](/w/Pistol_Amp "Pistol Amp")" is missing `DescriptionPlain`
-236. "[Pistol Elementalist](/w/Pistol_Elementalist "Pistol Elementalist")" is missing `DescriptionPlain`
-237. "[Pistol Gambit](/w/Pistol_Gambit "Pistol Gambit")" is missing `DescriptionPlain`
-238. "[Pistol Pestilence](/w/Pistol_Pestilence "Pistol Pestilence")" is missing `DescriptionPlain`
-239. "[Pistol Scavenger](/w/Pistol_Scavenger "Pistol Scavenger")" is missing `DescriptionPlain`
-240. "[Plan B](/w/Plan_B "Plan B")" is missing `DescriptionPlain`
-241. "[Point Attraction](/w/Point_Attraction "Point Attraction")" is missing `DescriptionPlain`
-242. "[Point Blank](/w/Point_Blank "Point Blank")" is missing `DescriptionPlain`
-243. "[Point Strike](/w/Point_Strike "Point Strike")" is missing `DescriptionPlain`
-244. "[Pointed Wind](/w/Pointed_Wind "Pointed Wind")" is missing `DescriptionPlain`
-245. "[Poisonous Sting](/w/Poisonous_Sting "Poisonous Sting")" is missing `DescriptionPlain`
-246. "[Polar Magazine](/w/Polar_Magazine "Polar Magazine")" is missing `DescriptionPlain`
-247. "[Pool of Life](/w/Pool_of_Life "Pool of Life")" is missing `DescriptionPlain`
-248. "[Pop Top](/w/Pop_Top "Pop Top")" is missing `DescriptionPlain`
-249. "[Poppin' Vert](/w/Poppin%27_Vert "Poppin' Vert")" is missing `DescriptionPlain`
-250. "[Pounce](/w/Pounce "Pounce")" is missing `DescriptionPlain`
-251. "[Power Donation](/w/Power_Donation "Power Donation")" is missing `DescriptionPlain`
-252. "[Power Drain](/w/Power_Drain "Power Drain")" is missing `DescriptionPlain`
-253. "[Power Drift](/w/Power_Drift "Power Drift")" is missing `DescriptionPlain`
-254. "[Power Throw](/w/Power_Throw "Power Throw")" is missing `DescriptionPlain`
-255. "[Power of Three](/w/Power_of_Three "Power of Three")" is missing `DescriptionPlain`
-256. "[Precision Conditioning](/w/Precision_Conditioning "Precision Conditioning")" is missing `DescriptionPlain`
-257. "[Precision Intensify](/w/Precision_Intensify "Precision Intensify")" is missing `DescriptionPlain`
-258. "[Precision Munition](/w/Precision_Munition "Precision Munition")" is missing `DescriptionPlain`
-259. "[Precision Strike](/w/Precision_Strike "Precision Strike")" is missing `DescriptionPlain`
-260. "[Predator](/w/Predator "Predator")" is missing `DescriptionPlain`
-261. "[Preparation](/w/Preparation "Preparation")" is missing `DescriptionPlain`
-262. "[Pressure Point](/w/Pressure_Point "Pressure Point")" is missing `DescriptionPlain`
-263. "[Pressurized Magazine](/w/Pressurized_Magazine "Pressurized Magazine")" is missing `DescriptionPlain`
-264. "[Prey of Dynar](/w/Prey_of_Dynar "Prey of Dynar")" is missing `DescriptionPlain`
-265. "[Primal Fury](/w/Primal_Fury "Primal Fury")" is missing `DescriptionPlain`
-266. "[Primal Rage](/w/Primal_Rage "Primal Rage")" is missing `DescriptionPlain`
-267. "[Primary Acuity](/w/Primary_Acuity "Primary Acuity")" is missing `DescriptionPlain`
-268. "[Primed Ammo Chain](/w/Primed_Ammo_Chain "Primed Ammo Chain")" is missing `DescriptionPlain`
-269. "[Primed Ammo Stock](/w/Primed_Ammo_Stock "Primed Ammo Stock")" is missing `DescriptionPlain`
-270. "[Primed Animal Instinct](/w/Primed_Animal_Instinct "Primed Animal Instinct")" is missing `DescriptionPlain`
-271. "[Primed Bane of Corpus](/w/Primed_Bane_of_Corpus "Primed Bane of Corpus")" is missing `DescriptionPlain`
-272. "[Primed Bane of Grineer](/w/Primed_Bane_of_Grineer "Primed Bane of Grineer")" is missing `DescriptionPlain`
-273. "[Primed Bane of Infested](/w/Primed_Bane_of_Infested "Primed Bane of Infested")" is missing `DescriptionPlain`
-274. "[Primed Bane of Orokin](/w/Primed_Bane_of_Orokin "Primed Bane of Orokin")" is missing `DescriptionPlain`
-275. "[Primed Bane of The Murmur](/w/Primed_Bane_of_The_Murmur "Primed Bane of The Murmur")" is missing `DescriptionPlain`
-276. "[Primed Chamber](/w/Primed_Chamber "Primed Chamber")" is missing `DescriptionPlain`
-277. "[Primed Charged Shell](/w/Primed_Charged_Shell "Primed Charged Shell")" is missing `DescriptionPlain`
-278. "[Primed Chilling Grasp](/w/Primed_Chilling_Grasp "Primed Chilling Grasp")" is missing `DescriptionPlain`
-279. "[Primed Cleanse Corpus](/w/Primed_Cleanse_Corpus "Primed Cleanse Corpus")" is missing `DescriptionPlain`
-280. "[Primed Cleanse Grineer](/w/Primed_Cleanse_Grineer "Primed Cleanse Grineer")" is missing `DescriptionPlain`
-281. "[Primed Cleanse Infested](/w/Primed_Cleanse_Infested "Primed Cleanse Infested")" is missing `DescriptionPlain`
-282. "[Primed Cleanse Orokin](/w/Primed_Cleanse_Orokin "Primed Cleanse Orokin")" is missing `DescriptionPlain`
-283. "[Primed Cleanse The Murmur](/w/Primed_Cleanse_The_Murmur "Primed Cleanse The Murmur")" is missing `DescriptionPlain`
-284. "[Primed Combustion Rounds](/w/Primed_Combustion_Rounds "Primed Combustion Rounds")" is missing `DescriptionPlain`
-285. "[Primed Continuity](/w/Primed_Continuity "Primed Continuity")" is missing `DescriptionPlain`
-286. "[Primed Convulsion](/w/Primed_Convulsion "Primed Convulsion")" is missing `DescriptionPlain`
-287. "[Primed Counterbalance](/w/Primed_Counterbalance "Primed Counterbalance")" is missing `DescriptionPlain`
-288. "[Primed Cryo Rounds](/w/Primed_Cryo_Rounds "Primed Cryo Rounds")" is missing `DescriptionPlain`
-289. "[Primed Deadly Efficiency](/w/Primed_Deadly_Efficiency "Primed Deadly Efficiency")" is missing `DescriptionPlain`
-290. "[Primed Dual Rounds](/w/Primed_Dual_Rounds "Primed Dual Rounds")" is missing `DescriptionPlain`
-291. "[Primed Expel Corpus](/w/Primed_Expel_Corpus "Primed Expel Corpus")" is missing `DescriptionPlain`
-292. "[Primed Expel Grineer](/w/Primed_Expel_Grineer "Primed Expel Grineer")" is missing `DescriptionPlain`
-293. "[Primed Expel Infested](/w/Primed_Expel_Infested "Primed Expel Infested")" is missing `DescriptionPlain`
-294. "[Primed Expel Orokin](/w/Primed_Expel_Orokin "Primed Expel Orokin")" is missing `DescriptionPlain`
-295. "[Primed Expel The Murmur](/w/Primed_Expel_The_Murmur "Primed Expel The Murmur")" is missing `DescriptionPlain`
-296. "[Primed Fast Hands](/w/Primed_Fast_Hands "Primed Fast Hands")" is missing `DescriptionPlain`
-297. "[Primed Fever Strike](/w/Primed_Fever_Strike "Primed Fever Strike")" is missing `DescriptionPlain`
-298. "[Primed Firestorm](/w/Primed_Firestorm "Primed Firestorm")" is missing `DescriptionPlain`
-299. "[Primed Flow](/w/Primed_Flow "Primed Flow")" is missing `DescriptionPlain`
-300. "[Primed Fulmination](/w/Primed_Fulmination "Primed Fulmination")" is missing `DescriptionPlain`
-301. "[Primed Fury](/w/Primed_Fury "Primed Fury")" is missing `DescriptionPlain`
-302. "[Primed Heated Charge](/w/Primed_Heated_Charge "Primed Heated Charge")" is missing `DescriptionPlain`
-303. "[Primed Heavy Trauma](/w/Primed_Heavy_Trauma "Primed Heavy Trauma")" is missing `DescriptionPlain`
-304. "[Primed Magazine Warp](/w/Primed_Magazine_Warp "Primed Magazine Warp")" is missing `DescriptionPlain`
-305. "[Primed Morphic Transformer](/w/Primed_Morphic_Transformer "Primed Morphic Transformer")" is missing `DescriptionPlain`
-306. "[Primed Pack Leader](/w/Primed_Pack_Leader "Primed Pack Leader")" is missing `DescriptionPlain`
-307. "[Primed Pistol Ammo Mutation](/w/Primed_Pistol_Ammo_Mutation "Primed Pistol Ammo Mutation")" is missing `DescriptionPlain`
-308. "[Primed Pistol Gambit](/w/Primed_Pistol_Gambit "Primed Pistol Gambit")" is missing `DescriptionPlain`
-309. "[Primed Point Blank](/w/Primed_Point_Blank "Primed Point Blank")" is missing `DescriptionPlain`
-310. "[Primed Polar Magazine](/w/Primed_Polar_Magazine "Primed Polar Magazine")" is missing `DescriptionPlain`
-311. "[Primed Pressure Point](/w/Primed_Pressure_Point "Primed Pressure Point")" is missing `DescriptionPlain`
-312. "[Primed Quickdraw](/w/Primed_Quickdraw "Primed Quickdraw")" is missing `DescriptionPlain`
-313. "[Primed Ravage](/w/Primed_Ravage "Primed Ravage")" is missing `DescriptionPlain`
-314. "[Primed Reach](/w/Primed_Reach "Primed Reach")" is missing `DescriptionPlain`
-315. "[Primed Redirection](/w/Primed_Redirection "Primed Redirection")" is missing `DescriptionPlain`
-316. "[Primed Regen](/w/Primed_Regen "Primed Regen")" is missing `DescriptionPlain`
-317. "[Primed Rifle Ammo Mutation](/w/Primed_Rifle_Ammo_Mutation "Primed Rifle Ammo Mutation")" is missing `DescriptionPlain`
-318. "[Primed Rubedo-Lined Barrel](/w/Primed_Rubedo-Lined_Barrel "Primed Rubedo-Lined Barrel")" is missing `DescriptionPlain`
-319. "[Primed Shotgun Ammo Mutation](/w/Primed_Shotgun_Ammo_Mutation "Primed Shotgun Ammo Mutation")" is missing `DescriptionPlain`
-320. "[Primed Shred](/w/Primed_Shred "Primed Shred")" is missing `DescriptionPlain`
-321. "[Primed Slip Magazine](/w/Primed_Slip_Magazine "Primed Slip Magazine")" is missing `DescriptionPlain`
-322. "[Primed Smite Corpus](/w/Primed_Smite_Corpus "Primed Smite Corpus")" is missing `DescriptionPlain`
-323. "[Primed Smite Grineer](/w/Primed_Smite_Grineer "Primed Smite Grineer")" is missing `DescriptionPlain`
-324. "[Primed Smite Infested](/w/Primed_Smite_Infested "Primed Smite Infested")" is missing `DescriptionPlain`
-325. "[Primed Smite Orokin](/w/Primed_Smite_Orokin "Primed Smite Orokin")" is missing `DescriptionPlain`
-326. "[Primed Smite The Murmur](/w/Primed_Smite_The_Murmur "Primed Smite The Murmur")" is missing `DescriptionPlain`
-327. "[Primed Sniper Ammo Mutation](/w/Primed_Sniper_Ammo_Mutation "Primed Sniper Ammo Mutation")" is missing `DescriptionPlain`
-328. "[Primed Stabilizer](/w/Primed_Stabilizer "Primed Stabilizer")" is missing `DescriptionPlain`
-329. "[Primed Steady Hands](/w/Primed_Steady_Hands "Primed Steady Hands")" is missing `DescriptionPlain`
-330. "[Primed Sure Footed](/w/Primed_Sure_Footed "Primed Sure Footed")" is missing `DescriptionPlain`
-331. "[Primed Tactical Pump](/w/Primed_Tactical_Pump "Primed Tactical Pump")" is missing `DescriptionPlain`
-332. "[Primed Target Cracker](/w/Primed_Target_Cracker "Primed Target Cracker")" is missing `DescriptionPlain`
-333. "[Primed Venomous Clip](/w/Primed_Venomous_Clip "Primed Venomous Clip")" is missing `DescriptionPlain`
-334. "[Primed Vigor](/w/Primed_Vigor "Primed Vigor")" is missing `DescriptionPlain`
-335. "[Primo Flair](/w/Primo_Flair "Primo Flair")" is missing `DescriptionPlain`
-336. "[Prism Guard](/w/Prism_Guard "Prism Guard")" is missing `DescriptionPlain`
-337. "[Prismatic Companion](/w/Prismatic_Companion "Prismatic Companion")" is missing `DescriptionPlain`
-338. "[Prize Kill](/w/Prize_Kill "Prize Kill")" is missing `DescriptionPlain`
-339. "[Proboscis](/w/Proboscis "Proboscis")" is missing `DescriptionPlain`
-340. "[Prolonged Paralysis](/w/Prolonged_Paralysis "Prolonged Paralysis")" is missing `DescriptionPlain`
-341. "[Prosperous Retriever](/w/Prosperous_Retriever "Prosperous Retriever")" is missing `DescriptionPlain`
-342. "[Protect](/w/Protect "Protect")" is missing `DescriptionPlain`
-343. "[Protective Shots](/w/Protective_Shots "Protective Shots")" is missing `DescriptionPlain`
-344. "[Protector Posture](/w/Protector_Posture "Protector Posture")" is missing `DescriptionPlain`
-345. "[Proton Jet](/w/Proton_Jet "Proton Jet")" is missing `DescriptionPlain`
-346. "[Proton Pulse](/w/Proton_Pulse "Proton Pulse")" is missing `DescriptionPlain`
-347. "[Proton Snap](/w/Proton_Snap "Proton Snap")" is missing `DescriptionPlain`
-348. "[Prototype Shock Coils](/w/Prototype_Shock_Coils "Prototype Shock Coils")" is missing `DescriptionPlain`
-349. "[Provoked](/w/Provoked "Provoked")" is missing `DescriptionPlain`
-350. "[Pummel](/w/Pummel "Pummel")" is missing `DescriptionPlain`
-351. "[Purging Slash](/w/Purging_Slash "Purging Slash")" is missing `DescriptionPlain`
-352. "[Purifying Flames](/w/Purifying_Flames "Purifying Flames")" is missing `DescriptionPlain`
-353. "[Push & Pull](/w/Push_%26_Pull "Push & Pull")" is missing `DescriptionPlain`
-354. "[Pyroclastic Flow](/w/Pyroclastic_Flow "Pyroclastic Flow")" is missing `DescriptionPlain`
-355. "[Quaking Hand](/w/Quaking_Hand "Quaking Hand")" is missing `DescriptionPlain`
-356. "[Quasar Drill](/w/Quasar_Drill "Quasar Drill")" is missing `DescriptionPlain`
-357. "[Quick Charge](/w/Quick_Charge "Quick Charge")" is missing `DescriptionPlain`
-358. "[Quick Correct](/w/Quick_Correct "Quick Correct")" is missing `DescriptionPlain`
-359. "[Quick Escape](/w/Quick_Escape "Quick Escape")" is missing `DescriptionPlain`
-360. "[Quick Reload](/w/Quick_Reload "Quick Reload")" is missing `DescriptionPlain`
-361. "[Quick Return](/w/Quick_Return "Quick Return")" is missing `DescriptionPlain`
-362. "[Quick Thinking](/w/Quick_Thinking "Quick Thinking")" is missing `DescriptionPlain`
-363. "[Quickdraw](/w/Quickdraw "Quickdraw")" is missing `DescriptionPlain`
-364. "[Quickening](/w/Quickening "Quickening")" is missing `DescriptionPlain`
-365. "[Quicklock](/w/Quicklock "Quicklock")" is missing `DescriptionPlain`
-366. "[Radiant Finish](/w/Radiant_Finish "Radiant Finish")" is missing `DescriptionPlain`
-367. "[Radiated Reload](/w/Radiated_Reload "Radiated Reload")" is missing `DescriptionPlain`
-368. "[Radon Claws](/w/Radon_Claws "Radon Claws")" is missing `DescriptionPlain`
-369. "[Rage](/w/Rage "Rage")" is missing `DescriptionPlain`
-370. "[Raider Matrix](/w/Raider_Matrix "Raider Matrix")" is missing `DescriptionPlain`
-371. "[Rail Guards](/w/Rail_Guards "Rail Guards")" is missing `DescriptionPlain`
-372. "[Rakhali's Charge](/w/Rakhali%27s_Charge "Rakhali's Charge")" is missing `DescriptionPlain`
-373. "[Range Advantage](/w/Range_Advantage "Range Advantage")" is missing `DescriptionPlain`
-374. "[Rapid Resilience](/w/Rapid_Resilience "Rapid Resilience")" is missing `DescriptionPlain`
-375. "[Ravage](/w/Ravage "Ravage")" is missing `DescriptionPlain`
-376. "[Ravenous Wraith](/w/Ravenous_Wraith "Ravenous Wraith")" is missing `DescriptionPlain`
-377. "[Razor Mortar](/w/Razor_Mortar "Razor Mortar")" is missing `DescriptionPlain`
-378. "[Razor Munitions](/w/Razor_Munitions "Razor Munitions")" is missing `DescriptionPlain`
-379. "[Razor Shot](/w/Razor_Shot "Razor Shot")" is missing `DescriptionPlain`
-380. "[Razorwing](/w/Razorwing "Razorwing")" is missing `DescriptionPlain`
-381. "[Razorwing Blitz](/w/Razorwing_Blitz "Razorwing Blitz")" is missing `DescriptionPlain`
-382. "[Reach](/w/Reach "Reach")" is missing `DescriptionPlain`
-383. "[Reactive Storm](/w/Reactive_Storm "Reactive Storm")" is missing `DescriptionPlain`
-384. "[Ready Steel](/w/Ready_Steel "Ready Steel")" is missing `DescriptionPlain`
-385. "[Reaping Chakram](/w/Reaping_Chakram "Reaping Chakram")" is missing `DescriptionPlain`
-386. "[Reaping Spiral](/w/Reaping_Spiral "Reaping Spiral")" is missing `DescriptionPlain`
-387. "[Reawaken](/w/Reawaken "Reawaken")" is missing `DescriptionPlain`
-388. "[Rebound](/w/Rebound "Rebound")" is missing `DescriptionPlain`
-389. "[Recharge Barrier](/w/Recharge_Barrier "Recharge Barrier")" is missing `DescriptionPlain`
-390. "[Recover](/w/Recover "Recover")" is missing `DescriptionPlain`
-391. "[Recrystalize](/w/Recrystalize "Recrystalize")" is missing `DescriptionPlain`
-392. "[Recuperate](/w/Recuperate "Recuperate")" is missing `DescriptionPlain`
-393. "[Redirection](/w/Redirection "Redirection")" is missing `DescriptionPlain`
-394. "[Redline Barrage](/w/Redline_Barrage "Redline Barrage")" is missing `DescriptionPlain`
-395. "[Reflect](/w/Reflect "Reflect")" is missing `DescriptionPlain`
-396. "[Reflection](/w/Reflection "Reflection")" is missing `DescriptionPlain`
-397. "[Reflex Coil](/w/Reflex_Coil "Reflex Coil")" is missing `DescriptionPlain`
-398. "[Reflex Denial](/w/Reflex_Denial "Reflex Denial")" is missing `DescriptionPlain`
-399. "[Reflex Draw](/w/Reflex_Draw "Reflex Draw")" is missing `DescriptionPlain`
-400. "[Reflex Guard](/w/Reflex_Guard "Reflex Guard")" is missing `DescriptionPlain`
-401. "[Regen](/w/Regen "Regen")" is missing `DescriptionPlain`
-402. "[Regenerating Vitality](/w/Regenerating_Vitality "Regenerating Vitality")" is missing `DescriptionPlain`
-403. "[Regenerative Molt](/w/Regenerative_Molt "Regenerative Molt")" is missing `DescriptionPlain`
-404. "[Reinforced Bond](/w/Reinforced_Bond "Reinforced Bond")" is missing `DescriptionPlain`
-405. "[Reinforcing Stomp](/w/Reinforcing_Stomp "Reinforcing Stomp")" is missing `DescriptionPlain`
-406. "[Rejuvenation](/w/Rejuvenation "Rejuvenation")" is missing `DescriptionPlain`
-407. "[Relentless Assault](/w/Relentless_Assault "Relentless Assault")" is missing `DescriptionPlain`
-408. "[Relentless Combination](/w/Relentless_Combination "Relentless Combination")" is missing `DescriptionPlain`
-409. "[Rending Crane](/w/Rending_Crane "Rending Crane")" is missing `DescriptionPlain`
-410. "[Rending Strike](/w/Rending_Strike "Rending Strike")" is missing `DescriptionPlain`
-411. "[Rending Turn](/w/Rending_Turn "Rending Turn")" is missing `DescriptionPlain`
-412. "[Rending Wind](/w/Rending_Wind "Rending Wind")" is missing `DescriptionPlain`
-413. "[Repair Dispensary](/w/Repair_Dispensary "Repair Dispensary")" is missing `DescriptionPlain`
-414. "[Repair Kit](/w/Repair_Kit "Repair Kit")" is missing `DescriptionPlain`
-415. "[Repeater Clip](/w/Repeater_Clip "Repeater Clip")" is missing `DescriptionPlain`
-416. "[Repo Audit](/w/Repo_Audit "Repo Audit")" is missing `DescriptionPlain`
-417. "[Reroot Rampage](/w/Reroot_Rampage "Reroot Rampage")" is missing `DescriptionPlain`
-418. "[Resolute Focus](/w/Resolute_Focus "Resolute Focus")" is missing `DescriptionPlain`
-419. "[Resonance](/w/Resonance "Resonance")" is missing `DescriptionPlain`
-420. "[Resonating Quake](/w/Resonating_Quake "Resonating Quake")" is missing `DescriptionPlain`
-421. "[Resourceful Retriever](/w/Resourceful_Retriever "Resourceful Retriever")" is missing `DescriptionPlain`
-422. "[Restorative Bond](/w/Restorative_Bond "Restorative Bond")" is missing `DescriptionPlain`
-423. "[Retribution](/w/Retribution "Retribution")" is missing `DescriptionPlain`
-424. "[Retrieve](/w/Retrieve "Retrieve")" is missing `DescriptionPlain`
-425. "[Revealing Spores](/w/Revealing_Spores "Revealing Spores")" is missing `DescriptionPlain`
-426. "[Revenge](/w/Revenge "Revenge")" is missing `DescriptionPlain`
-427. "[Reverse Rotorswell](/w/Reverse_Rotorswell "Reverse Rotorswell")" is missing `DescriptionPlain`
-428. "[Revo Reducer](/w/Revo_Reducer "Revo Reducer")" is missing `DescriptionPlain`
-429. "[Rhythm Guard](/w/Rhythm_Guard "Rhythm Guard")" is missing `DescriptionPlain`
-430. "[Rifle Ammo Mutation](/w/Rifle_Ammo_Mutation "Rifle Ammo Mutation")" is missing `DescriptionPlain`
-431. "[Rifle Amp](/w/Rifle_Amp "Rifle Amp")" is missing `DescriptionPlain`
-432. "[Rifle Aptitude](/w/Rifle_Aptitude "Rifle Aptitude")" is missing `DescriptionPlain`
-433. "[Rifle Elementalist](/w/Rifle_Elementalist "Rifle Elementalist")" is missing `DescriptionPlain`
-434. "[Rifle Scavenger](/w/Rifle_Scavenger "Rifle Scavenger")" is missing `DescriptionPlain`
-435. "[Rift Haven](/w/Rift_Haven "Rift Haven")" is missing `DescriptionPlain`
-436. "[Rift Strike](/w/Rift_Strike "Rift Strike")" is missing `DescriptionPlain`
-437. "[Rift Torrent](/w/Rift_Torrent "Rift Torrent")" is missing `DescriptionPlain`
-438. "[Rime Rounds](/w/Rime_Rounds "Rime Rounds")" is missing `DescriptionPlain`
-439. "[Rime Vault](/w/Rime_Vault "Rime Vault")" is missing `DescriptionPlain`
-440. "[Ripload](/w/Ripload "Ripload")" is missing `DescriptionPlain`
-441. "[Ripper Rounds](/w/Ripper_Rounds "Ripper Rounds")" is missing `DescriptionPlain`
-442. "[Ris](/w/Ris "Ris")" is missing `DescriptionPlain`
-443. "[Ris Invocation](/w/Ris_Invocation "Ris Invocation")" is missing `DescriptionPlain`
-444. "[Rising Skill](/w/Rising_Skill "Rising Skill")" is missing `DescriptionPlain`
-445. "[Rising Steel](/w/Rising_Steel "Rising Steel")" is missing `DescriptionPlain`
-446. "[Rising Storm](/w/Rising_Storm "Rising Storm")" is missing `DescriptionPlain`
-447. "[Rolling Guard](/w/Rolling_Guard "Rolling Guard")" is missing `DescriptionPlain`
-448. "[Rousing Plunder](/w/Rousing_Plunder "Rousing Plunder")" is missing `DescriptionPlain`
-449. "[Rubble Heap](/w/Rubble_Heap "Rubble Heap")" is missing `DescriptionPlain`
-450. "[Rubedo-Lined Barrel](/w/Rubedo-Lined_Barrel "Rubedo-Lined Barrel")" is missing `DescriptionPlain`
-451. "[Ruinous Extension](/w/Ruinous_Extension "Ruinous Extension")" is missing `DescriptionPlain`
-452. "[Rumbled](/w/Rumbled "Rumbled")" is missing `DescriptionPlain`
-453. "[Runtime](/w/Runtime "Runtime")" is missing `DescriptionPlain`
-454. "[Rupture](/w/Rupture "Rupture")" is missing `DescriptionPlain`
-455. "[Rush](/w/Rush "Rush")" is missing `DescriptionPlain`
-456. "[Sabot Rounds](/w/Sabot_Rounds "Sabot Rounds")" is missing `DescriptionPlain`
-457. "[Sacrifice](/w/Sacrifice "Sacrifice")" is missing `DescriptionPlain`
-458. "[Sacrificial Pressure](/w/Sacrificial_Pressure "Sacrificial Pressure")" is missing `DescriptionPlain`
-459. "[Sacrificial Steel](/w/Sacrificial_Steel "Sacrificial Steel")" is missing `DescriptionPlain`
-460. "[Safeguard](/w/Safeguard "Safeguard")" is missing `DescriptionPlain`
-461. "[Safeguard Switch](/w/Safeguard_Switch "Safeguard Switch")" is missing `DescriptionPlain`
-462. "[Sanctuary](/w/Sanctuary "Sanctuary")" is missing `DescriptionPlain`
-463. "[Sapping Reach](/w/Sapping_Reach "Sapping Reach")" is missing `DescriptionPlain`
-464. "[Savage Silence](/w/Savage_Silence "Savage Silence")" is missing `DescriptionPlain`
-465. "[Savagery](/w/Savagery "Savagery")" is missing `DescriptionPlain`
-466. "[Savior Decoy](/w/Savior_Decoy "Savior Decoy")" is missing `DescriptionPlain`
-467. "[Sawtooth Clip](/w/Sawtooth_Clip "Sawtooth Clip")" is missing `DescriptionPlain`
-468. "[Saxum Carapace](/w/Saxum_Carapace "Saxum Carapace")" is missing `DescriptionPlain`
-469. "[Saxum Spittle](/w/Saxum_Spittle "Saxum Spittle")" is missing `DescriptionPlain`
-470. "[Saxum Thorax](/w/Saxum_Thorax "Saxum Thorax")" is missing `DescriptionPlain`
-471. "[Scan Aquatic Lifeforms](/w/Scan_Aquatic_Lifeforms "Scan Aquatic Lifeforms")" is missing `DescriptionPlain`
-472. "[Scan Matter](/w/Scan_Matter "Scan Matter")" is missing `DescriptionPlain`
-473. "[Scarlet Hurricane](/w/Scarlet_Hurricane "Scarlet Hurricane")" is missing `DescriptionPlain`
-474. "[Scattered Justice](/w/Scattered_Justice "Scattered Justice")" is missing `DescriptionPlain`
-475. "[Scattering Inferno](/w/Scattering_Inferno "Scattering Inferno")" is missing `DescriptionPlain`
-476. "[Scavenge](/w/Scavenge "Scavenge")" is missing `DescriptionPlain`
-477. "[Scorch](/w/Scorch "Scorch")" is missing `DescriptionPlain`
-478. "[Scourging Warheads](/w/Scourging_Warheads "Scourging Warheads")" is missing `DescriptionPlain`
-479. "[Searing Leap](/w/Searing_Leap "Searing Leap")" is missing `DescriptionPlain`
-480. "[Searing Steel](/w/Searing_Steel "Searing Steel")" is missing `DescriptionPlain`
-481. "[Secondary Wind](/w/Secondary_Wind "Secondary Wind")" is missing `DescriptionPlain`
-482. "[Section Density](/w/Section_Density "Section Density")" is missing `DescriptionPlain`
-483. "[Security Override](/w/Security_Override "Security Override")" is missing `DescriptionPlain`
-484. "[Seeker](/w/Seeker "Seeker")" is missing `DescriptionPlain`
-485. "[Seeker Volley](/w/Seeker_Volley "Seeker Volley")" is missing `DescriptionPlain`
-486. "[Seeking Force](/w/Seeking_Force "Seeking Force")" is missing `DescriptionPlain`
-487. "[Seeking Fury](/w/Seeking_Fury "Seeking Fury")" is missing `DescriptionPlain`
-488. "[Seeking Shuriken](/w/Seeking_Shuriken "Seeking Shuriken")" is missing `DescriptionPlain`
-489. "[Seismic Bond](/w/Seismic_Bond "Seismic Bond")" is missing `DescriptionPlain`
-490. "[Seismic Palm](/w/Seismic_Palm "Seismic Palm")" is missing `DescriptionPlain`
-491. "[Seismic Wave](/w/Seismic_Wave "Seismic Wave")" is missing `DescriptionPlain`
-492. "[Self Destruct](/w/Self_Destruct "Self Destruct")" is missing `DescriptionPlain`
-493. "[Semi-Pistol Cannonade](/w/Semi-Pistol_Cannonade "Semi-Pistol Cannonade")" is missing `DescriptionPlain`
-494. "[Semi-Rifle Cannonade](/w/Semi-Rifle_Cannonade "Semi-Rifle Cannonade")" is missing `DescriptionPlain`
-495. "[Semi-Shotgun Cannonade](/w/Semi-Shotgun_Cannonade "Semi-Shotgun Cannonade")" is missing `DescriptionPlain`
-496. "[Sensate Barrel](/w/Sensate_Barrel "Sensate Barrel")" is missing `DescriptionPlain`
-497. "[Sensate Claws](/w/Sensate_Claws "Sensate Claws")" is missing `DescriptionPlain`
-498. "[Sensate Edge](/w/Sensate_Edge "Sensate Edge")" is missing `DescriptionPlain`
-499. "[Sensate Rounds](/w/Sensate_Rounds "Sensate Rounds")" is missing `DescriptionPlain`
-500. "[Sensate Shell](/w/Sensate_Shell "Sensate Shell")" is missing `DescriptionPlain`
-501. "[Sensate Shot](/w/Sensate_Shot "Sensate Shot")" is missing `DescriptionPlain`
-502. "[Sensate Strike](/w/Sensate_Strike "Sensate Strike")" is missing `DescriptionPlain`
-503. "[Sentient Barrage](/w/Sentient_Barrage "Sentient Barrage")" is missing `DescriptionPlain`
-504. "[Sentient Incision](/w/Sentient_Incision "Sentient Incision")" is missing `DescriptionPlain`
-505. "[Sentient Scalpel](/w/Sentient_Scalpel "Sentient Scalpel")" is missing `DescriptionPlain`
-506. "[Sentient Surge](/w/Sentient_Surge "Sentient Surge")" is missing `DescriptionPlain`
-507. "[Sentient Training](/w/Sentient_Training "Sentient Training")" is missing `DescriptionPlain`
-508. "[Sequence Burn](/w/Sequence_Burn "Sequence Burn")" is missing `DescriptionPlain`
-509. "[Serene Storm](/w/Serene_Storm "Serene Storm")" is missing `DescriptionPlain`
-510. "[Serrated Edges](/w/Serrated_Edges "Serrated Edges")" is missing `DescriptionPlain`
-511. "[Serrated Rounds](/w/Serrated_Rounds "Serrated Rounds")" is missing `DescriptionPlain`
-512. "[Serration](/w/Serration "Serration")" is missing `DescriptionPlain`
-513. "[Sey-Taph](/w/Sey-Taph "Sey-Taph")" is missing `DescriptionPlain`
-514. "[Shadow Harvest](/w/Shadow_Harvest "Shadow Harvest")" is missing `DescriptionPlain`
-515. "[Shadow Haze](/w/Shadow_Haze "Shadow Haze")" is missing `DescriptionPlain`
-516. "[Sharpened Blade](/w/Sharpened_Blade "Sharpened Blade")" is missing `DescriptionPlain`
-517. "[Sharpened Bullets](/w/Sharpened_Bullets "Sharpened Bullets")" is missing `DescriptionPlain`
-518. "[Sharpened Claws](/w/Sharpened_Claws "Sharpened Claws")" is missing `DescriptionPlain`
-519. "[Sharpshooter](/w/Sharpshooter "Sharpshooter")" is missing `DescriptionPlain`
-520. "[Shatter Burst](/w/Shatter_Burst "Shatter Burst")" is missing `DescriptionPlain`
-521. "[Shattered Lash](/w/Shattered_Lash "Shattered Lash")" is missing `DescriptionPlain`
-522. "[Shattered Storm](/w/Shattered_Storm "Shattered Storm")" is missing `DescriptionPlain`
-523. "[Shattering Impact](/w/Shattering_Impact "Shattering Impact")" is missing `DescriptionPlain`
-524. "[Shattering Justice](/w/Shattering_Justice "Shattering Justice")" is missing `DescriptionPlain`
-525. "[Shattering Storm](/w/Shattering_Storm "Shattering Storm")" is missing `DescriptionPlain`
-526. "[Shell Compression](/w/Shell_Compression "Shell Compression")" is missing `DescriptionPlain`
-527. "[Shell Rush](/w/Shell_Rush "Shell Rush")" is missing `DescriptionPlain`
-528. "[Shell Shock](/w/Shell_Shock "Shell Shock")" is missing `DescriptionPlain`
-529. "[Shelter](/w/Shelter "Shelter")" is missing `DescriptionPlain`
-530. "[Shepherd](/w/Shepherd "Shepherd")" is missing `DescriptionPlain`
-531. "[Shield Charger](/w/Shield_Charger "Shield Charger")" is missing `DescriptionPlain`
-532. "[Shield Disruption](/w/Shield_Disruption "Shield Disruption")" is missing `DescriptionPlain`
-533. "[Shield Overload](/w/Shield_Overload "Shield Overload")" is missing `DescriptionPlain`
-534. "[Shield of Shadows](/w/Shield_of_Shadows "Shield of Shadows")" is missing `DescriptionPlain`
-535. "[Shimmering Blight](/w/Shimmering_Blight "Shimmering Blight")" is missing `DescriptionPlain`
-536. "[Shivering Contagion](/w/Shivering_Contagion "Shivering Contagion")" is missing `DescriptionPlain`
-537. "[Shock Absorbers](/w/Shock_Absorbers "Shock Absorbers")" is missing `DescriptionPlain`
-538. "[Shock Collar](/w/Shock_Collar "Shock Collar")" is missing `DescriptionPlain`
-539. "[Shock Trooper](/w/Shock_Trooper "Shock Trooper")" is missing `DescriptionPlain`
-540. "[Shocking Speed](/w/Shocking_Speed "Shocking Speed")" is missing `DescriptionPlain`
-541. "[Shocking Touch](/w/Shocking_Touch "Shocking Touch")" is missing `DescriptionPlain`
-542. "[Shockwave Actuators](/w/Shockwave_Actuators "Shockwave Actuators")" is missing `DescriptionPlain`
-543. "[Shotgun Ammo Mutation](/w/Shotgun_Ammo_Mutation "Shotgun Ammo Mutation")" is missing `DescriptionPlain`
-544. "[Shotgun Amp](/w/Shotgun_Amp "Shotgun Amp")" is missing `DescriptionPlain`
-545. "[Shotgun Barrage](/w/Shotgun_Barrage "Shotgun Barrage")" is missing `DescriptionPlain`
-546. "[Shotgun Elementalist](/w/Shotgun_Elementalist "Shotgun Elementalist")" is missing `DescriptionPlain`
-547. "[Shotgun Savvy](/w/Shotgun_Savvy "Shotgun Savvy")" is missing `DescriptionPlain`
-548. "[Shotgun Scavenger](/w/Shotgun_Scavenger "Shotgun Scavenger")" is missing `DescriptionPlain`
-549. "[Shrapnel Rounds](/w/Shrapnel_Rounds "Shrapnel Rounds")" is missing `DescriptionPlain`
-550. "[Shrapnel Shot](/w/Shrapnel_Shot "Shrapnel Shot")" is missing `DescriptionPlain`
-551. "[Shred](/w/Shred "Shred")" is missing `DescriptionPlain`
-552. "[Shred Shot](/w/Shred_Shot "Shred Shot")" is missing `DescriptionPlain`
-553. "[Shredder](/w/Shredder "Shredder")" is missing `DescriptionPlain`
-554. "[Signal Flare](/w/Signal_Flare "Signal Flare")" is missing `DescriptionPlain`
-555. "[Sil-Tabol](/w/Sil-Tabol "Sil-Tabol")" is missing `DescriptionPlain`
-556. "[Silent Battery](/w/Silent_Battery "Silent Battery")" is missing `DescriptionPlain`
-557. "[Singularity](/w/Singularity "Singularity")" is missing `DescriptionPlain`
-558. "[Sinister Reach](/w/Sinister_Reach "Sinister Reach")" is missing `DescriptionPlain`
-559. "[Sinking Talon](/w/Sinking_Talon "Sinking Talon")" is missing `DescriptionPlain`
-560. "[Skull Shots](/w/Skull_Shots "Skull Shots")" is missing `DescriptionPlain`
-561. "[Slay Board](/w/Slay_Board "Slay Board")" is missing `DescriptionPlain`
-562. "[Slicing Feathers](/w/Slicing_Feathers "Slicing Feathers")" is missing `DescriptionPlain`
-563. "[Slip Magazine](/w/Slip_Magazine "Slip Magazine")" is missing `DescriptionPlain`
-564. "[Smite Corpus](/w/Smite_Corpus "Smite Corpus")" is missing `DescriptionPlain`
-565. "[Smite Grineer](/w/Smite_Grineer "Smite Grineer")" is missing `DescriptionPlain`
-566. "[Smite Infested](/w/Smite_Infested "Smite Infested")" is missing `DescriptionPlain`
-567. "[Smite Infusion](/w/Smite_Infusion "Smite Infusion")" is missing `DescriptionPlain`
-568. "[Smite Orokin](/w/Smite_Orokin "Smite Orokin")" is missing `DescriptionPlain`
-569. "[Smite The Murmur](/w/Smite_The_Murmur "Smite The Murmur")" is missing `DescriptionPlain`
-570. "[Smoke Shadow](/w/Smoke_Shadow "Smoke Shadow")" is missing `DescriptionPlain`
-571. "[Snap Shot](/w/Snap_Shot "Snap Shot")" is missing `DescriptionPlain`
-572. "[Sniper Ammo Mutation](/w/Sniper_Ammo_Mutation "Sniper Ammo Mutation")" is missing `DescriptionPlain`
-573. "[Sniper Scavenger](/w/Sniper_Scavenger "Sniper Scavenger")" is missing `DescriptionPlain`
-574. "[Soaring Strike](/w/Soaring_Strike "Soaring Strike")" is missing `DescriptionPlain`
-575. "[Soft Hands](/w/Soft_Hands "Soft Hands")" is missing `DescriptionPlain`
-576. "[Soft Safe](/w/Soft_Safe "Soft Safe")" is missing `DescriptionPlain`
-577. "[Sonic Boost](/w/Sonic_Boost "Sonic Boost")" is missing `DescriptionPlain`
-578. "[Sonic Siphon](/w/Sonic_Siphon "Sonic Siphon")" is missing `DescriptionPlain`
-579. "[Soul Survivor](/w/Soul_Survivor "Soul Survivor")" is missing `DescriptionPlain`
-580. "[Sovereign Outcast](/w/Sovereign_Outcast "Sovereign Outcast")" is missing `DescriptionPlain`
-581. "[Spare Parts](/w/Spare_Parts "Spare Parts")" is missing `DescriptionPlain`
-582. "[Spectral Serration](/w/Spectral_Serration "Spectral Serration")" is missing `DescriptionPlain`
-583. "[Spectral Spirit](/w/Spectral_Spirit "Spectral Spirit")" is missing `DescriptionPlain`
-584. "[Spectrosiphon](/w/Spectrosiphon "Spectrosiphon")" is missing `DescriptionPlain`
-585. "[Speed Drift](/w/Speed_Drift "Speed Drift")" is missing `DescriptionPlain`
-586. "[Speed Trigger](/w/Speed_Trigger "Speed Trigger")" is missing `DescriptionPlain`
-587. "[Spellbound Harvest](/w/Spellbound_Harvest "Spellbound Harvest")" is missing `DescriptionPlain`
-588. "[Spinning Needle](/w/Spinning_Needle "Spinning Needle")" is missing `DescriptionPlain`
-589. "[Split Chamber](/w/Split_Chamber "Split Chamber")" is missing `DescriptionPlain`
-590. "[Split Flights](/w/Split_Flights "Split Flights")" is missing `DescriptionPlain`
-591. "[Spoiled Strike](/w/Spoiled_Strike "Spoiled Strike")" is missing `DescriptionPlain`
-592. "[Spontaneous Singularity](/w/Spontaneous_Singularity "Spontaneous Singularity")" is missing `DescriptionPlain`
-593. "[Spring-Loaded Blade](/w/Spring-Loaded_Blade "Spring-Loaded Blade")" is missing `DescriptionPlain`
-594. "[Spring-Loaded Broadhead](/w/Spring-Loaded_Broadhead "Spring-Loaded Broadhead")" is missing `DescriptionPlain`
-595. "[Spring-Loaded Chamber](/w/Spring-Loaded_Chamber "Spring-Loaded Chamber")" is missing `DescriptionPlain`
-596. "[Sprint Boost](/w/Sprint_Boost "Sprint Boost")" is missing `DescriptionPlain`
-597. "[Spry Sights](/w/Spry_Sights "Spry Sights")" is missing `DescriptionPlain`
-598. "[Squad Renew](/w/Squad_Renew "Squad Renew")" is missing `BaseDrain`
-599. "[Squad Renew](/w/Squad_Renew "Squad Renew")" is missing `DescriptionPlain`
-600. "[Stabilizer](/w/Stabilizer "Stabilizer")" is missing `DescriptionPlain`
-601. "[Staggering Shield](/w/Staggering_Shield "Staggering Shield")" is missing `DescriptionPlain`
-602. "[Stalk](/w/Stalk "Stalk")" is missing `DescriptionPlain`
-603. "[Stalking Fan](/w/Stalking_Fan "Stalking Fan")" is missing `DescriptionPlain`
-604. "[Stand Ground](/w/Stand_Ground "Stand Ground")" is missing `DescriptionPlain`
-605. "[Stand United](/w/Stand_United "Stand United")" is missing `DescriptionPlain`
-606. "[Star Divide](/w/Star_Divide "Star Divide")" is missing `DescriptionPlain`
-607. "[Stasis Field](/w/Stasis_Field "Stasis Field")" is missing `DescriptionPlain`
-608. "[Static Alacrity](/w/Static_Alacrity "Static Alacrity")" is missing `DescriptionPlain`
-609. "[Static Discharge](/w/Static_Discharge "Static Discharge")" is missing `DescriptionPlain`
-610. "[Steady Hands](/w/Steady_Hands "Steady Hands")" is missing `DescriptionPlain`
-611. "[Stealth Drift](/w/Stealth_Drift "Stealth Drift")" is missing `DescriptionPlain`
-612. "[Steel Charge](/w/Steel_Charge "Steel Charge")" is missing `DescriptionPlain`
-613. "[Steel Fiber](/w/Steel_Fiber "Steel Fiber")" is missing `DescriptionPlain`
-614. "[Stinging Thorn](/w/Stinging_Thorn "Stinging Thorn")" is missing `DescriptionPlain`
-615. "[Stinging Truth](/w/Stinging_Truth "Stinging Truth")" is missing `DescriptionPlain`
-616. "[Stockpiled Blight](/w/Stockpiled_Blight "Stockpiled Blight")" is missing `DescriptionPlain`
-617. "[Stormbringer](/w/Stormbringer "Stormbringer")" is missing `DescriptionPlain`
-618. "[Strafing Slide](/w/Strafing_Slide "Strafing Slide")" is missing `DescriptionPlain`
-619. "[Strain Consume](/w/Strain_Consume "Strain Consume")" is missing `DescriptionPlain`
-620. "[Strain Eruption](/w/Strain_Eruption "Strain Eruption")" is missing `DescriptionPlain`
-621. "[Strain Fever](/w/Strain_Fever "Strain Fever")" is missing `DescriptionPlain`
-622. "[Strain Infection](/w/Strain_Infection "Strain Infection")" is missing `DescriptionPlain`
-623. "[Streamline](/w/Streamline "Streamline")" is missing `DescriptionPlain`
-624. "[Streamlined Form](/w/Streamlined_Form "Streamlined Form")" is missing `DescriptionPlain`
-625. "[Stretch](/w/Stretch "Stretch")" is missing `DescriptionPlain`
-626. "[Stunning Speed](/w/Stunning_Speed "Stunning Speed")" is missing `DescriptionPlain`
-627. "[Sudden Impact](/w/Sudden_Impact "Sudden Impact")" is missing `DescriptionPlain`
-628. "[Sudden Justice](/w/Sudden_Justice "Sudden Justice")" is missing `DescriptionPlain`
-629. "[Summoner's Wrath](/w/Summoner%27s_Wrath "Summoner's Wrath")" is missing `DescriptionPlain`
-630. "[Sundering Strike](/w/Sundering_Strike "Sundering Strike")" is missing `DescriptionPlain`
-631. "[Sundering Weave](/w/Sundering_Weave "Sundering Weave")" is missing `DescriptionPlain`
-632. "[Superior Defenses](/w/Superior_Defenses "Superior Defenses")" is missing `DescriptionPlain`
-633. "[Suppress](/w/Suppress "Suppress")" is missing `DescriptionPlain`
-634. "[Sure Footed](/w/Sure_Footed "Sure Footed")" is missing `DescriptionPlain`
-635. "[Sure Shot](/w/Sure_Shot "Sure Shot")" is missing `DescriptionPlain`
-636. "[Surging Blades](/w/Surging_Blades "Surging Blades")" is missing `DescriptionPlain`
-637. "[Surging Dash](/w/Surging_Dash "Surging Dash")" is missing `DescriptionPlain`
-638. "[Surplus Diverters](/w/Surplus_Diverters "Surplus Diverters")" is missing `DescriptionPlain`
-639. "[Survival Instinct](/w/Survival_Instinct "Survival Instinct")" is missing `DescriptionPlain`
-640. "[Sweeping Serration](/w/Sweeping_Serration "Sweeping Serration")" is missing `DescriptionPlain`
-641. "[Swift Bite](/w/Swift_Bite "Swift Bite")" is missing `DescriptionPlain`
-642. "[Swift Mercy](/w/Swift_Mercy "Swift Mercy")" is missing `DescriptionPlain`
-643. "[Swift Momentum](/w/Swift_Momentum "Swift Momentum")" is missing `DescriptionPlain`
-644. "[Swing Line](/w/Swing_Line "Swing Line")" is missing `DescriptionPlain`
-645. "[Swipe](/w/Swipe "Swipe")" is missing `DescriptionPlain`
-646. "[Swirling Tiger](/w/Swirling_Tiger "Swirling Tiger")" is missing `DescriptionPlain`
-647. "[Swooping Falcon](/w/Swooping_Falcon "Swooping Falcon")" is missing `DescriptionPlain`
-648. "[Sword Alone](/w/Sword_Alone "Sword Alone")" is missing `DescriptionPlain`
-649. "[Synergized Prospectus](/w/Synergized_Prospectus "Synergized Prospectus")" is missing `DescriptionPlain`
-650. "[Synth Charge](/w/Synth_Charge "Synth Charge")" is missing `DescriptionPlain`
-651. "[Synth Deconstruct](/w/Synth_Deconstruct "Synth Deconstruct")" is missing `DescriptionPlain`
-652. "[Synth Fiber](/w/Synth_Fiber "Synth Fiber")" is missing `DescriptionPlain`
-653. "[Synth Reflex](/w/Synth_Reflex "Synth Reflex")" is missing `DescriptionPlain`
-654. "[System Reroute](/w/System_Reroute "System Reroute")" is missing `DescriptionPlain`
-655. "[Tactical Pump](/w/Tactical_Pump "Tactical Pump")" is missing `DescriptionPlain`
-656. "[Tactical Reload](/w/Tactical_Reload "Tactical Reload")" is missing `DescriptionPlain`
-657. "[Tactical Retreat](/w/Tactical_Retreat "Tactical Retreat")" is missing `DescriptionPlain`
-658. "[Tainted Clip](/w/Tainted_Clip "Tainted Clip")" is missing `DescriptionPlain`
-659. "[Tainted Hydra](/w/Tainted_Hydra "Tainted Hydra")" is missing `DescriptionPlain`
-660. "[Tainted Mag](/w/Tainted_Mag "Tainted Mag")" is missing `DescriptionPlain`
-661. "[Tainted Shell](/w/Tainted_Shell "Tainted Shell")" is missing `DescriptionPlain`
-662. "[Talsek-An](/w/Talsek-An "Talsek-An")" is missing `DescriptionPlain`
-663. "[Tandem Bond](/w/Tandem_Bond "Tandem Bond")" is missing `DescriptionPlain`
-664. "[Target Acquired](/w/Target_Acquired "Target Acquired")" is missing `DescriptionPlain`
-665. "[Target Cracker](/w/Target_Cracker "Target Cracker")" is missing `DescriptionPlain`
-666. "[Target Fixation](/w/Target_Fixation "Target Fixation")" is missing `DescriptionPlain`
-667. "[Targeting Receptor](/w/Targeting_Receptor "Targeting Receptor")" is missing `DescriptionPlain`
-668. "[Targeting Subsystem](/w/Targeting_Subsystem "Targeting Subsystem")" is missing `DescriptionPlain`
-669. "[Tear Gas](/w/Tear_Gas "Tear Gas")" is missing `DescriptionPlain`
-670. "[Tectonic Fracture](/w/Tectonic_Fracture "Tectonic Fracture")" is missing `DescriptionPlain`
-671. "[Teeming Virulence](/w/Teeming_Virulence "Teeming Virulence")" is missing `DescriptionPlain`
-672. "[Tek Assault](/w/Tek_Assault "Tek Assault")" is missing `DescriptionPlain`
-673. "[Tek Collateral](/w/Tek_Collateral "Tek Collateral")" is missing `DescriptionPlain`
-674. "[Tek Enhance](/w/Tek_Enhance "Tek Enhance")" is missing `DescriptionPlain`
-675. "[Tek Gravity](/w/Tek_Gravity "Tek Gravity")" is missing `DescriptionPlain`
-676. "[Teleport Rush](/w/Teleport_Rush "Teleport Rush")" is missing `DescriptionPlain`
-677. "[Tempered Blade](/w/Tempered_Blade "Tempered Blade")" is missing `DescriptionPlain`
-678. "[Tempered Bound](/w/Tempered_Bound "Tempered Bound")" is missing `DescriptionPlain`
-679. "[Tempo Royale](/w/Tempo_Royale "Tempo Royale")" is missing `DescriptionPlain`
-680. "[Temporal Artillery](/w/Temporal_Artillery "Temporal Artillery")" is missing `DescriptionPlain`
-681. "[Temporal Erosion](/w/Temporal_Erosion "Temporal Erosion")" is missing `DescriptionPlain`
-682. "[Tenacious Bond](/w/Tenacious_Bond "Tenacious Bond")" is missing `DescriptionPlain`
-683. "[Terminal Velocity](/w/Terminal_Velocity "Terminal Velocity")" is missing `DescriptionPlain`
-684. "[Territorial Aggression](/w/Territorial_Aggression "Territorial Aggression")" is missing `DescriptionPlain`
-685. "[Tesla Bank](/w/Tesla_Bank "Tesla Bank")" is missing `DescriptionPlain`
-686. "[Tether](/w/Tether "Tether")" is missing `DescriptionPlain`
-687. "[Tether Grenades](/w/Tether_Grenades "Tether Grenades")" is missing `DescriptionPlain`
-688. "[Tharros Lethality](/w/Tharros_Lethality "Tharros Lethality")" is missing `DescriptionPlain`
-689. "[The Relentless Lost](/w/The_Relentless_Lost "The Relentless Lost")" is missing `DescriptionPlain`
-690. "[Thermagnetic Shells](/w/Thermagnetic_Shells "Thermagnetic Shells")" is missing `DescriptionPlain`
-691. "[Thermal Transfer](/w/Thermal_Transfer "Thermal Transfer")" is missing `DescriptionPlain`
-692. "[Thermite Rounds](/w/Thermite_Rounds "Thermite Rounds")" is missing `DescriptionPlain`
-693. "[Thief's Wit](/w/Thief%27s_Wit "Thief's Wit")" is missing `DescriptionPlain`
-694. "[Thrall Pact](/w/Thrall_Pact "Thrall Pact")" is missing `DescriptionPlain`
-695. "[Thrash Landing](/w/Thrash_Landing "Thrash Landing")" is missing `DescriptionPlain`
-696. "[Threat Blocker](/w/Threat_Blocker "Threat Blocker")" is missing `DescriptionPlain`
-697. "[Thumper](/w/Thumper "Thumper")" is missing `DescriptionPlain`
-698. "[Thunderbolt](/w/Thunderbolt "Thunderbolt")" is missing `DescriptionPlain`
-699. "[Thundermiter](/w/Thundermiter "Thundermiter")" is missing `DescriptionPlain`
-700. "[Tidal Impunity](/w/Tidal_Impunity "Tidal Impunity")" is missing `DescriptionPlain`
-701. "[Titanic Rumbler](/w/Titanic_Rumbler "Titanic Rumbler")" is missing `DescriptionPlain`
-702. "[Total Eclipse](/w/Total_Eclipse "Total Eclipse")" is missing `DescriptionPlain`
-703. "[Toxic Barrage](/w/Toxic_Barrage "Toxic Barrage")" is missing `DescriptionPlain`
-704. "[Toxic Blight](/w/Toxic_Blight "Toxic Blight")" is missing `DescriptionPlain`
-705. "[Toxic Flight](/w/Toxic_Flight "Toxic Flight")" is missing `DescriptionPlain`
-706. "[Toxic Sequence](/w/Toxic_Sequence "Toxic Sequence")" is missing `DescriptionPlain`
-707. "[Toxin Resistance](/w/Toxin_Resistance "Toxin Resistance")" is missing `DescriptionPlain`
-708. "[Tractor Beam](/w/Tractor_Beam "Tractor Beam")" is missing `DescriptionPlain`
-709. "[Trail Blazer](/w/Trail_Blazer "Trail Blazer")" is missing `DescriptionPlain`
-710. "[Trample](/w/Trample "Trample")" is missing `DescriptionPlain`
-711. "[Tranquil Cleave](/w/Tranquil_Cleave "Tranquil Cleave")" is missing `DescriptionPlain`
-712. "[Transfusion](/w/Transfusion "Transfusion")" is missing `DescriptionPlain`
-713. "[Transient Fortitude](/w/Transient_Fortitude "Transient Fortitude")" is missing `DescriptionPlain`
-714. "[Transistor Shield](/w/Transistor_Shield "Transistor Shield")" is missing `DescriptionPlain`
-715. "[Tribunal](/w/Tribunal "Tribunal")" is missing `DescriptionPlain`
-716. "[Trick Mag](/w/Trick_Mag "Trick Mag")" is missing `DescriptionPlain`
-717. "[Triple Tap](/w/Triple_Tap "Triple Tap")" is missing `DescriptionPlain`
-718. "[Trojan Tracker](/w/Trojan_Tracker "Trojan Tracker")" is missing `DescriptionPlain`
-719. "[True Punishment](/w/True_Punishment "True Punishment")" is missing `DescriptionPlain`
-720. "[True Steel](/w/True_Steel "True Steel")" is missing `DescriptionPlain`
-721. "[Truth's Flame](/w/Truth%27s_Flame "Truth's Flame")" is missing `DescriptionPlain`
-722. "[Turbo Protect](/w/Turbo_Protect "Turbo Protect")" is missing `DescriptionPlain`
-723. "[Turret Velocity](/w/Turret_Velocity "Turret Velocity")" is missing `DescriptionPlain`
-724. "[Twirling Spire](/w/Twirling_Spire "Twirling Spire")" is missing `DescriptionPlain`
-725. "[Twitch](/w/Twitch "Twitch")" is missing `DescriptionPlain`
-726. "[Ubri-Kaneph](/w/Ubri-Kaneph "Ubri-Kaneph")" is missing `DescriptionPlain`
-727. "[Ulashta-Shol](/w/Ulashta-Shol "Ulashta-Shol")" is missing `DescriptionPlain`
-728. "[Ulfrun's Endurance](/w/Ulfrun%27s_Endurance "Ulfrun's Endurance")" is missing `DescriptionPlain`
-729. "[Umbral Fiber](/w/Umbral_Fiber "Umbral Fiber")" is missing `DescriptionPlain`
-730. "[Umbral Intensify](/w/Umbral_Intensify "Umbral Intensify")" is missing `DescriptionPlain`
-731. "[Umbral Vitality](/w/Umbral_Vitality "Umbral Vitality")" is missing `DescriptionPlain`
-732. "[Undying Rampage](/w/Undying_Rampage "Undying Rampage")" is missing `DescriptionPlain`
-733. "[Undying Will](/w/Undying_Will "Undying Will")" is missing `DescriptionPlain`
-734. "[Unleashed](/w/Unleashed "Unleashed")" is missing `DescriptionPlain`
-735. "[Unseen Dread](/w/Unseen_Dread "Unseen Dread")" is missing `DescriptionPlain`
-736. "[Untime Rift](/w/Untime_Rift "Untime Rift")" is missing `DescriptionPlain`
-737. "[Untraceable](/w/Untraceable "Untraceable")" is missing `DescriptionPlain`
-738. "[Vacuum](/w/Vacuum "Vacuum")" is missing `DescriptionPlain`
-739. "[Valence Formation](/w/Valence_Formation "Valence Formation")" is missing `DescriptionPlain`
-740. "[Vampire Leech](/w/Vampire_Leech "Vampire Leech")" is missing `DescriptionPlain`
-741. "[Vampiric Grasp](/w/Vampiric_Grasp "Vampiric Grasp")" is missing `DescriptionPlain`
-742. "[Vanquished Prey](/w/Vanquished_Prey "Vanquished Prey")" is missing `DescriptionPlain`
-743. "[Vapor Trail](/w/Vapor_Trail "Vapor Trail")" is missing `DescriptionPlain`
-744. "[Vaporize](/w/Vaporize "Vaporize")" is missing `DescriptionPlain`
-745. "[Vazarin Transmute Core](/w/Vazarin_Transmute_Core "Vazarin Transmute Core")" is missing `DescriptionPlain`
-746. "[Velox Conclusion](/w/Velox_Conclusion "Velox Conclusion")" is missing `DescriptionPlain`
-747. "[Venari Bodyguard](/w/Venari_Bodyguard "Venari Bodyguard")" is missing `DescriptionPlain`
-748. "[Venerdo Hoverdrive](/w/Venerdo_Hoverdrive "Venerdo Hoverdrive")" is missing `DescriptionPlain`
-749. "[Vengeful Revenant](/w/Vengeful_Revenant "Vengeful Revenant")" is missing `DescriptionPlain`
-750. "[Venom Dose](/w/Venom_Dose "Venom Dose")" is missing `DescriptionPlain`
-751. "[Venom Teeth](/w/Venom_Teeth "Venom Teeth")" is missing `DescriptionPlain`
-752. "[Venomous Clip](/w/Venomous_Clip "Venomous Clip")" is missing `DescriptionPlain`
-753. "[Venomous Rise](/w/Venomous_Rise "Venomous Rise")" is missing `DescriptionPlain`
-754. "[Vermillion Storm](/w/Vermillion_Storm "Vermillion Storm")" is missing `DescriptionPlain`
-755. "[Vexing Retaliation](/w/Vexing_Retaliation "Vexing Retaliation")" is missing `DescriptionPlain`
-756. "[Vicious Approach](/w/Vicious_Approach "Vicious Approach")" is missing `DescriptionPlain`
-757. "[Vicious Bond](/w/Vicious_Bond "Vicious Bond")" is missing `DescriptionPlain`
-758. "[Vicious Frost](/w/Vicious_Frost "Vicious Frost")" is missing `DescriptionPlain`
-759. "[Vicious Spread](/w/Vicious_Spread "Vicious Spread")" is missing `DescriptionPlain`
-760. "[Vigilante Armaments](/w/Vigilante_Armaments "Vigilante Armaments")" is missing `DescriptionPlain`
-761. "[Vigilante Fervor](/w/Vigilante_Fervor "Vigilante Fervor")" is missing `DescriptionPlain`
-762. "[Vigilante Offense](/w/Vigilante_Offense "Vigilante Offense")" is missing `DescriptionPlain`
-763. "[Vigilante Pursuit](/w/Vigilante_Pursuit "Vigilante Pursuit")" is missing `DescriptionPlain`
-764. "[Vigilante Supplies](/w/Vigilante_Supplies "Vigilante Supplies")" is missing `DescriptionPlain`
-765. "[Vigilante Vigor](/w/Vigilante_Vigor "Vigilante Vigor")" is missing `DescriptionPlain`
-766. "[Vigor](/w/Vigor "Vigor")" is missing `DescriptionPlain`
-767. "[Vigorous Swap](/w/Vigorous_Swap "Vigorous Swap")" is missing `DescriptionPlain`
-768. "[Vik-Anam](/w/Vik-Anam "Vik-Anam")" is missing `DescriptionPlain`
-769. "[Vikla-Safor](/w/Vikla-Safor "Vikla-Safor")" is missing `DescriptionPlain`
-770. "[Vile Acceleration](/w/Vile_Acceleration "Vile Acceleration")" is missing `DescriptionPlain`
-771. "[Vile Discharge](/w/Vile_Discharge "Vile Discharge")" is missing `DescriptionPlain`
-772. "[Vile Precision](/w/Vile_Precision "Vile Precision")" is missing `DescriptionPlain`
-773. "[Viral Quills](/w/Viral_Quills "Viral Quills")" is missing `DescriptionPlain`
-774. "[Viral Tempest](/w/Viral_Tempest "Viral Tempest")" is missing `DescriptionPlain`
-775. "[Virulent Scourge](/w/Virulent_Scourge "Virulent Scourge")" is missing `DescriptionPlain`
-776. "[Vital Sense](/w/Vital_Sense "Vital Sense")" is missing `DescriptionPlain`
-777. "[Vital Systems Bypass](/w/Vital_Systems_Bypass "Vital Systems Bypass")" is missing `DescriptionPlain`
-778. "[Vitality](/w/Vitality "Vitality")" is missing `DescriptionPlain`
-779. "[Void Cloak](/w/Void_Cloak "Void Cloak")" is missing `DescriptionPlain`
-780. "[Void Hole](/w/Void_Hole "Void Hole")" is missing `DescriptionPlain`
-781. "[Volatile Parasite](/w/Volatile_Parasite "Volatile Parasite")" is missing `DescriptionPlain`
-782. "[Volatile Quick Return](/w/Volatile_Quick_Return "Volatile Quick Return")" is missing `DescriptionPlain`
-783. "[Volatile Rebound](/w/Volatile_Rebound "Volatile Rebound")" is missing `DescriptionPlain`
-784. "[Volatile Recompense](/w/Volatile_Recompense "Volatile Recompense")" is missing `DescriptionPlain`
-785. "[Volatile Variant](/w/Volatile_Variant "Volatile Variant")" is missing `DescriptionPlain`
-786. "[Volcanic Edge](/w/Volcanic_Edge "Volcanic Edge")" is missing `DescriptionPlain`
-787. "[Voltage Sequence](/w/Voltage_Sequence "Voltage Sequence")" is missing `DescriptionPlain`
-788. "[Voltaic Lance](/w/Voltaic_Lance "Voltaic Lance")" is missing `DescriptionPlain`
-789. "[Voltaic Strike](/w/Voltaic_Strike "Voltaic Strike")" is missing `DescriptionPlain`
-790. "[Vome](/w/Vome "Vome")" is missing `DescriptionPlain`
-791. "[Vome Invocation](/w/Vome_Invocation "Vome Invocation")" is missing `DescriptionPlain`
-792. "[Votive Onslaught](/w/Votive_Onslaught "Votive Onslaught")" is missing `DescriptionPlain`
-793. "[Vulcan Blitz](/w/Vulcan_Blitz "Vulcan Blitz")" is missing `DescriptionPlain`
-794. "[Vulpine Mask](/w/Vulpine_Mask "Vulpine Mask")" is missing `DescriptionPlain`
-795. "[Ward Recovery](/w/Ward_Recovery "Ward Recovery")" is missing `DescriptionPlain`
-796. "[Warding Thurible](/w/Warding_Thurible "Warding Thurible")" is missing `DescriptionPlain`
-797. "[Warhead](/w/Warhead "Warhead")" is missing `DescriptionPlain`
-798. "[Warm Coat](/w/Warm_Coat "Warm Coat")" is missing `DescriptionPlain`
-799. "[Warrior's Rest](/w/Warrior%27s_Rest "Warrior's Rest")" is missing `DescriptionPlain`
-800. "[Waveband Disruptor](/w/Waveband_Disruptor "Waveband Disruptor")" is missing `DescriptionPlain`
-801. "[Weeping Wounds](/w/Weeping_Wounds "Weeping Wounds")" is missing `DescriptionPlain`
-802. "[Whipclaw](/w/Whipclaw "Whipclaw")" is missing `DescriptionPlain`
-803. "[Whiplash Mine](/w/Whiplash_Mine "Whiplash Mine")" is missing `DescriptionPlain`
-804. "[Whirlwind](/w/Whirlwind "Whirlwind")" is missing `DescriptionPlain`
-805. "[Wild Frenzy](/w/Wild_Frenzy "Wild Frenzy")" is missing `DescriptionPlain`
-806. "[Wildfire](/w/Wildfire "Wildfire")" is missing `DescriptionPlain`
-807. "[Winds of Purity](/w/Winds_of_Purity "Winds of Purity")" is missing `DescriptionPlain`
-808. "[Wise Razor](/w/Wise_Razor "Wise Razor")" is missing `DescriptionPlain`
-809. "[Worm Away](/w/Worm_Away "Worm Away")" is missing `DescriptionPlain`
-810. "[Worm's Torment](/w/Worm%27s_Torment "Worm's Torment")" is missing `DescriptionPlain`
-811. "[Worthy Comradery](/w/Worthy_Comradery "Worthy Comradery")" is missing `DescriptionPlain`
-812. "[Wrath of Ukko](/w/Wrath_of_Ukko "Wrath of Ukko")" is missing `DescriptionPlain`
-813. "[Wrecking Wall](/w/Wrecking_Wall "Wrecking Wall")" is missing `DescriptionPlain`
-814. "[Xata](/w/Xata "Xata")" is missing `DescriptionPlain`
-815. "[Xata Invocation](/w/Xata_Invocation "Xata Invocation")" is missing `DescriptionPlain`
-816. "[Yar Dal](/w/Yar_Dal "Yar Dal")" is missing `DescriptionPlain`
-817. "[Zazvat-Kar](/w/Zazvat-Kar "Zazvat-Kar")" is missing `DescriptionPlain`
-818. "[Zodiac Shred](/w/Zodiac_Shred "Zodiac Shred")" is missing `DescriptionPlain`
+9. "[Gaseous Quake](/w/Gaseous_Quake "Gaseous Quake")" is missing `DescriptionPlain`
+10. "[Pacifying Bolts](/w/Pacifying_Bolts "Pacifying Bolts")" is missing `DescriptionPlain`
+11. "[Pack Leader](/w/Pack_Leader "Pack Leader")" is missing `DescriptionPlain`
+12. "[Pain Points](/w/Pain_Points "Pain Points")" is missing `DescriptionPlain`
+13. "[Pain Threshold](/w/Pain_Threshold "Pain Threshold")" is missing `DescriptionPlain`
+14. "[Parallax Scope](/w/Parallax_Scope "Parallax Scope")" is missing `DescriptionPlain`
+15. "[Paralytic Spores](/w/Paralytic_Spores "Paralytic Spores")" is missing `DescriptionPlain`
+16. "[Parasitic Vitality](/w/Parasitic_Vitality "Parasitic Vitality")" is missing `DescriptionPlain`
+17. "[Parry](/w/Parry "Parry")" is missing `DescriptionPlain`
+18. "[Particle Ram](/w/Particle_Ram "Particle Ram")" is missing `DescriptionPlain`
+19. "[Partitioned Mallet](/w/Partitioned_Mallet "Partitioned Mallet")" is missing `DescriptionPlain`
+20. "[Path of Statues](/w/Path_of_Statues "Path of Statues")" is missing `DescriptionPlain`
+21. "[Pathogen Rounds](/w/Pathogen_Rounds "Pathogen Rounds")" is missing `DescriptionPlain`
+22. "[Peaceful Provocation](/w/Peaceful_Provocation "Peaceful Provocation")" is missing `DescriptionPlain`
+23. "[Peculiar Audience](/w/Peculiar_Audience "Peculiar Audience")" is missing `DescriptionPlain`
+24. "[Peculiar Bloom](/w/Peculiar_Bloom "Peculiar Bloom")" is missing `DescriptionPlain`
+25. "[Peculiar End](/w/Peculiar_End "Peculiar End")" is missing `DescriptionPlain`
+26. "[Peculiar Growth](/w/Peculiar_Growth "Peculiar Growth")" is missing `DescriptionPlain`
+27. "[Perfect Balance](/w/Perfect_Balance "Perfect Balance")" is missing `DescriptionPlain`
+28. "[Perpetual Agony](/w/Perpetual_Agony "Perpetual Agony")" is missing `DescriptionPlain`
+29. "[Persistent Posture](/w/Persistent_Posture "Persistent Posture")" is missing `DescriptionPlain`
+30. "[Phoenix Blaze](/w/Phoenix_Blaze "Phoenix Blaze")" is missing `DescriptionPlain`
+31. "[Phoenix Renewal](/w/Phoenix_Renewal "Phoenix Renewal")" is missing `DescriptionPlain`
+32. "[Photon Overcharge](/w/Photon_Overcharge "Photon Overcharge")" is missing `DescriptionPlain`
+33. "[Photon Repeater](/w/Photon_Repeater "Photon Repeater")" is missing `DescriptionPlain`
+34. "[Physique](/w/Physique "Physique")" is missing `DescriptionPlain`
+35. "[Piercing Caliber](/w/Piercing_Caliber "Piercing Caliber")" is missing `DescriptionPlain`
+36. "[Piercing Fury](/w/Piercing_Fury "Piercing Fury")" is missing `DescriptionPlain`
+37. "[Piercing Hit](/w/Piercing_Hit "Piercing Hit")" is missing `DescriptionPlain`
+38. "[Piercing Navigator](/w/Piercing_Navigator "Piercing Navigator")" is missing `DescriptionPlain`
+39. "[Piercing Roar](/w/Piercing_Roar "Piercing Roar")" is missing `DescriptionPlain`
+40. "[Pilfering Strangledome](/w/Pilfering_Strangledome "Pilfering Strangledome")" is missing `DescriptionPlain`
+41. "[Pilfering Swarm](/w/Pilfering_Swarm "Pilfering Swarm")" is missing `DescriptionPlain`
+42. "[Pinnacle Pack Equilibrium](/w/Pinnacle_Pack_Equilibrium?action=edit&redlink=1 "Pinnacle Pack Equilibrium (page does not exist)")" is missing `DescriptionPlain`
+43. "[Pistol Acuity](/w/Pistol_Acuity "Pistol Acuity")" is missing `DescriptionPlain`
+44. "[Pistol Ammo Mutation](/w/Pistol_Ammo_Mutation "Pistol Ammo Mutation")" is missing `DescriptionPlain`
+45. "[Pistol Amp](/w/Pistol_Amp "Pistol Amp")" is missing `DescriptionPlain`
+46. "[Pistol Elementalist](/w/Pistol_Elementalist "Pistol Elementalist")" is missing `DescriptionPlain`
+47. "[Pistol Gambit](/w/Pistol_Gambit "Pistol Gambit")" is missing `DescriptionPlain`
+48. "[Pistol Pestilence](/w/Pistol_Pestilence "Pistol Pestilence")" is missing `DescriptionPlain`
+49. "[Pistol Scavenger](/w/Pistol_Scavenger "Pistol Scavenger")" is missing `DescriptionPlain`
+50. "[Plan B](/w/Plan_B "Plan B")" is missing `DescriptionPlain`
+51. "[Point Attraction](/w/Point_Attraction "Point Attraction")" is missing `DescriptionPlain`
+52. "[Point Blank](/w/Point_Blank "Point Blank")" is missing `DescriptionPlain`
+53. "[Point Strike](/w/Point_Strike "Point Strike")" is missing `DescriptionPlain`
+54. "[Pointed Wind](/w/Pointed_Wind "Pointed Wind")" is missing `DescriptionPlain`
+55. "[Poisonous Sting](/w/Poisonous_Sting "Poisonous Sting")" is missing `DescriptionPlain`
+56. "[Polar Magazine](/w/Polar_Magazine "Polar Magazine")" is missing `DescriptionPlain`
+57. "[Pool of Life](/w/Pool_of_Life "Pool of Life")" is missing `DescriptionPlain`
+58. "[Pop Top](/w/Pop_Top "Pop Top")" is missing `DescriptionPlain`
+59. "[Poppin' Vert](/w/Poppin%27_Vert "Poppin' Vert")" is missing `DescriptionPlain`
+60. "[Pounce](/w/Pounce "Pounce")" is missing `DescriptionPlain`
+61. "[Power Donation](/w/Power_Donation "Power Donation")" is missing `DescriptionPlain`
+62. "[Power Drain](/w/Power_Drain "Power Drain")" is missing `DescriptionPlain`
+63. "[Power Drift](/w/Power_Drift "Power Drift")" is missing `DescriptionPlain`
+64. "[Power Throw](/w/Power_Throw "Power Throw")" is missing `DescriptionPlain`
+65. "[Power of Three](/w/Power_of_Three "Power of Three")" is missing `DescriptionPlain`
+66. "[Precision Conditioning](/w/Precision_Conditioning "Precision Conditioning")" is missing `DescriptionPlain`
+67. "[Precision Intensify](/w/Precision_Intensify "Precision Intensify")" is missing `DescriptionPlain`
+68. "[Precision Munition](/w/Precision_Munition "Precision Munition")" is missing `DescriptionPlain`
+69. "[Precision Strike](/w/Precision_Strike "Precision Strike")" is missing `DescriptionPlain`
+70. "[Predator](/w/Predator "Predator")" is missing `DescriptionPlain`
+71. "[Preparation](/w/Preparation "Preparation")" is missing `DescriptionPlain`
+72. "[Pressure Point](/w/Pressure_Point "Pressure Point")" is missing `DescriptionPlain`
+73. "[Pressurized Magazine](/w/Pressurized_Magazine "Pressurized Magazine")" is missing `DescriptionPlain`
+74. "[Prey of Dynar](/w/Prey_of_Dynar "Prey of Dynar")" is missing `DescriptionPlain`
+75. "[Primal Fury](/w/Primal_Fury "Primal Fury")" is missing `DescriptionPlain`
+76. "[Primal Rage](/w/Primal_Rage "Primal Rage")" is missing `DescriptionPlain`
+77. "[Primary Acuity](/w/Primary_Acuity "Primary Acuity")" is missing `DescriptionPlain`
+78. "[Primed Ammo Chain](/w/Primed_Ammo_Chain "Primed Ammo Chain")" is missing `DescriptionPlain`
+79. "[Primed Ammo Stock](/w/Primed_Ammo_Stock "Primed Ammo Stock")" is missing `DescriptionPlain`
+80. "[Primed Animal Instinct](/w/Primed_Animal_Instinct "Primed Animal Instinct")" is missing `DescriptionPlain`
+81. "[Primed Bane of Corpus](/w/Primed_Bane_of_Corpus "Primed Bane of Corpus")" is missing `DescriptionPlain`
+82. "[Primed Bane of Grineer](/w/Primed_Bane_of_Grineer "Primed Bane of Grineer")" is missing `DescriptionPlain`
+83. "[Primed Bane of Infested](/w/Primed_Bane_of_Infested "Primed Bane of Infested")" is missing `DescriptionPlain`
+84. "[Primed Bane of Orokin](/w/Primed_Bane_of_Orokin "Primed Bane of Orokin")" is missing `DescriptionPlain`
+85. "[Primed Bane of The Murmur](/w/Primed_Bane_of_The_Murmur "Primed Bane of The Murmur")" is missing `DescriptionPlain`
+86. "[Primed Chamber](/w/Primed_Chamber "Primed Chamber")" is missing `DescriptionPlain`
+87. "[Primed Charged Shell](/w/Primed_Charged_Shell "Primed Charged Shell")" is missing `DescriptionPlain`
+88. "[Primed Chilling Grasp](/w/Primed_Chilling_Grasp "Primed Chilling Grasp")" is missing `DescriptionPlain`
+89. "[Primed Cleanse Corpus](/w/Primed_Cleanse_Corpus "Primed Cleanse Corpus")" is missing `DescriptionPlain`
+90. "[Primed Cleanse Grineer](/w/Primed_Cleanse_Grineer "Primed Cleanse Grineer")" is missing `DescriptionPlain`
+91. "[Primed Cleanse Infested](/w/Primed_Cleanse_Infested "Primed Cleanse Infested")" is missing `DescriptionPlain`
+92. "[Primed Cleanse Orokin](/w/Primed_Cleanse_Orokin "Primed Cleanse Orokin")" is missing `DescriptionPlain`
+93. "[Primed Cleanse The Murmur](/w/Primed_Cleanse_The_Murmur "Primed Cleanse The Murmur")" is missing `DescriptionPlain`
+94. "[Primed Combustion Rounds](/w/Primed_Combustion_Rounds "Primed Combustion Rounds")" is missing `DescriptionPlain`
+95. "[Primed Continuity](/w/Primed_Continuity "Primed Continuity")" is missing `DescriptionPlain`
+96. "[Primed Convulsion](/w/Primed_Convulsion "Primed Convulsion")" is missing `DescriptionPlain`
+97. "[Primed Counterbalance](/w/Primed_Counterbalance "Primed Counterbalance")" is missing `DescriptionPlain`
+98. "[Primed Cryo Rounds](/w/Primed_Cryo_Rounds "Primed Cryo Rounds")" is missing `DescriptionPlain`
+99. "[Primed Deadly Efficiency](/w/Primed_Deadly_Efficiency "Primed Deadly Efficiency")" is missing `DescriptionPlain`
+100. "[Primed Dual Rounds](/w/Primed_Dual_Rounds "Primed Dual Rounds")" is missing `DescriptionPlain`
+101. "[Primed Expel Corpus](/w/Primed_Expel_Corpus "Primed Expel Corpus")" is missing `DescriptionPlain`
+102. "[Primed Expel Grineer](/w/Primed_Expel_Grineer "Primed Expel Grineer")" is missing `DescriptionPlain`
+103. "[Primed Expel Infested](/w/Primed_Expel_Infested "Primed Expel Infested")" is missing `DescriptionPlain`
+104. "[Primed Expel Orokin](/w/Primed_Expel_Orokin "Primed Expel Orokin")" is missing `DescriptionPlain`
+105. "[Primed Expel The Murmur](/w/Primed_Expel_The_Murmur "Primed Expel The Murmur")" is missing `DescriptionPlain`
+106. "[Primed Fast Hands](/w/Primed_Fast_Hands "Primed Fast Hands")" is missing `DescriptionPlain`
+107. "[Primed Fever Strike](/w/Primed_Fever_Strike "Primed Fever Strike")" is missing `DescriptionPlain`
+108. "[Primed Firestorm](/w/Primed_Firestorm "Primed Firestorm")" is missing `DescriptionPlain`
+109. "[Primed Flow](/w/Primed_Flow "Primed Flow")" is missing `DescriptionPlain`
+110. "[Primed Fulmination](/w/Primed_Fulmination "Primed Fulmination")" is missing `DescriptionPlain`
+111. "[Primed Fury](/w/Primed_Fury "Primed Fury")" is missing `DescriptionPlain`
+112. "[Primed Heated Charge](/w/Primed_Heated_Charge "Primed Heated Charge")" is missing `DescriptionPlain`
+113. "[Primed Heavy Trauma](/w/Primed_Heavy_Trauma "Primed Heavy Trauma")" is missing `DescriptionPlain`
+114. "[Primed Magazine Warp](/w/Primed_Magazine_Warp "Primed Magazine Warp")" is missing `DescriptionPlain`
+115. "[Primed Morphic Transformer](/w/Primed_Morphic_Transformer "Primed Morphic Transformer")" is missing `DescriptionPlain`
+116. "[Primed Pack Leader](/w/Primed_Pack_Leader "Primed Pack Leader")" is missing `DescriptionPlain`
+117. "[Primed Pistol Ammo Mutation](/w/Primed_Pistol_Ammo_Mutation "Primed Pistol Ammo Mutation")" is missing `DescriptionPlain`
+118. "[Primed Pistol Gambit](/w/Primed_Pistol_Gambit "Primed Pistol Gambit")" is missing `DescriptionPlain`
+119. "[Primed Point Blank](/w/Primed_Point_Blank "Primed Point Blank")" is missing `DescriptionPlain`
+120. "[Primed Polar Magazine](/w/Primed_Polar_Magazine "Primed Polar Magazine")" is missing `DescriptionPlain`
+121. "[Primed Pressure Point](/w/Primed_Pressure_Point "Primed Pressure Point")" is missing `DescriptionPlain`
+122. "[Primed Quickdraw](/w/Primed_Quickdraw "Primed Quickdraw")" is missing `DescriptionPlain`
+123. "[Primed Ravage](/w/Primed_Ravage "Primed Ravage")" is missing `DescriptionPlain`
+124. "[Primed Reach](/w/Primed_Reach "Primed Reach")" is missing `DescriptionPlain`
+125. "[Primed Redirection](/w/Primed_Redirection "Primed Redirection")" is missing `DescriptionPlain`
+126. "[Primed Regen](/w/Primed_Regen "Primed Regen")" is missing `DescriptionPlain`
+127. "[Primed Rifle Ammo Mutation](/w/Primed_Rifle_Ammo_Mutation "Primed Rifle Ammo Mutation")" is missing `DescriptionPlain`
+128. "[Primed Rubedo-Lined Barrel](/w/Primed_Rubedo-Lined_Barrel "Primed Rubedo-Lined Barrel")" is missing `DescriptionPlain`
+129. "[Primed Shotgun Ammo Mutation](/w/Primed_Shotgun_Ammo_Mutation "Primed Shotgun Ammo Mutation")" is missing `DescriptionPlain`
+130. "[Primed Shred](/w/Primed_Shred "Primed Shred")" is missing `DescriptionPlain`
+131. "[Primed Slip Magazine](/w/Primed_Slip_Magazine "Primed Slip Magazine")" is missing `DescriptionPlain`
+132. "[Primed Smite Corpus](/w/Primed_Smite_Corpus "Primed Smite Corpus")" is missing `DescriptionPlain`
+133. "[Primed Smite Grineer](/w/Primed_Smite_Grineer "Primed Smite Grineer")" is missing `DescriptionPlain`
+134. "[Primed Smite Infested](/w/Primed_Smite_Infested "Primed Smite Infested")" is missing `DescriptionPlain`
+135. "[Primed Smite Orokin](/w/Primed_Smite_Orokin "Primed Smite Orokin")" is missing `DescriptionPlain`
+136. "[Primed Smite The Murmur](/w/Primed_Smite_The_Murmur "Primed Smite The Murmur")" is missing `DescriptionPlain`
+137. "[Primed Sniper Ammo Mutation](/w/Primed_Sniper_Ammo_Mutation "Primed Sniper Ammo Mutation")" is missing `DescriptionPlain`
+138. "[Primed Stabilizer](/w/Primed_Stabilizer "Primed Stabilizer")" is missing `DescriptionPlain`
+139. "[Primed Steady Hands](/w/Primed_Steady_Hands "Primed Steady Hands")" is missing `DescriptionPlain`
+140. "[Primed Sure Footed](/w/Primed_Sure_Footed "Primed Sure Footed")" is missing `DescriptionPlain`
+141. "[Primed Tactical Pump](/w/Primed_Tactical_Pump "Primed Tactical Pump")" is missing `DescriptionPlain`
+142. "[Primed Target Cracker](/w/Primed_Target_Cracker "Primed Target Cracker")" is missing `DescriptionPlain`
+143. "[Primed Venomous Clip](/w/Primed_Venomous_Clip "Primed Venomous Clip")" is missing `DescriptionPlain`
+144. "[Primed Vigor](/w/Primed_Vigor "Primed Vigor")" is missing `DescriptionPlain`
+145. "[Primo Flair](/w/Primo_Flair "Primo Flair")" is missing `DescriptionPlain`
+146. "[Prism Guard](/w/Prism_Guard "Prism Guard")" is missing `DescriptionPlain`
+147. "[Prismatic Companion](/w/Prismatic_Companion "Prismatic Companion")" is missing `DescriptionPlain`
+148. "[Prize Kill](/w/Prize_Kill "Prize Kill")" is missing `DescriptionPlain`
+149. "[Proboscis](/w/Proboscis "Proboscis")" is missing `DescriptionPlain`
+150. "[Prolonged Paralysis](/w/Prolonged_Paralysis "Prolonged Paralysis")" is missing `DescriptionPlain`
+151. "[Prosperous Retriever](/w/Prosperous_Retriever "Prosperous Retriever")" is missing `DescriptionPlain`
+152. "[Protect](/w/Protect "Protect")" is missing `DescriptionPlain`
+153. "[Protective Shots](/w/Protective_Shots "Protective Shots")" is missing `DescriptionPlain`
+154. "[Protector Posture](/w/Protector_Posture "Protector Posture")" is missing `DescriptionPlain`
+155. "[Proton Jet](/w/Proton_Jet "Proton Jet")" is missing `DescriptionPlain`
+156. "[Proton Pulse](/w/Proton_Pulse "Proton Pulse")" is missing `DescriptionPlain`
+157. "[Proton Snap](/w/Proton_Snap "Proton Snap")" is missing `DescriptionPlain`
+158. "[Prototype Shock Coils](/w/Prototype_Shock_Coils "Prototype Shock Coils")" is missing `DescriptionPlain`
+159. "[Provoked](/w/Provoked "Provoked")" is missing `DescriptionPlain`
+160. "[Pummel](/w/Pummel "Pummel")" is missing `DescriptionPlain`
+161. "[Purging Slash](/w/Purging_Slash "Purging Slash")" is missing `DescriptionPlain`
+162. "[Purifying Flames](/w/Purifying_Flames "Purifying Flames")" is missing `DescriptionPlain`
+163. "[Push & Pull](/w/Push_%26_Pull "Push & Pull")" is missing `DescriptionPlain`
+164. "[Pyroclastic Flow](/w/Pyroclastic_Flow "Pyroclastic Flow")" is missing `DescriptionPlain`
+165. "[Radiant Finish](/w/Radiant_Finish "Radiant Finish")" is missing `DescriptionPlain`
+166. "[Radiated Reload](/w/Radiated_Reload "Radiated Reload")" is missing `DescriptionPlain`
+167. "[Radon Claws](/w/Radon_Claws "Radon Claws")" is missing `DescriptionPlain`
+168. "[Rage](/w/Rage "Rage")" is missing `DescriptionPlain`
+169. "[Raider Matrix](/w/Raider_Matrix "Raider Matrix")" is missing `DescriptionPlain`
+170. "[Rail Guards](/w/Rail_Guards "Rail Guards")" is missing `DescriptionPlain`
+171. "[Rakhali's Charge](/w/Rakhali%27s_Charge "Rakhali's Charge")" is missing `DescriptionPlain`
+172. "[Range Advantage](/w/Range_Advantage "Range Advantage")" is missing `DescriptionPlain`
+173. "[Rapid Resilience](/w/Rapid_Resilience "Rapid Resilience")" is missing `DescriptionPlain`
+174. "[Ravage](/w/Ravage "Ravage")" is missing `DescriptionPlain`
+175. "[Ravenous Wraith](/w/Ravenous_Wraith "Ravenous Wraith")" is missing `DescriptionPlain`
+176. "[Razor Mortar](/w/Razor_Mortar "Razor Mortar")" is missing `DescriptionPlain`
+177. "[Razor Munitions](/w/Razor_Munitions "Razor Munitions")" is missing `DescriptionPlain`
+178. "[Razor Shot](/w/Razor_Shot "Razor Shot")" is missing `DescriptionPlain`
+179. "[Razorwing](/w/Razorwing "Razorwing")" is missing `DescriptionPlain`
+180. "[Razorwing Blitz](/w/Razorwing_Blitz "Razorwing Blitz")" is missing `DescriptionPlain`
+181. "[Reach](/w/Reach "Reach")" is missing `DescriptionPlain`
+182. "[Reactive Storm](/w/Reactive_Storm "Reactive Storm")" is missing `DescriptionPlain`
+183. "[Ready Steel](/w/Ready_Steel "Ready Steel")" is missing `DescriptionPlain`
+184. "[Reaping Chakram](/w/Reaping_Chakram "Reaping Chakram")" is missing `DescriptionPlain`
+185. "[Reaping Spiral](/w/Reaping_Spiral "Reaping Spiral")" is missing `DescriptionPlain`
+186. "[Reawaken](/w/Reawaken "Reawaken")" is missing `DescriptionPlain`
+187. "[Rebound](/w/Rebound "Rebound")" is missing `DescriptionPlain`
+188. "[Recharge Barrier](/w/Recharge_Barrier "Recharge Barrier")" is missing `DescriptionPlain`
+189. "[Recover](/w/Recover "Recover")" is missing `DescriptionPlain`
+190. "[Recrystalize](/w/Recrystalize "Recrystalize")" is missing `DescriptionPlain`
+191. "[Recuperate](/w/Recuperate "Recuperate")" is missing `DescriptionPlain`
+192. "[Redirection](/w/Redirection "Redirection")" is missing `DescriptionPlain`
+193. "[Redline Barrage](/w/Redline_Barrage "Redline Barrage")" is missing `DescriptionPlain`
+194. "[Reflect](/w/Reflect "Reflect")" is missing `DescriptionPlain`
+195. "[Reflection](/w/Reflection "Reflection")" is missing `DescriptionPlain`
+196. "[Reflex Coil](/w/Reflex_Coil "Reflex Coil")" is missing `DescriptionPlain`
+197. "[Reflex Denial](/w/Reflex_Denial "Reflex Denial")" is missing `DescriptionPlain`
+198. "[Reflex Draw](/w/Reflex_Draw "Reflex Draw")" is missing `DescriptionPlain`
+199. "[Reflex Guard](/w/Reflex_Guard "Reflex Guard")" is missing `DescriptionPlain`
+200. "[Regen](/w/Regen "Regen")" is missing `DescriptionPlain`
+201. "[Regenerating Vitality](/w/Regenerating_Vitality "Regenerating Vitality")" is missing `DescriptionPlain`
+202. "[Regenerative Molt](/w/Regenerative_Molt "Regenerative Molt")" is missing `DescriptionPlain`
+203. "[Reinforced Bond](/w/Reinforced_Bond "Reinforced Bond")" is missing `DescriptionPlain`
+204. "[Reinforcing Stomp](/w/Reinforcing_Stomp "Reinforcing Stomp")" is missing `DescriptionPlain`
+205. "[Rejuvenation](/w/Rejuvenation "Rejuvenation")" is missing `DescriptionPlain`
+206. "[Relentless Assault](/w/Relentless_Assault "Relentless Assault")" is missing `DescriptionPlain`
+207. "[Relentless Combination](/w/Relentless_Combination "Relentless Combination")" is missing `DescriptionPlain`
+208. "[Rending Crane](/w/Rending_Crane "Rending Crane")" is missing `DescriptionPlain`
+209. "[Rending Strike](/w/Rending_Strike "Rending Strike")" is missing `DescriptionPlain`
+210. "[Rending Wind](/w/Rending_Wind "Rending Wind")" is missing `DescriptionPlain`
+211. "[Repair Dispensary](/w/Repair_Dispensary "Repair Dispensary")" is missing `DescriptionPlain`
+212. "[Repair Kit](/w/Repair_Kit "Repair Kit")" is missing `DescriptionPlain`
+213. "[Repeater Clip](/w/Repeater_Clip "Repeater Clip")" is missing `DescriptionPlain`
+214. "[Repo Audit](/w/Repo_Audit "Repo Audit")" is missing `DescriptionPlain`
+215. "[Reroot Rampage](/w/Reroot_Rampage "Reroot Rampage")" is missing `DescriptionPlain`
+216. "[Resolute Focus](/w/Resolute_Focus "Resolute Focus")" is missing `DescriptionPlain`
+217. "[Resonance](/w/Resonance "Resonance")" is missing `DescriptionPlain`
+218. "[Resonating Quake](/w/Resonating_Quake "Resonating Quake")" is missing `DescriptionPlain`
+219. "[Resourceful Retriever](/w/Resourceful_Retriever "Resourceful Retriever")" is missing `DescriptionPlain`
+220. "[Restorative Bond](/w/Restorative_Bond "Restorative Bond")" is missing `DescriptionPlain`
+221. "[Retribution](/w/Retribution "Retribution")" is missing `DescriptionPlain`
+222. "[Retrieve](/w/Retrieve "Retrieve")" is missing `DescriptionPlain`
+223. "[Revealing Spores](/w/Revealing_Spores "Revealing Spores")" is missing `DescriptionPlain`
+224. "[Revenge](/w/Revenge "Revenge")" is missing `DescriptionPlain`
+225. "[Reverse Rotorswell](/w/Reverse_Rotorswell "Reverse Rotorswell")" is missing `DescriptionPlain`
+226. "[Revo Reducer](/w/Revo_Reducer "Revo Reducer")" is missing `DescriptionPlain`
+227. "[Rhythm Guard](/w/Rhythm_Guard "Rhythm Guard")" is missing `DescriptionPlain`
+228. "[Rifle Ammo Mutation](/w/Rifle_Ammo_Mutation "Rifle Ammo Mutation")" is missing `DescriptionPlain`
+229. "[Rifle Amp](/w/Rifle_Amp "Rifle Amp")" is missing `DescriptionPlain`
+230. "[Rifle Aptitude](/w/Rifle_Aptitude "Rifle Aptitude")" is missing `DescriptionPlain`
+231. "[Rifle Elementalist](/w/Rifle_Elementalist "Rifle Elementalist")" is missing `DescriptionPlain`
+232. "[Rifle Scavenger](/w/Rifle_Scavenger "Rifle Scavenger")" is missing `DescriptionPlain`
+233. "[Rift Haven](/w/Rift_Haven "Rift Haven")" is missing `DescriptionPlain`
+234. "[Rift Strike](/w/Rift_Strike "Rift Strike")" is missing `DescriptionPlain`
+235. "[Rift Torrent](/w/Rift_Torrent "Rift Torrent")" is missing `DescriptionPlain`
+236. "[Rime Rounds](/w/Rime_Rounds "Rime Rounds")" is missing `DescriptionPlain`
+237. "[Rime Vault](/w/Rime_Vault "Rime Vault")" is missing `DescriptionPlain`
+238. "[Ripload](/w/Ripload "Ripload")" is missing `DescriptionPlain`
+239. "[Ripper Rounds](/w/Ripper_Rounds "Ripper Rounds")" is missing `DescriptionPlain`
+240. "[Ris](/w/Ris "Ris")" is missing `DescriptionPlain`
+241. "[Ris Invocation](/w/Ris_Invocation "Ris Invocation")" is missing `DescriptionPlain`
+242. "[Rising Skill](/w/Rising_Skill "Rising Skill")" is missing `DescriptionPlain`
+243. "[Rising Steel](/w/Rising_Steel "Rising Steel")" is missing `DescriptionPlain`
+244. "[Rising Storm](/w/Rising_Storm "Rising Storm")" is missing `DescriptionPlain`
+245. "[Rolling Guard](/w/Rolling_Guard "Rolling Guard")" is missing `DescriptionPlain`
+246. "[Rousing Plunder](/w/Rousing_Plunder "Rousing Plunder")" is missing `DescriptionPlain`
+247. "[Rubble Heap](/w/Rubble_Heap "Rubble Heap")" is missing `DescriptionPlain`
+248. "[Rubedo-Lined Barrel](/w/Rubedo-Lined_Barrel "Rubedo-Lined Barrel")" is missing `DescriptionPlain`
+249. "[Ruinous Extension](/w/Ruinous_Extension "Ruinous Extension")" is missing `DescriptionPlain`
+250. "[Rumbled](/w/Rumbled "Rumbled")" is missing `DescriptionPlain`
+251. "[Runtime](/w/Runtime "Runtime")" is missing `DescriptionPlain`
+252. "[Rupture](/w/Rupture "Rupture")" is missing `DescriptionPlain`
+253. "[Rush](/w/Rush "Rush")" is missing `DescriptionPlain`
+254. "[Sabot Rounds](/w/Sabot_Rounds "Sabot Rounds")" is missing `DescriptionPlain`
+255. "[Sacrifice](/w/Sacrifice "Sacrifice")" is missing `DescriptionPlain`
+256. "[Sacrificial Pressure](/w/Sacrificial_Pressure "Sacrificial Pressure")" is missing `DescriptionPlain`
+257. "[Sacrificial Steel](/w/Sacrificial_Steel "Sacrificial Steel")" is missing `DescriptionPlain`
+258. "[Safeguard](/w/Safeguard "Safeguard")" is missing `DescriptionPlain`
+259. "[Safeguard Switch](/w/Safeguard_Switch "Safeguard Switch")" is missing `DescriptionPlain`
+260. "[Sanctuary](/w/Sanctuary "Sanctuary")" is missing `DescriptionPlain`
+261. "[Sapping Reach](/w/Sapping_Reach "Sapping Reach")" is missing `DescriptionPlain`
+262. "[Savage Silence](/w/Savage_Silence "Savage Silence")" is missing `DescriptionPlain`
+263. "[Savagery](/w/Savagery "Savagery")" is missing `DescriptionPlain`
+264. "[Savior Decoy](/w/Savior_Decoy "Savior Decoy")" is missing `DescriptionPlain`
+265. "[Sawtooth Clip](/w/Sawtooth_Clip "Sawtooth Clip")" is missing `DescriptionPlain`
+266. "[Saxum Carapace](/w/Saxum_Carapace "Saxum Carapace")" is missing `DescriptionPlain`
+267. "[Saxum Spittle](/w/Saxum_Spittle "Saxum Spittle")" is missing `DescriptionPlain`
+268. "[Saxum Thorax](/w/Saxum_Thorax "Saxum Thorax")" is missing `DescriptionPlain`
+269. "[Scan Aquatic Lifeforms](/w/Scan_Aquatic_Lifeforms "Scan Aquatic Lifeforms")" is missing `DescriptionPlain`
+270. "[Scan Matter](/w/Scan_Matter "Scan Matter")" is missing `DescriptionPlain`
+271. "[Scarlet Hurricane](/w/Scarlet_Hurricane "Scarlet Hurricane")" is missing `DescriptionPlain`
+272. "[Scattered Justice](/w/Scattered_Justice "Scattered Justice")" is missing `DescriptionPlain`
+273. "[Scattering Inferno](/w/Scattering_Inferno "Scattering Inferno")" is missing `DescriptionPlain`
+274. "[Scavenge](/w/Scavenge "Scavenge")" is missing `DescriptionPlain`
+275. "[Scorch](/w/Scorch "Scorch")" is missing `DescriptionPlain`
+276. "[Scourging Warheads](/w/Scourging_Warheads "Scourging Warheads")" is missing `DescriptionPlain`
+277. "[Searing Leap](/w/Searing_Leap "Searing Leap")" is missing `DescriptionPlain`
+278. "[Searing Steel](/w/Searing_Steel "Searing Steel")" is missing `DescriptionPlain`
+279. "[Secondary Wind](/w/Secondary_Wind "Secondary Wind")" is missing `DescriptionPlain`
+280. "[Section Density](/w/Section_Density "Section Density")" is missing `DescriptionPlain`
+281. "[Security Override](/w/Security_Override "Security Override")" is missing `DescriptionPlain`
+282. "[Seeker](/w/Seeker "Seeker")" is missing `DescriptionPlain`
+283. "[Seeker Volley](/w/Seeker_Volley "Seeker Volley")" is missing `DescriptionPlain`
+284. "[Seeking Force](/w/Seeking_Force "Seeking Force")" is missing `DescriptionPlain`
+285. "[Seeking Fury](/w/Seeking_Fury "Seeking Fury")" is missing `DescriptionPlain`
+286. "[Seeking Shuriken](/w/Seeking_Shuriken "Seeking Shuriken")" is missing `DescriptionPlain`
+287. "[Seismic Bond](/w/Seismic_Bond "Seismic Bond")" is missing `DescriptionPlain`
+288. "[Seismic Palm](/w/Seismic_Palm "Seismic Palm")" is missing `DescriptionPlain`
+289. "[Seismic Wave](/w/Seismic_Wave "Seismic Wave")" is missing `DescriptionPlain`
+290. "[Self Destruct](/w/Self_Destruct "Self Destruct")" is missing `DescriptionPlain`
+291. "[Semi-Pistol Cannonade](/w/Semi-Pistol_Cannonade "Semi-Pistol Cannonade")" is missing `DescriptionPlain`
+292. "[Semi-Rifle Cannonade](/w/Semi-Rifle_Cannonade "Semi-Rifle Cannonade")" is missing `DescriptionPlain`
+293. "[Semi-Shotgun Cannonade](/w/Semi-Shotgun_Cannonade "Semi-Shotgun Cannonade")" is missing `DescriptionPlain`
+294. "[Sensate Barrel](/w/Sensate_Barrel "Sensate Barrel")" is missing `DescriptionPlain`
+295. "[Sensate Claws](/w/Sensate_Claws "Sensate Claws")" is missing `DescriptionPlain`
+296. "[Sensate Edge](/w/Sensate_Edge "Sensate Edge")" is missing `DescriptionPlain`
+297. "[Sensate Rounds](/w/Sensate_Rounds "Sensate Rounds")" is missing `DescriptionPlain`
+298. "[Sensate Shell](/w/Sensate_Shell "Sensate Shell")" is missing `DescriptionPlain`
+299. "[Sensate Shot](/w/Sensate_Shot "Sensate Shot")" is missing `DescriptionPlain`
+300. "[Sensate Strike](/w/Sensate_Strike "Sensate Strike")" is missing `DescriptionPlain`
+301. "[Sentient Barrage](/w/Sentient_Barrage "Sentient Barrage")" is missing `DescriptionPlain`
+302. "[Sentient Incision](/w/Sentient_Incision "Sentient Incision")" is missing `DescriptionPlain`
+303. "[Sentient Scalpel](/w/Sentient_Scalpel "Sentient Scalpel")" is missing `DescriptionPlain`
+304. "[Sentient Surge](/w/Sentient_Surge "Sentient Surge")" is missing `DescriptionPlain`
+305. "[Sentient Training](/w/Sentient_Training "Sentient Training")" is missing `DescriptionPlain`
+306. "[Sequence Burn](/w/Sequence_Burn "Sequence Burn")" is missing `DescriptionPlain`
+307. "[Serene Storm](/w/Serene_Storm "Serene Storm")" is missing `DescriptionPlain`
+308. "[Serrated Edges](/w/Serrated_Edges "Serrated Edges")" is missing `DescriptionPlain`
+309. "[Serrated Rounds](/w/Serrated_Rounds "Serrated Rounds")" is missing `DescriptionPlain`
+310. "[Serration](/w/Serration "Serration")" is missing `DescriptionPlain`
+311. "[Sey-Taph](/w/Sey-Taph "Sey-Taph")" is missing `DescriptionPlain`
+312. "[Shadow Harvest](/w/Shadow_Harvest "Shadow Harvest")" is missing `DescriptionPlain`
+313. "[Shadow Haze](/w/Shadow_Haze "Shadow Haze")" is missing `DescriptionPlain`
+314. "[Sharpened Blade](/w/Sharpened_Blade "Sharpened Blade")" is missing `DescriptionPlain`
+315. "[Sharpened Bullets](/w/Sharpened_Bullets "Sharpened Bullets")" is missing `DescriptionPlain`
+316. "[Sharpened Claws](/w/Sharpened_Claws "Sharpened Claws")" is missing `DescriptionPlain`
+317. "[Sharpshooter](/w/Sharpshooter "Sharpshooter")" is missing `DescriptionPlain`
+318. "[Shatter Burst](/w/Shatter_Burst "Shatter Burst")" is missing `DescriptionPlain`
+319. "[Shattered Lash](/w/Shattered_Lash "Shattered Lash")" is missing `DescriptionPlain`
+320. "[Shattered Storm](/w/Shattered_Storm "Shattered Storm")" is missing `DescriptionPlain`
+321. "[Shattering Impact](/w/Shattering_Impact "Shattering Impact")" is missing `DescriptionPlain`
+322. "[Shattering Justice](/w/Shattering_Justice "Shattering Justice")" is missing `DescriptionPlain`
+323. "[Shattering Storm](/w/Shattering_Storm "Shattering Storm")" is missing `DescriptionPlain`
+324. "[Shell Compression](/w/Shell_Compression "Shell Compression")" is missing `DescriptionPlain`
+325. "[Shell Rush](/w/Shell_Rush "Shell Rush")" is missing `DescriptionPlain`
+326. "[Shell Shock](/w/Shell_Shock "Shell Shock")" is missing `DescriptionPlain`
+327. "[Shelter](/w/Shelter "Shelter")" is missing `DescriptionPlain`
+328. "[Shepherd](/w/Shepherd "Shepherd")" is missing `DescriptionPlain`
+329. "[Shield Charger](/w/Shield_Charger "Shield Charger")" is missing `DescriptionPlain`
+330. "[Shield Disruption](/w/Shield_Disruption "Shield Disruption")" is missing `DescriptionPlain`
+331. "[Shield Overload](/w/Shield_Overload "Shield Overload")" is missing `DescriptionPlain`
+332. "[Shield of Shadows](/w/Shield_of_Shadows "Shield of Shadows")" is missing `DescriptionPlain`
+333. "[Shimmering Blight](/w/Shimmering_Blight "Shimmering Blight")" is missing `DescriptionPlain`
+334. "[Shivering Contagion](/w/Shivering_Contagion "Shivering Contagion")" is missing `DescriptionPlain`
+335. "[Shock Absorbers](/w/Shock_Absorbers "Shock Absorbers")" is missing `DescriptionPlain`
+336. "[Shock Collar](/w/Shock_Collar "Shock Collar")" is missing `DescriptionPlain`
+337. "[Shock Trooper](/w/Shock_Trooper "Shock Trooper")" is missing `DescriptionPlain`
+338. "[Shocking Speed](/w/Shocking_Speed "Shocking Speed")" is missing `DescriptionPlain`
+339. "[Shocking Touch](/w/Shocking_Touch "Shocking Touch")" is missing `DescriptionPlain`
+340. "[Shockwave Actuators](/w/Shockwave_Actuators "Shockwave Actuators")" is missing `DescriptionPlain`
+341. "[Shotgun Ammo Mutation](/w/Shotgun_Ammo_Mutation "Shotgun Ammo Mutation")" is missing `DescriptionPlain`
+342. "[Shotgun Amp](/w/Shotgun_Amp "Shotgun Amp")" is missing `DescriptionPlain`
+343. "[Shotgun Barrage](/w/Shotgun_Barrage "Shotgun Barrage")" is missing `DescriptionPlain`
+344. "[Shotgun Elementalist](/w/Shotgun_Elementalist "Shotgun Elementalist")" is missing `DescriptionPlain`
+345. "[Shotgun Savvy](/w/Shotgun_Savvy "Shotgun Savvy")" is missing `DescriptionPlain`
+346. "[Shotgun Scavenger](/w/Shotgun_Scavenger "Shotgun Scavenger")" is missing `DescriptionPlain`
+347. "[Shrapnel Rounds](/w/Shrapnel_Rounds "Shrapnel Rounds")" is missing `DescriptionPlain`
+348. "[Shrapnel Shot](/w/Shrapnel_Shot "Shrapnel Shot")" is missing `DescriptionPlain`
+349. "[Shred](/w/Shred "Shred")" is missing `DescriptionPlain`
+350. "[Shred Shot](/w/Shred_Shot "Shred Shot")" is missing `DescriptionPlain`
+351. "[Shredder](/w/Shredder "Shredder")" is missing `DescriptionPlain`
+352. "[Signal Flare](/w/Signal_Flare "Signal Flare")" is missing `DescriptionPlain`
+353. "[Sil-Tabol](/w/Sil-Tabol "Sil-Tabol")" is missing `DescriptionPlain`
+354. "[Silent Battery](/w/Silent_Battery "Silent Battery")" is missing `DescriptionPlain`
+355. "[Singularity](/w/Singularity "Singularity")" is missing `DescriptionPlain`
+356. "[Sinister Reach](/w/Sinister_Reach "Sinister Reach")" is missing `DescriptionPlain`
+357. "[Sinking Talon](/w/Sinking_Talon "Sinking Talon")" is missing `DescriptionPlain`
+358. "[Skull Shots](/w/Skull_Shots "Skull Shots")" is missing `DescriptionPlain`
+359. "[Slay Board](/w/Slay_Board "Slay Board")" is missing `DescriptionPlain`
+360. "[Slicing Feathers](/w/Slicing_Feathers "Slicing Feathers")" is missing `DescriptionPlain`
+361. "[Slip Magazine](/w/Slip_Magazine "Slip Magazine")" is missing `DescriptionPlain`
+362. "[Smite Corpus](/w/Smite_Corpus "Smite Corpus")" is missing `DescriptionPlain`
+363. "[Smite Grineer](/w/Smite_Grineer "Smite Grineer")" is missing `DescriptionPlain`
+364. "[Smite Infested](/w/Smite_Infested "Smite Infested")" is missing `DescriptionPlain`
+365. "[Smite Infusion](/w/Smite_Infusion "Smite Infusion")" is missing `DescriptionPlain`
+366. "[Smite Orokin](/w/Smite_Orokin "Smite Orokin")" is missing `DescriptionPlain`
+367. "[Smite The Murmur](/w/Smite_The_Murmur "Smite The Murmur")" is missing `DescriptionPlain`
+368. "[Smoke Shadow](/w/Smoke_Shadow "Smoke Shadow")" is missing `DescriptionPlain`
+369. "[Snap Shot](/w/Snap_Shot "Snap Shot")" is missing `DescriptionPlain`
+370. "[Sniper Ammo Mutation](/w/Sniper_Ammo_Mutation "Sniper Ammo Mutation")" is missing `DescriptionPlain`
+371. "[Sniper Scavenger](/w/Sniper_Scavenger "Sniper Scavenger")" is missing `DescriptionPlain`
+372. "[Soaring Strike](/w/Soaring_Strike "Soaring Strike")" is missing `DescriptionPlain`
+373. "[Soft Hands](/w/Soft_Hands "Soft Hands")" is missing `DescriptionPlain`
+374. "[Soft Safe](/w/Soft_Safe "Soft Safe")" is missing `DescriptionPlain`
+375. "[Sonic Boost](/w/Sonic_Boost "Sonic Boost")" is missing `DescriptionPlain`
+376. "[Sonic Siphon](/w/Sonic_Siphon "Sonic Siphon")" is missing `DescriptionPlain`
+377. "[Soul Survivor](/w/Soul_Survivor "Soul Survivor")" is missing `DescriptionPlain`
+378. "[Sovereign Outcast](/w/Sovereign_Outcast "Sovereign Outcast")" is missing `DescriptionPlain`
+379. "[Spare Parts](/w/Spare_Parts "Spare Parts")" is missing `DescriptionPlain`
+380. "[Spectral Serration](/w/Spectral_Serration "Spectral Serration")" is missing `DescriptionPlain`
+381. "[Spectral Spirit](/w/Spectral_Spirit "Spectral Spirit")" is missing `DescriptionPlain`
+382. "[Spectrosiphon](/w/Spectrosiphon "Spectrosiphon")" is missing `DescriptionPlain`
+383. "[Speed Drift](/w/Speed_Drift "Speed Drift")" is missing `DescriptionPlain`
+384. "[Speed Trigger](/w/Speed_Trigger "Speed Trigger")" is missing `DescriptionPlain`
+385. "[Spellbound Harvest](/w/Spellbound_Harvest "Spellbound Harvest")" is missing `DescriptionPlain`
+386. "[Spinning Needle](/w/Spinning_Needle "Spinning Needle")" is missing `DescriptionPlain`
+387. "[Split Chamber](/w/Split_Chamber "Split Chamber")" is missing `DescriptionPlain`
+388. "[Split Flights](/w/Split_Flights "Split Flights")" is missing `DescriptionPlain`
+389. "[Spoiled Strike](/w/Spoiled_Strike "Spoiled Strike")" is missing `DescriptionPlain`
+390. "[Spontaneous Singularity](/w/Spontaneous_Singularity "Spontaneous Singularity")" is missing `DescriptionPlain`
+391. "[Spring-Loaded Blade](/w/Spring-Loaded_Blade "Spring-Loaded Blade")" is missing `DescriptionPlain`
+392. "[Spring-Loaded Broadhead](/w/Spring-Loaded_Broadhead "Spring-Loaded Broadhead")" is missing `DescriptionPlain`
+393. "[Spring-Loaded Chamber](/w/Spring-Loaded_Chamber "Spring-Loaded Chamber")" is missing `DescriptionPlain`
+394. "[Sprint Boost](/w/Sprint_Boost "Sprint Boost")" is missing `DescriptionPlain`
+395. "[Spry Sights](/w/Spry_Sights "Spry Sights")" is missing `DescriptionPlain`
+396. "[Squad Renew](/w/Squad_Renew "Squad Renew")" is missing `BaseDrain`
+397. "[Squad Renew](/w/Squad_Renew "Squad Renew")" is missing `DescriptionPlain`
+398. "[Stabilizer](/w/Stabilizer "Stabilizer")" is missing `DescriptionPlain`
+399. "[Staggering Shield](/w/Staggering_Shield "Staggering Shield")" is missing `DescriptionPlain`
+400. "[Stalk](/w/Stalk "Stalk")" is missing `DescriptionPlain`
+401. "[Stalking Fan](/w/Stalking_Fan "Stalking Fan")" is missing `DescriptionPlain`
+402. "[Stand Ground](/w/Stand_Ground "Stand Ground")" is missing `DescriptionPlain`
+403. "[Stand United](/w/Stand_United "Stand United")" is missing `DescriptionPlain`
+404. "[Star Divide](/w/Star_Divide "Star Divide")" is missing `DescriptionPlain`
+405. "[Stasis Field](/w/Stasis_Field "Stasis Field")" is missing `DescriptionPlain`
+406. "[Static Alacrity](/w/Static_Alacrity "Static Alacrity")" is missing `DescriptionPlain`
+407. "[Static Discharge](/w/Static_Discharge "Static Discharge")" is missing `DescriptionPlain`
+408. "[Steady Hands](/w/Steady_Hands "Steady Hands")" is missing `DescriptionPlain`
+409. "[Stealth Drift](/w/Stealth_Drift "Stealth Drift")" is missing `DescriptionPlain`
+410. "[Steel Charge](/w/Steel_Charge "Steel Charge")" is missing `DescriptionPlain`
+411. "[Steel Fiber](/w/Steel_Fiber "Steel Fiber")" is missing `DescriptionPlain`
+412. "[Stinging Thorn](/w/Stinging_Thorn "Stinging Thorn")" is missing `DescriptionPlain`
+413. "[Stinging Truth](/w/Stinging_Truth "Stinging Truth")" is missing `DescriptionPlain`
+414. "[Stockpiled Blight](/w/Stockpiled_Blight "Stockpiled Blight")" is missing `DescriptionPlain`
+415. "[Stormbringer](/w/Stormbringer "Stormbringer")" is missing `DescriptionPlain`
+416. "[Strafing Slide](/w/Strafing_Slide "Strafing Slide")" is missing `DescriptionPlain`
+417. "[Strain Consume](/w/Strain_Consume "Strain Consume")" is missing `DescriptionPlain`
+418. "[Strain Eruption](/w/Strain_Eruption "Strain Eruption")" is missing `DescriptionPlain`
+419. "[Strain Fever](/w/Strain_Fever "Strain Fever")" is missing `DescriptionPlain`
+420. "[Strain Infection](/w/Strain_Infection "Strain Infection")" is missing `DescriptionPlain`
+421. "[Streamline](/w/Streamline "Streamline")" is missing `DescriptionPlain`
+422. "[Streamlined Form](/w/Streamlined_Form "Streamlined Form")" is missing `DescriptionPlain`
+423. "[Stretch](/w/Stretch "Stretch")" is missing `DescriptionPlain`
+424. "[Stunning Speed](/w/Stunning_Speed "Stunning Speed")" is missing `DescriptionPlain`
+425. "[Sudden Impact](/w/Sudden_Impact "Sudden Impact")" is missing `DescriptionPlain`
+426. "[Sudden Justice](/w/Sudden_Justice "Sudden Justice")" is missing `DescriptionPlain`
+427. "[Summoner's Wrath](/w/Summoner%27s_Wrath "Summoner's Wrath")" is missing `DescriptionPlain`
+428. "[Sundering Strike](/w/Sundering_Strike "Sundering Strike")" is missing `DescriptionPlain`
+429. "[Sundering Weave](/w/Sundering_Weave "Sundering Weave")" is missing `DescriptionPlain`
+430. "[Superior Defenses](/w/Superior_Defenses "Superior Defenses")" is missing `DescriptionPlain`
+431. "[Suppress](/w/Suppress "Suppress")" is missing `DescriptionPlain`
+432. "[Sure Footed](/w/Sure_Footed "Sure Footed")" is missing `DescriptionPlain`
+433. "[Sure Shot](/w/Sure_Shot "Sure Shot")" is missing `DescriptionPlain`
+434. "[Surging Blades](/w/Surging_Blades "Surging Blades")" is missing `DescriptionPlain`
+435. "[Surging Dash](/w/Surging_Dash "Surging Dash")" is missing `DescriptionPlain`
+436. "[Surplus Diverters](/w/Surplus_Diverters "Surplus Diverters")" is missing `DescriptionPlain`
+437. "[Survival Instinct](/w/Survival_Instinct "Survival Instinct")" is missing `DescriptionPlain`
+438. "[Sweeping Serration](/w/Sweeping_Serration "Sweeping Serration")" is missing `DescriptionPlain`
+439. "[Swift Bite](/w/Swift_Bite "Swift Bite")" is missing `DescriptionPlain`
+440. "[Swift Mercy](/w/Swift_Mercy "Swift Mercy")" is missing `DescriptionPlain`
+441. "[Swift Momentum](/w/Swift_Momentum "Swift Momentum")" is missing `DescriptionPlain`
+442. "[Swing Line](/w/Swing_Line "Swing Line")" is missing `DescriptionPlain`
+443. "[Swipe](/w/Swipe "Swipe")" is missing `DescriptionPlain`
+444. "[Swirling Tiger](/w/Swirling_Tiger "Swirling Tiger")" is missing `DescriptionPlain`
+445. "[Swooping Falcon](/w/Swooping_Falcon "Swooping Falcon")" is missing `DescriptionPlain`
+446. "[Sword Alone](/w/Sword_Alone "Sword Alone")" is missing `DescriptionPlain`
+447. "[Synergized Prospectus](/w/Synergized_Prospectus "Synergized Prospectus")" is missing `DescriptionPlain`
+448. "[Synth Charge](/w/Synth_Charge "Synth Charge")" is missing `DescriptionPlain`
+449. "[Synth Deconstruct](/w/Synth_Deconstruct "Synth Deconstruct")" is missing `DescriptionPlain`
+450. "[Synth Fiber](/w/Synth_Fiber "Synth Fiber")" is missing `DescriptionPlain`
+451. "[Synth Reflex](/w/Synth_Reflex "Synth Reflex")" is missing `DescriptionPlain`
+452. "[System Reroute](/w/System_Reroute "System Reroute")" is missing `DescriptionPlain`
+453. "[Tactical Pump](/w/Tactical_Pump "Tactical Pump")" is missing `DescriptionPlain`
+454. "[Tactical Reload](/w/Tactical_Reload "Tactical Reload")" is missing `DescriptionPlain`
+455. "[Tactical Retreat](/w/Tactical_Retreat "Tactical Retreat")" is missing `DescriptionPlain`
+456. "[Tainted Clip](/w/Tainted_Clip "Tainted Clip")" is missing `DescriptionPlain`
+457. "[Tainted Hydra](/w/Tainted_Hydra "Tainted Hydra")" is missing `DescriptionPlain`
+458. "[Tainted Mag](/w/Tainted_Mag "Tainted Mag")" is missing `DescriptionPlain`
+459. "[Tainted Shell](/w/Tainted_Shell "Tainted Shell")" is missing `DescriptionPlain`
+460. "[Talsek-An](/w/Talsek-An "Talsek-An")" is missing `DescriptionPlain`
+461. "[Tandem Bond](/w/Tandem_Bond "Tandem Bond")" is missing `DescriptionPlain`
+462. "[Target Acquired](/w/Target_Acquired "Target Acquired")" is missing `DescriptionPlain`
+463. "[Target Cracker](/w/Target_Cracker "Target Cracker")" is missing `DescriptionPlain`
+464. "[Target Fixation](/w/Target_Fixation "Target Fixation")" is missing `DescriptionPlain`
+465. "[Targeting Receptor](/w/Targeting_Receptor "Targeting Receptor")" is missing `DescriptionPlain`
+466. "[Targeting Subsystem](/w/Targeting_Subsystem "Targeting Subsystem")" is missing `DescriptionPlain`
+467. "[Tear Gas](/w/Tear_Gas "Tear Gas")" is missing `DescriptionPlain`
+468. "[Tectonic Fracture](/w/Tectonic_Fracture "Tectonic Fracture")" is missing `DescriptionPlain`
+469. "[Teeming Virulence](/w/Teeming_Virulence "Teeming Virulence")" is missing `DescriptionPlain`
+470. "[Tek Assault](/w/Tek_Assault "Tek Assault")" is missing `DescriptionPlain`
+471. "[Tek Collateral](/w/Tek_Collateral "Tek Collateral")" is missing `DescriptionPlain`
+472. "[Tek Enhance](/w/Tek_Enhance "Tek Enhance")" is missing `DescriptionPlain`
+473. "[Tek Gravity](/w/Tek_Gravity "Tek Gravity")" is missing `DescriptionPlain`
+474. "[Teleport Rush](/w/Teleport_Rush "Teleport Rush")" is missing `DescriptionPlain`
+475. "[Tempered Blade](/w/Tempered_Blade "Tempered Blade")" is missing `DescriptionPlain`
+476. "[Tempered Bound](/w/Tempered_Bound "Tempered Bound")" is missing `DescriptionPlain`
+477. "[Tempo Royale](/w/Tempo_Royale "Tempo Royale")" is missing `DescriptionPlain`
+478. "[Temporal Artillery](/w/Temporal_Artillery "Temporal Artillery")" is missing `DescriptionPlain`
+479. "[Temporal Erosion](/w/Temporal_Erosion "Temporal Erosion")" is missing `DescriptionPlain`
+480. "[Tenacious Bond](/w/Tenacious_Bond "Tenacious Bond")" is missing `DescriptionPlain`
+481. "[Terminal Velocity](/w/Terminal_Velocity "Terminal Velocity")" is missing `DescriptionPlain`
+482. "[Territorial Aggression](/w/Territorial_Aggression "Territorial Aggression")" is missing `DescriptionPlain`
+483. "[Tesla Bank](/w/Tesla_Bank "Tesla Bank")" is missing `DescriptionPlain`
+484. "[Tether](/w/Tether "Tether")" is missing `DescriptionPlain`
+485. "[Tether Grenades](/w/Tether_Grenades "Tether Grenades")" is missing `DescriptionPlain`
+486. "[Tharros Lethality](/w/Tharros_Lethality "Tharros Lethality")" is missing `DescriptionPlain`
+487. "[The Relentless Lost](/w/The_Relentless_Lost "The Relentless Lost")" is missing `DescriptionPlain`
+488. "[Thermagnetic Shells](/w/Thermagnetic_Shells "Thermagnetic Shells")" is missing `DescriptionPlain`
+489. "[Thermal Transfer](/w/Thermal_Transfer "Thermal Transfer")" is missing `DescriptionPlain`
+490. "[Thermite Rounds](/w/Thermite_Rounds "Thermite Rounds")" is missing `DescriptionPlain`
+491. "[Thief's Wit](/w/Thief%27s_Wit "Thief's Wit")" is missing `DescriptionPlain`
+492. "[Thrall Pact](/w/Thrall_Pact "Thrall Pact")" is missing `DescriptionPlain`
+493. "[Thrash Landing](/w/Thrash_Landing "Thrash Landing")" is missing `DescriptionPlain`
+494. "[Threat Blocker](/w/Threat_Blocker "Threat Blocker")" is missing `DescriptionPlain`
+495. "[Thumper](/w/Thumper "Thumper")" is missing `DescriptionPlain`
+496. "[Thunderbolt](/w/Thunderbolt "Thunderbolt")" is missing `DescriptionPlain`
+497. "[Thundermiter](/w/Thundermiter "Thundermiter")" is missing `DescriptionPlain`
+498. "[Tidal Impunity](/w/Tidal_Impunity "Tidal Impunity")" is missing `DescriptionPlain`
+499. "[Titanic Rumbler](/w/Titanic_Rumbler "Titanic Rumbler")" is missing `DescriptionPlain`
+500. "[Total Eclipse](/w/Total_Eclipse "Total Eclipse")" is missing `DescriptionPlain`
+501. "[Toxic Barrage](/w/Toxic_Barrage "Toxic Barrage")" is missing `DescriptionPlain`
+502. "[Toxic Blight](/w/Toxic_Blight "Toxic Blight")" is missing `DescriptionPlain`
+503. "[Toxic Sequence](/w/Toxic_Sequence "Toxic Sequence")" is missing `DescriptionPlain`
+504. "[Toxin Resistance](/w/Toxin_Resistance "Toxin Resistance")" is missing `DescriptionPlain`
+505. "[Tractor Beam](/w/Tractor_Beam "Tractor Beam")" is missing `DescriptionPlain`
+506. "[Trail Blazer](/w/Trail_Blazer "Trail Blazer")" is missing `DescriptionPlain`
+507. "[Trample](/w/Trample "Trample")" is missing `DescriptionPlain`
+508. "[Tranquil Cleave](/w/Tranquil_Cleave "Tranquil Cleave")" is missing `DescriptionPlain`
+509. "[Transfusion](/w/Transfusion "Transfusion")" is missing `DescriptionPlain`
+510. "[Transient Fortitude](/w/Transient_Fortitude "Transient Fortitude")" is missing `DescriptionPlain`
+511. "[Transistor Shield](/w/Transistor_Shield "Transistor Shield")" is missing `DescriptionPlain`
+512. "[Tribunal](/w/Tribunal "Tribunal")" is missing `DescriptionPlain`
+513. "[Trick Mag](/w/Trick_Mag "Trick Mag")" is missing `DescriptionPlain`
+514. "[Triple Tap](/w/Triple_Tap "Triple Tap")" is missing `DescriptionPlain`
+515. "[Trojan Tracker](/w/Trojan_Tracker "Trojan Tracker")" is missing `DescriptionPlain`
+516. "[True Punishment](/w/True_Punishment "True Punishment")" is missing `DescriptionPlain`
+517. "[True Steel](/w/True_Steel "True Steel")" is missing `DescriptionPlain`
+518. "[Truth's Flame](/w/Truth%27s_Flame "Truth's Flame")" is missing `DescriptionPlain`
+519. "[Turbo Protect](/w/Turbo_Protect "Turbo Protect")" is missing `DescriptionPlain`
+520. "[Turret Velocity](/w/Turret_Velocity "Turret Velocity")" is missing `DescriptionPlain`
+521. "[Twirling Spire](/w/Twirling_Spire "Twirling Spire")" is missing `DescriptionPlain`
+522. "[Twitch](/w/Twitch "Twitch")" is missing `DescriptionPlain`
+523. "[Ubri-Kaneph](/w/Ubri-Kaneph "Ubri-Kaneph")" is missing `DescriptionPlain`
+524. "[Ulashta-Shol](/w/Ulashta-Shol "Ulashta-Shol")" is missing `DescriptionPlain`
+525. "[Ulfrun's Endurance](/w/Ulfrun%27s_Endurance "Ulfrun's Endurance")" is missing `DescriptionPlain`
+526. "[Umbral Fiber](/w/Umbral_Fiber "Umbral Fiber")" is missing `DescriptionPlain`
+527. "[Umbral Intensify](/w/Umbral_Intensify "Umbral Intensify")" is missing `DescriptionPlain`
+528. "[Umbral Vitality](/w/Umbral_Vitality "Umbral Vitality")" is missing `DescriptionPlain`
+529. "[Undying Rampage](/w/Undying_Rampage "Undying Rampage")" is missing `DescriptionPlain`
+530. "[Undying Will](/w/Undying_Will "Undying Will")" is missing `DescriptionPlain`
+531. "[Unleashed](/w/Unleashed "Unleashed")" is missing `DescriptionPlain`
+532. "[Unseen Dread](/w/Unseen_Dread "Unseen Dread")" is missing `DescriptionPlain`
+533. "[Untime Rift](/w/Untime_Rift "Untime Rift")" is missing `DescriptionPlain`
+534. "[Untraceable](/w/Untraceable "Untraceable")" is missing `DescriptionPlain`
+535. "[Vacuum](/w/Vacuum "Vacuum")" is missing `DescriptionPlain`
+536. "[Valence Formation](/w/Valence_Formation "Valence Formation")" is missing `DescriptionPlain`
+537. "[Vampire Leech](/w/Vampire_Leech "Vampire Leech")" is missing `DescriptionPlain`
+538. "[Vampiric Grasp](/w/Vampiric_Grasp "Vampiric Grasp")" is missing `DescriptionPlain`
+539. "[Vanquished Prey](/w/Vanquished_Prey "Vanquished Prey")" is missing `DescriptionPlain`
+540. "[Vapor Trail](/w/Vapor_Trail "Vapor Trail")" is missing `DescriptionPlain`
+541. "[Vaporize](/w/Vaporize "Vaporize")" is missing `DescriptionPlain`
+542. "[Velox Conclusion](/w/Velox_Conclusion "Velox Conclusion")" is missing `DescriptionPlain`
+543. "[Venari Bodyguard](/w/Venari_Bodyguard "Venari Bodyguard")" is missing `DescriptionPlain`
+544. "[Venerdo Hoverdrive](/w/Venerdo_Hoverdrive "Venerdo Hoverdrive")" is missing `DescriptionPlain`
+545. "[Vengeful Revenant](/w/Vengeful_Revenant "Vengeful Revenant")" is missing `DescriptionPlain`
+546. "[Venom Dose](/w/Venom_Dose "Venom Dose")" is missing `DescriptionPlain`
+547. "[Venom Teeth](/w/Venom_Teeth "Venom Teeth")" is missing `DescriptionPlain`
+548. "[Venomous Clip](/w/Venomous_Clip "Venomous Clip")" is missing `DescriptionPlain`
+549. "[Venomous Rise](/w/Venomous_Rise "Venomous Rise")" is missing `DescriptionPlain`
+550. "[Vermillion Storm](/w/Vermillion_Storm "Vermillion Storm")" is missing `DescriptionPlain`
+551. "[Vexing Retaliation](/w/Vexing_Retaliation "Vexing Retaliation")" is missing `DescriptionPlain`
+552. "[Vicious Approach](/w/Vicious_Approach "Vicious Approach")" is missing `DescriptionPlain`
+553. "[Vicious Bond](/w/Vicious_Bond "Vicious Bond")" is missing `DescriptionPlain`
+554. "[Vicious Frost](/w/Vicious_Frost "Vicious Frost")" is missing `DescriptionPlain`
+555. "[Vicious Spread](/w/Vicious_Spread "Vicious Spread")" is missing `DescriptionPlain`
+556. "[Vigilante Armaments](/w/Vigilante_Armaments "Vigilante Armaments")" is missing `DescriptionPlain`
+557. "[Vigilante Fervor](/w/Vigilante_Fervor "Vigilante Fervor")" is missing `DescriptionPlain`
+558. "[Vigilante Offense](/w/Vigilante_Offense "Vigilante Offense")" is missing `DescriptionPlain`
+559. "[Vigilante Pursuit](/w/Vigilante_Pursuit "Vigilante Pursuit")" is missing `DescriptionPlain`
+560. "[Vigilante Supplies](/w/Vigilante_Supplies "Vigilante Supplies")" is missing `DescriptionPlain`
+561. "[Vigilante Vigor](/w/Vigilante_Vigor "Vigilante Vigor")" is missing `DescriptionPlain`
+562. "[Vigor](/w/Vigor "Vigor")" is missing `DescriptionPlain`
+563. "[Vigorous Swap](/w/Vigorous_Swap "Vigorous Swap")" is missing `DescriptionPlain`
+564. "[Vik-Anam](/w/Vik-Anam "Vik-Anam")" is missing `DescriptionPlain`
+565. "[Vikla-Safor](/w/Vikla-Safor "Vikla-Safor")" is missing `DescriptionPlain`
+566. "[Vile Acceleration](/w/Vile_Acceleration "Vile Acceleration")" is missing `DescriptionPlain`
+567. "[Vile Discharge](/w/Vile_Discharge "Vile Discharge")" is missing `DescriptionPlain`
+568. "[Vile Precision](/w/Vile_Precision "Vile Precision")" is missing `DescriptionPlain`
+569. "[Viral Quills](/w/Viral_Quills "Viral Quills")" is missing `DescriptionPlain`
+570. "[Viral Tempest](/w/Viral_Tempest "Viral Tempest")" is missing `DescriptionPlain`
+571. "[Virulent Scourge](/w/Virulent_Scourge "Virulent Scourge")" is missing `DescriptionPlain`
+572. "[Vital Sense](/w/Vital_Sense "Vital Sense")" is missing `DescriptionPlain`
+573. "[Vital Systems Bypass](/w/Vital_Systems_Bypass "Vital Systems Bypass")" is missing `DescriptionPlain`
+574. "[Vitality](/w/Vitality "Vitality")" is missing `DescriptionPlain`
+575. "[Void Cloak](/w/Void_Cloak "Void Cloak")" is missing `DescriptionPlain`
+576. "[Void Hole](/w/Void_Hole "Void Hole")" is missing `DescriptionPlain`
+577. "[Volatile Parasite](/w/Volatile_Parasite "Volatile Parasite")" is missing `DescriptionPlain`
+578. "[Volatile Quick Return](/w/Volatile_Quick_Return "Volatile Quick Return")" is missing `DescriptionPlain`
+579. "[Volatile Rebound](/w/Volatile_Rebound "Volatile Rebound")" is missing `DescriptionPlain`
+580. "[Volatile Recompense](/w/Volatile_Recompense "Volatile Recompense")" is missing `DescriptionPlain`
+581. "[Volatile Variant](/w/Volatile_Variant "Volatile Variant")" is missing `DescriptionPlain`
+582. "[Volcanic Edge](/w/Volcanic_Edge "Volcanic Edge")" is missing `DescriptionPlain`
+583. "[Voltage Sequence](/w/Voltage_Sequence "Voltage Sequence")" is missing `DescriptionPlain`
+584. "[Voltaic Lance](/w/Voltaic_Lance "Voltaic Lance")" is missing `DescriptionPlain`
+585. "[Voltaic Strike](/w/Voltaic_Strike "Voltaic Strike")" is missing `DescriptionPlain`
+586. "[Vome](/w/Vome "Vome")" is missing `DescriptionPlain`
+587. "[Vome Invocation](/w/Vome_Invocation "Vome Invocation")" is missing `DescriptionPlain`
+588. "[Votive Onslaught](/w/Votive_Onslaught "Votive Onslaught")" is missing `DescriptionPlain`
+589. "[Vulcan Blitz](/w/Vulcan_Blitz "Vulcan Blitz")" is missing `DescriptionPlain`
+590. "[Vulpine Mask](/w/Vulpine_Mask "Vulpine Mask")" is missing `DescriptionPlain`
+591. "[Ward Recovery](/w/Ward_Recovery "Ward Recovery")" is missing `DescriptionPlain`
+592. "[Warding Thurible](/w/Warding_Thurible "Warding Thurible")" is missing `DescriptionPlain`
+593. "[Warhead](/w/Warhead "Warhead")" is missing `DescriptionPlain`
+594. "[Warm Coat](/w/Warm_Coat "Warm Coat")" is missing `DescriptionPlain`
+595. "[Warrior's Rest](/w/Warrior%27s_Rest "Warrior's Rest")" is missing `DescriptionPlain`
+596. "[Waveband Disruptor](/w/Waveband_Disruptor "Waveband Disruptor")" is missing `DescriptionPlain`
+597. "[Weeping Wounds](/w/Weeping_Wounds "Weeping Wounds")" is missing `DescriptionPlain`
+598. "[Whipclaw](/w/Whipclaw "Whipclaw")" is missing `DescriptionPlain`
+599. "[Whiplash Mine](/w/Whiplash_Mine "Whiplash Mine")" is missing `DescriptionPlain`
+600. "[Whirlwind](/w/Whirlwind "Whirlwind")" is missing `DescriptionPlain`
+601. "[Wild Frenzy](/w/Wild_Frenzy "Wild Frenzy")" is missing `DescriptionPlain`
+602. "[Wildfire](/w/Wildfire "Wildfire")" is missing `DescriptionPlain`
+603. "[Winds of Purity](/w/Winds_of_Purity "Winds of Purity")" is missing `DescriptionPlain`
+604. "[Wise Razor](/w/Wise_Razor "Wise Razor")" is missing `DescriptionPlain`
+605. "[Worm Away](/w/Worm_Away "Worm Away")" is missing `DescriptionPlain`
+606. "[Worm's Torment](/w/Worm%27s_Torment "Worm's Torment")" is missing `DescriptionPlain`
+607. "[Worthy Comradery](/w/Worthy_Comradery "Worthy Comradery")" is missing `DescriptionPlain`
+608. "[Wrath of Ukko](/w/Wrath_of_Ukko "Wrath of Ukko")" is missing `DescriptionPlain`
+609. "[Wrecking Wall](/w/Wrecking_Wall "Wrecking Wall")" is missing `DescriptionPlain`
+610. "[Xata](/w/Xata "Xata")" is missing `DescriptionPlain`
+611. "[Xata Invocation](/w/Xata_Invocation "Xata Invocation")" is missing `DescriptionPlain`
+612. "[Yar Dal](/w/Yar_Dal "Yar Dal")" is missing `DescriptionPlain`
+613. "[Zazvat-Kar](/w/Zazvat-Kar "Zazvat-Kar")" is missing `DescriptionPlain`
+614. "[Zodiac Shred](/w/Zodiac_Shred "Zodiac Shred")" is missing `DescriptionPlain`
 
 ### Validating data types of values
 
@@ -2156,7 +1952,7 @@ local modData = {
 		},
 		["Accelerated Blast"] = {
 			BaseDrain = 6,
-			Description = "+60% Fire Rate\r\n+60% Puncture",
+			Description = "+60% Fire Rate\r\n+90% Puncture",
 			DescriptionPlain = "Shotgun gains increased Fire Rate and Puncture Damage",
 			Image = "AcceleratedBlastMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/AcceleratedBlastMod",
@@ -2719,7 +2515,7 @@ local modData = {
 			CodexSecret = false,
 			CompatibilityTags = { "DUAL_DAGGERS_STANCE" },
 			Conclave = false,
-			Description = "+90% Melee Damage\r\n+30% Slash",
+			Description = "+90% Melee Damage\r\n+60% Slash",
 			DescriptionPlain = "Increases Melee Damage and Slash Damage (Amar Set: Heavy Attacks teleport player to a nearby target)",
 			Icon = "Amar'sContempt.png",
 			Image = "Amar'sContemptMod.png",
@@ -2779,7 +2575,7 @@ local modData = {
 			MaxRank = 5,
 			Name = "Amalgam Argonak Metal Auger",
 			Icon = "AmalgamArgonakMetalAuger.png",
-			Polarity = "Madurai",
+			Polarity = "Naramon",
 			Rarity = "Rare",
 			Tradable = false,
 			Transmutable = false,
@@ -2834,7 +2630,7 @@ local modData = {
 		["Amalgam Furax Body Count"] = {
 			BaseDrain = 6,
 			Class = "Amalgam",
-			Description = "+15s Combo Duration\r\n+45% Fire Rate for Secondary WeaponsMelee kills Blast and stagger enemies in 15m",
+			Description = "+15s Combo Duration\r\n+45% Fire Rate for Secondary WeaponsMelee kills apply Blast Status Effect and stagger enemies in 15m",
 			DescriptionPlain = "Extends Combo Duration, increases Secondary Fire Rate, and grants Blast explosions on melee kills",
 			Image = "AmalgamFuraxBodyCountMod.png",
 			Incompatible = { "Body Count" },
@@ -2870,7 +2666,7 @@ local modData = {
 			MaxRank = 5,
 			Name = "Amalgam Javlok Magazine Warp",
 			Icon = "AmalgamJavlokMagazineWarp.png",
-			Polarity = "Madurai",
+			Polarity = "Naramon",
 			Rarity = "Rare",
 			Tradable = false,
 			Transmutable = false,
@@ -3374,7 +3170,7 @@ local modData = {
 			Type = "Nova" 
 		},
 		Antitoxin = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			Description = "+45% Toxin Resistance",
 			DescriptionPlain = "Increases Toxin Damage Resistance",
 			Image = "AntitoxinMod.png",
@@ -3854,7 +3650,7 @@ local modData = {
 		},
 		["Astral Slash"] = {
 			BaseDrain = 2,
-			Description = "+90% Slash",
+			Description = "+150% Slash",
 			DescriptionPlain = "Increases Slash Damage",
 			Image = "AstralSlashMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingDualStatSlashStatusMeleeMod",
@@ -3930,8 +3726,8 @@ local modData = {
 		},
 		["Auger Strike"] = {
 			BaseDrain = 6,
-			Description = "+120% Puncture",
-			DescriptionPlain = "Increases Puncture Damage",
+			Description = "+180% Puncture\r\nIncrease max stacks of Puncture Status by +1",
+			DescriptionPlain = "Increases Puncture Damage and max stacks of Puncture Status",
 			Image = "AugerStrikeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponEventPunctureDamageMod",
 			Introduced = "15.5",
@@ -4380,7 +4176,7 @@ local modData = {
 			UpgradeTypes = { "GAMEPLAY_FACTION_DAMAGE" }
 		},
 		["Barrel Diffusion"] = {
-			BaseDrain = 4,
+			BaseDrain = 6,
 			Description = "+120% Multishot",
 			DescriptionPlain = "Increases Multishot",
 			Image = "BarrelDiffusionMod.png",
@@ -4402,8 +4198,8 @@ local modData = {
 		},
 		["Battering Maneuver"] = {
 			BaseDrain = 4,
-			Description = "+18% to Bullet Jump\r\n+18% Aim Glide/Wall Latch Duration\r\n+60% Impact on Bullet Jump",
-			DescriptionPlain = "Boosts Bullet Jump, Aim Glide/Wall Latch duration, and Bullet Jump Impact Damage",
+			Description = "+18% to Parkour Velocity\r\n+18% Aim Glide/Wall Latch Duration\r\n+60% Impact on Bullet Jump",
+			DescriptionPlain = "Increases Bullet Jump distance, Aim Glide/Wall Latch duration, and Bullet Jump Impact Damage",
 			Image = "BatteringManeuverMod.png",
 			Incompatible = {
 				"Mobilize",
@@ -5105,8 +4901,8 @@ local modData = {
 		},
 		Bore = {
 			BaseDrain = 6,
-			Description = "+120% Puncture",
-			DescriptionPlain = "Increases Puncture Damage",
+			Description = "+180% Puncture\r\nIncrease max stacks of Puncture Status by +1",
+			DescriptionPlain = "Increases Puncture Damage and max stacks of Puncture Status",
 			Image = "BoreMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponEventPunctureDamageMod",
 			Introduced = "15.5",
@@ -5257,8 +5053,8 @@ local modData = {
 		},
 		["Breach Loader"] = {
 			BaseDrain = 6,
-			Description = "+120% Puncture",
-			DescriptionPlain = "Increases Puncture Damage",
+			Description = "+180% Puncture\r\nIncrease max stacks of Puncture Status by +1",
+			DescriptionPlain = "Increases Puncture Damage and max stacks of Puncture Status",
 			Image = "BreachLoaderMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponEventPunctureDamageMod",
 			Introduced = "15.5",
@@ -5360,7 +5156,7 @@ local modData = {
 			DescriptionPlain = "Widow's Brood Augment: Electrifies scuttlers for targeted AoE Electricity Damage",
 			Icon = "Brood'sOversurge.jpg",
 			Image = "Brood'sOversurgeMod.png",
-			InternalName = "/Lotus/Powersuits/Oraxia/OraxiaSpidersAugmentCard",
+			InternalName = "/Lotus/Powersuits/Oraxia/BroodAugmentCard",
 			Introduced = "44",
 			IsAbilityAugment = true,
 			Link = "Brood's Oversurge",
@@ -5533,7 +5329,7 @@ local modData = {
 			Description = "Stance: Rip and rend with this Assault Saw stance.",
 			DescriptionPlain = "Assault Saw Stance with aggressive strikes",
 			Image = "Butcher'sRevelryMod.png",
-			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/AssaultSawMeleeTree",
+			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/SawBladeCmbOneMeleeTree",
 			Introduced = "30.7",
 			CodexSecret = false,
 			Link = "Butcher's Revelry",
@@ -5548,8 +5344,8 @@ local modData = {
 		},
 		["Buzz Kill"] = {
 			BaseDrain = 6,
-			Description = "+120% Slash",
-			DescriptionPlain = "Increases Slash Damage",
+			Description = "+180% Slash\r\n+45% Status Duration",
+			DescriptionPlain = "Increases Slash Damage and Status Duration",
 			Image = "BuzzKillMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponEventSlashDamageMod",
 			Introduced = "14.7",
@@ -5745,7 +5541,7 @@ local modData = {
 		},
 		["Carnis Mandible"] = {
 			BaseDrain = 4,
-			Description = "+90% Slash\r\n+60% Status Chance",
+			Description = "+120% Slash\r\n+60% Status Chance",
 			DescriptionPlain = "Increases Slash Damage and Status Chance (Carnis Set: Heavy Attack kills grant Evasion and Status Effect immunity)",
 			Image = "CarnisMandibleMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -5766,7 +5562,7 @@ local modData = {
 		},
 		["Carnis Stinger"] = {
 			BaseDrain = 4,
-			Description = "+90% Slash\r\n+60% Status Chance",
+			Description = "+120% Slash\r\n+60% Status Chance",
 			DescriptionPlain = "Increases Slash Damage and Status Chance (Carnis Set: Heavy Attack kills grant Evasion and Status Effect immunity)",
 			Image = "CarnisStingerMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Ashen/AshenStingerMod",
@@ -6196,7 +5992,7 @@ local modData = {
 			Introduced = "8",
 			CodexSecret = false,
 			Link = "Charged Chamber",
-			MaxRank = 5,
+			MaxRank = 3,
 			Name = "Charged Chamber",
 			Icon = "ChargedChamber.png",
 			Polarity = "Madurai",
@@ -6207,7 +6003,7 @@ local modData = {
 			UpgradeTypes = { "WEAPON_INIT_DAMAGE_MOD" }
 		},
 		["Charged Shell"] = {
-			BaseDrain = 4,
+			BaseDrain = 6,
 			Description = "+90% Electricity",
 			DescriptionPlain = "Adds Electricity Damage",
 			Image = "ChargedShellMod.png",
@@ -6285,7 +6081,7 @@ local modData = {
 			Type = "Frost" 
 		},
 		["Chilling Grasp"] = {
-			BaseDrain = 2,
+			BaseDrain = 6,
 			Description = "+90% Cold",
 			DescriptionPlain = "Adds Cold Damage",
 			Image = "ChillingGraspMod.png",
@@ -6362,7 +6158,7 @@ local modData = {
 			Type = "Staves" 
 		},
 		["Cleanse Corpus"] = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			Description = "x1.3 Damage to Corpus",
 			DescriptionPlain = "Increases Damage to Corpus Faction",
 			Image = "CleanseCorpusMod.png",
@@ -6402,7 +6198,7 @@ local modData = {
 			UpgradeTypes = { "GAMEPLAY_FACTION_DAMAGE" }
 		},
 		["Cleanse Grineer"] = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			Description = "x1.3 Damage to Grineer",
 			DescriptionPlain = "Increases Damage to Grineer Faction",
 			Image = "CleanseGrineerMod.png",
@@ -6422,7 +6218,7 @@ local modData = {
 			UpgradeTypes = { "GAMEPLAY_FACTION_DAMAGE" }
 		},
 		["Cleanse Infested"] = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			Description = "x1.3 Damage to Infested",
 			DescriptionPlain = "Increases Damage to Infested Faction",
 			Image = "CleanseInfestedMod.png",
@@ -6584,7 +6380,7 @@ local modData = {
 			Icon = "ColdFront.jpg",
 			Image = "ColdFrontMod.png",
 			Incompatible = { "Chilling Globe" },
-			InternalName = "/Lotus/Powersuits/Frost/IceShieldAugment2Card",
+			InternalName = "/Lotus/Powersuits/Frost/IceShieldAugmentTwoCard",
 			Introduced = "44",
 			CodexSecret = false,
 			IsAbilityAugment = true,
@@ -6619,8 +6415,8 @@ local modData = {
 		},
 		["Collision Force"] = {
 			BaseDrain = 6,
-			Description = "+120% Impact",
-			DescriptionPlain = "Increases Impact Damage",
+			Description = "+180% Impact\r\n+60% Melee Damage",
+			DescriptionPlain = "Increases Melee Damage and Impact Damage",
 			Image = "CollisionForceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponEventMeleeImpactDamageMod",
 			Introduced = "16.4",
@@ -6757,7 +6553,7 @@ local modData = {
 		},
 		["Comet Blast"] = {
 			BaseDrain = 2,
-			Description = "+90% Impact",
+			Description = "+150% Impact",
 			DescriptionPlain = "Increases Impact Damage",
 			Image = "CometBlastMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingDualStatImpactStatusMod",
@@ -6886,7 +6682,7 @@ local modData = {
 		},
 		["Concussion Rounds"] = {
 			BaseDrain = 2,
-			Description = "+90% Impact",
+			Description = "+150% Impact",
 			DescriptionPlain = "Increases Impact Damage",
 			Image = "ConcussionRoundsMod.png",
 			Incompatible = { "Flawed Concussion Rounds" },
@@ -7077,7 +6873,7 @@ local modData = {
 			Type = "Companion" 
 		},
 		["Contagious Spread"] = {
-			BaseDrain = 4,
+			BaseDrain = 6,
 			Description = "+90% Toxin",
 			DescriptionPlain = "Adds Toxin Damage",
 			Image = "ContagiousSpreadMod.png",
@@ -7194,7 +6990,7 @@ local modData = {
 			UpgradeTypes = { "AVATAR_ABILITY_STRENGTH", "AVATAR_ABILITY_AUGMENT" }
 		},
 		Convulsion = {
-			BaseDrain = 4,
+			BaseDrain = 6,
 			Description = "+90% Electricity",
 			DescriptionPlain = "Adds Electricity Damage",
 			Image = "ConvulsionMod.png",
@@ -7444,8 +7240,8 @@ local modData = {
 		},
 		["Crash Course"] = {
 			BaseDrain = 6,
-			Description = "+120% Impact",
-			DescriptionPlain = "Increases Impact Damage",
+			Description = "+180% Impact\r\n+60% Damage",
+			DescriptionPlain = "Increases Damage and Impact Damage",
 			Image = "CrashCourseMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponEventRifleImpactDamageMod",
 			Introduced = "16.4",
@@ -7810,7 +7606,7 @@ local modData = {
 		},
 		["Cruising Speed"] = {
 			BaseDrain = 4,
-			Description = "+100% Speed when no enemies within 3000m",
+			Description = "+110% Railjack Speed when no enemies within 3000m",
 			DescriptionPlain = "Increases Railjack Speed when no enemies are nearby",
 			Image = "CruisingSpeedMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Piloting/ZektiNonCombatSpeed",
@@ -7865,7 +7661,7 @@ local modData = {
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_PROC_CHANCE" }
 		},
 		["Cryo Rounds"] = {
-			BaseDrain = 2,
+			BaseDrain = 6,
 			Description = "+90% Cold",
 			DescriptionPlain = "Adds Cold Damage",
 			Image = "CryoRoundsMod.png",
@@ -8236,7 +8032,7 @@ local modData = {
 			Type = "Nikanas" 
 		},
 		["Deep Freeze"] = {
-			BaseDrain = 2,
+			BaseDrain = 6,
 			Description = "+90% Cold",
 			DescriptionPlain = "Adds Cold Damage",
 			Image = "DeepFreezeMod.png",
@@ -8589,8 +8385,8 @@ local modData = {
 			UpgradeTypes = { "AVATAR_MOVEMENT_SPEED" }
 		},
 		Disruptor = {
-			BaseDrain = 2,
-			Description = "+90% Impact",
+			BaseDrain = 4,
+			Description = "+150% Impact",
 			DescriptionPlain = "Increases Impact Damage",
 			Image = "DisruptorMod.png",
 			Incompatible = { "Flawed Disruptor" },
@@ -8997,7 +8793,7 @@ local modData = {
 			CodexSecret = false,
 			IsExilus = true,
 			Link = "Eagle Eye",
-			MaxRank = 5,
+			MaxRank = 3,
 			Name = "Eagle Eye",
 			Icon = "EagleEye.png",
 			Polarity = "Naramon",
@@ -9540,7 +9336,7 @@ local modData = {
 			Introduced = "8",
 			CodexSecret = false,
 			Link = "Energy Channel",
-			MaxRank = 5,
+			MaxRank = 3,
 			Name = "Energy Channel",
 			Icon = "EnergyChannel.png",
 			Polarity = "Madurai",
@@ -10350,8 +10146,8 @@ local modData = {
 		},
 		["Fanged Fusillade"] = {
 			BaseDrain = 6,
-			Description = "+120% Slash",
-			DescriptionPlain = "Increases Slash Damage",
+			Description = "+180% Slash\r\n+45% Status Duration",
+			DescriptionPlain = "Increases Slash Damage and Status Duration",
 			Image = "FangedFusilladeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponEventSlashDamageMod",
 			Introduced = "14.7",
@@ -10712,7 +10508,7 @@ local modData = {
 			Introduced = "10",
 			CodexSecret = false,
 			Link = "Finishing Touch",
-			MaxRank = 5,
+			MaxRank = 3,
 			Name = "Finishing Touch",
 			Icon = "FinishingTouch.png",
 			Polarity = "Madurai",
@@ -10740,8 +10536,8 @@ local modData = {
 		},
 		["Fire Suppression"] = {
 			BaseDrain = 0,
-			Description = "Extinquish 1 fire\r\nCooldown: 230s",
-			DescriptionPlain = "Extinquish 1 fire hazard on Railjack",
+			Description = "Extinguish 1 fire\r\nCooldown: 230s",
+			DescriptionPlain = "Extinguish 1 fire hazard on Railjack",
 			Image = "FireSuppressionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Tactical/FireExtinguish",
 			Introduced = "27.0",
@@ -10815,8 +10611,8 @@ local modData = {
 		},
 		Firewalker = {
 			BaseDrain = 2,
-			Description = "+24.2% to Bullet Jump\r\n+24.2% Aim Glide/Wall Latch Duration\r\n+275% Heat on Bullet Jump",
-			DescriptionPlain = "Increase Bullet Jump distance. Increases Aim Glide/Wall Latch Duration. Add Heat Damage on Bullet Jump",
+			Description = "+24.2% to Parkour Velocity\r\n+24.2% Aim Glide/Wall Latch Duration\r\n+275% Heat on Bullet Jump",
+			DescriptionPlain = "Increases Bullet Jump distance. Increases Aim Glide/Wall Latch Duration. Adds Heat Damage on Bullet Jump",
 			Image = "FirewalkerMod.png",
 			Incompatible = {
 				"Mobilize",
@@ -11512,7 +11308,7 @@ local modData = {
 			UpgradeTypes = { "GAMEPLAY_FACTION_DAMAGE" }
 		},
 		["Flawed Fast Deflection"] = {
-			BaseDrain = 4,
+			BaseDrain = 2,
 			CodexSecret = true,
 			Description = "+40% Shield Recharge",
 			DescriptionPlain = "Increases Shield Recharge",
@@ -11725,7 +11521,7 @@ local modData = {
 		["Flawed Heavy Trauma"] = {
 			BaseDrain = 2,
 			CodexSecret = true,
-			Description = "+60% Impact",
+			Description = "+100% Impact",
 			DescriptionPlain = "Increases Impact Damage",
 			Icon = "HeavyTrauma.png",
 			Image = "FlawedHeavyTraumaMod.png",
@@ -11916,7 +11712,7 @@ local modData = {
 		["Flawed Jagged Edge"] = {
 			BaseDrain = 2,
 			CodexSecret = true,
-			Description = "+60% Slash",
+			Description = "+100% Slash",
 			DescriptionPlain = "Increases Slash Damage",
 			Icon = "JaggedEdge.png",
 			Image = "FlawedJaggedEdgeMod.png",
@@ -13142,9 +12938,9 @@ local modData = {
 			UpgradeTypes = { "WEAPON_PROJECTILE_SPEED" }
 		},
 		Flechette = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
-			Description = "+90% Puncture",
+			Description = "+150% Puncture",
 			DescriptionPlain = "Increases Puncture Damage",
 			Icon = "Flechette.png",
 			Image = "FlechetteMod.png",
@@ -13687,8 +13483,8 @@ local modData = {
 		["Full Contact"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
-			Description = "+120% Impact",
-			DescriptionPlain = "Increases Impact Damage",
+			Description = "+180% Impact\r\n+60% Damage",
+			DescriptionPlain = "Increases Damage and Impact Damage",
 			Icon = "FullContact.png",
 			Image = "FullContactMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponEventShotgunImpactDamageMod",
@@ -14197,6 +13993,24 @@ local modData = {
 			Tradable = true,
 			Transmutable = false,
 			Type = "Melee" 
+		},
+		["Gaseous Quake"] = {
+			BaseDrain = 6,
+			CodexSecret = false,
+			Description = "Sound Quake Augment: Channel  Gas Damage and Status Effect leaks with a 2.75x Damage Multiplier that increases every second on enemies in your sight.",
+			Icon = "ResonatingQuake.png", --Mod icon didn't change, only description--
+			Image = "GaseousQuakeMod.png",
+			InternalName = "/Lotus/Powersuits/Banshee/EarthQuakeAugmentCard",
+			Introduced = "44",
+			IsAbilityAugment = true,
+			Link = "Gaseous Quake",
+			MaxRank = 3,
+			Name = "Gaseous Quake",
+			Polarity = "Zenurik",
+			Rarity = "Rare",
+			Tradable = true,
+			Transmutable = false,
+			Type = "Banshee" 
 		},
 		Gastro = {
 			BaseDrain = 6,
@@ -14747,7 +14561,7 @@ local modData = {
 			UpgradeTypes = { "WEAPON_RECOIL", "WEAPON_SPREAD" }
 		},
 		Gunslinger = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+72% Fire Rate",
 			DescriptionPlain = "Increases Fire Rate",
@@ -15009,7 +14823,7 @@ local modData = {
 			Introduced = "8",
 			IsExilus = true,
 			Link = "Hawk Eye",
-			MaxRank = 5,
+			MaxRank = 3,
 			Name = "Hawk Eye",
 			Polarity = "Naramon",
 			Rarity = "Uncommon",
@@ -15174,7 +14988,7 @@ local modData = {
 			UpgradeTypes = { "WEAPON_DAMAGE_AMOUNT", "WEAPON_SPREAD" }
 		},
 		["Heavy Impact"] = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Create 6m seismic shockwaves from heavy landings, dealing 300 Damage and knocking foes off their feet.",
 			DescriptionPlain = "Create shockwaves from Hard Landings, dealing Damage and knocking down enemies",
@@ -15197,7 +15011,7 @@ local modData = {
 		["Heavy Trauma"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+90% Impact",
+			Description = "+150% Impact",
 			DescriptionPlain = "Increases Impact Damage",
 			Icon = "HeavyTrauma.png",
 			Image = "HeavyTraumaMod.png",
@@ -15258,7 +15072,7 @@ local modData = {
 			UpgradeTypes = { "AVATAR_CASTING_SPEED", "AVATAR_ABILITY_EFFICIENCY" }
 		},
 		["Hell's Chamber"] = {
-			BaseDrain = 4,
+			BaseDrain = 10,
 			CodexSecret = false,
 			Description = "+120% Multishot",
 			DescriptionPlain = "Increases Multishot",
@@ -15950,7 +15764,7 @@ local modData = {
 		["Ice Spring"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+24.2% to Bullet Jump\r\n+24.2% Aim Glide/Wall Latch Duration\r\n+275% Cold on Bullet Jump",
+			Description = "+24.2% to Parkour Velocity\r\n+24.2% Aim Glide/Wall Latch Duration\r\n+275% Cold on Bullet Jump",
 			DescriptionPlain = "Increases Bullet Jump distance. Increases Aim Glide/Wall Latch Duration. Adds Cold Damage on Bullet Jump",
 			Icon = "IceSpring.png",
 			Image = "IceSpringMod.png",
@@ -16098,7 +15912,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "20% of Damage converted into Puncture",
-			DescriptionPlain = "PvP Only: Portion of Damage converted into Puncture Damage",
+			DescriptionPlain = "PvP Only: Portion of Damage is converted into Puncture Damage",
 			Icon = "ImpalerMunitions.png",
 			Image = "ImpalerMunitionsMod.png",
 			Incompatible = { "Meteor Munitions", "Razor Munitions" },
@@ -16192,7 +16006,7 @@ local modData = {
 			UpgradeTypes = { "VEHICLE_SCORE_MULTIPLIER" }
 		},
 		["Infected Clip"] = {
-			BaseDrain = 4,
+			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+90% Toxin",
 			DescriptionPlain = "Increases Toxin Damage",
@@ -16674,7 +16488,7 @@ local modData = {
 		["Jagged Edge"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+90% Slash",
+			Description = "+150% Slash",
 			DescriptionPlain = "Increases Slash Damage",
 			Icon = "JaggedEdge.png",
 			Image = "JaggedEdgeMod.png",
@@ -16773,7 +16587,7 @@ local modData = {
 		["Jugulus Barbs"] = {
 			BaseDrain = 4,
 			CodexSecret = false,
-			Description = "+90% Puncture\r\n+60% Status Chance",
+			Description = "+120% Puncture\r\n+60% Status Chance",
 			DescriptionPlain = "Increases Puncture Damage. Increases Status Chance (Jugulus Set: Slam Attacks spawn Tendrils that lash nearby enemies with Puncture Damage)",
 			Icon = "JugulusBarbs.png",
 			Image = "JugulusBarbsMod.png",
@@ -16814,7 +16628,7 @@ local modData = {
 		["Jugulus Spines"] = {
 			BaseDrain = 4,
 			CodexSecret = false,
-			Description = "+90% Puncture\r\n+60% Status Chance",
+			Description = "+120% Puncture\r\n+60% Status Chance",
 			DescriptionPlain = "Increases Puncture Damage. Increases Status Chance (Jugulus Set: Slam Attacks spawn Tendrils that lash nearby enemies with Puncture Damage)",
 			Icon = "JugulusSpines.png",
 			Image = "JugulusSpinesMod.png",
@@ -17181,6 +16995,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Stance: Bash enemies with an explosive sliding punch, repeat up to three times for a combo attack. Each hit in the three-punch combo increases the radius of the attack. Energy cost is reduced with each hit of Landslide. Install mods on the Landslide Fists to boost stats.",
+			DescriptionPlain = "Landslide Fists Stance with three consecutive punch combo",
 			Icon = "LandslideModx256.png",
 			Image = "LandslideStanceMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/AtlasPunchMeleeTree",
@@ -17199,6 +17014,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Larva Augment: Reactivate Larva to detonate and deal 600 Toxin Damage in a 8m radius. This damage and Status Effect stacks for every enemy grabbed by the Larva.",
+			DescriptionPlain = "Larva Augment: Reactivate Larva to deal AoE Toxin Damage. This damage and Status Effect stacks for every enemy grabbed by the Larva",
 			Icon = "LarvaBurst.png",
 			Image = "LarvaBurstMod.png",
 			InternalName = "/Lotus/Powersuits/Infestation/InfestTendrilsAugmentCard",
@@ -17216,6 +17032,7 @@ local modData = {
 		["Laser Deflection"] = {
 			BaseDrain = -2,
 			Description = "Laser damage deflected +%d DAMAGE RESISTANCE",
+			DescriptionPlain = "Grants Laser Damage Resistance for the squad",
 			Icon = "LaserDeflection.png",
 			Image = "Laser Deflection.jpg",
 			Link = "Laser Deflection",
@@ -17232,6 +17049,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "On Weak Point Hit:\r\n+120% Critical Chance when Aiming for 9s",
+			DescriptionPlain = "On Weak Point Hit, grants temporary Critical Chance when Aiming",
 			Icon = "LaserSight.png",
 			Image = "LaserSightMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -17253,6 +17071,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Whip Stance",
 			Icon = "LashingCoil.png",
 			Image = "LashingCoilMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPWhipStanceOne",
@@ -17271,10 +17090,10 @@ local modData = {
 			Class = "Unairu",
 			Conclave = false,
 			Description = "Void Sling emits a pulse that breaks Containers within 12 m\r\n+2m bonus for each Mod from a unique School",
+			DescriptionPlain = "Void Sling emits a pulse that breaks nearby Containers. Increases pulse radius for each Mod from a unique School",
 			Icon = "Lashta-Vak.jpg",
 			Image = "Lashta-VakMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/VoidSlingCrateBreaker",
-			--Incompatible = { "" },
 			Introduced = "41",
 			Link = "Lashta-Vak",
 			MaxRank = 5,
@@ -17291,6 +17110,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Sword And Shield Stance",
 			Icon = "LastHerald.png",
 			Image = "LastHeraldMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPSwordShieldStanceOne",
@@ -17307,7 +17127,8 @@ local modData = {
 		["Lasting Covenant"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
-			Description = "Covenant Augment: Headshot kills increase Critical Chance bonus duration by 3s.",
+			Description = "Covenant Augment: Weak Point kills increase Critical Chance bonus duration by 3s.",
+			DescriptionPlain = "Covenant Augment: Weak Point kills increase Critical Chance bonus duration",
 			Icon = "LastingCovenant.png",
 			Image = "LastingCovenantMod.png",
 			InternalName = "/Lotus/Powersuits/Priest/PriestPactAugmentCard",
@@ -17326,6 +17147,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Damage when Aiming\r\n+1 'Purity'",
+			DescriptionPlain = "Increases Damage when Aiming. Grants Syndicate Radial Effect",
 			Icon = "LastingPurity.png",
 			Image = "LastingPurityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/VulkarMod",
@@ -17345,6 +17167,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+110% Status Duration",
+			DescriptionPlain = "Increases Status Duration",
 			Icon = "LastingSting.png",
 			Image = "LastingStingMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponProcTimeMod",
@@ -17363,6 +17186,7 @@ local modData = {
 			BaseDrain = 2,
 			Conclave = false,
 			Description = "On Weak Point Hit:\r\n+300% Gas Damage and Status Chance for 6s",
+			DescriptionPlain = "On Weak Point Hit, grants temporary Gas Damage and Status Chance",
 			Icon = "LeadedGas.png",
 			Image = "LeadedGasMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Nightwave/NightwaveLasSilencedPistolAugmentMod",
@@ -17377,11 +17201,12 @@ local modData = {
 			Tradable = true,
 			Transmutable = false,
 			Type = "Vesper 77",
-		},	
+		},
 		["Legendary Core"] = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Consumed in the fusion process to power up existing Mods. A single Legendary Core will instantly fuse a Mod to its maximum capacity without credit cost.",
+			DescriptionPlain = "Used to upgrade existing Mods via Fusion. Instantly fuse a Mod to its maximum capacity without credit cost",
 			Icon = "LegendaryCore.png",
 			Image = "LegendaryCoreMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Fusers/LegendaryModFuser",
@@ -17400,6 +17225,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+40% Projectile Speed",
+			DescriptionPlain = "Increases Projectile Speed",
 			Icon = "LethalMomentum.png",
 			Image = "LethalMomentumMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponProjectileSpeedMod",
@@ -17419,6 +17245,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+60% Fire Rate\r\n+60% Multishot",
+			DescriptionPlain = "Increases Fire Rate. Increases Multishot",
 			Icon = "LethalTorrent.png",
 			Image = "LethalTorrentMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/GrinderMod",
@@ -17438,6 +17265,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+20% Fire Rate when Crouching\r\n+100% Weapon Recoil",
+			DescriptionPlain = "PvP Only: Increases Fire Rate when Crouching. Increases Weapon Recoil",
 			Icon = "LieInWait.png",
 			Image = "LieInWaitMod.png",
 			IncompatibilityTags = { "PROJECTILE" },
@@ -17457,6 +17285,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+20% Life Steal on Heavy Attack",
+			DescriptionPlain = "Adds Life Steal on Heavy Attack",
 			Icon = "LifeStrike.png",
 			Image = "LifeStrikeMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -17475,7 +17304,8 @@ local modData = {
 		["Lightning Dash"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+24.2% to Bullet Jump\r\n+24.2% Aim Glide/Wall Latch Duration\r\n+275% Electricity on Bullet Jump",
+			Description = "+24.2% to Parkour Velocity\r\n+24.2% Aim Glide/Wall Latch Duration\r\n+275% Electricity on Bullet Jump",
+			DescriptionPlain = "Increases Bullet Jump distance. Increases Aim Glide/Wall Latch Duration. Adds Electricity Damage on Bullet Jump",
 			Icon = "LightningDash.png",
 			Image = "LightningDashMod.png",
 			Incompatible = {
@@ -17505,6 +17335,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Electricity Resistance",
+			DescriptionPlain = "Increases Electricity Damage Resistance",
 			Icon = "LightningRod.png",
 			Image = "LightningRodMod.png",
 			Incompatible = { "Flawed Lightning Rod" },
@@ -17524,6 +17355,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+90% Status Duration",
+			DescriptionPlain = "Increases Status Duration",
 			Icon = "LingeringTorment.png",
 			Image = "LingeringTormentMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponProcTimeMod",
@@ -17541,6 +17373,7 @@ local modData = {
 		["Lingering Transmutation"] = {
 			BaseDrain = 6,
 			Description = "Transmutation Probe Augment: Probe returns to cast position after reaching max range, and remains nearby for 15s. Recall Probe by recasting. Recast again to end.",
+			DescriptionPlain = "Transmutation Probe Augment: Probe returns to cast position after reaching max range, and remains nearby temporarily",
 			Image = "LingeringTransmutationMod.png",
 			InternalName = "/Lotus/Powersuits/Alchemist/AlchemistTransmuteAugmentCard",
 			Introduced = "40",
@@ -17561,6 +17394,7 @@ local modData = {
 			CodexSecret = false,
 			CompatibilityTags = { "KAVAT_MOD", "KUBROW_MOD", "HELMINTH_MOD", "MOA_MOD", "PREDASITE_MOD", "VULPAPHYLA_MOD", "ZANUKA_MOD" },
 			Description = "Increase Max Armor by +125% of Warframe's Armor",
+			DescriptionPlain = "Increases Companion's Max Armor based on Warframe's Max Armor",
 			Icon = "LinkFiber.png",
 			Image = "LinkFiberMod.png",
 			Incompatible = { "Metal Fiber" },
@@ -17581,6 +17415,7 @@ local modData = {
 			CodexSecret = false,
 			CompatibilityTags = { "KAVAT_MOD", "KUBROW_MOD", "HELMINTH_MOD", "MOA_MOD", "PREDASITE_MOD", "VULPAPHYLA_MOD", "ZANUKA_MOD" },
 			Description = "Increase Health by +125% of Warframe's Max Health",
+			DescriptionPlain = "Increase Companion's Max Health based on Warframe's Max Health",
 			Icon = "LinkVitality.png",
 			Image = "LinkVitalityMod.png",
 			Incompatible = { "Enhanced Vitality" },
@@ -17601,6 +17436,7 @@ local modData = {
 			CodexSecret = false,
 			CompatibilityTags = { "KAVAT_MOD", "KUBROW_MOD", "HELMINTH_MOD", "MOA_MOD", "PREDASITE_MOD", "VULPAPHYLA_MOD", "ZANUKA_MOD" },
 			Description = "Increase Shield by +125% of Warframe's Max Shield",
+			DescriptionPlain = "Increase Companion's Max Shield based on Warframe's Max Shield",
 			Icon = "LinkRedirection.png",
 			Image = "LinkRedirectionMod.png",
 			Incompatible = { "Calculated Redirection" },
@@ -17620,6 +17456,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Shock enemies within 20m while Hacking",
+			DescriptionPlain = "Shock nearby enemies while Hacking",
 			Icon = "LiveWire.png",
 			Image = "LiveWireMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Cipher/ElectrifyOnHackMod",
@@ -17638,6 +17475,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+30% Magazine Capacity\r\n-15% Reload Speed",
+			DescriptionPlain = "PvP Only: Increases Magazine Capacity. Reduces Reload Speed",
 			Icon = "LoadedCapacity.png",
 			Image = "LoadedCapacityMod.png",
 			Incompatible = { "Hydraulic Chamber", "Loose Chamber" },
@@ -17659,6 +17497,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+20% Magazine Reloaded/s when Holstered",
+			DescriptionPlain = "PvP Only: Increases Magazine Reloaded Per Second when Holstered",
 			Icon = "LockandLoad.png",
 			Image = "LockandLoadMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Shotgun/PassiveReloadMod",
@@ -17679,6 +17518,7 @@ local modData = {
 			Class = "Requiem",
 			CodexSecret = false,
 			Description = "From brooding gulfs are we beheld\r\n\r\nBy that which bears no name",
+			DescriptionPlain = "Used to defeat a Kuva Lich or Sister of Parvos",
 			Icon = "Lohk.png",
 			Image = "LohkMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Immortal/ImmortalOneMod",
@@ -17697,6 +17537,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Killing enemies grants Allies within Affinity Range +30% Fire Rate for 15s.",
+			DescriptionPlain = "Killing enemies grants Allies within Affinity Range a Fire Rate bonus",
 			Icon = "LohkCanticle.png",
 			Image = "LohkCanticleMod.png",
 			Incompatible = { "Fass Canticle", "Jahu Canticle", "Khra Canticle" },
@@ -17718,6 +17559,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+30% Reload Speed\r\n+50% Weapon Recoil",
+			DescriptionPlain = "PvP Only: Increases Reload Speed. Increases Weapon Recoil",
 			Icon = "LooseChamber.png",
 			Image = "LooseChamberMod.png",
 			Incompatible = { "Hydraulic Chamber", "Loaded Capacity" },
@@ -17739,6 +17581,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+30% Reload Speed\r\n+50% Weapon Recoil",
+			DescriptionPlain = "PvP Only: Increases Reload Speed. Increases Weapon Recoil",
 			Icon = "LooseHatch.png",
 			Image = "LooseHatchMod.png",
 			Incompatible = { "Double Tap", "Hydraulic Gauge", "Maximum Capacity", "Precision Munition" },
@@ -17760,6 +17603,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+50% Reload Speed\r\n+50% Weapon Recoil",
+			DescriptionPlain = "PvP Only: Increases Reload Speed. Increases Weapon Recoil",
 			Icon = "LooseMagazine.png",
 			Image = "LooseMagazineMod.png",
 			Incompatible = { "Full Capacity", "Hydraulic Barrel" },
@@ -17780,6 +17624,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "Minimap shows loot crates.\r\nSquad receives +30m Loot Radar",
+			DescriptionPlain = "Minimap now shows loot crates. Adds Loot Radar for the squad",
 			Icon = "LootDetector.png",
 			Image = "LootDetectorMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/PlayerLootRadarAuraMod",
@@ -17798,6 +17643,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Emits a pulse wave to break open Loot Crates within 22m.",
+			DescriptionPlain = "Emits a pulse wave to break nearby Loot Crates",
 			Icon = "Looter.png",
 			Image = "LooterMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/Looter",
@@ -17816,6 +17662,7 @@ local modData = {
 			Class = "Vazarin",
 			Conclave = false,
 			Description = "+400 Operator Armor",
+			DescriptionPlain = "Increases Operator Armor",
 			Icon = "Lorun-Tash.jpg",
 			Image = "Lorun-TashMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/AntiqueArmour",
@@ -17835,6 +17682,7 @@ local modData = {
 			CodexSecret = false,
 			CompatibilityTags = { "KAVAT_MOD", "KUBROW_MOD", "HELMINTH_MOD", "MOA_MOD", "PREDASITE_MOD", "VULPAPHYLA_MOD" },
 			Description = "When your Health falls below 35%, gain 75% Damage Reduction for 10s while your Companion becomes invincible and draws fire to itself for 10s. 60s cooldown.",
+			DescriptionPlain = "When your Health falls below a threshold, gain temporarily Damage Reduction while your Companion becomes invincible and draws fire to itself",
 			Icon = "LoyalCompanion.png",
 			Image = "LoyalCompanionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowMasterBleedoutMod",
@@ -17852,6 +17700,7 @@ local modData = {
 		["Loyal Merulina"] = {
 			BaseDrain = 6,
 			Description = "Merulina Augment: Yareli no longer rides Merulina. Instead, Merulina follows her and casts Sea Snare on nearby enemies. 2s cooldown.",
+			DescriptionPlain = "Merulina Augment: Yareli no longer rides Merulina. Instead, Merulina follows her and casts Sea Snare on nearby enemies",
 			Image = "LoyalMerulinaMod.png",
 			InternalName = "/Lotus/Powersuits/Yareli/YareliBoardAugmentTwoCard",
 			Introduced = "35.5",
@@ -17872,6 +17721,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "13% chance to double Credit and Resource pickups",
+			DescriptionPlain = "Chance to double Credit and Resource pickups",
 			Icon = "LoyalRetriever.jpg",
 			Image = "LoyalRetrieverMod.png",
 			Incompatible = { "Prosperous Retriever", "Resourceful Retriever" },
@@ -17893,6 +17743,7 @@ local modData = {
 			CompatibilityTags = { "PROJECTILE" },
 			Conclave = true,
 			Description = "+40% Projectile Speed\r\n-2% Accuracy",
+			DescriptionPlain = "PvP Only: Increases Projectile Speed. Reduces Accuracy",
 			Icon = "LuckyShot.png",
 			Image = "LuckyShotMod.png",
 			Incompatible = { "Feathered Arrows" },
@@ -17914,6 +17765,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Mach Rush Augment: Impact shockwave leaves behind a vacuum that sucks in enemies within 8m.",
+			DescriptionPlain = "Mach Rush Augment: Impact shockwave leaves behind a Vacuum that sucks in nearby enemies",
 			Icon = "MachCrash.png",
 			Image = "MachCrashMod.png",
 			InternalName = "/Lotus/Powersuits/Runner/RunnerRushAugmentCard",
@@ -17932,6 +17784,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+120% Velocity when falling",
+			DescriptionPlain = "Increases K-Drive Velocity when falling",
 			Icon = "MadStack.png",
 			Image = "MadStackMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Hoverboard/HBFallVelocityMod",
@@ -17950,6 +17803,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Ensures transmuted mod is of Madurai polarity and eliminates credit cost.",
+			DescriptionPlain = "Guarantees transmuted mod is of Madurai polarity and removes Credit cost",
 			Icon = "MaduraiTransmuteCore.png",
 			Image = "MaduraiTransmuteCoreMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/TransmuteCores/AttackTransmuteCore",
@@ -17969,6 +17823,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Nunchaku Stance",
 			Icon = "MaficRain.png",
 			Image = "MaficRainMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPNunchakuStanceOne",
@@ -17986,6 +17841,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+30% K-Drive Grind Magnetism",
+			DescriptionPlain = "Increases K-Drive Grind Magnetism",
 			Icon = "MagLocks.png",
 			Image = "MagLocksMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Hoverboard/HBGrindMagnetismMod",
@@ -18004,6 +17860,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Magazine Capacity",
+			DescriptionPlain = "Increases Magazine Capacity",
 			Icon = "MagazineExtension.png",
 			Image = "MagazineExtensionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleClipMaxMod",
@@ -18022,6 +17879,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+30% Magazine Capacity",
+			DescriptionPlain = "Increases Magazine Capacity",
 			Icon = "MagazineWarp.png",
 			Image = "MagazineWarpMod.png",
 			Incompatible = { "Amalgam Javlok Magazine Warp", "Flawed Magazine Warp", "Primed Magazine Warp" },
@@ -18041,6 +17899,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+30% Slide\r\n-30% Friction",
+			DescriptionPlain = "Increases Slide distance. Reduces Slide Friction",
 			Icon = "Maglev.png",
 			Image = "MaglevMod.png",
 			Incompatible = { "Flawed Maglev" },
@@ -18061,6 +17920,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Heat\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Heat Damage. Increases Status Chance",
 			Icon = "MagmaChamber.png",
 			Image = "MagmaChamberMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventFireStatusRifleMod",
@@ -18080,6 +17940,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+60% Magnetic\r\n+40% Magazine Capacity",
+			DescriptionPlain = "Increases Magnetic Damage. Increases Magazine Capacity",
 			Icon = "MagneticCapacity.jpg",
 			Image = "MagneticCapacityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/DualStat/MagneticClipRifleMod",
@@ -18098,6 +17959,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+60% Magnetic\r\n+40% Status Duration",
+			DescriptionPlain = "Increases Magnetic Damage. Increases Status Duration",
 			Icon = "MagneticClaws.jpg",
 			Image = "MagneticClawsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowMagneticEventMeleeMod",
@@ -18115,6 +17977,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = true,
 			Description = "+60% Magnetic\r\n+40% Critical Damage",
+			DescriptionPlain = "Increases Magnetic Damage. Increases Critical Damage",
 			Icon = "MagneticMight.png",
 			Image = "MagneticMightMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/MagneticCritDamagePistolMod",
@@ -18133,9 +17996,10 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Magnetic\r\n+20% Attack Speed",
+			DescriptionPlain = "Increases Magnetic Damage. Increases Attack Speed",
 			Icon = "MagneticRush.jpg",
 			Image = "MagneticRushMod.png",
-			InternalName = "/Lotus/Interface/Cards/Images/Melee/MagneticAttackSpeedMeleeMod",
+			InternalName = "/Lotus/Upgrades/Mods/Melee/DualStat/MagneticAttackSpeedMeleeMod",
 			Introduced = "38",
 			Link = "Magnetic Rush",
 			MaxRank = 3,
@@ -18152,9 +18016,10 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+60% Magnetic\r\n+40% Fire Rate",
+			DescriptionPlain = "Increases Magnetic Damage. Increases Fire Rate",
 			Icon = "MagneticStrafe.jpg",
 			Image = "MagneticStrafeMod.png",
-			InternalName = "/Lotus/Language/Upgrades/MagneticFireRateShotgunMod",
+			InternalName = "/Lotus/Upgrades/Mods/Shotgun/DualStat/MagneticFireRateShotgunMod",
 			Introduced = "38",
 			Link = "Magnetic Strafe",
 			MaxRank = 3,
@@ -18171,6 +18036,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "100% Chance to apply a Magnetic status effect when inflicting an Impact status effect",
+			DescriptionPlain = "Apply a Magnetic Status Effect when inflicting an Impact Status Effect",
 			Icon = "MagneticStrike.jpg",
 			Image = "MagneticStrikeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastMagneticImpactMod",
@@ -18189,6 +18055,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = " Impact Status Effects have 35% chance to apply a Magnetic Status Effect (x2 when Fire Rate is below 2.5)",
+			DescriptionPlain = "Impact Status Effects have chance to apply a Magnetic Status Effect (x2 when Fire Rate is below 2.5)",
 			Icon = "MagneticWelt.jpg",
 			Image = "MagneticWeltMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponMagneticOnImpactShotgunMod",
@@ -18207,6 +18074,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+60% Magnetic\r\n+40% Critical Damage",
+			DescriptionPlain = "Increases Magnetic Damage. Increases Critical Damage",
 			Icon = "MagnetizedCore.jpg",
 			Image = "MagnetizedCoreMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventMagneticCritDamageMeleeMod",
@@ -18225,6 +18093,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+60% Magnetic\r\n+30% Fire Rate",
+			DescriptionPlain = "Increases Magnetic Damage. Increases Fire Rate",
 			Icon = "MagnetizedCycle.jpg",
 			Image = "MagnetizedCycleMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventMagneticFireRateRifleMod",
@@ -18242,6 +18111,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Magnetize Augment: Recast on the target to detonate. Enemies hit have a 50% chance to be disarmed.\r\nPassive: +45% Magnetize Range.",
+			DescriptionPlain = "Magnetize Augment: Recast on the target to detonate. Enemies hit have a chance to be disarmed. Increase Magnetize Ability Range",
 			Icon = "MagnetizedDischarge.png",
 			Image = "MagnetizedDischargeMod.png",
 			InternalName = "/Lotus/Powersuits/Mag/BulletAttractorAugmentCard",
@@ -18260,6 +18130,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+165% Damage\r\n-55% Accuracy",
+			DescriptionPlain = "Increases Damage. Reduces Accuracy",
 			Icon = "MagnumForce.png",
 			Image = "MagnumForceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/CorruptedDamageRecoilPistol",
@@ -18277,7 +18148,8 @@ local modData = {
 		["Maim"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
-			Description = "+120% Slash",
+			Description = "+180% Slash\r\n+45% Status Duration",
+			DescriptionPlain = "Increases Slash Damage and Status Duration",
 			Icon = "Maim.png",
 			Image = "MaimMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponEventSlashDamageMod",
@@ -18296,6 +18168,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+150% Critical Chance for Slide Attack",
+			DescriptionPlain = "Increases Critical Chance for Slide Attack",
 			Icon = "MaimingStrike.png",
 			Image = "MaimingStrikeMod.png",
 			IncompatibilityTags = { "POWER_WEAPON", "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -18315,6 +18188,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "50% chance on Mercy Kill for enemies within 15m to cower in fear for 8s",
+			DescriptionPlain = "Chance on Mercy Kill for nearby enemies to cower in fear temporarily",
 			Icon = "MaliciousCode.png",
 			Image = "MaliciousCodeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionTerrifyMod",
@@ -18333,6 +18207,7 @@ local modData = {
 			CompatibilityTags = { "CLAWS_STANCE_STANCE" },
 			CodexSecret = false,
 			Description = "Puncturing strikes and quick slashes.",
+			DescriptionPlain = "Claws Stance with puncturing strikes and quick slashes",
 			Icon = "MaliciousRaptor.png",
 			Image = "MaliciousRaptorMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/ClawCmbOneMeleeTree",
@@ -18350,6 +18225,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Toxin\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Toxin Damage. Increases Status Chance",
 			Icon = "MalignantForce.png",
 			Image = "MalignantForceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/DualStat/PoisonEventRifleMod",
@@ -18367,6 +18243,7 @@ local modData = {
 		["Manifold Bond"] = {
 			BaseDrain = 4,
 			Description = "Companion Precept Mods apply Status Effects from Companion weapons. Killing enemies with 3 or more unique Status Effects reduces Companion Ability cooldowns by 3s.",
+			DescriptionPlain = "Companion Precept Mods apply Status Effects from Companion weapons. Killing enemies with 3 or more unique Status Effects reduces Companion Ability cooldown timers",
 			Image = "ManifoldBondMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/CompoundingLaceration",
 			Introduced = "34",
@@ -18385,6 +18262,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "On 6 Melee Kills within 6s:\r\n\r\n+120% Status and Critical Chance for Secondary Weapon for 24s",
+			DescriptionPlain = "On 6 Melee Kills within 6s, grants temporary Status Chance and Critical Chance for Secondary Weapon",
 			Icon = "MarkoftheBeast.png",
 			Image = "MarkoftheBeastMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON" },
@@ -18404,6 +18282,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+120% Status Chance when Aiming",
+			DescriptionPlain = "Increases Status Chance when Aiming",
 			Icon = "MarkedTarget.png",
 			Image = "MarkedTargetMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleStatusChanceAimingMod",
@@ -18423,6 +18302,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+20% Attack Speed\r\n-50% Energy Rate",
+			DescriptionPlain = "PvP Only: Increases Attack Speed. Reduces Energy Rate",
 			Icon = "MartialFury.png",
 			Image = "MartialFuryMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Melee/MeleeAutoTargetBonus",
@@ -18441,6 +18321,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Drains and stores 20 health from corpses within 25m up to 40% of your health. If your health falls below 10%, Companion downs itself to heal you.",
+			DescriptionPlain = "Drains and stores 20 Health from nearby corpses. If your health falls below a threshold, Companion goes into Bleedout to heal you",
 			Icon = "MartyrSymbiosis.png",
 			Image = "MartyrSymbiosisMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedCatbrowVampireShieldPrecept",
@@ -18458,6 +18339,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Unlock 5 lockers within 20m after Hacking",
+			DescriptionPlain = "Unlock 5 nearby Lockers after Hacking",
 			Icon = "MasterKey.png",
 			Image = "MasterKeyMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Cipher/OnHackLockersMod",
@@ -18475,6 +18357,7 @@ local modData = {
 			BaseDrain = 10,
 			CodexSecret = false,
 			Description = "+40% chance to unlock locked lockers.",
+			DescriptionPlain = "Increases chance to unlock locked Lockers",
 			Icon = "MasterThief.png",
 			Image = "MasterThiefMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarChanceToLoot",
@@ -18494,6 +18377,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Enables Tennokai. Increases Tennokai damage by 60%.",
+			DescriptionPlain = "Enables Tennokai. Increases Tennokai damage",
 			Icon = "Master'sEdge.png",
 			Image = "Master'sEdgeMod.png",
 			IncompatibilityTags = { "POWER_WEAPON_LITE", "NO_HEAVY_ATTACK" },
@@ -18514,6 +18398,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+330% Melee Damage",
+			DescriptionPlain = "Increases Melee Damage",
 			Icon = "Maul.png",
 			Image = "MaulMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowMeleeDamageMod",
@@ -18533,6 +18418,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+30% Magazine Capacity\r\n-15% Reload Speed",
+			DescriptionPlain = "PvP Only: Increases Magazine Capacity. Reduces Reload Speed",
 			Icon = "MaximumCapacity.png",
 			Image = "MaximumCapacityMod.png",
 			Incompatible = { "Double Tap", "Hydraulic Gauge", "Loose Hatch", "Precision Munition" },
@@ -18554,6 +18440,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "When Aiming:\r\n-60% Fire Rate\r\n+30% Damage",
+			DescriptionPlain = "PvP Only: When Aiming, reduces Fire Rate. Increases Damage",
 			Icon = "MeasuredBurst.png",
 			Image = "MeasuredBurstMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/TiberonLowRoFAiming",
@@ -18572,6 +18459,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "Increased Pistol Ammo recovery.\r\nSquad deals +150% extra Damage against a Marked Enemy",
+			DescriptionPlain = "Increased Pistol Ammo recovery. Squad deals extra Damage against a Marked Enemy (Mecha Set: Companion marks a target; killing it spreads Status Effects to nearby enemies)",
 			Icon = "MechaEmpowered.png",
 			Image = "MechaEmpoweredMod.png",
 			IncompatibilityTags = { "HELMINTH_MOD" },
@@ -18592,6 +18480,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+60% Primary Weapon Status Chance added to Companion\r\n+90% Status Duration",
+			DescriptionPlain = "Adds a portion of Primary Weapon Status Chance to Companion Weapon. Increases Status Duration (Mecha Set: Companion marks a target; killing it spreads Status Effects to nearby enemies)",
 			Icon = "MechaOverdrive.png",
 			Image = "MechaOverdriveMod.png",
 			IncompatibilityTags = { "HELMINTH_MOD" },
@@ -18612,6 +18501,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Killing a Marked Enemy grants +60% Armor for 20s for each enemy within 30m.",
+			DescriptionPlain = "Killing a Marked Enemy grants temporary Armor for each enemy nearby (Mecha Set: Companion marks a target; killing it spreads Status Effects to nearby enemies)",
 			Icon = "MechaPulse.png",
 			Image = "MechaPulseMod.png",
 			IncompatibilityTags = { "HELMINTH_MOD" },
@@ -18631,6 +18521,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Shield Recharge",
+			DescriptionPlain = "Increases Shield Recharge Rate (Mecha Set: Companion marks a target; killing it spreads Status Effects to nearby enemies)",
 			Icon = "MechaRecharge.png",
 			Image = "MechaRechargeMod.png",
 			IncompatibilityTags = { "HELMINTH_MOD" },
@@ -18651,6 +18542,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+12 Companion Health Regen/s\r\n-15s Companion Recovery Time",
+			DescriptionPlain = "Adds Companion Health Regen Per Second. Reduces Companion Recovery Time",
 			Icon = "Medi-PetKit.png",
 			Image = "Medi-PetKitMod.png",
 			IncompatibilityTags = { "SENTINEL_MOD" },
@@ -18670,6 +18562,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Sentinel will occasionally heal its owner, restoring 12% Health over 4s.",
+			DescriptionPlain = "Companion will occasionally heal its owner",
 			Icon = "Medi-Ray.png",
 			Image = "Medi-RayMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/Events/ProjectNightwatch/SentinelHealthRegenPreceptNightwatchMod",
@@ -18688,6 +18581,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Status Damage\r\n+60% Heavy Attack Wind Up Speed",
+			DescriptionPlain = "Increases Status Damage. Increases Heavy Attack Wind Up Speed",
 			Icon = "MeleeElementalist.jpg",
 			Image = "MeleeElementalistMod.png",
 			Incompatible = { "Galvanized Elementalist" },
@@ -18706,6 +18600,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "You lose 6s Melee Combo Duration\r\nSquadmates gain 12s Melee Combo Duration",
+			DescriptionPlain = "You lose 6s Melee Combo Duration. Squadmates gain 12s Melee Combo Duration",
 			Icon = "MeleeGuidance.png",
 			Image = "MeleeGuidanceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Aura/WarframeAuraBladedRestraintMod",
@@ -18723,6 +18618,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+90% Status Chance",
+			DescriptionPlain = "Increases Status Chance",
 			Icon = "MeleeProwess.png",
 			Image = "MeleeProwessMod.png",
 			Incompatible = { "Flawed Melee Prowess" },
@@ -18771,6 +18667,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Shoot Health Orbs to obtain them with +110% extra effect.",
+			DescriptionPlain = "Shoot Health Orbs to obtain them with increased Health Gain",
 			Icon = "MendingShot.png",
 			Image = "MendingShotMod.png",
 			Incompatible = { "Thunderbolt" },
@@ -18792,6 +18689,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Splinter Storm Augment: For each target affected, Splinter Storm heals 15 Health/s.",
+			DescriptionPlain = "Splinter Storm Augment: For each target affected, Splinter Storm heals 15 Health/s",
 			Icon = "MendingSplinters.png",
 			Image = "MendingSplintersMod.png",
 			InternalName = "/Lotus/Powersuits/Glass/GlassShatterAugmentCard",
@@ -18810,6 +18708,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Enables Tennokai.",
+			DescriptionPlain = "Enables Tennokai",
 			Icon = "Mentor'sLegacy.png",
 			Image = "Mentor'sLegacyMod.png",
 			IncompatibilityTags = { "POWER_WEAPON_LITE", "NO_HEAVY_ATTACK" },
@@ -18831,6 +18730,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+45% Critical Damage\r\n+1.2 Punch Through",
+			DescriptionPlain = "Increases Critical Damage. Adds Punch Through",
 			Icon = "MercilessGunfight.jpg",
 			Image = "MercilessGunfightMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/DualStat/CriticalDamagePunchThroughMod",
@@ -18848,6 +18748,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = false,
 			Description = "Merulina Augment: Enemies eliminated during Sea Snares heal 20% of Merulina's health. Upon healing, gain +200% Reload Speed and Fire Rate on Secondary weapons for 20s.",
+			DescriptionPlain = "Merulina Augment: Enemies eliminated during Sea Snares heal Merulina. Upon healing, gain temporary Reload Speed and Fire Rate bonus on Secondary Weapons",
 			Icon = "MerulinaGuardian.png",
 			Image = "MerulinaGuardianMod.png",
 			InternalName = "/Lotus/Powersuits/Yareli/YareliBoardAugmentCard",
@@ -18869,6 +18770,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Peacemaker Augment: Mesa can move at 50% Speed while using Peacemaker.",
+			DescriptionPlain = "Peacemaker Augment: Mesa can move at half Movement Speed while using Peacemaker",
 			Icon = "Mesa'sWaltz.png",
 			Image = "Mesa'sWaltzMod.png",
 			InternalName = "/Lotus/Powersuits/Cowgirl/GunFuPvPAugmentCard",
@@ -18888,6 +18790,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = false,
 			Description = "Mesmer Skin Augment: Revenant receives +50% Mesmer Skin Strength and allies within Affinity Range are granted a maximum of 5 charges.",
+			DescriptionPlain = "Mesmer Skin Augment: Increases Mesmer Skin Ability Strength and allies within Affinity Range are granted a maximum of 5 Mesmer Skin charges",
 			Icon = "MesmerShield.png",
 			Image = "MesmerShieldMod.png",
 			InternalName = "/Lotus/Powersuits/Revenant/RevenantSentientAugmentCard",
@@ -18905,9 +18808,10 @@ local modData = {
 			Type = "Revenant",
 		},
 		["Metal Auger"] = {
-			BaseDrain = 6,
+			BaseDrain = 10,
 			CodexSecret = false,
 			Description = "+2.1 Punch Through",
+			DescriptionPlain = "Adds Punch Through",
 			Icon = "MetalAuger.png",
 			Image = "MetalAugerMod.png",
 			Incompatible = { "Flawed Metal Auger", "Amalgam Argonak Metal Auger" },
@@ -18927,6 +18831,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+250% Armor",
+			DescriptionPlain = "Increases Armor",
 			Icon = "MetalFiber.png",
 			Image = "MetalFiberMod.png",
 			Incompatible = { "Link Fiber" },
@@ -18945,6 +18850,7 @@ local modData = {
 		["Metamorphic Magazine"] = {
 			BaseDrain = 2,
 			Description = "+90% Magazine Capacity\r\n+90% Ammo Maximum\r\nInflicting 20 cumulative attacks on an enemy will petrify them for 5s.",
+			DescriptionPlain = "Increases Magazine Capacity. Increases Ammo Maximum. Inflicting 20 cumulative attacks on an enemy will petrify them temporarily",
 			Image = "MetamorphicMagazineMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveGorgonAugmentMod",
 			Introduced = "32.2",
@@ -18965,6 +18871,7 @@ local modData = {
 			Class = "Naramon",
 			Conclave = false,
 			Description = "Increase Operator Sprint Speed by +30%\r\n+5% bonus for each Mod from a unique School",
+			DescriptionPlain = "Increases Operator Sprint Speed. Increases Sprint Speed bonus for each Mod from a unique School",
 			Icon = "Metem-Erun.jpg",
 			Image = "Metem-ErunMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/SuperSpeedSchools",
@@ -18984,10 +18891,10 @@ local modData = {
 			Class = "Vazarin",
 			Conclave = false,
 			Description = "+30% Operator Health & Shields\r\n+15% bonus for each Mod from a unique School",
+			DescriptionPlain = "Increases Operator Health and Shields. Increases Health and Shield bonus for each Mod from a unique School",
 			Icon = "Metem-Hakh.jpg",
 			Image = "Metem-HakhMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/HealthAndShieldSchools",
-			--Incompatible = { "" },
 			Introduced = "41",
 			Link = "Metem-Hakh",
 			MaxRank = 5,
@@ -19001,7 +18908,8 @@ local modData = {
 		["Meteor Crash"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+90% Impact",
+			Description = "+150% Impact",
+			DescriptionPlain = "Increases Impact Damage",
 			Icon = "MeteorCrash.png",
 			Image = "MeteorCrashMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingDualStatImpactStatusMeleeMod",
@@ -19021,6 +18929,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "20% of Damage converted into Impact",
+			DescriptionPlain = "PvP Only: Portion of Damage is converted into Impact Damage",
 			Icon = "MeteorMunitions.png",
 			Image = "MeteorMunitionsMod.png",
 			Incompatible = { "Impaler Munitions", "Razor Munitions" },
@@ -19040,6 +18949,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+105% Headshot Damage\r\n-45% Bodyshot Damage",
+			DescriptionPlain = "Increases Headshot Damage. Reduces Bodyshot Damage",
 			Icon = "MeticulousAim.png",
 			Image = "MeticulousAimMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -19060,6 +18970,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Mind Control Augment: Controlled target inflicts +1000% Damage and gains +25% Movement and Attack Speed.",
+			DescriptionPlain = "Mind Control Augment: Controlled target inflicts more Damage and gains Movement Speed and Attack Speed",
 			Icon = "MindFreak.png",
 			Image = "MindFreakMod.png",
 			InternalName = "/Lotus/Powersuits/Jade/MindControlAugmentCard",
@@ -19078,6 +18989,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Smeeta Kavat becomes invisible for 9s every 7s while a decoy kavat draws fire. Decoy has a 15% chance to evade damage and blinds nearby enemies on death.",
+			DescriptionPlain = "Smeeta Kavat becomes invisible temporarily while a decoy Kavat draws fire. Decoy has a chance to evade damage and Blinds nearby enemies on death",
 			Icon = "Mischief.png",
 			Image = "MischiefMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowDistractPrecept",
@@ -19095,6 +19007,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+20% to Parkour Velocity\r\n+20% Aim Glide/Wall Latch Duration",
+			DescriptionPlain = "Increases Parkour Velocity. Increases Aim Glide/Wall Latch Duration",
 			Icon = "Mobilize.png",
 			Image = "MobilizeMod.png",
 			Incompatible = {
@@ -19124,6 +19037,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Status Chance",
+			DescriptionPlain = "Increases Status Chance",
 			Icon = "ModifiedMunitions.png",
 			Image = "ModifiedMunitionsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleStatusChanceMod",
@@ -19142,6 +19056,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Blast enemies within 10m, converting 200 Damage into Shields for the Warframe.",
+			DescriptionPlain = "Blast nearby enemies, converting Damage into Shields for the Warframe",
 			Icon = "MolecularConversion.png",
 			Image = "MolecularConversionMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/ShieldVampire",
@@ -19159,6 +19074,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Molecular Prime Augment: Enemies hit by Null Stars are primed. When killed, primed enemies will restore a Null Star charge and have a 100% chance of restoring two.",
+			DescriptionPlain = "Molecular Prime Augment: Enemies hit by Null Stars are primed. When killed, primed enemies will restore two Null Star charges",
 			Icon = "MolecularFission.png",
 			Image = "MolecularFissionMod.png",
 			InternalName = "/Lotus/Powersuits/AntiMatter/MolecularPrimeAugmentCard",
@@ -19177,6 +19093,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+90% Heat",
+			DescriptionPlain = "Increases Heat Damage",
 			Icon = "MoltenImpact.png",
 			Image = "MoltenImpactMod.png",
 			Incompatible = { "Flawed Molten Impact" },
@@ -19197,6 +19114,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "On Kill:\r\n+15 Heal Rate for 10s\r\n-25% from Health Orbs",
+			DescriptionPlain = "PvP Only: On Kill, increases Heal Rate temporarily. Reduces Health Gain from Health Orbs",
 			Icon = "MomentaryPause.png",
 			Image = "MomentaryPauseMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Shotgun/RestoreHealthOnKillMod",
@@ -19214,6 +19132,7 @@ local modData = {
 		["Momentous Bond"] = {
 			BaseDrain = 4,
 			Description = "Killing Eximus enemies grants 120% bonus of a random Elemental Damage to your Companion for 30s and reduces Companion Recovery Time by 18s.",
+			DescriptionPlain = "Killing Eximus enemies grants a random Elemental Damage bonus to your Companion temporarily and reduces Companion Recovery Time",
 			Image = "MomentousBondMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/EximusHunter",
 			Introduced = "34",
@@ -19232,6 +19151,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+20% Ability Strength",
+			DescriptionPlain = "Increases Ability Strength",
 			Icon = "MorphicTransformer.png",
 			Image = "MorphicTransformerMod.png",
 			Incompatible = { "Primed Morphic Transformer" },
@@ -19252,6 +19172,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "At Less than 50 Health:\r\n+60% Damage taken is reflected when Blocking attacks while Channeling for 8s",
+			DescriptionPlain = "PvP Only: At less than 50 Health, Damage is reflected when Blocking attacks while Channeling",
 			Icon = "MortalConduct.png",
 			Image = "MortalConductMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Melee/ChannelingEfficiencyOnLowHealth",
@@ -19270,6 +19191,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Increase range of aerial melee attacks by +2m.",
+			DescriptionPlain = "Increase Melee Range of Aerial Attacks (Motus Set: Grants Knockdown immunity chance while airborne)",
 			Icon = "MotusImpact.png",
 			Image = "MotusImpactMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -19289,6 +19211,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "100% Critical and Status Chance for 4s after landing from a Double or Bullet Jump.",
+			DescriptionPlain = "Grants temporary Critical Chance and Status Chance bonus after landing from a Double or Bullet Jump (Motus Set: Grants Knockdown immunity chance while airborne)",
 			Icon = "MotusSetup.png",
 			Image = "MotusSetupMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Raptor/RaptorModB",
@@ -19308,6 +19231,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Increase Double Jump strength by +200%.",
+			DescriptionPlain = "Increase Double Jump strength (Motus Set: Grants Knockdown immunity chance while airborne)",
 			Icon = "MotusSignal.png",
 			Image = "MotusSignalMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Raptor/RaptorModA",
@@ -19327,6 +19251,7 @@ local modData = {
 			BaseDrain = -2,
 			CompatibilityTags = { "DUAL_KATANAS_STANCE" },
 			Description = "Sharp movements with wide reach.",
+			DescriptionPlain = "Dual Nikanas Stance with sharp movements with wide reach",
 			Image = "Mountain'sEdgeMod.png",
 			InternalName = "/Lotus/Weapons/Tenno/Melee/MeleeTrees/DualKatanaCmbOneMeleeTree",
 			Introduced = "33",
@@ -19345,6 +19270,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Vortex that absorbs incoming fire and detonates, releasing damage.",
+			DescriptionPlain = "Spawns a vortex that absorbs incoming fire and detonates, releasing damage",
 			Icon = "MunitionsVortex.png",
 			Image = "MunitionsVortexMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipAttractorAbilityCard",
@@ -19362,6 +19288,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Shooting Gallery Augment: After 6 kill assists by a player with Shooting Gallery, Mesa's next shot will blind enemies within 12m for 6s.",
+			DescriptionPlain = "Shooting Gallery Augment: After 6 kill assists by a player with Shooting Gallery, Mesa's next shot will Blind nearby enemies",
 			Icon = "MuzzleFlash.png",
 			Image = "MuzzleFlashMod.png",
 			InternalName = "/Lotus/Powersuits/Cowgirl/RussianRouletteAugmentCard",
@@ -19379,6 +19306,7 @@ local modData = {
 		["Mystic Bond"] = {
 			BaseDrain = 4,
 			Description = "After your Companion uses Abilities with cooldowns 5 times, you may cast a Warframe Ability without expending Energy.",
+			DescriptionPlain = "After your Companion uses Abilities with cooldowns 5 times, you may cast a Warframe Ability at no cost",
 			Image = "MysticBondMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/PreyDrive",
 			Introduced = "34",
@@ -19398,6 +19326,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "On Ability Cast:\r\n+90% Status Chance when Aiming for 9s",
+			DescriptionPlain = "On Ability Cast, grants temporary Status Chance when Aiming",
 			Icon = "Nano-Applicator.png",
 			Image = "Nano-ApplicatorMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -19417,6 +19346,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Grenades leave a burning patch on impact.\r\n+30 Final Status Chance",
+			DescriptionPlain = "Grenades now deal Heat Damage and leave a lingering AoE on impact. Increases Final Status Chance",
 			Icon = "NapalmGrenades.png",
 			Image = "NapalmGrenadesMod.png",
 			Incompatible = { "Tether Grenades" },
@@ -19438,6 +19368,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Ensures transmuted mod is of Naramon polarity and eliminates credit cost.",
+			DescriptionPlain = "Guarantees transmuted mod is of Naramon polarity and removes Credit cost",
 			Icon = "NaramonTransmuteCore.png",
 			Image = "NaramonTransmuteCoreMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/TransmuteCores/TacticTransmuteCore",
@@ -19455,6 +19386,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "On Hit:\r\n+30% Accuracy when Aiming for 9s",
+			DescriptionPlain = "On Hit, grants temporary Accuracy when Aiming",
 			Icon = "NarrowBarrel.png",
 			Image = "NarrowBarrelMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -19475,6 +19407,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+99% Ability Duration\r\n-66% Ability Range",
+			DescriptionPlain = "Increases Ability Duration. Reduces Ability Range",
 			Icon = "NarrowMinded.png",
 			Image = "NarrowMindedMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/DualStat/CorruptedDurationRangeWarframe",
@@ -19493,6 +19426,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Improves Casting Speed on Warframe abilities if applicable.\r\n+50% Casting Speed",
+			DescriptionPlain = "Improves Casting Speed on Warframe abilities if applicable. Increases Casting Speed",
 			Icon = "NaturalTalent.png",
 			Image = "NaturalTalentMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarCastingSpeedMod",
@@ -19510,7 +19444,8 @@ local modData = {
 		["Nebula Bore"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+90% Puncture",
+			Description = "+150% Puncture",
+			DescriptionPlain = "Increases Puncture Damage",
 			Icon = "NebulaBore.png",
 			Image = "NebulaBoreMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingDualStatPunctureStatusMeleeMod",
@@ -19529,6 +19464,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "240% Energy spent on abilities is converted to Shields.",
+			DescriptionPlain = "Restore Shields based on Energy spent on Abilities",
 			Icon = "NecramechAugur.png",
 			Image = "NecramechAugurMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechEnergyToOvershieldsMod",
@@ -19547,6 +19483,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Reduced damage by 40% while airborne",
+			DescriptionPlain = "Grants Damage Reduction while airborne",
 			Icon = "NecramechAviator.png",
 			Image = "NecramechAviatorMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechAvatarDamageReductionInAir",
@@ -19565,6 +19502,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+80% Slide Attack Damage",
+			DescriptionPlain = "Increases Slide Attack Damage",
 			Icon = "NecramechBlitz.png",
 			Image = "NecramechBlitzMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechSlideDamageMod",
@@ -19583,6 +19521,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+30% Ability Duration",
+			DescriptionPlain = "Increases Ability Duration",
 			Icon = "NecramechContinuity.png",
 			Image = "NecramechContinuityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechAbilityDurationMod",
@@ -19601,6 +19540,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Shield Recharge\r\n-45% Shield Recharge Delay",
+			DescriptionPlain = "Increases Shield Recharge Rate. Reduces Shield Recharge Delay",
 			Icon = "NecramechDeflection.png",
 			Image = "NecramechDeflectionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechAvatarShieldRechargeRateMod",
@@ -19619,6 +19559,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+60% Hover Efficiency",
+			DescriptionPlain = "Increases Hover Efficiency",
 			Icon = "NecramechDrift.png",
 			Image = "NecramechDriftMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechHoverEfficiencyMod",
@@ -19637,6 +19578,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+30% Engine Efficiency",
+			DescriptionPlain = "Increases Engine Efficiency",
 			Icon = "NecramechEfficiency.png",
 			Image = "NecramechEfficiencyMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechBoostEfficiencyMod",
@@ -19655,6 +19597,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+30m Enemy Radar",
+			DescriptionPlain = "Increases Enemy Radar distance",
 			Icon = "NecramechEnemySense.png",
 			Image = "NecramechEnemySenseMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechAvatarEnemyRadarMod",
@@ -19673,6 +19616,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+100% Energy Max",
+			DescriptionPlain = "Increases Energy Max",
 			Icon = "NecramechFlow.png",
 			Image = "NecramechFlowMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechPowerMaxMod",
@@ -19691,6 +19635,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+60% Slide Efficiency",
+			DescriptionPlain = "Reduces Slide Friction",
 			Icon = "NecramechFriction.png",
 			Image = "NecramechFrictionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechSlideEfficiencyMod",
@@ -19709,6 +19654,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+40% Melee Attack Speed",
+			DescriptionPlain = "Increases Melee Attack Speed",
 			Icon = "NecramechFury.png",
 			Image = "NecramechFuryMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechMeleeSpeedMod",
@@ -19716,7 +19662,7 @@ local modData = {
 			Link = "Necramech Fury",
 			MaxRank = 3,
 			Name = "Necramech Fury",
-			Polarity = "Vazarin",
+			Polarity = "Madurai",
 			Rarity = "Common",
 			Tradable = true,
 			Transmutable = false,
@@ -19727,6 +19673,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+120% Jump Height",
+			DescriptionPlain = "Increases Jump Height",
 			Icon = "NecramechHydraulics.png",
 			Image = "NecramechHydraulicsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechJumpHeightMod",
@@ -19734,7 +19681,7 @@ local modData = {
 			Link = "Necramech Hydraulics",
 			MaxRank = 3,
 			Name = "Necramech Hydraulics",
-			Polarity = "Madurai",
+			Polarity = "Naramon",
 			Rarity = "Uncommon",
 			Tradable = true,
 			Transmutable = false,
@@ -19745,6 +19692,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+30% Ability Strength",
+			DescriptionPlain = "Increases Ability Strength",
 			Icon = "NecramechIntensify.png",
 			Image = "NecramechIntensifyMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechAbilityStrengthMod",
@@ -19763,6 +19711,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Melee Damage",
+			DescriptionPlain = "Increases Melee Damage",
 			Icon = "NecramechPressurePoint.png",
 			Image = "NecramechPressurePointMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechMeleeDamageMod",
@@ -19781,6 +19730,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Convert +15% of Damage on Health to Energy. Without Shields, ally Overguard imitates Health.",
+			DescriptionPlain = "Convert Damage on Health to Energy. Without Shields, ally Overguard imitates Health",
 			Icon = "NecramechRage.png",
 			Image = "NecramechRageMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechAvatarDamageToEnergyMod",
@@ -19799,6 +19749,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+1 Melee Range",
+			DescriptionPlain = "Increases Melee Range",
 			Icon = "NecramechReach.png",
 			Image = "NecramechReachMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechMeleeRangeMod",
@@ -19817,6 +19768,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Electrifies enemies within 20m for 3s and dealing 300 Electricity Damage when shields are depleted.\r\n10s cooldown.",
+			DescriptionPlain = "Electrifies nearby enemies and deals 300 Electricity Damage when Shields are depleted",
 			Icon = "NecramechRebuke.png",
 			Image = "NecramechRebukeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechReflectOnShieldBreakMod",
@@ -19834,6 +19786,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+100% Shield Capacity",
+			DescriptionPlain = "Increases Shield Capacity",
 			Icon = "NecramechRedirection.png",
 			Image = "NecramechRedirectionMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechShieldMaxMod",
@@ -19852,6 +19805,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+20% Engine Replenish",
+			DescriptionPlain = "Increases Engine Replenish rate",
 			Icon = "NecramechRefuel.png",
 			Image = "NecramechRefuelMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechBoostRechargeMod",
@@ -19870,6 +19824,7 @@ local modData = {
 			BaseDrain = 10,
 			CodexSecret = false,
 			Description = "Restore 10% Health/s over 3s when Health drops below 20%. 15s Cooldown.",
+			DescriptionPlain = "Restore Health over time when Health drops below a threshold",
 			Icon = "NecramechRepair.png",
 			Image = "NecramechRepairMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechRegenOnLowHealthMod",
@@ -19887,6 +19842,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+45% Slam Attack Damage",
+			DescriptionPlain = "Increases Slam Attack Damage",
 			Icon = "NecramechSeismicWave.png",
 			Image = "NecramechSeismicWaveMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechSlamDamageMod",
@@ -19905,6 +19861,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+60% Slide",
+			DescriptionPlain = "Increases Slide distance",
 			Icon = "NecramechSlipstream.png",
 			Image = "NecramechSlipstreamMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechSlideSpeedMod",
@@ -19923,6 +19880,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+100% Armor",
+			DescriptionPlain = "Increases Armor",
 			Icon = "NecramechSteelFiber.png",
 			Image = "NecramechSteelFiberMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechArmourMaxMod",
@@ -19941,6 +19899,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+30% Ability Efficiency",
+			DescriptionPlain = "Increases Ability Efficiency",
 			Icon = "NecramechStreamline.png",
 			Image = "NecramechStreamlineMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechAbilityEfficiencyMod",
@@ -19959,6 +19918,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+45% Ability Range",
+			DescriptionPlain = "Increases Ability Range",
 			Icon = "NecramechStretch.png",
 			Image = "NecramechStretchMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechAbilityRangeMod",
@@ -19977,6 +19937,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+100% Engine Max",
+			DescriptionPlain = "Increases Engine Max",
 			Icon = "NecramechThrusters.png",
 			Image = "NecramechThrustersMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechBoostMaxMod",
@@ -19995,6 +19956,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+100% Health",
+			DescriptionPlain = "Increases Health",
 			Icon = "NecramechVitality.png",
 			Image = "NecramechVitalityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Necromech/NecromechHealthMaxMod",
@@ -20013,6 +19975,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Reloading drains up to half your Health based on ammo created, increasing Critical Chance and Critical Damage by +20% for every 20 Health drained. Capped at 360%.",
+			DescriptionPlain = "Reloading drains up to half your Health based on Ammo created, increasing Critical Chance and Critical Damage for every 20 Health drained",
 			Icon = "NecrophagicVigor.jpg",
 			Image = "NecrophagicVigorMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveHemaAugmentMod",
@@ -20030,7 +19993,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Sentinel prevents Status Effects from applying to its owner once every 5s.",
-
+			DescriptionPlain = "Sentinel prevents Status Effects from applying to its owner once every 5s",
 			Icon = "Negate.png",
 			Image = "NegateMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/ProcAbsorb",
@@ -20047,6 +20010,7 @@ local modData = {
 		["Negation Armor"] = {
 			BaseDrain = 6,
 			Description = "Scarab Shell Augment: When Inaros takes fatal damage, he consumes Scarab Shell to heal with a brief invulnerability that ends with a deadly Slash Status Effect. Cooldown 30s.",
+			DescriptionPlain = "Scarab Shell Augment: When Inaros takes fatal damage, he consumes Scarab Shell to heal with a brief Invulnerability that ends with a Slash Status Effect that deals 20% Max Health per second",
 			Image = "NegationArmorMod.png",
 			InternalName = "/Lotus/Powersuits/Sandman/SandmanSwarmAugmentCard",
 			Introduced = "35.5",
@@ -20066,6 +20030,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Scarab Swarm Augment: Scarab Armor protects Inaros from Status Effects, consuming 3% Bonus Armor for each effect resisted.",
+			DescriptionPlain = "Scarab Swarm Augment: Scarab Armor protects Inaros from Status Effects, consuming Bonus Armor for each Status Effect resisted",
 			Icon = "NegationSwarm.png",
 			Image = "NegationSwarmMod.png",
 			InternalName = "/Lotus/Powersuits/Sandman/SandmanSwarmAugmentCard",
@@ -20085,6 +20050,7 @@ local modData = {
 			Class = "Requiem",
 			CodexSecret = false,
 			Description = "Carrion hordes trill their profane\r\n\r\nAccord with eldritch plans",
+			DescriptionPlain = "Used to defeat a Kuva Lich or Sister of Parvos",
 			Icon = "Netra.png",
 			Image = "NetraMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Immortal/ImmortalSevenMod",
@@ -20103,6 +20069,7 @@ local modData = {
 			BaseDrain = 10,
 			CodexSecret = false,
 			Description = "Alternate Fire increases Ability Efficiency by 4% for 20s for each enemy hit. Stacks up to 15 times.",
+			DescriptionPlain = "Alternate Fire temporarily increases Ability Efficiency for each enemy hit",
 			Icon = "NetraInvocation.png",
 			Image = "NetraInvocationMod.png",
 			Incompatible = { "Ris Invocation", "Vome Invocation", "Xata Invocation" },
@@ -20122,6 +20089,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "The kubrow roars, causing enemies within 10m to stumble and drop their weapons.",
+			DescriptionPlain = "The Kubrow roars, causing nearby enemies to stumble and drop their weapons",
 			Icon = "Neutralize.png",
 			Image = "NeutralizeMod.png",
 			InternalName = "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowDisarmPrecept",
@@ -20139,6 +20107,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Each Miter blade has a +90% chance to immediately destroy a Nullifier field.\r\n+1 'Justice'",
+			DescriptionPlain = "Each Miter blade has a chance to immediately destroy a Nullifier field. Grants Syndicate Radial Effect",
 			Icon = "NeutralizingJustice.png",
 			Image = "NeutralizingJusticeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Syndicate/MiterMod",
@@ -20158,6 +20127,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Null Star Augment: Particles deal 240 Heat Damage with guaranteed Status effect in 8m. On recast, remaining particles seek out enemies with doubled search radius.",
+			DescriptionPlain = "Null Star Augment: Particles deal Heat Damage with guaranteed Heat Status effect. On recast, remaining particles seek out enemies with doubled search radius",
 			Icon = "NeutronStar.png",
 			Image = "NeutronStarMod.png",
 			InternalName = "/Lotus/Powersuits/AntiMatter/NullStarAugmentCard",
@@ -20177,6 +20147,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "On Hit:\r\nReveals target on Minimap for +6s.",
+			DescriptionPlain = "PvP Only: On Hit, temporary reveal target on Minimap",
 			Icon = "NightStalker.png",
 			Image = "NightStalkerMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Pistol/MarkTargetPistolMod",
@@ -20195,6 +20166,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Rockets disperse napalm, inflicting 30% damage over 6s across 90% of the explosion area.",
+			DescriptionPlain = "In impact, rockets spawn a lingering AoE that deals Heat Damage over Time",
 			Icon = "NightwatchNapalm.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
 			Image = "NightwatchNapalmMod.png",
@@ -20216,6 +20188,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+15% to Parkour Velocity\r\n+15% Aim Glide/Wall Latch Duration",
+			DescriptionPlain = "Increases Parkour Velocity. Increases Aim Glide and Wall Latch Duration (Nira Set: Increases Slam Attack Damage)",
 			Icon = "Nira'sAnguish.png",
 			Image = "Nira'sAnguishMod.png",
 			Incompatible = { "Amar's Anguish", "Boreal's Anguish" },
@@ -20240,6 +20213,7 @@ local modData = {
 			CompatibilityTags = { "WHIPS_STANCE" },
 			Conclave = false,
 			Description = "+90% Melee Damage\r\n+60% Status Chance",
+			DescriptionPlain = "Increases Melee Damage. Increases Status Chance (Nira Set: Increases Slam Attack Damage)",
 			Icon = "Nira'sContempt.png",
 			Image = "Nira'sContemptMod.png",
 			IncompatibilityTags = { "POWER_WEAPON" },
@@ -20263,6 +20237,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "+35% Health\r\n+15% Ability Duration",
+			DescriptionPlain = "Increases Health. Increases Ability Duration (Nira Set: Increases Slam Attack Damage)",
 			Icon = "Nira'sHatred.png",
 			Image = "Nira'sHatredMod.png",
 			Incompatible = { "Amar's Hatred", "Boreal's Hatred" },
@@ -20285,6 +20260,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+30% K-Drive Boost Speed",
+			DescriptionPlain = "Increases K-Drive Boost Speed",
 			Icon = "NitroBoost.png",
 			Image = "NitroBoostMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Hoverboard/HBSprintSpeedMod",
@@ -20304,6 +20280,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "+10% Mobility\r\n0 Energy Rate",
+			DescriptionPlain = "PvP Only: Increases Mobility. Set Energy Rate to 0",
 			Icon = "NoCurrentLeap.png",
 			Image = "NoCurrentLeapMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/MoreBulletJumpLessEnergy",
@@ -20322,7 +20299,8 @@ local modData = {
 		["No Return"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+90% Puncture",
+			Description = "+150% Puncture",
+			DescriptionPlain = "Increases Puncture Damage",
 			Icon = "NoReturn.png",
 			Image = "NoReturnMod.png",
 			Incompatible = { "Flawed No Return" },
@@ -20344,6 +20322,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Heavy Blade Stance",
 			Icon = "NobleCadence.png",
 			Image = "NobleCadenceMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPHeavyBladeStanceOne",
@@ -20361,6 +20340,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Noctua Augment: Alternate Fire releases Paragrimms that swarm 8m around the point of aim for 15s, silencing enemies and stealing their Energy for allies.",
+			DescriptionPlain = "Noctua Augment: Alternate Fire releases Paragrimms that swarm around the reticle temporarily, silencing enemies and stealing their Energy for allies",
 			Icon = "NoctuaSwarm.jpg",
 			Image = "NoctuaSwarmMod.png",
 			InternalName = "/Lotus/Powersuits/Pagemaster/PagemasterBookAugment1Card",
@@ -20379,6 +20359,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+90% Cold",
+			DescriptionPlain = "Increases Cold Damage",
 			Icon = "NorthWind.png",
 			Image = "NorthWindMod.png",
 			Incompatible = { "Flawed North Wind" },
@@ -20399,6 +20380,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = false,
 			Description = "The Hound utilizes the same Aura and Abilities as an Eximus enemy for 60s, while stripping its Overguard by 50%.",
+			DescriptionPlain = "The Hound temporarily uses the same Aura and Abilities as an Eximus enemy, while stripping its Overguard by half",
 			Icon = "NullAudit.png",
 			Image = "NullAuditMod.png",
 			Incompatible = { "Repo Audit", "Equilibrium Audit" },
@@ -20420,6 +20402,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Every 3m traversed by Wall Running regenerates +40 Health over 4s. This effect can stack up to 3x.",
+			DescriptionPlain = "Wall Running regenerates Health",
 			Icon = "Odomedic.png",
 			Image = "OdomedicMod.png",
 			InternalName = "/Lotus/Types/Sentinels/SentinelPrecepts/HealBot",
@@ -20437,6 +20420,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Omikuji Augment: Reduce Omikuji's Cooldown by 4s when you kill an enemy with the weapon affected by Koumei's Passive.",
+			DescriptionPlain = "Omikuji Augment: Reduce Omikuji's cooldown when you kill an enemy with the weapon affected by Koumei's Passive",
 			Icon = "Omikuji'sFortune.jpg",
 			Image = "Omikuji'sFortuneMod.png",
 			InternalName = "/Lotus/Powersuits/Koumei/KoumeiFortuneAugmentCard",
@@ -20456,6 +20440,7 @@ local modData = {
 			Class = "Naramon",
 			Conclave = false,
 			Description = "+60% Amp Critical Chance\r\n+10% Amp Critical Damage for each Zenurik School Mod",
+			DescriptionPlain = "Increases Amp Critical Chance. Adds Amp Critical Damage bonus for each Zenurik School Mod",
 			Icon = "Omn-Evi.jpg",
 			Image = "Omn-EviMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Antiques/CritChanceSchool",
@@ -20474,6 +20459,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "+15% Turret Damage while 100% Hull\r\n20% chance to Reflect 25% Damage while over 80% Shields\r\n+6% Battle Mod Efficiency",
+			DescriptionPlain = "Increases Turret Damage while Hull is full. Adds chance to reflect Damage when Shields are above a threshold. Increases Battle Mod Efficiency",
 			Icon = "OnslaughtMatrix.png",
 			Image = "OnslaughtMatrixMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Gunnery/VidarOffensiveMatrix",
@@ -20491,6 +20477,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Enables Tennokai. Increases opportunity window to 4.0s and melee range by 3m for Tennokai attacks.",
+			DescriptionPlain = "Enables Tennokai. Increases Opportunity window to 4.0s and increases Melee Range for Tennokai attacks",
 			Icon = "Opportunity'sReach.png",
 			Image = "Opportunity'sReachMod.png",
 			IncompatibilityTags = { "POWER_WEAPON_LITE", "NO_HEAVY_ATTACK" },
@@ -20511,6 +20498,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Ordnance weapons have a +60% chance to not consume Munitions",
+			DescriptionPlain = "Ordnance Weapons have a chance to not consume Munitions",
 			Icon = "OrdnanceCheapShot.png",
 			Image = "OrdnanceCheapShotMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanFreeOrdnanceAmmo",
@@ -20528,6 +20516,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Ordnance Projectile Speed",
+			DescriptionPlain = "Increases Ordnance Projectile Speed",
 			Icon = "OrdnanceVelocity.png",
 			Image = "OrdnanceVelocityMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanOrdnanceSpeed",
@@ -20545,6 +20534,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "Petrify Augment: Petrified enemies are scanned into the Codex and have a 25% chance to drop additional loot when killed.",
+			DescriptionPlain = "Petrify Augment: Petrified enemies are scanned into the Codex and have a chance to drop additional loot when killed",
 			Icon = "OreGaze.png",
 			Image = "OreGazeMod.png",
 			InternalName = "/Lotus/Powersuits/Brawler/BrawlerGazeAugmentCard",
@@ -20563,6 +20553,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Critical Damage",
+			DescriptionPlain = "Increases Critical Damage",
 			Icon = "OrganShatter.png",
 			IconsFoil = { "AtragraphOrganShatter.png", "AtragraphOrganShatter_Opaque.png" },
 			Image = "OrganShatterMod.png",
@@ -20583,6 +20574,7 @@ local modData = {
 			BaseDrain = -2,
 			CodexSecret = false,
 			Description = "+22.5% Forge Capacity\r\n-15% Forge Cooldown\r\n+15% Elemental Resistance\r\n+18% Turret Heat Capacity",
+			DescriptionPlain = "Increases Forge Capacity. Reduces Forge Cooldown. Increases Elemental Damage Resistance. Increases Turret Heat Capacity",
 			Icon = "OrgoneTuningMatrix.png",
 			Image = "OrgoneTuningMatrixMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Engineering/LavanEngineerMatrix",
@@ -20601,6 +20593,7 @@ local modData = {
 			Class = "Requiem",
 			CodexSecret = false,
 			Description = "Through endless faces, countless forms, a multitude unfolds.\r\n\r\n(Mimics any Requiem Mod)",
+			DescriptionPlain = "Used to defeat a Kuva Lich or Sister of Parvos",
 			Icon = "Oull.png",
 			Image = "OullMod.gif",
 			InternalName = "/Lotus/Upgrades/Mods/Immortal/ImmortalWildcardMod",
@@ -20619,6 +20612,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Blinds enemies within 18m on Mercy Kill",
+			DescriptionPlain = "Blinds nearby enemies on Mercy Kill",
 			Icon = "OutOfSight.png",
 			Image = "OutOfSightMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionBlindMod",
@@ -20637,6 +20631,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Exposes enemies at maximum Energy Capacity within 30m.",
+			DescriptionPlain = "PvP Only: Reveals nearby enemies at maximum Energy Capacity on Minimap",
 			Icon = "OverchargeDetectors.png",
 			Image = "OverchargeDetectorsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/EffectOnFullEnergyMod",
@@ -20657,6 +20652,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "On Respawn:\r\nConverts up to 50 Energy to Overshields at a rate of 100%.",
+			DescriptionPlain = "PvP Only: On Respawn, converts up to 50 Energy to Overshields",
 			Icon = "Overcharged.png",
 			Image = "OverchargedMod.png",
 			IncompatibilityTags = { "SANDMAN" },
@@ -20676,6 +20672,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+90% Ability Range\r\n-60% Ability Strength",
+			DescriptionPlain = "Increases Ability Range. Reduces Ability Strength",
 			Icon = "Overextended.png",
 			Image = "OverextendedMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/DualStat/CorruptedRangePowerWarframe",
@@ -20694,6 +20691,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+180% Weak Point Damage\r\n+60% Toxin",
+			DescriptionPlain = "Increases Weak Point Damage. Adds Toxin Damage",
 			Icon = "Overkill.jpg",
 			Image = "OverkillMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunWeakpointDamageMod",
@@ -20712,6 +20710,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+50% Maximum Ordnance Munitions",
+			DescriptionPlain = "Increases Maximum Ordnance Munitions",
 			Icon = "Overloader.png",
 			Image = "OverloaderMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanMaxOrdnanceMunitions",
@@ -20729,6 +20728,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "Rifle kills add 120% Falloff Distance and decrease Spread for next attack with Buckshot. Buckshot kills restore 50% of the current Magazine.",
+			DescriptionPlain = "Rifle kills add increased Falloff Distance and decrease Spread for next attack with Buckshot. Buckshot kills restore half of the current Magazine",
 			Icon = "OverpressuredRounds.jpg",
 			Image = "OverpressuredRoundsMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveLasGooAKAugmentMod",
@@ -20747,6 +20747,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "-60% Zoom while Aim Gliding",
+			DescriptionPlain = "PvP Only: Reduces Zoom while Aim Gliding",
 			Icon = "Overview.png",
 			Image = "OverviewMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Rifle/HigherAirAimFoVRifleMod",
@@ -20970,6 +20971,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+90% Aim Glide/Wall Latch Duration",
+			DescriptionPlain = "Increases Aim Glide and Wall Latch Duration",
 			Icon = "Patagium.png",
 			Image = "PatagiumMod.png",
 			Incompatible = {
@@ -21277,7 +21279,7 @@ local modData = {
 		["Piercing Caliber"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
-			Description = "+120% Puncture",
+			Description = "+180% Puncture\r\nIncrease max stacks of Puncture Status by +1",
 			Icon = "PiercingCaliber.png",
 			Image = "PiercingCaliberMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponEventPunctureDamageMod",
@@ -21312,9 +21314,9 @@ local modData = {
 			Type = "Daggers" 
 		},
 		["Piercing Hit"] = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
-			Description = "+90% Puncture",
+			Description = "+150% Puncture",
 			Icon = "PiercingHit.png",
 			Image = "PiercingHitMod.png",
 			Incompatible = { "Flawed Piercing Hit" },
@@ -21369,7 +21371,8 @@ local modData = {
 		["Piercing Step"] = {
 			BaseDrain = 4,
 			CodexSecret = false,
-			Description = "+18% to Bullet Jump\r\n+18% Aim Glide/Wall Latch Duration\r\n+60% Puncture on Bullet Jump",
+			Description = "+18% to Parkour Velocity\r\n+18% Aim Glide/Wall Latch Duration\r\n+60% Puncture on Bullet Jump",
+			DescriptionPlain = "Increases Bullet Jump distance. Increases Aim Glide/Wall Latch Duration. Adds Puncture Damage on Bullet Jump",
 			Icon = "PiercingStep.png",
 			Image = "PiercingStepMod.png",
 			Incompatible = {
@@ -21664,7 +21667,7 @@ local modData = {
 			UpgradeTypes = { "WEAPON_DAMAGE_AMOUNT" }
 		},
 		["Point Strike"] = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+150% Critical Chance",
 			Icon = "PointStrike.png",
@@ -22529,7 +22532,7 @@ local modData = {
 			Description = "On Reload From Empty:\r\n+220% Damage for 16.5s",
 			Image = "PrimedDeadlyEfficiencyMod.png",
 			Incompatible = { "Deadly Efficiency" },
-			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/PrimedArchwingDamageAfterReloadMod",
+			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/PrimedArchwingDamageOnReloadMod",
 			Introduced = "36.0.4",
 			CodexSecret = false,
 			Link = "Primed Deadly Efficiency",
@@ -22812,7 +22815,7 @@ local modData = {
 		["Primed Heavy Trauma"] = {
 			BaseDrain = 2,
 			CodexSecret = true,
-			Description = "+165% Impact",
+			Description = "+275% Impact",
 			Icon = "HeavyTrauma.png",
 			Image = "PrimedHeavyTraumaMod.png",
 			Incompatible = { "Heavy Trauma", "Flawed Heavy Trauma" },
@@ -23046,7 +23049,7 @@ local modData = {
 			Icon = "Redirection.png",
 			Image = "PrimedRedirectionMod.png",
 			Incompatible = { "Redirection", "Flawed Redirection" },
-			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarShieldMaxModExpert",
+			InternalName = "/Lotus/Upgrades/Mods/Warframe/Expert/AvatarShieldMaxModExpert",
 			Introduced = "35",
 			Link = "Primed Redirection",
 			MaxRank = 10,
@@ -23316,7 +23319,7 @@ local modData = {
 			Icon = "SteadyHands.png",
 			Image = "PrimedSteadyHandsMod.png",
 			Incompatible = { "Steady Hands" },
-			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponRecoilReductionModExpert",
+			InternalName = "/Lotus/Upgrades/Mods/Pistol/Expert/WeaponRecoilReductionModExpert",
 			Introduced = "38.5.7",
 			IsExilus = true,
 			Link = "Primed Steady Hands",
@@ -23726,7 +23729,7 @@ local modData = {
 		Pummel = {
 			BaseDrain = 6,
 			CodexSecret = false,
-			Description = "+120% Impact",
+			Description = "+180% Impact\r\n+60% Damage",
 			Icon = "Pummel.png",
 			Image = "PummelMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponEventPistolImpactDamageMod",
@@ -23825,6 +23828,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "Fighting form devised for Conclave.",
+			DescriptionPlain = "PvP Only: Fists Stance",
 			Icon = "QuakingHand.png",
 			Image = "QuakingHandMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPFistStanceOne",
@@ -23841,7 +23845,8 @@ local modData = {
 		["Quasar Drill"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+90% Puncture",
+			Description = "+150% Puncture",
+			DescriptionPlain = "Increases Puncture Damage",
 			Icon = "QuasarDrill.png",
 			Image = "QuasarDrillMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingDualStatPunctureStatusMod",
@@ -23861,6 +23866,7 @@ local modData = {
 			CodexSecret = false,
 			Conclave = true,
 			Description = "-20% Shield Recharge Delay\r\n-20 Shield Capacity",
+			DescriptionPlain = "PvP Only: Reduces Shield Recharge Delay. Reduces Shield Capacity",
 			Icon = "QuickCharge.png",
 			Image = "QuickChargeMod.png",
 			IncompatibilityTags = { "SANDMAN" },
@@ -23881,6 +23887,7 @@ local modData = {
 			Class = "Potency",
 			CodexSecret = false,
 			Description = "Gain 10% Disinfection and 10% chance to drop a Live Heartcell ",
+			DescriptionPlain = "Gain Disinfection and chance to drop a Live Heartcell",
 			Icon = "QuickCorrect.jpg",
 			Image = "QuickCorrectMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusSmallOnSingleUseMod",
@@ -23899,6 +23906,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Gain invulnerability for 5s mounting a K-drive, but will expire early upon dismounting. ",
+			DescriptionPlain = "Gain temporary Invulnerability when mounting a K-Drive",
 			Icon = "QuickEscape.png",
 			Image = "QuickEscapeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Hoverboard/HBEscapePlanMod",
@@ -23916,6 +23924,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+100% Reload Speed",
+			DescriptionPlain = "Increases Reload Speed",
 			Icon = "QuickReload.png",
 			Image = "QuickReloadMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleReloadSpeedMod",
@@ -23934,6 +23943,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "-4 Bounce",
+			DescriptionPlain = "Reduces Bounce count",
 			Icon = "QuickReturn.png",
 			Image = "QuickReturnMod.png",
 			Incompatible = { "Volatile Quick Return", "Volatile Rebound", "Rebound" },
@@ -23953,6 +23963,7 @@ local modData = {
 			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "Drains Energy to stop Lethal Damage with 240% Efficiency.",
+			DescriptionPlain = "Drains Energy to stop Lethal Damage",
 			Icon = "QuickThinking.png",
 			Image = "QuickThinkingMod.png",
 			Incompatible = { "Flawed Quick Thinking" },
@@ -23972,6 +23983,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "+48% Reload Speed",
+			DescriptionPlain = "Increases Reload Speed",
 			Icon = "Quickdraw.png",
 			Image = "QuickdrawMod.png",
 			Incompatible = { "Primed Quickdraw", "Flawed Quickdraw" },
@@ -23991,6 +24003,7 @@ local modData = {
 			BaseDrain = 6,
 			CodexSecret = false,
 			Description = "+40% Attack Speed\r\n+20% Combo Count Chance",
+			DescriptionPlain = "Increases Attack Speed. Increases Combo Count Chance",
 			Icon = "Quickening.png",
 			Image = "QuickeningMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -24010,6 +24023,7 @@ local modData = {
 			BaseDrain = 2,
 			CodexSecret = false,
 			Description = "-75% Ordnance Lock-On Time",
+			DescriptionPlain = "Reduces Ordnance Lock-On Time",
 			Icon = "Quicklock.png",
 			Image = "QuicklockMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanFastOrdnanceLock",
@@ -24087,7 +24101,7 @@ local modData = {
 			InternalName = "/Lotus/Upgrades/Mods/Warframe/AvatarDamageToEnergyMod",
 			Introduced = "8",
 			Link = "Rage",
-			MaxRank = 5,
+			MaxRank = 3,
 			Name = "Rage",
 			Polarity = "Madurai",
 			Rarity = "Rare",
@@ -24187,7 +24201,7 @@ local modData = {
 			UpgradeTypes = { "AVATAR_PROC_TIME" }
 		},
 		Ravage = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+60% Critical Damage",
 			Icon = "Ravage.png",
@@ -24265,7 +24279,7 @@ local modData = {
 		["Razor Shot"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+90% Slash",
+			Description = "+150% Slash",
 			Icon = "RazorShot.png",
 			Image = "RazorShotMod.png",
 			Incompatible = { "Flawed Razor Shot" },
@@ -24327,7 +24341,7 @@ local modData = {
 			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponMeleeRangeIncMod",
 			Introduced = "8",
 			Link = "Reach",
-			MaxRank = 5,
+			MaxRank = 3,
 			Name = "Reach",
 			Polarity = "Madurai",
 			Rarity = "Common",
@@ -24839,7 +24853,7 @@ local modData = {
 		["Rending Strike"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
-			Description = "+60% Slash\r\n+80% Puncture",
+			Description = "+90% Slash\r\n+110% Puncture",
 			Icon = "RendingStrike.png",
 			Image = "RendingStrikeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Melee/DualStat/RendingStrikeMod",
@@ -24857,7 +24871,8 @@ local modData = {
 		["Rending Turn"] = {
 			BaseDrain = 4,
 			CodexSecret = false,
-			Description = "+18% to Bullet Jump\r\n+18% Aim Glide/Wall Latch Duration\r\n+60% Slash on Bullet Jump",
+			Description = "+18% to Parkour Velocity\r\n+18% Aim Glide/Wall Latch Duration\r\n+60% Slash on Bullet Jump",
+			DescriptionPlain = "Increases Bullet Jump distance. Increases Aim Glide/Wall Latch Duration. Adds Slash Damage on Bullet Jump",
 			Icon = "RendingTurn.png",
 			Image = "RendingTurnMod.png",
 			Incompatible = {
@@ -25034,7 +25049,7 @@ local modData = {
 		Resonance = {
 			BaseDrain = 6,
 			CodexSecret = false,
-			Description = "Sonar Augment: Killing an enemy by shooting their weak spot will trigger another Sonar for 100% of remaining duration.",
+			Description = "Sonar Augment: Killing an enemy by shooting their Sonar's weak point will trigger another Sonar for 100% of its duration.",
 			Icon = "Resonance.png",
 			Image = "ResonanceMod.png",
 			InternalName = "/Lotus/Powersuits/Banshee/SonarAugmentCard",
@@ -25286,7 +25301,7 @@ local modData = {
 			UpgradeTypes = { "WEAPON_DAMAGE_AMOUNT" }
 		},
 		["Rifle Aptitude"] = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Status Chance",
 			Icon = "RifleAptitude.png",
@@ -25725,9 +25740,9 @@ local modData = {
 			UpgradeTypes = { "AVATAR_SPRINT_SPEED" }
 		},
 		Rupture = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
-			Description = "+90% Impact",
+			Description = "+150% Impact",
 			Icon = "Rupture.png",
 			Image = "RuptureMod.png",
 			Incompatible = { "Flawed Rupture" },
@@ -25971,9 +25986,9 @@ local modData = {
 			Type = "Loki" 
 		},
 		["Sawtooth Clip"] = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
-			Description = "+90% Slash",
+			Description = "+150% Slash",
 			Icon = "SawtoothClip.png",
 			Image = "SawtoothClipMod.png",
 			Incompatible = { "Flawed Sawtooth Clip" },
@@ -26011,7 +26026,7 @@ local modData = {
 		["Saxum Spittle"] = {
 			BaseDrain = 4,
 			CodexSecret = false,
-			Description = "+90% Impact\r\n+60% Status Chance",
+			Description = "+120% Impact\r\n+60% Status Chance",
 			Icon = "SaxumSpittle.png",
 			Image = "SaxumSpittleMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Sets/Femur/FemurSpittleMod",
@@ -26030,7 +26045,7 @@ local modData = {
 		["Saxum Thorax"] = {
 			BaseDrain = 4,
 			CodexSecret = false,
-			Description = "+90% Impact\r\n+60% Status Chance",
+			Description = "+120% Impact\r\n+60% Status Chance",
 			Icon = "SaxumThorax.png",
 			Image = "SaxumThoraxMod.png",
 			IncompatibilityTags = { "SENTINEL_WEAPON", "HOUND_WEAPON" },
@@ -26283,7 +26298,7 @@ local modData = {
 			Type = "MOA" 
 		},
 		Seeker = {
-			BaseDrain = 4,
+			BaseDrain = 10,
 			CodexSecret = false,
 			Description = "+2.1 Punch Through",
 			Icon = "Seeker.png",
@@ -26319,7 +26334,7 @@ local modData = {
 			Type = "Railjack (Battle, Slot 3)" 
 		},
 		["Seeking Force"] = {
-			BaseDrain = 6,
+			BaseDrain = 10,
 			CodexSecret = false,
 			Description = "+2.1 Punch Through",
 			Icon = "SeekingForce.png",
@@ -26486,10 +26501,10 @@ local modData = {
 	    ["Sensate Barrel"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
-			Description = "+90% Tau Damage",
+			Description = "+120% Tau Damage",
 			Icon = "SensateBarrel.png",
 			Image = "SensateBarrelMod.png",
-			InternalName = "",
+			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingWeaponTauDamageMod",
 			Introduced = "45",
 			Link = "Sensate Barrel",
 			MaxRank = 5,
@@ -26502,12 +26517,12 @@ local modData = {
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
 		},
 		["Sensate Claws"] = {
-			BaseDrain = 6,
+			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Tau Damage",
 			Icon = "SensateClaws.png",
 			Image = "SensateClawsMod.png",
-			InternalName = "",
+			InternalName = "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowTauMod",
 			Introduced = "45",
 			Link = "Sensate Claws",
 			MaxRank = 5,
@@ -26522,10 +26537,10 @@ local modData = {
 	    ["Sensate Edge"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
-			Description = "+90% Tau Damage",
+			Description = "+120% Tau Damage",
 			Icon = "SensateEdge.png",
 			Image = "SensateEdgeMod.png",
-			InternalName = "",
+			InternalName = "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponTauDamageMod",
 			Introduced = "45",
 			Link = "Sensate Edge",
 			MaxRank = 5,
@@ -26543,7 +26558,7 @@ local modData = {
 			Description = "+90% Tau Damage",
 			Icon = "SensateRounds.png",
 			Image = "SensateRoundsMod.png",
-			InternalName = "",
+			InternalName = "/Lotus/Upgrades/Mods/Rifle/WeaponTauDamageMod",
 			Introduced = "45",
 			Link = "Sensate Rounds",
 			MaxRank = 5,
@@ -26561,7 +26576,7 @@ local modData = {
 			Description = "+90% Tau Damage",
 			Icon = "SensateShell.png",
 			Image = "SensateShellMod.png",
-			InternalName = "",
+			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponTauDamageMod",
 			Introduced = "45",
 			Link = "Sensate Shell",
 			MaxRank = 5,
@@ -26579,7 +26594,7 @@ local modData = {
 			Description = "+90% Tau Damage",
 			Icon = "SensateShot.png",
 			Image = "SensateShotMod.png",
-			InternalName = "",
+			InternalName = "/Lotus/Upgrades/Mods/Pistol/WeaponTauDamageMod",
 			Introduced = "45",
 			Link = "Sensate Shot",
 			MaxRank = 5,
@@ -26597,7 +26612,7 @@ local modData = {
 			Description = "+90% Tau Damage",
 			Icon = "SensateStrike.png",
 			Image = "SensateStrikeMod.png",
-			InternalName = "",
+			InternalName = "/Lotus/Upgrades/Mods/Melee/WeaponTauDamageMod",
 			Introduced = "45",
 			Link = "Sensate Strike",
 			MaxRank = 5,
@@ -27514,7 +27529,7 @@ local modData = {
 			Type = "Shotgun" 
 		},
 		["Shotgun Savvy"] = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+90% Status Chance",
 			Icon = "ShotgunSavvy.png",
@@ -27629,9 +27644,9 @@ local modData = {
 			UpgradeTypes = { "WEAPON_DAMAGE_TYPE_BIAS" }
 		},
 		Shredder = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
-			Description = "+90% Slash",
+			Description = "+150% Slash",
 			Icon = "Shredder.png",
 			Image = "ShredderMod.png",
 			Incompatible = { "Flawed Shredder" },
@@ -28323,7 +28338,7 @@ local modData = {
 			Type = "Dual Daggers" 
 		},
 		["Split Chamber"] = {
-			BaseDrain = 4,
+			BaseDrain = 10,
 			CodexSecret = false,
 			Description = "+90% Multishot",
 			Icon = "SplitChamber.png",
@@ -28519,7 +28534,7 @@ local modData = {
 			Introduced = "10",
 			IsExilus = true,
 			Link = "Stabilizer",
-			MaxRank = 5,
+			MaxRank = 3,
 			Name = "Stabilizer",
 			Polarity = "Naramon",
 			Rarity = "Rare",
@@ -28703,7 +28718,7 @@ local modData = {
 			Introduced = "10",
 			IsExilus = true,
 			Link = "Steady Hands",
-			MaxRank = 5,
+			MaxRank = 3,
 			Name = "Steady Hands",
 			Polarity = "Naramon",
 			Rarity = "Rare",
@@ -29086,7 +29101,7 @@ local modData = {
 		["Sundering Strike"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+90% Puncture",
+			Description = "+150% Puncture",
 			Icon = "SunderingStrike.png",
 			Image = "SunderingStrikeMod.png",
 			Incompatible = { "Flawed Sundering Strike" },
@@ -29148,7 +29163,7 @@ local modData = {
 			Introduced = "10",
 			IsExilus = true,
 			Link = "Suppress",
-			MaxRank = 5,
+			MaxRank = 3,
 			Name = "Suppress",
 			Polarity = "Naramon",
 			Rarity = "Common",
@@ -29168,7 +29183,7 @@ local modData = {
 			Introduced = "9",
 			IsExilus = true,
 			Link = "Sure Footed",
-			MaxRank = 5,
+			MaxRank = 3,
 			Name = "Sure Footed",
 			Polarity = "Vazarin",
 			Rarity = "Rare",
@@ -29273,7 +29288,7 @@ local modData = {
 		["Sweeping Serration"] = {
 			BaseDrain = 6,
 			CodexSecret = false,
-			Description = "+120% Slash",
+			Description = "+180% Slash\r\n+45% Status Duration",
 			Icon = "SweepingSerration.png",
 			Image = "SweepingSerrationMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Shotgun/WeaponEventSlashDamageMod",
@@ -29292,7 +29307,7 @@ local modData = {
 			BaseDrain = 6,
 			Description = "Ophidian Bite Augment: Reduce Ability Cooldowns by 4s when at least 4 enemies are hit. Ophidian Bite is granted 30% additional Ability Range.",
 			Image = "SwiftBiteMod.png",
-			InternalName = "/Lotus/Powersuits/Alchemist/AlchemistSerpentAugmentCard",
+			InternalName = "/Lotus/Powersuits/Alchemist/SerpentAugmentCard",
 			Introduced = "30.9",
 			CodexSecret = false,
 			IsAbilityAugment = true,
@@ -29910,7 +29925,7 @@ local modData = {
 			Link = "Tek Collateral",
 			MaxRank = 3,
 			Name = "Tek Collateral",
-			Polarity = "Madurai",
+			Polarity = "Naramon",
 			Rarity = "Rare",
 			Set = "Tek Set",
 			Tradable = true,
@@ -30200,7 +30215,7 @@ local modData = {
 			BaseDrain = 6,
 			Description = "The Lost Augment: The Lost gains 35% Ability Strength and 15% Ability Efficiency when cast. The effect stacks up to 3x. Casting the same ability back-to-back resets the effect.",
 			Image = "TheRelentlessLostMod.png",
-			InternalName = "/Lotus/Powersuits/BrokenFrame/BrokenEmbraceAugmentCard",
+			InternalName = "/Lotus/Powersuits/BrokenFrame/EmbraceAugmentCard",
 			Introduced = "30.9",
 			CodexSecret = false,
 			IsAbilityAugment = true,
@@ -30496,7 +30511,8 @@ local modData = {
 		["Toxic Flight"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+24.2% to Bullet Jump\r\n+24.2% Aim Glide/Wall Latch Duration\r\n+275% Toxin on Bullet Jump",
+			Description = "+24.2% to Parkour Velocity\r\n+24.2% Aim Glide/Wall Latch Duration\r\n+275% Toxin on Bullet Jump",
+			DescriptionPlain = "Increases Bullet Jump distance. Increases Aim Glide/Wall Latch Duration. Adds Toxin Damage on Bullet Jump",
 			Icon = "ToxicFlight.png",
 			Image = "ToxicFlightMod.png",
 			Incompatible = {
@@ -31168,7 +31184,7 @@ local modData = {
 			BaseDrain = 6,
 			Description = "Grasp Of Lohk Augment: When a stolen weapon deals damage to an enemy affected by The Lost: Gaze or The Vast Untime, Xaku heals by 25.",
 			Image = "VampiricGraspMod.png",
-			InternalName = "/Lotus/Powersuits/BrokenFrame/BrokenGraspAugmentCard",
+			InternalName = "/Lotus/Powersuits/BrokenFrame/GraspAugmentCard",
 			Introduced = "30.9",
 			CodexSecret = false,
 			IsAbilityAugment = true,
@@ -31239,6 +31255,7 @@ local modData = {
 			BaseDrain = 0,
 			CodexSecret = false,
 			Description = "Ensures transmuted mod is of Vazarin polarity and eliminates credit cost.",
+			DescriptionPlain = "Guarantees transmuted mod is of Vazarin polarity and removes Credit cost",
 			Icon = "VazarinTransmuteCore.png",
 			Image = "VazarinTransmuteCoreMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/TransmuteCores/DefenseTransmuteCore",
@@ -31805,7 +31822,7 @@ local modData = {
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_PROC_CHANCE" }
 		},
 		["Vital Sense"] = {
-			BaseDrain = 2,
+			BaseDrain = 4,
 			CodexSecret = false,
 			Description = "+120% Critical Damage",
 			Icon = "VitalSense.png",
@@ -32632,7 +32649,7 @@ local modData = {
 		["Zodiac Shred"] = {
 			BaseDrain = 2,
 			CodexSecret = false,
-			Description = "+90% Slash",
+			Description = "+150% Slash",
 			Icon = "ZodiacShred.png",
 			Image = "ZodiacShredMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingDualStatSlashStatusMod",

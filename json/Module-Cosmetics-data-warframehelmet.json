@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-15T21:23:19.402Z"
+    "converted_at": "2026-12-27T08:28:13.074Z"
   },
   "_comments": "",
   "Hildryn Sigrun Helmet": {
@@ -4420,13 +4420,13 @@
     "CodexSecret": false
   },
   "Nokko Helmet": {
-    "ExcludeFrlmCodex": true,
+    "Type": "Helmet",
     "Image": "NokkoHelmet.png",
     "Description": "The standard issue helmet for the Nokko Warframe.",
     "Link": "Nokko Helmet",
-    "Type": "Helmet",
     "Name": "Nokko Helmet",
     "InternalName": "/Lotus/Upgrades/Skins/Nokko/NokkoHelmet",
+    "ExcludeFromCodex": true,
     "CodexSecret": false
   },
   "Titania Lympharis Helmet": {
@@ -5583,13 +5583,13 @@
     "CodexSecret": false
   },
   "Nokko Mycorrhiza Helmet": {
-    "ExcludeFrlmCodex": false,
+    "Type": "Helmet",
     "Image": "NokkoMycorrhizaHelmet.png",
     "Description": "Nokko’s alternate helm proves that the style of a warrior doesn’t have to sacrifice function.",
     "Link": "Nokko Mycorrhiza Helmet",
-    "Type": "Helmet",
     "Name": "Nokko Mycorrhiza Helmet",
     "InternalName": "/Lotus/Upgrades/Skins/Nokko/NokkoAltHelmet",
+    "ExcludeFromCodex": false,
     "CodexSecret": false
   },
   "Nidus Night Hunter Helmet": {

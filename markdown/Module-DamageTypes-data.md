@@ -1,7 +1,7 @@
 ---
 title: "Module:DamageTypes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DamageTypes/data"
-wiki_timestamp: "2026-12-23T18:13:40Z"
+wiki_timestamp: "2026-12-26T20:44:26Z"
 ---
 
 ## Contents
@@ -428,7 +428,7 @@ local DamageTypes = {
 			CSSTextColorClass = "var(--faction-sentient-text-color)",
 			DarkModeColor = "#d58e58",
 			Faction = { "Fornax Drowners" },
-			InternalName = "",
+			InternalName = "RK_TAU_SENTIENT_FACTION",
 			Introduced = "45",
 			Link = "Damage/Fornax Drowners",
             Name = "Fornax Drowners",
@@ -606,7 +606,7 @@ local DamageTypes = {
 			CSSTextColorClass = "var(--faction-anarch-text-color)",
 			DarkModeColor = "#97bbac",
 			Faction = { "Sump Dazannah" },
-			InternalName = "",
+			InternalName = "RK_DAZANNAH_FACTION",
 			Introduced = "45",
 			Link = "Damage/Sump Dazannah",
             Name = "Sump Dazannah",
@@ -1482,7 +1482,7 @@ local DamageTypes = {
 			InternalName = "DT_CINEMATIC",
 			Link = "Damage/Cinematic Damage",
 			Name = "Cinematic",
-			Negative = {},
+			Negatives = {},
 			Positives = {},
 		},
 		Cold = {
@@ -1723,7 +1723,7 @@ local DamageTypes = {
 			InternalName = "DT_SHIELD_DRAIN",
 			Link = "Damage/Shield Drain",
 			Name = "Shield Drain",
-			Negative = {},
+			Negatives = {},
 			Positives = {},
 		},
 		Slash = {
