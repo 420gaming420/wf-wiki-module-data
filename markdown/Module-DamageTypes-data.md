@@ -1,7 +1,7 @@
 ---
 title: "Module:DamageTypes/data"
 wiki_url: "https://wiki.warframe.com/w/Module/DamageTypes/data"
-wiki_timestamp: "2026-12-26T20:44:26Z"
+wiki_timestamp: "2026-12-27T22:32:03Z"
 ---
 
 ## Contents
@@ -54,21 +54,38 @@ Status Effect Entry Schema")]
 
 ```lua
 		["Status Effect"] = {
+			BreakDamage = 0.03,
+			BreakDamageType = "Electricity",
 			CSSBackgroundColorClass = "var(--css-var-name)",
 			CSSBorderColorClass = "var(--css-var-name)",
 			CSSTextColorClass = "var(--css-var-name)",
+			Duration = 6,
+			EffectRecoveryTime = 1.5,
+			Effects = { CritChance = { 0.05, 0.05 } },
+			EffectSteps = 4,
+			EffectStepTime = 0.5,
+			ExplosionMultiplier = 10,
 			GlyphImage = "Glyph .png image name",
 			Icon = "64px .png icon name",
 			InternalName = "",
 			Link = "Page name",
+			MaxStacks = 10,
+			MaxStacksOverguard = 4,
 			Name = "Name",
+			Radius = 3,
+			RadiusPerStack = 0.3,
 			Status = { "Stagger" },
-			StatusNotes = { 1, 2 } 
+			StatusNotes = { 1, 2 },
+			TickDamage = 0.35,
+			TickDamageType = "Cinematic",
+			TickDelay = 1
 		},
 ```
 
 | Key/Column Name | Data Type | Required? | Explanation/Description | Example(s) |
 | --- | --- | --- | --- | --- |
+| `BreakDamage` | Number | ❌ | When the target's shields or [Overguard](/w/Overguard "Overguard") run out, what each stack deals in all, as a share of their maximum (as a decimal) | `0.03` |
+| `BreakDamageType` | String | ❌ | The damage type of the status effect that deals `BreakDamage` | `"Electricity"` |
 | `Bypass` | Table (of strings) | ❌ | For Toxin procs, the health classes that are ignored by this status effect's DoT | `{ "Shield", "Proto Shield", "Tenno Shield" }` |
 | `BypassNotes` | Table (of ints) | ❌ | For non-empty Bypass key, indices of additional notes as stored in `Notes` subtable | `{ 5 }` |
 | `Color` | String | ❌ | Depreciated as of 2025-03-16, use `CSSTextColorClass` instead. Default color hex code associated with damage/status type | `"#3d5e5e"` |
@@ -78,13 +95,26 @@ Status Effect Entry Schema")]
 | `CSSBorderColorClass` | String | ✔️ | The name of the CSS variable in [MediaWiki:Common.css](/w/MediaWiki:Common.css "MediaWiki:Common.css") for border color | `var(--dt-impact-border-color)` |
 | `CSSTextColorClass` | String | ✔️ | The name of the CSS variable in [MediaWiki:Common.css](/w/MediaWiki:Common.css "MediaWiki:Common.css") for text color | `var(--dt-impact-text-color)` |
 | `DarkModeColor` | String | ❌ | Depreciated as of 2025-03-16, use `CSSTextColorClass` instead. Color hex code associated with damage/status type for dark mode | `"#80c4c4"` |
+| `Duration` | Number | ❌ | How long a stack lasts in seconds, before [Status Duration](/w/Status_Duration "Status Duration") bonuses | `6` |
+| `EffectRecoveryTime` | Number | ❌ | For an effect with `EffectSteps`, the seconds between its steps back once the status effect has ended | `1.5` |
+| `Effects` | Table (of tables) | ❌ | What its stacks change on the target, by `ArmorReduction`, `CritChance`, `CritMultiplier`, `HealthDamage`, `ShieldDamage` (also Overguard), or `StatusChance`: by how much the first stack does, each further one (none: no more), and all of them at `MaxStacks` where that is something else (percentages as decimals) | `{ CritMultiplier = { 0.1, 0.05, 1 } }` |
+| `EffectSteps` | Integer | ❌ | The number of steps in which its effect builds up, each changing what is left by the same share; not listed if it is there at once | `4` |
+| `EffectStepTime` | Number | ❌ | For an effect with `EffectSteps`, the seconds between them, before [Status Duration](/w/Status_Duration "Status Duration") bonuses | `0.5` |
+| `ExplosionMultiplier` | Number | ❌ | For status effects that explode at `MaxStacks`, what each stack adds to the damage within `Radius`, as a multiple of `TickDamage` | `10` |
 | `GlyphImage` | String | ❌ | Image file name of the damage [Glyph](/w/Glyph "Glyph") as uploaded to the wiki | `"EssentialImpactGlyph.png"` |
 | `Icon` | String | ✔️ | Image file name of the 64px damage icon as uploaded to the wiki | `"DmgImpactSmall64.png"` |
 | `InternalName` | String | ✔️ | The internal name/code name | `"PT_FLASHBANG"` |
 | `Link` | String | ✔️ | Page/article link to the status effect on the wiki | `"Damage/Viral Damage"` |
+| `MaxStacks` | Integer | ❌ | The most stacks an enemy can have; not listed if there is no limit | `10` |
+| `MaxStacksOverguard` | Integer | ❌ | `MaxStacks` of an enemy with active [Overguard](/w/Overguard "Overguard"), and of a boss, if that is fewer | `4` |
 | `Name` | String | ✔️ | Name of status effect | `"Bleeding"` |
+| `Radius` | Number | ❌ | For damage that also hits the enemies around, its radius in meters | `3` |
+| `RadiusPerStack` | Number | ❌ | How many meters each further stack adds to `Radius` | `0.3` |
 | `Status` | Table (of strings) | ✔️ | Description of effects that occur from the proccing its [Status Effect](/w/Status_Effect "Status Effect") | `{ "Tesla Chain", "Stun" }` or `{ }` |
 | `StatusNotes` | Table (of ints) | ✔️ | Indices of additional notes as stored in `Notes` subtable | `{ 1, 2 }` or `{ }` |
+| `TickDamage` | Number | ❌ | For status effects that deal damage, what each tick of a stack deals as a share of the base damage of the attack (as a decimal) | `0.35` |
+| `TickDamageType` | String | ❌ | The damage type that `TickDamage` is dealt as; not listed if it is that of the status effect | `"Cinematic"` |
+| `TickDelay` | Number | ❌ | Seconds until the first tick; not listed if it comes at once | `1` |
 
 ## Damage Type Entry Schema
 
@@ -889,6 +919,10 @@ local DamageTypes = {
 			InternalName = "PT_CHILLED",
 			Link = "Damage/Cold Damage",
 			Name = "Freeze",
+			Duration = 6,
+			Effects = { CritMultiplier = { 0.1, 0.05, 1 } },
+			MaxStacks = 10,
+			MaxStacksOverguard = 4,
 			Status = { "Slower movement and attack speed" } 
 		},
 		["Corrosion"] = {
@@ -904,6 +938,9 @@ local DamageTypes = {
 			InternalName = "PT_CAUSTIC_BURN",
 			Link = "Damage/Corrosive Damage",
 			Name = "Corrosion",
+			Duration = 8,
+			Effects = { ArmorReduction = { 0.26, 0.06 } },
+			MaxStacks = 10,
 			Status = { "Armor reduction" }
 		},
 		Concuss = {
@@ -936,6 +973,9 @@ local DamageTypes = {
 			InternalName = "PT_ELECTROCUTION",
 			Link = "Damage/Electricity Damage",
 			Name = "Tesla Chain",
+			Duration = 6,
+			Radius = 3,
+			TickDamage = 0.5,
 			Status = { "Tesla Chain", "Stun", "Electric DoT as Electricity damage" },
 			StatusNotes = { 1, 2 } 
 		},
@@ -976,9 +1016,15 @@ local DamageTypes = {
 			CSSTextColorClass = "var(--dt-blast-text-color)",
 			DarkModeColor = "#dd704e",
 			Icon = "DmgBlastSmall64.png",
-			InternalName = "",
+			InternalName = "PT_FLASHBANG",
 			Link = "Damage/Blast Damage",
 			Name = "Detonate",
+			Duration = 1.5,
+			ExplosionMultiplier = 10,
+			MaxStacks = 10,
+			Radius = 5,
+			TickDamage = 0.3,
+			TickDelay = 1.5,
 			Status = { "Mini explosion" }
 		},
 		Inaccuracy = {
@@ -1040,6 +1086,11 @@ local DamageTypes = {
 			InternalName = "PT_ASPHYXIATION",
 			Link = "Damage/Gas Damage",
 			Name = "Gas Cloud",
+			Duration = 6,
+			MaxStacks = 10,
+			Radius = 3,
+			RadiusPerStack = 0.3,
+			TickDamage = 0.5,
 			Status = { "Gas Cloud that deals DoT as Gas damage" },
 		},
 		Glue = {
@@ -1069,6 +1120,13 @@ local DamageTypes = {
 			Name = "Ignite",
 			Negatives = { "Kuva Grineer", "Shield" },
 			Positives = { "Infested" },
+			Duration = 6,
+			EffectRecoveryTime = 1.5,
+			Effects = { ArmorReduction = { 0.5 } },
+			EffectSteps = 4,
+			EffectStepTime = 0.5,
+			TickDamage = 0.5,
+			TickDelay = 1,
 			Status = { "Heat damage", "Panic", "Armor reduction (max 50%)" },
 			StatusNotes = { 1, 2, 3 } 
 		},
@@ -1085,6 +1143,8 @@ local DamageTypes = {
 			InternalName = "PT_KNOCKBACK",
 			Link = "Damage/Impact Damage",
 			Name = "Knockback",
+			Duration = 6,
+			MaxStacks = 5,
 			Status = { "Stagger", "Increased health threshold for Mercy Kill" },
 			StatusNotes = { 1, 2 } 
 		},
@@ -1101,6 +1161,11 @@ local DamageTypes = {
 			InternalName = "PT_MAGNETIZED",
 			Link = "Damage/Magnetic Damage",
 			Name = "Disrupt",
+			BreakDamage = 0.03,
+			BreakDamageType = "Electricity",
+			Duration = 6,
+			Effects = { ShieldDamage = { 1, 0.25 } },
+			MaxStacks = 10,
 			Status = { "Additional damage against Shields and Overguard", "Delays natural shield regeneration", "Electricity DoT on Shield/Overguard break" }
 		},
 		Impair = {
@@ -1337,6 +1402,9 @@ local DamageTypes = {
 			InternalName = "PT_FRAILTY",
 			Link = "Damage/Puncture Damage",
 			Name = "Weakened",
+			Duration = 10,
+			Effects = { CritChance = { 0.05, 0.05 } },
+			MaxStacks = 5,
 			Status = { "Target deals reduced damage" } 
 		},
 		Confusion = {
@@ -1352,6 +1420,8 @@ local DamageTypes = {
 			InternalName = "PT_RAD_TOX",
 			Link = "Damage/Radiation Damage",
 			Name = "Confusion",
+			Duration = 12,
+			MaxStacks = 10,
 			Status = { "Friendly fire" },
 			StatusNotes = { 1 }
 		},
@@ -1368,11 +1438,15 @@ local DamageTypes = {
 			InternalName = "PT_BLEEDING",
 			Link = "Damage/Slash Damage",
 			Name = "Bleed",
+			Duration = 6,
+			TickDamage = 0.35,
+			TickDamageType = "Cinematic",
+			TickDelay = 1,
 			Status = { "Cinematic damage" },
 			Bypass = { "Armor" }
 		},
 		Poison = {
-			Bypass = { "Tenno Shield" },
+			Bypass = { "Shield", "Tenno Shield" },
 			BypassNotes = { 5 },
 			Color = "#061",
 			ColorBackground = "#c3dfc8",
@@ -1386,6 +1460,9 @@ local DamageTypes = {
 			InternalName = "PT_POISONED",
 			Link = "Damage/Toxin Damage",
 			Name = "Poison",
+			Duration = 6,
+			TickDamage = 0.5,
+			TickDelay = 1,
 			Status = { "Poison DoT as Toxin damage" } 
 		},
 		Virus = {
@@ -1401,6 +1478,9 @@ local DamageTypes = {
 			InternalName = "PT_INFECTED",
 			Link = "Damage/Viral Damage",
 			Name = "Virus",
+			Duration = 6,
+			Effects = { HealthDamage = { 1, 0.25 } },
+			MaxStacks = 10,
 			Status = { "Increased damage against Health" }
 		},
 		["Status Vulnerability"] = {
@@ -1416,6 +1496,9 @@ local DamageTypes = {
 			InternalName = "PT_SENTIENT",
 			Link = "Damage/Tau Damage",
 			Name = "Status Vulnerability",
+			Duration = 8,
+			Effects = { StatusChance = { 0.1, 0.1 } },
+			MaxStacks = 10,
 			Status = { "Increased likelihood of Status procs on target" }
 		},
 		["Bullet Attractor"] = {
@@ -1431,6 +1514,8 @@ local DamageTypes = {
 			InternalName = "PT_RADIANT",
 			Link = "Damage/Void Damage",
 			Name = "Bullet Attractor",
+			Duration = 3,
+			MaxStacks = 1,
 			Status = { "Spawn a bullet attraction field on target" }
 		} 
 	},
@@ -1467,7 +1552,7 @@ local DamageTypes = {
 			Name = "Blast",
 			Negatives = { "Corpus Amalgam", "Tenno Shield" },
 			Positives = { "Infested Deimos" },
-			ProcInternalName = "",
+			ProcInternalName = "PT_FLASHBANG",
 			Status = { "Mini Explosion" },
 			Types = { "Heat", "Cold" } 
 		},
@@ -1759,10 +1844,11 @@ local DamageTypes = {
 			Name = "Tau",
 			Negatives = { "Tenno Shield" },
 			Positives = { "Sump Dazannah" },
+			ProcInternalName = "PT_SENTIENT",
 			Status = { "Status Vulnerability" } 
 		},
 		Toxin = {
-			Bypass = { "Tenno Shield" },
+			Bypass = { "Shield", "Tenno Shield" },
 			BypassNotes = { 5 },
 			Color = "#061",
 			ColorBackground = "#c3dfc8",

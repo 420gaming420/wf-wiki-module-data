@@ -1671,6 +1671,25 @@ return {
 			Ranks = { [0] = "Neutral", "Outworlder", "Rapscallion", "Doer", "Cove", "Old Mate" },
 			Type = "Companion Vendor" 
 		},
+		["Loid"] = {
+			Currency = "Vosfor",
+			Link = "Loid (Original)",
+			Name = "Loid",
+			Offerings = {
+				-- Arcane Dissolution
+				{ "Cavia Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Duviri Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Eidolon Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Holdfasts Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Höllvania Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Jade Shadows Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Necralisk Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Ostron Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Solaris Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Steel Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+			},
+			Type = "Store" 
+		},
 		["Marie"] = {
 			Currency = { "Lyroic Bridge", "Ren Hypercore", "Ascaris Prime" },
 			Link = "Marie",

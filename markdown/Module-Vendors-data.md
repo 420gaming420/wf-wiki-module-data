@@ -1,12 +1,12 @@
 ---
 title: "Module:Vendors/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Vendors/data"
-wiki_timestamp: "2026-12-18T18:08:21Z"
+wiki_timestamp: "2026-12-27T22:33:13Z"
 ---
 
 Database of NPC vendor offerings. Items sold through the [Market](/w/Market "Market") not included.
 
-:   *Last updated: Fri, 18 Dec 2026 18:08:21 +0000 (UTC) by [User:Nelsei](/w/User:Nelsei "User:Nelsei") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
+:   *Last updated: Sun, 27 Dec 2026 22:33:13 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
 
 ## General Offerings Schema
 
@@ -1734,6 +1734,25 @@ return {
 			},
 			Ranks = { [0] = "Neutral", "Outworlder", "Rapscallion", "Doer", "Cove", "Old Mate" },
 			Type = "Companion Vendor" 
+		},
+		["Loid"] = {
+			Currency = "Vosfor",
+			Link = "Loid (Original)",
+			Name = "Loid",
+			Offerings = {
+				-- Arcane Dissolution
+				{ "Cavia Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Duviri Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Eidolon Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Holdfasts Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Höllvania Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Jade Shadows Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Necralisk Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Ostron Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Solaris Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+				{ "Steel Arcane Collection", "Item", { ["Vosfor"] = 200, ["Credits"] = 50000 }, 1 },
+			},
+			Type = "Store" 
 		},
 		["Marie"] = {
 			Currency = { "Lyroic Bridge", "Ren Hypercore", "Ascaris Prime" },

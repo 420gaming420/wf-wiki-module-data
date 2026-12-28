@@ -488,6 +488,10 @@ local DamageTypes = {
 			InternalName = "PT_CHILLED",
 			Link = "Damage/Cold Damage",
 			Name = "Freeze",
+			Duration = 6,
+			Effects = { CritMultiplier = { 0.1, 0.05, 1 } },
+			MaxStacks = 10,
+			MaxStacksOverguard = 4,
 			Status = { "Slower movement and attack speed" } 
 		},
 		["Corrosion"] = {
@@ -503,6 +507,9 @@ local DamageTypes = {
 			InternalName = "PT_CAUSTIC_BURN",
 			Link = "Damage/Corrosive Damage",
 			Name = "Corrosion",
+			Duration = 8,
+			Effects = { ArmorReduction = { 0.26, 0.06 } },
+			MaxStacks = 10,
 			Status = { "Armor reduction" }
 		},
 		Concuss = {
@@ -535,6 +542,9 @@ local DamageTypes = {
 			InternalName = "PT_ELECTROCUTION",
 			Link = "Damage/Electricity Damage",
 			Name = "Tesla Chain",
+			Duration = 6,
+			Radius = 3,
+			TickDamage = 0.5,
 			Status = { "Tesla Chain", "Stun", "Electric DoT as Electricity damage" },
 			StatusNotes = { 1, 2 } 
 		},
@@ -575,9 +585,15 @@ local DamageTypes = {
 			CSSTextColorClass = "var(--dt-blast-text-color)",
 			DarkModeColor = "#dd704e",
 			Icon = "DmgBlastSmall64.png",
-			InternalName = "",
+			InternalName = "PT_FLASHBANG",
 			Link = "Damage/Blast Damage",
 			Name = "Detonate",
+			Duration = 1.5,
+			ExplosionMultiplier = 10,
+			MaxStacks = 10,
+			Radius = 5,
+			TickDamage = 0.3,
+			TickDelay = 1.5,
 			Status = { "Mini explosion" }
 		},
 		Inaccuracy = {
@@ -639,6 +655,11 @@ local DamageTypes = {
 			InternalName = "PT_ASPHYXIATION",
 			Link = "Damage/Gas Damage",
 			Name = "Gas Cloud",
+			Duration = 6,
+			MaxStacks = 10,
+			Radius = 3,
+			RadiusPerStack = 0.3,
+			TickDamage = 0.5,
 			Status = { "Gas Cloud that deals DoT as Gas damage" },
 		},
 		Glue = {
@@ -668,6 +689,13 @@ local DamageTypes = {
 			Name = "Ignite",
 			Negatives = { "Kuva Grineer", "Shield" },
 			Positives = { "Infested" },
+			Duration = 6,
+			EffectRecoveryTime = 1.5,
+			Effects = { ArmorReduction = { 0.5 } },
+			EffectSteps = 4,
+			EffectStepTime = 0.5,
+			TickDamage = 0.5,
+			TickDelay = 1,
 			Status = { "Heat damage", "Panic", "Armor reduction (max 50%)" },
 			StatusNotes = { 1, 2, 3 } 
 		},
@@ -684,6 +712,8 @@ local DamageTypes = {
 			InternalName = "PT_KNOCKBACK",
 			Link = "Damage/Impact Damage",
 			Name = "Knockback",
+			Duration = 6,
+			MaxStacks = 5,
 			Status = { "Stagger", "Increased health threshold for Mercy Kill" },
 			StatusNotes = { 1, 2 } 
 		},
@@ -700,6 +730,11 @@ local DamageTypes = {
 			InternalName = "PT_MAGNETIZED",
 			Link = "Damage/Magnetic Damage",
 			Name = "Disrupt",
+			BreakDamage = 0.03,
+			BreakDamageType = "Electricity",
+			Duration = 6,
+			Effects = { ShieldDamage = { 1, 0.25 } },
+			MaxStacks = 10,
 			Status = { "Additional damage against Shields and Overguard", "Delays natural shield regeneration", "Electricity DoT on Shield/Overguard break" }
 		},
 		Impair = {
@@ -936,6 +971,9 @@ local DamageTypes = {
 			InternalName = "PT_FRAILTY",
 			Link = "Damage/Puncture Damage",
 			Name = "Weakened",
+			Duration = 10,
+			Effects = { CritChance = { 0.05, 0.05 } },
+			MaxStacks = 5,
 			Status = { "Target deals reduced damage" } 
 		},
 		Confusion = {
@@ -951,6 +989,8 @@ local DamageTypes = {
 			InternalName = "PT_RAD_TOX",
 			Link = "Damage/Radiation Damage",
 			Name = "Confusion",
+			Duration = 12,
+			MaxStacks = 10,
 			Status = { "Friendly fire" },
 			StatusNotes = { 1 }
 		},
@@ -967,11 +1007,15 @@ local DamageTypes = {
 			InternalName = "PT_BLEEDING",
 			Link = "Damage/Slash Damage",
 			Name = "Bleed",
+			Duration = 6,
+			TickDamage = 0.35,
+			TickDamageType = "Cinematic",
+			TickDelay = 1,
 			Status = { "Cinematic damage" },
 			Bypass = { "Armor" }
 		},
 		Poison = {
-			Bypass = { "Tenno Shield" },
+			Bypass = { "Shield", "Tenno Shield" },
 			BypassNotes = { 5 },
 			Color = "#061",
 			ColorBackground = "#c3dfc8",
@@ -985,6 +1029,9 @@ local DamageTypes = {
 			InternalName = "PT_POISONED",
 			Link = "Damage/Toxin Damage",
 			Name = "Poison",
+			Duration = 6,
+			TickDamage = 0.5,
+			TickDelay = 1,
 			Status = { "Poison DoT as Toxin damage" } 
 		},
 		Virus = {
@@ -1000,6 +1047,9 @@ local DamageTypes = {
 			InternalName = "PT_INFECTED",
 			Link = "Damage/Viral Damage",
 			Name = "Virus",
+			Duration = 6,
+			Effects = { HealthDamage = { 1, 0.25 } },
+			MaxStacks = 10,
 			Status = { "Increased damage against Health" }
 		},
 		["Status Vulnerability"] = {
@@ -1015,6 +1065,9 @@ local DamageTypes = {
 			InternalName = "PT_SENTIENT",
 			Link = "Damage/Tau Damage",
 			Name = "Status Vulnerability",
+			Duration = 8,
+			Effects = { StatusChance = { 0.1, 0.1 } },
+			MaxStacks = 10,
 			Status = { "Increased likelihood of Status procs on target" }
 		},
 		["Bullet Attractor"] = {
@@ -1030,6 +1083,8 @@ local DamageTypes = {
 			InternalName = "PT_RADIANT",
 			Link = "Damage/Void Damage",
 			Name = "Bullet Attractor",
+			Duration = 3,
+			MaxStacks = 1,
 			Status = { "Spawn a bullet attraction field on target" }
 		} 
 	},
@@ -1066,7 +1121,7 @@ local DamageTypes = {
 			Name = "Blast",
 			Negatives = { "Corpus Amalgam", "Tenno Shield" },
 			Positives = { "Infested Deimos" },
-			ProcInternalName = "",
+			ProcInternalName = "PT_FLASHBANG",
 			Status = { "Mini Explosion" },
 			Types = { "Heat", "Cold" } 
 		},
@@ -1358,10 +1413,11 @@ local DamageTypes = {
 			Name = "Tau",
 			Negatives = { "Tenno Shield" },
 			Positives = { "Sump Dazannah" },
+			ProcInternalName = "PT_SENTIENT",
 			Status = { "Status Vulnerability" } 
 		},
 		Toxin = {
-			Bypass = { "Tenno Shield" },
+			Bypass = { "Shield", "Tenno Shield" },
 			BypassNotes = { 5 },
 			Color = "#061",
 			ColorBackground = "#c3dfc8",

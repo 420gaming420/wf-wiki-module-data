@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons/data/melee"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons/data/melee"
-wiki_timestamp: "2026-12-26T19:17:31Z"
+wiki_timestamp: "2026-12-27T12:09:20Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [melee](/w/Melee "Melee") [weapons](/w/Weapons "Weapons").
@@ -52,7 +52,7 @@ Thanks, you're awesome!
 * [11 Weapon Data](#Weapon_Data)
 * [12 References](#References)
 
-:   *Last updated: Sat, 26 Dec 2026 19:17:31 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/melee?diff=0))*
+:   *Last updated: Sun, 27 Dec 2026 12:09:20 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/melee?diff=0))*
 
 ## Horizontal Partitions (and where to update data)
 
@@ -11208,6 +11208,7 @@ return {
 		Image = "KuvaGhoulsaw.png",
 		InternalName = "/Lotus/Weapons/Grineer/KuvaLich/Melee/Ghoulsaw/KuvaGhoulSaw",
 		Introduced = "42",
+		IsLichWeapon = true,
 		Link = "Kuva Ghoulsaw",
 		Mastery = 13,
 		MaxRank = 40,

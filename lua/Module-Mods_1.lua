@@ -283,6 +283,106 @@ function p.buildModTableByPolarity()
 	return buildTable
 end
 
+--- Creates a wikitable that lists all the mods for a specific item class, ignoring Conclave-only mods. For use on [[Mod/List of Mods]].
+--	@function		p.buildModTableByItemCompatibility
+--	@param			{table} frame Frame object with the item name
+--	@return		 	{string} Mod table in wikitext
+function p.buildModTableByItemCompatibility(frame)
+	local itemCompatType = frame.args[1] or nil
+
+	if itemCompatType == nil then
+		return error('p.buildModTableByItemCompatibility(frame): Must pass a non-nil argument')
+	end
+
+	local tableHeader = ([=[{| class="listtable sortable stickyHeader"
+|+ %s Mods
+! Name
+! Description
+! Polarity
+! Rarity
+! Subclass
+! Is Exilus?
+! Base Drain
+! Max Rank Drain
+! Introduced Date
+|-]=]):format(itemCompatType)
+
+	local tableRowFormatStr = '| %s || %s || data-sort-value="%s" | %s || %s || %s || %s || %s || %s || %s\n|-'
+	local tableRows = { tableHeader }
+	
+	for name, modTable in Table.skpairs(ModData) do
+		if modTable.Type == itemCompatType and modTable.Conclave ~= true and modTable._IgnoreEntry ~= true then
+			local tableRow = tableRowFormatStr:format(
+					Tooltip.full(modTable['Name'], 'Mods'),
+					modTable['DescriptionPlain'],
+					modTable['Polarity'],
+					Polarity._polarity(modTable['Polarity']),
+					modTable['Rarity'],
+					modTable['Class'] or '',
+					modTable['IsExilus'] and '✔️' or '❌',
+					modTable['BaseDrain'],
+					modTable['BaseDrain'] + modTable['MaxRank'],
+					Version._getVersionDate(modTable['Introduced'])
+				)
+			table.insert(tableRows, tableRow)
+		end
+	end
+	table.insert(tableRows, '|}')
+	return table.concat(tableRows, '\n')
+end
+
+--- Creates a wikitable that lists all the mods. For use on [[Mod/List of Mods]].
+--	@function		p.buildAllModTable
+--	@param			{table} frame Frame object
+--	@return		 	{string} Mod table in wikitext
+function p.buildAllModTable(frame)
+	local tableHeader = [=[{| class="listtable sortable stickyHeader"
+|+ All Mods
+! Name
+! Description
+! Type
+! Polarity
+! Rarity
+! Subclass
+! Is Exilus?
+! Can be used in [[Conclave]]?
+! Is [[Transmutable]]?
+! Is [[Tradable]]?
+! Base Drain
+! Max Rank Drain
+! Upgrade Types
+! Introduced Date
+|-]=]
+
+	local tableRowFormatStr = '| %s || %s || %s || data-sort-value="%s" | %s || %s || %s || %s || %s || %s || %s || %s || %s || <code>%s</code> || %s\n|-'
+	local tableRows = { tableHeader }
+	
+	for name, modTable in Table.skpairs(ModData) do
+		if modTable._IgnoreEntry ~= true then
+			local tableRow = tableRowFormatStr:format(
+					Tooltip.full(modTable['Name'], 'Mods'),
+					modTable['DescriptionPlain'],
+					modTable['Type'],
+					modTable['Polarity'],
+					Polarity._polarity(modTable['Polarity']),
+					modTable['Rarity'],
+					modTable['Class'] or '',
+					modTable['IsExilus'] and '✔️' or '❌',
+					modTable['Conclave'] and '✔️' or '❌',
+					modTable['Transmutable']  and '✔️' or '❌',
+					modTable['Tradable']  and '✔️' or '❌',
+					modTable['BaseDrain'],
+					modTable['BaseDrain'] + modTable['MaxRank'],
+					table.concat(modTable['UpgradeTypes'] or {}, ', '),
+					Version._getVersionDate(modTable['Introduced'])
+				)
+			table.insert(tableRows, tableRow)
+		end
+	end
+	table.insert(tableRows, '|}')
+	return table.concat(tableRows, '\n')
+end
+
 --- Gets the total mod count.
 --  @function		p.getModCount
 --  @param[opt]			{string} rarity Mod rarity to filter by; defaults to 'All'

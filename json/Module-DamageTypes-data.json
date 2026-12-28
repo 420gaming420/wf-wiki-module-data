@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-27T08:28:18.335Z"
+    "converted_at": "2026-12-28T09:30:32.777Z"
   },
   "_comments": "\t\t--- Deprecated health/armor types as of U36; keeping to preserve links and template calls on wiki\n\t\t-- May not simply be blocking, still needs further testing.\n\t\t\t--Negatives = { \"\", \"\" },\n\t\t\t--Positives = { \"\", \"\", \"\" },\n--[==[creation script:\n--health type patch creation:\n\t\t\t--error(v[1])\n--[= =[\n\t\t\t--put patch script here\n\t\t\t\t--\t  total\t  [valname][other one]   +-val\n\t--HSL to RGB converter\n\t--mostly by u:gigamicro\n\t--C and m from https://www.rapidtables.com/convert/color/hsl-to-rgb.html\n\t--where the horizontal axis is H, _ is m, ‾ is C+m, and /\\ are linterps\n\t--r ‾\\__/‾\n\t--g /‾‾\\__\n\t--b __/‾‾\\\n\t--hex\n\t--t.Positives, t.Negatives, t.Bypass = t.Positives[1] and t.Positives, t.Negatives[1] and t.Negatives, t.Bypass[1] and t.Bypass -- empty lists -> nil\n--]==]",
   "Notes": [
@@ -897,6 +897,10 @@
         [
           "True",
           50
+        ],
+        [
+          "Toxin",
+          50
         ]
       ],
       "InternalName": "RK_SHIELD"
@@ -1326,59 +1330,80 @@
     },
     "Freeze": {
       "GlyphImage": "ColdModBundleIcon.png",
-      "Link": "Damage/Cold Damage",
       "Color": "#17658c",
+      "Duration": 6,
+      "DarkModeColor": "#5bbcec",
+      "CSSTextColorClass": "var(--dt-cold-text-color)",
+      "MaxStacksOverguard": 4,
       "Status": [
         "Slower movement and attack speed"
       ],
-      "DarkModeColor": "#5bbcec",
+      "MaxStacks": 10,
+      "Icon": "DmgColdSmall64.png",
+      "Link": "Damage/Cold Damage",
+      "CSSBorderColorClass": "var(--dt-cold-border-color)",
+      "Effects": {
+        "CritMultiplier": [
+          0.1,
+          0.05,
+          1
+        ]
+      },
       "CSSBackgroundColorClass": "var(--dt-cold-background-color)",
       "Name": "Freeze",
-      "CSSTextColorClass": "var(--dt-cold-text-color)",
-      "InternalName": "PT_CHILLED",
       "ColorBackground": "#c3d5df",
-      "CSSBorderColorClass": "var(--dt-cold-border-color)",
-      "Icon": "DmgColdSmall64.png",
+      "InternalName": "PT_CHILLED",
       "ColorBorder": "#1c638d"
     },
     "Status Vulnerability": {
-      "GlyphImage": "EssentialTauGlyph.png",
-      "Link": "Damage/Tau Damage",
-      "Color": "#b30000",
       "Status": [
         "Increased likelihood of Status procs on target"
       ],
+      "CSSBorderColorClass": "var(--dt-tau-border-color)",
+      "GlyphImage": "EssentialTauGlyph.png",
+      "Link": "Damage/Tau Damage",
+      "Color": "#b30000",
+      "Duration": 8,
+      "Effects": {
+        "StatusChance": [
+          0.1,
+          0.1
+        ]
+      },
       "DarkModeColor": "#f06666",
       "CSSBackgroundColorClass": "var(--dt-tau-background-color)",
       "Name": "Status Vulnerability",
       "CSSTextColorClass": "var(--dt-tau-text-color)",
       "InternalName": "PT_SENTIENT",
       "ColorBackground": "#dfc3c4",
-      "CSSBorderColorClass": "var(--dt-tau-border-color)",
+      "MaxStacks": 10,
       "Icon": "DmgTauSmall64.png",
       "ColorBorder": "#8d1c1f"
     },
     "Tesla Chain": {
       "GlyphImage": "ElectricModBundleIcon.png",
-      "Link": "Damage/Electricity Damage",
       "Color": "#610fb3",
-      "CSSBorderColorClass": "var(--dt-electricity-border-color)",
+      "Duration": 6,
+      "DarkModeColor": "#c4a2e6",
+      "CSSTextColorClass": "var(--dt-electricity-text-color)",
       "Status": [
         "Tesla Chain",
         "Stun",
         "Electric DoT as Electricity damage"
       ],
-      "DarkModeColor": "#c4a2e6",
-      "CSSBackgroundColorClass": "var(--dt-electricity-background-color)",
-      "Name": "Tesla Chain",
-      "CSSTextColorClass": "var(--dt-electricity-text-color)",
-      "InternalName": "PT_ELECTROCUTION",
-      "ColorBackground": "#d2c3df",
       "StatusNotes": [
         1,
         2
       ],
       "Icon": "DmgElectricitySmall64.png",
+      "Radius": 3,
+      "Link": "Damage/Electricity Damage",
+      "CSSBorderColorClass": "var(--dt-electricity-border-color)",
+      "CSSBackgroundColorClass": "var(--dt-electricity-background-color)",
+      "Name": "Tesla Chain",
+      "ColorBackground": "#d2c3df",
+      "TickDamage": 0.5,
+      "InternalName": "PT_ELECTROCUTION",
       "ColorBorder": "#561c8d"
     },
     "Blind": {
@@ -1395,55 +1420,73 @@
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Detonate": {
-      "Link": "Damage/Blast Damage",
       "Color": "#b32a00",
+      "Duration": 1.5,
+      "DarkModeColor": "#dd704e",
+      "CSSTextColorClass": "var(--dt-blast-text-color)",
       "Status": [
         "Mini explosion"
       ],
-      "DarkModeColor": "#dd704e",
+      "MaxStacks": 10,
+      "Icon": "DmgBlastSmall64.png",
+      "Radius": 5,
+      "Link": "Damage/Blast Damage",
+      "CSSBorderColorClass": "var(--dt-blast-border-color)",
+      "TickDelay": 1.5,
+      "ExplosionMultiplier": 10,
       "CSSBackgroundColorClass": "var(--dt-blast-background-color)",
       "Name": "Detonate",
-      "CSSTextColorClass": "var(--dt-blast-text-color)",
-      "InternalName": "",
       "ColorBackground": "#dfcac3",
-      "CSSBorderColorClass": "var(--dt-blast-border-color)",
-      "Icon": "DmgBlastSmall64.png",
+      "TickDamage": 0.3,
+      "InternalName": "PT_FLASHBANG",
       "ColorBorder": "#8d361c"
     },
     "Bleed": {
       "GlyphImage": "EssentialSlashGlyph.png",
-      "Link": "Damage/Slash Damage",
       "Color": "#7a5254",
-      "Bypass": [
-        "Armor"
-      ],
+      "Duration": 6,
+      "DarkModeColor": "#e69ca0",
+      "CSSTextColorClass": "var(--dt-slash-text-color)",
       "Status": [
         "Cinematic damage"
       ],
-      "DarkModeColor": "#e69ca0",
-      "CSSBackgroundColorClass": "var(--dt-slash-background-color)",
-      "Name": "Bleed",
-      "CSSTextColorClass": "var(--dt-slash-text-color)",
-      "InternalName": "PT_BLEEDING",
-      "ColorBackground": "#d8cacb",
-      "CSSBorderColorClass": "var(--dt-slash-border-color)",
       "Icon": "DmgSlashSmall64.png",
+      "Link": "Damage/Slash Damage",
+      "CSSBorderColorClass": "var(--dt-slash-border-color)",
+      "TickDelay": 1,
+      "CSSBackgroundColorClass": "var(--dt-slash-background-color)",
+      "TickDamageType": "Cinematic",
+      "Name": "Bleed",
+      "Bypass": [
+        "Armor"
+      ],
+      "ColorBackground": "#d8cacb",
+      "TickDamage": 0.35,
+      "InternalName": "PT_BLEEDING",
       "ColorBorder": "#614849"
     },
     "Corrosion": {
-      "GlyphImage": "EssentialCorrosiveGlyph.png",
-      "Link": "Damage/Corrosive Damage",
-      "Color": "#4d6600",
       "Status": [
         "Armor reduction"
       ],
+      "CSSBorderColorClass": "var(--dt-corrosive-border-color)",
+      "GlyphImage": "EssentialCorrosiveGlyph.png",
+      "Link": "Damage/Corrosive Damage",
+      "Color": "#4d6600",
+      "Duration": 8,
+      "Effects": {
+        "ArmorReduction": [
+          0.26,
+          0.06
+        ]
+      },
       "DarkModeColor": "#93c203",
       "CSSBackgroundColorClass": "var(--dt-corrosive-background-color)",
       "Name": "Corrosion",
       "CSSTextColorClass": "var(--dt-corrosive-text-color)",
       "InternalName": "PT_CAUSTIC_BURN",
       "ColorBackground": "#d8dfc3",
-      "CSSBorderColorClass": "var(--dt-corrosive-border-color)",
+      "MaxStacks": 10,
       "Icon": "DmgCorrosiveSmall64.png",
       "ColorBorder": "#708d1c"
     },
@@ -1525,20 +1568,25 @@
       "IsRailjack": true
     },
     "Gas Cloud": {
+      "RadiusPerStack": 0.3,
       "GlyphImage": "EssentialGasGlyph.png",
-      "Link": "Damage/Gas Damage",
       "Color": "#063",
+      "Duration": 6,
+      "DarkModeColor": "#0c6",
+      "CSSTextColorClass": "var(--dt-gas-text-color)",
       "Status": [
         "Gas Cloud that deals DoT as Gas damage"
       ],
-      "DarkModeColor": "#0c6",
+      "MaxStacks": 10,
+      "Icon": "DmgGasSmall64.png",
+      "Radius": 3,
+      "Link": "Damage/Gas Damage",
+      "CSSBorderColorClass": "var(--dt-gas-border-color)",
       "CSSBackgroundColorClass": "var(--dt-gas-background-color)",
       "Name": "Gas Cloud",
-      "CSSTextColorClass": "var(--dt-gas-text-color)",
-      "InternalName": "PT_ASPHYXIATION",
       "ColorBackground": "#c3dfd2",
-      "CSSBorderColorClass": "var(--dt-gas-border-color)",
-      "Icon": "DmgGasSmall64.png",
+      "TickDamage": 0.5,
+      "InternalName": "PT_ASPHYXIATION",
       "ColorBorder": "#1c8d5a"
     },
     "Divert": {
@@ -1557,19 +1605,27 @@
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Weakened": {
-      "GlyphImage": "EssentialPunctureGlyph.png",
-      "Link": "Damage/Puncture Damage",
-      "Color": "#5c5247",
       "Status": [
         "Target deals reduced damage"
       ],
+      "CSSBorderColorClass": "var(--dt-puncture-border-color)",
+      "GlyphImage": "EssentialPunctureGlyph.png",
+      "Link": "Damage/Puncture Damage",
+      "Color": "#5c5247",
+      "Duration": 10,
+      "Effects": {
+        "CritChance": [
+          0.05,
+          0.05
+        ]
+      },
       "DarkModeColor": "#c6b098",
       "CSSBackgroundColorClass": "var(--dt-puncture-background-color)",
       "Name": "Weakened",
       "CSSTextColorClass": "var(--dt-puncture-text-color)",
       "InternalName": "PT_FRAILTY",
       "ColorBackground": "#d8d1ca",
-      "CSSBorderColorClass": "var(--dt-puncture-border-color)",
+      "MaxStacks": 5,
       "Icon": "DmgPunctureSmall64.png",
       "ColorBorder": "#615448"
     },
@@ -1592,19 +1648,27 @@
       "IsRailjack": true
     },
     "Virus": {
-      "GlyphImage": "EssentialViralGlyph.png",
-      "Link": "Damage/Viral Damage",
-      "Color": "#b71658",
       "Status": [
         "Increased damage against Health"
       ],
+      "CSSBorderColorClass": "var(--dt-viral-border-color)",
+      "GlyphImage": "EssentialViralGlyph.png",
+      "Link": "Damage/Viral Damage",
+      "Color": "#b71658",
+      "Duration": 6,
+      "Effects": {
+        "HealthDamage": [
+          1,
+          0.25
+        ]
+      },
       "DarkModeColor": "#f093b9",
       "CSSBackgroundColorClass": "var(--dt-viral-background-color)",
       "Name": "Virus",
       "CSSTextColorClass": "var(--dt-viral-text-color)",
       "InternalName": "PT_INFECTED",
       "ColorBackground": "#dfc3cf",
-      "CSSBorderColorClass": "var(--dt-viral-border-color)",
+      "MaxStacks": 10,
       "Icon": "DmgViralSmall64.png",
       "ColorBorder": "#8d1c4b"
     },
@@ -1623,62 +1687,70 @@
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Bullet Attractor": {
-      "GlyphImage": "EssentialVoidGlyph.png",
-      "Link": "Damage/Void Damage",
-      "Color": "#085e50",
       "Status": [
         "Spawn a bullet attraction field on target"
       ],
+      "GlyphImage": "EssentialVoidGlyph.png",
+      "Link": "Damage/Void Damage",
+      "Color": "#085e50",
+      "Duration": 3,
+      "CSSBorderColorClass": "var(--dt-void-border-color)",
       "DarkModeColor": "#15c8ab",
       "CSSBackgroundColorClass": "var(--dt-void-background-color)",
       "Name": "Bullet Attractor",
       "CSSTextColorClass": "var(--dt-void-text-color)",
       "InternalName": "PT_RADIANT",
       "ColorBackground": "#c3dfd9",
-      "CSSBorderColorClass": "var(--dt-void-border-color)",
+      "MaxStacks": 1,
       "Icon": "DmgVoidSmall64.png",
       "ColorBorder": "#1c8d76"
     },
     "Poison": {
+      "GlyphImage": "ToxinModBundleIcon.png",
+      "Color": "#061",
+      "Duration": 6,
+      "DarkModeColor": "#0c2",
+      "CSSTextColorClass": "var(--dt-toxin-text-color)",
       "Status": [
         "Poison DoT as Toxin damage"
       ],
-      "GlyphImage": "ToxinModBundleIcon.png",
+      "Bypass": [
+        "Shield",
+        "Tenno Shield"
+      ],
       "Link": "Damage/Toxin Damage",
-      "Color": "#061",
-      "Name": "Poison",
-      "InternalName": "PT_POISONED",
-      "DarkModeColor": "#0c2",
+      "CSSBorderColorClass": "var(--dt-toxin-border-color)",
+      "TickDelay": 1,
       "CSSBackgroundColorClass": "var(--dt-toxin-background-color)",
-      "Icon": "DmgToxinSmall64.png",
+      "TickDamage": 0.5,
       "BypassNotes": [
         5
       ],
-      "CSSTextColorClass": "var(--dt-toxin-text-color)",
+      "Name": "Poison",
       "ColorBackground": "#c3dfc8",
-      "CSSBorderColorClass": "var(--dt-toxin-border-color)",
-      "Bypass": [
-        "Tenno Shield"
-      ],
+      "InternalName": "PT_POISONED",
+      "Icon": "DmgToxinSmall64.png",
       "ColorBorder": "#1c8d30"
     },
     "Confusion": {
-      "GlyphImage": "EssentialRadiationGlyph.png",
-      "Link": "Damage/Radiation Damage",
-      "Color": "#806000",
-      "CSSBorderColorClass": "var(--dt-radiation-border-color)",
+      "StatusNotes": [
+        1
+      ],
       "Status": [
         "Friendly fire"
       ],
+      "GlyphImage": "EssentialRadiationGlyph.png",
+      "Link": "Damage/Radiation Damage",
+      "Color": "#806000",
+      "Duration": 12,
+      "CSSBorderColorClass": "var(--dt-radiation-border-color)",
       "DarkModeColor": "#dda600",
       "CSSBackgroundColorClass": "var(--dt-radiation-background-color)",
       "Name": "Confusion",
       "CSSTextColorClass": "var(--dt-radiation-text-color)",
       "InternalName": "PT_RAD_TOX",
       "ColorBackground": "#dfd8c3",
-      "StatusNotes": [
-        1
-      ],
+      "MaxStacks": 10,
       "Icon": "DmgRadiationSmall64.png",
       "ColorBorder": "#8d701c"
     },
@@ -1731,21 +1803,31 @@
     },
     "Disrupt": {
       "GlyphImage": "EssentialMagneticGlyph.png",
-      "Link": "Damage/Magnetic Damage",
       "Color": "#4747d1",
+      "Duration": 6,
+      "DarkModeColor": "#9797e6",
+      "BreakDamage": 0.03,
+      "CSSTextColorClass": "var(--dt-magnetic-text-color)",
       "Status": [
         "Additional damage against Shields and Overguard",
         "Delays natural shield regeneration",
         "Electricity DoT on Shield/Overguard break"
       ],
-      "DarkModeColor": "#9797e6",
+      "MaxStacks": 10,
+      "Icon": "DmgMagneticSmall64.png",
+      "Link": "Damage/Magnetic Damage",
+      "CSSBorderColorClass": "var(--dt-magnetic-border-color)",
+      "Effects": {
+        "ShieldDamage": [
+          1,
+          0.25
+        ]
+      },
       "CSSBackgroundColorClass": "var(--dt-magnetic-background-color)",
       "Name": "Disrupt",
-      "CSSTextColorClass": "var(--dt-magnetic-text-color)",
-      "InternalName": "PT_MAGNETIZED",
       "ColorBackground": "#c4c3df",
-      "CSSBorderColorClass": "var(--dt-magnetic-border-color)",
-      "Icon": "DmgMagneticSmall64.png",
+      "BreakDamageType": "Electricity",
+      "InternalName": "PT_MAGNETIZED",
       "ColorBorder": "#201c8d"
     },
     "Sear": {
@@ -1844,30 +1926,41 @@
         "Kuva Grineer",
         "Shield"
       ],
-      "CSSBorderColorClass": "var(--dt-heat-border-color)",
       "GlyphImage": "HeatModBundleIcon.png",
-      "Link": "Damage/Heat Damage",
       "Color": "#994d00",
+      "Duration": 6,
+      "DarkModeColor": "#fb9733",
+      "CSSTextColorClass": "var(--dt-heat-text-color)",
       "Status": [
         "Heat damage",
         "Panic",
         "Armor reduction (max 50%)"
       ],
-      "Positives": [
-        "Infested"
-      ],
-      "DarkModeColor": "#fb9733",
-      "CSSBackgroundColorClass": "var(--dt-heat-background-color)",
-      "Name": "Ignite",
-      "CSSTextColorClass": "var(--dt-heat-text-color)",
-      "InternalName": "PT_IMMOLATION",
-      "ColorBackground": "#dfd0c3",
       "StatusNotes": [
         1,
         2,
         3
       ],
       "Icon": "DmgFireSmall64.png",
+      "EffectSteps": 4,
+      "Link": "Damage/Heat Damage",
+      "CSSBorderColorClass": "var(--dt-heat-border-color)",
+      "TickDelay": 1,
+      "Positives": [
+        "Infested"
+      ],
+      "Effects": {
+        "ArmorReduction": [
+          0.5
+        ]
+      },
+      "CSSBackgroundColorClass": "var(--dt-heat-background-color)",
+      "TickDamage": 0.5,
+      "Name": "Ignite",
+      "EffectStepTime": 0.5,
+      "ColorBackground": "#dfd0c3",
+      "EffectRecoveryTime": 1.5,
+      "InternalName": "PT_IMMOLATION",
       "ColorBorder": "#8d501c"
     },
     "Big Stagger": {
@@ -1885,24 +1978,26 @@
       "CSSBorderColorClass": "var(--dt-default-border-color)"
     },
     "Knockback": {
-      "GlyphImage": "EssentialImpactGlyph.png",
-      "Link": "Damage/Impact Damage",
-      "Color": "#3d5e5e",
-      "CSSBorderColorClass": "var(--dt-impact-border-color)",
+      "StatusNotes": [
+        1,
+        2
+      ],
       "Status": [
         "Stagger",
         "Increased health threshold for Mercy Kill"
       ],
+      "GlyphImage": "EssentialImpactGlyph.png",
+      "Link": "Damage/Impact Damage",
+      "Color": "#3d5e5e",
+      "Duration": 6,
+      "CSSBorderColorClass": "var(--dt-impact-border-color)",
       "DarkModeColor": "#80c4c4",
       "CSSBackgroundColorClass": "var(--dt-impact-background-color)",
       "Name": "Knockback",
       "CSSTextColorClass": "var(--dt-impact-text-color)",
       "InternalName": "PT_KNOCKBACK",
       "ColorBackground": "#cad8d8",
-      "StatusNotes": [
-        1,
-        2
-      ],
+      "MaxStacks": 5,
       "Icon": "DmgImpactSmall64.png",
       "ColorBorder": "#486061"
     },
@@ -2012,7 +2107,8 @@
     "Tenno Flesh": {},
     "Shield": {
       "True": 0,
-      "Heat": -50
+      "Heat": -50,
+      "Toxin": 0
     },
     "Cinematic": {
       "Armor": 0
@@ -2120,6 +2216,7 @@
       "Magnetic": 50
     },
     "Toxin": {
+      "Shield": 0,
       "Narmer": 50,
       "Tenno Shield": 0,
       "Fornax Drowners": -50
@@ -2636,6 +2733,7 @@
         "Poison DoT"
       ],
       "Bypass": [
+        "Shield",
         "Tenno Shield"
       ],
       "Link": "Damage/Toxin Damage",
@@ -2744,7 +2842,7 @@
       "CSSBackgroundColorClass": "var(--dt-blast-background-color)",
       "Name": "Blast",
       "ColorBackground": "#dfcac3",
-      "ProcInternalName": "",
+      "ProcInternalName": "PT_FLASHBANG",
       "InternalName": "DT_EXPLOSION",
       "ColorBorder": "#8d361c"
     },
@@ -2752,12 +2850,13 @@
       "Negatives": [
         "Tenno Shield"
       ],
-      "GlyphImage": "EssentialTauGlyph.png",
-      "Link": "Damage/Tau Damage",
-      "Color": "#b30000",
       "Status": [
         "Status Vulnerability"
       ],
+      "GlyphImage": "EssentialTauGlyph.png",
+      "Link": "Damage/Tau Damage",
+      "Color": "#b30000",
+      "ProcInternalName": "PT_SENTIENT",
       "Positives": [
         "Sump Dazannah"
       ],

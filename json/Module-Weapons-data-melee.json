@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-27T08:28:55.540Z"
+    "converted_at": "2026-12-28T09:30:40.930Z"
   },
   "_comments": "",
   "Dakra Prime": {
@@ -24688,20 +24688,7 @@
     "FollowThrough": 0.6
   },
   "Kuva Ghoulsaw": {
-    "Traits": [
-      "Grineer",
-      "Kuva Lich"
-    ],
-    "SellPrice": 5000,
-    "Users": [
-      "Kuva Lich"
-    ],
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Assault Saw",
-    "HeavyAttack": 1266,
-    "Tradable": 3,
-    "MeleeRange": 2.15,
+    "MaxRank": 40,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 90,
     "Introduced": "42",
@@ -24709,19 +24696,35 @@
       "Madurai",
       "Naramon"
     ],
-    "StancePolarity": "Naramon",
     "InternalName": "/Lotus/Weapons/Grineer/KuvaLich/Melee/Ghoulsaw/KuvaGhoulSaw",
-    "Slot": "Melee",
-    "SlideAttack": 422,
-    "WindUp": 1,
     "_RetiredDisposition": 0.8,
     "Link": "Kuva Ghoulsaw",
-    "Name": "Kuva Ghoulsaw",
     "SweepRadius": 0.25,
+    "ComboDur": 5,
+    "Family": "Ghoulsaw",
+    "Disposition": 1.2,
+    "DefaultUpgrades": [
+      "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
+    ],
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Assault Saw",
+    "HeavyAttack": 1266,
+    "Image": "KuvaGhoulsaw.png",
+    "Users": [
+      "Kuva Lich"
+    ],
+    "StancePolarity": "Naramon",
+    "WindUp": 1,
+    "Traits": [
+      "Grineer",
+      "Kuva Lich"
+    ],
+    "Tradable": 3,
     "CompatibilityTags": [
       "BLADESAW_STANCE"
     ],
-    "MaxRank": 40,
+    "Slot": "Melee",
     "Attacks": [
       {
         "FireRate": 1.2,
@@ -24782,15 +24785,13 @@
         "CritMultiplier": 2.1
       }
     ],
+    "SlideAttack": 422,
+    "Name": "Kuva Ghoulsaw",
+    "SellPrice": 5000,
     "Mastery": 13,
-    "ComboDur": 5,
-    "Image": "KuvaGhoulsaw.png",
-    "Family": "Ghoulsaw",
-    "FollowThrough": 1,
-    "Disposition": 1.2,
-    "DefaultUpgrades": [
-      "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod"
-    ]
+    "MeleeRange": 2.15,
+    "IsLichWeapon": true,
+    "FollowThrough": 1
   },
   "Arca Titron": {
     "Users": [

@@ -9792,6 +9792,7 @@ return {
 		Image = "KuvaGhoulsaw.png",
 		InternalName = "/Lotus/Weapons/Grineer/KuvaLich/Melee/Ghoulsaw/KuvaGhoulSaw",
 		Introduced = "42",
+		IsLichWeapon = true,
 		Link = "Kuva Ghoulsaw",
 		Mastery = 13,
 		MaxRank = 40,

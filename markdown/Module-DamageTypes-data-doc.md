@@ -1,7 +1,7 @@
 ---
 title: "Module:DamageTypes/data/doc"
 wiki_url: "https://wiki.warframe.com/w/Module/DamageTypes/data/doc"
-wiki_timestamp: "2025-03-16T22:19:29Z"
+wiki_timestamp: "2026-12-27T22:32:24Z"
 ---
 
 ## Contents
@@ -14,7 +14,8 @@ wiki_timestamp: "2025-03-16T22:19:29Z"
 
 ## Health Class Entry Schema
 
-[[edit source](/w/Module:DamageTypes/data/doc?action=edit&section=1 "Edit section's source code: Health Class Entry Schema")]
+[[edit](/w/Module:DamageTypes/data/doc?action=edit&section=1 "Edit Section using Source Editor:
+Health Class Entry Schema")]
 
 ```lua
 		["Health Class"] = {
@@ -48,25 +49,43 @@ wiki_timestamp: "2025-03-16T22:19:29Z"
 
 ## Status Effect Entry Schema
 
-[[edit source](/w/Module:DamageTypes/data/doc?action=edit&section=2 "Edit section's source code: Status Effect Entry Schema")]
+[[edit](/w/Module:DamageTypes/data/doc?action=edit&section=2 "Edit Section using Source Editor:
+Status Effect Entry Schema")]
 
 ```lua
 		["Status Effect"] = {
+			BreakDamage = 0.03,
+			BreakDamageType = "Electricity",
 			CSSBackgroundColorClass = "var(--css-var-name)",
 			CSSBorderColorClass = "var(--css-var-name)",
 			CSSTextColorClass = "var(--css-var-name)",
+			Duration = 6,
+			EffectRecoveryTime = 1.5,
+			Effects = { CritChance = { 0.05, 0.05 } },
+			EffectSteps = 4,
+			EffectStepTime = 0.5,
+			ExplosionMultiplier = 10,
 			GlyphImage = "Glyph .png image name",
 			Icon = "64px .png icon name",
 			InternalName = "",
 			Link = "Page name",
+			MaxStacks = 10,
+			MaxStacksOverguard = 4,
 			Name = "Name",
+			Radius = 3,
+			RadiusPerStack = 0.3,
 			Status = { "Stagger" },
-			StatusNotes = { 1, 2 } 
+			StatusNotes = { 1, 2 },
+			TickDamage = 0.35,
+			TickDamageType = "Cinematic",
+			TickDelay = 1
 		},
 ```
 
 | Key/Column Name | Data Type | Required? | Explanation/Description | Example(s) |
 | --- | --- | --- | --- | --- |
+| `BreakDamage` | Number | ❌ | When the target's shields or [Overguard](/w/Overguard "Overguard") run out, what each stack deals in all, as a share of their maximum (as a decimal) | `0.03` |
+| `BreakDamageType` | String | ❌ | The damage type of the status effect that deals `BreakDamage` | `"Electricity"` |
 | `Bypass` | Table (of strings) | ❌ | For Toxin procs, the health classes that are ignored by this status effect's DoT | `{ "Shield", "Proto Shield", "Tenno Shield" }` |
 | `BypassNotes` | Table (of ints) | ❌ | For non-empty Bypass key, indices of additional notes as stored in `Notes` subtable | `{ 5 }` |
 | `Color` | String | ❌ | Depreciated as of 2025-03-16, use `CSSTextColorClass` instead. Default color hex code associated with damage/status type | `"#3d5e5e"` |
@@ -76,17 +95,31 @@ wiki_timestamp: "2025-03-16T22:19:29Z"
 | `CSSBorderColorClass` | String | ✔️ | The name of the CSS variable in [MediaWiki:Common.css](/w/MediaWiki:Common.css "MediaWiki:Common.css") for border color | `var(--dt-impact-border-color)` |
 | `CSSTextColorClass` | String | ✔️ | The name of the CSS variable in [MediaWiki:Common.css](/w/MediaWiki:Common.css "MediaWiki:Common.css") for text color | `var(--dt-impact-text-color)` |
 | `DarkModeColor` | String | ❌ | Depreciated as of 2025-03-16, use `CSSTextColorClass` instead. Color hex code associated with damage/status type for dark mode | `"#80c4c4"` |
+| `Duration` | Number | ❌ | How long a stack lasts in seconds, before [Status Duration](/w/Status_Duration "Status Duration") bonuses | `6` |
+| `EffectRecoveryTime` | Number | ❌ | For an effect with `EffectSteps`, the seconds between its steps back once the status effect has ended | `1.5` |
+| `Effects` | Table (of tables) | ❌ | What its stacks change on the target, by `ArmorReduction`, `CritChance`, `CritMultiplier`, `HealthDamage`, `ShieldDamage` (also Overguard), or `StatusChance`: by how much the first stack does, each further one (none: no more), and all of them at `MaxStacks` where that is something else (percentages as decimals) | `{ CritMultiplier = { 0.1, 0.05, 1 } }` |
+| `EffectSteps` | Integer | ❌ | The number of steps in which its effect builds up, each changing what is left by the same share; not listed if it is there at once | `4` |
+| `EffectStepTime` | Number | ❌ | For an effect with `EffectSteps`, the seconds between them, before [Status Duration](/w/Status_Duration "Status Duration") bonuses | `0.5` |
+| `ExplosionMultiplier` | Number | ❌ | For status effects that explode at `MaxStacks`, what each stack adds to the damage within `Radius`, as a multiple of `TickDamage` | `10` |
 | `GlyphImage` | String | ❌ | Image file name of the damage [Glyph](/w/Glyph "Glyph") as uploaded to the wiki | `"EssentialImpactGlyph.png"` |
 | `Icon` | String | ✔️ | Image file name of the 64px damage icon as uploaded to the wiki | `"DmgImpactSmall64.png"` |
 | `InternalName` | String | ✔️ | The internal name/code name | `"PT_FLASHBANG"` |
 | `Link` | String | ✔️ | Page/article link to the status effect on the wiki | `"Damage/Viral Damage"` |
+| `MaxStacks` | Integer | ❌ | The most stacks an enemy can have; not listed if there is no limit | `10` |
+| `MaxStacksOverguard` | Integer | ❌ | `MaxStacks` of an enemy with active [Overguard](/w/Overguard "Overguard"), and of a boss, if that is fewer | `4` |
 | `Name` | String | ✔️ | Name of status effect | `"Bleeding"` |
+| `Radius` | Number | ❌ | For damage that also hits the enemies around, its radius in meters | `3` |
+| `RadiusPerStack` | Number | ❌ | How many meters each further stack adds to `Radius` | `0.3` |
 | `Status` | Table (of strings) | ✔️ | Description of effects that occur from the proccing its [Status Effect](/w/Status_Effect "Status Effect") | `{ "Tesla Chain", "Stun" }` or `{ }` |
 | `StatusNotes` | Table (of ints) | ✔️ | Indices of additional notes as stored in `Notes` subtable | `{ 1, 2 }` or `{ }` |
+| `TickDamage` | Number | ❌ | For status effects that deal damage, what each tick of a stack deals as a share of the base damage of the attack (as a decimal) | `0.35` |
+| `TickDamageType` | String | ❌ | The damage type that `TickDamage` is dealt as; not listed if it is that of the status effect | `"Cinematic"` |
+| `TickDelay` | Number | ❌ | Seconds until the first tick; not listed if it comes at once | `1` |
 
 ## Damage Type Entry Schema
 
-[[edit source](/w/Module:DamageTypes/data/doc?action=edit&section=3 "Edit section's source code: Damage Type Entry Schema")]
+[[edit](/w/Module:DamageTypes/data/doc?action=edit&section=3 "Edit Section using Source Editor:
+Damage Type Entry Schema")]
 
 ```lua
 		["Damage Type"] = {
@@ -130,7 +163,8 @@ wiki_timestamp: "2025-03-16T22:19:29Z"
 
 ## Visual Tests
 
-[[edit source](/w/Module:DamageTypes/data/doc?action=edit&section=4 "Edit section's source code: Visual Tests")]
+[[edit](/w/Module:DamageTypes/data/doc?action=edit&section=4 "Edit Section using Source Editor:
+Visual Tests")]
 
 Against article background
 
@@ -330,6 +364,28 @@ Against T:AbilityU10.3 background
 | 2 | 6 | 8 |
 | 3 | 8 | 9 |
 
+**Maximization**
+
+| Inputs |
+| --- |
+| [Strength](/w/Ability_Strength "Ability Strength"): |
+| [Duration](/w/Ability_Duration "Ability Duration"): |
+| [Range](/w/Ability_Range "Ability Range"): |
+| [Efficiency](/w/Ability_Efficiency "Ability Efficiency"): |
+| [Combo multiplier](/w/Combo_multiplier "Combo multiplier"): |
+| [Purging Slash](/w/Purging_Slash "Purging Slash")? |
+| [Surging Dash](/w/Surging_Dash "Surging Dash")? |
+
+| [Slash Dash](/w/Slash_Dash "Slash Dash") | |
+| --- | --- |
+| [Exalted Blade](/w/Exalted_Blade_(Weapon) "Exalted Blade (Weapon)") damage multiplier: | % |
+| Targeting range: | m |
+| Chain range: | m |
+| Untargeted dash velocity: | m/s |
+| Combo gain: | /hit |
+| Debuffs removed: |  |
+| [Energy](/w/Energy_Capacity "Energy Capacity") cost: |  |
+
 [![Expand/Collapse](/images/Expand%28xWhite%29.svg?c1073)](#Slash_Dash "Expand/Collapse")
 
 Against `emodtable` table header background
@@ -367,5 +423,6 @@ Against T:Codex background
 
 ## DamageType Data
 
-[[edit source](/w/Module:DamageTypes/data/doc?action=edit&section=5 "Edit section's source code: DamageType Data")]
+[[edit](/w/Module:DamageTypes/data/doc?action=edit&section=5 "Edit Section using Source Editor:
+DamageType Data")]
 
