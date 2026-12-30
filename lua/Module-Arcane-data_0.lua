@@ -1,6 +1,7 @@
 	["Arcane Name"] = {
 		CodexSecret = true,
-		Description = "Description",
+		Description = "Description at max rank",
+		DescriptionPlain = "Plain language description without specific stat numbers",
 		Dissolution = 20,
 		Icon = "ArcaneIcon.png",
 		Image = "ArcaneImage.png",

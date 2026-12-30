@@ -1,12 +1,12 @@
 ---
 title: "Module:Vendors/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Vendors/data"
-wiki_timestamp: "2026-12-27T22:33:13Z"
+wiki_timestamp: "2026-12-30T02:40:28Z"
 ---
 
 Database of NPC vendor offerings. Items sold through the [Market](/w/Market "Market") not included.
 
-:   *Last updated: Sun, 27 Dec 2026 22:33:13 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
+:   *Last updated: Wed, 30 Dec 2026 02:40:28 +0000 (UTC) by [User:Endfish](/w/User:Endfish?action=edit&redlink=1 "User:Endfish (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Vendors/data?diff=0))*
 
 ## General Offerings Schema
 
@@ -367,7 +367,7 @@ return {
 				{ "Arcane Primary Charger", "Arcane", 10 },
 				{ "Combat Discipline", "Mod", 20 },
 				{ "Adaptation", "Mod", 20 },
-				{ "Aerodynamic", "Mod", 20 },
+				{ "Aerodynamic", "Mod", 30 },
 				{ "Rolling Guard", "Mod", 20 },
 				{ "Shepherd", "Mod", 30 },
 				{ "Melee Guidance", "Mod", 20 },

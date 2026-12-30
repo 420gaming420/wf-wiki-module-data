@@ -996,7 +996,7 @@ return {
 				Range = 70,
 				ShotSpeed = 140,
 				ShotType = "Projectile",
-				StatusChance = 0.20
+				StatusChance = 0.3
 			}
 		},
 		Class = "Shotgun",
@@ -1061,7 +1061,7 @@ return {
 				Range = 300,
 				ShotSpeed = 400,
 				ShotType = "Projectile",
-				StatusChance = 0.20
+				StatusChance = 0.3
 			}
 		},
 		Class = "Archgun",
@@ -2618,7 +2618,8 @@ return {
 				PunchThrough = 0,
 				Range = 300,
 				ShotType = "Hit-Scan",
-				StatusChance = 0.5
+				StatusChance = 0.5,
+				Trigger = "Charge"
 			},
 			{
 				AttackIndex = 4,
@@ -2738,6 +2739,7 @@ return {
 				Range = 300,
 				ShotType = "Hit-Scan",
 				StatusChance = 0.5,
+				Trigger = "Charge"
 			},
 			{
 				AttackIndex = 4,
@@ -2846,6 +2848,7 @@ return {
 				MinSpread = 0,
 				Multishot = 1,
 				PunchThrough = 0,
+				ShotType = "Projectile",
 				StatusChance = 0.5,
 				Trigger = "Semi-Auto"
 			},
@@ -2951,6 +2954,7 @@ return {
 				MinSpread = 0,
 				Multishot = 1,
 				PunchThrough = 0,
+				ShotType = "Projectile",
 				StatusChance = 0.5,
 				Trigger = "Semi-Auto",
 			},
@@ -3588,7 +3592,7 @@ return {
 				AttackIndex = 1,
 				AttackName = "Normal Attack",
 				CritChance = 0.15,
-				CritMultiplier = 1.3,
+				CritMultiplier = 1.25,
 				Damage = {
 					Impact = 123.6,
 					Puncture = 82.4,

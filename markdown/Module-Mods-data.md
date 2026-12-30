@@ -1,12 +1,12 @@
 ---
 title: "Module:Mods/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods/data"
-wiki_timestamp: "2026-12-28T04:47:02Z"
+wiki_timestamp: "2026-12-30T06:14:20Z"
 ---
 
 Database for all [Mods](/w/Mod "Mod") in [WARFRAME](/w/WARFRAME "WARFRAME") (with the exception of unveiled [Riven Mods](/w/Riven_Mods "Riven Mods")). Preferably put new mods in the correct alphabetical order, but it is not necessary.
 
-:   *Last updated: Mon, 28 Dec 2026 04:47:02 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
+:   *Last updated: Wed, 30 Dec 2026 06:14:20 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Mods/data?diff=0))*
 
 ## Contents
 
@@ -2871,7 +2871,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "+40% Damage Resistance while Dodging\r\n-10% Mobility",
-			DescriptionPlain = "Adds Damage Resistance while Dodging at the cost of Mobility",
+			DescriptionPlain = "PvP Only: Adds Damage Resistance while Dodging at the cost of Mobility",
 			Image = "ArmoredEvadeMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/DamageResistanceLessSlide",
 			Introduced = "18.2",
@@ -2891,7 +2891,7 @@ local modData = {
 			BaseDrain = 6,
 			Conclave = true,
 			Description = "+50% Damage Resistance when knocked down\r\n-20% Slide",
-			DescriptionPlain = "Adds Damage Resistance when knocked down at the cost of Slide distance",
+			DescriptionPlain = "PvP Only: Adds Damage Resistance when knocked down at the cost of Slide distance",
 			Image = "ArmoredRecoveryMod.png",
 			InternalName = "/Lotus/Upgrades/Mods/PvPMods/Warframe/RagdollImmunityMod",
 			Introduced = "18.2",

@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-27T08:27:59.875Z"
+    "converted_at": "2026-12-30T09:05:51.624Z"
   },
   "_comments": "\t\t\t--IncompatibilityTags = {  },\n\t\t\t--UpgradeTypes = {  }\n\t\t\t--IncompatibilityTags = { \"OPERATOR_SUIT\" },\n\t\t\t--UpgradeTypes = { \"\" }\n\t\t\t--IncompatibilityTags = { \"\" },",
   "Arcanes": {
@@ -24,16 +24,17 @@
       "CodexSecret": false
     },
     "Arcane Strike": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeSpeedOnHit",
       "Type": "Warframe",
       "Description": "On Hit:\r\n15% chance for +60% Attack Speed to Melee Weapons for 18s",
-      "Link": "Arcane Strike",
+      "DescriptionPlain": "On Hit, chance to increase Attack Speed to Melee Weapons",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "WEAPON_FIRE_RATE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeSpeedOnHit",
+      "Link": "Arcane Strike",
       "IsRefreshable": true,
       "Image": "ArcaneStrike.png",
       "Name": "Arcane Strike",
@@ -96,10 +97,11 @@
     "Magus Lockdown": {
       "Type": "Operator",
       "Description": "On Void Sling:\r\nDrop a mine that tethers up to 10 enemies in 15m for 4s.",
-      "Link": "Magus Lockdown",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Void Sling, drop a mine that tethers up to 10 enemies temporarily",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Lockdown",
       "Image": "MagusLockdown.png",
       "Name": "Magus Lockdown",
       "Introduced": "24.2",
@@ -109,16 +111,17 @@
       "CodexSecret": true
     },
     "Arcane Precision": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolDamageOnHeadshot",
       "Type": "Warframe",
       "Description": "On Weak Point Hit:\r\n+300% Damage for 18s on Secondary Weapon",
-      "Link": "Arcane Precision",
+      "DescriptionPlain": "On Weak Point Hit, increases Secondary Weapon Damage",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_DAMAGE_AMOUNT",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolDamageOnHeadshot",
+      "Link": "Arcane Precision",
       "IsRefreshable": false,
       "Image": "ArcanePrecision.png",
       "Name": "Arcane Precision",
@@ -131,16 +134,17 @@
       "CodexSecret": true
     },
     "Arcane Grace": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/HealthRegenOnDamage",
       "Type": "Warframe",
       "Description": "On Health Damaged:\r\n9% chance for +6% Health Regeneration/s for 9s",
-      "Link": "Arcane Grace",
+      "DescriptionPlain": "On Health Damaged, chance to grant Health Regeneration",
       "Rarity": "Legendary",
       "UpgradeTypes": [
         "AVATAR_HEAL_PERCENT_MAX_HEALTH",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/HealthRegenOnDamage",
+      "Link": "Arcane Grace",
       "IsRefreshable": false,
       "Image": "ArcaneGrace.png",
       "Name": "Arcane Grace",
@@ -170,10 +174,11 @@
     "Arcane Camisado": {
       "Type": "Warframe",
       "Description": "Attacks from summoned minions increase Ability Strength by 6% up to 60% on the next Ability Cast. Summons gain 20% Movement Speed.",
-      "Link": "Arcane Camisado",
-      "MaxRank": 5,
+      "DescriptionPlain": "Attacks from Summons increase Ability Strength on the next Ability Cast. Summons gain increased Movement Speed",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Camisado",
       "Image": "ArcaneCamisado.png",
       "Name": "Arcane Camisado",
       "Introduced": "38",
@@ -183,16 +188,17 @@
       "CodexSecret": true
     },
     "Arcane Awakening": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/PistolDamageOnReload",
       "Type": "Warframe",
       "Description": "On Reload:\r\n60% chance for +150% Damage to Pistols for 24s",
-      "Link": "Arcane Awakening",
+      "DescriptionPlain": "On Reload, chance to increase Damage to Secondary Weapons temporarily",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "WEAPON_DAMAGE_AMOUNT",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/PistolDamageOnReload",
+      "Link": "Arcane Awakening",
       "IsRefreshable": true,
       "Image": "ArcaneAwakening.png",
       "Name": "Arcane Awakening",
@@ -205,9 +211,10 @@
       "CodexSecret": true
     },
     "Arcane Ice Storm": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityPowerOnFreeze",
       "Type": "Warframe",
       "Description": "On Enemy Frozen: Gain +2% Ability Strength and +2% Ability Duration for 15s. Stacks up to 20x.",
-      "Link": "Arcane Ice Storm",
+      "DescriptionPlain": "On Enemy Frozen, gain Ability Strength and Ability Duration",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "AVATAR_ABILITY_STRENGTH",
@@ -215,7 +222,7 @@
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityPowerOnFreeze",
+      "Link": "Arcane Ice Storm",
       "IsRefreshable": true,
       "Image": "ArcaneIceStorm.png",
       "Name": "Arcane Ice Storm",
@@ -228,16 +235,17 @@
       "CodexSecret": true
     },
     "Arcane Battery": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MaxEnergyForArmor",
       "Type": "Warframe",
       "Description": "Gain 0.30 maximum Energy per Armor point, up to 1000 Energy.",
-      "Link": "Arcane Battery",
+      "DescriptionPlain": "Gain 0.30 Maximum Energy per Armor point, up to 1000 Energy",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "AVATAR_POWER_MAX",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MaxEnergyForArmor",
+      "Link": "Arcane Battery",
       "IsRefreshable": true,
       "Image": "ArcaneBattery.png",
       "Name": "Arcane Battery",
@@ -250,15 +258,16 @@
       "CodexSecret": true
     },
     "Arcane Bodyguard": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealCompanionOnSixMeleeKills",
       "Type": "Warframe",
       "Description": "On 6 Melee Kills within 30s:\r\nHeal Companion for 900",
-      "Link": "Arcane Bodyguard",
+      "DescriptionPlain": "On 6 Melee Kills within 30s, heal Companion for 900",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealCompanionOnSixMeleeKills",
+      "Link": "Arcane Bodyguard",
       "IsRefreshable": true,
       "Image": "ArcaneBodyguard.png",
       "Name": "Arcane Bodyguard",
@@ -271,15 +280,16 @@
       "CodexSecret": true
     },
     "Arcane Intention": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/HealthWhileUsingChanneledAbilities",
       "Type": "Warframe",
       "Description": "Gain +250 Max Health per active channeled ability.",
-      "Link": "Arcane Intention",
+      "DescriptionPlain": "Gain Max Health per active Channeled Ability",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/HealthWhileUsingChanneledAbilities",
+      "Link": "Arcane Intention",
       "IsRefreshable": true,
       "Image": "ArcaneIntention.png",
       "Name": "Arcane Intention",
@@ -332,10 +342,11 @@
     "Exodia Hunt": {
       "Type": "Zaw",
       "Description": "On Ground Slam:\r\n50% chance to pull enemies within 12m into melee range.",
-      "Link": "Exodia Hunt",
+      "DescriptionPlain": "On Slam Attack, chance to pull nearby enemies towards the player",
       "Rarity": "Rare",
-      "MaxRank": 3,
       "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GroundSlamPull",
+      "MaxRank": 3,
+      "Link": "Exodia Hunt",
       "IsRefreshable": true,
       "Image": "ExodiaHunt.png",
       "Name": "Exodia Hunt",
@@ -351,10 +362,11 @@
     "Emergence Dissipate": {
       "Type": "Operator",
       "Description": "While in Void Sling: Press <PRE_ATTACK> to dissipate the endpoint in a 10m radius. Enemies hit create a short lived Void Mote that replenishes 10 Energy on pick up.",
-      "Link": "Emergence Dissipate",
-      "MaxRank": 5,
+      "DescriptionPlain": "While in Void Sling, press Attack Key to cancel Void Sling and create an radial effect. Enemies hit by the radius create a short-lived Void Mote that restores 10 Energy on pick up",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Emergence Dissipate",
       "Image": "EmergenceDissipate.png",
       "Name": "Emergence Dissipate",
       "Introduced": "31.5",
@@ -385,16 +397,17 @@
       "CodexSecret": true
     },
     "Arcane Guardian": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ArmourOnDamage",
       "Type": "Warframe",
       "Description": "On Damaged:\r\n15% chance for +900 Armor for 20s",
-      "Link": "Arcane Guardian",
+      "DescriptionPlain": "On Damaged, chance to grant temporary Armor",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "AVATAR_ARMOUR",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ArmourOnDamage",
+      "Link": "Arcane Guardian",
       "IsRefreshable": false,
       "Image": "ArcaneGuardian.png",
       "Name": "Arcane Guardian",
@@ -449,10 +462,11 @@
     "Arcane Expertise": {
       "Type": "Warframe",
       "Description": "100% of Ability Strength modifiers are also applied to Max Shields.",
-      "Link": "Arcane Expertise",
-      "MaxRank": 5,
+      "DescriptionPlain": "Max Shields is affected by Ability Strength modifiers",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Expertise",
       "Image": "ArcaneExpertise.png",
       "Name": "Arcane Expertise",
       "Introduced": "41",
@@ -462,15 +476,16 @@
       "CodexSecret": true
     },
     "Eternal Eradicate": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnOperatorAbilityIncreaseDamage",
       "Type": "Amp",
       "Description": "On Operator Ability:\r\n+60% Damage to Amps for 8s",
-      "Link": "Eternal Eradicate",
+      "DescriptionPlain": "On Operator Ability, increases Amp Damage temporarily",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_DAMAGE_AMOUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnOperatorAbilityIncreaseDamage",
+      "Link": "Eternal Eradicate",
       "IsRefreshable": true,
       "Image": "EternalEradicate.png",
       "Name": "Eternal Eradicate",
@@ -485,10 +500,11 @@
     "Arcane Bellicose": {
       "Type": "Warframe",
       "Description": "Gain 6% Ability Strength for every 250 Max Health up to 72%.",
-      "Link": "Arcane Bellicose",
-      "MaxRank": 5,
+      "DescriptionPlain": "Gain Ability Strength for every 250 Max Health",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Bellicose",
       "Image": "ArcaneBellicose.png",
       "Name": "Arcane Bellicose",
       "Introduced": "38",
@@ -498,16 +514,17 @@
       "CodexSecret": true
     },
     "Arcane Fury": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneMeleeDamageOnCrit",
       "Type": "Warframe",
       "Description": "On Critical Hit:\r\n60% chance for +180% Melee Damage to Melee Weapons for 18s",
-      "Link": "Arcane Fury",
+      "DescriptionPlain": "On Critical Hit, chance to increase Melee Damage temporarily",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_MELEE_DAMAGE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneMeleeDamageOnCrit",
+      "Link": "Arcane Fury",
       "IsRefreshable": true,
       "Image": "ArcaneFury.png",
       "Name": "Arcane Fury",
@@ -520,15 +537,16 @@
       "CodexSecret": true
     },
     "Exodia Might": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/FinisherLifesteal",
       "Type": "Zaw",
       "Description": "On Finisher Kill:\r\n50% chance for +30% Life Steal for 8s",
-      "Link": "Exodia Might",
+      "DescriptionPlain": "On Finisher Kill, chance to add temporary Life Steal",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_LIFE_STEAL"
       ],
       "MaxRank": 3,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/FinisherLifesteal",
+      "Link": "Exodia Might",
       "IsRefreshable": true,
       "Image": "ExodiaMight.png",
       "Name": "Exodia Might",
@@ -559,10 +577,11 @@
     "Arcane Impetus": {
       "Type": "Warframe",
       "Description": "Unique Status Effects from Abilities grant +6% Ability Strength and +3% Ability Efficiency for 20s.",
-      "Link": "Arcane Impetus",
-      "MaxRank": 5,
+      "DescriptionPlain": "Unique Status Effects from Abilities grant temporary Ability Strength and Ability Efficiency",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Impetus",
       "Image": "ArcaneImpetus.png",
       "Name": "Arcane Impetus",
       "Introduced": "38",
@@ -593,15 +612,16 @@
       "CodexSecret": true
     },
     "Arcane Eruption": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialKnockdownOnEnergyPickup",
       "Type": "Warframe",
       "Description": "On Energy Pickup:\r\n100% chance to Knockdown nearby enemies",
-      "Link": "Arcane Eruption",
+      "DescriptionPlain": "On Energy Pickup, chance to Knockdown nearby enemies",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialKnockdownOnEnergyPickup",
+      "Link": "Arcane Eruption",
       "IsRefreshable": true,
       "Image": "ArcaneEruption.png",
       "Name": "Arcane Eruption",
@@ -629,16 +649,17 @@
       "CodexSecret": true
     },
     "Arcane Blessing": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/IncreaseMaxHealthOnHealthPickup",
       "Type": "Warframe",
       "Description": "On Health Pickup:\r\n+24 Max Health. Stacks up to 50x.",
-      "Link": "Arcane Blessing",
+      "DescriptionPlain": "On Health Pickup, increases Max Health",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "AVATAR_HEALTH_MAX_INC_ON_PICKUP",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/IncreaseMaxHealthOnHealthPickup",
+      "Link": "Arcane Blessing",
       "IsRefreshable": false,
       "Image": "ArcaneBlessing.png",
       "Name": "Arcane Blessing",
@@ -666,16 +687,17 @@
       "CodexSecret": true
     },
     "Arcane Healing": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/RadiationProcResist",
       "Type": "Warframe",
       "Description": "+102% chance to resist a <DT_RADIATION_COLOR>Radiation Status effect.",
-      "Link": "Arcane Healing",
+      "DescriptionPlain": "Guarantees resistance to Radiation Status Effects",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "AVATAR_INJURY_BLOCK_CHANCE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/RadiationProcResist",
+      "Link": "Arcane Healing",
       "IsRefreshable": true,
       "Image": "ArcaneHealing.png",
       "Name": "Arcane Healing",
@@ -688,16 +710,17 @@
       "CodexSecret": true
     },
     "Arcane Blade Charger": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDmgOnRifleKill",
       "Type": "Warframe",
       "Description": "On Primary Weapon Kill:\r\n30% chance for +300% Melee Damage for 12s",
-      "Link": "Arcane Blade Charger",
+      "DescriptionPlain": "On Primary Weapon Kill, chance to increase Melee Damage temporarily",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_MELEE_DAMAGE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDmgOnRifleKill",
+      "Link": "Arcane Blade Charger",
       "IsRefreshable": true,
       "Image": "ArcaneBladeCharger.png",
       "Name": "Arcane Blade Charger",
@@ -732,16 +755,17 @@
       "CodexSecret": false
     },
     "Arcane Acceleration": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunSpeedOnCrit",
       "Type": "Warframe",
       "Description": "On Critical Hit:\r\n30% chance for +90% Fire Rate to Primary Weapons (Excludes Shotguns) for 9s",
-      "Link": "Arcane Acceleration",
+      "DescriptionPlain": "On Critical Hit, chance to increase Fire Rate to Primary Weapons (Excludes Shotguns)",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "WEAPON_FIRE_RATE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunSpeedOnCrit",
+      "Link": "Arcane Acceleration",
       "IsRefreshable": true,
       "Image": "ArcaneAcceleration.png",
       "Name": "Arcane Acceleration",
@@ -775,13 +799,14 @@
     "Magus Husk": {
       "Type": "Operator",
       "Description": "On Transference Out:\r\n+300 Armor",
-      "Link": "Magus Husk",
+      "DescriptionPlain": "On Transference Out, increases Armor",
+      "Rarity": "Common",
       "UpgradeTypes": [
         "AVATAR_ARMOUR"
       ],
       "MaxRank": 5,
-      "Rarity": "Common",
       "IsRefreshable": true,
+      "Link": "Magus Husk",
       "Image": "MagusHusk.png",
       "Name": "Magus Husk",
       "Introduced": "22",
@@ -791,16 +816,17 @@
       "CodexSecret": true
     },
     "Arcane Phantasm": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnParry",
       "Type": "Warframe",
       "Description": "On Block:\r\n45% chance for +60% Speed for 18s",
-      "Link": "Arcane Phantasm",
+      "DescriptionPlain": "On Block, chance to increase Movement Speed",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "AVATAR_MOVEMENT_SPEED",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnParry",
+      "Link": "Arcane Phantasm",
       "IsRefreshable": true,
       "Image": "ArcanePhantasm.png",
       "Name": "Arcane Phantasm",
@@ -830,10 +856,11 @@
     "Magus Nourish": {
       "Type": "Operator",
       "Description": "While An Operator:\r\nRestores 35 Health/s to Warframe.",
-      "Link": "Magus Nourish",
-      "MaxRank": 5,
+      "DescriptionPlain": "While as Operator, restores 35 Health/s to Warframe",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Nourish",
       "Image": "MagusNourish.png",
       "Name": "Magus Nourish",
       "Introduced": "22",
@@ -845,10 +872,11 @@
     "Magus Revert": {
       "Type": "Operator",
       "Description": "On Void Sling:\r\nUse again within 3s, to return the Operator to their original position at no energy cost. Restores 60 Health. 3s cooldown.",
-      "Link": "Magus Revert",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Void Sling, use again within 3s to return the Operator to their original position at no Energy cost. Restores 60 Health",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Revert",
       "Image": "MagusRevert.png",
       "Name": "Magus Revert",
       "Introduced": "24.2",
@@ -860,10 +888,11 @@
     "Arcane Investment": {
       "Type": "Warframe",
       "Description": "On Energy Pickup: increases max Energy by 12, max 600.",
-      "Link": "Arcane Investment",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Energy Pickup, increases Max Energy",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Investment",
       "Image": "ArcaneInvestment.png",
       "Name": "Arcane Investment",
       "Introduced": "45",
@@ -875,10 +904,11 @@
     "Melee Afflictions": {
       "Type": "Melee",
       "Description": "Enemies affected by Status Effects gain 6 additional stacks when they're knocked down or flung by melee attacks.",
-      "Link": "Melee Afflictions",
-      "MaxRank": 5,
+      "DescriptionPlain": "Enemies affected by Status Effects gain 6 additional stacks when they're knocked down or flung by Melee Attacks",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Melee Afflictions",
       "Image": "MeleeAfflictions.png",
       "Name": "Melee Afflictions",
       "Introduced": "36",
@@ -888,16 +918,17 @@
       "CodexSecret": true
     },
     "Arcane Agility": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnDamage",
       "Type": "Warframe",
       "Description": "On Damaged:\r\n60% chance for +60% Parkour Velocity for 18s",
-      "Link": "Arcane Agility",
+      "DescriptionPlain": "On Damaged, chance to increase Parkour Velocity temporarily",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "AVATAR_PARKOUR_BOOST",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnDamage",
+      "Link": "Arcane Agility",
       "IsRefreshable": true,
       "Image": "ArcaneAgility.png",
       "Name": "Arcane Agility",
@@ -912,10 +943,11 @@
     "Magus Aggress": {
       "Type": "Operator",
       "Description": "On Warframe Melee Transference: Heavy Blades deal +300% Critical Damage for 4 consecutive attacks. Cooldown 20s.",
-      "Link": "Magus Aggress",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Warframe Melee Transference, Heavy Blade Melee Weapons deal increased Critical Damage for 4 consecutive attacks",
       "Rarity": "Uncommon",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Aggress",
       "Image": "MagusAggress.png",
       "Name": "Magus Aggress",
       "Introduced": "33",
@@ -927,10 +959,11 @@
     "Magus Repair": {
       "Type": "Operator",
       "Description": "On Void Mode:\r\nHeal Warframes within 30m by 25% Health/s.",
-      "Link": "Magus Repair",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Void Mode, heal nearby Warframes",
       "Rarity": "Uncommon",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Repair",
       "Image": "MagusRepair.png",
       "Name": "Magus Repair",
       "Introduced": "24.2",
@@ -940,15 +973,16 @@
       "CodexSecret": true
     },
     "Exodia Triumph": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusChannelingDamage",
       "Type": "Zaw",
       "Description": "+50% Additional Combo Count Chance",
-      "Link": "Exodia Triumph",
+      "DescriptionPlain": "Increases Additional Combo Count Chance",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "WEAPON_MELEE_COMBO_GAIN_EXTRA_CHANCE"
       ],
       "MaxRank": 3,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusChannelingDamage",
+      "Link": "Exodia Triumph",
       "IsRefreshable": false,
       "Image": "ExodiaTriumph.png",
       "Name": "Exodia Triumph",
@@ -977,16 +1011,17 @@
       "CodexSecret": true
     },
     "Arcane Pistoleer": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AmmoEfficiencyOnPistolHeadshot",
       "Type": "Warframe",
       "Description": "On Pistol Weak Point Kill:\r\n60% chance for Infinite Ammo for 12s",
-      "Link": "Arcane Pistoleer",
+      "DescriptionPlain": "On Pistol Weak Point Kill, chance to grant temporary Infinite Ammo",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_AMMO_CONSUME_RATE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AmmoEfficiencyOnPistolHeadshot",
+      "Link": "Arcane Pistoleer",
       "IsRefreshable": false,
       "Image": "ArcanePistoleer.png",
       "Name": "Arcane Pistoleer",
@@ -1000,16 +1035,17 @@
       "CodexSecret": true
     },
     "Arcane Tanker": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnHeavyGunEquipped",
       "Type": "Warframe",
       "Description": "On Archgun Equipped:\r\n+1,200 Armor for 60s",
-      "Link": "Arcane Tanker",
+      "DescriptionPlain": "On Equipping Archgun, gain 1,200 Armor temporarily",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "AVATAR_ARMOUR",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnHeavyGunEquipped",
+      "Link": "Arcane Tanker",
       "IsRefreshable": false,
       "Image": "ArcaneTanker.png",
       "Name": "Arcane Tanker",
@@ -1022,16 +1058,17 @@
       "CodexSecret": true
     },
     "Arcane Warmth": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/FreezeProcResist",
       "Type": "Warframe",
       "Description": "+102% chance to resist a <DT_FREEZE_COLOR>Cold Status effect.",
-      "Link": "Arcane Warmth",
+      "DescriptionPlain": "Guarantees resistance to Cold Status Effects",
       "Rarity": "Common",
       "UpgradeTypes": [
         "AVATAR_INJURY_BLOCK_CHANCE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/FreezeProcResist",
+      "Link": "Arcane Warmth",
       "IsRefreshable": true,
       "Image": "ArcaneWarmth.png",
       "Name": "Arcane Warmth",
@@ -1046,10 +1083,11 @@
     "Arcane Transposition": {
       "Type": "Warframe",
       "Description": "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.",
-      "Link": "Arcane Transposition",
-      "MaxRank": 5,
+      "DescriptionPlain": "When Health is above 1,000, convert Health into Energy at a rate of 6/s",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Transposition",
       "Image": "ArcaneTransposition.png",
       "Name": "Arcane Transposition",
       "Introduced": "45",
@@ -1093,15 +1131,16 @@
       "CodexSecret": true
     },
     "Arcane Trickery": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/InvisibilityOnFinisher",
       "Type": "Warframe",
       "Description": "On Finisher Kill:\r\n15% chance to become invisible for 30s",
-      "Link": "Arcane Trickery",
+      "DescriptionPlain": "On Finisher Kill, chance to become Invisible",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/InvisibilityOnFinisher",
+      "Link": "Arcane Trickery",
       "IsRefreshable": true,
       "Image": "ArcaneTrickery.png",
       "Name": "Arcane Trickery",
@@ -1134,10 +1173,11 @@
     "Akimbo Slip Shot": {
       "Type": "Secondary",
       "Description": "While sliding or aim gliding: Gain 65% ammo efficiency with Dual Pistols.",
-      "Link": "Akimbo Slip Shot",
-      "MaxRank": 5,
+      "DescriptionPlain": "While Sliding or Aim Gliding, gain Ammo Efficiency with Dual Pistols",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": false,
+      "Link": "Akimbo Slip Shot",
       "Image": "AkimboSlipShot.png",
       "Name": "Akimbo Slip Shot",
       "Introduced": "33.5",
@@ -1149,10 +1189,11 @@
     "Cascadia Empowered": {
       "Type": "Secondary",
       "Description": "On Status Effect:\r\nDeals +750 Damage matching the Damage Type of the Status Effect",
-      "Link": "Cascadia Empowered",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Status Effect, deal an additional Damage instance matching the Damage Type of the Status Effect",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Cascadia Empowered",
       "Image": "CascadiaEmpowered.png",
       "Name": "Cascadia Empowered",
       "Introduced": "31.5",
@@ -1162,16 +1203,17 @@
       "CodexSecret": false
     },
     "Arcane Nullifier": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/MagneticProcResist",
       "Type": "Warframe",
       "Description": "+102% chance to resist a <DT_MAGNETIC_COLOR>Magnetic Status effect.",
-      "Link": "Arcane Nullifier",
+      "DescriptionPlain": "Guarantees resistance to Magnetic Status Effects",
       "Rarity": "Common",
       "UpgradeTypes": [
         "AVATAR_INJURY_BLOCK_CHANCE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/MagneticProcResist",
+      "Link": "Arcane Nullifier",
       "IsRefreshable": true,
       "Image": "ArcaneNullifier.png",
       "Name": "Arcane Nullifier",
@@ -1184,16 +1226,17 @@
       "CodexSecret": true
     },
     "Arcane Primary Charger": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDmgOnMeleeKill",
       "Type": "Warframe",
       "Description": "On Melee Kill:\r\n30% chance for +300% Primary Weapon Damage for 12s",
-      "Link": "Arcane Primary Charger",
+      "DescriptionPlain": "On Melee Kill, chance to increase Primary Weapon Damage",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_DAMAGE_AMOUNT",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDmgOnMeleeKill",
+      "Link": "Arcane Primary Charger",
       "IsRefreshable": true,
       "Image": "ArcanePrimaryCharger.png",
       "Name": "Arcane Primary Charger",
@@ -1208,13 +1251,14 @@
     "Cascadia Accuracy": {
       "Type": "Secondary",
       "Description": "On Roll:\r\n+300% Critical Chance on Weak Point Hits for 4s",
-      "Link": "Cascadia Accuracy",
+      "DescriptionPlain": "On Roll, increases Critical Chance on Weak Point Hits temporarily",
+      "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_CRIT_CHANCE_BODY_PART"
       ],
       "MaxRank": 5,
-      "Rarity": "Rare",
       "IsRefreshable": true,
+      "Link": "Cascadia Accuracy",
       "Image": "CascadiaAccuracy.png",
       "Name": "Cascadia Accuracy",
       "Introduced": "31.5",
@@ -1224,15 +1268,16 @@
       "CodexSecret": false
     },
     "Arcane Double Back": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/DamageResistanceStacksOverTime",
       "Type": "Warframe",
       "Description": "Gain +25% damage resistance for 4s per Dodge, Double Jump and Bullet Jump. Stacks up to 3x.",
-      "Link": "Arcane Double Back",
+      "DescriptionPlain": "Gain temporary Damage Resistance per Dodge, Double Jump and Bullet Jump",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/DamageResistanceStacksOverTime",
+      "Link": "Arcane Double Back",
       "IsRefreshable": true,
       "Image": "ArcaneDoubleBack.png",
       "Name": "Arcane Double Back",
@@ -1245,15 +1290,16 @@
       "CodexSecret": false
     },
     "Arcane Steadfast": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/NoCostCastChanceOnCast",
       "Type": "Warframe",
       "Description": "On Ability Cast: 20% chance that the next three Abilities will not cost Energy.",
-      "Link": "Arcane Steadfast",
+      "DescriptionPlain": "On Ability Cast, chance that the next three Abilities will not cost Energy",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/NoCostCastChanceOnCast",
+      "Link": "Arcane Steadfast",
       "IsRefreshable": false,
       "Image": "ArcaneSteadfast.png",
       "Name": "Arcane Steadfast",
@@ -1268,10 +1314,11 @@
     "Exodia Contagion": {
       "Type": "Zaw",
       "Description": "After a Bullet Jump or Double Jump:\r\nMelee while Aim Gliding launches a projectile that explodes on impact",
-      "Link": "Exodia Contagion",
+      "DescriptionPlain": "After a Bullet Jump or Double Jump, Melee while Aim Gliding launches a projectile that explodes on impact, dealing AoE Viral Damage",
       "Rarity": "Legendary",
-      "MaxRank": 3,
       "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneProjectileOnJump",
+      "MaxRank": 3,
+      "Link": "Exodia Contagion",
       "IsRefreshable": true,
       "Image": "ExodiaContagion.png",
       "Name": "Exodia Contagion",
@@ -1285,15 +1332,16 @@
       "CodexSecret": true
     },
     "Exodia Valor": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritChannelingDamage",
       "Type": "Zaw",
       "Description": "+200% Additional Combo Count Chance on Lifted enemies",
-      "Link": "Exodia Valor",
+      "DescriptionPlain": "Increases Additional Combo Count Chance on damaging Lifted enemies",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "WEAPON_MELEE_COMBO_GAIN_EXTRA_CHANCE"
       ],
       "MaxRank": 3,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritChannelingDamage",
+      "Link": "Exodia Valor",
       "IsRefreshable": false,
       "Image": "ExodiaValor.png",
       "Name": "Exodia Valor",
@@ -1309,10 +1357,11 @@
     "Emergence Renewed": {
       "Type": "Operator",
       "Description": "On Energy Depleted:\r\nIncrease Energy Regeneration by 300% over 5s. Cooldown: 30s",
-      "Link": "Emergence Renewed",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Energy Depleted, increase Energy Regeneration",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": false,
+      "Link": "Emergence Renewed",
       "Image": "EmergenceRenewed.png",
       "Name": "Emergence Renewed",
       "Introduced": "31.5",
@@ -1324,10 +1373,11 @@
     "Emergence Savior": {
       "Type": "Operator",
       "Description": "On Lethal Damage:\r\nBecome invulnerable for 5s and recover 60% Health. Cooldown: 90s",
-      "Link": "Emergence Savior",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Lethal Damage, become temporarily Invulnerable and recover Health",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": false,
+      "Link": "Emergence Savior",
       "Image": "EmergenceSavior.png",
       "Name": "Emergence Savior",
       "Introduced": "31.5",
@@ -1339,10 +1389,11 @@
     "Arcane Circumvent": {
       "Type": "Warframe",
       "Description": "Roll through enemies to steal 50% of their defenses for yourself. Stolen Armor lasts 15s.",
-      "Link": "Arcane Circumvent",
-      "MaxRank": 5,
+      "DescriptionPlain": "Roll through enemies to strip 50% of their Armor, Shields, and Overguard and give them to your Warframe. Stolen Armor lasts 15s. Stolen Shields and Overguard have no duration",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Circumvent",
       "Image": "ArcaneCircumvent.png",
       "Name": "Arcane Circumvent",
       "Introduced": "41",
@@ -1354,10 +1405,11 @@
     "Exodia Force": {
       "Type": "Zaw",
       "Description": "On Status Effect:\r\n50% chance to deal 200% Weapon Damage to enemies within 6m.",
-      "Link": "Exodia Force",
+      "DescriptionPlain": "On Status Effect, chance to create a radial blast around the player that scales off Weapon Damage",
       "Rarity": "Rare",
-      "MaxRank": 3,
       "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusTriggerRadialDamage",
+      "MaxRank": 3,
+      "Link": "Exodia Force",
       "IsRefreshable": true,
       "Image": "ExodiaForce.png",
       "Name": "Exodia Force",
@@ -1430,15 +1482,16 @@
       "CodexSecret": false
     },
     "Exodia Brave": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ChannelKillEnergyRate",
       "Type": "Zaw",
       "Description": "On Heavy Attack Kill:\r\n+5 Energy Rate for 4s. Stacks up to 3x.",
-      "Link": "Exodia Brave",
+      "DescriptionPlain": "On Heavy Attack Kill, increases Energy Regeneration temporarily",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "AVATAR_POWER_RATE"
       ],
       "MaxRank": 3,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ChannelKillEnergyRate",
+      "Link": "Exodia Brave",
       "IsRefreshable": false,
       "Image": "ExodiaBrave.png",
       "Name": "Exodia Brave",
@@ -1454,10 +1507,11 @@
     "Magus Melt": {
       "Type": "Operator",
       "Description": "On Void Sling:\r\nIncrease <DT_FIRE_COLOR>Heat Damage in Operator Mode by 30% for 15s, stacking up to 7x.",
-      "Link": "Magus Melt",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Void Sling, increase Heat Damage in Operator Mode temporarily",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Melt",
       "Image": "MagusMelt.png",
       "Name": "Magus Melt",
       "Introduced": "24.2",
@@ -1467,15 +1521,16 @@
       "CodexSecret": true
     },
     "Eternal Logistics": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/AmpOnVoidSlingAmpAmmoEfficiency",
       "Type": "Amp",
       "Description": "On Void Sling:\r\n+75% Amp Ammo Efficiency for 8s",
-      "Link": "Eternal Logistics",
+      "DescriptionPlain": "On Void Sling, increases Amp Ammo Efficiency temporarily",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_AMMO_CONSUME_RATE"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/AmpOnVoidSlingAmpAmmoEfficiency",
+      "Link": "Eternal Logistics",
       "IsRefreshable": true,
       "Image": "EternalLogistics.png",
       "Name": "Eternal Logistics",
@@ -1490,13 +1545,14 @@
     "Cascadia Flare": {
       "Type": "Secondary",
       "Description": "On <DT_FIRE_COLOR>Heat Status Effect:\r\n+12% Damage for 10s. Stacks up to 480%.",
-      "Link": "Cascadia Flare",
+      "DescriptionPlain": "On Heat Status Effect, increases Damage temporarily",
+      "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_DAMAGE_AMOUNT"
       ],
       "MaxRank": 5,
-      "Rarity": "Rare",
       "IsRefreshable": true,
+      "Link": "Cascadia Flare",
       "Image": "CascadiaFlare.png",
       "Name": "Cascadia Flare",
       "Introduced": "31.6",
@@ -1506,16 +1562,17 @@
       "CodexSecret": false
     },
     "Arcane Velocity": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolSpeedOnCrit",
       "Type": "Warframe",
       "Description": "On Critical Hit:\r\n90% chance for +120% Fire Rate to Pistols for 9s",
-      "Link": "Arcane Velocity",
+      "DescriptionPlain": "On Critical Hit, chance to increase Fire Rate to Secondary Weapons",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "WEAPON_FIRE_RATE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolSpeedOnCrit",
+      "Link": "Arcane Velocity",
       "IsRefreshable": true,
       "Image": "ArcaneVelocity.png",
       "Name": "Arcane Velocity",
@@ -1528,16 +1585,17 @@
       "CodexSecret": true
     },
     "Arcane Arachne": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneBonusDamageOnWallLatch",
       "Type": "Warframe",
       "Description": "On Wall Latch:\r\n+150% Damage to Primary and Secondary weapons for 30s",
-      "Link": "Arcane Arachne",
+      "DescriptionPlain": "On Wall Latch, increases Damage to Primary Weapons and Secondary Weapons temporarily",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_DAMAGE_AMOUNT",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneBonusDamageOnWallLatch",
+      "Link": "Arcane Arachne",
       "IsRefreshable": false,
       "Image": "ArcaneArachne.png",
       "Name": "Arcane Arachne",
@@ -1552,10 +1610,11 @@
     "Arcane Escapist": {
       "Type": "Warframe",
       "Description": "On Mercy Kill: Gain a stack of Escapist, up to 9x. On taking fatal damage, consume 3 stacks to avoid death and become invulnerable for 12s.",
-      "Link": "Arcane Escapist",
+      "DescriptionPlain": "On Mercy Kill, gain a stack of Escapist. On taking Fatal Damage, consume 3 stacks to avoid death and become temporarily Invulnerable",
       "Rarity": "Legendary",
-      "MaxRank": 5,
       "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/InvulnerabilityOnDeathOnMercyKill",
+      "MaxRank": 5,
+      "Link": "Arcane Escapist",
       "IsRefreshable": true,
       "Image": "ArcaneEscapist.png",
       "Name": "Arcane Escapist",
@@ -1570,10 +1629,11 @@
     "Arcane Concentration": {
       "Type": "Warframe",
       "Description": "On Ability Cast:\r\n+60% Ability Duration for 3s",
-      "Link": "Arcane Concentration",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Ability Cast, increases Ability Duration temporarily",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Concentration",
       "Image": "ArcaneConcentration.png",
       "Name": "Arcane Concentration",
       "Introduced": "41",
@@ -1583,15 +1643,16 @@
       "CodexSecret": true
     },
     "Arcane Momentum": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneSniperSpeedOnCrit",
       "Type": "Warframe",
       "Description": "On Critical Hit:\r\n60% chance for +150% Reload Speed to Sniper Rifles for 12s",
-      "Link": "Arcane Momentum",
+      "DescriptionPlain": "On Critical Hit, chance to grant Reload Speed to Sniper Rifles",
       "Rarity": "Common",
       "UpgradeTypes": [
         "WEAPON_RELOAD_SPEED"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneSniperSpeedOnCrit",
+      "Link": "Arcane Momentum",
       "IsRefreshable": true,
       "Image": "ArcaneMomentum.png",
       "Name": "Arcane Momentum",
@@ -1619,16 +1680,17 @@
       "CodexSecret": true
     },
     "Arcane Avenger": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/CritChanceOnDamage",
       "Type": "Warframe",
       "Description": "On Damaged:\r\n21% chance for +45% Critical Chance for 12s",
-      "Link": "Arcane Avenger",
+      "DescriptionPlain": "On Damaged, chance to add Final Critical Chance to Weapons and Weapon Damage Abilities",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_CRIT_CHANCE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/CritChanceOnDamage",
+      "Link": "Arcane Avenger",
       "IsRefreshable": true,
       "Image": "ArcaneAvenger.png",
       "Name": "Arcane Avenger",
@@ -1641,9 +1703,10 @@
       "CodexSecret": true
     },
     "Arcane Reaper": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthRegenAndArmorOnMeleeKill",
       "Type": "Warframe",
       "Description": "On Melee Kill:\r\n+24 Health Regen/s and +660 Armor for 10s.",
-      "Link": "Arcane Reaper",
+      "DescriptionPlain": "On Melee Kill, increases Health Regeneration and Armor",
       "Rarity": "Legendary",
       "UpgradeTypes": [
         "AVATAR_HEAL_RATE",
@@ -1651,7 +1714,7 @@
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthRegenAndArmorOnMeleeKill",
+      "Link": "Arcane Reaper",
       "IsRefreshable": true,
       "Image": "ArcaneReaper.png",
       "Name": "Arcane Reaper",
@@ -1684,10 +1747,11 @@
     "Arcane Universal Fallout": {
       "Type": "Warframe",
       "Description": "Each <DT_RADIATION_COLOR>Radiation Status Effect inflicted on enemies by Abilities gives a 6% chance to drop a Universal Orb on enemy death.",
-      "Link": "Arcane Universal Fallout",
+      "DescriptionPlain": "Each Radiation Status Effect inflicted on enemies by Abilities gives a chance to grant drop a Universal Orb on enemy death",
       "Rarity": "Legendary",
-      "MaxRank": 5,
       "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityRadiationProcsCreateUniversalOrbsOnKill",
+      "MaxRank": 5,
+      "Link": "Arcane Universal Fallout",
       "IsRefreshable": true,
       "Image": "ArcaneUniversalFallout.png",
       "Name": "Arcane Universal Fallout",
@@ -1700,16 +1764,17 @@
       "CodexSecret": true
     },
     "Arcane Ice": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/FireProcResist",
       "Type": "Warframe",
       "Description": "+102% chance to resist a <DT_FIRE_COLOR>Heat Status effect.",
-      "Link": "Arcane Ice",
+      "DescriptionPlain": "Guarantees resistance to Heat Status Effects",
       "Rarity": "Common",
       "UpgradeTypes": [
         "AVATAR_INJURY_BLOCK_CHANCE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/FireProcResist",
+      "Link": "Arcane Ice",
       "IsRefreshable": true,
       "Image": "ArcaneIce.png",
       "Name": "Arcane Ice",
@@ -1754,13 +1819,14 @@
     "Magus Vigor": {
       "Type": "Operator",
       "Description": "On Transference Out:\r\n+600 Health",
-      "Link": "Magus Vigor",
+      "DescriptionPlain": "On Transference Out, increases Max Health",
+      "Rarity": "Common",
       "UpgradeTypes": [
         "AVATAR_HEALTH_MAX"
       ],
       "MaxRank": 5,
-      "Rarity": "Common",
       "IsRefreshable": true,
+      "Link": "Magus Vigor",
       "Image": "MagusVigor.png",
       "Name": "Magus Vigor",
       "Introduced": "22",
@@ -1811,10 +1877,11 @@
     "Magus Replenish": {
       "Type": "Operator",
       "Description": "On Void Sling:\r\nHeal 30% Health",
-      "Link": "Magus Replenish",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Void Sling, heal Health",
       "Rarity": "Uncommon",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Replenish",
       "Image": "MagusReplenish.png",
       "Name": "Magus Replenish",
       "Introduced": "22",
@@ -1847,13 +1914,14 @@
     "Magus Cadence": {
       "Type": "Operator",
       "Description": "On Void Sling:\r\n+90% Sprint Speed for 12s",
-      "Link": "Magus Cadence",
+      "DescriptionPlain": "On Void Sling, increases Sprint Speed temporarily",
+      "Rarity": "Uncommon",
       "UpgradeTypes": [
         "AVATAR_SPRINT_SPEED"
       ],
       "MaxRank": 5,
-      "Rarity": "Uncommon",
       "IsRefreshable": true,
+      "Link": "Magus Cadence",
       "Image": "MagusCadence.png",
       "Name": "Magus Cadence",
       "Introduced": "22",
@@ -1865,10 +1933,11 @@
     "Arcane Crepuscular": {
       "Type": "Warframe",
       "Description": "While invisible, gain +30% Ability Strength and +3x Final Critical Damage.",
-      "Link": "Arcane Crepuscular",
-      "MaxRank": 5,
+      "DescriptionPlain": "While Invisible, gain Ability Strength and Final Critical Damage to Weapons and Weapon Damage Abilities",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Crepuscular",
       "Image": "ArcaneCrepuscular.png",
       "Name": "Arcane Crepuscular",
       "Introduced": "38",
@@ -1899,15 +1968,16 @@
       "CodexSecret": true
     },
     "Arcane Pulse": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialHealOnHealthPickup",
       "Type": "Warframe",
       "Description": "On Health Pickup:\r\n60% chance to restore 500 Health to allies within 25m\r\n15s cooldown",
-      "Link": "Arcane Pulse",
+      "DescriptionPlain": "On Health Pickup, chance to grant restore 500 Health to nearby Allies",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialHealOnHealthPickup",
+      "Link": "Arcane Pulse",
       "IsRefreshable": false,
       "Image": "ArcanePulse.png",
       "Name": "Arcane Pulse",
@@ -1943,10 +2013,11 @@
     "Arcane Barricade": {
       "Type": "Warframe",
       "Description": "While Exalted Weapon is equipped: Set Damage Reduction to 70%. Ignores other sources of Damage Reduction.",
-      "Link": "Arcane Barricade",
-      "MaxRank": 5,
+      "DescriptionPlain": "While Exalted Weapon is equipped, set Damage Reduction to 70%. Ignores other sources of Damage Reduction",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Barricade",
       "Image": "ArcaneBarricade.png",
       "Name": "Arcane Barricade",
       "Introduced": "45",
@@ -1979,10 +2050,11 @@
     "Exodia Epidemic": {
       "Type": "Zaw",
       "Description": "After a Bullet Jump or Double Jump:\r\nSlam emits a shockwave forwards that suspends enemies in the air for a short period",
-      "Link": "Exodia Epidemic",
+      "DescriptionPlain": "After a Bullet Jump or Double Jump, Slam Attack shoots a shockwave forward that temporarily suspends enemies in the air",
       "Rarity": "Legendary",
-      "MaxRank": 3,
       "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneShockwaveOnJump",
+      "MaxRank": 3,
+      "Link": "Exodia Epidemic",
       "IsRefreshable": true,
       "Image": "ExodiaEpidemic.png",
       "Name": "Exodia Epidemic",
@@ -1998,10 +2070,11 @@
     "Magus Accelerant": {
       "Type": "Operator",
       "Description": "On Void Sling:\r\nReduce Enemy Resistance to <DT_FIRE_COLOR>Heat Damage by 65%.",
-      "Link": "Magus Accelerant",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Void Sling, enemies hit will have increased Heat Damage Vulnerability",
       "Rarity": "Common",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Accelerant",
       "Image": "MagusAccelerant.png",
       "Name": "Magus Accelerant",
       "Introduced": "24.2",
@@ -2011,16 +2084,17 @@
       "CodexSecret": true
     },
     "Arcane Rise": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/LongGunDamageOnReload",
       "Type": "Warframe",
       "Description": "On Reload:\r\n60% chance for +150% Damage to Primary Weapons for 24s",
-      "Link": "Arcane Rise",
+      "DescriptionPlain": "On Reload, chance to increase Primary Weapon Damage",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_DAMAGE_AMOUNT",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/LongGunDamageOnReload",
+      "Link": "Arcane Rise",
       "IsRefreshable": true,
       "Image": "ArcaneRise.png",
       "Name": "Arcane Rise",
@@ -2099,10 +2173,11 @@
     "Magus Anomaly": {
       "Type": "Operator",
       "Description": "On Transference In:\r\nEnemies within 30m are pulled towards Warframe. ",
-      "Link": "Magus Anomaly",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Transference In, nearby enemies are pulled towards Warframe",
       "Rarity": "Common",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Anomaly",
       "Image": "MagusAnomaly.png",
       "Name": "Magus Anomaly",
       "Introduced": "24.2",
@@ -2196,10 +2271,11 @@
     "Arcane Excision": {
       "Type": "Warframe",
       "Description": "On Ability <DT_SLASH_COLOR>Slash Damage: Gain +12% Health Regeneration/s for 6s.",
-      "Link": "Arcane Excision",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Ability Slash Damage, gain Health Regeneration",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Excision",
       "Image": "ArcaneExcision.png",
       "Name": "Arcane Excision",
       "Introduced": "45",
@@ -2211,10 +2287,11 @@
     "Arcane Truculence": {
       "Type": "Warframe",
       "Description": "When gaining 3,000 or more Overguard threshold, release a 30m Radial Attack that applies max <DT_VIRAL_COLOR>Viral Status stacks.",
-      "Link": "Arcane Truculence",
-      "MaxRank": 5,
+      "DescriptionPlain": "When gaining 3,000 or more Overguard threshold, release a Radial Attack that applies max Viral Status stacks",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Truculence",
       "Image": "ArcaneTruculence.png",
       "Name": "Arcane Truculence",
       "Introduced": "38",
@@ -2245,16 +2322,17 @@
       "CodexSecret": false
     },
     "Arcane Ultimatum": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneArmorOnFinisher",
       "Type": "Warframe",
       "Description": "On Finisher Kill:\r\n+1,200 Armor for 45s",
-      "Link": "Arcane Ultimatum",
+      "DescriptionPlain": "On Finisher Kill, gain 1,200 Armor temporarily",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "AVATAR_ARMOUR",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneArmorOnFinisher",
+      "Link": "Arcane Ultimatum",
       "IsRefreshable": true,
       "Image": "ArcaneUltimatum.png",
       "Name": "Arcane Ultimatum",
@@ -2269,10 +2347,11 @@
     "Arcane Persistence": {
       "Type": "Warframe",
       "Description": "Remove all Shields. If Armor is above 700: Cannot be hit for more than 500 Damage/s. Magnetic Status and Ability Nullifying Effects disable this protection.",
-      "Link": "Arcane Persistence",
-      "MaxRank": 5,
+      "DescriptionPlain": "Remove all Shields. If Armor is above 700, cannot be hit for more than 500 Damage per second. Magnetic Status and Ability Nullifying Effects disable this protection",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Persistence",
       "Image": "ArcanePersistence.png",
       "Name": "Arcane Persistence",
       "Introduced": "41",
@@ -2282,16 +2361,17 @@
       "CodexSecret": true
     },
     "Conjunction Voltage": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryReloadSpeedAndMultishotOnElectricProc",
       "Type": "Secondary",
       "Description": "On <DT_ELECTRICITY_COLOR>Electricity Status Effect:\r\n+1.5% Reload Speed and +3% Multishot for 12s. Stacks up to 40x.",
-      "Link": "Conjunction Voltage",
+      "DescriptionPlain": "On Electricity Status Effect, increases Reload Speed and Multishot temporarily",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_RELOAD_SPEED",
         "WEAPON_FIRE_ITERATIONS"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryReloadSpeedAndMultishotOnElectricProc",
+      "Link": "Conjunction Voltage",
       "IsRefreshable": true,
       "Image": "ConjunctionVoltage.png",
       "Name": "Conjunction Voltage",
@@ -2338,15 +2418,16 @@
       "CodexSecret": true
     },
     "Arcane Barrier": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/InstantShieldOnDamage",
       "Type": "Warframe",
       "Description": "On Shield Damaged:\r\n6% chance to instantly restore all Shields\r\n6s cooldown",
-      "Link": "Arcane Barrier",
+      "DescriptionPlain": "On Shield Damaged, chance to instantly restore all Shields",
       "Rarity": "Legendary",
       "UpgradeTypes": [
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/InstantShieldOnDamage",
+      "Link": "Arcane Barrier",
       "IsRefreshable": false,
       "Image": "ArcaneBarrier.png",
       "Name": "Arcane Barrier",
@@ -2415,10 +2496,11 @@
     "Arcane Glacier": {
       "Type": "Warframe",
       "Description": "On Ability <DT_FREEZE_COLOR>Cold Status: +60% Ability Damage on targets affected by <DT_FREEZE_COLOR>Cold Status for 7s.",
-      "Link": "Arcane Glacier",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Ability Cold Status, increases Ability Damage on targets affected by Cold Status",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Glacier",
       "Image": "ArcaneGlacier.png",
       "Name": "Arcane Glacier",
       "Introduced": "45",
@@ -2428,15 +2510,16 @@
       "CodexSecret": false
     },
     "Arcane Sculptor": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityEfficiencyOnAbilityObjectCreation",
       "Type": "Warframe",
       "Description": "On creating an object with abilities: casts have 175% Ability Efficiency for 12 seconds",
-      "Link": "Arcane Sculptor",
+      "DescriptionPlain": "On creating an Object with Abilities, Ability Casts have increased Ability Efficiency",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityEfficiencyOnAbilityObjectCreation",
+      "Link": "Arcane Sculptor",
       "IsRefreshable": true,
       "Image": "ArcaneSculptor.png",
       "Name": "Arcane Sculptor",
@@ -2481,13 +2564,14 @@
     "Magus Cloud": {
       "Type": "Operator",
       "Description": "On Void Mode:\r\n+300% Void Sling Radius for 6s",
-      "Link": "Magus Cloud",
+      "DescriptionPlain": "On Void Mode, increases Void Sling Radius temporarily",
+      "Rarity": "Uncommon",
       "UpgradeTypes": [
         "AVATAR_DASH_RADIUS"
       ],
       "MaxRank": 5,
-      "Rarity": "Uncommon",
       "IsRefreshable": false,
+      "Link": "Magus Cloud",
       "Image": "MagusCloud.png",
       "Name": "Magus Cloud",
       "Introduced": "22",
@@ -2538,10 +2622,11 @@
     "Eternal Onslaught": {
       "Type": "Amp",
       "Description": "On Energy Depleted:\r\n180% Critical Chance for 8s",
-      "Link": "Eternal Onslaught",
+      "DescriptionPlain": "On Energy Depleted, increases Critical Chance temporarily",
       "Rarity": "Rare",
-      "MaxRank": 5,
       "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/AmpOnEnergyDepletedCritChance",
+      "MaxRank": 5,
+      "Link": "Eternal Onslaught",
       "IsRefreshable": true,
       "Image": "EternalOnslaught.png",
       "Name": "Eternal Onslaught",
@@ -2556,13 +2641,14 @@
     "Fractalized Reset": {
       "Type": "Primary",
       "Description": "On Ability Cast:\r\n+240% Reload Speed for 5s",
-      "Link": "Fractalized Reset",
+      "DescriptionPlain": "On Ability Cast, increases Reload Speed temporarily",
+      "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_RELOAD_SPEED"
       ],
       "MaxRank": 5,
-      "Rarity": "Rare",
       "IsRefreshable": false,
+      "Link": "Fractalized Reset",
       "Image": "FractalizedReset.png",
       "Name": "Fractalized Reset",
       "Introduced": "31.5",
@@ -2572,16 +2658,17 @@
       "CodexSecret": false
     },
     "Arcane Tempo": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneShotgunSpeedOnCrit",
       "Type": "Warframe",
       "Description": "On Critical Hit:\r\n15% chance for +90% Fire Rate to Shotguns for 12s",
-      "Link": "Arcane Tempo",
+      "DescriptionPlain": "On Critical Hit, chance to increase Fire Rate to Shotguns",
       "Rarity": "Common",
       "UpgradeTypes": [
         "WEAPON_FIRE_RATE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneShotgunSpeedOnCrit",
+      "Link": "Arcane Tempo",
       "IsRefreshable": true,
       "Image": "ArcaneTempo.png",
       "Name": "Arcane Tempo",
@@ -2789,16 +2876,17 @@
       "CodexSecret": false
     },
     "Arcane Rage": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunDamageOnHeadshot",
       "Type": "Warframe",
       "Description": "On Headshot:\r\n15% chance for +180% Damage to Primary Weapons for 24s",
-      "Link": "Arcane Rage",
+      "DescriptionPlain": "On Headshot, chance to increase Primary Weapon Damage",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_DAMAGE_AMOUNT",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunDamageOnHeadshot",
+      "Link": "Arcane Rage",
       "IsRefreshable": true,
       "Image": "ArcaneRage.png",
       "Name": "Arcane Rage",
@@ -2828,10 +2916,11 @@
     "Magus Elevate": {
       "Type": "Operator",
       "Description": "On Transference In:\r\n95% chance to restore 300 Health to Warframe",
-      "Link": "Magus Elevate",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Transference In, chance to restore 300 Health to Warframe",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": false,
+      "Link": "Magus Elevate",
       "Image": "MagusElevate.png",
       "Name": "Magus Elevate",
       "Introduced": "22",
@@ -2871,16 +2960,17 @@
       "CodexSecret": true
     },
     "Arcane Deflection": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SlashProcResist",
       "Type": "Warframe",
       "Description": "+102% chance to resist a <DT_SLASH_COLOR>Slash Status effect.",
-      "Link": "Arcane Deflection",
+      "DescriptionPlain": "Guarantees resistance to Slash Status Effect",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "AVATAR_INJURY_BLOCK_CHANCE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SlashProcResist",
+      "Link": "Arcane Deflection",
       "IsRefreshable": true,
       "Image": "ArcaneDeflection.png",
       "Name": "Arcane Deflection",
@@ -2937,13 +3027,14 @@
     "Magus Glitch": {
       "Type": "Operator",
       "Description": "On Transference Static:\r\n102% chance to negate Transference Static.",
-      "Link": "Magus Glitch",
+      "DescriptionPlain": "Guarantees resistance to Transference Static",
+      "Rarity": "Uncommon",
       "UpgradeTypes": [
         "AVATAR_NO_DEATH_PENALTY"
       ],
       "MaxRank": 5,
-      "Rarity": "Uncommon",
       "IsRefreshable": true,
+      "Link": "Magus Glitch",
       "Image": "MagusGlitch.png",
       "Name": "Magus Glitch",
       "Introduced": "24.2",
@@ -2955,10 +3046,11 @@
     "Magus Overload": {
       "Type": "Operator",
       "Description": "On Void Sling:\r\nStun robotic enemies for 3s, which then discharge <DT_ELECTRICITY_COLOR>Electricity Damage dealing 80% of their Max Health to anyone within 25m.",
-      "Link": "Magus Overload",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Void Sling, stun Robotic enemies temporarily, which then deals AoE Electricity Damage scaling off Enemy Max Health",
       "Rarity": "Common",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Overload",
       "Image": "MagusOverload.png",
       "Name": "Magus Overload",
       "Introduced": "24.2",
@@ -2970,10 +3062,11 @@
     "Magus Phase": {
       "Type": "Operator",
       "Description": "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
-      "Link": "Magus Phase",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Void Sling, each enemy passed through deals AoE Damage equal to 6% of max Health per stack of Impact Status on the victim",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": false,
+      "Link": "Magus Phase",
       "Image": "MagusPhase.png",
       "Name": "Magus Phase",
       "Introduced": "45",
@@ -2985,10 +3078,11 @@
     "Arcane Thermodynamic": {
       "Type": "Warframe",
       "Description": "On Energy Pickup:\r\n+24% <DT_FREEZE_COLOR>Weapon Cold Damage. Stacks up to 10x. for 20s\r\nOn Health Pickup:\r\n+24% <DT_FIRE_COLOR>Weapon Heat Damage. Stacks up to 10x. for 20s",
-      "Link": "Arcane Thermodynamic",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Energy Pickup, increases Weapon Cold Damage. On Health Pickup, increases Weapon Heat Damage",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Thermodynamic",
       "Image": "ArcaneThermodynamic.png",
       "Name": "Arcane Thermodynamic",
       "Introduced": "45",
@@ -2998,16 +3092,17 @@
       "CodexSecret": false
     },
     "Arcane Victory": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnHeadshot",
       "Type": "Warframe",
       "Description": "On Headshot Kill:\r\n75% chance for +3% Health Regeneration/s for 9s",
-      "Link": "Arcane Victory",
+      "DescriptionPlain": "On Headshot Kill, chance to grant Health Regeneration",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "AVATAR_HEAL_PERCENT_MAX_HEALTH",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnHeadshot",
+      "Link": "Arcane Victory",
       "IsRefreshable": true,
       "Image": "ArcaneVictory.png",
       "Name": "Arcane Victory",
@@ -3022,13 +3117,14 @@
     "Cascadia Overcharge": {
       "Type": "Secondary",
       "Description": "While Overshields Active: +300% Critical Chance",
-      "Link": "Cascadia Overcharge",
+      "DescriptionPlain": "While Overshields Active, increases Critical Chance",
+      "Rarity": "Rare",
       "UpgradeTypes": [
         "WEAPON_CRIT_CHANCE"
       ],
       "MaxRank": 5,
-      "Rarity": "Rare",
       "IsRefreshable": true,
+      "Link": "Cascadia Overcharge",
       "Image": "CascadiaOvercharge.png",
       "Name": "Cascadia Overcharge",
       "Introduced": "31.5",
@@ -3040,10 +3136,11 @@
     "Arcane Hot Shot": {
       "Type": "Warframe",
       "Description": "Gain 6% weapon Critical Chance for 10s, when using abilities to inflict <DT_FIRE_COLOR>Heat Status effect on enemies. Maximum 50x stacks.",
-      "Link": "Arcane Hot Shot",
+      "DescriptionPlain": "When using Abilities to apply Heat Status Effects on enemies, gain Weapon Critical Chance temporarily",
       "Rarity": "Legendary",
-      "MaxRank": 5,
       "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityHeatProcsGiveCritChance",
+      "MaxRank": 5,
+      "Link": "Arcane Hot Shot",
       "IsRefreshable": true,
       "Image": "ArcaneHotShot.png",
       "Name": "Arcane Hot Shot",
@@ -3058,10 +3155,11 @@
     "Arcane Rapport": {
       "Type": "Warframe",
       "Description": "On Ability Blast Damage: Companion Weapon Damage increased by 300% for 5s.",
-      "Link": "Arcane Rapport",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Ability Blast Damage, increases Companion Weapon Damage",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Rapport",
       "Image": "ArcaneRapport.png",
       "Name": "Arcane Rapport",
       "Introduced": "45",
@@ -3095,10 +3193,11 @@
     "Arcane Power Ramp": {
       "Type": "Warframe",
       "Description": "On Ability Cast: Next Ability cast gains +9% Ability Strength, stacking up to 4x. Resets when the same ability is recast consecutively.",
-      "Link": "Arcane Power Ramp",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Ability Cast, next Ability cast gains Ability Strength. Bonus resets when the same Ability is recast consecutively",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Arcane Power Ramp",
       "Image": "ArcanePowerRamp.png",
       "Name": "Arcane Power Ramp",
       "Introduced": "33.5",
@@ -3125,10 +3224,11 @@
     "Longbow Sharpshot": {
       "Type": "Bow",
       "Description": "On Weak Point Hit: Gain +300% damage on your next shot.",
-      "Link": "Longbow Sharpshot",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Weak Point Hit, gain increased Damage on your next shot",
       "Rarity": "Legendary",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Longbow Sharpshot",
       "Image": "LongbowSharpshot.png",
       "Name": "Longbow Sharpshot",
       "Introduced": "33",
@@ -3140,10 +3240,11 @@
     "Magus Drive": {
       "Type": "Operator",
       "Description": "On Transference In:\r\nIncrease K-Drive Speed by 150% for 30s.",
-      "Link": "Magus Drive",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Transference In, increase K-Drive Speed temporarily",
       "Rarity": "Common",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Drive",
       "Image": "MagusDrive.png",
       "Name": "Magus Drive",
       "Introduced": "24.2",
@@ -3153,9 +3254,10 @@
       "CodexSecret": true
     },
     "Arcane Aegis": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/GolemArcaneShieldRegenOnDamage",
       "Type": "Warframe",
       "Description": "On Shield Damaged:\r\n3% chance for +30% Shield Recharge for 12s",
-      "Link": "Arcane Aegis",
+      "DescriptionPlain": "On Shield Damaged, chance to increase Shield Recharge Rate",
       "Rarity": "Rare",
       "UpgradeTypes": [
         "AVATAR_SHIELD_RECHARGE_PERCENT",
@@ -3163,7 +3265,7 @@
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/GolemArcaneShieldRegenOnDamage",
+      "Link": "Arcane Aegis",
       "IsRefreshable": false,
       "Image": "ArcaneAegis.png",
       "Name": "Arcane Aegis",
@@ -3178,10 +3280,11 @@
     "Magus Firewall": {
       "Type": "Operator",
       "Description": "On Void Mode:\r\nGenerate Void Particles every 1s up to 6 particles, each granting 12.5% Damage Reduction for 60s. Taking damage consumes a particle.",
-      "Link": "Magus Firewall",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Void Mode, generate Void Particles periodically, each granting temporary Damage Reduction. Taking damage consumes a particle",
       "Rarity": "Common",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Firewall",
       "Image": "MagusFirewall.png",
       "Name": "Magus Firewall",
       "Introduced": "24.2",
@@ -3212,16 +3315,17 @@
       "CodexSecret": true
     },
     "Arcane Resistance": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ElectricityProcResist",
       "Type": "Warframe",
       "Description": "+102% chance to resist a <DT_POISON_COLOR>Toxin Status effect.",
-      "Link": "Arcane Resistance",
+      "DescriptionPlain": "Guarantees resistance to Toxin Status Effects",
       "Rarity": "Uncommon",
       "UpgradeTypes": [
         "AVATAR_INJURY_BLOCK_CHANCE",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ElectricityProcResist",
+      "Link": "Arcane Resistance",
       "IsRefreshable": true,
       "Image": "ArcaneResistance.png",
       "Name": "Arcane Resistance",
@@ -3236,10 +3340,11 @@
     "Magus Destruct": {
       "Type": "Operator",
       "Description": "On Void Sling:\r\nReduce Enemy Resistance to <DT_PUNCTURE_COLOR>Puncture Damage by 65%.",
-      "Link": "Magus Destruct",
-      "MaxRank": 5,
+      "DescriptionPlain": "On Void Sling, enemies hit will have increased Puncture Damage Vulnerability",
       "Rarity": "Rare",
+      "MaxRank": 5,
       "IsRefreshable": true,
+      "Link": "Magus Destruct",
       "Image": "MagusDestruct.png",
       "Name": "Magus Destruct",
       "Introduced": "24.2",
@@ -3270,15 +3375,16 @@
       "CodexSecret": true
     },
     "Arcane Energize": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneRadialEnergyOnEnergyPickup",
       "Type": "Warframe",
       "Description": "On Energy Pickup:\r\n60% chance to replenish 150 Energy to self and allies within 15m\r\n15s cooldown",
-      "Link": "Arcane Energize",
+      "DescriptionPlain": "On Energy Pickup, chance to replenish 150 Energy to self and nearby Allies",
       "Rarity": "Legendary",
       "UpgradeTypes": [
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneRadialEnergyOnEnergyPickup",
+      "Link": "Arcane Energize",
       "IsRefreshable": false,
       "Image": "ArcaneEnergize.png",
       "Name": "Arcane Energize",
@@ -3312,16 +3418,17 @@
       "CodexSecret": true
     },
     "Arcane Consequence": {
+      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneAimGlideOnHeadshot",
       "Type": "Warframe",
       "Description": "On Headshot:\r\n+60% Parkour Velocity for 18s",
-      "Link": "Arcane Consequence",
+      "DescriptionPlain": "On Headshot, increases Parkour Velocity temporarily",
       "Rarity": "Common",
       "UpgradeTypes": [
         "AVATAR_PARKOUR_BOOST",
         "GAMEPLAY_FREE_REVIVE_COUNT"
       ],
       "MaxRank": 5,
-      "InternalName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneAimGlideOnHeadshot",
+      "Link": "Arcane Consequence",
       "IsRefreshable": true,
       "Image": "ArcaneConsequence.png",
       "Name": "Arcane Consequence",

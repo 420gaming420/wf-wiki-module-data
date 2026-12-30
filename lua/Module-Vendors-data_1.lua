@@ -303,7 +303,7 @@ return {
 				{ "Arcane Primary Charger", "Arcane", 10 },
 				{ "Combat Discipline", "Mod", 20 },
 				{ "Adaptation", "Mod", 20 },
-				{ "Aerodynamic", "Mod", 20 },
+				{ "Aerodynamic", "Mod", 30 },
 				{ "Rolling Guard", "Mod", 20 },
 				{ "Shepherd", "Mod", 30 },
 				{ "Melee Guidance", "Mod", 20 },

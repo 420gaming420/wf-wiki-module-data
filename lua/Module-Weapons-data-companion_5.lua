@@ -893,7 +893,7 @@ return {
 					Puncture = 2.25,
 					Slash = 4.5,
 				},
-				Falloff = { StartRange = 200, EndRange = 300, Reduction = 0 },
+				Falloff = { StartRange = 20, EndRange = 30, Reduction = 0 },
 				FireRate = 1,
 				IsSilent = false,
 				MaxSpread = 40,

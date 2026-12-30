@@ -1,7 +1,7 @@
 ---
 title: "Module:Arcane/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Arcane/data"
-wiki_timestamp: "2026-12-26T19:27:00Z"
+wiki_timestamp: "2026-12-30T07:29:28Z"
 ---
 
 Database of [Arcane Enhancements](/w/Arcane_Enhancement "Arcane Enhancement").
@@ -13,7 +13,7 @@ Database of [Arcane Enhancements](/w/Arcane_Enhancement "Arcane Enhancement").
   + [2.1 Checking for required keys](#Checking_for_required_keys)
   + [2.2 Validating data types of values](#Validating_data_types_of_values)
 
-:   *Last updated: Sat, 26 Dec 2026 19:27:00 +0000 (UTC) by [User:~2026-BackToSecretCorrupted64993](/w/User:~2026-BackToSecretCorrupted64993?action=edit&redlink=1 "User:~2026-BackToSecretCorrupted64993 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Arcane/data?diff=0))*
+:   *Last updated: Wed, 30 Dec 2026 07:29:28 +0000 (UTC) by [User:Cephalon Scientia](/w/User:Cephalon_Scientia "User:Cephalon Scientia") ([change log](https://wiki.warframe.com/w/Module:Arcane/data?diff=0))*
 
 ## Arcane Entry Schema
 
@@ -23,7 +23,8 @@ Arcane Entry Schema")]
 ```lua
 	["Arcane Name"] = {
 		CodexSecret = true,
-		Description = "Description",
+		Description = "Description at max rank",
+		DescriptionPlain = "Plain language description without specific stat numbers",
 		Dissolution = 20,
 		Icon = "ArcaneIcon.png",
 		Image = "ArcaneImage.png",
@@ -42,6 +43,7 @@ Arcane Entry Schema")]
 | `CodexSecret` | N/A | `codexSecret` | `CodexSecret` | Boolean | ✔️ | Whether or not the Arcane has an entry in the [Codex](/w/Codex "Codex") before the player acquires it; defaults to true | `true` |
 | `CompatibilityTags` | N/A | N/A | `CompatibilityTags` | Table (array of strings) | ❌ | Tags that denote item compatibility. In other words, an item with one these tags can have this particular Arcane installed. | `{ "POWER_WEAPON" }` |
 | `Description` | N/A | `levelStats` | `EnhancementTag` | String | ✔️ | Description of arcane at max rank | `"3% chance for +30% Shield Recharge for 12s"` |
+| `DescriptionPlain` | N/A | N/A | N/A | String | ✔️ | User-contributed [plain language](/w/WARFRAME_Wiki:Plain_Language "WARFRAME Wiki:Plain Language") description of the Arcane at max rank without scaling stat numbers. Can include hidden effects not included in original description | `"Increases base damage"` |
 | `Dissolution` | N/A | N/A | N/A | Number (integer) | ✔️ | Amount of [Vosfor](/w/Vosfor "Vosfor") for [Arcane Dissolution](/w/Arcane_Dissolution "Arcane Dissolution") | `20` |
 | `Icon` | N/A | N/A | N/A | String | ✔️ | Image file name of the resized arcane image to x64 as uploaded to the wiki | `"ArcaneAegis64x.png"` |
 | `Image` | N/A | `textureLocation` | `Icon` | String | ✔️ | Image file name of the arcane as uploaded to the wiki | `"ArcaneAegis.png"` |
@@ -66,14 +68,90 @@ Data Validation")]
 [[edit](/w/Module:Arcane/data/doc?action=edit&section=T-3 "Edit Section using Source Editor:
 Checking for required keys")]
 
-**Script error: No such module "Arcane/data/validate".**
+**p.checkRequiredKeysExist(frame): There are a total of 72 key-value errors**
+
+1. "[Melee Animosity](/w/Melee_Animosity "Melee Animosity")" is missing `DescriptionPlain`
+2. "[Melee Assimilation](/w/Melee_Assimilation "Melee Assimilation")" is missing `DescriptionPlain`
+3. "[Melee Careen](/w/Melee_Careen "Melee Careen")" is missing `DescriptionPlain`
+4. "[Melee Crescendo](/w/Melee_Crescendo "Melee Crescendo")" is missing `DescriptionPlain`
+5. "[Melee Doughty](/w/Melee_Doughty "Melee Doughty")" is missing `DescriptionPlain`
+6. "[Melee Duplicate](/w/Melee_Duplicate "Melee Duplicate")" is missing `DescriptionPlain`
+7. "[Melee Exposure](/w/Melee_Exposure "Melee Exposure")" is missing `DescriptionPlain`
+8. "[Melee Fortification](/w/Melee_Fortification "Melee Fortification")" is missing `DescriptionPlain`
+9. "[Melee Influence](/w/Melee_Influence "Melee Influence")" is missing `DescriptionPlain`
+10. "[Melee Retaliation](/w/Melee_Retaliation "Melee Retaliation")" is missing `DescriptionPlain`
+11. "[Melee Scourge](/w/Melee_Scourge "Melee Scourge")" is missing `DescriptionPlain`
+12. "[Melee Vortex](/w/Melee_Vortex "Melee Vortex")" is missing `DescriptionPlain`
+13. "[Molt Augmented](/w/Molt_Augmented "Molt Augmented")" is missing `DescriptionPlain`
+14. "[Molt Efficiency](/w/Molt_Efficiency "Molt Efficiency")" is missing `DescriptionPlain`
+15. "[Molt Reconstruct](/w/Molt_Reconstruct "Molt Reconstruct")" is missing `DescriptionPlain`
+16. "[Molt Vigor](/w/Molt_Vigor "Molt Vigor")" is missing `DescriptionPlain`
+17. "[Pax Bolt](/w/Pax_Bolt "Pax Bolt")" is missing `DescriptionPlain`
+18. "[Pax Charge](/w/Pax_Charge "Pax Charge")" is missing `DescriptionPlain`
+19. "[Pax Seeker](/w/Pax_Seeker "Pax Seeker")" is missing `DescriptionPlain`
+20. "[Pax Soar](/w/Pax_Soar "Pax Soar")" is missing `DescriptionPlain`
+21. "[Primary Blight](/w/Primary_Blight "Primary Blight")" is missing `DescriptionPlain`
+22. "[Primary Bulwark](/w/Primary_Bulwark "Primary Bulwark")" is missing `DescriptionPlain`
+23. "[Primary Compression](/w/Primary_Compression "Primary Compression")" is missing `DescriptionPlain`
+24. "[Primary Crux](/w/Primary_Crux "Primary Crux")" is missing `DescriptionPlain`
+25. "[Primary Darkshot](/w/Primary_Darkshot "Primary Darkshot")" is missing `DescriptionPlain`
+26. "[Primary Deadhead](/w/Primary_Deadhead "Primary Deadhead")" is missing `DescriptionPlain`
+27. "[Primary Debilitate](/w/Primary_Debilitate "Primary Debilitate")" is missing `DescriptionPlain`
+28. "[Primary Dexterity](/w/Primary_Dexterity "Primary Dexterity")" is missing `DescriptionPlain`
+29. "[Primary Exhilarate](/w/Primary_Exhilarate "Primary Exhilarate")" is missing `DescriptionPlain`
+30. "[Primary Frostbite](/w/Primary_Frostbite "Primary Frostbite")" is missing `DescriptionPlain`
+31. "[Primary Merciless](/w/Primary_Merciless "Primary Merciless")" is missing `DescriptionPlain`
+32. "[Primary Obstruct](/w/Primary_Obstruct "Primary Obstruct")" is missing `DescriptionPlain`
+33. "[Primary Overcharge](/w/Primary_Overcharge "Primary Overcharge")" is missing `DescriptionPlain`
+34. "[Primary Plated Round](/w/Primary_Plated_Round "Primary Plated Round")" is missing `DescriptionPlain`
+35. "[Residual Boils](/w/Residual_Boils "Residual Boils")" is missing `DescriptionPlain`
+36. "[Residual Malodor](/w/Residual_Malodor "Residual Malodor")" is missing `DescriptionPlain`
+37. "[Residual Shock](/w/Residual_Shock "Residual Shock")" is missing `DescriptionPlain`
+38. "[Residual Viremia](/w/Residual_Viremia "Residual Viremia")" is missing `DescriptionPlain`
+39. "[Secondary Cryogenic](/w/Secondary_Cryogenic "Secondary Cryogenic")" is missing `DescriptionPlain`
+40. "[Secondary Dauntless](/w/Secondary_Dauntless "Secondary Dauntless")" is missing `DescriptionPlain`
+41. "[Secondary Deadhead](/w/Secondary_Deadhead "Secondary Deadhead")" is missing `DescriptionPlain`
+42. "[Secondary Dexterity](/w/Secondary_Dexterity "Secondary Dexterity")" is missing `DescriptionPlain`
+43. "[Secondary Encumber](/w/Secondary_Encumber "Secondary Encumber")" is missing `DescriptionPlain`
+44. "[Secondary Enervate](/w/Secondary_Enervate "Secondary Enervate")" is missing `DescriptionPlain`
+45. "[Secondary Fortifier](/w/Secondary_Fortifier "Secondary Fortifier")" is missing `DescriptionPlain`
+46. "[Secondary Irradiate](/w/Secondary_Irradiate "Secondary Irradiate")" is missing `DescriptionPlain`
+47. "[Secondary Kinship](/w/Secondary_Kinship "Secondary Kinship")" is missing `DescriptionPlain`
+48. "[Secondary Merciless](/w/Secondary_Merciless "Secondary Merciless")" is missing `DescriptionPlain`
+49. "[Secondary Outburst](/w/Secondary_Outburst "Secondary Outburst")" is missing `DescriptionPlain`
+50. "[Secondary Shiver](/w/Secondary_Shiver "Secondary Shiver")" is missing `DescriptionPlain`
+51. "[Secondary Surge](/w/Secondary_Surge "Secondary Surge")" is missing `DescriptionPlain`
+52. "[Secondary Targe](/w/Secondary_Targe "Secondary Targe")" is missing `DescriptionPlain`
+53. "[Shotgun Chipflip](/w/Shotgun_Chipflip "Shotgun Chipflip")" is missing `DescriptionPlain`
+54. "[Shotgun Vendetta](/w/Shotgun_Vendetta "Shotgun Vendetta")" is missing `DescriptionPlain`
+55. "[Theorem Contagion](/w/Theorem_Contagion "Theorem Contagion")" is missing `DescriptionPlain`
+56. "[Theorem Demulcent](/w/Theorem_Demulcent "Theorem Demulcent")" is missing `DescriptionPlain`
+57. "[Theorem Infection](/w/Theorem_Infection "Theorem Infection")" is missing `DescriptionPlain`
+58. "[Virtuos Forge](/w/Virtuos_Forge "Virtuos Forge")" is missing `DescriptionPlain`
+59. "[Virtuos Fury](/w/Virtuos_Fury "Virtuos Fury")" is missing `DescriptionPlain`
+60. "[Virtuos Ghost](/w/Virtuos_Ghost "Virtuos Ghost")" is missing `DescriptionPlain`
+61. "[Virtuos Null](/w/Virtuos_Null "Virtuos Null")" is missing `DescriptionPlain`
+62. "[Virtuos Shadow](/w/Virtuos_Shadow "Virtuos Shadow")" is missing `DescriptionPlain`
+63. "[Virtuos Spike](/w/Virtuos_Spike "Virtuos Spike")" is missing `DescriptionPlain`
+64. "[Virtuos Strike](/w/Virtuos_Strike "Virtuos Strike")" is missing `DescriptionPlain`
+65. "[Virtuos Surge](/w/Virtuos_Surge "Virtuos Surge")" is missing `DescriptionPlain`
+66. "[Virtuos Tempo](/w/Virtuos_Tempo "Virtuos Tempo")" is missing `DescriptionPlain`
+67. "[Virtuos Trojan](/w/Virtuos_Trojan "Virtuos Trojan")" is missing `DescriptionPlain`
+68. "[Zid-An Asheir](/w/Zid-An_Asheir "Zid-An Asheir")" is missing `DescriptionPlain`
+69. "[Zid-An Haras](/w/Zid-An_Haras "Zid-An Haras")" is missing `DescriptionPlain`
+70. "[Zid-An Osbok](/w/Zid-An_Osbok "Zid-An Osbok")" is missing `DescriptionPlain`
+71. "[Zid-An Sek-Eel](/w/Zid-An_Sek-Eel "Zid-An Sek-Eel")" is missing `DescriptionPlain`
+72. "[Zid-An Uskos](/w/Zid-An_Uskos "Zid-An Uskos")" is missing `DescriptionPlain`
 
 ### Validating data types of values
 
 [[edit](/w/Module:Arcane/data/doc?action=edit&section=T-4 "Edit Section using Source Editor:
 Validating data types of values")]
 
-**Script error: No such module "Arcane/data/validate".**
+**p.validateDataTypes(frame): There are a total of 2 key-value errors**
+
+1. "[Exodia Contagion](/w/Exodia_Contagion "Exodia Contagion")" contains a boolean type instead of a number type for `Dissolution`
+2. "[Exodia Epidemic](/w/Exodia_Epidemic "Exodia Epidemic")" contains a boolean type instead of a number type for `Dissolution`
 
 ---
 
@@ -83,6 +161,7 @@ return {
 		["Akimbo Slip Shot"] = {
 			CodexSecret = false,
 			Description = "While sliding or aim gliding: Gain 65% ammo efficiency with Dual Pistols.",
+			DescriptionPlain = "While Sliding or Aim Gliding, gain Ammo Efficiency with Dual Pistols",
 			Dissolution = 24,
 			Icon = "AkimboSlipShot64x.png",
 			Image = "AkimboSlipShot.png",
@@ -98,6 +177,7 @@ return {
 		["Arcane Acceleration"] = {
 			CodexSecret = true,
 			Description = "On Critical Hit:\r\n30% chance for +90% Fire Rate to Primary Weapons (Excludes Shotguns) for 9s",
+			DescriptionPlain = "On Critical Hit, chance to increase Fire Rate to Primary Weapons (Excludes Shotguns)",
 			Dissolution = 21,
 			Icon = "ArcaneAcceleration64x.png",
 			Image = "ArcaneAcceleration.png",
@@ -115,6 +195,7 @@ return {
 		["Arcane Aegis"] = {
 			CodexSecret = true,
 			Description = "On Shield Damaged:\r\n3% chance for +30% Shield Recharge for 12s",
+			DescriptionPlain = "On Shield Damaged, chance to increase Shield Recharge Rate",
 			Dissolution = 28,
 			Icon = "ArcaneAegis64x.png",
 			Image = "ArcaneAegis.png",
@@ -132,6 +213,7 @@ return {
 		["Arcane Agility"] = {
 			CodexSecret = true,
 			Description = "On Damaged:\r\n60% chance for +60% Parkour Velocity for 18s",
+			DescriptionPlain = "On Damaged, chance to increase Parkour Velocity temporarily",
 			Dissolution = 21,
 			Icon = "ArcaneAegis64x.png",
 			Image = "ArcaneAgility.png",
@@ -149,6 +231,7 @@ return {
 		["Arcane Arachne"] = {
 			CodexSecret = true,
 			Description = "On Wall Latch:\r\n+150% Damage to Primary and Secondary weapons for 30s",
+			DescriptionPlain = "On Wall Latch, increases Damage to Primary Weapons and Secondary Weapons temporarily",
 			Dissolution = 28,
 			Icon = "ArcaneArachne64x.png",
 			Image = "ArcaneArachne.png",
@@ -166,6 +249,7 @@ return {
 		["Arcane Avenger"] = {
 			CodexSecret = true,
 			Description = "On Damaged:\r\n21% chance for +45% Critical Chance for 12s",
+			DescriptionPlain = "On Damaged, chance to add Final Critical Chance to Weapons and Weapon Damage Abilities",
 			Dissolution = 28,
 			Icon = "ArcaneAvenger64x.png",
 			Image = "ArcaneAvenger.png",
@@ -183,6 +267,7 @@ return {
 		["Arcane Awakening"] = {
 			CodexSecret = true,
 			Description = "On Reload:\r\n60% chance for +150% Damage to Pistols for 24s",
+			DescriptionPlain = "On Reload, chance to increase Damage to Secondary Weapons temporarily",
 			Dissolution = 21,
 			Icon = "ArcaneAwakening64x.png",
 			Image = "ArcaneAwakening.png",
@@ -200,6 +285,7 @@ return {
 		["Arcane Barricade"] = {
 			CodexSecret = false,
 			Description = "While Exalted Weapon is equipped: Set Damage Reduction to 70%. Ignores other sources of Damage Reduction.",
+			DescriptionPlain = "While Exalted Weapon is equipped, set Damage Reduction to 70%. Ignores other sources of Damage Reduction",
 			Dissolution = 24, -- confirmar con BREAK DOWN
 			Icon = "ArcaneBarricade64x.png",
 			Image = "ArcaneBarricade.png",
@@ -215,6 +301,7 @@ return {
 		["Arcane Barrier"] = {
 			CodexSecret = true,
 			Description = "On Shield Damaged:\r\n6% chance to instantly restore all Shields\r\n6s cooldown",
+			DescriptionPlain = "On Shield Damaged, chance to instantly restore all Shields",
 			Dissolution = 98,
 			Icon = "ArcaneBarrier64x.png",
 			Image = "ArcaneBarrier.png",
@@ -232,6 +319,7 @@ return {
 		["Arcane Battery"] = {
 			CodexSecret = true,
 			Description = "Gain 0.30 maximum Energy per Armor point, up to 1000 Energy.",
+			DescriptionPlain = "Gain 0.30 Maximum Energy per Armor point, up to 1000 Energy",
 			Dissolution = 24,
 			Icon = "ArcaneBattery64x.png",
 			Image = "ArcaneBattery.png",
@@ -249,6 +337,7 @@ return {
 		["Arcane Bellicose"] = {
 			CodexSecret = true,
 			Description = "Gain 6% Ability Strength for every 250 Max Health up to 72%.",
+			DescriptionPlain = "Gain Ability Strength for every 250 Max Health",
 			Dissolution = 24,
 			Icon = "ArcaneBellicose64x.png",
 			Image = "ArcaneBellicose.png",
@@ -266,6 +355,7 @@ return {
 		["Arcane Blade Charger"] = {
 			CodexSecret = true,
 			Description = "On Primary Weapon Kill:\r\n30% chance for +300% Melee Damage for 12s",
+			DescriptionPlain = "On Primary Weapon Kill, chance to increase Melee Damage temporarily",
 			Dissolution = 20,
 			Icon = "ArcaneBladeCharger64x.png",
 			Image = "ArcaneBladeCharger.png",
@@ -283,6 +373,7 @@ return {
 		["Arcane Blessing"] = {
 			CodexSecret = false,
 			Description = "On Health Pickup:\r\n+24 Max Health. Stacks up to 50x.",
+			DescriptionPlain = "On Health Pickup, increases Max Health",
 			Dissolution = 22,
 			Icon = "ArcaneBlessing64x.png",
 			Image = "ArcaneBlessing.png",
@@ -300,6 +391,7 @@ return {
 		["Arcane Bodyguard"] = {
 			CodexSecret = true,
 			Description = "On 6 Melee Kills within 30s:\r\nHeal Companion for 900",
+			DescriptionPlain = "On 6 Melee Kills within 30s, heal Companion for 900",
 			Dissolution = 20,
 			Icon = "ArcaneBodyguard64x.png",
 			Image = "ArcaneBodyguard.png",
@@ -317,6 +409,7 @@ return {
 		["Arcane Camisado"] = {
 			CodexSecret = true,
 			Description = "Attacks from summoned minions increase Ability Strength by 6% up to 60% on the next Ability Cast. Summons gain 20% Movement Speed.",
+			DescriptionPlain = "Attacks from Summons increase Ability Strength on the next Ability Cast. Summons gain increased Movement Speed",
 			Dissolution = 24,
 			Icon = "ArcaneCamisado64x.png",
 			Image = "ArcaneCamisado.png",
@@ -334,6 +427,7 @@ return {
 		["Arcane Circumvent"] = {
 			CodexSecret = true,
 			Description = "Roll through enemies to steal 50% of their defenses for yourself. Stolen Armor lasts 15s.",
+			DescriptionPlain = "Roll through enemies to strip 50% of their Armor, Shields, and Overguard and give them to your Warframe. Stolen Armor lasts 15s. Stolen Shields and Overguard have no duration",
 			Dissolution = 24,
 			Icon = "ArcaneCircumvent64x.png",
 			Image = "ArcaneCircumvent.png",
@@ -351,6 +445,7 @@ return {
 		["Arcane Concentration"] = {
 			CodexSecret = true,
 			Description = "On Ability Cast:\r\n+60% Ability Duration for 3s",
+			DescriptionPlain = "On Ability Cast, increases Ability Duration temporarily",
 			Dissolution = 24,
 			Icon = "ArcaneConcentration64x.png",
 			Image = "ArcaneConcentration.png",
@@ -368,6 +463,7 @@ return {
 		["Arcane Consequence"] = {
 			CodexSecret = true,
 			Description = "On Headshot:\r\n+60% Parkour Velocity for 18s",
+			DescriptionPlain = "On Headshot, increases Parkour Velocity temporarily",
 			Dissolution = 14,
 			Icon = "ArcaneConsequence64x.png",
 			Image = "ArcaneConsequence.png",
@@ -385,6 +481,7 @@ return {
 		["Arcane Crepuscular"] = {
 			CodexSecret = true,
 			Description = "While invisible, gain +30% Ability Strength and +3x Final Critical Damage.",
+			DescriptionPlain = "While Invisible, gain Ability Strength and Final Critical Damage to Weapons and Weapon Damage Abilities",
 			Dissolution = 24,
 			Icon = "ArcaneCrepuscular64x.png",
 			Image = "ArcaneCrepuscular.png",
@@ -402,6 +499,7 @@ return {
 		["Arcane Deflection"] = {
 			CodexSecret = true,
 			Description = "+102% chance to resist a Slash Status effect.",
+			DescriptionPlain = "Guarantees resistance to Slash Status Effect",
 			Dissolution = 21,
 			Icon = "ArcaneDeflection64x.png",
 			Image = "ArcaneDeflection.png",
@@ -419,6 +517,7 @@ return {
 		["Arcane Double Back"] = {
 			CodexSecret = false,
 			Description = "Gain +25% damage resistance for 4s per Dodge, Double Jump and Bullet Jump. Stacks up to 3x.",
+			DescriptionPlain = "Gain temporary Damage Resistance per Dodge, Double Jump and Bullet Jump",
 			Dissolution = 24,
 			Icon = "ArcaneDoubleBack64x.png",
 			Image = "ArcaneDoubleBack.png",
@@ -436,6 +535,7 @@ return {
 		["Arcane Energize"] = {
 			CodexSecret = true,
 			Description = "On Energy Pickup:\r\n60% chance to replenish 150 Energy to self and allies within 15m\r\n15s cooldown",
+			DescriptionPlain = "On Energy Pickup, chance to replenish 150 Energy to self and nearby Allies",
 			Dissolution = 98,
 			Icon = "ArcaneEnergize64x.png",
 			Image = "ArcaneEnergize.png",
@@ -453,6 +553,7 @@ return {
 		["Arcane Eruption"] = {
 			CodexSecret = true,
 			Description = "On Energy Pickup:\r\n100% chance to Knockdown nearby enemies",
+			DescriptionPlain = "On Energy Pickup, chance to Knockdown nearby enemies",
 			Dissolution = 21,
 			Icon = "ArcaneEruption64x.png",
 			Image = "ArcaneEruption.png",
@@ -470,6 +571,7 @@ return {
 		["Arcane Escapist"] = {
 			CodexSecret = true,
 			Description = "On Mercy Kill: Gain a stack of Escapist, up to 9x. On taking fatal damage, consume 3 stacks to avoid death and become invulnerable for 12s.",
+			DescriptionPlain = "On Mercy Kill, gain a stack of Escapist. On taking Fatal Damage, consume 3 stacks to avoid death and become temporarily Invulnerable",
 			Dissolution = 84,
 			Icon = "ArcaneEscapistx.png",
 			Image = "ArcaneEscapist.png",
@@ -487,6 +589,7 @@ return {
 		["Arcane Excision"] = {
 			CodexSecret = false,
 			Description = "On Ability Slash Damage: Gain +12% Health Regeneration/s for 6s.",
+			DescriptionPlain = "On Ability Slash Damage, gain Health Regeneration",
 			Dissolution = 24, -- confirmar con BREAK DOWN
 			Icon = "ArcaneExcision64x.png",
 			Image = "ArcaneExcision.png",
@@ -502,6 +605,7 @@ return {
 		["Arcane Expertise"] = {
 			CodexSecret = true,
 			Description = "100% of Ability Strength modifiers are also applied to Max Shields.",
+			DescriptionPlain = "Max Shields is affected by Ability Strength modifiers",
 			Dissolution = 24,
 			Icon = "ArcaneExpertise64x.png",
 			Image = "ArcaneExpertise.png",
@@ -519,6 +623,7 @@ return {
 		["Arcane Fury"] = {
 			CodexSecret = true,
 			Description = "On Critical Hit:\r\n60% chance for +180% Melee Damage to Melee Weapons for 18s",
+			DescriptionPlain = "On Critical Hit, chance to increase Melee Damage temporarily",
 			Dissolution = 28,
 			Icon = "ArcaneFury64x.png",
 			Image = "ArcaneFury.png",
@@ -536,6 +641,7 @@ return {
 		["Arcane Glacier"] = {
 			CodexSecret = false,
 			Description = "On Ability Cold Status: +60% Ability Damage on targets affected by Cold Status for 7s.",
+			DescriptionPlain = "On Ability Cold Status, increases Ability Damage on targets affected by Cold Status",
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "ArcaneGlacier64x.png",
 			Image = "ArcaneGlacier.png",
@@ -551,6 +657,7 @@ return {
 		["Arcane Grace"] = {
 			CodexSecret = true,
 			Description = "On Health Damaged:\r\n9% chance for +6% Health Regeneration/s for 9s",
+			DescriptionPlain = "On Health Damaged, chance to grant Health Regeneration",
 			Dissolution = 98,
 			Icon = "ArcaneGrace64x.png",
 			Image = "ArcaneGrace.png",
@@ -568,6 +675,7 @@ return {
 		["Arcane Guardian"] = {
 			CodexSecret = true,
 			Description = "On Damaged:\r\n15% chance for +900 Armor for 20s",
+			DescriptionPlain = "On Damaged, chance to grant temporary Armor",
 			Dissolution = 21,
 			Icon = "ArcaneGuardian64x.png",
 			Image = "ArcaneGuardian.png",
@@ -585,6 +693,7 @@ return {
 		["Arcane Healing"] = {
 			CodexSecret = true,
 			Description = "+102% chance to resist a Radiation Status effect.",
+			DescriptionPlain = "Guarantees resistance to Radiation Status Effects",
 			Dissolution = 21,
 			Icon = "ArcaneHealing64x.png",
 			Image = "ArcaneHealing.png",
@@ -602,6 +711,7 @@ return {
 		["Arcane Hot Shot"] = {
 			CodexSecret = true,
 			Description = "Gain 6% weapon Critical Chance for 10s, when using abilities to inflict Heat Status effect on enemies. Maximum 50x stacks.",
+			DescriptionPlain = "When using Abilities to apply Heat Status Effects on enemies, gain Weapon Critical Chance temporarily",
 			Dissolution = 84,
 			Icon = "ArcaneHotShot64x.png",
 			Image = "ArcaneHotShot.png",
@@ -619,6 +729,7 @@ return {
 		["Arcane Ice"] = {
 			CodexSecret = true,
 			Description = "+102% chance to resist a Heat Status effect.",
+			DescriptionPlain = "Guarantees resistance to Heat Status Effects",
 			Dissolution = 14,
 			Icon = "ArcaneIce64x.png",
 			Image = "ArcaneIce.png",
@@ -636,6 +747,7 @@ return {
 		["Arcane Ice Storm"] = {
 			CodexSecret = true,
 			Description = "On Enemy Frozen: Gain +2% Ability Strength and +2% Ability Duration for 15s. Stacks up to 20x.",
+			DescriptionPlain = "On Enemy Frozen, gain Ability Strength and Ability Duration",
 			Dissolution = 24,
 			Icon = "ArcaneIceStorm64x.png",
 			Image = "ArcaneIceStorm.png",
@@ -653,6 +765,7 @@ return {
 		["Arcane Impetus"] = {
 			CodexSecret = true,
 			Description = "Unique Status Effects from Abilities grant +6% Ability Strength and +3% Ability Efficiency for 20s.",
+			DescriptionPlain = "Unique Status Effects from Abilities grant temporary Ability Strength and Ability Efficiency",
 			Dissolution = 24,
 			Icon = "ArcaneImpetus64x.png",
 			Image = "ArcaneImpetus.png",
@@ -670,6 +783,7 @@ return {
 		["Arcane Intention"] = {
 			CodexSecret = false,
 			Description = "Gain +250 Max Health per active channeled ability.",
+			DescriptionPlain = "Gain Max Health per active Channeled Ability",
 			Dissolution = 18,
 			Icon = "ArcaneIntention64x.png",
 			Image = "ArcaneIntention.png",
@@ -687,6 +801,7 @@ return {
 		["Arcane Investment"] = {
 			CodexSecret = false,
 			Description = "On Energy Pickup: increases max Energy by 12, max 600.",
+			DescriptionPlain = "On Energy Pickup, increases Max Energy",
 			Dissolution = 24, -- confirmar con BREAK DOWN
 			Icon = "ArcaneInvestment64x.png",
 			Image = "ArcaneInvestment.png",
@@ -702,6 +817,7 @@ return {
 		["Arcane Momentum"] = {
 			CodexSecret = true,
 			Description = "On Critical Hit:\r\n60% chance for +150% Reload Speed to Sniper Rifles for 12s",
+			DescriptionPlain = "On Critical Hit, chance to grant Reload Speed to Sniper Rifles",
 			Dissolution = 14,
 			Icon = "ArcaneMomentum64x.png",
 			Image = "ArcaneMomentum.png",
@@ -719,6 +835,7 @@ return {
 		["Arcane Nullifier"] = {
 			CodexSecret = true,
 			Description = "+102% chance to resist a Magnetic Status effect.",
+			DescriptionPlain = "Guarantees resistance to Magnetic Status Effects",
 			Dissolution = 14,
 			Icon = "ArcaneNullifier64x.png",
 			Image = "ArcaneNullifier.png",
@@ -736,6 +853,7 @@ return {
 		["Arcane Persistence"] = {
 			CodexSecret = true,
 			Description = "Remove all Shields. If Armor is above 700: Cannot be hit for more than 500 Damage/s. Magnetic Status and Ability Nullifying Effects disable this protection.",
+			DescriptionPlain = "Remove all Shields. If Armor is above 700, cannot be hit for more than 500 Damage per second. Magnetic Status and Ability Nullifying Effects disable this protection",
 			Dissolution = 24,
 			Icon = "ArcanePersistence64x.png",
 			Image = "ArcanePersistence.png",
@@ -753,6 +871,7 @@ return {
 		["Arcane Phantasm"] = {
 			CodexSecret = true,
 			Description = "On Block:\r\n45% chance for +60% Speed for 18s",
+			DescriptionPlain = "On Block, chance to increase Movement Speed",
 			Dissolution = 21,
 			Icon = "ArcanePhantasm64x.png",
 			Image = "ArcanePhantasm.png",
@@ -770,6 +889,7 @@ return {
 		["Arcane Pistoleer"] = {
 			CodexSecret = true,
 			Description = "On Pistol Weak Point Kill:\r\n60% chance for Infinite Ammo for 12s",
+			DescriptionPlain = "On Pistol Weak Point Kill, chance to grant temporary Infinite Ammo",
 			Dissolution = 20,
 			Icon = "ArcanePistoleer64x.png",
 			Image = "ArcanePistoleer.png",
@@ -787,6 +907,7 @@ return {
 		["Arcane Power Ramp"] = {
 			CodexSecret = false,
 			Description = "On Ability Cast: Next Ability cast gains +9% Ability Strength, stacking up to 4x. Resets when the same ability is recast consecutively.",
+			DescriptionPlain = "On Ability Cast, next Ability cast gains Ability Strength. Bonus resets when the same Ability is recast consecutively",
 			Dissolution = 24,
 			Icon = "ArcanePowerRamp64x.png",
 			Image = "ArcanePowerRamp.png",
@@ -802,6 +923,7 @@ return {
 		["Arcane Precision"] = {
 			CodexSecret = true,
 			Description = "On Weak Point Hit:\r\n+300% Damage for 18s on Secondary Weapon",
+			DescriptionPlain = "On Weak Point Hit, increases Secondary Weapon Damage",
 			Dissolution = 28,
 			Icon = "ArcanePrecision64x.png",
 			Image = "ArcanePrecision.png",
@@ -819,6 +941,7 @@ return {
 		["Arcane Primary Charger"] = {
 			CodexSecret = true,
 			Description = "On Melee Kill:\r\n30% chance for +300% Primary Weapon Damage for 12s",
+			DescriptionPlain = "On Melee Kill, chance to increase Primary Weapon Damage",
 			Dissolution = 20,
 			Icon = "ArcanePrimaryCharger64x.png",
 			Image = "ArcanePrimaryCharger.png",
@@ -836,6 +959,7 @@ return {
 		["Arcane Pulse"] = {
 			CodexSecret = true,
 			Description = "On Health Pickup:\r\n60% chance to restore 500 Health to allies within 25m\r\n15s cooldown",
+			DescriptionPlain = "On Health Pickup, chance to grant restore 500 Health to nearby Allies",
 			Dissolution = 28,
 			Icon = "ArcanePulse64x.png",
 			Image = "ArcanePulse.png",
@@ -853,6 +977,7 @@ return {
 		["Arcane Rage"] = {
 			CodexSecret = true,
 			Description = "On Headshot:\r\n15% chance for +180% Damage to Primary Weapons for 24s",
+			DescriptionPlain = "On Headshot, chance to increase Primary Weapon Damage",
 			Dissolution = 28,
 			Icon = "ArcaneRage64x.png",
 			Image = "ArcaneRage.png",
@@ -870,6 +995,7 @@ return {
 		["Arcane Rapport"] = {
 			CodexSecret = false,
 			Description = "On Ability Blast Damage: Companion Weapon Damage increased by 300% for 5s.",
+			DescriptionPlain = "On Ability Blast Damage, increases Companion Weapon Damage",
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "ArcaneRapport64x.png",
 			Image = "ArcaneRapport.png",
@@ -885,6 +1011,7 @@ return {
 		["Arcane Reaper"] = {
 			CodexSecret = false,
 			Description = "On Melee Kill:\r\n+24 Health Regen/s and +660 Armor for 10s.",
+			DescriptionPlain = "On Melee Kill, increases Health Regeneration and Armor",
 			Dissolution = 84,
 			Icon = "ArcaneReaper64x.png",
 			Image = "ArcaneReaper.png",
@@ -902,6 +1029,7 @@ return {
 		["Arcane Resistance"] = {
 			CodexSecret = true,
 			Description = "+102% chance to resist a Toxin Status effect.",
+			DescriptionPlain = "Guarantees resistance to Toxin Status Effects",
 			Dissolution = 21,
 			Icon = "ArcaneResistance64x.png",
 			Image = "ArcaneResistance.png",
@@ -919,6 +1047,7 @@ return {
 		["Arcane Rise"] = {
 			CodexSecret = false,
 			Description = "On Reload:\r\n60% chance for +150% Damage to Primary Weapons for 24s",
+			DescriptionPlain = "On Reload, chance to increase Primary Weapon Damage",
 			Dissolution = 22,
 			Icon = "ArcaneRise64x.png",
 			Image = "ArcaneRise.png",
@@ -936,6 +1065,7 @@ return {
 		["Arcane Steadfast"] = {
 			CodexSecret = false,
 			Description = "On Ability Cast: 20% chance that the next three Abilities will not cost Energy.",
+			DescriptionPlain = "On Ability Cast, chance that the next three Abilities will not cost Energy",
 			Dissolution = 24,
 			Icon = "ArcaneSteadfast64x.png",
 			Image = "ArcaneSteadfast.png",
@@ -953,6 +1083,7 @@ return {
 		["Arcane Sculptor"] = {
 			CodexSecret = false,
 			Description = "On creating an object with abilities: casts have 175% Ability Efficiency for 12 seconds",
+			DescriptionPlain = "On creating an Object with Abilities, Ability Casts have increased Ability Efficiency",
 			Dissolution = 24,
 			Icon = "ArcaneSculptor64x.png",
 			Image = "ArcaneSculptor.png",
@@ -970,6 +1101,7 @@ return {
 		["Arcane Strike"] = {
 			CodexSecret = true,
 			Description = "On Hit:\r\n15% chance for +60% Attack Speed to Melee Weapons for 18s",
+			DescriptionPlain = "On Hit, chance to increase Attack Speed to Melee Weapons",
 			Dissolution = 21,
 			Icon = "ArcaneStrike64x.png",
 			Image = "ArcaneStrike.png",
@@ -987,6 +1119,7 @@ return {
 		["Arcane Tanker"] = {
 			CodexSecret = true,
 			Description = "On Archgun Equipped:\r\n+1,200 Armor for 60s",
+			DescriptionPlain = "On Equipping Archgun, gain 1,200 Armor temporarily",
 			Dissolution = 20,
 			Icon = "ArcaneTanker64x.png",
 			Image = "ArcaneTanker.png",
@@ -1004,6 +1137,7 @@ return {
 		["Arcane Tempo"] = {
 			CodexSecret = true,
 			Description = "On Critical Hit:\r\n15% chance for +90% Fire Rate to Shotguns for 12s",
+			DescriptionPlain = "On Critical Hit, chance to increase Fire Rate to Shotguns",
 			Dissolution = 14,
 			Icon = "ArcaneTempo64x.png",
 			Image = "ArcaneTempo.png",
@@ -1021,6 +1155,7 @@ return {
 		["Arcane Thermodynamic"] = {
 			CodexSecret = false,
 			Description = "On Energy Pickup:\r\n+24% Weapon Cold Damage. Stacks up to 10x. for 20s\r\nOn Health Pickup:\r\n+24% Weapon Heat Damage. Stacks up to 10x. for 20s",
+			DescriptionPlain = "On Energy Pickup, increases Weapon Cold Damage. On Health Pickup, increases Weapon Heat Damage",
 			Dissolution = 24, -- confirmar con BREAK DOWN
 			Icon = "ArcaneThermodynamic64x.png",
 			Image = "ArcaneThermodynamic.png",
@@ -1036,6 +1171,7 @@ return {
 		["Arcane Transposition"] = {
 			CodexSecret = false,
 			Description = "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.",
+			DescriptionPlain = "When Health is above 1,000, convert Health into Energy at a rate of 6/s",
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "ArcaneTransposition64x.png",
 			Image = "ArcaneTransposition.png",
@@ -1051,6 +1187,7 @@ return {
 		["Arcane Trickery"] = {
 			CodexSecret = true,
 			Description = "On Finisher Kill:\r\n15% chance to become invisible for 30s",
+			DescriptionPlain = "On Finisher Kill, chance to become Invisible",
 			Dissolution = 21,
 			Icon = "ArcaneTrickery64x.png",
 			Image = "ArcaneTrickery.png",
@@ -1068,6 +1205,7 @@ return {
 		["Arcane Truculence"] = {
 			CodexSecret = true,
 			Description = "When gaining 3,000 or more Overguard threshold, release a 30m Radial Attack that applies max Viral Status stacks.",
+			DescriptionPlain = "When gaining 3,000 or more Overguard threshold, release a Radial Attack that applies max Viral Status stacks",
 			Dissolution = 24,
 			Icon = "ArcaneTruculence64x.png",
 			Image = "ArcaneTruculence.png",
@@ -1085,6 +1223,7 @@ return {
 		["Arcane Ultimatum"] = {
 			CodexSecret = true,
 			Description = "On Finisher Kill:\r\n+1,200 Armor for 45s",
+			DescriptionPlain = "On Finisher Kill, gain 1,200 Armor temporarily",
 			Dissolution = 28,
 			Icon = "ArcaneUltimatum64x.png",
 			Image = "ArcaneUltimatum.png",
@@ -1102,6 +1241,7 @@ return {
 		["Arcane Universal Fallout"] = {
 			CodexSecret = true,
 			Description = "Each Radiation Status Effect inflicted on enemies by Abilities gives a 6% chance to drop a Universal Orb on enemy death.",
+			DescriptionPlain = "Each Radiation Status Effect inflicted on enemies by Abilities gives a chance to grant drop a Universal Orb on enemy death",
 			Dissolution = 84,
 			Icon = "ArcaneUniversalFallout64x.png",
 			Image = "ArcaneUniversalFallout.png",
@@ -1119,6 +1259,7 @@ return {
 		["Arcane Velocity"] = {
 			CodexSecret = true,
 			Description = "On Critical Hit:\r\n90% chance for +120% Fire Rate to Pistols for 9s",
+			DescriptionPlain = "On Critical Hit, chance to increase Fire Rate to Secondary Weapons",
 			Dissolution = 21,
 			Icon = "ArcaneVelocity64x.png",
 			Image = "ArcaneVelocity.png",
@@ -1136,6 +1277,7 @@ return {
 		["Arcane Victory"] = {
 			CodexSecret = true,
 			Description = "On Headshot Kill:\r\n75% chance for +3% Health Regeneration/s for 9s",
+			DescriptionPlain = "On Headshot Kill, chance to grant Health Regeneration",
 			Dissolution = 21,
 			Icon = "ArcaneVictory64x.png",
 			Image = "ArcaneVictory.png",
@@ -1153,6 +1295,7 @@ return {
 		["Arcane Warmth"] = {
 			CodexSecret = true,
 			Description = "+102% chance to resist a Cold Status effect.",
+			DescriptionPlain = "Guarantees resistance to Cold Status Effects",
 			Dissolution = 14,
 			Icon = "ArcaneWarmth64x.png",
 			Image = "ArcaneWarmth.png",
@@ -1170,6 +1313,7 @@ return {
 		["Cascadia Accuracy"] = {
 			CodexSecret = false,
 			Description = "On Roll:\r\n+300% Critical Chance on Weak Point Hits for 4s",
+			DescriptionPlain = "On Roll, increases Critical Chance on Weak Point Hits temporarily",
 			Dissolution = 22,
 			Icon = "CascadiaAccuracy64x.png",
 			Image = "CascadiaAccuracy.png",
@@ -1186,6 +1330,7 @@ return {
 		["Cascadia Empowered"] = {
 			CodexSecret = false,
 			Description = "On Status Effect:\r\nDeals +750 Damage matching the Damage Type of the Status Effect",
+			DescriptionPlain = "On Status Effect, deal an additional Damage instance matching the Damage Type of the Status Effect",
 			Dissolution = 22,
 			Icon = "CascadiaEmpowered64x.png",
 			Image = "CascadiaEmpowered.png",
@@ -1201,6 +1346,7 @@ return {
 		["Cascadia Flare"] = {
 			CodexSecret = false,
 			Description = "On Heat Status Effect:\r\n+12% Damage for 10s. Stacks up to 480%.",
+			DescriptionPlain = "On Heat Status Effect, increases Damage temporarily",
 			Dissolution = 22,
 			Icon = "CascadiaFlare64x.png",
 			Image = "CascadiaFlare.png",
@@ -1217,6 +1363,7 @@ return {
 		["Cascadia Overcharge"] = {
 			CodexSecret = false,
 			Description = "While Overshields Active: +300% Critical Chance",
+			DescriptionPlain = "While Overshields Active, increases Critical Chance",
 			Dissolution = 22,
 			Icon = "CascadiaOvercharge64x.png",
 			Image = "CascadiaOvercharge.png",
@@ -1233,6 +1380,7 @@ return {
 		["Conjunction Voltage"] = {
 			CodexSecret = false,
 			Description = "On Electricity Status Effect:\r\n+1.5% Reload Speed and +3% Multishot for 12s. Stacks up to 40x.",
+			DescriptionPlain = "On Electricity Status Effect, increases Reload Speed and Multishot temporarily",
 			Dissolution = 22,
 			Icon = "ConjunctionVoltage64x.png",
 			Image = "ConjunctionVoltage.png",
@@ -1250,6 +1398,7 @@ return {
 		["Emergence Dissipate"] = {
 			CodexSecret = false,
 			Description = "While in Void Sling: Press  to dissipate the endpoint in a 10m radius. Enemies hit create a short lived Void Mote that replenishes 10 Energy on pick up.",
+			DescriptionPlain = "While in Void Sling, press Attack Key to cancel Void Sling and create an radial effect. Enemies hit by the radius create a short-lived Void Mote that restores 10 Energy on pick up",
 			Dissolution = 22,
 			Icon = "EmergenceDissipate64x.png",
 			Image = "EmergenceDissipate.png",
@@ -1265,6 +1414,7 @@ return {
 		["Emergence Renewed"] = {
 			CodexSecret = false,
 			Description = "On Energy Depleted:\r\nIncrease Energy Regeneration by 300% over 5s. Cooldown: 30s",
+			DescriptionPlain = "On Energy Depleted, increase Energy Regeneration",
 			Dissolution = 22,
 			Icon = "EmergenceRenewed64x.png",
 			Image = "EmergenceRenewed.png",
@@ -1280,6 +1430,7 @@ return {
 		["Emergence Savior"] = {
 			CodexSecret = false,
 			Description = "On Lethal Damage:\r\nBecome invulnerable for 5s and recover 60% Health. Cooldown: 90s",
+			DescriptionPlain = "On Lethal Damage, become temporarily Invulnerable and recover Health",
 			Dissolution = 22,
 			Icon = "EmergenceSavior64x.png",
 			Image = "EmergenceSavior.png",
@@ -1295,6 +1446,7 @@ return {
 		["Eternal Eradicate"] = {
 			CodexSecret = false,
 			Description = "On Operator Ability:\r\n+60% Damage to Amps for 8s",
+			DescriptionPlain = "On Operator Ability, increases Amp Damage temporarily",
 			Dissolution = 22,
 			Icon = "EternalEradicate64x.png",
 			Image = "EternalEradicate.png",
@@ -1312,6 +1464,7 @@ return {
 		["Eternal Logistics"] = {
 			CodexSecret = false,
 			Description = "On Void Sling:\r\n+75% Amp Ammo Efficiency for 8s",
+			DescriptionPlain = "On Void Sling, increases Amp Ammo Efficiency temporarily",
 			Dissolution = 22,
 			Icon = "EternalLogistics64x.png",
 			Image = "EternalLogistics.png",
@@ -1329,6 +1482,7 @@ return {
 		["Eternal Onslaught"] = {
 			CodexSecret = false,
 			Description = "On Energy Depleted:\r\n180% Critical Chance for 8s",
+			DescriptionPlain = "On Energy Depleted, increases Critical Chance temporarily",
 			Dissolution = 22,
 			Icon = "EternalOnslaught64x.png",
 			Image = "EternalOnslaught.png",
@@ -1345,6 +1499,7 @@ return {
 		["Exodia Brave"] = {
 			CodexSecret = true,
 			Description = "On Heavy Attack Kill:\r\n+5 Energy Rate for 4s. Stacks up to 3x.",
+			DescriptionPlain = "On Heavy Attack Kill, increases Energy Regeneration temporarily",
 			Dissolution = 24,
 			Icon = "ExodiaBrave64x.png",
 			Image = "ExodiaBrave.png",
@@ -1362,6 +1517,7 @@ return {
 		["Exodia Contagion"] = {
 			CodexSecret = true,
 			Description = "After a Bullet Jump or Double Jump:\r\nMelee while Aim Gliding launches a projectile that explodes on impact",
+			DescriptionPlain = "After a Bullet Jump or Double Jump, Melee while Aim Gliding launches a projectile that explodes on impact, dealing AoE Viral Damage",
 			Dissolution = false, -- Cannot Sell
 			Icon = "ExodiaContagion64x.png",
 			Image = "ExodiaContagion.png",
@@ -1378,6 +1534,7 @@ return {
 		["Exodia Epidemic"] = {
 			CodexSecret = true,
 			Description = "After a Bullet Jump or Double Jump:\r\nSlam emits a shockwave forwards that suspends enemies in the air for a short period",
+			DescriptionPlain = "After a Bullet Jump or Double Jump, Slam Attack shoots a shockwave forward that temporarily suspends enemies in the air",
 			Dissolution = false, -- Cannot Sell
 			Icon = "ExodiaEpidemic64x.png",
 			Image = "ExodiaEpidemic.png",
@@ -1394,6 +1551,7 @@ return {
 		["Exodia Force"] = {
 			CodexSecret = true,
 			Description = "On Status Effect:\r\n50% chance to deal 200% Weapon Damage to enemies within 6m.",
+			DescriptionPlain = "On Status Effect, chance to create a radial blast around the player that scales off Weapon Damage",
 			Dissolution = 24,
 			Icon = "ExodiaForce64x.png",
 			Image = "ExodiaForce.png",
@@ -1410,6 +1568,7 @@ return {
 		["Exodia Hunt"] = {
 			CodexSecret = true,
 			Description = "On Ground Slam:\r\n50% chance to pull enemies within 12m into melee range.",
+			DescriptionPlain = "On Slam Attack, chance to pull nearby enemies towards the player",
 			Dissolution = 24,
 			Icon = "ExodiaHunt64x.png",
 			Image = "ExodiaHunt.png",
@@ -1426,6 +1585,7 @@ return {
 		["Exodia Might"] = {
 			CodexSecret = true,
 			Description = "On Finisher Kill:\r\n50% chance for +30% Life Steal for 8s",
+			DescriptionPlain = "On Finisher Kill, chance to add temporary Life Steal",
 			Dissolution = 24,
 			Icon = "ExodiaMight64x.png",
 			Image = "ExodiaMight.png",
@@ -1443,6 +1603,7 @@ return {
 		["Exodia Triumph"] = {
 			CodexSecret = true,
 			Description = "+50% Additional Combo Count Chance",
+			DescriptionPlain = "Increases Additional Combo Count Chance",
 			Dissolution = 18,
 			Icon = "ExodiaTriumph64x.png",
 			Image = "ExodiaTriumph.png",
@@ -1460,6 +1621,7 @@ return {
 		["Exodia Valor"] = {
 			CodexSecret = true,
 			Description = "+200% Additional Combo Count Chance on Lifted enemies",
+			DescriptionPlain = "Increases Additional Combo Count Chance on damaging Lifted enemies",
 			Dissolution = 18,
 			Icon = "ExodiaValor64x.png",
 			Image = "ExodiaValor.png",
@@ -1477,6 +1639,7 @@ return {
 		["Fractalized Reset"] = {
 			CodexSecret = false,
 			Description = "On Ability Cast:\r\n+240% Reload Speed for 5s",
+			DescriptionPlain = "On Ability Cast, increases Reload Speed temporarily",
 			Dissolution = 22,
 			Icon = "FractalizedReset64x.png",
 			Image = "FractalizedReset.png",
@@ -1493,6 +1656,7 @@ return {
 		["Longbow Sharpshot"] = {
 			CodexSecret = false,
 			Description = "On Weak Point Hit: Gain +300% damage on your next shot.",
+			DescriptionPlain = "On Weak Point Hit, gain increased Damage on your next shot",
 			Dissolution = 84,
 			Icon = "LongbowSharpshot64x.png",
 			Image = "LongbowSharpshot.png",
@@ -1508,6 +1672,7 @@ return {
 		["Magus Accelerant"] = {
 			CodexSecret = true,
 			Description = "On Void Sling:\r\nReduce Enemy Resistance to Heat Damage by 65%.",
+			DescriptionPlain = "On Void Sling, enemies hit will have increased Heat Damage Vulnerability",
 			Dissolution = 12,
 			Icon = "MagusAccelerant64x.png",
 			Image = "MagusAccelerant.png",
@@ -1523,6 +1688,7 @@ return {
 		["Magus Aggress"] = {
 			CodexSecret = false,
 			Description = "On Warframe Melee Transference: Heavy Blades deal +300% Critical Damage for 4 consecutive attacks. Cooldown 20s.",
+			DescriptionPlain = "On Warframe Melee Transference, Heavy Blade Melee Weapons deal increased Critical Damage for 4 consecutive attacks",
 			Dissolution = 18,
 			Icon = "MagusAggress64x.png",
 			Image = "MagusAggress.png",
@@ -1538,6 +1704,7 @@ return {
 		["Magus Anomaly"] = {
 			CodexSecret = true,
 			Description = "On Transference In:\r\nEnemies within 30m are pulled towards Warframe. ",
+			DescriptionPlain = "On Transference In, nearby enemies are pulled towards Warframe",
 			Dissolution = 12,
 			Icon = "MagusAnomaly64x.png",
 			Image = "MagusAnomaly.png",
@@ -1553,6 +1720,7 @@ return {
 		["Magus Cadence"] = {
 			CodexSecret = true,
 			Description = "On Void Sling:\r\n+90% Sprint Speed for 12s",
+			DescriptionPlain = "On Void Sling, increases Sprint Speed temporarily",
 			Dissolution = 18,
 			Icon = "MagusCadence64x.png",
 			Image = "MagusCadence.png",
@@ -1569,6 +1737,7 @@ return {
 		["Magus Cloud"] = {
 			CodexSecret = true,
 			Description = "On Void Mode:\r\n+300% Void Sling Radius for 6s",
+			DescriptionPlain = "On Void Mode, increases Void Sling Radius temporarily",
 			Dissolution = 18,
 			Icon = "MagusCloud64x.png",
 			Image = "MagusCloud.png",
@@ -1585,6 +1754,7 @@ return {
 		["Magus Destruct"] = {
 			CodexSecret = true,
 			Description = "On Void Sling:\r\nReduce Enemy Resistance to Puncture Damage by 65%.",
+			DescriptionPlain = "On Void Sling, enemies hit will have increased Puncture Damage Vulnerability",
 			Dissolution = 24,
 			Icon = "MagusDestruct64x.png",
 			Image = "MagusDestruct.png",
@@ -1600,6 +1770,7 @@ return {
 		["Magus Drive"] = {
 			CodexSecret = true,
 			Description = "On Transference In:\r\nIncrease K-Drive Speed by 150% for 30s.",
+			DescriptionPlain = "On Transference In, increase K-Drive Speed temporarily",
 			Dissolution = 12,
 			Icon = "MagusDrive64x.png",
 			Image = "MagusDrive.png",
@@ -1615,6 +1786,7 @@ return {
 		["Magus Elevate"] = {
 			CodexSecret = true,
 			Description = "On Transference In:\r\n95% chance to restore 300 Health to Warframe",
+			DescriptionPlain = "On Transference In, chance to restore 300 Health to Warframe",
 			Dissolution = 24,
 			Icon = "MagusElevate64x.png",
 			Image = "MagusElevate.png",
@@ -1630,6 +1802,7 @@ return {
 		["Magus Firewall"] = {
 			CodexSecret = true,
 			Description = "On Void Mode:\r\nGenerate Void Particles every 1s up to 6 particles, each granting 12.5% Damage Reduction for 60s. Taking damage consumes a particle.",
+			DescriptionPlain = "On Void Mode, generate Void Particles periodically, each granting temporary Damage Reduction. Taking damage consumes a particle",
 			Dissolution = 12,
 			Icon = "MagusFirewall64x.png",
 			Image = "MagusFirewall.png",
@@ -1645,6 +1818,7 @@ return {
 		["Magus Glitch"] = {
 			CodexSecret = true,
 			Description = "On Transference Static:\r\n102% chance to negate Transference Static.",
+			DescriptionPlain = "Guarantees resistance to Transference Static",
 			Dissolution = 18,
 			Icon = "MagusGlitch64x.png",
 			Image = "MagusGlitch.png",
@@ -1661,6 +1835,7 @@ return {
 		["Magus Husk"] = {
 			CodexSecret = true,
 			Description = "On Transference Out:\r\n+300 Armor",
+			DescriptionPlain = "On Transference Out, increases Armor",
 			Dissolution = 12,
 			Icon = "MagusHusk64x.png",
 			Image = "MagusHusk.png",
@@ -1677,6 +1852,7 @@ return {
 		["Magus Lockdown"] = {
 			CodexSecret = true,
 			Description = "On Void Sling:\r\nDrop a mine that tethers up to 10 enemies in 15m for 4s.",
+			DescriptionPlain = "On Void Sling, drop a mine that tethers up to 10 enemies temporarily",
 			Dissolution = 24,
 			Icon = "MagusLockdown64x.png",
 			Image = "MagusLockdown.png",
@@ -1692,6 +1868,7 @@ return {
 		["Magus Melt"] = {
 			CodexSecret = true,
 			Description = "On Void Sling:\r\nIncrease Heat Damage in Operator Mode by 30% for 15s, stacking up to 7x.",
+			DescriptionPlain = "On Void Sling, increase Heat Damage in Operator Mode temporarily",
 			Dissolution = 24,
 			Icon = "MagusMelt64x.png",
 			Image = "MagusMelt.png",
@@ -1707,6 +1884,7 @@ return {
 		["Magus Nourish"] = {
 			CodexSecret = true,
 			Description = "While An Operator:\r\nRestores 35 Health/s to Warframe.",
+			DescriptionPlain = "While as Operator, restores 35 Health/s to Warframe",
 			Dissolution = 24,
 			Icon = "MagusNourish64x.png",
 			Image = "MagusNourish.png",
@@ -1722,6 +1900,7 @@ return {
 		["Magus Overload"] = {
 			CodexSecret = true,
 			Description = "On Void Sling:\r\nStun robotic enemies for 3s, which then discharge Electricity Damage dealing 80% of their Max Health to anyone within 25m.",
+			DescriptionPlain = "On Void Sling, stun Robotic enemies temporarily, which then deals AoE Electricity Damage scaling off Enemy Max Health",
 			Dissolution = 12,
 			Icon = "MagusOverload64x.png",
 			Image = "MagusOverload.png",
@@ -1737,6 +1916,7 @@ return {
 		["Magus Phase"] = {
 			CodexSecret = false,
 			Description = "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
+			DescriptionPlain = "On Void Sling, each enemy passed through deals AoE Damage equal to 6% of max Health per stack of Impact Status on the victim",
 			Dissolution = 24, -- confirmar con BREAK DOWN
 			Icon = "MagusPhase64x.png",
 			Image = "MagusPhase.png",
@@ -1752,6 +1932,7 @@ return {
 		["Magus Repair"] = {
 			CodexSecret = true,
 			Description = "On Void Mode:\r\nHeal Warframes within 30m by 25% Health/s.",
+			DescriptionPlain = "On Void Mode, heal nearby Warframes",
 			Dissolution = 18,
 			Icon = "MagusRepair64x.png",
 			Image = "MagusRepair.png",
@@ -1767,6 +1948,7 @@ return {
 		["Magus Replenish"] = {
 			CodexSecret = true,
 			Description = "On Void Sling:\r\nHeal 30% Health",
+			DescriptionPlain = "On Void Sling, heal Health",
 			Dissolution = 18,
 			Icon = "MagusReplenish64x.png",
 			Image = "MagusReplenish.png",
@@ -1782,6 +1964,7 @@ return {
 		["Magus Revert"] = {
 			CodexSecret = true,
 			Description = "On Void Sling:\r\nUse again within 3s, to return the Operator to their original position at no energy cost. Restores 60 Health. 3s cooldown.",
+			DescriptionPlain = "On Void Sling, use again within 3s to return the Operator to their original position at no Energy cost. Restores 60 Health",
 			Dissolution = 24,
 			Icon = "MagusRevert64x.png",
 			Image = "MagusRevert.png",
@@ -1797,6 +1980,7 @@ return {
 		["Magus Vigor"] = {
 			CodexSecret = true,
 			Description = "On Transference Out:\r\n+600 Health",
+			DescriptionPlain = "On Transference Out, increases Max Health",
 			Dissolution = 12,
 			Icon = "MagusVigor64x.png",
 			Image = "MagusVigor.png",
@@ -1813,6 +1997,7 @@ return {
 		["Melee Afflictions"] = {
 			CodexSecret = true,
 			Description = "Enemies affected by Status Effects gain 6 additional stacks when they're knocked down or flung by melee attacks.",
+			DescriptionPlain = "Enemies affected by Status Effects gain 6 additional stacks when they're knocked down or flung by Melee Attacks",
 			Dissolution = 24,
 			Icon = "MeleeAfflictions64x.png",
 			Image = "MeleeAfflictions.png",

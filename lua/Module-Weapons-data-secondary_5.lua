@@ -2580,8 +2580,9 @@ return {
 		Reload = 2,
 		SellPrice = 5000,
 		Slot = "Secondary",
+		Spool = 6,
 		Traits = { "Corpus" },
-		Trigger = "Auto",
+		Trigger = "Auto-Spool",
 		_TooltipAttackDisplay = 1 
 	},
 	["Coda Catabolyst"] = {
@@ -2888,6 +2889,7 @@ return {
 				CritMultiplier = 1.8,
 				Damage = { Impact = 50, Puncture = 25, Slash = 25 },
 				Falloff = { StartRange = 4, EndRange = 4, Reduction = 0 },
+				FireRate = 4.1667,
 				IsSilent = false,
 				MaxSpread = 0.5,
 				MinSpread = 12,
@@ -3937,7 +3939,7 @@ return {
 		Introduced = "Vanilla",
 		Link = "Furis",
 		Magazine = 35,
-		Mastery = 2,
+		Mastery = 1,
 		MaxRank = 30,
 		Name = "Furis",
 		Polarities = { "Naramon" },
@@ -5221,7 +5223,7 @@ return {
 		AmmoType = "Secondary",
 		Attacks = {
 			{
-				AmmoCost = 1,
+				AmmoCost = 0.5,
 				AttackIndex = 1,
 				AttackName = "Normal Attack",
 				CritChance = 0.07,
@@ -7363,6 +7365,7 @@ return {
 				Trigger = "Auto" 
 			},
 			{
+				AmmoCost = 4,
 				AttackIndex = 2,
 				AttackName = "Semi",
 				CritChance = 0.08,
@@ -9709,6 +9712,7 @@ return {
 				CritChance = 0.02,
 				CritMultiplier = 1.5,
 				Damage = { Gas = 80 },
+				ExplosionDelay = 1,
 				Falloff = { EndRange = 3.5, Reduction = 0, StartRange = 0 },
 				FireRate = 5,
 				IsSilent = false,
@@ -9775,6 +9779,7 @@ return {
 				CritChance = 0.08,
 				CritMultiplier = 1.8,
 				Damage = { Gas = 100 },
+				ExplosionDelay = 1,
 				Falloff = { EndRange = 3.8, Reduction = 0, StartRange = 0 },
 				FireRate = 5,
 				IsSilent = false,
@@ -9823,7 +9828,7 @@ return {
 				CritChance = 0.08,
 				CritMultiplier = 2,
 				Damage = { Impact = 44.8, Puncture = 16.8, Slash = 78.4 },
-				FireRate = 1.8,
+				FireRate = 1.5,
 				IsSilent = false,
 				MaxSpread = 8,
 				MinSpread = 0.5,
@@ -9907,7 +9912,7 @@ return {
 				CritChance = 0.12,
 				CritMultiplier = 2.4,
 				Damage = { Impact = 63, Puncture = 21, Slash = 126 },
-				FireRate = 1.8,
+				FireRate = 1.5,
 				IsSilent = false,
 				MaxSpread = 8,
 				MinSpread = 0.5,

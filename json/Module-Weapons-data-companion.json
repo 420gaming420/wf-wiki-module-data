@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-27T08:28:52.717Z"
+    "converted_at": "2026-12-30T09:06:04.615Z"
   },
   "_comments": "\t------------------------------------Robotic-------------------------------------\n\t------------------------------------Hound---------------------------------------\n\t------------------------------------Beasts---------------------------------------",
   "Sunika Claws": {
@@ -2043,8 +2043,8 @@
         "MinSpread": 20,
         "IsSilent": false,
         "Falloff": {
-          "EndRange": 300,
-          "StartRange": 200,
+          "EndRange": 30,
+          "StartRange": 20,
           "Reduction": 0
         },
         "Range": 300,

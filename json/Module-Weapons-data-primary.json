@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-27T08:29:03.430Z"
+    "converted_at": "2026-12-30T09:06:09.909Z"
   },
   "_comments": "\t\t--Users = { },",
   "Tenet Tetra": {
@@ -1889,23 +1889,24 @@
       },
       {
         "CritChance": 0.3,
-        "FireRate": 1,
+        "EffectDuration": 10,
         "Multishot": 1,
         "AttackIndex": 3,
         "AttackName": "Spear Throw",
         "ShotType": "Projectile",
         "CritMultiplier": 3,
         "Trigger": "Semi-Auto",
+        "ForcedProcs": [
+          "Knockdown"
+        ],
         "Reload": 1.8,
-        "IsSilent": true,
         "ShotSpeed": 90,
+        "IsSilent": true,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.2,
-        "ForcedProcs": [
-          "Knockdown"
-        ],
+        "FireRate": 1,
         "Damage": {
           "Puncture": 120,
           "Slash": 40,
@@ -2168,12 +2169,13 @@
         "CritMultiplier": 2
       },
       {
+        "IsSilent": false,
         "CritChance": 0.02,
         "StatusChance": 0.3,
         "Accuracy": 3,
         "Trigger": "Held",
-        "IsSilent": false,
         "MaxSpread": 42,
+        "Range": 9,
         "FireRate": 12,
         "Multishot": 2,
         "MinSpread": 24,
@@ -2446,23 +2448,24 @@
       },
       {
         "CritChance": 0.4,
-        "FireRate": 1,
+        "EffectDuration": 10,
         "Multishot": 1,
         "AttackIndex": 3,
         "AttackName": "Spear Throw",
         "ShotType": "Projectile",
         "CritMultiplier": 3,
         "Trigger": "Semi-Auto",
+        "ForcedProcs": [
+          "Knockdown"
+        ],
         "Reload": 1.8,
-        "IsSilent": true,
         "ShotSpeed": 90,
+        "IsSilent": true,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.3,
-        "ForcedProcs": [
-          "Knockdown"
-        ],
+        "FireRate": 1,
         "Damage": {
           "Puncture": 165,
           "Slash": 55,
@@ -2649,6 +2652,9 @@
         "Trigger": "Charge",
         "FireRate": 0.667,
         "StatusChance": 0.34,
+        "ForcedProcs": [
+          "Knockdown"
+        ],
         "AttackIndex": 3,
         "AttackName": "Perfect Shot",
         "ShotSpeed": 50,
@@ -3325,10 +3331,13 @@
       {
         "ChargeTime": 1.5,
         "CritChance": 0.36,
+        "FireRate": 1,
         "StatusChance": 0.36,
         "Trigger": "Charge",
-        "FireRate": 1,
         "ShotSpeed": 85,
+        "ForcedProcs": [
+          "Cold"
+        ],
         "AmmoCost": 1,
         "Multishot": 1,
         "IsSilent": true,
@@ -5144,23 +5153,24 @@
       {
         "CritChance": 0.18,
         "Range": 25,
-        "FireRate": 1.67,
+        "EffectDuration": 10,
         "Multishot": 6,
         "AttackIndex": 2,
         "AttackName": "Alt-Fire",
         "ShotType": "Projectile",
         "CritMultiplier": 2.2,
-        "AmmoCost": 4,
-        "IsSilent": true,
-        "ShotSpeed": 40,
-        "MaxSpread": 0,
-        "MinSpread": 0,
-        "PunchThrough": 0,
-        "StatusChance": 0.4,
         "ForcedProcs": [
           "Impact",
           "Magnetic"
         ],
+        "AmmoCost": 4,
+        "ShotSpeed": 40,
+        "IsSilent": true,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.4,
+        "FireRate": 1.67,
         "Damage": {
           "Blast": 303
         }
@@ -13230,7 +13240,7 @@
       },
       {
         "CritChance": 0.1,
-        "FireRate": 1,
+        "EffectDuration": 20,
         "Multishot": 1,
         "AttackIndex": 3,
         "AttackName": "Spear Throw",
@@ -13239,12 +13249,13 @@
         "Accuracy": 16.7,
         "Trigger": "Semi-Auto",
         "Reload": 0.6,
-        "MaxSpread": 12,
+        "IsSilent": true,
         "ShotSpeed": 150,
+        "MaxSpread": 12,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.3,
-        "IsSilent": true,
+        "FireRate": 1,
         "Damage": {
           "Puncture": 30,
           "Slash": 30,
@@ -13588,7 +13599,7 @@
       },
       {
         "CritChance": 0.04,
-        "FireRate": 1,
+        "EffectDuration": 20,
         "Multishot": 1,
         "AttackIndex": 3,
         "AttackName": "Spear Throw Impact",
@@ -13597,12 +13608,13 @@
         "Accuracy": 16.7,
         "Trigger": "Semi-Auto",
         "Reload": 0.6,
-        "MaxSpread": 12,
+        "IsSilent": false,
         "ShotSpeed": 150,
+        "MaxSpread": 12,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.3,
-        "IsSilent": false,
+        "FireRate": 1,
         "Damage": {
           "Puncture": 22.5,
           "Slash": 22.5,
@@ -16555,7 +16567,7 @@
         "MaxSpread": 16,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
+        "PunchThrough": 0.3,
         "ShotType": "Hit-Scan",
         "Damage": {
           "Puncture": 56.55,
@@ -16693,32 +16705,35 @@
     ]
   },
   "Bubonico": {
-    "Traits": [
-      "Infested"
-    ],
-    "Magazine": 27,
-    "ReloadRate": 9,
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Shotgun",
+    "ReloadDelayEmpty": 0.1,
     "MaxRank": 30,
-    "Slot": "Primary",
-    "SellPrice": 8000,
     "GripType": "ARM_GUN_ONE_HAND",
-    "ReloadStyle": "Regenerate",
     "Introduced": "29.5",
     "Polarities": [
       "Naramon"
     ],
-    "ReloadDelay": 1.5,
     "InternalName": "/Lotus/Weapons/Infested/LongGuns/InfArmCannon/InfArmCannon",
-    "Link": "Bubonico",
-    "AmmoType": "None",
-    "Mastery": 13,
     "_RetiredDisposition": 0.75,
     "Accuracy": 25,
-    "Trigger": "Auto / Burst",
     "ExilusPolarity": "Madurai",
+    "Family": "Bubonico",
+    "AmmoMax": 0,
+    "Disposition": 1.2,
+    "DefaultUpgrades": [
+      "/Lotus/Weapons/Sentients/Shedu/SheduInnateUpgrade"
+    ],
+    "ReloadRate": 9,
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Shotgun",
+    "Image": "Bubonico.png",
+    "ReloadStyle": "Regenerate",
+    "Slot": "Primary",
+    "Traits": [
+      "Infested"
+    ],
+    "Trigger": "Auto / Burst",
+    "SellPrice": 8000,
     "CompatibilityTags": [
       "PROJECTILE",
       "AOE",
@@ -16726,8 +16741,11 @@
     ],
     "Reload": 4.5,
     "AmmoPickup": 0,
-    "Image": "Bubonico.png",
+    "ReloadDelay": 1.5,
     "Name": "Bubonico",
+    "Magazine": 27,
+    "Mastery": 13,
+    "Link": "Bubonico",
     "Attacks": [
       {
         "CritChance": 0.25,
@@ -16804,12 +16822,7 @@
         "CritMultiplier": 3.5
       }
     ],
-    "Family": "Bubonico",
-    "AmmoMax": 0,
-    "Disposition": 1.2,
-    "DefaultUpgrades": [
-      "/Lotus/Weapons/Sentients/Shedu/SheduInnateUpgrade"
-    ]
+    "AmmoType": "None"
   },
   "Tenet Ferrox": {
     "Traits": [
@@ -17726,6 +17739,7 @@
     "AmmoType": "Primary"
   },
   "Coda Bubonico": {
+    "ReloadDelayEmpty": 0.1,
     "MaxRank": 40,
     "GripType": "ARM_GUN_ONE_HAND",
     "Introduced": "42",
@@ -17752,11 +17766,12 @@
     "ReloadStyle": "Regenerate",
     "SellPrice": 8000,
     "Slot": "Primary",
+    "Spool": 7,
     "Traits": [
       "Infested",
       "Technocyte Coda"
     ],
-    "Trigger": "Auto / Burst",
+    "Trigger": "Auto-Spool / Burst",
     "ReloadDelay": 1.5,
     "CompatibilityTags": [
       "PROJECTILE",
@@ -17784,7 +17799,7 @@
         "AttackName": "Auto",
         "ShotType": "Projectile",
         "CritMultiplier": 2.3,
-        "Trigger": "Auto",
+        "Trigger": "Auto-Spool",
         "AmmoCost": 1,
         "MaxSpread": 7,
         "ShotSpeed": 57,

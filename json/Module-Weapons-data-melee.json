@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-28T09:30:40.930Z"
+    "converted_at": "2026-12-30T09:06:07.263Z"
   },
   "_comments": "",
   "Dakra Prime": {
@@ -1532,17 +1532,18 @@
     "FollowThrough": 0.8
   },
   "Praedos": {
+    "Tradable": 2,
+    "Name": "Praedos",
     "Traits": [
       "Zariman",
       "Incarnon"
     ],
-    "SellPrice": 5000,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Tonfa",
     "HeavyAttack": 800,
-    "Tradable": 2,
-    "MeleeRange": 2.5,
+    "MaxRank": 30,
+    "StancePolarity": "Madurai",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "31.5",
@@ -1550,19 +1551,19 @@
       "Madurai",
       "Naramon"
     ],
-    "StancePolarity": "Madurai",
-    "InternalName": "/Lotus/Weapons/Tenno/Zariman/Melee/Tonfas/ZarimanTonfaWeapon",
     "Slot": "Melee",
+    "InternalName": "/Lotus/Weapons/Tenno/Zariman/Melee/Tonfas/ZarimanTonfaWeapon",
     "SlideAttack": 400,
+    "SellPrice": 5000,
     "WindUp": 0.7,
     "_RetiredDisposition": 0.6,
     "Link": "Praedos",
-    "Name": "Praedos",
+    "MeleeRange": 2.5,
     "SweepRadius": 0.25,
     "CompatibilityTags": [
       "TONFA_STANCE"
     ],
-    "MaxRank": 30,
+    "Mastery": 14,
     "Attacks": [
       {
         "FireRate": 1.17,
@@ -1623,7 +1624,7 @@
         "CritMultiplier": 2
       }
     ],
-    "Mastery": 14,
+    "IncarnonDuration": 90,
     "ComboDur": 5,
     "Image": "Praedos.png",
     "Family": "Praedos",
@@ -1734,25 +1735,26 @@
     "FollowThrough": 1
   },
   "War Prime": {
+    "SlamAttack": 540,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Heavy Blade",
     "HeavyAttack": 1620,
-    "SlamAttack": 540,
     "Traits": [
       "Sentient",
       "Prime"
     ],
+    "MeleeRange": 3.2,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 55,
     "Introduced": "43.0",
     "Polarities": [
       "Naramon"
     ],
-    "MeleeRange": 3.2,
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeWar/PrimeWarWeapon",
     "StancePolarity": "Vazarin",
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeWar/PrimeWarWeapon",
     "Slot": "Melee",
+    "SlideAttack": 540,
     "WindUp": 1.1,
     "_RetiredDisposition": 0.65,
     "Link": "War Prime",
@@ -2059,27 +2061,28 @@
     "FollowThrough": 0.6
   },
   "War": {
+    "Users": [
+      "Shadow Stalker"
+    ],
     "SlamAttack": 500,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Heavy Blade",
     "HeavyAttack": 1500,
-    "Users": [
-      "Shadow Stalker"
-    ],
     "Traits": [
       "Sentient"
     ],
+    "Name": "War",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 55,
     "Introduced": "18.0",
     "Polarities": [
       "Naramon"
     ],
-    "Name": "War",
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoGreatSword",
     "StancePolarity": "Vazarin",
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoGreatSword",
     "Slot": "Melee",
+    "SlideAttack": 500,
     "WindUp": 1.1,
     "_RetiredDisposition": 1.05,
     "Link": "War",
@@ -10108,36 +10111,37 @@
     "FollowThrough": 0.6
   },
   "Ruvox": {
+    "SweepRadius": 0.25,
+    "MeleeRange": 1.25,
     "Traits": [
       "Incarnon",
       "Entrati"
     ],
-    "Name": "Ruvox",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Fist",
     "HeavyAttack": 850,
-    "SweepRadius": 0.25,
     "StancePolarity": "Vazarin",
+    "Slot": "Melee",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "35.5",
     "Polarities": [
       "Naramon"
     ],
-    "Slot": "Melee",
-    "InternalName": "/Lotus/Weapons/Thanotech/EntFistIncarnon/EntFistIncarnon",
     "SlideAttack": 510,
+    "InternalName": "/Lotus/Weapons/Thanotech/EntFistIncarnon/EntFistIncarnon",
     "SellPrice": 5000,
+    "Name": "Ruvox",
     "WindUp": 0.6,
     "_RetiredDisposition": 0.9,
     "Link": "Ruvox",
-    "MeleeRange": 1.25,
+    "MaxRank": 30,
     "ExilusPolarity": "Madurai",
     "CompatibilityTags": [
       "FIST_STANCE"
     ],
-    "MaxRank": 30,
+    "Mastery": 14,
     "Attacks": [
       {
         "CritChance": 0.26,
@@ -10197,7 +10201,7 @@
         "CritMultiplier": 2.2
       }
     ],
-    "Mastery": 14,
+    "IncarnonDuration": 90,
     "ComboDur": 5,
     "Image": "Ruvox.png",
     "Family": "Ruvox",
@@ -11239,7 +11243,7 @@
     "MeleeRange": 1.75,
     "Attacks": [
       {
-        "FireRate": 0.883,
+        "FireRate": 0.833,
         "CritChance": 0.2,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
@@ -13388,34 +13392,35 @@
     "FollowThrough": 0.8
   },
   "Thalys": {
+    "Tradable": 0,
+    "Name": "Thalys",
     "Traits": [
       "Duviri",
       "Incarnon"
     ],
-    "SellPrice": 5000,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Heavy Scythe",
     "HeavyAttack": 5400,
-    "Tradable": 0,
-    "MeleeRange": 2.8,
+    "MaxRank": 30,
+    "StancePolarity": "Madurai",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 65,
     "Introduced": "39",
     "Polarities": {},
-    "StancePolarity": "Madurai",
-    "InternalName": "/Lotus/Weapons/Tenno/Zariman/Melee/HeavyScythe/ZarimanHeavyScythe/ZarimanHeavyScytheWeapon",
     "Slot": "Melee",
+    "InternalName": "/Lotus/Weapons/Tenno/Zariman/Melee/HeavyScythe/ZarimanHeavyScythe/ZarimanHeavyScytheWeapon",
     "SlideAttack": 600,
+    "SellPrice": 5000,
     "WindUp": 1,
     "_RetiredDisposition": 0.65,
     "Link": "Thalys",
-    "Name": "Thalys",
+    "MeleeRange": 2.8,
     "SweepRadius": 0.25,
     "CompatibilityTags": [
       "HEAVY SCYTHE_STANCE"
     ],
-    "MaxRank": 30,
+    "Mastery": 12,
     "Attacks": [
       {
         "FireRate": 0.917,
@@ -13475,7 +13480,7 @@
         "CritMultiplier": 2.2
       }
     ],
-    "Mastery": 12,
+    "IncarnonDuration": 90,
     "ComboDur": 5,
     "Image": "Thalys.png",
     "Family": "Thalys",
@@ -14846,16 +14851,17 @@
     "FollowThrough": 0.6
   },
   "Innodem": {
-    "SellPrice": 5000,
-    "Conclave": false,
+    "Name": "Innodem",
     "Traits": [
       "Zariman",
       "Incarnon"
     ],
+    "Conclave": false,
+    "Tradable": 2,
     "Class": "Dagger",
     "HeavyAttack": 720,
-    "Tradable": 2,
-    "MeleeRange": 1.8,
+    "MaxRank": 30,
+    "StancePolarity": "Madurai",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "31.6",
@@ -14863,19 +14869,19 @@
       "Madurai",
       "Madurai"
     ],
-    "StancePolarity": "Madurai",
-    "InternalName": "/Lotus/Weapons/Tenno/Zariman/Melee/Dagger/ZarimanDaggerWeapon",
     "Slot": "Melee",
+    "InternalName": "/Lotus/Weapons/Tenno/Zariman/Melee/Dagger/ZarimanDaggerWeapon",
     "SlideAttack": 720,
+    "SellPrice": 5000,
     "WindUp": 0.4,
     "_RetiredDisposition": 0.65,
     "Link": "Innodem",
-    "Name": "Innodem",
+    "MeleeRange": 1.8,
     "SweepRadius": 0.25,
     "CompatibilityTags": [
       "DAGGERS_STANCE"
     ],
-    "MaxRank": 30,
+    "Mastery": 14,
     "Attacks": [
       {
         "FireRate": 0.75,
@@ -14959,7 +14965,7 @@
         "CritMultiplier": 2
       }
     ],
-    "Mastery": 14,
+    "IncarnonDuration": 90,
     "ComboDur": 5,
     "Image": "Innodem.png",
     "Family": "Innodem",
@@ -20123,26 +20129,27 @@
   "Amanata": {
     "Conclave": false,
     "Class": "Polearm",
-    "MaxRank": 30,
+    "HeavyAttack": 756,
+    "Slot": "Melee",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 55,
     "Introduced": "37",
     "Polarities": [
       "Madurai"
     ],
-    "StancePolarity": "Naramon",
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/Polearms/Naginata/ShrineMaidenNaginataWeapon",
     "Traits": [
       "Tenno"
     ],
-    "SlideAttack": 252,
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/Polearms/Naginata/ShrineMaidenNaginataWeapon",
+    "SellPrice": 7500,
+    "StancePolarity": "Naramon",
     "WindUp": 0.9,
     "_RetiredDisposition": 0.85,
     "Link": "Amanata",
-    "Slot": "Melee",
+    "SlideAttack": 252,
     "SweepRadius": 0.25,
-    "SellPrice": 7500,
     "Name": "Amanata",
+    "MeleeRange": 3,
     "Attacks": [
       {
         "CritChance": 0.24,
@@ -20201,7 +20208,7 @@
         "CritMultiplier": 2
       }
     ],
-    "MeleeRange": 3,
+    "MaxRank": 30,
     "ComboDur": 5,
     "Mastery": 2,
     "Family": "Amanata",
@@ -21092,9 +21099,9 @@
         "IsSilent": true,
         "ShotType": "Thrown",
         "Damage": {
-          "Puncture": 87.7,
-          "Slash": 87.7,
-          "Impact": 87.7
+          "Puncture": 210.4,
+          "Slash": 26.3,
+          "Impact": 26.3
         },
         "CritMultiplier": 2.3
       },
@@ -21158,7 +21165,7 @@
         "ShotType": "Thrown",
         "Damage": {
           "Puncture": 421.6,
-          "Slash": 22.7,
+          "Slash": 52.7,
           "Impact": 52.7
         },
         "CritMultiplier": 2.5
@@ -22340,7 +22347,7 @@
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Machete",
-    "HeavyAttack": 1268,
+    "HeavyAttack": 1266,
     "Tradable": 1,
     "MeleeRange": 2.5,
     "GripType": "MELEE_ONE_HAND",
@@ -24346,7 +24353,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Blast": 450
+          "Blast": 225
         },
         "CritMultiplier": 2.1
       },

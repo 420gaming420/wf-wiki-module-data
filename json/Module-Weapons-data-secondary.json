@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-27T08:29:08.701Z"
+    "converted_at": "2026-12-30T09:06:12.550Z"
   },
   "_comments": "\t\t\t\t--Range = 50,",
   "Castanas": {
@@ -1402,7 +1402,7 @@
       {
         "CritChance": 0.12,
         "StatusChance": 0.36,
-        "FireRate": 1.8,
+        "FireRate": 1.5,
         "MinSpread": 0.5,
         "IsSilent": false,
         "Range": 300,
@@ -2213,30 +2213,31 @@
         }
       },
       {
-        "StatusChance": 0.4,
         "CritChance": 0.2,
         "Falloff": {
           "EndRange": 4,
           "StartRange": 4,
           "Reduction": 0
         },
-        "MinSpread": 12,
-        "IsSilent": false,
-        "AttackParentIndex": 2,
         "Range": 4,
-        "AmmoCost": 0,
+        "FireRate": 4.1667,
         "Multishot": 1,
-        "MaxSpread": 0.5,
         "AttackIndex": 3,
         "AttackName": "Alt-Fire Radial Attack",
-        "PunchThrough": 0,
         "ShotType": "AoE",
+        "CritMultiplier": 1.8,
+        "AttackParentIndex": 2,
+        "AmmoCost": 0,
+        "MaxSpread": 0.5,
+        "MinSpread": 12,
+        "PunchThrough": 0,
+        "StatusChance": 0.4,
+        "IsSilent": false,
         "Damage": {
           "Puncture": 25,
           "Slash": 25,
           "Impact": 50
-        },
-        "CritMultiplier": 1.8
+        }
       }
     ],
     "AmmoType": "Secondary"
@@ -3460,7 +3461,7 @@
         "MinSpread": 0,
         "IsSilent": false,
         "Range": 29,
-        "AmmoCost": 1,
+        "AmmoCost": 0.5,
         "Multishot": 1,
         "MaxSpread": 0,
         "AttackIndex": 1,
@@ -7112,13 +7113,14 @@
       },
       {
         "CritChance": 0.08,
+        "FireRate": 1.6,
         "StatusChance": 0.32,
         "Trigger": "Semi-Auto",
         "IsSilent": true,
-        "MaxSpread": 3,
-        "FireRate": 1.6,
-        "Multishot": 1,
         "MinSpread": 1,
+        "AmmoCost": 4,
+        "Multishot": 1,
+        "MaxSpread": 3,
         "AttackIndex": 2,
         "AttackName": "Semi",
         "PunchThrough": 0,
@@ -7165,7 +7167,7 @@
       {
         "CritChance": 0.08,
         "StatusChance": 0.26,
-        "FireRate": 1.8,
+        "FireRate": 1.5,
         "MinSpread": 0.5,
         "IsSilent": false,
         "Range": 300,
@@ -7526,6 +7528,7 @@
       {
         "CritChance": 0.08,
         "StatusChance": 0.42,
+        "ShotType": "AoE",
         "Falloff": {
           "EndRange": 3.8,
           "Reduction": 0,
@@ -7539,7 +7542,7 @@
         "AttackIndex": 2,
         "AttackName": "Gas Cloud",
         "PunchThrough": 0,
-        "ShotType": "AoE",
+        "ExplosionDelay": 1,
         "Damage": {
           "Gas": 100
         },
@@ -7611,6 +7614,7 @@
       {
         "CritChance": 0.02,
         "StatusChance": 0.2,
+        "ShotType": "AoE",
         "Falloff": {
           "EndRange": 3.5,
           "Reduction": 0,
@@ -7624,7 +7628,7 @@
         "AttackIndex": 2,
         "AttackName": "Gas Cloud",
         "PunchThrough": 0,
-        "ShotType": "AoE",
+        "ExplosionDelay": 1,
         "Damage": {
           "Gas": 80
         },
@@ -8362,7 +8366,7 @@
     "Accuracy": 22.2,
     "Trigger": "Auto",
     "ExilusPolarity": "Madurai",
-    "Mastery": 2,
+    "Mastery": 1,
     "Reload": 1.4,
     "AmmoPickup": 40,
     "Link": "Furis",
@@ -11906,14 +11910,15 @@
     ]
   },
   "Cestra": {
+    "Mastery": 4,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "IncarnonChargeGain": 10,
-    "Mastery": 4,
     "Traits": [
       "Corpus"
     ],
+    "Spool": 6,
     "GripType": "GUN_ONE_HAND",
     "Slot": "Secondary",
     "Introduced": "11.0",
@@ -11925,7 +11930,7 @@
     "IncarnonImage": "CestraIncarnon.png",
     "_RetiredDisposition": 1.52,
     "Accuracy": 33.33,
-    "Trigger": "Auto",
+    "Trigger": "Auto-Spool",
     "ExilusPolarity": "Madurai",
     "CompatibilityTags": [
       "PROJECTILE"

@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-28T09:30:35.641Z"
+    "converted_at": "2026-12-30T09:05:56.691Z"
   },
   "_comments": "-- TODO: Add buff icons to certain conditional mods and show them in the mod infobox?\n-- TODO: Migrate/add mod descriptions to these tables as DescriptionPlain key so we autogenerate them in the main module.\n-- See https://wiki.warframe.com/w/Category:Companion_Mods\n-- https://wiki.warframe.com/w/Category:Warframe_Mods\n-- https://wiki.warframe.com/w/Category:Primary_Mods\n-- https://wiki.warframe.com/w/Category:Pistol_Mods\n-- https://wiki.warframe.com/w/Category:Melee_Mods\n-- https://wiki.warframe.com/w/Category:Necramech_Mods\n-- TODO: I think the last portion of uniqueName is unique enough for indexing\n-- (so that no two innate upgrades share the same index key) so it is safe to use it for innate upgrades and to not expose file path to readers\n-- Main issue being that means we have to use the shorthand index as reference in M:Weapons/data\n-- which I'm not sure if it is a good design decision to do so; using the full uniqueName as index is a much clearer\n-- way of referencing these innate upgrade entries as it guarantees uniqueness and leaves no room for different interpretations\n-- Edit: Tekko and Tekko Prime share the same last portion of their uniqueName\n\t\t-- A\n\t\t-- B\n\t\t-- C\n\t\t-- D\n\t\t\t--Incompatible = { \"\" },\n\t\t-- E\n\t\t-- F\n\t\t\t--UpgradeTypes = {  }\n\t\t-- G\n\t\t-- H\n\t\t-- I\n\t\t-- J\n\t\t-- K\n\t\t-- L\n\t\t-- M\n\t\t-- N\n\t\t-- O\n\t\t-- P\n\t\t-- Q\n\t\t-- R\n\t\t-- S\n\t\t-- T\n\t\t-- U\n\t\t-- V\n\t\t-- W\n\t\t-- X\n\t\t-- Y\n\t\t-- Z",
   "Sets": {
@@ -16329,7 +16329,7 @@
       "Transmutable": false,
       "Type": "Warframe",
       "Rarity": "Uncommon",
-      "DescriptionPlain": "Adds Damage Resistance while Dodging at the cost of Mobility",
+      "DescriptionPlain": "PvP Only: Adds Damage Resistance while Dodging at the cost of Mobility",
       "BaseDrain": 6,
       "Polarity": "Vazarin",
       "Name": "Armored Evade",
@@ -31715,7 +31715,7 @@
       "Transmutable": false,
       "Type": "Warframe",
       "Rarity": "Uncommon",
-      "DescriptionPlain": "Adds Damage Resistance when knocked down at the cost of Slide distance",
+      "DescriptionPlain": "PvP Only: Adds Damage Resistance when knocked down at the cost of Slide distance",
       "BaseDrain": 6,
       "Polarity": "Vazarin",
       "Name": "Armored Recovery",

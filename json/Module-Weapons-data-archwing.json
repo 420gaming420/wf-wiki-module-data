@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-27T08:28:50.090Z"
+    "converted_at": "2026-12-30T09:06:01.979Z"
   },
   "_comments": "\t----------------------------------Arch-Gun--------------------------------------\n\t\t\t\t--ShotSpeed = ,\n\t----------------------------------Archmelee------------------------------------",
   "Centaur": {
@@ -442,7 +442,7 @@
         "IsSilent": false,
         "ShotSpeed": 140,
         "PunchThrough": 1.4,
-        "StatusChance": 0.2,
+        "StatusChance": 0.3,
         "ForcedProcs": [
           "Impact"
         ],
@@ -626,6 +626,7 @@
       {
         "CritChance": 0.4,
         "FireRate": 0.833,
+        "StatusChance": 0.5,
         "Trigger": "Semi-Auto",
         "IsSilent": false,
         "MinSpread": 0,
@@ -635,7 +636,7 @@
         "AttackIndex": 3,
         "AttackName": "Charged Shot",
         "PunchThrough": 0,
-        "StatusChance": 0.5,
+        "ShotType": "Projectile",
         "Damage": {
           "Impact": 100
         },
@@ -1627,7 +1628,7 @@
         "IsSilent": false,
         "ShotSpeed": 400,
         "PunchThrough": 0,
-        "StatusChance": 0.2,
+        "StatusChance": 0.3,
         "ForcedProcs": [
           "Impact"
         ],
@@ -1799,7 +1800,7 @@
           "Slash": 206,
           "Impact": 123.6
         },
-        "CritMultiplier": 1.3
+        "CritMultiplier": 1.25
       }
     ],
     "Slot": "Archmelee",
@@ -2234,6 +2235,7 @@
         "ShotType": "Hit-Scan",
         "CritMultiplier": 3.5,
         "ChargeTime": 0.8,
+        "Trigger": "Charge",
         "AmmoCost": 0,
         "IsSilent": false,
         "MaxSpread": 0,
@@ -3033,6 +3035,7 @@
         "ShotType": "Hit-Scan",
         "CritMultiplier": 3.5,
         "ChargeTime": 0.8,
+        "Trigger": "Charge",
         "AmmoCost": 0,
         "IsSilent": false,
         "MaxSpread": 0,
@@ -3146,6 +3149,7 @@
       {
         "CritChance": 0.4,
         "FireRate": 0.833,
+        "StatusChance": 0.5,
         "Trigger": "Semi-Auto",
         "IsSilent": false,
         "MinSpread": 0,
@@ -3155,7 +3159,7 @@
         "AttackIndex": 3,
         "AttackName": "Charged Shot",
         "PunchThrough": 0,
-        "StatusChance": 0.5,
+        "ShotType": "Projectile",
         "Damage": {
           "Impact": 200
         },
