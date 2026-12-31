@@ -1,7 +1,7 @@
 ---
 title: "Module:Codex/data"
 wiki_url: "https://wiki.warframe.com/w/Module/Codex/data"
-wiki_timestamp: "2026-12-26T19:36:02Z"
+wiki_timestamp: "2026-12-30T10:36:16Z"
 ---
 
 [![](/images/thumb/Photo-4.png/60px-Photo-4.png?13cbd)](/w/Lotus "Lotus")
@@ -8176,10 +8176,10 @@ local CodexData = {
             Name = "Robotics Lockbox",
             Section = "Resources" 
         },
-        ["Rozilor Infested Cyst"] = {
+        ["Rolizor Infested Cyst"] = {
             Image = "RozilorInfestedCyst.png",
             Link = "Storage Container",
-            Name = "Rozilor Infested Cyst",
+            Name = "Rolizor Infested Cyst",
             Section = "Miscellaneous" 
         },
         ["Rubedo Formation"] = {

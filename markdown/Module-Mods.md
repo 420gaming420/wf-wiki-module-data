@@ -1,7 +1,7 @@
 ---
 title: "Module:Mods"
 wiki_url: "https://wiki.warframe.com/w/Module/Mods"
-wiki_timestamp: "2026-12-28T04:45:57Z"
+wiki_timestamp: "2026-12-31T00:44:23Z"
 ---
 
 **Mods** retrieves and stores mod data of [WARFRAME](/w/WARFRAME "WARFRAME").
@@ -70,6 +70,16 @@ end
 
 `mods.buildAllModTable(frame)` (function)
 :   Creates a wikitable that lists all the mods. For use on [Mod/List of Mods](/w/Mod/List_of_Mods "Mod/List of Mods").
+:   **Parameter**: `frame` Frame object (table)
+:   **Returns**: Mod table in wikitext (string)
+
+`mods.buildWarframeAugmentModTable(frame)` (function)
+:   Creates a wikitable that lists all Warframe Augment Mods. For use on [Mod/List of Mods](/w/Mod/List_of_Mods "Mod/List of Mods") and [Warframe Augment Mods](/w/Warframe_Augment_Mods "Warframe Augment Mods").
+:   **Parameter**: `frame` Frame object (table)
+:   **Returns**: Mod table in wikitext (string)
+
+`mods.buildWeaponAugmentModTable(frame)` (function)
+:   Creates a wikitable that lists all Weapon Augment Mods. For use on [Mod/List of Mods](/w/Mod/List_of_Mods "Mod/List of Mods") and [Weapon Augment Mods](/w/Weapon_Augment_Mods "Weapon Augment Mods").
 :   **Parameter**: `frame` Frame object (table)
 :   **Returns**: Mod table in wikitext (string)
 
@@ -499,6 +509,110 @@ function p.buildAllModTable(frame)
 	
 	for name, modTable in Table.skpairs(ModData) do
 		if modTable._IgnoreEntry ~= true then
+			local tableRow = tableRowFormatStr:format(
+					Tooltip.full(modTable['Name'], 'Mods'),
+					modTable['DescriptionPlain'],
+					modTable['Type'],
+					modTable['Polarity'],
+					Polarity._polarity(modTable['Polarity']),
+					modTable['Rarity'],
+					modTable['Class'] or '',
+					modTable['IsExilus'] and '✔️' or '❌',
+					modTable['Conclave'] and '✔️' or '❌',
+					modTable['Transmutable']  and '✔️' or '❌',
+					modTable['Tradable']  and '✔️' or '❌',
+					modTable['BaseDrain'],
+					modTable['BaseDrain'] + modTable['MaxRank'],
+					table.concat(modTable['UpgradeTypes'] or {}, ', '),
+					Version._getVersionDate(modTable['Introduced'])
+				)
+			table.insert(tableRows, tableRow)
+		end
+	end
+	table.insert(tableRows, '|}')
+	return table.concat(tableRows, '\n')
+end
+
+--- Creates a wikitable that lists all Warframe Augment Mods. For use on [[Mod/List of Mods]] and [[Warframe Augment Mods]].
+--	@function		p.buildWarframeAugmentModTable
+--	@param			{table} frame Frame object
+--	@return		 	{string} Mod table in wikitext
+function p.buildWarframeAugmentModTable(frame)
+	local tableHeader = [=[{| class="listtable sortable stickyHeader"
+|+ Warframe Augment Mods
+! Name
+! Description
+! Type
+! Polarity
+! Rarity
+! Subclass
+! Is Exilus?
+! Can be used in [[Conclave]]?
+! Is [[Transmutable]]?
+! Is [[Tradable]]?
+! Base Drain
+! Max Rank Drain
+! Upgrade Types
+! Introduced Date
+|-]=]
+
+	local tableRowFormatStr = '| %s || %s || %s || data-sort-value="%s" | %s || %s || %s || %s || %s || %s || %s || %s || %s || %s || %s\n|-'
+	local tableRows = { tableHeader }
+	
+	for name, modTable in Table.skpairs(ModData) do
+		if modTable.IsAbilityAugment == true and modTable._IgnoreEntry ~= true then
+			local tableRow = tableRowFormatStr:format(
+					Tooltip.full(modTable['Name'], 'Mods'),
+					modTable['DescriptionPlain'],
+					modTable['Type'],
+					modTable['Polarity'],
+					Polarity._polarity(modTable['Polarity']),
+					modTable['Rarity'],
+					modTable['Class'] or '',
+					modTable['IsExilus'] and '✔️' or '❌',
+					modTable['Conclave'] and '✔️' or '❌',
+					modTable['Transmutable']  and '✔️' or '❌',
+					modTable['Tradable']  and '✔️' or '❌',
+					modTable['BaseDrain'],
+					modTable['BaseDrain'] + modTable['MaxRank'],
+					table.concat(modTable['UpgradeTypes'] or {}, ', '),
+					Version._getVersionDate(modTable['Introduced'])
+				)
+			table.insert(tableRows, tableRow)
+		end
+	end
+	table.insert(tableRows, '|}')
+	return table.concat(tableRows, '\n')
+end
+
+--- Creates a wikitable that lists all Weapon Augment Mods. For use on [[Mod/List of Mods]] and [[Weapon Augment Mods]].
+--	@function		p.buildWeaponAugmentModTable
+--	@param			{table} frame Frame object
+--	@return		 	{string} Mod table in wikitext
+function p.buildWeaponAugmentModTable(frame)
+	local tableHeader = [=[{| class="listtable sortable stickyHeader"
+|+ Weapon Augment Mods
+! Name
+! Description
+! Type
+! Polarity
+! Rarity
+! Subclass
+! Is Exilus?
+! Can be used in [[Conclave]]?
+! Is [[Transmutable]]?
+! Is [[Tradable]]?
+! Base Drain
+! Max Rank Drain
+! Upgrade Types
+! Introduced Date
+|-]=]
+
+	local tableRowFormatStr = '| %s || %s || %s || data-sort-value="%s" | %s || %s || %s || %s || %s || %s || %s || %s || %s || %s || %s\n|-'
+	local tableRows = { tableHeader }
+	
+	for name, modTable in Table.skpairs(ModData) do
+		if modTable.IsWeaponAugment == true and modTable._IgnoreEntry ~= true then
 			local tableRow = tableRowFormatStr:format(
 					Tooltip.full(modTable['Name'], 'Mods'),
 					modTable['DescriptionPlain'],

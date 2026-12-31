@@ -8130,10 +8130,10 @@ local CodexData = {
             Name = "Robotics Lockbox",
             Section = "Resources" 
         },
-        ["Rozilor Infested Cyst"] = {
+        ["Rolizor Infested Cyst"] = {
             Image = "RozilorInfestedCyst.png",
             Link = "Storage Container",
-            Name = "Rozilor Infested Cyst",
+            Name = "Rolizor Infested Cyst",
             Section = "Miscellaneous" 
         },
         ["Rubedo Formation"] = {

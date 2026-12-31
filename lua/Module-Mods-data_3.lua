@@ -2641,7 +2641,7 @@ local modData = {
 			Rarity = "Common",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		Assimilate = {
 			BaseDrain = 6,
@@ -3068,7 +3068,7 @@ local modData = {
 			Rarity = "Common",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Balefire Surge"] = {
 			BaseDrain = 6,
@@ -3350,7 +3350,7 @@ local modData = {
 			Rarity = "Uncommon",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Berserker Fury"] = {
 			BaseDrain = 4,
@@ -3431,7 +3431,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = true,
-			Type = "Claws",
+			Type = "Claws (Beast)",
 			UpgradeTypes = { "WEAPON_CRIT_CHANCE", "WEAPON_CRIT_DAMAGE" }
 		},
 		["Biting Frost"] = {
@@ -3890,7 +3890,7 @@ local modData = {
 			Rarity = "Common",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		Blunderbuss = {
 			BaseDrain = 4,
@@ -4257,7 +4257,7 @@ local modData = {
 			Rarity = "Uncommon",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Bullet Dance"] = {
 			BaseDrain = -2,
@@ -4315,7 +4315,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Burning Hate"] = {
 			BaseDrain = 2,
@@ -4916,7 +4916,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws",
+			Type = "Claws (Beast)",
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
 		},
 		["Cautious Shot"] = {
@@ -5110,7 +5110,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Chilling Globe"] = {
 			BaseDrain = 6,
@@ -6749,7 +6749,7 @@ local modData = {
 			Rarity = "Uncommon",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Cunning Aspect"] = {
 			BaseDrain = -2,
@@ -7373,7 +7373,7 @@ local modData = {
 			Rarity = "Uncommon",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Disarming Purity"] = {
 			BaseDrain = 4,
@@ -8065,7 +8065,7 @@ local modData = {
 			Rarity = "Common",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Elusive Retribution"] = {
 			BaseDrain = 6,
@@ -9765,7 +9765,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws",
+			Type = "Claws (Beast)",
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_PROC_CHANCE" }
 		},
 		["Flame Repellent"] = {
@@ -12435,7 +12435,7 @@ local modData = {
 			Rarity = "Common",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Frigid Blast"] = {
 			BaseDrain = 4,
@@ -12488,7 +12488,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws",
+			Type = "Claws (Beast)",
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_PROC_CHANCE" }
 		},
 		Frostbite = {
@@ -14510,7 +14510,7 @@ local modData = {
 			Set = "Hunter Set",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws",
+			Type = "Claws (Beast)",
 			UpgradeTypes = { "AVATAR_SENTINEL_CRIT_LINK" }
 		},
 		["Hunter Track"] = {
@@ -14939,7 +14939,7 @@ local modData = {
 			Rarity = "Common",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Immuno Shield"] = {
 			BaseDrain = 0,
@@ -17025,7 +17025,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Magnetic Might"] = {
 			BaseDrain = 4,
@@ -17102,7 +17102,7 @@ local modData = {
 			Rarity = "Common",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Magnetic Welt"] = {
 			BaseDrain = 10,
@@ -17464,7 +17464,7 @@ local modData = {
 			Rarity = "Uncommon",
 			Tradable = true,
 			Transmutable = true,
-			Type = "Claws",
+			Type = "Claws (Beast)",
 			UpgradeTypes = { "WEAPON_MELEE_DAMAGE" }
 		},
 		["Maximum Capacity"] = {
@@ -17548,7 +17548,8 @@ local modData = {
 			Set = "Mecha Set",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Kubrow Claws",
+			Type = "Claws (Beast)",
+			Class = "Kubrow Claws",
 			UpgradeTypes = { "AVATAR_SENTINEL_STATUS_LINK", "WEAPON_PROC_TIME" }
 		},
 		["Mecha Pulse"] = {
@@ -20258,7 +20259,7 @@ local modData = {
 			Rarity = "Common",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Phoenix Blaze"] = {
 			BaseDrain = 0,
@@ -21032,7 +21033,7 @@ local modData = {
 			Rarity = "Uncommon",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Precision Intensify"] = {
 			BaseDrain = 6,
@@ -22831,7 +22832,7 @@ local modData = {
 			Rarity = "Common",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Proton Jet"] = {
 			BaseDrain = 4,
@@ -23305,7 +23306,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		Rage = {
 			BaseDrain = 6,
@@ -25875,7 +25876,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws",
+			Type = "Claws (Beast)",
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED" }
 		},
 	    ["Sensate Edge"] = {
@@ -26081,7 +26082,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Sequence Burn"] = {
 			BaseDrain = 4,
@@ -26678,7 +26679,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws",
+			Type = "Claws (Beast)",
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_PROC_CHANCE" }
 		},
 		["Shock Trooper"] = {
@@ -26737,7 +26738,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws" 
+			Type = "Claws (Beast)" 
 		},
 		["Shocking Touch"] = {
 			BaseDrain = 6,
@@ -28399,7 +28400,8 @@ local modData = {
 			Set = "Strain Set",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Helminth Charger",
+	        Type = "Claws (Beast)",
+			Class = "Helminth Charger",
 			UpgradeTypes = { "WEAPON_DAMAGE_AMOUNT" }
 		},
 		["Strain Infection"] = {
@@ -28904,7 +28906,8 @@ local modData = {
 			Rarity = "Uncommon",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Kavat Claws",
+            Type = "Claws (Beast)",
+			Class = "Kavat Claws",
 			UpgradeTypes = { "WEAPON_TARGET_AMOUNT", "WEAPON_RANGE" }
 		},
 		["Swirling Tiger"] = {
@@ -30972,7 +30975,7 @@ local modData = {
 			Rarity = "Rare",
 			Tradable = true,
 			Transmutable = false,
-			Type = "Claws",
+			Type = "Claws (Beast)",
 			UpgradeTypes = { "WEAPON_PERCENT_BASE_DAMAGE_ADDED", "WEAPON_PROC_CHANCE" }
 		},
 		["Venomous Clip"] = {
