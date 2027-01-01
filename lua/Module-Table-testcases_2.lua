@@ -1,1 +1,1 @@
-table.size(true)
+table.concat({ "Apple", "Banana", "Cherry" }, "-", 2, 3)

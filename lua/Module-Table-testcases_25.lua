@@ -1,0 +1,1 @@
+table.filter({  Apple = 1,  Banana = 2,  Cherry = 3 }, <function 1>)

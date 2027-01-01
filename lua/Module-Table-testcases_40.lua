@@ -1,0 +1,1 @@
+table.invertIndex({  first = {   Name = "Apple"  },  second = {   Name = "Apple"  } }, "Name")

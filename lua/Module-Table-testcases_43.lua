@@ -1,0 +1,1 @@
+table.invertIndex("invalid", "Name")

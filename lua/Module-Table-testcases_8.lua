@@ -1,1 +1,1 @@
-table.size({})
+table.contains({ "Apple", "Banana" }, "apple", true)

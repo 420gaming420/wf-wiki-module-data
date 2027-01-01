@@ -1,0 +1,1 @@
+table.indexCount({ "Apple",  [3] = "Cherry" })

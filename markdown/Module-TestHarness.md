@@ -1,7 +1,7 @@
 ---
 title: "Module:TestHarness"
 wiki_url: "https://wiki.warframe.com/w/Module/TestHarness"
-wiki_timestamp: "2022-09-24T02:58:39Z"
+wiki_timestamp: "2027-01-01T05:46:49Z"
 ---
 
 Scribunto unit test framework.
@@ -67,20 +67,20 @@ Scribunto unit test framework.
 | --- | --- | --- |
 | Standard Libraries (STL) | Included | [Scribunto](https://www.mediawiki.org/wiki/Extension:Scribunto/Lua_reference_manual "mw:Extension:Scribunto/Lua reference manual") (optional [bit32](https://www.mediawiki.org/wiki/Extension:Scribunto/Lua_reference_manual#bit32 "mw:Extension:Scribunto/Lua reference manual") & [libraryUtil](https://www.mediawiki.org/wiki/Extension:Scribunto/Lua_reference_manual#libraryUtil "mw:Extension:Scribunto/Lua reference manual")) |
 | Extensions | [M:Math](/w/Module:Math "Module:Math") • [M:String](/w/Module:String "Module:String") • [M:Table](/w/Module:Table "Module:Table") |
-| Data Stores / Databases | General | [M:Codex](/w/Module:Codex "Module:Codex") ([/data](/w/Module:Codex/data "Module:Codex/data")) • [M:Companions](/w/Module:Companions?action=edit&redlink=1 "Module:Companions (page does not exist)") ([/data](/w/Module:Companions/data "Module:Companions/data")) • [M:Conservation](/w/Module:Conservation "Module:Conservation") ([/data](/w/Module:Conservation/data "Module:Conservation/data")) • [M:DamageTypes](/w/Module:DamageTypes "Module:DamageTypes") ([/data](/w/Module:DamageTypes/data "Module:DamageTypes/data")) • [M:DojoRoom/data](/w/Module:DojoRoom/data "Module:DojoRoom/data") • [M:Enemies](/w/Module:Enemies?action=edit&redlink=1 "Module:Enemies (page does not exist)") ([/data](/w/Module:Enemies/data "Module:Enemies/data")) • [M:Factions/data](/w/Module:Factions/data "Module:Factions/data") • [M:FactionScript](/w/Module:FactionScript "Module:FactionScript") ([/data](/w/Module:FactionScript/data "Module:FactionScript/data")) • [M:GuaranteedRewards/data](/w/Module:GuaranteedRewards/data "Module:GuaranteedRewards/data") • [M:Icon](/w/Module:Icon "Module:Icon") ([/data](/w/Module:Icon/data "Module:Icon/data")) • [M:Keys/data](/w/Module:Keys/data "Module:Keys/data") • [M:KeyBindings](/w/Module:KeyBindings "Module:KeyBindings") ([/data](/w/Module:KeyBindings/data "Module:KeyBindings/data")) • [M:Missions](/w/Module:Missions "Module:Missions") ([/data](/w/Module:Missions/data "Module:Missions/data")) • [M:Music/data](/w/Module:Music/data "Module:Music/data") • [Module:TextIcons](/w/Module:TextIcons "Module:TextIcons") ([/data](/w/Module:TextIcons/data "Module:TextIcons/data")) • [M:Upgrades/data](/w/Module:Upgrades/data "Module:Upgrades/data") • [M:Version](/w/Module:Version "Module:Version") ([/data](/w/Module:Version/data "Module:Version/data")) |
+| Data Stores / Databases | General | [M:Codex](/w/Module:Codex "Module:Codex") ([/data](/w/Module:Codex/data "Module:Codex/data")) • [M:Companions](/w/Module:Companions?action=edit&redlink=1 "Module:Companions (page does not exist)") ([/data](/w/Module:Companions/data "Module:Companions/data")) • [M:Conservation](/w/Module:Conservation "Module:Conservation") ([/data](/w/Module:Conservation/data "Module:Conservation/data")) • [M:DamageTypes](/w/Module:DamageTypes "Module:DamageTypes") ([/data](/w/Module:DamageTypes/data "Module:DamageTypes/data")) • [M:DojoRoom/data](/w/Module:DojoRoom/data "Module:DojoRoom/data") • [M:Enemies](/w/Module:Enemies?action=edit&redlink=1 "Module:Enemies (page does not exist)") ([/data](/w/Module:Enemies/data "Module:Enemies/data")) • [M:Factions/data](/w/Module:Factions/data "Module:Factions/data") • [M:FactionScript](/w/Module:FactionScript "Module:FactionScript") ([/data](/w/Module:FactionScript/data "Module:FactionScript/data")) • [M:GuaranteedRewards/data](/w/Module:GuaranteedRewards/data "Module:GuaranteedRewards/data") • [M:Icon](/w/Module:Icon "Module:Icon") ([/data](/w/Module:Icon/data "Module:Icon/data")) • [M:Keys/data](/w/Module:Keys/data "Module:Keys/data") • [M:KeyBindings](/w/Module:KeyBindings "Module:KeyBindings") ([/data](/w/Module:KeyBindings/data "Module:KeyBindings/data")) • [M:Missions](/w/Module:Missions "Module:Missions") ([/data](/w/Module:Missions/data "Module:Missions/data")) • [M:Music/data](/w/Module:Music/data "Module:Music/data") • [M:TextIcons](/w/Module:TextIcons "Module:TextIcons") ([/data](/w/Module:TextIcons/data "Module:TextIcons/data")) • [M:Upgrades/data](/w/Module:Upgrades/data "Module:Upgrades/data") • [M:Version](/w/Module:Version "Module:Version") ([/data](/w/Module:Version/data "Module:Version/data")) |
 | [Warframes](/w/Warframes "Warframes") / Avatars | [M:Ability](/w/Module:Ability "Module:Ability") ([/data](/w/Module:Ability/data "Module:Ability/data")) • [M:Maximization](/w/Module:Maximization "Module:Maximization") ([/data](/w/Module:Maximization/data "Module:Maximization/data")) • [M:Warframes](/w/Module:Warframes "Module:Warframes") ([/data](/w/Module:Warframes/data "Module:Warframes/data")) |
 | [Weapons](/w/Weapons "Weapons") | [M:Modular](/w/Module:Modular "Module:Modular") ([/data](/w/Module:Modular/data "Module:Modular/data")) • [M:Weapons](/w/Module:Weapons "Module:Weapons") ([/data](/w/Module:Weapons/data "Module:Weapons/data"), [/ppdata](/w/Module:Weapons/ppdata "Module:Weapons/ppdata")) |
 | [Upgrades](/w/Upgrade "Upgrade") | [M:Arcane](/w/Module:Arcane "Module:Arcane") ([/data](/w/Module:Arcane/data "Module:Arcane/data")) • [M:Decrees/data](/w/Module:Decrees/data "Module:Decrees/data") • [M:Focus](/w/Module:Focus "Module:Focus") ([/data](/w/Module:Focus/data "Module:Focus/data")) • [M:Mods](/w/Module:Mods "Module:Mods") ([/data](/w/Module:Mods/data "Module:Mods/data")) • [M:Stances](/w/Module:Stances "Module:Stances") ([/data](/w/Module:Stances/data "Module:Stances/data")) |
 | [Drop Tables](/w/Drop_Tables "Drop Tables") | [M:Acquisition](/w/Module:Acquisition "Module:Acquisition") ([/data](/w/Module:Acquisition/data "Module:Acquisition/data")) • [M:DropTables](/w/Module:DropTables "Module:DropTables") ([/data](/w/Module:DropTables/data "Module:DropTables/data")) • [M:Void](/w/Module:Void "Module:Void") ([/data](/w/Module:Void/data "Module:Void/data")) |
 | Vendors | [M:Baro](/w/Module:Baro "Module:Baro") ([/data](/w/Module:Baro/data "Module:Baro/data")) • [M:Vendors](/w/Module:Vendors "Module:Vendors") ([/data](/w/Module:Vendors/data "Module:Vendors/data")) |
 | Crafting | [M:Blueprints/data](/w/Module:Blueprints/data "Module:Blueprints/data") • [M:Cost](/w/Module:Cost "Module:Cost") • [M:Research](/w/Module:Research?action=edit&redlink=1 "Module:Research (page does not exist)") ([/data](/w/Module:Research/data "Module:Research/data")) • [M:Resources](/w/Module:Resources "Module:Resources") ([/data](/w/Module:Resources/data "Module:Resources/data")) |
-| Cosmetics | [M:Decorations](/w/Module:Decorations "Module:Decorations") ([/data](/w/Module:Decorations/data "Module:Decorations/data")) • [M:Cosmetics](/w/Module:Cosmetics "Module:Cosmetics") ([/data](/w/Module:Cosmetics/data "Module:Cosmetics/data")) • [M:Sigils/data](/w/Module:Sigils/data "Module:Sigils/data") • [M:TennoGen](/w/Module:TennoGen "Module:TennoGen") ([/data](/w/Module:TennoGen/data "Module:TennoGen/data")) |
+| Cosmetics | [M:Cosmetics](/w/Module:Cosmetics "Module:Cosmetics") ([/data](/w/Module:Cosmetics/data "Module:Cosmetics/data")) • [M:Decorations](/w/Module:Decorations "Module:Decorations") ([/data](/w/Module:Decorations/data "Module:Decorations/data")) • [M:Glyphs](/w/Module:Glyphs "Module:Glyphs") ([/data](/w/Module:Glyphs/data "Module:Glyphs/data")) • [M:Honorias](/w/Module:Honorias "Module:Honorias") ([/data](/w/Module:Honorias/data "Module:Honorias/data")) • [M:Sigils/data](/w/Module:Sigils/data "Module:Sigils/data") • [M:TennoGen](/w/Module:TennoGen "Module:TennoGen") ([/data](/w/Module:TennoGen/data "Module:TennoGen/data")) |
 | Infoboxes | [M:Animal/infobox](/w/Module:Animal/infobox "Module:Animal/infobox") • [M:Arcane/infobox](/w/Module:Arcane/infobox "Module:Arcane/infobox") • [M:ArchModBox](/w/Module:ArchModBox "Module:ArchModBox") • [Module:Companions/infobox](/w/Module:Companions/infobox "Module:Companions/infobox") • [M:Conservation/infobox](/w/Module:Conservation/infobox "Module:Conservation/infobox") • [M:Cosmetics/infobox](/w/Module:Cosmetics/infobox "Module:Cosmetics/infobox") • [M:Enemies/infobox](/w/Module:Enemies/infobox "Module:Enemies/infobox") • [M:Missions/infobox](/w/Module:Missions/infobox "Module:Missions/infobox") • [M:Mods/infobox](/w/Module:Mods/infobox "Module:Mods/infobox") • [M:Resources/infobox](/w/Module:Resources/infobox "Module:Resources/infobox") • [M:Vehicles/infobox](/w/Module:Vehicles/infobox "Module:Vehicles/infobox") • [M:Void/page](/w/Module:Void/page "Module:Void/page") • [M:Warframes/infobox](/w/Module:Warframes/infobox "Module:Warframes/infobox") • [M:Weapons/infobox](/w/Module:Weapons/infobox "Module:Weapons/infobox") | |
-| Wiki | [Dev Wiki](https://dev.fandom.com/wiki/Fandom_Developers_Wiki) Fork | [Module:Common](/w/Module:Common "Module:Common") ([/i18n](/w/Module:Common/i18n "Module:Common/i18n")) • [M:Docbunto](/w/Module:Docbunto "Module:Docbunto") ([/cli](/w/Module:Docbunto/cli "Module:Docbunto/cli"), [/i18n](/w/Module:Docbunto/i18n "Module:Docbunto/i18n")) • [M:Entrypoint](/w/Module:Entrypoint "Module:Entrypoint") • [M:I18n](/w/Module:I18n "Module:I18n") • [M:Infobox](/w/Module:Infobox "Module:Infobox") ([/i18n](/w/Module:Infobox/i18n "Module:Infobox/i18n")) • [M:LanguageList](/w/Module:LanguageList "Module:LanguageList") • [M:Mbox](/w/Module:Mbox "Module:Mbox") ([/i18n](/w/Module:Mbox/i18n "Module:Mbox/i18n")) • [M:ModuleTest](/w/Module:ModuleTest "Module:ModuleTest") • [M:Reference](/w/Module:Reference "Module:Reference") • [M:ReleaseStatus](/w/Module:ReleaseStatus "Module:ReleaseStatus") ([/i18n](/w/Module:ReleaseStatus/i18n "Module:ReleaseStatus/i18n")) • M:TestHarness ([/i18n](/w/Module:TestHarness/i18n "Module:TestHarness/i18n")) • [M:WDSButton](/w/Module:WDSButton "Module:WDSButton") ([/data](/w/Module:WDSButton/data "Module:WDSButton/data")) |
+| Wiki | [Dev Wiki](https://dev.fandom.com/wiki/Fandom_Developers_Wiki) Fork | [M:Common](/w/Module:Common "Module:Common") ([/i18n](/w/Module:Common/i18n "Module:Common/i18n")) • [M:Docbunto](/w/Module:Docbunto "Module:Docbunto") ([/cli](/w/Module:Docbunto/cli "Module:Docbunto/cli"), [/i18n](/w/Module:Docbunto/i18n "Module:Docbunto/i18n")) • [M:Entrypoint](/w/Module:Entrypoint "Module:Entrypoint") • [M:I18n](/w/Module:I18n "Module:I18n") • [M:Infobox](/w/Module:Infobox "Module:Infobox") ([/i18n](/w/Module:Infobox/i18n "Module:Infobox/i18n")) • [M:LanguageList](/w/Module:LanguageList "Module:LanguageList") • [M:Mbox](/w/Module:Mbox "Module:Mbox") ([/i18n](/w/Module:Mbox/i18n "Module:Mbox/i18n")) • [M:ModuleTest](/w/Module:ModuleTest "Module:ModuleTest") • [M:Reference](/w/Module:Reference "Module:Reference") • [M:ReleaseStatus](/w/Module:ReleaseStatus "Module:ReleaseStatus") ([/i18n](/w/Module:ReleaseStatus/i18n "Module:ReleaseStatus/i18n")) • M:TestHarness ([/i18n](/w/Module:TestHarness/i18n "Module:TestHarness/i18n")) • [M:WDSButton](/w/Module:WDSButton "Module:WDSButton") ([/data](/w/Module:WDSButton/data "Module:WDSButton/data")) |
 | [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia "wikipedia:Wikipedia") Fork | [M:Arguments](/w/Module:Arguments "Module:Arguments") ([/i18n](/w/Module:Arguments/i18n "Module:Arguments/i18n")) • [M:FallbackList](/w/Module:FallbackList "Module:FallbackList") • [M:Yesno](/w/Module:Yesno "Module:Yesno") |
 | Third-Party Fork | [M:Codec](/w/Module:Codec "Module:Codec") • [M:CSV](/w/Module:CSV "Module:CSV") • [M:Date](/w/Module:Date "Module:Date") • [M:Inspect](/w/Module:Inspect "Module:Inspect") • [M:JSON](/w/Module:JSON "Module:JSON") • [M:Lexer](/w/Module:Lexer "Module:Lexer") • [M:LuaClassSystem](/w/Module:LuaClassSystem "Module:LuaClassSystem") • [M:LuaSerializer](/w/Module:LuaSerializer "Module:LuaSerializer") • [M:Navbox](/w/Module:Navbox "Module:Navbox") • [M:Navigation](/w/Module:Navigation "Module:Navigation") • [M:Unindent](/w/Module:Unindent "Module:Unindent") |
 | Wiki-Unique | [M:Database](/w/Module:Database "Module:Database") • [M:DatastoreManifest](/w/Module:DatastoreManifest "Module:DatastoreManifest") • [M:Delay](/w/Module:Delay "Module:Delay") • [M:DependencyGraph](/w/Module:DependencyGraph "Module:DependencyGraph") • [M:InfoboxBuilder](/w/Module:InfoboxBuilder "Module:InfoboxBuilder") • [M:Lua](/w/Module:Lua "Module:Lua") • [M:Map](/w/Module:Map "Module:Map") • [M:Placeholder](/w/Module:Placeholder "Module:Placeholder") • [M:RemoveCategory](/w/Module:RemoveCategory "Module:RemoveCategory") • [M:StatObject](/w/Module:StatObject "Module:StatObject") • [M:Text](/w/Module:Text "Module:Text") • [M:Tooltips](/w/Module:Tooltips "Module:Tooltips") |
-| Other | [M:Enum/data](/w/Module:Enum/data "Module:Enum/data") • [M:InternalNames](/w/Module:InternalNames "Module:InternalNames") • [M:MasteryRank](/w/Module:MasteryRank "Module:MasteryRank") • [M:Polarity](/w/Module:Polarity "Module:Polarity") • [M:Sandbox](/w/Module:Sandbox "Module:Sandbox") • [M:WarframeUsageData2020/data](/w/Module:WarframeUsageData2020/data "Module:WarframeUsageData2020/data") | |
+| Other | [M:Color/okhsl](/w/Module:Color/okhsl "Module:Color/okhsl") • [M:Enum/data](/w/Module:Enum/data "Module:Enum/data") • [M:InternalNames](/w/Module:InternalNames "Module:InternalNames") • [M:MasteryRank](/w/Module:MasteryRank "Module:MasteryRank") • [M:Polarity](/w/Module:Polarity "Module:Polarity") • [M:Sandbox](/w/Module:Sandbox "Module:Sandbox") • [M:Trading](/w/Module:Trading "Module:Trading") • [M:WarframeUsageData2020/data](/w/Module:WarframeUsageData2020/data "Module:WarframeUsageData2020/data") • [M:WikiTheme](/w/Module:WikiTheme "Module:WikiTheme") | |
 | Archived/Deprecated | [M:Avionics](/w/Module:Avionics "Module:Avionics") ([/data](/w/Module:Avionics/data "Module:Avionics/data")) • [M:BuildRequire](/w/Module:BuildRequire "Module:BuildRequire") • [M:FormatingTool](/w/Module:FormatingTool "Module:FormatingTool") • [M:Gallery](/w/Module:Gallery "Module:Gallery") • [M:NightwaveActs](/w/Module:NightwaveActs "Module:NightwaveActs") • [M:Shared](/w/Module:Shared "Module:Shared") • [M:Syndicates/data](/w/Module:Syndicates/data "Module:Syndicates/data") • [M:TennoScript](/w/Module:TennoScript "Module:TennoScript") • [M:TranslationExamples](/w/Module:TranslationExamples "Module:TranslationExamples") • [M:VoidByReward](/w/Module:VoidByReward "Module:VoidByReward") • [M:WorldState](/w/Module:WorldState "Module:WorldState") ([/data](/w/Module:Worldstate/data "Module:Worldstate/data")) | |
 | [Bug Reports](/w/WARFRAME_Wiki:Bug_Reports "WARFRAME Wiki:Bug Reports") • [Development Guide](/w/WARFRAME_Wiki:Development_Guide "WARFRAME Wiki:Development Guide") • [Localization Guide](/w/WARFRAME_Wiki:Localization_Guide "WARFRAME Wiki:Localization Guide") ([L10n Message Data Stores](/w/WARFRAME_Wiki:L10n "WARFRAME Wiki:L10n")) • [Programming Standards](/w/WARFRAME_Wiki:Programming_Standards "WARFRAME Wiki:Programming Standards") • [Projects & Current Backlog](/w/WARFRAME_Wiki:Projects "WARFRAME Wiki:Projects") • [Updating Databases](/w/WARFRAME_Wiki:Updating_Databases "WARFRAME Wiki:Updating Databases") • [Full Module List](/w/Special:AllPages/Module: "Special:AllPages/Module:") • [Lua Reference Manual](https://www.mediawiki.org/wiki/Extension:Scribunto/Lua_reference_manual "mw:Extension:Scribunto/Lua reference manual") | | |
 
@@ -251,6 +251,12 @@ function utils.diff_tbl(tbl1, tbl2, key)
         return key or 'type  
 '..tostring(ty1)..' vs. '..tostring(ty2)..''
     end
+	-- Compare packed return-value counts.
+	if ty1 == 'table' and tbl1.n ~= nil and tbl2.n ~= nil then
+	    if tbl1.n ~= tbl2.n then
+	        return 'n'
+	    end
+	end
     local OTHER_TYPES = {
         ['boolean'] = 1,
         ['nil']     = 1,
@@ -481,7 +487,7 @@ end
 --- Unit test engine logic.
 local engine = {}
 
---- Unit tester for package methods.
+--- Unit tester for package methods. Supports testing multiple return values
 --  @function           engine.test_method
 --  @param              {function} member Test member.
 --  @param              {string|table|number|nil} case Test case.
@@ -490,22 +496,51 @@ local engine = {}
 --  @return             {table} Test case result data.
 --  @local
 function engine.test_method(member, case, options, pkg)
+	-- Scribunto doesn't have Lua 5.2 table.pack
+	-- Needed to preserve trailing nil return values
+	-- { pcall(...) } does not do this
+	local function pack(...)
+		return { n = select("#", ...), ... }
+	end
+
     local epoch = os.clock()
-    local exec, ret
+    local results
+
     if options.unpk == true then
         if options.self == true then
-            exec, ret = pcall(member, pkg, unpack(case))
+            results = pack(pcall(member, pkg, unpack(case)))
         else
-            exec, ret = pcall(member, unpack(case))
+            results = pack(pcall(member, unpack(case)))
         end
     else
         if options.self == true then
-            exec, ret = pcall(member, pkg, case)
+            results = pack(pcall(member, pkg, case))
         else
-            exec, ret = pcall(member, case)
+            results = pack(pcall(member, case))
         end
     end
-    return { exec, ret, 1000 * (os.clock() - epoch) }
+
+    local exec = results[1]
+	local returnCount = results.n - 1
+    local ret
+
+	if returnCount <= 1 then
+	    -- Preserve the original single-return-value behavior.
+	    ret = results[2]
+	else
+		ret = { n = returnCount }
+	    -- Preserve multiple return values, including trailing nils.
+	
+	    for i = 1, returnCount do
+	        ret[i] = results[i + 1]
+	    end
+	end
+
+    return {
+        exec,
+        ret,
+        1000 * (os.clock() - epoch)
+    }
 end
 
 --- Unit tester for invocation methods.
@@ -968,80 +1003,127 @@ end
 --  @param              {table} config Test configuration.
 --  @return             {table} Test case result data.
 --  @local
+
 local function run_tests(test_suite, test_module, config, pass_only)
     -- Generate test data.
     local test_results = {}
     local time_exec = 0
+
     for test_member, test_data in pairs(test_suite) do
         test_results[test_member] = {
             ['options'] = test_data.options
         }
+
         for test_index, test_case in ipairs(test_data.tests) do
             if type(test_case) == 'table' then
                 -- Execute member test.
                 local test_res = engine['test_' .. test_data.options.mode](
-                    test_module[test_member], test_case[1], test_data.options, test_module
+                    test_module[test_member],
+                    test_case[1],
+                    test_data.options,
+                    test_module
                 )
+
                 time_exec = time_exec + test_res[3]
-                local pp = test_data.options.preprocess or (test_case[3] or {}).pp
+
+                local pp = test_data.options.preprocess
+                    or (type(test_case[3]) == 'table' and test_case[3].pp)
+
                 -- Generate test case result.
                 local test_result = {
                     -- Test case data.
-                    ['case']   = test_case[1],
+                    ['case'] = test_case[1],
                     ['actual'] = test_res[2],
-                    ['expect'] =  pp
-                            and utils.pp(test_case[2])
-                            or  test_case[2],
+                    ['expect'] = nil,
+
                     -- Test case analysis.
-                    ['err']    = {
-                        (test_case[3] or {}).err == true,
+                    ['err'] = {
+                        (type(test_case[3]) == 'table' and test_case[3].err == true),
                         test_res[1] == false
                     }
                 }
+				
+				-- Generate expected return values.
+				local expectedCount = test_data.options.numReturns or 1
+				
+				if expectedCount > 1 then
+				    local expected = { n = expectedCount }
+				
+				    for i = 1, expectedCount do
+				        expected[i] = test_case[i + 1]
+				    end
+				
+				    test_result.expect = expected
+				else
+				    test_result.expect = pp
+				        and utils.pp(test_case[2])
+				        or test_case[2]
+				end
+				
                 -- Test case error preprocessing.
                 local a = test_result.actual
                 local e = test_result.expect
                 local r = test_result.err
+
                 if r[2] == true then
-                    test_result.actual = a:gsub('^.+%d:%s', '')
-                    a = test_result.actual
+                    local err = type(a) == 'table' and a[1] or a
+
+                    if type(err) == 'string' then
+                        test_result.actual = err:gsub('^.+%d:%s', '')
+                        a = test_result.actual
+                    end
                 end
-                -- Test case comparision.
-                test_result.diff_i = (r[1] == r[2])
-                    and (test_data.options.deep == true
-                        and utils.diff_tbl(e, a)
-                        or  utils.diff_str(e, a)
-                    )
-                    or  'error'
+
+                -- Test case comparison.
+                if r[1] == r[2] then
+                    if test_data.options.deep == true then
+                        test_result.diff_i = utils.diff_tbl(e, a)
+                    else
+						test_result.diff_i = utils.diff_str(e, a)
+                    end
+                else
+                    test_result.diff_i = 'error'
+                end
+
                 -- Detect wikitext headers in testcases.
                 local header_pattern = '%f[^\n%z]==* *[^\n|]+ =*=%f[\n]'
+
                 if
-                    (type(test_result.expect) == 'string' and test_result.expect:find(header_pattern)) or
-                    (type(test_result.actual) == 'string' and test_result.actual:find(header_pattern))
+                    (type(test_result.expect) == 'string'
+                        and test_result.expect:find(header_pattern))
+                    or
+                    (type(test_result.actual) == 'string'
+                        and test_result.actual:find(header_pattern))
                 then
                     config.noforcetoc = true
                 end
+
                 table.insert(test_results[test_member], test_result)
             else
                 table.insert(test_results[test_member], utils.pp(test_case))
             end
         end
     end
+
     -- Derived data required for report.
     local member_fails = {}
     local failed_members = {}
     local total_tests = 0
     local failed_tests = 0
+
     for test_member, test_output in pairs(test_results) do
         for test_index, test_result in ipairs(test_output) do
             if type(test_result) == 'table' then
                 -- Result count and status.
                 total_tests = total_tests + 1
                 member_fails[test_member] = member_fails[test_member] or 0
+
                 test_result.status = (
-                    test_result.err[1] == test_result.err[2] and
-                    #test_result.diff_i == 0
+                    test_result.err[1] == test_result.err[2]
+                    and type(test_result.diff_i) == 'string'
+                    and #test_result.diff_i == 0
                 )
+
                 -- Test logic.
                 if test_result.status == false then
                     member_fails[test_member] = member_fails[test_member] + 1
@@ -1050,17 +1132,33 @@ local function run_tests(test_suite, test_module, config, pass_only)
             end
         end
     end
+
     local suite_status = (failed_tests == 0)
-    
-    if pass_only then return suite_status end
-    
+
+    if pass_only then
+        return suite_status
+    end
+
     for test_member, fail_count in pairs(member_fails) do
         if fail_count ~= 0 then
-            table.insert(failed_members, '[[#p.' .. test_member .. '|' .. test_member .. ']]')
+            table.insert(
+                failed_members,
+                '[[#' .. test_member .. '|' .. test_member .. ']]'
+            )
         end
     end
+
     -- Generate report.
-    return render_report(suite_status, total_tests, failed_tests, config, failed_members, time_exec, test_results, member_fails)
+    return render_report(
+        suite_status,
+        total_tests,
+        failed_tests,
+        config,
+        failed_members,
+        time_exec,
+        test_results,
+        member_fails
+    )
 end
 
 --  Test harness logic.

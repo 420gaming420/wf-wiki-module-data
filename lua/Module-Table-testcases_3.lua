@@ -1,1 +1,1 @@
-table.size("Sample string")
+table.concat({ "Apple", "Banana", "Cherry" }, "-", 1, 2)

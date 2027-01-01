@@ -1,0 +1,1 @@
+table.filter({  Apple = 1,  Apricot = 3,  Banana = 2 }, "Ap")

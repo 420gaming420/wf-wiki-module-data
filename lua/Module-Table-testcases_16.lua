@@ -1,0 +1,1 @@
+table.copyKeyValues({  Fruit = {   Name = "Apple"  } }, {  Fruit = {   Name = "Banana"  } }, { "Name" })

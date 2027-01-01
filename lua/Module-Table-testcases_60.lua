@@ -1,0 +1,1 @@
+table.size({ "A",  Bannana = "B",  Cherry = "C" }, "D")

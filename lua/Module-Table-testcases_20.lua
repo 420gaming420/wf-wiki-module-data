@@ -1,0 +1,1 @@
+table.deepCopy({  Fruit = {   Details = {    Color = "Red"   },   Name = "Apple"  } })

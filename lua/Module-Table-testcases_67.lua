@@ -1,0 +1,1 @@
+table.skpairs({  Bat = 4,  Cat = 5,  Hat = 7 }, <function 1>)

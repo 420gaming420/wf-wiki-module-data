@@ -1,0 +1,1 @@
+table.pack("Apple", [3] = "Cherry")

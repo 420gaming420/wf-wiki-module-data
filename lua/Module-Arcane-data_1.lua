@@ -1855,6 +1855,7 @@ return {
 		["Melee Animosity"] = {
 			CodexSecret = false,
 			Description = "On Melee Hit: Gain 42% Critical Chance on your next Heavy Attack, up to 420%",
+			DescriptionPlain = "On Melee Hit, gain increased Critical Chance on your next Heavy Attack",
 			Dissolution = 24,
 			Icon = "MeleeAnimosity64x.png",
 			Image = "MeleeAnimosity.png",
@@ -1870,6 +1871,7 @@ return {
 		["Melee Assimilation"] = {
 			CodexSecret = true,
 			Description = "On Shield Break: +150% Melee Damage on Heavy Attack and Heavy Attack kills restore +30% of max Shields for 20s.",
+			DescriptionPlain = "On Shield Break, increases Melee Damage on Heavy Attack and Heavy Attack kills restore Shields",
 			Dissolution = 24,
 			Icon = "MeleeAssimilation64x.png",
 			Image = "MeleeAssimilation.png",
@@ -1885,6 +1887,7 @@ return {
 		["Melee Careen"] = {
 			CodexSecret = true,
 			Description = "x2.50 Melee Damage against Frozen enemies. On Roll: <DT_FREEZE_COLOR> Freeze enemies in a 5.5m radius with a 2s Cooldown.",
+			DescriptionPlain = "x2.50 Melee Damage against Frozen enemies. On Roll, Freeze nearby enemies",
 			Dissolution = 24,
 			Icon = "MeleeCareen64x.png",
 			Image = "MeleeCareen.png",
@@ -1902,6 +1905,7 @@ return {
 		["Melee Crescendo"] = {
 			CodexSecret = false,
 			Description = "On Finisher Kill: Gain 6 Initial Combo for the rest of your mission",
+			DescriptionPlain = "On Finisher Kill, gain 6 Initial Combo for the rest of your mission",
 			Dissolution = 84,
 			Icon = "MeleeCrescendo64x.png",
 			Image = "MeleeCrescendo.png",
@@ -1917,6 +1921,7 @@ return {
 		["Melee Doughty"] = {
 			CodexSecret = true,
 			Description = "Gain 1.0x Critical Damage for every 10% <DT_PUNCTURE_COLOR>Puncture Status chance on your Melee Weapon.",
+			DescriptionPlain = "Gain Critical Damage for every 10% Puncture Status Chance on your Melee Weapon",
 			Dissolution = 24,
 			Icon = "MeleeDoughty64x.png",
 			Image = "MeleeDoughty.png",
@@ -1934,6 +1939,7 @@ return {
 		["Melee Duplicate"] = {
 			CodexSecret = false,
 			Description = "On Base Critical Hits: 100% chance for your attack to strike a second time",
+			DescriptionPlain = "On Base Critical Hits, deal a second instance of Damage",
 			Dissolution = 84,
 			Icon = "MeleeDuplicate64x.png",
 			Image = "MeleeDuplicate.png",
@@ -1949,6 +1955,7 @@ return {
 		["Melee Exposure"] = {
 			CodexSecret = false,
 			Description = "On Ability Cast: Gain 60% Corrosive Damage on Melee strikes for 25s. Stacks up to 240%.",
+			DescriptionPlain = "On Ability Cast, gain Corrosive Damage on Melee strikes temporarily",
 			Dissolution = 24,
 			Icon = "MeleeExposure64x.png",
 			Image = "MeleeExposure.png",
@@ -1964,6 +1971,7 @@ return {
 		["Melee Fortification"] = {
 			CodexSecret = false,
 			Description = "On Melee Kill: +210 Armor for 10s",
+			DescriptionPlain = "On Melee Kill, increases Armor temporarily",
 			Dissolution = 18,
 			Icon = "MeleeFortification64x.png",
 			Image = "MeleeFortification.png",
@@ -1979,6 +1987,7 @@ return {
 		["Melee Influence"] = {
 			CodexSecret = false,
 			Description = "On Melee <DT_ELECTRICITY_COLOR>Electricity Status: 20% chance for elemental Melee Status Effects to apply to enemies within 20m for 18s. Cannot refresh while active.",
+			DescriptionPlain = "On Melee Electricity Status, chance for Melee Elemental Status Effects to apply to nearby enemies temporarily",
 			Dissolution = 24,
 			Icon = "MeleeInfluence64x.png",
 			Image = "MeleeInfluence.png",
@@ -1994,6 +2003,7 @@ return {
 		["Melee Retaliation"] = {
 			CodexSecret = false,
 			Description = "Gain 30% Melee Damage for every 200 current Shields, up to 420%. Bonus halved for Overshields.",
+			DescriptionPlain = "Gain Melee Damage for every 200 current Shields. Bonus halved for Overshields",
 			Dissolution = 18,
 			Icon = "MeleeRetaliation64x.png",
 			Image = "MeleeRetaliation.png",
@@ -2009,6 +2019,7 @@ return {
 		["Melee Scourge"] = {
 			CodexSecret = false,
 			Description = "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x.",
+			DescriptionPlain = "On Melee Hit, chance to apply 7 random Status Effects as long as Combo Count is less than 5x",
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "MeleeScourge64x.png",
 			Image = "MeleeScourge.png",
@@ -2024,6 +2035,7 @@ return {
 		["Melee Vortex"] = {
 			CodexSecret = false,
 			Description = "Kill an enemy affected by <DT_MAGNETIC_COLOR>Magnetic Status for a 45% chance to pull in enemies within 18m radius",
+			DescriptionPlain = "Kill an enemy affected by Magnetic Status for a chance to pull in nearby enemies",
 			Dissolution = 24,
 			Icon = "MeleeVortex64x.png",
 			Image = "MeleeVortex.png",
@@ -2039,6 +2051,7 @@ return {
 		["Molt Augmented"] = {
 			CodexSecret = false,
 			Description = "On Kill:\r\n+0.24% Ability Strength. Stacks up to 250x.",
+			DescriptionPlain = "On Kill, gain a stack of increased Ability Strength. Stacks up to 250x",
 			Dissolution = 22,
 			Icon = "MoltAugmented64x.png",
 			Image = "MoltAugmented.png",
@@ -2056,6 +2069,7 @@ return {
 		["Molt Efficiency"] = {
 			CodexSecret = false,
 			Description = "While Shields are Active: Gain 6% Ability Duration per second, up to a maximum of 36%   ",
+			DescriptionPlain = "While Shields are Active, gain Ability Duration",
 			Dissolution = 22,
 			Icon = "MoltEfficiency64x.png",
 			Image = "MoltEfficiency.png",
@@ -2073,6 +2087,7 @@ return {
 		["Molt Reconstruct"] = {
 			CodexSecret = false,
 			Description = "Heal yourself and allies within Affinity Range 6 Health for each Energy point spent on the initial casting cost of abilities.",
+			DescriptionPlain = "Within Affinity Range, heal yourself and Allies 6 Health for each Energy point spent on the initial casting cost of Abilities",
 			Dissolution = 22,
 			Icon = "MoltReconstruct64x.png",
 			Image = "MoltReconstruct.png",
@@ -2090,6 +2105,7 @@ return {
 		["Molt Vigor"] = {
 			CodexSecret = false,
 			Description = "On Operator Ability:\r\n45% Ability Strength on next Warframe Ability Cast",
+			DescriptionPlain = "On Operator Ability, gain increased Ability Strength on next Warframe Ability Cast",
 			Dissolution = 22,
 			Icon = "MoltVigor64x.png",
 			Image = "MoltVigor.png",
@@ -2108,6 +2124,7 @@ return {
 			CodexSecret = true,
 			CompatibilityTags = { "MODULAR_GUN" },
 			Description = "On Headshot Kill:\r\n+30% Ability Efficiency and +30% Ability Strength on the next Ability used within 4s.",
+			DescriptionPlain = "On Headshot Kill, increases Ability Efficiency and Ability Strength on the next Ability used",
 			Dissolution = 36,
 			Icon = "PaxBolt64x.png",
 			Image = "PaxBolt.png",
@@ -2126,6 +2143,7 @@ return {
 			CodexSecret = true,
 			CompatibilityTags = { "MODULAR_GUN" },
 			Description = "Battery Recharge Delay is reduced by +50%",
+			DescriptionPlain = "Battery Recharge Delay is reduced by half",
 			Dissolution = 36,
 			Icon = "PaxCharge64x.png",
 			Image = "PaxCharge.png",
@@ -2144,6 +2162,7 @@ return {
 			CodexSecret = true,
 			CompatibilityTags = { "MODULAR_GUN" },
 			Description = "On Headshot Kill:\r\n4 projectiles burst from the target and seek the heads of nearby enemies.",
+			DescriptionPlain = "On Headshot Kill, 4 projectiles burst from the target and seek the heads of nearby enemies, dealing Puncture Damage and Slash Damage",
 			Dissolution = 36,
 			Icon = "PaxSeeker64x.png",
 			Image = "PaxSeeker.png",
@@ -2161,6 +2180,7 @@ return {
 			CodexSecret = true,
 			CompatibilityTags = { "MODULAR_GUN" },
 			Description = "+50% Accuracy while Airborne\r\n-50% Weapon Recoil while Airborne\r\n+5s Aim Glide/Wall Latch Duration",
+			DescriptionPlain = "Increases Accuracy while Airborne. Reduces Weapon Recoil while Airborne. Increases Aim Glide and Wall Latch Duration",
 			Dissolution = 36,
 			Icon = "PaxSoar64x.png",
 			Image = "PaxSoar.png",
@@ -2178,6 +2198,7 @@ return {
 		["Primary Blight"] = {
 			CodexSecret = false,
 			Description = "On <DT_POISON_COLOR>Toxin Status Effect:\r\n+3.6% Critical Damage and +1.8% Multishot for 12s. Stacks up to 40x.",
+			DescriptionPlain = "On Toxin Status Effect, gain a stack of increased Critical Damage and Multishot. Stacks up to 40x",
 			Dissolution = 24,
 			Icon = "PrimaryBlight64x.png",
 			Image = "PrimaryBlight.png",
@@ -2193,6 +2214,7 @@ return {
 		["Primary Bulwark"] = {
 			CodexSecret = true,
 			Description = "Gain +1% damage for each unit of armor past 1,000, up to a max of +500%.",
+			DescriptionPlain = "Gain Damage for each unit of Armor past 1,000, up to a max of +500% Damage",
 			Dissolution = 24,
 			Icon = "PrimaryBulwark64x.png",
 			Image = "PrimaryBulwark.png",
@@ -2210,6 +2232,7 @@ return {
 		["Primary Compression"] = {
 			CodexSecret = true,
 			Description = "On aim: x0.2 explosion radius, +100% damage and +5.5% ammo efficiency for every 1m radius lost.",
+			DescriptionPlain = "On Aim, x0.2 Explosion Radius but gain increased Damage and Ammo Efficiency for every radius lost",
 			Dissolution = 24,
 			Icon = "PrimaryCompression64x.png",
 			Image = "PrimaryCompression.png",
@@ -2227,6 +2250,7 @@ return {
 		["Primary Crux"] = {
 			CodexSecret = true,
 			Description = "On Weak Point Hit: Gain +30% Status Chance and +6% Ammo Efficiency for 10s. Stacks up to 10x.",
+			DescriptionPlain = "On Weak Point Hit, gain a stack of increased Status Chance and Ammo Efficiency. Stacks up to 10x",
 			Dissolution = 24,
 			Icon = "PrimaryCrux64x.png",
 			Image = "PrimaryCrux.png",
@@ -2244,6 +2268,7 @@ return {
 		["Primary Darkshot"] = {
 			CodexSecret = false,
 			Description = "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds.",
+			DescriptionPlain = "On Player Invisible and on damaging Overguard, increases Critical Chance temporarily",
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "PrimaryDarkshot64x.png",
 			Image = "PrimaryDarkshot.png",
@@ -2259,6 +2284,7 @@ return {
 		["Primary Deadhead"] = {
 			CodexSecret = true,
 			Description = "On Weak Point Kill:\r\n+120% Damage for 24s. Stacks up to 3x.\r\n+30% to Headshot Multiplier\r\n-50% Weapon Recoil",
+			DescriptionPlain = "On Weak Point Kill, increases Damage temporarily. Increases to Headshot Multiplier. Reduces Weapon Recoil",
 			Dissolution = 20,
 			Icon = "PrimaryDeadhead64x.png",
 			Image = "PrimaryDeadhead.png",
@@ -2275,6 +2301,7 @@ return {
 		["Primary Debilitate"] = {
 			CodexSecret = true,
 			Description = "If an enemy has 10 stacks of a combined Status Effect, inflicting the same Status Effect again has a 100% chance to inflict one of the base Status Effects it is composed of.",
+			DescriptionPlain = "If an enemy has 10 stacks of a combined Status Effect, inflicting the same Status Effect again applies one of the base Status Effects it is composed of",
 			Dissolution = 24,
 			Icon = "PrimaryDebilitate64x.png",
 			Image = "PrimaryDebilitate.png",
@@ -2292,6 +2319,7 @@ return {
 		["Primary Dexterity"] = {
 			CodexSecret = true,
 			Description = "On Melee Kill:\r\n+60% Damage for 20s. Stacks up to 6x.\r\n+7.5s Combo Duration",
+			DescriptionPlain = "On Melee Kill, increases Damage temporarily. Increases Combo Duration",
 			Dissolution = 20,
 			Icon = "PrimaryDexterity64x.png",
 			Image = "PrimaryDexterity.png",
@@ -2308,6 +2336,7 @@ return {
 		["Primary Exhilarate"] = {
 			CodexSecret = false,
 			Description = "On Weapon <DT_IMPACT_COLOR>Impact Status Effect:\r\n+1.2 Energy Regen/s for 10s. Stacks up to 3x.",
+			DescriptionPlain = "On Weapon Impact Status Effect, increases Energy Regeneration temporarily",
 			Dissolution = 24,
 			Icon = "PrimaryExhilarate64x.png",
 			Image = "PrimaryExhilarate.png",
@@ -2324,6 +2353,7 @@ return {
 		["Primary Frostbite"] = {
 			CodexSecret = false,
 			Description = "On <DT_FREEZE_COLOR>Cold Status Effect:\r\n+3% Critical Damage and +2.25% Multishot for 12s. Stacks up to 40x.",
+			DescriptionPlain = "On Cold Status Effect, increases Critical Damage and Multishot temporarily",
 			Dissolution = 22,
 			Icon = "PrimaryFrostbite64x.png",
 			IncompatibilityTags = { "OPERATOR_SUIT" },
@@ -2341,6 +2371,7 @@ return {
 		["Primary Merciless"] = {
 			CodexSecret = true,
 			Description = "On Kill:\r\n+30% Damage for 4s. Stacks up to 12x.\r\n+30% Reload Speed",
+			DescriptionPlain = "On Kill, increases Damage temporarily. Increases Reload Speed",
 			Dissolution = 20,
 			Icon = "PrimaryMerciless64x.png",
 			Image = "PrimaryMerciless.png",
@@ -2357,6 +2388,7 @@ return {
 		["Primary Obstruct"] = {
 			CodexSecret = false,
 			Description = "On Weapon <DT_MAGNETIC_COLOR>Magnetic Status Effect: Enemy weapons jam within 15m of target. Cooldown 10s.",
+			DescriptionPlain = "On Weapon Magnetic Status Effect, nearby enemy weapons are jammed",
 			Dissolution = 24,
 			Icon = "PrimaryObstruct64x.png",
 			Image = "PrimaryObstruct.png",
@@ -2372,6 +2404,7 @@ return {
 		["Primary Overcharge"] = {
 			CodexSecret = true,
 			Description = "While at or above 90% Energy: Gain 35% of Max Energy as Multishot, capped at 350%.",
+			DescriptionPlain = "While at or above 90% Energy, gain increased Multishot based on 35% of Max Energy, capped at 350% Multishot",
 			Dissolution = 24,
 			Icon = "PrimaryOvercharge64x.png",
 			Image = "PrimaryOvercharge.png",
@@ -2389,6 +2422,7 @@ return {
 		["Primary Plated Round"] = {
 			CodexSecret = false,
 			Description = "On Reload: Deal increased damage per round loaded based on max magazine size. Lasts for 10s.",
+			DescriptionPlain = "On Reload, deal increased Damage per round reloaded based on max Magazine Size",
 			Dissolution = 24,
 			Icon = "PrimaryPlatedRound64x.png",
 			Image = "PrimaryPlatedRound.png",
@@ -2406,6 +2440,7 @@ return {
 			CodexSecret = true,
 			CompatibilityTags = { "MODULAR_GUN" },
 			Description = "On Kitgun Kill:\r\n20% chance to spawn volatile hives for 12s that explode when enemies approach for 80 <DT_FIRE_COLOR>Heat Damage in 10m. Standing in the area applies <DT_FIRE_COLOR>Heat Damage type to Theorem Arcanes.",
+			DescriptionPlain = "On Kitgun Kill, chance to spawn volatile hives that explode for 80 Heat Damage. Standing in the area applies Heat Damage to Theorem Arcanes",
 			Dissolution = 24,
 			Icon = "ResidualBoils64x.png",
 			Image = "ResidualBoils.png",
@@ -2423,6 +2458,7 @@ return {
 			CodexSecret = true,
 			CompatibilityTags = { "MODULAR_GUN" },
 			Description = "On Kitgun Kill:\r\n20% chance to create a frigid mist for 12s, dealing 40 <DT_FREEZE_COLOR>Cold Damage/s. Standing in the area applies <DT_FREEZE_COLOR>Cold Damage to Theorem Arcanes.",
+			DescriptionPlain = "On Kitgun Kill, chance to create a frigid mist, dealing 40 Cold Damage/s. Standing in the area applies Cold Damage to Theorem Arcanes",
 			Dissolution = 24,
 			Icon = "ResidualMalodor64x.png",
 			Image = "ResidualMalodor.png",
@@ -2440,6 +2476,7 @@ return {
 			CodexSecret = true,
 			CompatibilityTags = { "MODULAR_GUN" },
 			Description = "On Kitgun Kill:\r\n20% chance to spawn an electrified spike for 12s, dealing 200 <DT_ELECTRICITY_COLOR>Electricity Damage to enemies within 10m. Standing in the area applies <DT_ELECTRICITY_COLOR>Electricity Damage to Theorem Arcanes.",
+			DescriptionPlain = "On Kitgun Kill, chance to spawn an electrified spike, dealing 200 Electricity Damage to nearby enemies. Standing in the area applies Electricity Damage to Theorem Arcanes",
 			Dissolution = 24,
 			Icon = "ResidualShock64x.png",
 			Image = "ResidualShock.png",
@@ -2457,6 +2494,7 @@ return {
 			CodexSecret = true,
 			CompatibilityTags = { "MODULAR_GUN" },
 			Description = "On Kitgun Kill:\r\n20% chance to create pool of toxic blood for 12s, dealing 40 <DT_POISON_COLOR>Toxin Damage/s. Standing in the area applies the <DT_POISON_COLOR>Toxin Damage to Theorem Arcanes.",
+			DescriptionPlain = "On Kitgun Kill, chance to create pool of toxic blood, dealing 40 Toxin Damage/s. Standing in the area applies the Toxin Damage to Theorem Arcanes",
 			Dissolution = 24,
 			Icon = "ResidualViremia64x.png",
 			Image = "ResidualViremia.png",
@@ -2473,6 +2511,7 @@ return {
 		["Secondary Cryogenic"] = {
 			CodexSecret = true,
 			Description = "On <DT_PUNCTURE_COLOR>Puncture: Apply 3 <DT_FREEZE_COLOR>Cold stacks on targets within 15m.",
+			DescriptionPlain = "On Puncture Status, apply 3 Cold Status stacks on nearby targets",
 			Dissolution = 20,
 			Icon = "SecondaryCryogenic64x.png",
 			Image = "SecondaryCryogenic.png",
@@ -2489,6 +2528,7 @@ return {
 		["Secondary Dauntless"] = {
 			CodexSecret = false,
 			Description = "Consume 18 Overguard per hit to increase weapon's base damage by 200% of consumed Overguard.",
+			DescriptionPlain = "Consume 18 Overguard per hit to increase weapon's Base Damage 2x of consumed Overguard",
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "SecondaryDauntless64x.png",
 			Image = "SecondaryDauntless.png",
@@ -2504,6 +2544,7 @@ return {
 		["Secondary Deadhead"] = {
 			CodexSecret = true,
 			Description = "On Weak Point Kill:\r\n+120% Damage for 24s. Stacks up to 3x.\r\n+30% to Headshot Multiplier\r\n-50% Weapon Recoil",
+			DescriptionPlain = "On Weak Point Kill, increases Damage temporarily. Increases Headshot Multiplier. Reduces Weapon Recoil",
 			Dissolution = 20,
 			Icon = "SecondaryDeadhead64x.png",
 			Image = "SecondaryDeadhead.png",
@@ -2521,6 +2562,7 @@ return {
 		["Secondary Dexterity"] = {
 			CodexSecret = true,
 			Description = "On Melee Kill:\r\n+60% Damage for 20s. Stacks up to 6x.\r\n+7.5s Combo Duration\r\n",
+			DescriptionPlain = "On Melee Kill, increases Damage temporarily. Increases Combo Duration",
 			Dissolution = 20,
 			Icon = "SecondaryDexterity64x.png",
 			Image = "SecondaryDexterity.png",
@@ -2537,6 +2579,7 @@ return {
 		["Secondary Encumber"] = {
 			CodexSecret = false,
 			Description = "On Status Effect: +24% chance to trigger a second random Status Effect.",
+			DescriptionPlain = "On Status Effect, increases chance to trigger a second random Status Effect",
 			Dissolution = 24,
 			Icon = "SecondaryEncumber64x.png",
 			Image = "SecondaryEncumber.png",
@@ -2554,6 +2597,7 @@ return {
 		["Secondary Enervate"] = {
 			CodexSecret = true,
 			Description = "On Hit: Increase Critical Chance by 10%. Resets after 6 Big Critical Hit.",
+			DescriptionPlain = "On Hit, increases Critical Chance. Resets after 6 Big Critical Hit",
 			Dissolution = 24,
 			Icon = "SecondaryEnervate64x.png",
 			Image = "SecondaryEnervate.png",
@@ -2571,6 +2615,7 @@ return {
 		["Secondary Fortifier"] = {
 			CodexSecret = true,
 			Description = "Gain 1 Overguard for every 100 Damage dealt to an enemy's Overguard.\r\nDeals x8 Extra Damage to Overguard.",
+			DescriptionPlain = "Gain 1 Overguard for every 100 Damage dealt to an enemy's Overguard. Deals x8 Extra Damage to Overguard",
 			Dissolution = 24,
 			Icon = "SecondaryFortifier64x.png",
 			Image = "SecondaryFortifier.png",
@@ -2587,6 +2632,7 @@ return {
 		["Secondary Irradiate"] = {
 			CodexSecret = true,
 			Description = "On hitting enemies afflicted by 10 stacks of <DT_RADIATION_COLOR>Radiation: Deal 180% of the hit damage to enemies within 7m.",
+			DescriptionPlain = "On hitting enemies afflicted by 10 Radiation Status stacks, deal radial damage scaling off 180% of the hit damage",
 			Dissolution = 24,
 			Icon = "SecondaryIrradiate64x.png",
 			Image = "SecondaryIrradiate.png",
@@ -2604,6 +2650,7 @@ return {
 		["Secondary Kinship"] = {
 			CodexSecret = false,
 			Description = "While Buffing Ally Warframes: +20% Critical Chance per buff",
+			DescriptionPlain = "While Buffing Ally Warframes, increases Critical Chance per buff",
 			Dissolution = 24,
 			Icon = "SecondaryKinship64x.png",
 			Image = "SecondaryKinship.png",
@@ -2621,6 +2668,7 @@ return {
 		["Secondary Merciless"] = {
 			CodexSecret = true,
 			Description = "On Kill:\r\n+30% Damage for 4s. Stacks up to 12x.\r\n+30% Reload Speed",
+			DescriptionPlain = "On Kill, increases Damage temporarily. Increases Reload Speed",
 			Dissolution = 20,
 			Icon = "SecondaryMerciless64x.png",
 			Image = "SecondaryMerciless.png",
@@ -2637,6 +2685,7 @@ return {
 		["Secondary Outburst"] = {
 			CodexSecret = false,
 			Description = "On swapping to Secondary Weapon, consume all Combo Multipliers to increase Secondary Weapon Critical Chance and Critical Damage by 20% per Combo consumed for 30s.",
+			DescriptionPlain = "On swapping to Secondary Weapon, consume all Combo Multipliers to temporarily increase Secondary Weapon Critical Chance and Critical Damage per Combo consumed",
 			Dissolution = 24,
 			Icon = "SecondaryOutburst64x.png",
 			Image = "SecondaryOutburst.png",
@@ -2652,6 +2701,7 @@ return {
 		["Secondary Shiver"] = {
 			CodexSecret = false,
 			Description = "Enemies take +45% damage per <DT_FREEZE_COLOR>Cold Status",
+			DescriptionPlain = "Enemies take increased Damage per Cold Status",
 			Dissolution = 84,
 			Icon = "SecondaryShiver64x.png",
 			Image = "SecondaryShiver.png",
@@ -2668,6 +2718,7 @@ return {
 		["Secondary Surge"] = {
 			CodexSecret = true,
 			Description = "On Ability Cast: Next shot gains a Damage Multiplier for every 200 current Energy, up to x8.",
+			DescriptionPlain = "On Ability Cast, next shot gains a Damage Multiplier for every 200 current Energy, up to x8",
 			Dissolution = 24,
 			Icon = "SecondarySurge64x.png",
 			Image = "SecondarySurge.png",
@@ -2684,6 +2735,7 @@ return {
 		["Secondary Targe"] = {
 			CodexSecret = false,
 			Description = "On Shield Break: For 3s, Weak Point kills restore +48% of max Shields.",
+			DescriptionPlain = "On Shield Break, Weak Point Kills restore Max Shields",
 			Dissolution = 24, -- confirmar en Loid/Codex
 			Icon = "SecondaryTarge64x.png",
 			Image = "SecondaryTarge.png",
@@ -2699,6 +2751,7 @@ return {
 		["Shotgun Chipflip"] = {
 			CodexSecret = false,
 			Description = "Weak Point hits with 3 pellets: +150% Critical Hit Chance for 5s.\r\nNon-Weak Point hits with 3 pellets: +150% Critical Hit Damage for 5s.",
+			DescriptionPlain = "On Weak Point Hits with 3 pellets, increases Critical Hit Chance temporarily. On Non-Weak Point Hits with 3 pellets, increases Critical Hit Damage temporarily",
 			Dissolution = 12,
 			Icon = "ShotgunChipflip64x.png",
 			Image = "ShotgunChipflip.png",
@@ -2714,6 +2767,7 @@ return {
 		["Shotgun Vendetta"] = {
 			CodexSecret = false,
 			Description = "On shotgun kill within 5m of target:\r\n+180% Multishot and +75% Reload Speed for 15s.",
+			DescriptionPlain = "On Shotgun Kill within 5m of target, increases Multishot and Reload Speed temporarily",
 			Dissolution = 24,
 			Icon = "ShotgunVendetta64x.png",
 			Image = "ShotgunVendetta.png",
@@ -2730,6 +2784,7 @@ return {
 		["Theorem Contagion"] = {
 			CodexSecret = true,
 			Description = "Standing in a zone created by a Residual Arcane creates a globe that orbits the player every 2s. The globes will strike the nearest enemy within 15m dealing 150 damage increasing their vulnerability to the globe's damage type by 200% for 6s. Globes will persist for 30s upon leaving the zone.",
+			DescriptionPlain = "Standing in a zone created by a Residual Arcane creates a globe that periodically orbits the player. The globes will strike the nearest enemy nearby dealing 150 Damage and increasing their Damage Vulnerability to the globe's Damage Type temporarily. Globes will persist temporarily upon leaving the zone",
 			Dissolution = 24,
 			Icon = "TheoremContagion64x.png",
 			Image = "TheoremContagion.png",
@@ -2747,6 +2802,7 @@ return {
 		["Theorem Demulcent"] = {
 			CodexSecret = true,
 			Description = "Standing in a zone created by a Residual Arcane increases weapon damage by 12%/s stacking up to 15x. Effect persists for 20s upon leaving the zone.",
+			DescriptionPlain = "Standing in a zone created by a Residual Arcane increases Weapon Damage. Effect persists temporarily upon leaving the zone",
 			Dissolution = 24,
 			Icon = "TheoremDemulcent64x.png",
 			Image = "TheoremDemulcent.png",
@@ -2764,6 +2820,7 @@ return {
 		["Theorem Infection"] = {
 			CodexSecret = true,
 			Description = "Standing in a zone created by a Residual Arcane increases damage of companions and summoned allies within 90m by 24%/s stacking up to 15x. Effect persists for 20s upon leaving the zone.",
+			DescriptionPlain = "Standing in a zone created by a Residual Arcane increases Companion Damage and Summon Damage. Effect persists temporarily upon leaving the zone",
 			Dissolution = 24,
 			Icon = "TheoremInfection64x.png",
 			Image = "TheoremInfection.png",
@@ -2781,6 +2838,7 @@ return {
 		["Virtuos Forge"] = {
 			CodexSecret = true,
 			Description = "On Hit:\r\nConverts 98% <DT_RADIANT_COLOR>Void Damage to <DT_FIRE_COLOR>Heat Damage.",
+			DescriptionPlain = "On Hit, converts 98% Void Damage to Heat Damage",
 			Dissolution = 18,
 			Icon = "VirtuosForge64x.png",
 			Image = "VirtuosForge.png",
@@ -2798,6 +2856,7 @@ return {
 		["Virtuos Fury"] = {
 			CodexSecret = true,
 			Description = "On Status Effect:\r\n20% chance for +30% Damage for 4s",
+			DescriptionPlain = "On Status Effect, chance to increase Damage temporarily",
 			Dissolution = 18,
 			Icon = "VirtuosFury64x.png",
 			Image = "VirtuosFury.png",
@@ -2815,6 +2874,7 @@ return {
 		["Virtuos Ghost"] = {
 			CodexSecret = true,
 			Description = "On Headshot:\r\n40% chance for +60% Status Chance for 12s",
+			DescriptionPlain = "On Headshot, chance to increase Status Chance temporarily",
 			Dissolution = 24,
 			Icon = "VirtuosGhost64x.png",
 			Image = "VirtuosGhost.png",
@@ -2832,6 +2892,7 @@ return {
 		["Virtuos Null"] = {
 			CodexSecret = true,
 			Description = "On Kill:\r\n+20% Amp Energy Regeneration for 4s",
+			DescriptionPlain = "On Kill, increases Amp Energy Regeneration temporarily",
 			Dissolution = 12,
 			Icon = "VirtuosNull64x.png",
 			Image = "VirtuosNull.png",
@@ -2849,6 +2910,7 @@ return {
 		["Virtuos Shadow"] = {
 			CodexSecret = true,
 			Description = "On Headshot:\r\n40% chance for +60% Critical Chance for 12s",
+			DescriptionPlain = "On Headshot, chance to increase Critical Chance temporarily",
 			Dissolution = 24,
 			Icon = "VirtuosShadow64x.png",
 			Image = "VirtuosShadow.png",
@@ -2866,6 +2928,7 @@ return {
 		["Virtuos Spike"] = {
 			CodexSecret = true,
 			Description = "On Hit:\r\nConverts 98% <DT_RADIANT_COLOR>Void Damage to <DT_PUNCTURE_COLOR>Puncture Damage.",
+			DescriptionPlain = "On Hit, converts 98% Void Damage to Puncture Damage",
 			Dissolution = 12,
 			Icon = "VirtuosSpike64x.png",
 			Image = "VirtuosSpike.png",
@@ -2883,6 +2946,7 @@ return {
 		["Virtuos Strike"] = {
 			CodexSecret = true,
 			Description = "On Critical Hit:\r\n20% chance for +80% Critical Damage for 4s",
+			DescriptionPlain = "On Critical Hit, chance to increase Critical Damage temporarily",
 			Dissolution = 18,
 			Icon = "VirtuosStrike64x.png",
 			Image = "VirtuosStrike.png",
@@ -2900,6 +2964,7 @@ return {
 		["Virtuos Surge"] = {
 			CodexSecret = true,
 			Description = "On Hit:\r\nConverts 98% <DT_RADIANT_COLOR>Void Damage to <DT_ELECTRICITY_COLOR>Electricity Damage.",
+			DescriptionPlain = "On Hit, converts 98% Void Damage to Electricity Damage",
 			Dissolution = 12,
 			Icon = "VirtuosSurge64x.png",
 			Image = "VirtuosSurge.png",
@@ -2917,6 +2982,7 @@ return {
 		["Virtuos Tempo"] = {
 			CodexSecret = true,
 			Description = "On Kill:\r\n60% chance for +60% Fire Rate for 8s",
+			DescriptionPlain = "On Kill, chance to increase Fire Rate temporarily",
 			Dissolution = 12,
 			Icon = "VirtuosTempo64x.png",
 			Image = "VirtuosTempo.png",
@@ -2934,6 +3000,7 @@ return {
 		["Virtuos Trojan"] = {
 			CodexSecret = true,
 			Description = "On Hit:\r\nConverts 98% <DT_RADIANT_COLOR>Void Damage to <DT_VIRAL_COLOR>Viral Damage.",
+			DescriptionPlain = "On Hit, converts 98% Void Damage to Viral Damage",
 			Dissolution = 18,
 			Icon = "VirtuosTrojan64x.png",
 			Image = "VirtuosTrojan.png",
@@ -2951,10 +3018,10 @@ return {
 		["Zid-An Asheir"] = {
 			CodexSecret = true,
 			Description = "6% Status chance for all Warframe weapons for each enemy hit with Tauron Strike, up to 300%. Buff lasts for 30s\r\n+18% Tauron Strike Initial Charge.",
+			DescriptionPlain = "Temporarily increases Status Chance for all Warframe Weapons for each enemy hit with Tauron Strike. Increases Tauron Strike Initial Charge",
 			Dissolution = 24,
 			Icon = "Zid-AnAsheir64x.png",
 			Image = "Zid-AnAsheir.png",
-			--IncompatibilityTags = { "" },
 			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Antiques/StatusChanceOnUltimateHit",
 			Introduced = "41",
 			IsRefreshable = true,
@@ -2963,15 +3030,14 @@ return {
 			Name = "Zid-An Asheir",
 			Rarity = "Rare",
 			Type = "Tektolyst Artifacts",
-			--UpgradeTypes = { "" }
 		},
 		["Zid-An Haras"] = {
 			CodexSecret = true,
 			Description = "48% Warframe Ammo Efficiency for 30s after executing Tauron Strike\r\n+18% Amp Ammo Efficiency",
+			DescriptionPlain = "Increases Warframe Ammo Efficiency temporarily after executing Tauron Strike. Increases Amp Ammo Efficiency",
 			Dissolution = 24,
 			Icon = "Zid-AnHaras64x.png",
 			Image = "Zid-AnHaras.png",
-			--IncompatibilityTags = { "" },
 			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Antiques/AmmoEfficencyDuringUltimate",
 			Introduced = "41",
 			IsRefreshable = true,
@@ -2980,15 +3046,14 @@ return {
 			Name = "Zid-An Haras",
 			Rarity = "Rare",
 			Type = "Tektolyst Artifacts",
-			--UpgradeTypes = { "" }
 		},
 		["Zid-An Osbok"] = {
 			CodexSecret = true,
 			Description = "Void Sling strips 30% of enemy Overguard.\r\nWhen Overguard is stripped: +3.0x Amp Critical Damage for 15s.",
+			DescriptionPlain = "Void Sling strips enemy Overguard. When Overguard is stripped, increases Final Amp Critical Damage temporarily",
 			Dissolution = 24,
 			Icon = "Zid-AnOsbok64x.png",
 			Image = "Zid-AnOsbok.png",
-			--IncompatibilityTags = { "" },
 			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Antiques/VoidSlingsOverguardStrip",
 			Introduced = "41",
 			IsRefreshable = true,
@@ -2997,15 +3062,14 @@ return {
 			Name = "Zid-An Osbok",
 			Rarity = "Rare",
 			Type = "Tektolyst Artifacts",
-			--UpgradeTypes = { "" }
 		},
 		["Zid-An Sek-Eel"] = {
 			CodexSecret = true,
 			Description = "Gain invisiblity for 30s after activating Tauron Strike\r\n+9% Tauron Strike Charge Rate",
+			DescriptionPlain = "Gain temporary Invisiblity after activating Tauron Strike. Increases Tauron Strike Charge Rate",
 			Dissolution = 24,
 			Icon = "Zid-AnSek-Eel64x.png",
 			Image = "Zid-AnSek-Eel.png",
-			--IncompatibilityTags = { "" },
 			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Antiques/UltimateInvisibilty",
 			Introduced = "41",
 			IsRefreshable = true,
@@ -3014,15 +3078,14 @@ return {
 			Name = "Zid-An Sek-Eel",
 			Rarity = "Rare",
 			Type = "Tektolyst Artifacts",
-			--UpgradeTypes = { "" }
 		},
 		["Zid-An Uskos"] = {
 			CodexSecret = true,
 			Description = "On Operator and Tauron Strike Kill: 2.4% <DT_FIRE_COLOR>Heat Damage for Secondary Weapon for duration of mission, max 250%",
+			DescriptionPlain = "On Operator and Tauron Strike Kill, adds Heat Damage to Secondary Weapon for duration of mission",
 			Dissolution = 24,
 			Icon = "Zid-AnUskos64x.png",
 			Image = "Zid-AnUskos.png",
-			--IncompatibilityTags = { "" },
 			InternalName = "/Lotus/Upgrades/CosmeticEnhancers/Antiques/HeatStatusProcOnUltimateKill",
 			Introduced = "41",
 			IsRefreshable = true,
@@ -3031,7 +3094,6 @@ return {
 			Name = "Zid-An Uskos",
 			Rarity = "Rare",
 			Type = "Tektolyst Artifacts",
-			--UpgradeTypes = { "" }
 		}
 	}
 }

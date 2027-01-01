@@ -1,0 +1,1 @@
+table.tableSort({ {   Count = 1,   Name = "Apple"  }, {   Count = 2,   Name = "Cherry"  }, {   Count = 3,   Name = "Banana"  } }, "Count", true)

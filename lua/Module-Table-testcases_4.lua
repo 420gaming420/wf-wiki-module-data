@@ -1,1 +1,1 @@
-table.size({})
+table.concat({ 1, 2, 3 }, ",")

@@ -155,6 +155,12 @@ function utils.diff_tbl(tbl1, tbl2, key)
     if ty1 ~= ty2 then
         return key or 'type<br /><code>'..tostring(ty1)..'</code>&nbsp;vs.&nbsp;<code>'..tostring(ty2)..'</code>'
     end
+	-- Compare packed return-value counts.
+	if ty1 == 'table' and tbl1.n ~= nil and tbl2.n ~= nil then
+	    if tbl1.n ~= tbl2.n then
+	        return 'n'
+	    end
+	end
     local OTHER_TYPES = {
         ['boolean'] = 1,
         ['nil']     = 1,
@@ -385,7 +391,7 @@ end
 --- Unit test engine logic.
 local engine = {}
 
---- Unit tester for package methods.
+--- Unit tester for package methods. Supports testing multiple return values
 --  @function           engine.test_method
 --  @param              {function} member Test member.
 --  @param              {string|table|number|nil} case Test case.
@@ -394,22 +400,51 @@ local engine = {}
 --  @return             {table} Test case result data.
 --  @local
 function engine.test_method(member, case, options, pkg)
+	-- Scribunto doesn't have Lua 5.2 table.pack
+	-- Needed to preserve trailing nil return values
+	-- { pcall(...) } does not do this
+	local function pack(...)
+		return { n = select("#", ...), ... }
+	end
+
     local epoch = os.clock()
-    local exec, ret
+    local results
+
     if options.unpk == true then
         if options.self == true then
-            exec, ret = pcall(member, pkg, unpack(case))
+            results = pack(pcall(member, pkg, unpack(case)))
         else
-            exec, ret = pcall(member, unpack(case))
+            results = pack(pcall(member, unpack(case)))
         end
     else
         if options.self == true then
-            exec, ret = pcall(member, pkg, case)
+            results = pack(pcall(member, pkg, case))
         else
-            exec, ret = pcall(member, case)
+            results = pack(pcall(member, case))
         end
     end
-    return { exec, ret, 1000 * (os.clock() - epoch) }
+
+    local exec = results[1]
+	local returnCount = results.n - 1
+    local ret
+
+	if returnCount <= 1 then
+	    -- Preserve the original single-return-value behavior.
+	    ret = results[2]
+	else
+		ret = { n = returnCount }
+	    -- Preserve multiple return values, including trailing nils.
+	
+	    for i = 1, returnCount do
+	        ret[i] = results[i + 1]
+	    end
+	end
+
+    return {
+        exec,
+        ret,
+        1000 * (os.clock() - epoch)
+    }
 end
 
 --- Unit tester for invocation methods.
@@ -853,80 +888,127 @@ end
 --  @param              {table} config Test configuration.
 --  @return             {table} Test case result data.
 --  @local
+
 local function run_tests(test_suite, test_module, config, pass_only)
     -- Generate test data.
     local test_results = {}
     local time_exec = 0
+
     for test_member, test_data in pairs(test_suite) do
         test_results[test_member] = {
             ['options'] = test_data.options
         }
+
         for test_index, test_case in ipairs(test_data.tests) do
             if type(test_case) == 'table' then
                 -- Execute member test.
                 local test_res = engine['test_' .. test_data.options.mode](
-                    test_module[test_member], test_case[1], test_data.options, test_module
+                    test_module[test_member],
+                    test_case[1],
+                    test_data.options,
+                    test_module
                 )
+
                 time_exec = time_exec + test_res[3]
-                local pp = test_data.options.preprocess or (test_case[3] or {}).pp
+
+                local pp = test_data.options.preprocess
+                    or (type(test_case[3]) == 'table' and test_case[3].pp)
+
                 -- Generate test case result.
                 local test_result = {
                     -- Test case data.
-                    ['case']   = test_case[1],
+                    ['case'] = test_case[1],
                     ['actual'] = test_res[2],
-                    ['expect'] =  pp
-                            and utils.pp(test_case[2])
-                            or  test_case[2],
+                    ['expect'] = nil,
+
                     -- Test case analysis.
-                    ['err']    = {
-                        (test_case[3] or {}).err == true,
+                    ['err'] = {
+                        (type(test_case[3]) == 'table' and test_case[3].err == true),
                         test_res[1] == false
                     }
                 }
+				
+				-- Generate expected return values.
+				local expectedCount = test_data.options.numReturns or 1
+				
+				if expectedCount > 1 then
+				    local expected = { n = expectedCount }
+				
+				    for i = 1, expectedCount do
+				        expected[i] = test_case[i + 1]
+				    end
+				
+				    test_result.expect = expected
+				else
+				    test_result.expect = pp
+				        and utils.pp(test_case[2])
+				        or test_case[2]
+				end
+				
                 -- Test case error preprocessing.
                 local a = test_result.actual
                 local e = test_result.expect
                 local r = test_result.err
+
                 if r[2] == true then
-                    test_result.actual = a:gsub('^.+%d:%s', '')
-                    a = test_result.actual
+                    local err = type(a) == 'table' and a[1] or a
+
+                    if type(err) == 'string' then
+                        test_result.actual = err:gsub('^.+%d:%s', '')
+                        a = test_result.actual
+                    end
                 end
-                -- Test case comparision.
-                test_result.diff_i = (r[1] == r[2])
-                    and (test_data.options.deep == true
-                        and utils.diff_tbl(e, a)
-                        or  utils.diff_str(e, a)
-                    )
-                    or  'error'
+
+                -- Test case comparison.
+                if r[1] == r[2] then
+                    if test_data.options.deep == true then
+                        test_result.diff_i = utils.diff_tbl(e, a)
+                    else
+						test_result.diff_i = utils.diff_str(e, a)
+                    end
+                else
+                    test_result.diff_i = 'error'
+                end
+
                 -- Detect wikitext headers in testcases.
                 local header_pattern = '%f[^\n%z]==* *[^\n|]+ =*=%f[\n]'
+
                 if
-                    (type(test_result.expect) == 'string' and test_result.expect:find(header_pattern)) or
-                    (type(test_result.actual) == 'string' and test_result.actual:find(header_pattern))
+                    (type(test_result.expect) == 'string'
+                        and test_result.expect:find(header_pattern))
+                    or
+                    (type(test_result.actual) == 'string'
+                        and test_result.actual:find(header_pattern))
                 then
                     config.noforcetoc = true
                 end
+
                 table.insert(test_results[test_member], test_result)
             else
                 table.insert(test_results[test_member], utils.pp(test_case))
             end
         end
     end
+
     -- Derived data required for report.
     local member_fails = {}
     local failed_members = {}
     local total_tests = 0
     local failed_tests = 0
+
     for test_member, test_output in pairs(test_results) do
         for test_index, test_result in ipairs(test_output) do
             if type(test_result) == 'table' then
                 -- Result count and status.
                 total_tests = total_tests + 1
                 member_fails[test_member] = member_fails[test_member] or 0
+
                 test_result.status = (
-                    test_result.err[1] == test_result.err[2] and
-                    #test_result.diff_i == 0
+                    test_result.err[1] == test_result.err[2]
+                    and type(test_result.diff_i) == 'string'
+                    and #test_result.diff_i == 0
                 )
+
                 -- Test logic.
                 if test_result.status == false then
                     member_fails[test_member] = member_fails[test_member] + 1
@@ -935,17 +1017,33 @@ local function run_tests(test_suite, test_module, config, pass_only)
             end
         end
     end
+
     local suite_status = (failed_tests == 0)
-    
-    if pass_only then return suite_status end
-    
+
+    if pass_only then
+        return suite_status
+    end
+
     for test_member, fail_count in pairs(member_fails) do
         if fail_count ~= 0 then
-            table.insert(failed_members, '[[#p.' .. test_member .. '|' .. test_member .. ']]')
+            table.insert(
+                failed_members,
+                '[[#' .. test_member .. '|' .. test_member .. ']]'
+            )
         end
     end
+
     -- Generate report.
-    return render_report(suite_status, total_tests, failed_tests, config, failed_members, time_exec, test_results, member_fails)
+    return render_report(
+        suite_status,
+        total_tests,
+        failed_tests,
+        config,
+        failed_members,
+        time_exec,
+        test_results,
+        member_fails
+    )
 end
 
 --  Test harness logic.

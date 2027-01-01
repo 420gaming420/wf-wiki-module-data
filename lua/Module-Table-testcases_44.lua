@@ -1,0 +1,1 @@
+table.loadData("Module:Table/testcases/data")

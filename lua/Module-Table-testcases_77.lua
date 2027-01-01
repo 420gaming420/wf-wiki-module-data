@@ -1,0 +1,1 @@
+table.tableSort("invalid", "Name", true)

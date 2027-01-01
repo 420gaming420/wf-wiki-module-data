@@ -1,0 +1,1 @@
+table.insert({ "Apple", "Banana" }, 2, "Banana")

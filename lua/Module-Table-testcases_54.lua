@@ -1,0 +1,1 @@
+table.shallowCopy({  Fruit = {   Name = "Apple"  } })

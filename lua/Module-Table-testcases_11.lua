@@ -1,0 +1,1 @@
+table.contains({ "Apple", "Banana" })

@@ -1,0 +1,1 @@
+table.remove({ "Apple", "Cherry" }, 2)
