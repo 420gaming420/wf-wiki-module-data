@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-30T09:06:07.263Z"
+    "converted_at": "2027-01-02T08:53:54.184Z"
   },
   "_comments": "",
   "Dakra Prime": {
@@ -129,7 +129,7 @@
     ],
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 55,
-    "Introduced": "22",
+    "Introduced": "22.8",
     "Polarities": [
       "Madurai"
     ],
@@ -220,6 +220,7 @@
     "Class": "Heavy Blade",
     "HeavyAttack": 1788,
     "Slot": "Melee",
+    "Name": "Zenistar",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 55,
     "Introduced": "Update: Specters of the Rail 1",
@@ -230,7 +231,10 @@
       "Tenno"
     ],
     "InternalName": "/Lotus/Weapons/Tenno/Melee/SunDialAxe/SundialAxeWeapon",
-    "Name": "Zenistar",
+    "UniqueTrait": {
+      "Description": "Heavy Attack shoots a floating disk, dealing Heat Damage in a 4m radius. Disk lasts for 10 seconds, increased by Combo Multiplier",
+      "Name": "Zenistar"
+    },
     "StancePolarity": "Madurai",
     "WindUp": 1.1,
     "_RetiredDisposition": 1.15,
@@ -399,7 +403,7 @@
     "WindUp": 0.5,
     "_RetiredDisposition": 1.4,
     "Link": "Endura",
-    "SellPrice": 5000,
+    "SellPrice": 7500,
     "SweepRadius": 0.25,
     "CompatibilityTags": [
       "RAPIER_STANCE"
@@ -474,9 +478,10 @@
     "FollowThrough": 0.7
   },
   "Karyst": {
+    "_TooltipAttackDisplay": 1,
     "SlideAttack": 546,
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.1,
     "Class": "Dagger",
     "HeavyAttack": 546,
     "Users": [
@@ -574,11 +579,12 @@
     "FollowThrough": 0.9
   },
   "Dorrclave": {
+    "SlideAttack": 222,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Blade and Whip",
     "HeavyAttack": 888,
-    "SlideAttack": 222,
+    "StancePolarity": "Madurai",
     "Traits": [
       "Dagath",
       "Tenno"
@@ -591,7 +597,10 @@
     ],
     "Name": "Dorrclave",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/TnDagathBladeWhip/TnDagathBladeWhip",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "After 10 kills, gains +50% Follow Through and +100% Status Chance for the next 10 attacks. Gain 6 health per active Status Effect on struck enemies when wielded by Dagath",
+      "Name": "Rising Vendetta"
+    },
     "Slot": "Melee",
     "WindUp": 0.4,
     "_RetiredDisposition": 1.1,
@@ -680,6 +689,10 @@
       "Madurai"
     ],
     "InternalName": "/Lotus/Weapons/Sentients/SentEntBryskoFists/SentEntBryskoFistWeaponPlayer",
+    "UniqueTrait": {
+      "Description": "If three or more enemies are nearby gain +150% Finisher Damage and a 20% chance for Neutral Combos to open enemies up to Finishers.",
+      "Name": "Sunshower"
+    },
     "Tradable": 0,
     "WindUp": 0.6,
     "StancePolarity": "Vazarin",
@@ -1194,34 +1207,39 @@
       {
         "ChargeTime": 0.75,
         "CritChance": 0.19,
+        "StatusChance": 0.35,
+        "MaxActive": 1,
+        "ShotType": "Thrown",
+        "IsSilent": true,
         "Range": 40,
         "FireRate": 1,
-        "StatusChance": 0.35,
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "IsSilent": true,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 23.31,
           "Slash": 357.42,
           "Impact": 396.27
         },
-        "CritMultiplier": 2.1
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "CritMultiplier": 2.1,
+        "ChainTargets": 1,
+        "Bounces": 0,
+        "ChainRange": 20
       },
       {
         "CritChance": 0.19,
+        "StatusChance": 0.5,
         "AttackParentIndex": 2,
         "Range": 5,
         "FireRate": 1,
-        "StatusChance": 0.5,
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -1234,24 +1252,28 @@
       {
         "CritChance": 0.19,
         "StatusChance": 0.5,
+        "Damage": {
+          "Blast": 1554
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 5,
         "FireRate": 1,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Ragdoll"
+        ],
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "ForcedProcs": [
-          "Ragdoll"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 1554
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.1
       },
       {
@@ -1434,37 +1456,38 @@
     "FollowThrough": 0.5
   },
   "Garuda Prime Talons": {
+    "_IgnoreInMasteryCount": true,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Claws",
     "HeavyAttack": 1400,
-    "_IgnoreInMasteryCount": true,
-    "StancePolarity": "Madurai",
-    "Image": "GarudaPrimeTalons.png",
+    "Slot": "Melee",
+    "Users": [
+      "Garuda Prime"
+    ],
+    "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "31.3",
     "Polarities": [
       "Madurai",
       "Naramon"
     ],
-    "Users": [
-      "Garuda Prime"
-    ],
-    "InternalName": "/Lotus/Powersuits/Garuda/GarudaPrimeClaws",
     "Traits": [
       "Tenno",
       "Prime"
     ],
-    "SlideAttack": 840,
+    "InternalName": "/Lotus/Powersuits/Garuda/GarudaPrimeClaws",
+    "Name": "Garuda Prime Talons",
+    "StancePolarity": "Madurai",
     "WindUp": 0.6,
     "_RetiredDisposition": 0,
     "Link": "Garuda Prime Talons",
-    "Slot": "Melee",
+    "SlideAttack": 840,
     "SweepRadius": 0.25,
     "CompatibilityTags": [
       "CLAWS_STANCE_STANCE"
     ],
-    "Name": "Garuda Prime Talons",
+    "MeleeRange": 2.2,
     "Attacks": [
       {
         "FireRate": 1,
@@ -1523,27 +1546,16 @@
         "CritMultiplier": 2
       }
     ],
-    "MeleeRange": 2.2,
-    "ComboDur": 5,
     "MaxRank": 30,
-    "Family": "Garuda Talons",
+    "ComboDur": 5,
     "Mastery": 1,
+    "Family": "Garuda Talons",
+    "Image": "GarudaPrimeTalons.png",
     "Disposition": 1.2,
     "FollowThrough": 0.8
   },
   "Praedos": {
-    "Tradable": 2,
-    "Name": "Praedos",
-    "Traits": [
-      "Zariman",
-      "Incarnon"
-    ],
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Tonfa",
-    "HeavyAttack": 800,
     "MaxRank": 30,
-    "StancePolarity": "Madurai",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "31.5",
@@ -1551,19 +1563,37 @@
       "Madurai",
       "Naramon"
     ],
-    "Slot": "Melee",
     "InternalName": "/Lotus/Weapons/Tenno/Zariman/Melee/Tonfas/ZarimanTonfaWeapon",
-    "SlideAttack": 400,
-    "SellPrice": 5000,
-    "WindUp": 0.7,
+    "UniqueTrait": {
+      "Description": "Heavy Attack with 5x or more Combo Multiplier to transform weapon into Incarnon Form, increasing Range and Attack Speed",
+      "Name": "Incarnon Form"
+    },
     "_RetiredDisposition": 0.6,
     "Link": "Praedos",
-    "MeleeRange": 2.5,
     "SweepRadius": 0.25,
+    "IncarnonDuration": 90,
+    "ComboDur": 5,
+    "Family": "Praedos",
+    "Disposition": 1.2,
+    "DefaultUpgrades": [
+      "/Lotus/Upgrades/Evolutions/Melee/ZarimanTonfaTransform",
+      "/Lotus/Upgrades/Evolutions/Melee/EvoTonfaHeavyEfficiency"
+    ],
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Tonfa",
+    "HeavyAttack": 800,
+    "Image": "Praedos.png",
+    "StancePolarity": "Madurai",
+    "WindUp": 0.7,
+    "Traits": [
+      "Zariman",
+      "Incarnon"
+    ],
     "CompatibilityTags": [
       "TONFA_STANCE"
     ],
-    "Mastery": 14,
+    "Tradable": 2,
     "Attacks": [
       {
         "FireRate": 1.17,
@@ -1624,22 +1654,20 @@
         "CritMultiplier": 2
       }
     ],
-    "IncarnonDuration": 90,
-    "ComboDur": 5,
-    "Image": "Praedos.png",
-    "Family": "Praedos",
-    "FollowThrough": 0.6,
-    "Disposition": 1.2,
-    "DefaultUpgrades": [
-      "/Lotus/Upgrades/Evolutions/Melee/ZarimanTonfaTransform",
-      "/Lotus/Upgrades/Evolutions/Melee/EvoTonfaHeavyEfficiency"
-    ]
+    "Slot": "Melee",
+    "Name": "Praedos",
+    "SlideAttack": 400,
+    "Mastery": 14,
+    "SellPrice": 5000,
+    "MeleeRange": 2.5,
+    "FollowThrough": 0.6
   },
   "Exalted Umbra Blade": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Exalted Weapon",
     "HeavyAttack": 1250,
+    "_IgnoreInMasteryCount": true,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "23.0",
@@ -1647,11 +1675,14 @@
       "Umbra",
       "Umbra"
     ],
-    "_IgnoreInMasteryCount": true,
-    "InternalName": "/Lotus/Powersuits/Excalibur/DoomSwordUmbra",
     "Traits": [
       "Tenno"
     ],
+    "InternalName": "/Lotus/Powersuits/Excalibur/DoomSwordUmbra",
+    "UniqueTrait": {
+      "Description": "Summon a sword of pure light and immense power.",
+      "Name": "Exalted Blade"
+    },
     "Users": [
       "Excalibur Umbra"
     ],
@@ -1840,15 +1871,18 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Sword and Shield",
     "HeavyAttack": 870,
+    "StancePolarity": "Madurai",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 70,
     "Introduced": "22.1.2",
     "SlideAttack": 174,
-    "StancePolarity": "Madurai",
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/SundialSwordBoard/SundialBoardSword",
     "Traits": [
       "Tenno"
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/SundialSwordBoard/SundialBoardSword",
+    "UniqueTrait": {
+      "Description": "Aerial attacks throw shield, making enemies vulnerable to Finishers"
+    },
     "Name": "Sigma & Octantis",
     "WindUp": 0.7,
     "_RetiredDisposition": 1.1,
@@ -2168,6 +2202,7 @@
       "Prime"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Hammer",
@@ -2183,7 +2218,9 @@
     ],
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/PrimeVolnus/VolnusPrimeWeapon",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "+100% radial Slam Attack damage when wielded by Gara"
+    },
     "SlideAttack": 500,
     "WindUp": 1.1,
     "_RetiredDisposition": 1.3,
@@ -2363,6 +2400,7 @@
     "FollowThrough": 0.7
   },
   "Volnus": {
+    "Slot": "Melee",
     "SellPrice": 5000,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -2380,7 +2418,9 @@
     ],
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Hammer/GlassHammer/GlassHammer",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "+100% radial Slam Attack damage when wielded by Gara"
+    },
     "SlideAttack": 440,
     "WindUp": 1.1,
     "_RetiredDisposition": 1.4,
@@ -2467,6 +2507,7 @@
     "Class": "Heavy Blade",
     "HeavyAttack": 2178,
     "Slot": "Melee",
+    "Name": "Vitrica Prime",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "45",
@@ -2480,7 +2521,9 @@
       "Prime"
     ],
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeVitrica/PrimeVitrica",
-    "Name": "Vitrica Prime",
+    "UniqueTrait": {
+      "Description": "Aerial Attack during Aim Glide launches projectile that glasses enemies for 7 seconds. Slam Attacks fires projectile that shatters glassed enemies. Innate 10 second Combo Duration"
+    },
     "StancePolarity": "Vazarin",
     "WindUp": 1.1,
     "SlideAttack": 726,
@@ -2565,7 +2608,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Impact": 1089
+          "Blast": 1089
         },
         "CritMultiplier": 3
       }
@@ -2679,6 +2722,10 @@
       "Aura"
     ],
     "InternalName": "/Lotus/Weapons/Tenno/Bayonet/TnBayonetRifleWeapon",
+    "UniqueTrait": {
+      "Description": "Polarization, Exilus Unlock and Lens Installation are reflected on the Melee Slot as well.\nHeadshots grant +250% Melee Damage for next 2 Melee Attacks, stacking up to 16x.",
+      "Name": "Vinquibus Precision"
+    },
     "_RetiredDisposition": 0.7,
     "Link": "Vinquibus",
     "SweepRadius": 0.25,
@@ -2913,19 +2960,7 @@
     "FollowThrough": 0.7
   },
   "Shattered Lash": {
-    "SlideAttack": 1000,
-    "HeavySlamAttack": 1500,
-    "_IgnoreInMasteryCount": true,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Exalted Weapon",
-    "HeavyAttack": 2250,
-    "Users": [
-      "Gara"
-    ],
-    "Traits": [
-      "Tenno"
-    ],
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 90,
     "Introduced": "38.5",
@@ -2933,15 +2968,33 @@
       "Naramon",
       "Madurai"
     ],
-    "Name": "Shattered Lash",
     "InternalName": "/Lotus/Powersuits/Glass/GaraShankWeapon",
-    "StancePolarity": "Zenurik",
-    "Slot": "Melee",
-    "WindUp": 0.4,
-    "HeavySlamRadius": 0,
+    "UniqueTrait": {
+      "Description": "Lash out with stream of shattered glass, or hold for an arcing strike. Stats are boosted by the equipped mods on Shattered Lash.",
+      "Name": "Shattered Lash"
+    },
     "Link": "Shattered Lash (Weapon)",
-    "SlamAttack": 1500,
     "SweepRadius": 0.25,
+    "ComboDur": 5,
+    "Family": "Shattered Lash",
+    "DefaultUpgrades": [
+      "Shattered Lash"
+    ],
+    "HeavySlamAttack": 1500,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Exalted Weapon",
+    "HeavyAttack": 2250,
+    "Image": "ShatteredLash130xWhite.png",
+    "Users": [
+      "Gara"
+    ],
+    "StancePolarity": "Zenurik",
+    "WindUp": 0.4,
+    "Traits": [
+      "Tenno"
+    ],
+    "_IgnoreInMasteryCount": true,
     "CompatibilityTags": [
       "POWER_WEAPON",
       "POWER_WEAPON_LITE",
@@ -2949,7 +3002,7 @@
       "NO_SLIDE",
       "NO_ATTACK_SPEED"
     ],
-    "MeleeRange": 12,
+    "Slot": "Melee",
     "Attacks": [
       {
         "CritChance": 0.2,
@@ -2977,21 +3030,20 @@
         "CritMultiplier": 2
       }
     ],
-    "MaxRank": 30,
-    "ComboDur": 5,
-    "Image": "ShatteredLash130xWhite.png",
-    "Family": "Shattered Lash",
+    "SlideAttack": 1000,
+    "Name": "Shattered Lash",
+    "MeleeRange": 12,
+    "SlamAttack": 1500,
     "SlamRadius": 0,
-    "FollowThrough": 0.5,
-    "DefaultUpgrades": [
-      "Shattered Lash"
-    ]
+    "HeavySlamRadius": 0,
+    "FollowThrough": 0.5
   },
   "Tekko Prime": {
     "Traits": [
       "Prime"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Fist",
@@ -3007,7 +3059,9 @@
     ],
     "StancePolarity": "Vazarin",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/PrimeTekko/PrimeTekko",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "+6% Status Chance when wielded by Atlas"
+    },
     "SlideAttack": 540,
     "WindUp": 0.6,
     "_RetiredDisposition": 1.3,
@@ -3089,9 +3143,10 @@
     ]
   },
   "Kogake Prime": {
+    "_TooltipAttackDisplay": 1,
     "SlideAttack": 484,
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.05,
     "Class": "Sparring",
     "HeavyAttack": 2904,
     "Traits": [
@@ -3189,14 +3244,15 @@
     "FollowThrough": 0.9
   },
   "Orvius": {
+    "Users": [
+      "Teshin"
+    ],
     "SlideAttack": 390,
     "Conclave": true,
     "_TooltipAttackDisplay": 7,
     "Class": "Glaive",
     "HeavyAttack": 0,
-    "Users": [
-      "Teshin"
-    ],
+    "StancePolarity": "Naramon",
     "Tradable": 2,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 55,
@@ -3207,7 +3263,9 @@
     ],
     "Name": "Orvius",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Glaives/TeshinGlaive/TnTeshinGlaiveWep",
-    "StancePolarity": "Naramon",
+    "UniqueTrait": {
+      "Description": "Hold Melee Throw briefly to suspend enemy in mid-air for 3 seconds before exploding, inflicting damage and a Cold Status Effect"
+    },
     "Slot": "Melee",
     "WindUp": 1.2,
     "_RetiredDisposition": 1.35,
@@ -3235,6 +3293,7 @@
       },
       {
         "CritChance": 0.2,
+        "MaxActive": 1,
         "Range": 30,
         "FireRate": 0.75,
         "StatusChance": 0.2,
@@ -3252,80 +3311,89 @@
       },
       {
         "CritChance": 0.2,
+        "StatusChance": 0.2,
         "AttackParentIndex": 2,
         "Range": 4,
         "FireRate": 0.75,
-        "StatusChance": 0.2,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Blast": 293
+          "Cold": 293
         },
         "CritMultiplier": 2.2
       },
       {
         "CritChance": 0.2,
         "StatusChance": 0.2,
+        "Damage": {
+          "Cold": 586
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 4,
         "FireRate": 0.75,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Cold"
+        ],
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "ForcedProcs": [
-          "Cold"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 586
-        },
+        "Detonation": [
+          "Remote",
+          "Timer"
+        ],
         "CritMultiplier": 2.2
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.22,
+        "MaxActive": 1,
         "StatusChance": 0.22,
-        "Range": 30,
-        "FireRate": 0.833,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "ShotSpeed": 35,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "IsSilent": true,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 21.5,
           "Slash": 321.75,
           "Impact": 85.75
         },
+        "Range": 30,
+        "FireRate": 0.833,
+        "ShotSpeed": 35,
+        "IsSilent": true,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.4
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.22,
+        "StatusChance": 0.22,
         "AttackParentIndex": 5,
         "Range": 4,
         "FireRate": 0.833,
-        "StatusChance": 0.22,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -3339,27 +3407,32 @@
         "ChargeTime": 1.192,
         "CritChance": 0.22,
         "StatusChance": 0.22,
+        "Damage": {
+          "Cold": 1170
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 5,
         "Range": 4,
         "FireRate": 0.833,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Cold"
+        ],
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "ForcedProcs": [
-          "Cold"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Cold": 1170
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.4
       },
       {
+        "TickCount": 3,
         "CritChance": 0.2,
         "EffectDuration": 3,
         "FireRate": 0.75,
@@ -3620,6 +3693,7 @@
     "FollowThrough": 0.7
   },
   "Sarofang": {
+    "StancePolarity": "Madurai",
     "SlideAttack": 400,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -3637,7 +3711,9 @@
     ],
     "Name": "Sarofang",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Axe/WolfFrameAxeWeapon",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Heavy Slam Attack with Combo Multiplier of 8x or more to create a vortex that pulls in Lifted enemies. Only 5x Combo Multiplier needed when wielded by Voruna"
+    },
     "Slot": "Melee",
     "WindUp": 1.1,
     "_RetiredDisposition": 1.1,
@@ -3817,6 +3893,7 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Exalted Weapon",
     "HeavyAttack": 3750,
+    "_IgnoreInMasteryCount": true,
     "Image": "DesertWind.png",
     "BlockAngle": 60,
     "Introduced": "32.2.5",
@@ -3825,11 +3902,14 @@
       "Madurai",
       "Vazarin"
     ],
-    "_IgnoreInMasteryCount": true,
-    "InternalName": "/Lotus/Powersuits/Pacifist/PacifistFistPrime",
     "Traits": [
       "Tenno"
     ],
+    "InternalName": "/Lotus/Powersuits/Pacifist/PacifistFistPrime",
+    "UniqueTrait": {
+      "Description": "With his Restraint eroded, Baruuk commands the Desert Wind to deliver powerful radial strikes with his fists and feet. Each moment commanding the storm restores his Restraint.",
+      "Name": "Serene Storm"
+    },
     "Users": [
       "Baruuk Prime"
     ],
@@ -3909,36 +3989,43 @@
     ]
   },
   "Coda Hirudo": {
-    "Traits": [
-      "Infested",
-      "Technocyte Coda"
-    ],
-    "Name": "Coda Hirudo",
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Sparring",
-    "HeavyAttack": 1138,
     "MaxRank": 40,
-    "StancePolarity": "Naramon",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "38.5",
     "Polarities": [
       "Madurai"
     ],
-    "Slot": "Melee",
     "InternalName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaHirudo",
-    "SlideAttack": 350,
-    "SellPrice": 5000,
-    "WindUp": 0.5,
+    "UniqueTrait": {
+      "Description": "Critical Hits have 5% Life Steal and increases maximum Health by 5% for 15s. Stacks up to 25%",
+      "Name": "Invigorated"
+    },
     "_RetiredDisposition": 0.75,
     "Link": "Coda Hirudo",
-    "MeleeRange": 1.25,
     "SweepRadius": 0.25,
+    "ComboDur": 5,
+    "Family": "Hirudo",
+    "Disposition": 1.2,
+    "DefaultUpgrades": [
+      "/Lotus/Weapons/Infested/Melee/InfWFAccompanyingSparring/InfestedKogakeUpgrade"
+    ],
+    "Conclave": true,
+    "MovementSpeed": 0.05,
+    "Class": "Sparring",
+    "HeavyAttack": 1138,
+    "Image": "CodaHirudo.png",
+    "StancePolarity": "Naramon",
+    "WindUp": 0.5,
+    "Traits": [
+      "Infested",
+      "Technocyte Coda"
+    ],
+    "_TooltipAttackDisplay": 1,
     "CompatibilityTags": [
       "SPARRING_STANCE"
     ],
-    "Mastery": 17,
+    "Slot": "Melee",
     "Attacks": [
       {
         "FireRate": 1,
@@ -3999,15 +4086,13 @@
         "CritMultiplier": 3.1
       }
     ],
+    "SlideAttack": 350,
+    "Name": "Coda Hirudo",
+    "SellPrice": 5000,
+    "Mastery": 17,
+    "MeleeRange": 1.25,
     "IsLichWeapon": true,
-    "ComboDur": 5,
-    "Image": "CodaHirudo.png",
-    "Family": "Hirudo",
-    "FollowThrough": 0.9,
-    "Disposition": 1.2,
-    "DefaultUpgrades": [
-      "/Lotus/Weapons/Infested/Melee/InfWFAccompanyingSparring/InfestedKogakeUpgrade"
-    ]
+    "FollowThrough": 0.9
   },
   "Atterax": {
     "Conclave": true,
@@ -4494,6 +4579,7 @@
     "FollowThrough": 0.5
   },
   "Quassus": {
+    "Slot": "Melee",
     "SellPrice": 5000,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -4509,7 +4595,9 @@
     "Polarities": {},
     "StancePolarity": "Naramon",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Warfan/TnBrokenFrameWarfan/TnBrokenFrameWarfanWeapon",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Heavy Attack throws daggers that deal guaranteed Slash Status Effect. The daggers are more accurate when wielded by Xaku"
+    },
     "SlideAttack": 230,
     "WindUp": 0.5,
     "_RetiredDisposition": 1.15,
@@ -4536,22 +4624,25 @@
         "CritMultiplier": 2
       },
       {
-        "ChargeTime": 0.49,
         "CritChance": 0.3,
-        "ForcedProcs": [
-          "Slash"
-        ],
-        "StatusChance": 0.01,
-        "Trigger": "Charge",
-        "ShotSpeed": 46,
+        "Gravity": true,
         "Range": 35,
         "FireRate": 2,
         "Multishot": 12,
-        "IsSilent": true,
         "AttackIndex": 2,
         "AttackName": "First Heavy Attack - Ethereal Daggers",
-        "PunchThrough": 2,
         "ShotType": "Projectile",
+        "CountsAsHeavy": true,
+        "ChargeTime": 0.49,
+        "Trigger": "Charge",
+        "ForcedProcs": [
+          "Slash"
+        ],
+        "ShotSpeed": 46,
+        "IsSilent": true,
+        "Lifetime": 0.8,
+        "PunchThrough": 2,
+        "StatusChance": 0.01,
         "Damage": {
           "Puncture": 76,
           "Slash": 114
@@ -4559,22 +4650,25 @@
         "CritMultiplier": 2
       },
       {
-        "ChargeTime": 0.49,
         "CritChance": 0.3,
-        "ForcedProcs": [
-          "Slash"
-        ],
-        "StatusChance": 0.02,
-        "Trigger": "Charge",
-        "ShotSpeed": 46,
+        "Gravity": true,
         "Range": 35,
         "FireRate": 2,
         "Multishot": 6,
-        "IsSilent": true,
         "AttackIndex": 3,
         "AttackName": "Second Heavy Attack - Ethereal Daggers",
-        "PunchThrough": 2,
         "ShotType": "Projectile",
+        "CountsAsHeavy": true,
+        "ChargeTime": 0.49,
+        "Trigger": "Charge",
+        "ForcedProcs": [
+          "Slash"
+        ],
+        "ShotSpeed": 46,
+        "IsSilent": true,
+        "Lifetime": 0.8,
+        "PunchThrough": 2,
+        "StatusChance": 0.02,
         "Damage": {
           "Puncture": 152,
           "Slash": 228
@@ -4638,9 +4732,10 @@
   },
   "Korrudo": {
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.05,
     "Class": "Sparring",
     "HeavyAttack": 2065,
+    "_TooltipAttackDisplay": 1,
     "SlideAttack": 386,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
@@ -4735,13 +4830,16 @@
     "Class": "Dual Swords",
     "HeavyAttack": 460,
     "SellPrice": 5000,
+    "StancePolarity": "Naramon",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "22.18",
     "SlideAttack": 230,
     "MeleeRange": 2.5,
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/QuillSword/QuillDualSwords",
-    "StancePolarity": "Naramon",
+    "UniqueTrait": {
+      "Description": "+20% Heavy Attack Efficiency when wielded by Khora"
+    },
     "Slot": "Melee",
     "WindUp": 0.7,
     "_RetiredDisposition": 1.1,
@@ -4926,6 +5024,7 @@
       "Tenet"
     ],
     "Name": "Tenet Livia",
+    "SlideAttack": 396,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Two-Handed Nikana",
@@ -4938,7 +5037,9 @@
     "Polarities": {},
     "Slot": "Melee",
     "InternalName": "/Lotus/Weapons/Corpus/Melee/CrpBriefcase2HKatana/CrpBriefcase2HKatana",
-    "SlideAttack": 396,
+    "UniqueTrait": {
+      "Description": "Blocking enemy attack has a 20% chance to increase block angle by 5 degrees. Stacks up to 5 times. Combo Duration paused while holstered"
+    },
     "SellPrice": 5000,
     "WindUp": 0.7,
     "_RetiredDisposition": 0.95,
@@ -5026,6 +5127,7 @@
       "Steel Meridian"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Polearm",
@@ -5040,7 +5142,10 @@
     ],
     "StancePolarity": "Zenurik",
     "InternalName": "/Lotus/Weapons/Syndicates/SteelMeridian/Melee/SMSydon",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Block attacks to store Blind Charges. At 15 charges, a Heavy Attack while blocking will blind nearby enemies. +50% knockdown resistance while equipped",
+      "Name": "Blind Charges"
+    },
     "SlideAttack": 426,
     "WindUp": 0.9,
     "_RetiredDisposition": 1.3,
@@ -5163,11 +5268,12 @@
         "CritMultiplier": 1.7
       },
       {
+        "ComboGain": 5,
         "CritChance": 0.19,
         "Falloff": {
           "EndRange": 49,
           "Reduction": 0.9565,
-          "StartRange": 24
+          "StartRange": 23
         },
         "Range": 300,
         "FireRate": 1,
@@ -5249,6 +5355,7 @@
     "Class": "Exalted Weapon",
     "HeavyAttack": 1250,
     "_IgnoreInMasteryCount": true,
+    "SlideAttack": 750,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "23.0",
@@ -5257,11 +5364,14 @@
       "Naramon",
       "Naramon"
     ],
-    "SlideAttack": 750,
-    "InternalName": "/Lotus/Powersuits/Berserker/BerserkerMelee",
     "Users": [
       "Valkyr"
     ],
+    "InternalName": "/Lotus/Powersuits/Berserker/BerserkerMelee",
+    "UniqueTrait": {
+      "Description": "Valkyr is imbued with energy and becomes a ball of vicious rage, capable of unleashing a torrent of deadly claw attacks on unsuspecting foes.",
+      "Name": "Hysteria"
+    },
     "Traits": [
       "Tenno"
     ],
@@ -5345,12 +5455,13 @@
     ]
   },
   "Nepheri": {
+    "_TooltipAttackDisplay": 1,
+    "SellPrice": 5000,
     "Users": [
       "Archon Amar"
     ],
-    "SellPrice": 5000,
     "Conclave": false,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.05,
     "Class": "Dual Daggers",
     "HeavyAttack": 522,
     "Traits": [
@@ -5394,17 +5505,22 @@
       },
       {
         "CritChance": 0.21,
+        "BodyPunchThrough": true,
+        "IsSilent": false,
+        "ShotSpeed": 100,
         "Range": 20,
         "FireRate": 1,
         "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 2,
-        "AttackName": "Fireballs",
-        "ShotSpeed": 100,
-        "StatusChance": 0.33,
         "Damage": {
           "Heat": 131
         },
+        "AttackIndex": 2,
+        "AttackName": "Fireballs",
+        "Lifetime": 0.2,
+        "StatusChance": 0.33,
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.3
       },
       {
@@ -5461,6 +5577,7 @@
     "CodexSecret": true
   },
   "Kronen Prime": {
+    "StancePolarity": "Madurai",
     "SlideAttack": 424,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -5480,7 +5597,9 @@
     ],
     "Name": "Kronen Prime",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Tonfa/TonfaContestWinnerPrime/TonfaContestWinnerPrimeWeapon",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "+10% Parkour Velocity when wielding this weapon"
+    },
     "Slot": "Melee",
     "WindUp": 0.7,
     "_RetiredDisposition": 0.7,
@@ -5565,6 +5684,7 @@
     "Class": "Exalted Weapon",
     "HeavyAttack": 1250,
     "_IgnoreInMasteryCount": true,
+    "SlideAttack": 750,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "23.0",
@@ -5573,11 +5693,14 @@
       "Naramon",
       "Naramon"
     ],
-    "SlideAttack": 750,
-    "InternalName": "/Lotus/Powersuits/Berserker/BerserkerMeleePrime",
     "Users": [
       "Valkyr Prime"
     ],
+    "InternalName": "/Lotus/Powersuits/Berserker/BerserkerMeleePrime",
+    "UniqueTrait": {
+      "Description": "Valkyr is imbued with energy and becomes a ball of vicious rage, capable of unleashing a torrent of deadly claw attacks on unsuspecting foes.",
+      "Name": "Hysteria"
+    },
     "Traits": [
       "Tenno"
     ],
@@ -5661,11 +5784,12 @@
     ]
   },
   "Ack & Brunt": {
+    "Slot": "Melee",
+    "WindUp": 0.7,
     "Users": [
       "Tyl Regor",
       "Gorth"
     ],
-    "WindUp": 0.7,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Sword and Shield",
@@ -5680,7 +5804,9 @@
     "SlideAttack": 149,
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Grineer/Melee/GrineerTylAxeAndBoar/RegorAxeShield",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Blocking absorbs up to 4 hits of Elemental Damage, and applies 17.5% of that Damage to the next attack"
+    },
     "SellPrice": 5000,
     "IncarnonImage": "Ack&BruntIncarnon.png",
     "_RetiredDisposition": 1.35,
@@ -5996,38 +6122,41 @@
     "FollowThrough": 0.5
   },
   "Sibear": {
-    "Traits": [
-      "Tenno"
-    ],
-    "WindUp": 1.2,
-    "Users": [
-      "Frost Specter"
-    ],
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Hammer",
-    "HeavyAttack": 1620,
-    "MeleeRange": 2.6,
-    "StancePolarity": "Madurai",
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "18.8",
     "Polarities": [
       "Vazarin"
     ],
-    "Slot": "Melee",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Hammer/IceHammer/IceHammer",
-    "SlideAttack": 540,
-    "SellPrice": 5000,
-    "IncarnonImage": "SibearIncarnon.png",
+    "UniqueTrait": {
+      "Description": "Heavy Attack grants +50% Status Chance for 4 seconds"
+    },
     "_RetiredDisposition": 1.35,
     "Link": "Sibear",
-    "Name": "Sibear",
     "SweepRadius": 0.2,
+    "IncarnonDuration": 180,
+    "ComboDur": 5,
+    "Family": "Sibear",
+    "Disposition": 1.2,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Hammer",
+    "HeavyAttack": 1620,
+    "Image": "Sibear.png",
+    "Users": [
+      "Frost Specter"
+    ],
+    "StancePolarity": "Madurai",
+    "IncarnonImage": "SibearIncarnon.png",
+    "Traits": [
+      "Tenno"
+    ],
     "CompatibilityTags": [
       "HAMMERS_STANCE"
     ],
-    "MaxRank": 30,
+    "WindUp": 1.2,
     "Attacks": [
       {
         "FireRate": 1,
@@ -6089,12 +6218,12 @@
         "CritMultiplier": 2
       }
     ],
+    "Slot": "Melee",
+    "Name": "Sibear",
+    "SlideAttack": 540,
     "Mastery": 6,
-    "ComboDur": 5,
-    "IncarnonDuration": 180,
-    "Family": "Sibear",
-    "Image": "Sibear.png",
-    "Disposition": 1.2,
+    "SellPrice": 5000,
+    "MeleeRange": 2.6,
     "FollowThrough": 0.4
   },
   "Dual Skana": {
@@ -6292,15 +6421,7 @@
     "FollowThrough": 0.7
   },
   "Dex Nikana": {
-    "SellPrice": 5000,
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Nikana",
-    "HeavyAttack": 840,
-    "Traits": [
-      "Tenno"
-    ],
-    "MeleeRange": 2.5,
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 55,
     "Introduced": "35.5",
@@ -6308,19 +6429,32 @@
       "Madurai",
       "Naramon"
     ],
-    "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Dex2023Nikana/Dex2023Nikana",
-    "Slot": "Melee",
-    "SlideAttack": 336,
-    "WindUp": 0.5,
+    "UniqueTrait": {
+      "Description": "Melee Combo Multiplier increases for every 11 hits. Max Combo Multiplier is 11x"
+    },
     "_RetiredDisposition": 1.1,
     "Link": "Dex Nikana",
-    "Name": "Dex Nikana",
     "SweepRadius": 0.25,
+    "ComboCap": 11,
+    "Family": "Nikana",
+    "Disposition": 1.2,
+    "CodexSecret": false,
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Nikana",
+    "HeavyAttack": 840,
+    "Image": "DexNikana.png",
+    "StancePolarity": "Madurai",
+    "WindUp": 0.5,
+    "Traits": [
+      "Tenno"
+    ],
+    "ComboStep": 11,
     "CompatibilityTags": [
       "NIKANAS_STANCE"
     ],
-    "MaxRank": 30,
+    "Slot": "Melee",
     "Attacks": [
       {
         "FireRate": 1,
@@ -6381,13 +6515,13 @@
         "CritMultiplier": 2.6
       }
     ],
+    "SlideAttack": 336,
+    "Name": "Dex Nikana",
+    "SellPrice": 5000,
     "Mastery": 8,
-    "ComboDur": 5,
-    "Image": "DexNikana.png",
-    "Family": "Nikana",
+    "MeleeRange": 2.5,
     "FollowThrough": 0.7,
-    "Disposition": 1.2,
-    "CodexSecret": false
+    "ComboDur": 5
   },
   "Stropha": {
     "SlideAttack": 440,
@@ -6432,27 +6566,31 @@
         "CritMultiplier": 2.4
       },
       {
-        "ChargeTime": 0.39,
+        "ComboGain": 4,
         "CritChance": 0.3,
-        "Accuracy": 100,
-        "Trigger": "Charge",
+        "BodyPunchThrough": true,
         "Falloff": {
           "EndRange": 12,
           "Reduction": 0.9857,
           "StartRange": 6
         },
-        "Range": 17,
+        "ExtraHeadshotDmg": -2,
         "FireRate": 1,
-        "StatusChance": 0.14,
-        "IsSilent": false,
         "AttackIndex": 2,
         "AttackName": "Ranged Attack",
-        "ShotSpeed": 120,
         "ShotType": "Projectile",
+        "CritMultiplier": 2.4,
+        "ChargeTime": 0.39,
+        "Accuracy": 100,
+        "Trigger": "Charge",
+        "Lifetime": 0.14,
+        "ShotSpeed": 120,
+        "Range": 17,
+        "StatusChance": 0.14,
+        "IsSilent": false,
         "Damage": {
           "Impact": 700
-        },
-        "CritMultiplier": 2.4
+        }
       },
       {
         "CritChance": 0.3,
@@ -6508,6 +6646,7 @@
     "FollowThrough": 0.5
   },
   "Tonkkatt": {
+    "Slot": "Melee",
     "SellPrice": 5000,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -6525,7 +6664,9 @@
     ],
     "StancePolarity": "Naramon",
     "InternalName": "/Lotus/Weapons/Grineer/Melee/Tonfa/GrnChainSawTonfa/GrnChainSawTonfaWeapon",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Increasing Combo Multiplier grants +4% Heat Damage for 15s. Stacks up to 30 times"
+    },
     "SlideAttack": 330,
     "WindUp": 0.7,
     "_RetiredDisposition": 0.95,
@@ -6700,13 +6841,14 @@
     "FollowThrough": 0.6
   },
   "Prisma Obex": {
+    "_TooltipAttackDisplay": 1,
+    "WindUp": 0.5,
     "Traits": [
       "Prisma",
       "Baro"
     ],
-    "WindUp": 0.5,
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.05,
     "Class": "Sparring",
     "HeavyAttack": 1800,
     "Tradable": 1,
@@ -6853,11 +6995,12 @@
     ]
   },
   "Pulmonars": {
+    "SlideAttack": 580,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Nunchaku",
     "HeavyAttack": 1450,
-    "SlideAttack": 580,
+    "StancePolarity": "Vazarin",
     "Traits": [
       "Infested"
     ],
@@ -6870,7 +7013,9 @@
     ],
     "Name": "Pulmonars",
     "InternalName": "/Lotus/Weapons/Infested/Melee/Nunchaku/InfNunchuck/InfNunchuck",
-    "StancePolarity": "Vazarin",
+    "UniqueTrait": {
+      "Description": "Innate 9 second Combo Duration"
+    },
     "Slot": "Melee",
     "WindUp": 0.5,
     "_RetiredDisposition": 1.2,
@@ -6949,6 +7094,7 @@
     "FollowThrough": 0.5
   },
   "Venato": {
+    "Slot": "Melee",
     "SellPrice": 5000,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -6965,7 +7111,9 @@
     "Polarities": {},
     "StancePolarity": "Zenurik",
     "InternalName": "/Lotus/Weapons/Sentients/SentJointedScythe/SentJointedScytheWeapon",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "+50% Additional Combo Count Chance when wielded by Caliban"
+    },
     "SlideAttack": 440,
     "WindUp": 1,
     "_RetiredDisposition": 1.3,
@@ -7047,6 +7195,7 @@
     ]
   },
   "Kestrel Prime": {
+    "StancePolarity": "Naramon",
     "SlideAttack": 420,
     "Conclave": true,
     "_TooltipAttackDisplay": 7,
@@ -7062,11 +7211,14 @@
     "Introduced": "41",
     "Polarities": [
       "Madurai",
+      "Madurai",
       "Naramon"
     ],
     "Name": "Kestrel Prime",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Glaives/PrimeKestrel/PrimeKestrel",
-    "StancePolarity": "Naramon",
+    "UniqueTrait": {
+      "Description": "Can bounce up to 8 times."
+    },
     "Slot": "Melee",
     "WindUp": 1.2,
     "_RetiredDisposition": 0.85,
@@ -7094,35 +7246,38 @@
       },
       {
         "CritChance": 0.22,
+        "MaxActive": 1,
         "StatusChance": 0.4,
-        "Range": 30,
-        "FireRate": 1,
-        "ForcedProcs": [
-          "Ragdoll"
-        ],
-        "ShotSpeed": 30,
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "IsSilent": true,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 23,
           "Slash": 23,
           "Impact": 184
         },
+        "Range": 30,
+        "FireRate": 1,
+        "ShotSpeed": 30,
+        "IsSilent": true,
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "ForcedProcs": [
+          "Ragdoll"
+        ],
+        "ShotType": "Thrown",
+        "Bounces": 8,
         "CritMultiplier": 2.1
       },
       {
         "CritChance": 0.22,
+        "StatusChance": 0.4,
         "AttackParentIndex": 2,
         "Range": 3.6,
         "FireRate": 1,
-        "StatusChance": 0.4,
         "Falloff": {
           "EndRange": 3.6,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -7135,60 +7290,67 @@
       {
         "CritChance": 0.12,
         "StatusChance": 0.4,
+        "Damage": {
+          "Blast": 630
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 3.6,
         "FireRate": 1,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "Falloff": {
           "EndRange": 3.6,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 630
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.1
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.24,
         "StatusChance": 0.4,
-        "ForcedProcs": [
-          "Ragdoll"
-        ],
-        "Range": 30,
-        "FireRate": 1,
-        "ShotSpeed": 40,
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "PunchThrough": 1,
-        "ShotType": "Thrown",
+        "MaxActive": 1,
         "Damage": {
           "Puncture": 46,
           "Slash": 46,
           "Impact": 368
         },
+        "ShotSpeed": 40,
+        "Range": 30,
+        "FireRate": 1,
+        "ForcedProcs": [
+          "Ragdoll"
+        ],
+        "IsSilent": true,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "PunchThrough": 1,
+        "ShotType": "Thrown",
+        "Bounces": 8,
         "CritMultiplier": 2.2
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.24,
+        "StatusChance": 0.4,
         "AttackParentIndex": 5,
         "Range": 4,
         "FireRate": 1,
-        "StatusChance": 0.4,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -7202,24 +7364,28 @@
         "ChargeTime": 1.192,
         "CritChance": 0.24,
         "StatusChance": 0.4,
+        "Damage": {
+          "Blast": 1260
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 5,
         "Range": 4,
         "FireRate": 1,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 1260
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.2
       },
       {
@@ -7245,7 +7411,7 @@
         "CritMultiplier": 2.2
       },
       {
-        "CritChance": 0.1,
+        "CritChance": 0.2,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.3,
@@ -7264,7 +7430,7 @@
         "Damage": {
           "Magnetic": 630
         },
-        "CritMultiplier": 2
+        "CritMultiplier": 2.2
       }
     ],
     "MaxRank": 30,
@@ -7276,6 +7442,7 @@
     "FollowThrough": 0.7
   },
   "Coda Caustacyst": {
+    "Slot": "Melee",
     "SellPrice": 5000,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -7294,7 +7461,9 @@
     ],
     "StancePolarity": "Zenurik",
     "InternalName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaCaustacyst/CodaCaustacyst",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Heavy attacks throw a wave of bile that applies Corrosive Damage, faster than the standard Caustacyst."
+    },
     "SlideAttack": 570,
     "WindUp": 1,
     "_RetiredDisposition": 0.85,
@@ -7419,6 +7588,7 @@
     "FollowThrough": 0.6
   },
   "Secura Lecta": {
+    "StancePolarity": "Vazarin",
     "SlideAttack": 352,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -7437,7 +7607,9 @@
     ],
     "Name": "Secura Lecta",
     "InternalName": "/Lotus/Weapons/Syndicates/PerrinSequence/Melee/PSLecta",
-    "StancePolarity": "Vazarin",
+    "UniqueTrait": {
+      "Description": "Enemies killed drop up to 4x more Credits, scaling with Mastery Rank"
+    },
     "Slot": "Melee",
     "WindUp": 0.4,
     "_RetiredDisposition": 1.2,
@@ -7522,6 +7694,7 @@
       "Tenet"
     ],
     "Name": "Tenet Grigori",
+    "SlideAttack": 456,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Scythe",
@@ -7536,7 +7709,9 @@
     ],
     "Slot": "Melee",
     "InternalName": "/Lotus/Weapons/Corpus/Melee/CrpBriefcaseScythe/CrpBriefcaseScythe",
-    "SlideAttack": 456,
+    "UniqueTrait": {
+      "Description": "Heavy Slide Attack releases an energy disk that ricochets and travels further based on Combo Multiplier. Combo Duration paused while holstered"
+    },
     "SellPrice": 5000,
     "WindUp": 1,
     "_RetiredDisposition": 0.95,
@@ -7565,20 +7740,24 @@
       {
         "ChargeTime": 1,
         "CritChance": 0.24,
+        "BodyPunchThrough": true,
         "Trigger": "Charge",
+        "StatusChance": 0.38,
         "Range": 10,
         "FireRate": 1,
-        "StatusChance": 0.38,
         "IsSilent": true,
+        "ShotSpeed": 1,
         "AttackIndex": 2,
         "AttackName": "Energy Disk",
-        "ShotSpeed": 1,
-        "ShotType": "Projectile",
         "Damage": {
           "Puncture": 1360,
           "Slash": 1360,
           "Impact": 1360
         },
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.6
       },
       {
@@ -7730,11 +7909,12 @@
     "FollowThrough": 0.9
   },
   "Azothane": {
+    "SlideAttack": 340,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Two-Handed Nikana",
     "HeavyAttack": 1020,
-    "SlideAttack": 340,
+    "StancePolarity": "Madurai",
     "Traits": [
       "Duviri"
     ],
@@ -7747,7 +7927,9 @@
     ],
     "Name": "Azothane",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/DaxDuviriTwoHandedKatana/DaxDuviriTwoHandedKatanaWeapon",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Melee attacks while Blocking release a shockwave dealing 85 Heat Damage in a 10m radius, staggering enemies"
+    },
     "Slot": "Melee",
     "WindUp": 0.7,
     "_RetiredDisposition": 1.1,
@@ -7831,6 +8013,7 @@
       "Tenet"
     ],
     "Name": "Tenet Exec",
+    "SlideAttack": 380,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Heavy Blade",
@@ -7843,7 +8026,9 @@
     "Polarities": {},
     "Slot": "Melee",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/CrpBigSlash/CrpBigSlash",
-    "SlideAttack": 380,
+    "UniqueTrait": {
+      "Description": "Slam Attacks release three explosions in a 15m line. Heavy Slam Attacks release three explosions in a wide forward angle"
+    },
     "SellPrice": 5000,
     "WindUp": 1.1,
     "_RetiredDisposition": 0.8,
@@ -8028,6 +8213,7 @@
       "Tenet"
     ],
     "Name": "Tenet Agendus",
+    "SlideAttack": 260,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Sword and Shield",
@@ -8040,7 +8226,9 @@
     "Polarities": {},
     "Slot": "Melee",
     "InternalName": "/Lotus/Weapons/Corpus/Melee/ShieldAndSword/CrpHammerShield/CrpHammerShield",
-    "SlideAttack": 260,
+    "UniqueTrait": {
+      "Description": "Heavy Attack shoots a projectile that travels 40m through enemies"
+    },
     "SellPrice": 5000,
     "WindUp": 1,
     "_RetiredDisposition": 0.9,
@@ -8068,6 +8256,8 @@
       {
         "ChargeTime": 0.995,
         "CritChance": 0.24,
+        "BodyPunchThrough": true,
+        "StatusChance": 0.28,
         "Trigger": "Charge",
         "Falloff": {
           "EndRange": 20,
@@ -8076,11 +8266,11 @@
         },
         "Range": 40,
         "FireRate": 1,
-        "StatusChance": 0.28,
         "IsSilent": true,
+        "ShotSpeed": 80,
         "AttackIndex": 2,
         "AttackName": "Energy Disk",
-        "ShotSpeed": 80,
+        "Lifetime": 0.5,
         "ShotType": "Projectile",
         "Damage": {
           "Electricity": 2880
@@ -8243,8 +8433,9 @@
     "FollowThrough": 0.5
   },
   "Cobra & Crane Prime": {
-    "Users": {},
+    "StancePolarity": "Madurai",
     "SlideAttack": 300,
+    "Users": {},
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Sword and Shield",
@@ -8262,7 +8453,9 @@
     ],
     "Name": "Cobra & Crane Prime",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/PrimeCobraAndCrane/PrimeCobraAndCraneWeapon",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Aerial attacks throw shield, knocking down enemies. Sword's first strike causes enemies to sleep for 2 seconds when wielded by Baruuk"
+    },
     "Slot": "Melee",
     "WindUp": 0.7,
     "_RetiredDisposition": 1.2,
@@ -8650,6 +8843,7 @@
       "Arbiters of Hexis"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Tonfa",
@@ -8664,7 +8858,9 @@
     ],
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Syndicates/ArbitersOfHexis/Melee/AHBoltace",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "+20% Parkour Velocity while equipped. Slide Attacks pull and stagger nearby enemies within 14m, and the next Slide Attack will Lift nearby enemies"
+    },
     "SlideAttack": 420,
     "WindUp": 0.7,
     "_RetiredDisposition": 1.1,
@@ -8768,6 +8964,7 @@
       "Vaulted"
     ],
     "SlideAttack": 318,
+    "StancePolarity": "Madurai",
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Sword and Shield",
@@ -8784,7 +8981,9 @@
     ],
     "Name": "Silva & Aegis Prime",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/PrimeSilvaAegis/PrimeSilvaAegis",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Blocking absorbs a charge that increase Critical Chance and Status Chance of next hit by +15%. Stacks up to 4 times"
+    },
     "Slot": "Melee",
     "WindUp": 0.7,
     "_RetiredDisposition": 1.05,
@@ -8862,11 +9061,12 @@
     "FollowThrough": 0.6
   },
   "Keratinos": {
+    "SlideAttack": 732,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Claws",
     "HeavyAttack": 1708,
-    "SlideAttack": 732,
+    "StancePolarity": "Madurai",
     "Traits": [
       "Infested"
     ],
@@ -8876,7 +9076,9 @@
     "Polarities": {},
     "Name": "Keratinos",
     "InternalName": "/Lotus/Weapons/Infested/Melee/InfTransformClaw/InfTransformClawsWeapon",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Heavy Attack with 12x Combo Multiplier to grant +2.8m Range to all Melee attacks for 180 seconds"
+    },
     "Slot": "Melee",
     "WindUp": 0.8,
     "_RetiredDisposition": 1.05,
@@ -8961,6 +9163,7 @@
       "Prime"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Two-Handed Nikana",
@@ -8976,7 +9179,10 @@
     ],
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeTatsu/PrimeTatsuWeapon",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Melee kills produce up to 5 charges that release on slide attack, homing and stunning enemies with Radiation Damage. Can store up to 9 charges when wielded by Revenant",
+      "Name": "Soul Swarm"
+    },
     "SlideAttack": 460,
     "WindUp": 0.7,
     "_RetiredDisposition": 0.9,
@@ -9006,18 +9212,21 @@
       {
         "CritChance": 0.11,
         "StatusChance": 0.23,
-        "FireRate": 1.17,
         "ForcedProcs": [
           "Stun"
         ],
+        "FireRate": 1.17,
         "ShotSpeed": 20,
+        "Damage": {
+          "Radiation": 96
+        },
         "AttackIndex": 2,
         "AttackName": "Soul Swarm Projectile",
         "IsSilent": true,
         "ShotType": "Projectile",
-        "Damage": {
-          "Radiation": 96
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.9
       },
       {
@@ -9076,6 +9285,7 @@
     ]
   },
   "Dual Zoren Prime": {
+    "StancePolarity": "Zenurik",
     "SlideAttack": 280,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -9095,7 +9305,9 @@
     ],
     "Name": "Dual Zoren Prime",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Axe/PrimeZoren/PrimeZorenAxeWeapon",
-    "StancePolarity": "Zenurik",
+    "UniqueTrait": {
+      "Description": "Airborne Melee Slide Attack will boost movement speed, landing cancels the effect"
+    },
     "Slot": "Melee",
     "WindUp": 0.7,
     "_RetiredDisposition": 0.95,
@@ -9175,6 +9387,7 @@
     "FollowThrough": 0.5
   },
   "Sarofang Prime": {
+    "StancePolarity": "Madurai",
     "SlideAttack": 440,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -9192,7 +9405,9 @@
     ],
     "Name": "Sarofang Prime",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Axe/PrimeVorunaAxeWeapon",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Heavy Slam Attack with Combo Multiplier of 8x or more to create a vortex that pulls in Lifted enemies. Only 5x Combo Multiplier needed when wielded by Voruna"
+    },
     "Slot": "Melee",
     "WindUp": 1.1,
     "_RetiredDisposition": 0.75,
@@ -9370,6 +9585,7 @@
     "FollowThrough": 0.5
   },
   "Tatsu": {
+    "Slot": "Melee",
     "SellPrice": 5000,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -9385,7 +9601,10 @@
     "Polarities": {},
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/TnTwoHandedKatana/TnTwoHandedKatana",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Melee kills produce up to 5 charges that release on slide attack, homing and stunning enemies with Radiation Damage. Can store up to 9 charges when wielded by Revenant",
+      "Name": "Soul Swarm"
+    },
     "SlideAttack": 428,
     "WindUp": 0.7,
     "_RetiredDisposition": 1.05,
@@ -9415,18 +9634,21 @@
       {
         "CritChance": 0.11,
         "StatusChance": 0.23,
-        "FireRate": 1,
         "ForcedProcs": [
           "Stun"
         ],
+        "FireRate": 1,
         "ShotSpeed": 20,
+        "Damage": {
+          "Radiation": 96
+        },
         "AttackIndex": 2,
         "AttackName": "Soul Swarm Projectile",
         "IsSilent": true,
         "ShotType": "Projectile",
-        "Damage": {
-          "Radiation": 96
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.9
       },
       {
@@ -9485,6 +9707,7 @@
     ]
   },
   "Tak & Lug": {
+    "Slot": "Melee",
     "SellPrice": 5000,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -9502,7 +9725,9 @@
     ],
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/MortiforShieldAndSword/MortiforShieldAndSword",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Heavy Attack hits in a wide area, inflicting Blast Status Effect"
+    },
     "SlideAttack": 197,
     "WindUp": 0.7,
     "_RetiredDisposition": 1.05,
@@ -9581,12 +9806,13 @@
     "CodexSecret": true
   },
   "Ceramic Dagger": {
+    "_TooltipAttackDisplay": 1,
+    "WindUp": 0.4,
     "Traits": [
       "Tenno"
     ],
-    "WindUp": 0.4,
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.1,
     "Class": "Dagger",
     "HeavyAttack": 280,
     "MeleeRange": 1.8,
@@ -9812,37 +10038,38 @@
     "FollowThrough": 0.5
   },
   "Synoid Heliocor": {
-    "StancePolarity": "Madurai",
-    "SellPrice": 5000,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Hammer",
-    "HeavyAttack": 1680,
     "Traits": [
       "Syndicate",
       "Cephalon Suda"
     ],
+    "Name": "Synoid Heliocor",
+    "Slot": "Melee",
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Hammer",
+    "HeavyAttack": 1680,
     "Tradable": 1,
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "Update: The Silver Grove 2.0",
     "SlideAttack": 560,
-    "MeleeRange": 2.6,
+    "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Syndicates/CephalonSuda/Melee/CSHeliocor",
     "UniqueTrait": {
       "Description": "Fatal strikes with this weapon perform a Codex Scan. Enemies killed by Heavy Attacks are recomposed as spectral allies for 30 seconds if their Codex entry is completed",
       "Name": "Suda Specter"
     },
-    "Slot": "Melee",
+    "SellPrice": 5000,
     "WindUp": 1.2,
     "_RetiredDisposition": 1.35,
     "Link": "Synoid Heliocor",
-    "Name": "Synoid Heliocor",
+    "MeleeRange": 2.6,
     "SweepRadius": 0.2,
     "CompatibilityTags": [
       "HAMMERS_STANCE"
     ],
-    "MaxRank": 30,
+    "Mastery": 11,
     "Attacks": [
       {
         "FireRate": 1.08,
@@ -9903,7 +10130,7 @@
         "CritMultiplier": 2
       }
     ],
-    "Mastery": 11,
+    "InitialCombo": 20,
     "ComboDur": 5,
     "Image": "SynoidHeliocor.png",
     "Family": "Heliocor",
@@ -9914,11 +10141,12 @@
     ]
   },
   "Harmony": {
+    "SlideAttack": 480,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Scythe",
     "HeavyAttack": 1440,
-    "SlideAttack": 480,
+    "StancePolarity": "Naramon",
     "Traits": [
       "Tenno"
     ],
@@ -9931,7 +10159,10 @@
     ],
     "Name": "Harmony",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Scythe/TnChoirScythe/TnChoirScythe",
-    "StancePolarity": "Naramon",
+    "UniqueTrait": {
+      "Description": "Heavy Attacks condense all Status Effects that deal damage over time into a single instance. Heavy Attack kills activate Harmonic Resonance, a buff that increases Status Duration by 30% for allies.",
+      "Name": "Harmonic Resonance"
+    },
     "Slot": "Melee",
     "WindUp": 1,
     "_RetiredDisposition": 0.6,
@@ -10010,6 +10241,7 @@
     "FollowThrough": 0.6
   },
   "Coda Mire": {
+    "Slot": "Melee",
     "SellPrice": 5000,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -10028,7 +10260,9 @@
     ],
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaMire",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Slam Attacks apply Toxin Status Effect."
+    },
     "SlideAttack": 235,
     "WindUp": 0.6,
     "_RetiredDisposition": 0.75,
@@ -10111,37 +10345,40 @@
     "FollowThrough": 0.6
   },
   "Ruvox": {
-    "SweepRadius": 0.25,
-    "MeleeRange": 1.25,
-    "Traits": [
-      "Incarnon",
-      "Entrati"
-    ],
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Fist",
-    "HeavyAttack": 850,
-    "StancePolarity": "Vazarin",
-    "Slot": "Melee",
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "35.5",
     "Polarities": [
       "Naramon"
     ],
-    "SlideAttack": 510,
     "InternalName": "/Lotus/Weapons/Thanotech/EntFistIncarnon/EntFistIncarnon",
-    "SellPrice": 5000,
-    "Name": "Ruvox",
-    "WindUp": 0.6,
+    "UniqueTrait": {
+      "Description": "Heavy Attack with 6x or more Combo Multiplier to transform weapon into Incarnon Form. Increases Range and converts all Impact Damage to Puncture at the cost of Max Attack Speed. In Incarnon Form, Heavy Slam attacks impale nearby enemies for 1s per Combo Multiplier."
+    },
     "_RetiredDisposition": 0.9,
     "Link": "Ruvox",
-    "MaxRank": 30,
     "ExilusPolarity": "Madurai",
+    "IncarnonDuration": 90,
+    "ComboDur": 5,
+    "Family": "Ruvox",
+    "Disposition": 1.2,
+    "CodexSecret": false,
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Fist",
+    "HeavyAttack": 850,
+    "Image": "Ruvox.png",
+    "StancePolarity": "Vazarin",
+    "WindUp": 0.6,
+    "Traits": [
+      "Incarnon",
+      "Entrati"
+    ],
     "CompatibilityTags": [
       "FIST_STANCE"
     ],
-    "Mastery": 14,
+    "SweepRadius": 0.25,
     "Attacks": [
       {
         "CritChance": 0.26,
@@ -10201,18 +10438,19 @@
         "CritMultiplier": 2.2
       }
     ],
-    "IncarnonDuration": 90,
-    "ComboDur": 5,
-    "Image": "Ruvox.png",
-    "Family": "Ruvox",
-    "FollowThrough": 0.9,
-    "Disposition": 1.2,
-    "CodexSecret": false
+    "Slot": "Melee",
+    "Name": "Ruvox",
+    "SlideAttack": 510,
+    "Mastery": 14,
+    "SellPrice": 5000,
+    "MeleeRange": 1.25,
+    "FollowThrough": 0.9
   },
   "Heat Dagger": {
+    "_TooltipAttackDisplay": 1,
     "SlideAttack": 416,
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.1,
     "Class": "Dagger",
     "HeavyAttack": 416,
     "Users": [
@@ -10311,11 +10549,12 @@
     "FollowThrough": 0.9
   },
   "Gazal Machete": {
+    "SlideAttack": 356,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Machete",
     "HeavyAttack": 1068,
-    "SlideAttack": 356,
+    "StancePolarity": "Zenurik",
     "Traits": [
       "Tenno"
     ],
@@ -10327,7 +10566,9 @@
     ],
     "Name": "Gazal Machete",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/PersianMachete/DjinnMachete",
-    "StancePolarity": "Zenurik",
+    "UniqueTrait": {
+      "Description": "Kills adds 50 Corrosive Damage to the next cast of Fatal Attraction by a Djinn Sentinel, up to 500 Damage. On Fatal Attraction activation, gains +25% Corrosive Damage for 30 seconds"
+    },
     "Slot": "Melee",
     "WindUp": 0.7,
     "_RetiredDisposition": 1.4,
@@ -10506,14 +10747,16 @@
     "FollowThrough": 0.6
   },
   "Ether Daggers": {
-    "SlideAttack": 448,
-    "Conclave": true,
     "_TooltipAttackDisplay": 1,
-    "Class": "Dual Daggers",
-    "HeavyAttack": 448,
+    "SlideAttack": 448,
     "Users": [
       "Nova Specter"
     ],
+    "Conclave": true,
+    "MovementSpeed": 0.05,
+    "Class": "Dual Daggers",
+    "HeavyAttack": 448,
+    "StancePolarity": "Zenurik",
     "Traits": [
       "Tenno"
     ],
@@ -10525,7 +10768,9 @@
     ],
     "Name": "Ether Daggers",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/DualDagger/DualEtherDagger",
-    "StancePolarity": "Zenurik",
+    "UniqueTrait": {
+      "Description": "Stealth Damage multiplier increased to 900%"
+    },
     "Slot": "Melee",
     "WindUp": 0.5,
     "_RetiredDisposition": 1.49,
@@ -10891,11 +11136,12 @@
     "FollowThrough": 0.6
   },
   "Syam": {
+    "SlideAttack": 540,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Nikana",
     "HeavyAttack": 1350,
-    "SlideAttack": 540,
+    "StancePolarity": "Madurai",
     "Traits": [
       "Duviri"
     ],
@@ -10908,7 +11154,9 @@
     ],
     "Name": "Syam",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/DaxDuviriKatana/DaxDuviriKatanaWeapon",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Heavy Attack launches shockwaves dealing Heat Damage in a straight line"
+    },
     "Slot": "Melee",
     "WindUp": 0.5,
     "_RetiredDisposition": 0.75,
@@ -10935,31 +11183,39 @@
       },
       {
         "CritChance": 0.22,
-        "FireRate": 1,
+        "BodyPunchThrough": true,
         "StatusChance": 0.34,
+        "FireRate": 1,
         "ForcedProcs": [
           "Impact"
         ],
+        "Damage": {
+          "Heat": 500
+        },
         "AttackIndex": 2,
         "AttackName": "First Shockwave",
         "IsSilent": true,
         "ShotType": "Projectile",
-        "Damage": {
-          "Heat": 500
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2
       },
       {
         "CritChance": 0.22,
+        "BodyPunchThrough": true,
         "FireRate": 1,
         "StatusChance": 0.34,
+        "IsSilent": true,
         "AttackIndex": 3,
         "AttackName": "Second Shockwave",
-        "IsSilent": true,
-        "ShotType": "Projectile",
         "Damage": {
           "Heat": 1500
         },
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2
       },
       {
@@ -11021,6 +11277,7 @@
     "Class": "Whip",
     "HeavyAttack": 756,
     "SlideAttack": 336,
+    "StancePolarity": "Zenurik",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 45,
     "Introduced": "39",
@@ -11029,7 +11286,9 @@
     ],
     "Name": "Spinnerex",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Whips/SpiderWhip/SpiderWhipWeapon",
-    "StancePolarity": "Zenurik",
+    "UniqueTrait": {
+      "Description": "On death, enemies have a 10% chance to burst for each stack of Toxin Status Effect applied to them, spreading Toxin Damage."
+    },
     "Slot": "Melee",
     "WindUp": 0.4,
     "_RetiredDisposition": 0.85,
@@ -11108,10 +11367,11 @@
   },
   "Slaytra": {
     "SellPrice": 5000,
-    "Conclave": false,
     "Users": [
       "Kahl-175"
     ],
+    "Conclave": false,
+    "Slot": "Melee",
     "Class": "Machete",
     "HeavyAttack": 1998,
     "Traits": [
@@ -11127,7 +11387,9 @@
     ],
     "StancePolarity": "Zenurik",
     "InternalName": "/Lotus/Weapons/Grineer/Melee/GrnSharbola/GrnSharbolaWeapon",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Slash Status Effects inflicted by Melee have +100% Status Duration"
+    },
     "SlideAttack": 666,
     "WindUp": 0.7,
     "_RetiredDisposition": 1.05,
@@ -11310,6 +11572,7 @@
     "FollowThrough": 0.8
   },
   "Skiajati": {
+    "Slot": "Melee",
     "Name": "Skiajati",
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -11328,7 +11591,9 @@
     ],
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/UmbraKatana/UmbraKatana",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Finishers turn the wielder invisible for 5 seconds"
+    },
     "SlideAttack": 350,
     "WindUp": 0.5,
     "_RetiredDisposition": 0.9,
@@ -11512,14 +11777,15 @@
     "CodexSecret": true
   },
   "Broken Scepter": {
+    "SlideAttack": 179,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Staff",
     "HeavyAttack": 895,
-    "SlideAttack": 179,
     "Users": [
       "Grineer Queens"
     ],
+    "StancePolarity": "Unairu",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "19.0",
@@ -11528,7 +11794,9 @@
     ],
     "Name": "Broken Scepter",
     "InternalName": "/Lotus/Weapons/Grineer/Melee/GrnQueenSceptre/GrnQueenSceptreWeapon",
-    "StancePolarity": "Unairu",
+    "UniqueTrait": {
+      "Description": "Interact with fallen enemies to extract a Health Orb from organic enemies, or Energy Orb from robotic enemies"
+    },
     "Slot": "Melee",
     "WindUp": 0.5,
     "_RetiredDisposition": 1.4,
@@ -11708,6 +11976,7 @@
     "Class": "Sword and Shield",
     "HeavyAttack": 490,
     "Slot": "Melee",
+    "Name": "Silva & Aegis",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 70,
     "Introduced": "14.0",
@@ -11716,7 +11985,9 @@
       "Tenno"
     ],
     "InternalName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/MeleeContestWinnerOne/TennoSwordShield",
-    "Name": "Silva & Aegis",
+    "UniqueTrait": {
+      "Description": "Blocking absorbs a charge that increase Critical Chance and Status Chance of next hit by +15%. Stacks up to 4 times"
+    },
     "StancePolarity": "Madurai",
     "WindUp": 0.7,
     "_RetiredDisposition": 1.15,
@@ -11992,15 +12263,16 @@
     "FollowThrough": 0.7
   },
   "Jat Kittag": {
+    "Users": [
+      "Bailiff",
+      "Vay Molta"
+    ],
     "SlideAttack": 400,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Hammer",
     "HeavyAttack": 1200,
-    "Users": [
-      "Bailiff",
-      "Vay Molta"
-    ],
+    "StancePolarity": "Madurai",
     "Traits": [
       "Grineer"
     ],
@@ -12013,7 +12285,9 @@
     ],
     "Name": "Jat Kittag",
     "InternalName": "/Lotus/Weapons/Grineer/Melee/GrineerJetPoweredPolearm/GrineerJetPolearm",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Slam attacks deal Blast Damage and launch enemies"
+    },
     "Slot": "Melee",
     "WindUp": 1.2,
     "_RetiredDisposition": 1.35,
@@ -12302,15 +12576,19 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Exalted Weapon",
     "HeavyAttack": 2000,
+    "_IgnoreInMasteryCount": true,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "30",
     "SlideAttack": 500,
-    "_IgnoreInMasteryCount": true,
-    "InternalName": "/Lotus/Powersuits/Wraith/ReaperMeleeWeapon",
     "Traits": [
       "Tenno"
     ],
+    "InternalName": "/Lotus/Powersuits/Wraith/ReaperMeleeWeapon",
+    "UniqueTrait": {
+      "Description": "When the Death Well fills, Sevagoth's Shadow form is ready to be released. Tear the enemy asunder with a collection of melee-focused abilities.",
+      "Name": "Ravenous Wraith"
+    },
     "Users": [
       "Sevagoth's Shadow"
     ],
@@ -12394,20 +12672,7 @@
     ]
   },
   "Shattered Lash Prime": {
-    "SlideAttack": 1000,
-    "HeavySlamAttack": 1500,
-    "_IgnoreInMasteryCount": true,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Exalted Weapon",
-    "HeavyAttack": 2250,
-    "Users": [
-      "Gara Prime"
-    ],
-    "Traits": [
-      "Tenno",
-      "Prime"
-    ],
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 90,
     "Introduced": "38.5",
@@ -12415,15 +12680,34 @@
       "Naramon",
       "Madurai"
     ],
-    "Name": "Shattered Lash Prime",
     "InternalName": "/Lotus/Powersuits/Glass/GaraShankWeaponPrime",
-    "StancePolarity": "Zenurik",
-    "Slot": "Melee",
-    "WindUp": 0.4,
-    "HeavySlamRadius": 0,
+    "UniqueTrait": {
+      "Description": "Lash out with stream of shattered glass, or hold for an arcing strike. Stats are boosted by the equipped mods on Shattered Lash.",
+      "Name": "Shattered Lash"
+    },
     "Link": "Shattered Lash (Weapon)",
-    "SlamAttack": 1500,
     "SweepRadius": 0.25,
+    "ComboDur": 5,
+    "Family": "Shattered Lash",
+    "DefaultUpgrades": [
+      "Shattered Lash"
+    ],
+    "HeavySlamAttack": 1500,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Exalted Weapon",
+    "HeavyAttack": 2250,
+    "Image": "ShatteredLash130xWhite.png",
+    "Users": [
+      "Gara Prime"
+    ],
+    "StancePolarity": "Zenurik",
+    "WindUp": 0.4,
+    "Traits": [
+      "Tenno",
+      "Prime"
+    ],
+    "_IgnoreInMasteryCount": true,
     "CompatibilityTags": [
       "POWER_WEAPON",
       "POWER_WEAPON_LITE",
@@ -12431,7 +12715,7 @@
       "NO_SLIDE",
       "NO_ATTACK_SPEED"
     ],
-    "MeleeRange": 12,
+    "Slot": "Melee",
     "Attacks": [
       {
         "CritChance": 0.2,
@@ -12459,15 +12743,13 @@
         "CritMultiplier": 2
       }
     ],
-    "MaxRank": 30,
-    "ComboDur": 5,
-    "Image": "ShatteredLash130xWhite.png",
-    "Family": "Shattered Lash",
+    "SlideAttack": 1000,
+    "Name": "Shattered Lash Prime",
+    "MeleeRange": 12,
+    "SlamAttack": 1500,
     "SlamRadius": 0,
-    "FollowThrough": 0.5,
-    "DefaultUpgrades": [
-      "Shattered Lash"
-    ]
+    "HeavySlamRadius": 0,
+    "FollowThrough": 0.5
   },
   "Coda Motovore": {
     "Traits": [
@@ -12475,6 +12757,7 @@
       "Technocyte Coda"
     ],
     "Name": "Coda Motovore",
+    "SlideAttack": 500,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Hammer",
@@ -12489,7 +12772,9 @@
     ],
     "Slot": "Melee",
     "InternalName": "/Lotus/Weapons/Infested/InfestedLich/Melee/InfestedHammer/InfLichHammerWeapon",
-    "SlideAttack": 500,
+    "UniqueTrait": {
+      "Description": "Receives 6x physical damage from mods and a different bonus based on the prevalent physical damage type. Impact has +40% Attack Speed, Puncture has +1.5m Range, and Slash has +100% Status Chance."
+    },
     "SellPrice": 5000,
     "WindUp": 1.2,
     "_RetiredDisposition": 0.8,
@@ -12579,13 +12864,16 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Sword and Shield",
     "HeavyAttack": 1480,
+    "Slot": "Melee",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 70,
     "Introduced": "24.2",
     "SlideAttack": 296,
-    "Slot": "Melee",
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/PacifistShieldAndSword/PacifistShieldSword",
     "Name": "Cobra & Crane",
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/PacifistShieldAndSword/PacifistShieldSword",
+    "UniqueTrait": {
+      "Description": "Aerial attacks throw shield, knocking down enemies. Sword's first strike causes enemies to sleep for 2 seconds when wielded by Baruuk"
+    },
     "StancePolarity": "Madurai",
     "WindUp": 0.7,
     "_RetiredDisposition": 1.35,
@@ -12712,13 +13000,17 @@
         "CritChance": 0.3,
         "Range": 35,
         "FireRate": 1,
-        "AttackIndex": 2,
-        "AttackName": "Energy Wave",
         "IsSilent": false,
-        "StatusChance": 0.21,
         "Damage": {
           "Toxin": 213
         },
+        "AttackIndex": 2,
+        "AttackName": "Energy Wave",
+        "Lifetime": 1.3,
+        "StatusChance": 0.21,
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.5
       },
       {
@@ -12883,11 +13175,12 @@
     "FollowThrough": 0.5
   },
   "Vitrica": {
+    "SlideAttack": 666,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Heavy Blade",
     "HeavyAttack": 1998,
-    "SlideAttack": 666,
+    "StancePolarity": "Vazarin",
     "Traits": [
       "Orokin"
     ],
@@ -12900,7 +13193,9 @@
     ],
     "Name": "Vitrica",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/NWIIIOrokinSword/NWOrokinSword",
-    "StancePolarity": "Vazarin",
+    "UniqueTrait": {
+      "Description": "Aerial Attack during Aim Glide launches projectile that glasses enemies for 7 seconds. Slam Attacks fires projectile that shatters glassed enemies. Innate 10 second Combo Duration"
+    },
     "Slot": "Melee",
     "WindUp": 1.1,
     "_RetiredDisposition": 1.1,
@@ -12985,7 +13280,7 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Impact": 999
+          "Blast": 999
         },
         "CritMultiplier": 2.3
       }
@@ -13102,6 +13397,7 @@
     "Class": "Exalted Weapon",
     "HeavyAttack": 1000,
     "_IgnoreInMasteryCount": true,
+    "SlideAttack": 500,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "36.1",
@@ -13110,11 +13406,14 @@
       "Madurai",
       "Madurai"
     ],
-    "SlideAttack": 500,
-    "InternalName": "/Lotus/Powersuits/Wraith/SevagothShadowPrimeClawsWeapon",
     "Users": [
       "Sevagoth's Shadow Prime"
     ],
+    "InternalName": "/Lotus/Powersuits/Wraith/SevagothShadowPrimeClawsWeapon",
+    "UniqueTrait": {
+      "Description": "When the Death Well fills, Sevagoth's Shadow form is ready to be released. Tear the enemy asunder with a collection of melee-focused abilities.",
+      "Name": "Ravenous Wraith"
+    },
     "Traits": [
       "Tenno",
       "Prime"
@@ -13294,9 +13593,10 @@
     "FollowThrough": 0.6
   },
   "Fang Prime": {
+    "_TooltipAttackDisplay": 1,
     "SlideAttack": 356,
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.05,
     "Class": "Dual Daggers",
     "HeavyAttack": 356,
     "Traits": [
@@ -13392,35 +13692,40 @@
     "FollowThrough": 0.8
   },
   "Thalys": {
-    "Tradable": 0,
-    "Name": "Thalys",
-    "Traits": [
-      "Duviri",
-      "Incarnon"
+    "MaxRank": 30,
+    "GripType": "MELEE_ONE_HAND",
+    "BlockAngle": 65,
+    "Introduced": "39",
+    "Polarities": [
+      "Madurai"
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Zariman/Melee/HeavyScythe/ZarimanHeavyScythe/ZarimanHeavyScytheWeapon",
+    "UniqueTrait": {
+      "Description": "Heavy Attack with 6x or more Combo Multiplier to transform weapon into Incarnon Form. Attacks embed Void shards in enemies. Each time a new shard is created, existing shards deal 75% of weapon damage to embedded foes."
+    },
+    "_RetiredDisposition": 0.65,
+    "Link": "Thalys",
+    "SweepRadius": 0.25,
+    "IncarnonDuration": 90,
+    "ComboDur": 5,
+    "Family": "Thalys",
+    "Disposition": 1.2,
+    "DefaultUpgrades": {},
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Heavy Scythe",
     "HeavyAttack": 5400,
-    "MaxRank": 30,
+    "Image": "Thalys.png",
     "StancePolarity": "Madurai",
-    "GripType": "MELEE_ONE_HAND",
-    "BlockAngle": 65,
-    "Introduced": "39",
-    "Polarities": {},
-    "Slot": "Melee",
-    "InternalName": "/Lotus/Weapons/Tenno/Zariman/Melee/HeavyScythe/ZarimanHeavyScythe/ZarimanHeavyScytheWeapon",
-    "SlideAttack": 600,
-    "SellPrice": 5000,
     "WindUp": 1,
-    "_RetiredDisposition": 0.65,
-    "Link": "Thalys",
-    "MeleeRange": 2.8,
-    "SweepRadius": 0.25,
+    "Traits": [
+      "Duviri",
+      "Incarnon"
+    ],
     "CompatibilityTags": [
       "HEAVY SCYTHE_STANCE"
     ],
-    "Mastery": 12,
+    "Tradable": 0,
     "Attacks": [
       {
         "FireRate": 0.917,
@@ -13480,13 +13785,13 @@
         "CritMultiplier": 2.2
       }
     ],
-    "IncarnonDuration": 90,
-    "ComboDur": 5,
-    "Image": "Thalys.png",
-    "Family": "Thalys",
-    "FollowThrough": 0.4,
-    "Disposition": 1.2,
-    "DefaultUpgrades": {}
+    "Slot": "Melee",
+    "Name": "Thalys",
+    "SlideAttack": 600,
+    "Mastery": 12,
+    "SellPrice": 5000,
+    "MeleeRange": 2.8,
+    "FollowThrough": 0.4
   },
   "Krohkur": {
     "Conclave": true,
@@ -13582,11 +13887,12 @@
     "FollowThrough": 0.6
   },
   "Scoliac": {
+    "SlideAttack": 300,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Whip",
     "HeavyAttack": 675,
-    "SlideAttack": 300,
+    "StancePolarity": "Zenurik",
     "Traits": [
       "Infested"
     ],
@@ -13598,7 +13904,9 @@
     ],
     "Name": "Scoliac",
     "InternalName": "/Lotus/Weapons/Infested/Melee/Whip/InfestedWhip/InfestedWhipWeapon",
-    "StancePolarity": "Zenurik",
+    "UniqueTrait": {
+      "Description": "Slam Attacks deal Toxin Damage"
+    },
     "Slot": "Melee",
     "WindUp": 0.4,
     "_RetiredDisposition": 1.3,
@@ -13777,11 +14085,12 @@
     "FollowThrough": 0.5
   },
   "Argo & Vel": {
+    "SlideAttack": 300,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Sword and Shield",
     "HeavyAttack": 900,
-    "SlideAttack": 300,
+    "StancePolarity": "Madurai",
     "Traits": [
       "Duviri"
     ],
@@ -13795,7 +14104,9 @@
     ],
     "Name": "Argo & Vel",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/DaxDuviriMaceShieldWeapon",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Heavy Attack shoots a glaive that ricochets once"
+    },
     "Slot": "Melee",
     "WindUp": 1,
     "_RetiredDisposition": 1.15,
@@ -13822,18 +14133,22 @@
       },
       {
         "CritChance": 0.32,
-        "FireRate": 0.8,
         "StatusChance": 0.24,
+        "CritMultiplier": 2.4,
+        "FireRate": 0.8,
+        "ShotSpeed": 75,
         "IsSilent": true,
         "AttackIndex": 2,
         "AttackName": "Heavy Attack Glaive",
-        "ShotSpeed": 75,
-        "ShotType": "Projectile",
         "Damage": {
-          "Slash": 160,
-          "Impact": 40
+          "Slash": 480,
+          "Impact": 120
         },
-        "CritMultiplier": 2.4
+        "ShotType": "Projectile",
+        "CountsAsHeavy": true,
+        "BonusShare": {
+          "ConditionOverload": 0.3333
+        }
       },
       {
         "CritChance": 0.32,
@@ -13851,8 +14166,8 @@
         "IsSilent": true,
         "ShotType": "AoE",
         "Damage": {
-          "Slash": 80,
-          "Impact": 20
+          "Slash": 240,
+          "Impact": 60
         },
         "CritMultiplier": 2.4
       },
@@ -14005,6 +14320,7 @@
     "FollowThrough": 0.4
   },
   "Arum Spinosa": {
+    "StancePolarity": "Naramon",
     "SlideAttack": 297,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -14023,7 +14339,9 @@
     ],
     "Name": "Arum Spinosa",
     "InternalName": "/Lotus/Weapons/Infested/Melee/InfWarfan/InfWarfanWeapon",
-    "StancePolarity": "Naramon",
+    "UniqueTrait": {
+      "Description": "Heavy Attack launches projectiles dealing Toxin Damage"
+    },
     "Slot": "Melee",
     "WindUp": 0.5,
     "_RetiredDisposition": 1.25,
@@ -14050,19 +14368,21 @@
         "CritMultiplier": 1.9
       },
       {
-        "ChargeTime": 0.49,
         "CritChance": 0.09,
-        "StatusChance": 0.0616,
-        "Trigger": "Charge",
-        "IsSilent": true,
         "Range": 35,
         "FireRate": 2,
         "Multishot": 18,
-        "ShotSpeed": 49,
         "AttackIndex": 2,
         "AttackName": "First Heavy Attack - Toxic Spines",
-        "PunchThrough": 1.3,
         "ShotType": "Projectile",
+        "CountsAsHeavy": true,
+        "ChargeTime": 0.49,
+        "Trigger": "Charge",
+        "IsSilent": true,
+        "ShotSpeed": 49,
+        "Lifetime": 1.5,
+        "PunchThrough": 1.3,
+        "StatusChance": 0.0616,
         "Damage": {
           "Puncture": 27.5,
           "Toxin": 72.5,
@@ -14072,19 +14392,21 @@
         "CritMultiplier": 1.7
       },
       {
-        "ChargeTime": 0.49,
         "CritChance": 0.09,
-        "StatusChance": 0.123,
-        "Trigger": "Charge",
-        "IsSilent": true,
         "Range": 35,
         "FireRate": 2,
         "Multishot": 9,
-        "ShotSpeed": 49,
         "AttackIndex": 3,
         "AttackName": "Second Heavy Attack - Toxic Spines",
-        "PunchThrough": 1.3,
         "ShotType": "Projectile",
+        "CountsAsHeavy": true,
+        "ChargeTime": 0.49,
+        "Trigger": "Charge",
+        "IsSilent": true,
+        "ShotSpeed": 49,
+        "Lifetime": 1.5,
+        "PunchThrough": 1.3,
+        "StatusChance": 0.123,
         "Damage": {
           "Puncture": 55,
           "Toxin": 145,
@@ -14155,6 +14477,9 @@
       "Madurai"
     ],
     "InternalName": "/Lotus/Weapons/Syndicates/NewLoka/Melee/NLMagistar",
+    "UniqueTrait": {
+      "Description": "Heavy Attack heals self and Allies within 15m for 5% of the damage done. Grants 20% Status Effect resistance while equipped"
+    },
     "_RetiredDisposition": 1.25,
     "Link": "Sancti Magistar",
     "SweepRadius": 0.2,
@@ -14250,11 +14575,12 @@
     "FollowThrough": 0.4
   },
   "Sampotes": {
+    "SlideAttack": 496,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Hammer",
     "HeavyAttack": 1488,
-    "SlideAttack": 496,
+    "StancePolarity": "Madurai",
     "Traits": [
       "Duviri"
     ],
@@ -14267,7 +14593,9 @@
     ],
     "Name": "Sampotes",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxDuviriHammer/DaxDuviriHammerWeapon",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Slam Attacks release eight explosions in a 40m line. Heavy Slam Attack release four explosions in a wide forward angle"
+    },
     "Slot": "Melee",
     "WindUp": 1.4,
     "_RetiredDisposition": 1,
@@ -14346,24 +14674,29 @@
     "FollowThrough": 0.4
   },
   "Rumblejack": {
-    "Conclave": false,
     "_TooltipAttackDisplay": 1,
+    "SlideAttack": 600,
+    "Conclave": false,
+    "MovementSpeed": 0.1,
     "Class": "Dagger",
     "HeavyAttack": 600,
-    "Slot": "Melee",
     "Users": [
       "Drifter"
+    ],
+    "Traits": [
+      "Tenno"
     ],
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 45,
     "Introduced": "31",
-    "SlideAttack": 600,
-    "Traits": [
-      "Tenno"
+    "Polarities": [
+      "Madurai",
+      "Madurai"
     ],
-    "InternalName": "/Lotus/Weapons/Operator/Melee/DrifterTazer/DrifterTazerPlayerWep",
     "Name": "Rumblejack",
+    "InternalName": "/Lotus/Weapons/Operator/Melee/DrifterTazer/DrifterTazerPlayerWep",
     "StancePolarity": "Madurai",
+    "Slot": "Melee",
     "WindUp": 0.4,
     "_RetiredDisposition": 1.2,
     "Link": "Rumblejack",
@@ -14581,6 +14914,7 @@
         "CritMultiplier": 2.2
       },
       {
+        "ComboGain": 5,
         "CritChance": 0.24,
         "Falloff": {
           "EndRange": 30,
@@ -14851,17 +15185,7 @@
     "FollowThrough": 0.6
   },
   "Innodem": {
-    "Name": "Innodem",
-    "Traits": [
-      "Zariman",
-      "Incarnon"
-    ],
-    "Conclave": false,
-    "Tradable": 2,
-    "Class": "Dagger",
-    "HeavyAttack": 720,
     "MaxRank": 30,
-    "StancePolarity": "Madurai",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "31.6",
@@ -14869,19 +15193,37 @@
       "Madurai",
       "Madurai"
     ],
-    "Slot": "Melee",
     "InternalName": "/Lotus/Weapons/Tenno/Zariman/Melee/Dagger/ZarimanDaggerWeapon",
-    "SlideAttack": 720,
-    "SellPrice": 5000,
-    "WindUp": 0.4,
+    "UniqueTrait": {
+      "Description": "Heavy Attack with 5x or more Combo Multiplier to transform weapon into Incarnon Form, increasing Range and Attack Speed. In Incarnon Form, Aerial Attacks while Aim Gliding launch Radiation Damage projectiles, and Finishers increase Damage Reduction by 10% up to 4 times",
+      "Name": "Incarnon Resilience"
+    },
     "_RetiredDisposition": 0.65,
     "Link": "Innodem",
-    "MeleeRange": 1.8,
     "SweepRadius": 0.25,
+    "IncarnonDuration": 90,
+    "ComboDur": 5,
+    "Family": "Innodem",
+    "Disposition": 1.2,
+    "DefaultUpgrades": [
+      "/Lotus/Upgrades/Evolutions/Melee/Dagger/ZarimanDaggerTransform",
+      "/Lotus/Upgrades/Evolutions/Melee/Dagger/EvoDaggerVoidFinisherBuff"
+    ],
+    "Conclave": false,
+    "MovementSpeed": 0.1,
+    "Class": "Dagger",
+    "HeavyAttack": 720,
+    "Image": "Innodem.png",
+    "StancePolarity": "Madurai",
+    "WindUp": 0.4,
+    "Traits": [
+      "Zariman",
+      "Incarnon"
+    ],
     "CompatibilityTags": [
       "DAGGERS_STANCE"
     ],
-    "Mastery": 14,
+    "Tradable": 2,
     "Attacks": [
       {
         "FireRate": 0.75,
@@ -14899,6 +15241,7 @@
       },
       {
         "CritChance": 0.22,
+        "BodyPunchThrough": true,
         "StatusChance": 0.22,
         "Falloff": {
           "EndRange": 20,
@@ -14965,16 +15308,13 @@
         "CritMultiplier": 2
       }
     ],
-    "IncarnonDuration": 90,
-    "ComboDur": 5,
-    "Image": "Innodem.png",
-    "Family": "Innodem",
-    "FollowThrough": 0.9,
-    "Disposition": 1.2,
-    "DefaultUpgrades": [
-      "/Lotus/Upgrades/Evolutions/Melee/Dagger/ZarimanDaggerTransform",
-      "/Lotus/Upgrades/Evolutions/Melee/Dagger/EvoDaggerVoidFinisherBuff"
-    ]
+    "Slot": "Melee",
+    "Name": "Innodem",
+    "SlideAttack": 720,
+    "Mastery": 14,
+    "SellPrice": 5000,
+    "MeleeRange": 1.8,
+    "FollowThrough": 0.9
   },
   "Kestrel": {
     "Conclave": true,
@@ -15022,35 +15362,38 @@
       },
       {
         "CritChance": 0.12,
+        "MaxActive": 1,
         "StatusChance": 0.12,
-        "Range": 30,
-        "FireRate": 1.08,
-        "ForcedProcs": [
-          "Ragdoll"
-        ],
-        "ShotSpeed": 30,
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "IsSilent": true,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 9.2,
           "Slash": 9.2,
           "Impact": 73.6
         },
+        "Range": 23,
+        "FireRate": 1.08,
+        "ShotSpeed": 30,
+        "IsSilent": true,
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "ForcedProcs": [
+          "Ragdoll"
+        ],
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.1
       },
       {
         "CritChance": 0.12,
+        "StatusChance": 0.12,
         "AttackParentIndex": 2,
         "Range": 3.6,
         "FireRate": 1.08,
-        "StatusChance": 0.12,
         "Falloff": {
           "EndRange": 3.6,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -15063,60 +15406,67 @@
       {
         "CritChance": 0.12,
         "StatusChance": 0.12,
+        "Damage": {
+          "Blast": 252
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 3.6,
         "FireRate": 1.08,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "Falloff": {
           "EndRange": 3.6,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 252
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.1
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.14,
         "StatusChance": 0.14,
-        "ForcedProcs": [
-          "Ragdoll"
-        ],
-        "Range": 30,
-        "FireRate": 0.833,
-        "ShotSpeed": 40,
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "PunchThrough": 1,
-        "ShotType": "Thrown",
+        "MaxActive": 1,
         "Damage": {
           "Puncture": 18.4,
           "Slash": 18.4,
           "Impact": 147.2
         },
+        "ShotSpeed": 40,
+        "Range": 30,
+        "FireRate": 0.833,
+        "ForcedProcs": [
+          "Ragdoll"
+        ],
+        "IsSilent": true,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "PunchThrough": 1,
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.2
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.14,
+        "StatusChance": 0.14,
         "AttackParentIndex": 5,
         "Range": 4,
         "FireRate": 0.833,
-        "StatusChance": 0.14,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -15130,24 +15480,28 @@
         "ChargeTime": 1.192,
         "CritChance": 0.14,
         "StatusChance": 0.14,
+        "Damage": {
+          "Blast": 504
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 5,
         "Range": 4,
         "FireRate": 0.833,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 504
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.2
       },
       {
@@ -15309,6 +15663,7 @@
     "Class": "Hammer",
     "HeavyAttack": 1680,
     "Slot": "Melee",
+    "Name": "Heliocor",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "Update: Specters of the Rail 1",
@@ -15317,7 +15672,9 @@
       "Cephalon Simaris"
     ],
     "InternalName": "/Lotus/Weapons/Cephalon/Melee/Hammer/CephHammerWeapon",
-    "Name": "Heliocor",
+    "UniqueTrait": {
+      "Description": "Kills with this weapon perform a Codex Scan on the target. Scans require an equipped Codex Scanner and an available charge"
+    },
     "StancePolarity": "Madurai",
     "WindUp": 1.2,
     "_RetiredDisposition": 1.35,
@@ -15502,11 +15859,12 @@
     "FollowThrough": 0.6
   },
   "Masseter": {
+    "SellPrice": 5000,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Heavy Blade",
     "HeavyAttack": 1446,
-    "SellPrice": 5000,
+    "StancePolarity": "Madurai",
     "Traits": [
       "Tenno"
     ],
@@ -15516,7 +15874,9 @@
     "SlideAttack": 482,
     "MeleeRange": 2.9,
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/TnChiselKanabo/TnChiselKanabo",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Immune to crowd control effects during Heavy Attacks when wielded by Grendel"
+    },
     "Slot": "Melee",
     "WindUp": 1.1,
     "_RetiredDisposition": 1.25,
@@ -15597,34 +15957,38 @@
     ]
   },
   "Fragor Prime": {
-    "SlideAttack": 540,
+    "Traits": [
+      "Prime"
+    ],
+    "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Hammer",
     "HeavyAttack": 1620,
-    "Traits": [
-      "Prime"
-    ],
     "Tradable": 2,
+    "MeleeRange": 2.6,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "18.12",
     "Polarities": [
       "Madurai"
     ],
-    "Name": "Fragor Prime",
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/PrimeFragor/PrimeFragor",
     "StancePolarity": "Madurai",
-    "Slot": "Melee",
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/PrimeFragor/PrimeFragor",
+    "UniqueTrait": {
+      "Description": "+30 Initial Combo Count"
+    },
+    "SlideAttack": 540,
     "WindUp": 1.2,
     "_RetiredDisposition": 1.05,
     "Link": "Fragor Prime",
-    "SellPrice": 5000,
+    "Name": "Fragor Prime",
     "SweepRadius": 0.2,
     "CompatibilityTags": [
       "HAMMERS_STANCE"
     ],
-    "MeleeRange": 2.6,
+    "MaxRank": 30,
     "Attacks": [
       {
         "FireRate": 0.8,
@@ -15685,18 +16049,19 @@
         "CritMultiplier": 2.5
       }
     ],
-    "MaxRank": 30,
-    "ComboDur": 5,
     "Mastery": 12,
+    "ComboDur": 5,
+    "InitialCombo": 30,
     "Family": "Fragor",
     "Image": "FragorPrime.png",
     "Disposition": 1.2,
     "FollowThrough": 0.4
   },
   "Karyst Prime": {
+    "_TooltipAttackDisplay": 1,
     "SlideAttack": 688,
     "Conclave": false,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.1,
     "Class": "Dagger",
     "HeavyAttack": 688,
     "Traits": [
@@ -15793,11 +16158,12 @@
     "FollowThrough": 0.9
   },
   "Ekhein": {
+    "SlideAttack": 680,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Hammer",
     "HeavyAttack": 2040,
-    "SlideAttack": 680,
+    "StancePolarity": "Madurai",
     "Traits": [
       "Entrati"
     ],
@@ -15809,7 +16175,10 @@
     ],
     "Name": "Ekhein",
     "InternalName": "/Lotus/Weapons/Thanotech/EntSphereHammer/EntSphereHammer",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Heavy Attacks grants +80% Damage and +20% Attack Speed for 8s",
+      "Name": "Heavy Insight"
+    },
     "Slot": "Melee",
     "WindUp": 1.2,
     "_RetiredDisposition": 1.2,
@@ -15886,12 +16255,13 @@
     "FollowThrough": 0.4
   },
   "Obex": {
+    "_TooltipAttackDisplay": 1,
+    "WindUp": 0.5,
     "Users": [
       "Jen Dro"
     ],
-    "WindUp": 0.5,
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.05,
     "Class": "Sparring",
     "HeavyAttack": 1440,
     "Traits": [
@@ -15990,6 +16360,9 @@
     "Introduced": "28",
     "Polarities": {},
     "InternalName": "/Lotus/Weapons/Corpus/Melee/Glaive/CrpGhostCatcherGlaive/CrpGhostCatcherGlaive",
+    "UniqueTrait": {
+      "Description": "Infinite Combo Duration. In the Granum Void, Charged Throw explosions convert Errant Specters into Specter Particle charges. Detonating with three charges increases explosion size, freeing prisoners and increasing Void timer"
+    },
     "_RetiredDisposition": 0.65,
     "Link": "Xoris",
     "SweepRadius": 0.25,
@@ -16038,35 +16411,38 @@
       },
       {
         "CritChance": 0.2,
+        "MaxActive": 1,
         "StatusChance": 0.18,
-        "Range": 22,
-        "FireRate": 1.17,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "ShotSpeed": 25,
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "IsSilent": true,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 40.8,
           "Slash": 55.2,
           "Impact": 24
         },
+        "Range": 22,
+        "FireRate": 1.17,
+        "ShotSpeed": 25,
+        "IsSilent": true,
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.4
       },
       {
         "CritChance": 0.2,
+        "StatusChance": 0.18,
         "AttackParentIndex": 2,
         "Range": 8,
         "FireRate": 1.17,
-        "StatusChance": 0.18,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.7,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -16079,60 +16455,67 @@
       {
         "CritChance": 0.2,
         "StatusChance": 0.18,
+        "Damage": {
+          "Electricity": 500
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 8,
         "FireRate": 1.17,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact",
+          "Electricity"
+        ],
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact",
-          "Electricity"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Electricity": 500
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.4
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.22,
+        "MaxActive": 1,
         "StatusChance": 0.2,
-        "Range": 22,
-        "FireRate": 0.833,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "ShotSpeed": 25,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "IsSilent": true,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 40.8,
           "Slash": 55.2,
           "Impact": 24
         },
+        "Range": 22,
+        "FireRate": 0.833,
+        "ShotSpeed": 25,
+        "IsSilent": true,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.4
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.22,
+        "StatusChance": 0.2,
         "AttackParentIndex": 5,
         "Range": 9,
         "FireRate": 0.833,
-        "StatusChance": 0.2,
         "Falloff": {
           "EndRange": 9,
           "Reduction": 0.7,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -16146,25 +16529,29 @@
         "ChargeTime": 1.192,
         "CritChance": 0.22,
         "StatusChance": 0.2,
+        "Damage": {
+          "Electricity": 1000
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 5,
         "Range": 9,
         "FireRate": 0.833,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact",
+          "Electricity"
+        ],
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "Falloff": {
           "EndRange": 9,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact",
-          "Electricity"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Electricity": 1000
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.4
       },
       {
@@ -16225,6 +16612,7 @@
       "Prime"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Warfan",
@@ -16241,7 +16629,9 @@
     ],
     "StancePolarity": "Naramon",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Warfan/PrimeQuassus/PrimeQuassusWeapon",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Heavy Attack throws daggers that deal guaranteed Slash Status Effect. The daggers are more accurate when wielded by Xaku"
+    },
     "SlideAttack": 260,
     "WindUp": 0.5,
     "_RetiredDisposition": 0.9,
@@ -16268,50 +16658,60 @@
         "CritMultiplier": 2.5
       },
       {
-        "ChargeTime": 0.49,
         "CritChance": 0.35,
-        "ForcedProcs": [
-          "Slash"
-        ],
-        "StatusChance": 0.01,
-        "Trigger": "Charge",
-        "ShotSpeed": 46,
+        "Gravity": true,
         "Range": 35,
         "FireRate": 2,
         "Multishot": 18,
-        "IsSilent": true,
         "AttackIndex": 2,
         "AttackName": "First Heavy Attack - Ethereal Daggers",
-        "PunchThrough": 2,
         "ShotType": "Projectile",
+        "CountsAsHeavy": true,
+        "ChargeTime": 0.49,
+        "Trigger": "Charge",
         "Damage": {
           "Puncture": 76,
           "Slash": 114
         },
-        "CritMultiplier": 2.5
-      },
-      {
-        "ChargeTime": 0.49,
-        "CritChance": 0.35,
+        "ShotSpeed": 46,
         "ForcedProcs": [
           "Slash"
         ],
-        "StatusChance": 0.02,
-        "Trigger": "Charge",
-        "ShotSpeed": 46,
+        "IsSilent": true,
+        "PunchThrough": 2,
+        "StatusChance": 0.01,
+        "CritMultiplier": 2.5,
+        "BonusShare": {
+          "ConditionOverload": 0.4
+        }
+      },
+      {
+        "CritChance": 0.35,
+        "Gravity": true,
         "Range": 35,
         "FireRate": 2,
         "Multishot": 9,
-        "IsSilent": true,
         "AttackIndex": 3,
         "AttackName": "Second Heavy Attack - Ethereal Daggers",
-        "PunchThrough": 2,
         "ShotType": "Projectile",
+        "CountsAsHeavy": true,
+        "ChargeTime": 0.49,
+        "Trigger": "Charge",
         "Damage": {
           "Puncture": 152,
           "Slash": 228
         },
-        "CritMultiplier": 2.5
+        "ShotSpeed": 46,
+        "ForcedProcs": [
+          "Slash"
+        ],
+        "IsSilent": true,
+        "PunchThrough": 2,
+        "StatusChance": 0.02,
+        "CritMultiplier": 2.5,
+        "BonusShare": {
+          "ConditionOverload": 0.2
+        }
       },
       {
         "CritChance": 0.35,
@@ -16466,19 +16866,7 @@
     "FollowThrough": 0.6
   },
   "Landslide Fists": {
-    "SlideAttack": 200,
-    "HeavySlamAttack": 300,
-    "_IgnoreInMasteryCount": true,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Exalted Weapon",
-    "HeavyAttack": 450,
-    "Users": [
-      "Atlas"
-    ],
-    "Traits": [
-      "Tenno"
-    ],
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 90,
     "Introduced": "38.5",
@@ -16486,15 +16874,33 @@
       "Madurai",
       "Madurai"
     ],
-    "Name": "Landslide Fists",
     "InternalName": "/Lotus/Powersuits/Brawler/AtlasPunchWeapon",
-    "StancePolarity": "Zenurik",
-    "Slot": "Melee",
-    "WindUp": 0.4,
-    "HeavySlamRadius": 0,
+    "UniqueTrait": {
+      "Description": "Bash enemies with an explosive sliding punch, repeat up to three times for a combo attack. Each hit in the three-punch combo increases the radius of the attack. Energy cost is reduced with each hit of Landslide. Install mods on the Landslide Fists to boost stats.",
+      "Name": "Landslide"
+    },
     "Link": "Landslide Fists",
-    "SlamAttack": 300,
     "SweepRadius": 0.25,
+    "ComboDur": 5,
+    "Family": "Landslide Fists",
+    "DefaultUpgrades": [
+      "Landslide"
+    ],
+    "HeavySlamAttack": 300,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Exalted Weapon",
+    "HeavyAttack": 450,
+    "Image": "Landslide130xWhite.png",
+    "Users": [
+      "Atlas"
+    ],
+    "StancePolarity": "Zenurik",
+    "WindUp": 0.4,
+    "Traits": [
+      "Tenno"
+    ],
+    "_IgnoreInMasteryCount": true,
     "CompatibilityTags": [
       "POWER_WEAPON",
       "POWER_WEAPON_LITE",
@@ -16502,7 +16908,7 @@
       "NO_SLIDE",
       "NO_ATTACK_SPEED"
     ],
-    "MeleeRange": 4,
+    "Slot": "Melee",
     "Attacks": [
       {
         "FireRate": 1,
@@ -16517,15 +16923,13 @@
         "CritMultiplier": 2
       }
     ],
-    "MaxRank": 30,
-    "ComboDur": 5,
-    "Image": "Landslide130xWhite.png",
-    "Family": "Landslide Fists",
+    "SlideAttack": 200,
+    "Name": "Landslide Fists",
+    "MeleeRange": 4,
+    "SlamAttack": 300,
     "SlamRadius": 0,
-    "FollowThrough": 0.5,
-    "DefaultUpgrades": [
-      "Landslide"
-    ]
+    "HeavySlamRadius": 0,
+    "FollowThrough": 0.5
   },
   "Glaive Prime": {
     "SlideAttack": 328,
@@ -16575,36 +16979,39 @@
       },
       {
         "CritChance": 0.24,
+        "MaxActive": 1,
         "StatusChance": 0.32,
-        "Range": 50,
-        "FireRate": 1.25,
-        "ForcedProcs": [
-          "Impact",
-          "Slash"
-        ],
-        "ShotSpeed": 40,
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "IsSilent": true,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 27,
           "Slash": 126,
           "Impact": 27
         },
+        "Range": 30,
+        "FireRate": 1.25,
+        "ShotSpeed": 40,
+        "IsSilent": true,
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "ForcedProcs": [
+          "Impact",
+          "Slash"
+        ],
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.2
       },
       {
         "CritChance": 0.24,
         "StatusChance": 0.32,
-        "AttackParentIndex": 2,
-        "Range": 4.8,
-        "FireRate": 1.25,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "AttackParentIndex": 2,
+        "Range": 4.8,
+        "FireRate": 1.25,
+        "SelfStagger": true,
         "IsSilent": true,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
@@ -16620,62 +17027,69 @@
       {
         "CritChance": 0.24,
         "StatusChance": 0.32,
+        "Damage": {
+          "Blast": 592
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 4.8,
         "FireRate": 1.25,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact",
+          "Slash"
+        ],
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact",
-          "Slash"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 592
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.2
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.26,
         "StatusChance": 0.34,
-        "ForcedProcs": [
-          "Impact",
-          "Slash"
-        ],
-        "Range": 50,
-        "FireRate": 0.833,
-        "ShotSpeed": 55,
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "PunchThrough": 1,
-        "ShotType": "Thrown",
+        "MaxActive": 1,
         "Damage": {
           "Puncture": 54,
           "Slash": 252,
           "Impact": 54
         },
+        "ShotSpeed": 55,
+        "Range": 50,
+        "FireRate": 0.833,
+        "ForcedProcs": [
+          "Impact",
+          "Slash"
+        ],
+        "IsSilent": true,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "PunchThrough": 1,
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.4
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.26,
+        "StatusChance": 0.34,
         "AttackParentIndex": 5,
         "Range": 4.8,
         "FireRate": 1.25,
-        "StatusChance": 0.34,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -16689,25 +17103,29 @@
         "ChargeTime": 1.192,
         "CritChance": 0.26,
         "StatusChance": 0.34,
+        "Damage": {
+          "Blast": 1184
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 5,
         "Range": 4.8,
         "FireRate": 1.25,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact",
+          "Slash"
+        ],
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact",
-          "Slash"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 1184
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.4
       },
       {
@@ -16861,6 +17279,7 @@
     "FollowThrough": 0.5
   },
   "Corufell": {
+    "StancePolarity": "Madurai",
     "SlideAttack": 400,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -16878,7 +17297,9 @@
     ],
     "Name": "Corufell",
     "InternalName": "/Lotus/Weapons/Tenno/Archwing/Melee/ExaltedArchScythe/ExaltedAWScytheWeapon",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Heavy Attacks launches projectiles that deals Heat Damage. Heavy Attack speed increased by 20% when wielded by Citrine"
+    },
     "Slot": "Melee",
     "WindUp": 1.3,
     "_RetiredDisposition": 1.05,
@@ -16906,22 +17327,27 @@
       },
       {
         "CritChance": 0.26,
+        "BodyPunchThrough": true,
+        "StatusChance": 0.14,
         "Trigger": "Charge",
         "Falloff": {
           "EndRange": 30,
           "Reduction": 0.5,
           "StartRange": 15
         },
-        "FireRate": 0.833,
-        "StatusChance": 0.14,
         "IsSilent": false,
-        "AttackIndex": 2,
-        "AttackName": "Charged Projectile",
+        "FireRate": 0.833,
         "ShotSpeed": 40,
-        "ShotType": "Projectile",
         "Damage": {
           "Heat": 600
         },
+        "AttackIndex": 2,
+        "AttackName": "Charged Projectile",
+        "Lifetime": 0.68,
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.4
       },
       {
@@ -17078,30 +17504,34 @@
     "FollowThrough": 0.5
   },
   "Furax Wraith": {
+    "Tradable": 2,
     "WindUp": 0.6,
+    "SellPrice": 5000,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Fist",
     "HeavyAttack": 695,
-    "Tradable": 2,
-    "MeleeRange": 1.25,
+    "MaxRank": 30,
+    "StancePolarity": "Vazarin",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "18.10",
     "SlideAttack": 417,
-    "StancePolarity": "Vazarin",
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/Fist/FuraxWraith",
     "Slot": "Melee",
-    "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/Fist/FuraxWraith",
+    "UniqueTrait": {
+      "Description": "+20 Initial Combo Count"
+    },
+    "Name": "Furax Wraith",
     "IncarnonImage": "FuraxWraithIncarnon.png",
     "_RetiredDisposition": 1.15,
     "Link": "Furax Wraith",
-    "Name": "Furax Wraith",
+    "MeleeRange": 1.25,
     "SweepRadius": 0.25,
     "CompatibilityTags": [
       "FIST_STANCE"
     ],
-    "MaxRank": 30,
+    "Mastery": 9,
     "Attacks": [
       {
         "FireRate": 1.08,
@@ -17162,7 +17592,7 @@
         "CritMultiplier": 2.3
       }
     ],
-    "Mastery": 9,
+    "InitialCombo": 20,
     "ComboDur": 5,
     "IncarnonDuration": 180,
     "Family": "Furax",
@@ -17469,19 +17899,7 @@
     "FollowThrough": 0.5
   },
   "Shadow Clones": {
-    "SlideAttack": 1500,
-    "HeavySlamAttack": 2250,
-    "_IgnoreInMasteryCount": true,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Exalted Weapon",
-    "HeavyAttack": 3375,
-    "Users": [
-      "Ash"
-    ],
-    "Traits": [
-      "Tenno"
-    ],
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 90,
     "Introduced": "38.5",
@@ -17489,21 +17907,39 @@
       "Madurai",
       "Madurai"
     ],
-    "Name": "Shadow Clones",
     "InternalName": "/Lotus/Powersuits/Ninja/NinjaStormWeapon",
-    "StancePolarity": "Zenurik",
-    "Slot": "Melee",
-    "WindUp": 0.4,
-    "HeavySlamRadius": 0,
+    "UniqueTrait": {
+      "Description": "Project fierce Shadow Clones of Ash upon groups of distant enemies. Join the fray using Teleport. The Shadow Clones can be upgraded with mods.",
+      "Name": "Blade Storm"
+    },
     "Link": "Shadow Clones",
-    "SlamAttack": 2250,
     "SweepRadius": 0.25,
+    "ComboDur": 5,
+    "Family": "Shadow Clones",
+    "DefaultUpgrades": [
+      "Blade Storm"
+    ],
+    "HeavySlamAttack": 2250,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Exalted Weapon",
+    "HeavyAttack": 3375,
+    "Image": "BladeStorm130xWhite.png",
+    "Users": [
+      "Ash"
+    ],
+    "StancePolarity": "Zenurik",
+    "WindUp": 0.4,
+    "Traits": [
+      "Tenno"
+    ],
+    "_IgnoreInMasteryCount": true,
     "CompatibilityTags": [
       "POWER_WEAPON",
       "POWER_WEAPON_LITE",
       "NO_SLIDE"
     ],
-    "MeleeRange": 50,
+    "Slot": "Melee",
     "Attacks": [
       {
         "FireRate": 1,
@@ -17518,35 +17954,36 @@
         "CritMultiplier": 1.2
       }
     ],
-    "MaxRank": 30,
-    "ComboDur": 5,
-    "Image": "BladeStorm130xWhite.png",
-    "Family": "Shadow Clones",
+    "SlideAttack": 1500,
+    "Name": "Shadow Clones",
+    "MeleeRange": 50,
+    "SlamAttack": 2250,
     "SlamRadius": 0,
-    "FollowThrough": 0.5,
-    "DefaultUpgrades": [
-      "Blade Storm"
-    ]
+    "HeavySlamRadius": 0,
+    "FollowThrough": 0.5
   },
   "Dual Viciss": {
+    "SlideAttack": 510,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Dual Swords",
     "HeavyAttack": 1020,
-    "Slot": "Melee",
     "Users": [
       "Scaldra Flayer"
+    ],
+    "Traits": [
+      "Scaldra"
     ],
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "38.5",
-    "SlideAttack": 510,
-    "Traits": [
-      "Scaldra"
+    "Polarities": [
+      "Madurai"
     ],
-    "InternalName": "/Lotus/Weapons/Lasria/LasGooSickle/LasGooSicklePlayerWeapon",
     "Name": "Dual Viciss",
+    "InternalName": "/Lotus/Weapons/Lasria/LasGooSickle/LasGooSicklePlayerWeapon",
     "StancePolarity": "Naramon",
+    "Slot": "Melee",
     "WindUp": 0.7,
     "_RetiredDisposition": 0.8,
     "Link": "Dual Viciss",
@@ -17625,9 +18062,10 @@
     "FollowThrough": 0.5
   },
   "Dark Split-Sword (Dual Swords)": {
+    "_TooltipAttackDisplay": 1,
     "_IgnoreInMasteryCount": true,
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.05,
     "Class": "Dual Swords",
     "HeavyAttack": 464,
     "SlideAttack": 232,
@@ -17822,20 +18260,7 @@
     "FollowThrough": 0.6
   },
   "Shadow Clones Prime": {
-    "SlideAttack": 1500,
-    "HeavySlamAttack": 2250,
-    "_IgnoreInMasteryCount": true,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Exalted Weapon",
-    "HeavyAttack": 3375,
-    "Users": [
-      "Ash Prime"
-    ],
-    "Traits": [
-      "Tenno",
-      "Prime"
-    ],
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 90,
     "Introduced": "38.5",
@@ -17843,21 +18268,40 @@
       "Madurai",
       "Madurai"
     ],
-    "Name": "Shadow Clones Prime",
     "InternalName": "/Lotus/Powersuits/Ninja/NinjaStormWeaponPrime",
-    "StancePolarity": "Zenurik",
-    "Slot": "Melee",
-    "WindUp": 0.4,
-    "HeavySlamRadius": 0,
+    "UniqueTrait": {
+      "Description": "Project fierce Shadow Clones of Ash upon groups of distant enemies. Join the fray using Teleport. The Shadow Clones can be upgraded with mods.",
+      "Name": "Blade Storm"
+    },
     "Link": "Shadow Clones",
-    "SlamAttack": 2250,
     "SweepRadius": 0.25,
+    "ComboDur": 5,
+    "Family": "Shadow Clones",
+    "DefaultUpgrades": [
+      "Blade Storm"
+    ],
+    "HeavySlamAttack": 2250,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Exalted Weapon",
+    "HeavyAttack": 3375,
+    "Image": "BladeStorm130xWhite.png",
+    "Users": [
+      "Ash Prime"
+    ],
+    "StancePolarity": "Zenurik",
+    "WindUp": 0.4,
+    "Traits": [
+      "Tenno",
+      "Prime"
+    ],
+    "_IgnoreInMasteryCount": true,
     "CompatibilityTags": [
       "POWER_WEAPON",
       "POWER_WEAPON_LITE",
       "NO_SLIDE"
     ],
-    "MeleeRange": 50,
+    "Slot": "Melee",
     "Attacks": [
       {
         "FireRate": 1,
@@ -17872,17 +18316,16 @@
         "CritMultiplier": 1.2
       }
     ],
-    "MaxRank": 30,
-    "ComboDur": 5,
-    "Image": "BladeStorm130xWhite.png",
-    "Family": "Shadow Clones",
+    "SlideAttack": 1500,
+    "Name": "Shadow Clones Prime",
+    "MeleeRange": 50,
+    "SlamAttack": 2250,
     "SlamRadius": 0,
-    "FollowThrough": 0.5,
-    "DefaultUpgrades": [
-      "Blade Storm"
-    ]
+    "HeavySlamRadius": 0,
+    "FollowThrough": 0.5
   },
   "Pangolin Prime": {
+    "StancePolarity": "Madurai",
     "SlideAttack": 248,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -17902,7 +18345,9 @@
     ],
     "Name": "Pangolin Prime",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimePangolinSword/PrimePangolinSword",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Melee Slam inflicts a Slash Status Effect"
+    },
     "Slot": "Melee",
     "WindUp": 0.6,
     "_RetiredDisposition": 1.05,
@@ -18086,6 +18531,7 @@
       "Prime"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Dual Swords",
@@ -18101,7 +18547,9 @@
     ],
     "StancePolarity": "Naramon",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeDualKeres/PrimeDualKeresWeapon",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "+20% Heavy Attack Efficiency when wielded by Khora"
+    },
     "SlideAttack": 360,
     "WindUp": 0.7,
     "_RetiredDisposition": 0.8,
@@ -18183,20 +18631,7 @@
     ]
   },
   "Whipclaw Prime": {
-    "SlideAttack": 200,
-    "HeavySlamAttack": 300,
-    "_IgnoreInMasteryCount": true,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Exalted Weapon",
-    "HeavyAttack": 450,
-    "Users": [
-      "Khora Prime"
-    ],
-    "Traits": [
-      "Tenno",
-      "Prime"
-    ],
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 90,
     "Introduced": "38.5",
@@ -18204,15 +18639,34 @@
       "Madurai",
       "Vazarin"
     ],
-    "Name": "Whipclaw Prime",
     "InternalName": "/Lotus/Powersuits/Khora/KhoraWhipclawWeaponPrime",
-    "StancePolarity": "Zenurik",
-    "Slot": "Melee",
-    "WindUp": 0.4,
-    "HeavySlamRadius": 0,
+    "UniqueTrait": {
+      "Description": "Send enemies reeling with a deafening whipcrack. Stats are boosted by the equipped mods on Whipclaw.",
+      "Name": "Whipclaw"
+    },
     "Link": "Whipclaw (Weapon)",
-    "SlamAttack": 300,
     "SweepRadius": 0.25,
+    "ComboDur": 5,
+    "Family": "Whipclaw",
+    "DefaultUpgrades": [
+      "Whipclaw"
+    ],
+    "HeavySlamAttack": 300,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Exalted Weapon",
+    "HeavyAttack": 450,
+    "Image": "Whipclaw130xWhite.png",
+    "Users": [
+      "Khora Prime"
+    ],
+    "StancePolarity": "Zenurik",
+    "WindUp": 0.4,
+    "Traits": [
+      "Tenno",
+      "Prime"
+    ],
+    "_IgnoreInMasteryCount": true,
     "CompatibilityTags": [
       "POWER_WEAPON",
       "POWER_WEAPON_LITE",
@@ -18220,7 +18674,7 @@
       "NO_SLIDE",
       "NO_ATTACK_SPEED"
     ],
-    "MeleeRange": 10,
+    "Slot": "Melee",
     "Attacks": [
       {
         "CritChance": 0.25,
@@ -18238,15 +18692,13 @@
         "CritMultiplier": 2
       }
     ],
-    "MaxRank": 30,
-    "ComboDur": 5,
-    "Image": "Whipclaw130xWhite.png",
-    "Family": "Whipclaw",
+    "SlideAttack": 200,
+    "Name": "Whipclaw Prime",
+    "MeleeRange": 10,
+    "SlamAttack": 300,
     "SlamRadius": 0,
-    "FollowThrough": 0.5,
-    "DefaultUpgrades": [
-      "Whipclaw"
-    ]
+    "HeavySlamRadius": 0,
+    "FollowThrough": 0.5
   },
   "Plasma Sword": {
     "Conclave": true,
@@ -18344,11 +18796,12 @@
     "FollowThrough": 0.6
   },
   "Caustacyst": {
+    "SlideAttack": 520,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Scythe",
     "HeavyAttack": 1560,
-    "SlideAttack": 520,
+    "StancePolarity": "Zenurik",
     "Traits": [
       "Infested"
     ],
@@ -18360,7 +18813,9 @@
     ],
     "Name": "Caustacyst",
     "InternalName": "/Lotus/Weapons/Infested/Melee/InfEmbolistScythe/InfestedScythe",
-    "StancePolarity": "Zenurik",
+    "UniqueTrait": {
+      "Description": "Heavy attacks throw a wave of bile that applies Corrosive Damage."
+    },
     "Slot": "Melee",
     "WindUp": 1,
     "_RetiredDisposition": 1.3,
@@ -18530,32 +18985,35 @@
       },
       {
         "CritChance": 0.14,
+        "MaxActive": 1,
+        "StatusChance": 0.14,
         "Range": 30,
         "FireRate": 1,
-        "StatusChance": 0.14,
-        "IsSilent": true,
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "ShotSpeed": 20,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 17.4,
           "Slash": 81.2,
           "Impact": 17.4
         },
+        "ShotSpeed": 20,
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "IsSilent": true,
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.1
       },
       {
         "CritChance": 0.14,
+        "StatusChance": 0.14,
         "AttackParentIndex": 2,
         "Range": 4.8,
         "FireRate": 1,
-        "StatusChance": 0.14,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -18568,60 +19026,68 @@
       {
         "CritChance": 0.14,
         "StatusChance": 0.14,
+        "Damage": {
+          "Blast": 380
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 4.8,
         "FireRate": 1,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 380
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.1
       },
       {
-        "ChargeTime": 1.192,
         "CritChance": 0.16,
+        "BodyPunchThrough": true,
+        "MaxActive": 1,
+        "Range": 30,
+        "FireRate": 0.833,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "ShotType": "Thrown",
+        "CritMultiplier": 2.2,
+        "ChargeTime": 1.192,
+        "IsSilent": true,
+        "Bounces": 3,
+        "ShotSpeed": 35,
+        "PunchThrough": 1,
         "StatusChance": 0.16,
         "ForcedProcs": [
           "Impact"
         ],
-        "Range": 30,
-        "FireRate": 0.833,
-        "ShotSpeed": 35,
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "PunchThrough": 1,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 34.65,
           "Slash": 161.7,
           "Impact": 34.65
-        },
-        "CritMultiplier": 2.2
+        }
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.16,
+        "StatusChance": 0.16,
         "AttackParentIndex": 5,
         "Range": 4.8,
         "FireRate": 0.833,
-        "StatusChance": 0.16,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -18635,24 +19101,28 @@
         "ChargeTime": 1.192,
         "CritChance": 0.16,
         "StatusChance": 0.16,
+        "Damage": {
+          "Blast": 756
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 5,
         "Range": 4.8,
         "FireRate": 0.833,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 756
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.2
       },
       {
@@ -18713,6 +19183,7 @@
       "Tenno"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Two-Handed Nikana",
@@ -18725,7 +19196,10 @@
     "Polarities": {},
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/TnRailjackGreatKatana/TnRailJackGreatKatanaWeapon",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Heavy Attack kills grant +50% Attack Speed for up to 46 seconds, scaling with Combo Count",
+      "Name": "Pennant"
+    },
     "SlideAttack": 400,
     "WindUp": 0.7,
     "_RetiredDisposition": 0.95,
@@ -18807,8 +19281,9 @@
     ]
   },
   "Fang": {
-    "Conclave": true,
     "_TooltipAttackDisplay": 1,
+    "Conclave": true,
+    "MovementSpeed": 0.05,
     "Class": "Dual Daggers",
     "HeavyAttack": 216,
     "SlideAttack": 216,
@@ -18903,10 +19378,11 @@
     "FollowThrough": 0.8
   },
   "Pathocyst": {
+    "StancePolarity": "Naramon",
+    "SlideAttack": 524,
     "Users": [
       "Zealoid Prelate"
     ],
-    "SlideAttack": 524,
     "Conclave": false,
     "_TooltipAttackDisplay": 7,
     "Class": "Glaive",
@@ -18924,7 +19400,9 @@
     ],
     "Name": "Pathocyst",
     "InternalName": "/Lotus/Weapons/Infested/Melee/InfBoomerang/InfBoomerangWeapon",
-    "StancePolarity": "Naramon",
+    "UniqueTrait": {
+      "Description": "Attacks spawn allied Maggots that last for 7 seconds"
+    },
     "Slot": "Melee",
     "WindUp": 1.2,
     "_RetiredDisposition": 1.3,
@@ -18953,20 +19431,21 @@
       },
       {
         "CritChance": 0.17,
+        "StatusChance": 0.33,
         "Range": 30,
         "FireRate": 0.667,
-        "StatusChance": 0.33,
-        "IsSilent": true,
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "ShotSpeed": 30,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 43,
           "Viral": 118,
           "Slash": 78,
           "Impact": 49
         },
+        "ShotSpeed": 30,
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "IsSilent": true,
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.3
       },
       {
@@ -18992,14 +19471,15 @@
       {
         "CritChance": 0.17,
         "StatusChance": 0.33,
-        "AttackParentIndex": 2,
-        "Range": 4.9,
-        "FireRate": 0.667,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
+        "AttackParentIndex": 2,
+        "Range": 4.9,
+        "FireRate": 0.667,
+        "SelfStagger": true,
         "IsSilent": true,
         "AttackIndex": 4,
         "AttackName": "Throw Recall Explosion",
@@ -19016,20 +19496,21 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "StatusChance": 0.35,
         "Range": 30,
         "FireRate": 0.833,
-        "StatusChance": 0.35,
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "ShotSpeed": 30,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 121,
           "Viral": 193,
           "Slash": 135,
           "Impact": 127
         },
+        "ShotSpeed": 30,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "IsSilent": true,
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.5
       },
       {
@@ -19057,14 +19538,15 @@
         "ChargeTime": 1.192,
         "CritChance": 0.21,
         "StatusChance": 0.35,
-        "AttackParentIndex": 5,
-        "Range": 4.9,
-        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
+        "AttackParentIndex": 5,
+        "Range": 4.9,
+        "FireRate": 0.833,
+        "SelfStagger": true,
         "IsSilent": true,
         "AttackIndex": 7,
         "AttackName": "Charged Throw Recall Explosion",
@@ -19476,6 +19958,7 @@
     "FollowThrough": 0.5
   },
   "Corufell Prime": {
+    "StancePolarity": "Madurai",
     "SlideAttack": 450,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
@@ -19495,7 +19978,9 @@
     ],
     "Name": "Corufell Prime",
     "InternalName": "/Lotus/Weapons/Tenno/Archwing/Melee/PrimeCorufell/PrimeCorufellScytheWeapon",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Heavy Attacks launches projectiles that deals Heat Damage. Heavy Attack speed increased by 20% when wielded by Citrine"
+    },
     "Slot": "Melee",
     "WindUp": 1.3,
     "_RetiredDisposition": 0.5,
@@ -19523,6 +20008,7 @@
       },
       {
         "CritChance": 0.3,
+        "BodyPunchThrough": true,
         "Trigger": "Charge",
         "Falloff": {
           "EndRange": 30,
@@ -19595,11 +20081,12 @@
     "FollowThrough": 0.4
   },
   "Pangolin Sword": {
+    "SlideAttack": 150,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Sword",
     "HeavyAttack": 750,
-    "SlideAttack": 150,
+    "StancePolarity": "Madurai",
     "Traits": [
       "Tenno"
     ],
@@ -19611,7 +20098,9 @@
     ],
     "Name": "Pangolin Sword",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/PangolinSword/PangolinLongSword",
-    "StancePolarity": "Madurai",
+    "UniqueTrait": {
+      "Description": "Melee Slam inflicts a Slash Status Effect"
+    },
     "Slot": "Melee",
     "WindUp": 0.6,
     "_RetiredDisposition": 1.47,
@@ -19791,16 +20280,18 @@
     "FollowThrough": 0.6
   },
   "Venka Prime": {
-    "SlideAttack": 564,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Claws",
-    "HeavyAttack": 940,
     "Traits": [
       "Prime",
       "Never Vaulted"
     ],
+    "SellPrice": 5000,
+    "Slot": "Melee",
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Claws",
+    "HeavyAttack": 940,
     "Tradable": 2,
+    "MeleeRange": 1.8,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 55,
     "Introduced": "19.0.7",
@@ -19808,19 +20299,21 @@
       "Naramon",
       "Madurai"
     ],
-    "Name": "Venka Prime",
-    "InternalName": "/Lotus/Weapons/Tenno/Melee/PrimeVenKa/PrimeVenkaClaws",
     "StancePolarity": "Madurai",
-    "Slot": "Melee",
+    "InternalName": "/Lotus/Weapons/Tenno/Melee/PrimeVenKa/PrimeVenkaClaws",
+    "UniqueTrait": {
+      "Description": "Innate 13x Maximum Combo Multiplier"
+    },
+    "SlideAttack": 564,
     "WindUp": 0.6,
     "_RetiredDisposition": 0.85,
     "Link": "Venka Prime",
-    "SellPrice": 5000,
+    "Name": "Venka Prime",
     "SweepRadius": 0.25,
     "CompatibilityTags": [
       "CLAWS_STANCE_STANCE"
     ],
-    "MeleeRange": 1.8,
+    "MaxRank": 30,
     "Attacks": [
       {
         "FireRate": 1.05,
@@ -19881,13 +20374,13 @@
         "CritMultiplier": 2.6
       }
     ],
-    "MaxRank": 30,
-    "ComboDur": 5,
     "Mastery": 14,
-    "Family": "Venka",
+    "ComboCap": 13,
     "Image": "VenkaPrime.png",
+    "Family": "Venka",
+    "FollowThrough": 0.8,
     "Disposition": 1.2,
-    "FollowThrough": 0.8
+    "ComboDur": 5
   },
   "Dabormu": {
     "Conclave": false,
@@ -19899,6 +20392,9 @@
     "Introduced": "45",
     "SlideAttack": 430,
     "InternalName": "/Lotus/Weapons/Sentients/SentEntTonfa/SentEntTonfaWeapon",
+    "UniqueTrait": {
+      "Description": "Slide Attacks launch orbs that apply heavy Tau Status Effect and knockdown enemies on contact. Orb beams apply reduced Tau Status Effect."
+    },
     "WindUp": 0.7,
     "Link": "Dabormu",
     "Tradable": 0,
@@ -19985,6 +20481,9 @@
       "Madurai"
     ],
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Polearms/DaxDuviriPolearm/DaxDuviriPolearmWeapon",
+    "UniqueTrait": {
+      "Description": "Heavy Attack throws weapon, striking enemies and exploding with Blast Damage in a 5m radius"
+    },
     "_RetiredDisposition": 1.15,
     "Link": "Edun",
     "SweepRadius": 0.25,
@@ -20033,44 +20532,51 @@
       {
         "CritChance": 0.3,
         "StatusChance": 0.2,
-        "FireRate": 1,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "ShotSpeed": 50,
-        "AttackIndex": 2,
-        "AttackName": "Polearm Throw",
-        "IsSilent": true,
-        "ShotType": "Projectile",
+        "Gravity": true,
         "Damage": {
           "Puncture": 192,
           "Slash": 144,
           "Impact": 144
         },
-        "CritMultiplier": 2.6
+        "FireRate": 1,
+        "ShotSpeed": 50,
+        "IsSilent": true,
+        "AttackIndex": 2,
+        "AttackName": "Polearm Throw",
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "ShotType": "Projectile",
+        "CritMultiplier": 2.6,
+        "BonusShare": {
+          "ConditionOverload": 0.25
+        }
       },
       {
         "CritChance": 0.3,
         "StatusChance": 0.2,
         "ShotType": "AoE",
+        "IsSilent": true,
         "AttackParentIndex": 2,
         "Range": 4,
         "FireRate": 1,
-        "IsSilent": true,
         "ForcedProcs": [
           "Impact"
         ],
-        "AttackIndex": 3,
-        "AttackName": "Polearm Explosion",
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "ExplosionDelay": 0.8,
+        "AttackIndex": 3,
+        "AttackName": "Polearm Explosion",
         "Damage": {
           "Blast": 400
         },
+        "ExplosionDelay": 0.8,
+        "Detonation": [
+          "Timer"
+        ],
         "CritMultiplier": 2.6
       },
       {
@@ -20217,12 +20723,13 @@
     "FollowThrough": 0.6
   },
   "Okina": {
+    "_TooltipAttackDisplay": 1,
+    "WindUp": 0.5,
     "Traits": [
       "Tenno"
     ],
-    "WindUp": 0.5,
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.05,
     "Class": "Dual Daggers",
     "HeavyAttack": 280,
     "MeleeRange": 1.7,
@@ -20456,6 +20963,7 @@
       "Red Veil"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Dagger",
@@ -20470,7 +20978,10 @@
     ],
     "StancePolarity": "Naramon",
     "InternalName": "/Lotus/Weapons/Syndicates/RedVeil/Melee/RVDarkDagger",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "When equipped, reduces enemy detection range by 25% for 30 seconds. Damage to enemies affected by Radiation Status Effect leeches 5% of the damage as shields",
+      "Name": "Mind Haze"
+    },
     "SlideAttack": 492,
     "WindUp": 0.4,
     "_RetiredDisposition": 1,
@@ -20645,9 +21156,10 @@
   },
   "Kogake": {
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.05,
     "Class": "Sparring",
     "HeavyAttack": 1440,
+    "_TooltipAttackDisplay": 1,
     "Slot": "Melee",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
@@ -21038,6 +21550,7 @@
     "FollowThrough": 0.6
   },
   "Halikar Wraith": {
+    "StancePolarity": "Naramon",
     "SlideAttack": 450,
     "Conclave": true,
     "_TooltipAttackDisplay": 7,
@@ -21059,7 +21572,9 @@
     ],
     "Name": "Halikar Wraith",
     "InternalName": "/Lotus/Weapons/Grineer/Melee/GrnBoomerang/HalikarWraithWeapon",
-    "StancePolarity": "Naramon",
+    "UniqueTrait": {
+      "Description": "50% chance to disarm enemies when thrown"
+    },
     "Slot": "Melee",
     "WindUp": 1.2,
     "_RetiredDisposition": 1.2,
@@ -21087,35 +21602,38 @@
       },
       {
         "CritChance": 0.21,
+        "MaxActive": 1,
         "StatusChance": 0.39,
-        "Range": 30,
-        "FireRate": 1.17,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "ShotSpeed": 30,
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "IsSilent": true,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 210.4,
           "Slash": 26.3,
           "Impact": 26.3
         },
+        "Range": 30,
+        "FireRate": 1.17,
+        "ShotSpeed": 30,
+        "IsSilent": true,
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.3
       },
       {
         "CritChance": 0.21,
+        "StatusChance": 0.39,
         "AttackParentIndex": 2,
         "Range": 5.1,
         "FireRate": 1.17,
-        "StatusChance": 0.39,
         "Falloff": {
           "EndRange": 5.1,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -21128,60 +21646,67 @@
       {
         "CritChance": 0.21,
         "StatusChance": 0.39,
+        "Damage": {
+          "Blast": 658
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 5.1,
         "FireRate": 1.17,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "Falloff": {
           "EndRange": 5.1,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 658
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.3
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
         "StatusChance": 0.41,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "Range": 30,
-        "FireRate": 0.833,
-        "ShotSpeed": 40,
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "PunchThrough": 1,
-        "ShotType": "Thrown",
+        "MaxActive": 1,
         "Damage": {
           "Puncture": 421.6,
           "Slash": 52.7,
           "Impact": 52.7
         },
+        "ShotSpeed": 40,
+        "Range": 30,
+        "FireRate": 0.833,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "IsSilent": true,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "PunchThrough": 1,
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.5
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "StatusChance": 0.41,
         "AttackParentIndex": 5,
         "Range": 5.1,
         "FireRate": 0.833,
-        "StatusChance": 0.41,
         "Falloff": {
           "EndRange": 5.1,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -21195,24 +21720,28 @@
         "ChargeTime": 1.192,
         "CritChance": 0.21,
         "StatusChance": 0.41,
+        "Damage": {
+          "Blast": 1314
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 5,
         "Range": 5.1,
         "FireRate": 0.833,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "Falloff": {
           "EndRange": 5.1,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 1314
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.5
       },
       {
@@ -21558,6 +22087,7 @@
     "Class": "Sword",
     "HeavyAttack": 790,
     "Slot": "Melee",
+    "Name": "Mire",
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 55,
     "Introduced": "7.7.2",
@@ -21566,7 +22096,9 @@
       "Infested"
     ],
     "InternalName": "/Lotus/Weapons/Infested/Melee/Swords/Mire/MireSword",
-    "Name": "Mire",
+    "UniqueTrait": {
+      "Description": "Slam Attacks apply Toxin Status Effect."
+    },
     "StancePolarity": "Madurai",
     "WindUp": 0.6,
     "_RetiredDisposition": 1.3,
@@ -21654,6 +22186,7 @@
       "Tenno"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Heavy Blade",
@@ -21669,7 +22202,9 @@
     ],
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeMasseter/PrimeMasseter",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Immune to crowd control effects during Heavy Attacks when wielded by Grendel"
+    },
     "SlideAttack": 520,
     "WindUp": 1.1,
     "_RetiredDisposition": 1,
@@ -21973,20 +22508,7 @@
     "FollowThrough": 0.5
   },
   "Landslide Fists Prime": {
-    "SlideAttack": 200,
-    "HeavySlamAttack": 300,
-    "_IgnoreInMasteryCount": true,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Exalted Weapon",
-    "HeavyAttack": 450,
-    "Users": [
-      "Atlas Prime"
-    ],
-    "Traits": [
-      "Tenno",
-      "Prime"
-    ],
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 90,
     "Introduced": "38.5",
@@ -21994,15 +22516,34 @@
       "Madurai",
       "Madurai"
     ],
-    "Name": "Landslide Fists Prime",
     "InternalName": "/Lotus/Powersuits/Brawler/AtlasPunchWeaponPrime",
-    "StancePolarity": "Zenurik",
-    "Slot": "Melee",
-    "WindUp": 0.4,
-    "HeavySlamRadius": 0,
+    "UniqueTrait": {
+      "Description": "Bash enemies with an explosive sliding punch, repeat up to three times for a combo attack. Each hit in the three-punch combo increases the radius of the attack. Energy cost is reduced with each hit of Landslide. Install mods on the Landslide Fists to boost stats.",
+      "Name": "Landslide"
+    },
     "Link": "Landslide Fists",
-    "SlamAttack": 300,
     "SweepRadius": 0.25,
+    "ComboDur": 5,
+    "Family": "Landslide Fists",
+    "DefaultUpgrades": [
+      "Landslide"
+    ],
+    "HeavySlamAttack": 300,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Exalted Weapon",
+    "HeavyAttack": 450,
+    "Image": "Landslide130xWhite.png",
+    "Users": [
+      "Atlas Prime"
+    ],
+    "StancePolarity": "Zenurik",
+    "WindUp": 0.4,
+    "Traits": [
+      "Tenno",
+      "Prime"
+    ],
+    "_IgnoreInMasteryCount": true,
     "CompatibilityTags": [
       "POWER_WEAPON",
       "POWER_WEAPON_LITE",
@@ -22010,7 +22551,7 @@
       "NO_SLIDE",
       "NO_ATTACK_SPEED"
     ],
-    "MeleeRange": 4,
+    "Slot": "Melee",
     "Attacks": [
       {
         "FireRate": 1,
@@ -22025,21 +22566,20 @@
         "CritMultiplier": 2
       }
     ],
-    "MaxRank": 30,
-    "ComboDur": 5,
-    "Image": "Landslide130xWhite.png",
-    "Family": "Landslide Fists",
+    "SlideAttack": 200,
+    "Name": "Landslide Fists Prime",
+    "MeleeRange": 4,
+    "SlamAttack": 300,
     "SlamRadius": 0,
-    "FollowThrough": 0.5,
-    "DefaultUpgrades": [
-      "Landslide"
-    ]
+    "HeavySlamRadius": 0,
+    "FollowThrough": 0.5
   },
   "Desert Wind": {
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Exalted Weapon",
     "HeavyAttack": 3750,
+    "_IgnoreInMasteryCount": true,
     "Image": "DesertWind.png",
     "BlockAngle": 60,
     "Introduced": "24.2",
@@ -22048,11 +22588,14 @@
       "Madurai",
       "Vazarin"
     ],
-    "_IgnoreInMasteryCount": true,
-    "InternalName": "/Lotus/Powersuits/Pacifist/PacifistFist",
     "Traits": [
       "Tenno"
     ],
+    "InternalName": "/Lotus/Powersuits/Pacifist/PacifistFist",
+    "UniqueTrait": {
+      "Description": "With his Restraint eroded, Baruuk commands the Desert Wind to deliver powerful radial strikes with his fists and feet. Each moment commanding the storm restores his Restraint.",
+      "Name": "Serene Storm"
+    },
     "Users": [
       "Baruuk"
     ],
@@ -22236,6 +22779,10 @@
       "Madurai"
     ],
     "InternalName": "/Lotus/Weapons/Infested/Melee/TipedoStaff/InfTipedoStaff",
+    "UniqueTrait": {
+      "Description": "Melee Status Effects grant +15% Attack Speed and +100% Toxin Damage for 6 seconds. Toxin will combine with Mods.",
+      "Name": "Frenzy"
+    },
     "_RetiredDisposition": 0.85,
     "Link": "Lesion",
     "SweepRadius": 0.25,
@@ -22269,7 +22816,7 @@
     "CompatibilityTags": [
       "POLEARMS_STANCE"
     ],
-    "SellPrice": 5000,
+    "SellPrice": 6000,
     "Attacks": [
       {
         "FireRate": 1,
@@ -22444,6 +22991,7 @@
     "Class": "Exalted Weapon",
     "HeavyAttack": 1500,
     "_IgnoreInMasteryCount": true,
+    "SlideAttack": 300,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 65,
     "Introduced": "25.3",
@@ -22452,11 +23000,14 @@
       "Naramon",
       "Naramon"
     ],
-    "SlideAttack": 300,
-    "InternalName": "/Lotus/Powersuits/MonkeyKing/WukongPrimeStaff",
     "Users": [
       "Wukong Prime"
     ],
+    "InternalName": "/Lotus/Powersuits/MonkeyKing/WukongPrimeStaff",
+    "UniqueTrait": {
+      "Description": "Summon the iron staff and unleash fury.",
+      "Name": "Primal Fury"
+    },
     "Traits": [
       "Tenno"
     ],
@@ -22733,9 +23284,11 @@
     "FollowThrough": 0.6
   },
   "Hirudo": {
-    "SellPrice": 5000,
-    "Conclave": true,
     "_TooltipAttackDisplay": 1,
+    "SellPrice": 5000,
+    "Slot": "Melee",
+    "Conclave": true,
+    "MovementSpeed": 0.05,
     "Class": "Sparring",
     "HeavyAttack": 845,
     "Traits": [
@@ -22750,7 +23303,10 @@
     ],
     "StancePolarity": "Naramon",
     "InternalName": "/Lotus/Weapons/Infested/Melee/InfWFAccompanyingSparring/InfestedKogake",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Critical Hits have 5% Life Steal and increases maximum Health by 5% for 15s. Stacks up to 25%",
+      "Name": "Invigorated"
+    },
     "SlideAttack": 260,
     "WindUp": 0.5,
     "_RetiredDisposition": 1.15,
@@ -23242,6 +23798,7 @@
     "FollowThrough": 0.6
   },
   "Tekko": {
+    "Slot": "Melee",
     "SellPrice": 5000,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -23259,7 +23816,9 @@
     ],
     "StancePolarity": "Vazarin",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Gauntlet/BrawlerKnuckles/BrawlerKnuckles",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "+6% Status Chance when wielded by Atlas"
+    },
     "SlideAttack": 480,
     "WindUp": 0.6,
     "_RetiredDisposition": 1.4,
@@ -23346,6 +23905,7 @@
     "Class": "Exalted Weapon",
     "HeavyAttack": 1250,
     "_IgnoreInMasteryCount": true,
+    "SlideAttack": 536,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "23.0",
@@ -23354,11 +23914,14 @@
       "Madurai",
       "Naramon"
     ],
-    "SlideAttack": 536,
-    "InternalName": "/Lotus/Powersuits/Excalibur/DoomSword",
     "Users": [
       "Excalibur"
     ],
+    "InternalName": "/Lotus/Powersuits/Excalibur/DoomSword",
+    "UniqueTrait": {
+      "Description": "Summon a sword of pure light and immense power.",
+      "Name": "Exalted Blade"
+    },
     "Traits": [
       "Tenno"
     ],
@@ -23563,7 +24126,7 @@
     "Slot": "Melee",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/TnoRapier/TnoRapier",
     "SlideAttack": 158,
-    "SellPrice": 5000,
+    "SellPrice": 7500,
     "IncarnonImage": "DestrezaIncarnon.png",
     "_RetiredDisposition": 1.25,
     "Link": "Destreza",
@@ -23939,6 +24502,7 @@
     "Class": "Exalted Weapon",
     "HeavyAttack": 1500,
     "_IgnoreInMasteryCount": true,
+    "SlideAttack": 300,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 65,
     "Introduced": "23.0",
@@ -23947,12 +24511,15 @@
       "Naramon",
       "Naramon"
     ],
-    "SlideAttack": 300,
-    "InternalName": "/Lotus/Powersuits/MonkeyKing/MonkeyKingStaff",
     "Users": [
       "Wukong",
       "Wukong Prime"
     ],
+    "InternalName": "/Lotus/Powersuits/MonkeyKing/MonkeyKingStaff",
+    "UniqueTrait": {
+      "Description": "Summon the iron staff and unleash fury.",
+      "Name": "Primal Fury"
+    },
     "Traits": [
       "Tenno"
     ],
@@ -24135,17 +24702,7 @@
     "FollowThrough": 0.4
   },
   "Okina Prime": {
-    "Tradable": 2,
-    "WindUp": 0.5,
-    "Traits": [
-      "Tenno"
-    ],
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Dual Daggers",
-    "HeavyAttack": 368,
-    "MeleeRange": 1.7,
-    "StancePolarity": "Vazarin",
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 50,
     "Introduced": "35.5.9",
@@ -24153,19 +24710,30 @@
       "Madurai",
       "Madurai"
     ],
-    "Slot": "Melee",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeOkina/PrimeOkina",
-    "SlideAttack": 368,
-    "SellPrice": 5000,
-    "IncarnonImage": "OkinaPrimeIncarnon.png",
     "_RetiredDisposition": 0.7,
     "Link": "Okina Prime",
-    "Name": "Okina Prime",
     "SweepRadius": 0.25,
+    "IncarnonDuration": 180,
+    "ComboDur": 5,
+    "Family": "Okina",
+    "Disposition": 1.2,
+    "Conclave": true,
+    "MovementSpeed": 0.05,
+    "Class": "Dual Daggers",
+    "HeavyAttack": 368,
+    "Image": "OkinaPrime.png",
+    "StancePolarity": "Vazarin",
+    "IncarnonImage": "OkinaPrimeIncarnon.png",
+    "Traits": [
+      "Tenno"
+    ],
+    "_TooltipAttackDisplay": 1,
+    "WindUp": 0.5,
     "CompatibilityTags": [
       "DUAL_DAGGERS_STANCE"
     ],
-    "MaxRank": 30,
+    "Tradable": 2,
     "Attacks": [
       {
         "FireRate": 1.17,
@@ -24265,20 +24833,21 @@
         "CritMultiplier": 2.6
       }
     ],
+    "Slot": "Melee",
+    "Name": "Okina Prime",
+    "SlideAttack": 368,
     "Mastery": 12,
-    "ComboDur": 5,
-    "IncarnonDuration": 180,
-    "Family": "Okina",
-    "Image": "OkinaPrime.png",
-    "Disposition": 1.2,
+    "SellPrice": 5000,
+    "MeleeRange": 1.7,
     "FollowThrough": 0.8
   },
   "Halikar": {
+    "SlideAttack": 298,
     "Conclave": true,
     "_TooltipAttackDisplay": 7,
     "Class": "Glaive",
     "HeavyAttack": 0,
-    "SlideAttack": 298,
+    "StancePolarity": "Naramon",
     "Traits": [
       "Grineer"
     ],
@@ -24291,7 +24860,9 @@
     ],
     "Name": "Halikar",
     "InternalName": "/Lotus/Weapons/Grineer/Melee/GrnBoomerang/GrnBoomerang",
-    "StancePolarity": "Naramon",
+    "UniqueTrait": {
+      "Description": "50% chance to disarm enemies when thrown"
+    },
     "Slot": "Melee",
     "WindUp": 1.2,
     "_RetiredDisposition": 1.44,
@@ -24319,35 +24890,38 @@
       },
       {
         "CritChance": 0.19,
+        "MaxActive": 1,
         "StatusChance": 0.31,
-        "Range": 30,
-        "FireRate": 1.17,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "ShotSpeed": 30,
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "IsSilent": true,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 130.4,
           "Slash": 16.3,
           "Impact": 16.3
         },
+        "Range": 23,
+        "FireRate": 1.17,
+        "ShotSpeed": 30,
+        "IsSilent": true,
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.1
       },
       {
         "CritChance": 0.19,
+        "StatusChance": 0.31,
         "AttackParentIndex": 2,
         "Range": 4.9,
         "FireRate": 1.17,
-        "StatusChance": 0.31,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -24360,60 +24934,67 @@
       {
         "CritChance": 0.19,
         "StatusChance": 0.31,
+        "Damage": {
+          "Blast": 450
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 4.9,
         "FireRate": 1.17,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 450
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.1
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
         "StatusChance": 0.33,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "Range": 30,
-        "FireRate": 0.833,
-        "ShotSpeed": 40,
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "PunchThrough": 1,
-        "ShotType": "Thrown",
+        "MaxActive": 1,
         "Damage": {
           "Puncture": 261.6,
           "Slash": 32.7,
           "Impact": 32.7
         },
+        "ShotSpeed": 40,
+        "Range": 30,
+        "FireRate": 0.833,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "IsSilent": true,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "PunchThrough": 1,
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.3
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "StatusChance": 0.33,
         "AttackParentIndex": 5,
         "Range": 4.9,
         "FireRate": 0.833,
-        "StatusChance": 0.33,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -24427,24 +25008,28 @@
         "ChargeTime": 1.192,
         "CritChance": 0.21,
         "StatusChance": 0.33,
+        "Damage": {
+          "Blast": 894
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 5,
         "Range": 4.9,
         "FireRate": 0.833,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "ForcedProcs": [
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 894
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.3
       },
       {
@@ -24501,36 +25086,37 @@
     "FollowThrough": 0.7
   },
   "Garuda Talons": {
+    "_IgnoreInMasteryCount": true,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Claws",
     "HeavyAttack": 1240,
-    "_IgnoreInMasteryCount": true,
-    "StancePolarity": "Madurai",
-    "Image": "GarudaTalons.png",
+    "Slot": "Melee",
+    "Users": [
+      "Garuda"
+    ],
+    "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "24.0",
     "Polarities": [
       "Madurai",
       "Naramon"
     ],
-    "Users": [
-      "Garuda"
-    ],
-    "InternalName": "/Lotus/Powersuits/Garuda/GarudaClaws",
     "Traits": [
       "Tenno"
     ],
-    "SlideAttack": 744,
+    "InternalName": "/Lotus/Powersuits/Garuda/GarudaClaws",
+    "Name": "Garuda Talons",
+    "StancePolarity": "Madurai",
     "WindUp": 0.6,
     "_RetiredDisposition": 0,
     "Link": "Garuda Talons",
-    "Slot": "Melee",
+    "SlideAttack": 744,
     "SweepRadius": 0.25,
     "CompatibilityTags": [
       "CLAWS_STANCE_STANCE"
     ],
-    "Name": "Garuda Talons",
+    "MeleeRange": 2.2,
     "Attacks": [
       {
         "FireRate": 1,
@@ -24589,11 +25175,11 @@
         "CritMultiplier": 2
       }
     ],
-    "MeleeRange": 2.2,
-    "ComboDur": 5,
     "MaxRank": 30,
-    "Family": "Garuda Talons",
+    "ComboDur": 5,
     "Mastery": 1,
+    "Family": "Garuda Talons",
+    "Image": "GarudaTalons.png",
     "Disposition": 1.2,
     "FollowThrough": 0.8
   },
@@ -24801,10 +25387,11 @@
     "FollowThrough": 1
   },
   "Arca Titron": {
+    "Slot": "Melee",
+    "SellPrice": 5000,
     "Users": [
       "Amalgam Arca Heqet"
     ],
-    "SellPrice": 5000,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Hammer",
@@ -24822,7 +25409,10 @@
     ],
     "StancePolarity": "Madurai",
     "InternalName": "/Lotus/Weapons/Corpus/Melee/Hammer/CorpusHammerWeapon",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Melee Kills grant the next Slam Attack +250% Damage and +2m Range, stacking up to 5x. Slam Attacks apply Electricity Status Effect.",
+      "Name": "Slam Capacitor"
+    },
     "SlideAttack": 720,
     "WindUp": 1.2,
     "_RetiredDisposition": 1.3,
@@ -24911,6 +25501,7 @@
       "Prime"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Scythe",
@@ -24925,7 +25516,9 @@
     ],
     "StancePolarity": "Zenurik",
     "InternalName": "/Lotus/Weapons/Tenno/Melee/Scythe/PrimeVento/PrimeVentoScythe",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "On Status Effect: Inflict Tau Status Effect. +50% Additional Combo Count Chance when wielded by Caliban"
+    },
     "SlideAttack": 490,
     "WindUp": 1,
     "_RetiredDisposition": 0.65,
@@ -25316,13 +25909,14 @@
     "Disposition": 1.2,
     "HeavySlamAttack": 462,
     "Conclave": true,
-    "_TooltipAttackDisplay": 1,
+    "MovementSpeed": 0.1,
     "Class": "Dagger",
     "HeavyAttack": 308,
     "HeavySlamForcedProcs": [
       "Lifted"
     ],
     "StancePolarity": "Madurai",
+    "_TooltipAttackDisplay": 1,
     "Traits": [
       "Tenno"
     ],
@@ -25545,36 +26139,40 @@
       },
       {
         "CritChance": 0.14,
+        "HomingAngle": 30,
+        "MaxActive": 1,
         "StatusChance": 0.36,
-        "Range": 40,
-        "FireRate": 0.833,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "ShotSpeed": 25,
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "IsSilent": true,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 40,
           "Electricity": 110,
           "Slash": 80,
           "Impact": 20
         },
+        "Range": 40,
+        "FireRate": 0.833,
+        "ShotSpeed": 25,
+        "IsSilent": true,
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 1.8
       },
       {
         "CritChance": 0.14,
+        "StatusChance": 0.36,
         "AttackParentIndex": 2,
         "Range": 6,
         "FireRate": 0.833,
-        "StatusChance": 0.36,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -25587,61 +26185,71 @@
       {
         "CritChance": 0.14,
         "StatusChance": 0.36,
+        "Damage": {
+          "Electricity": 690
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 6,
         "FireRate": 0.833,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Electricity"
+        ],
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "ForcedProcs": [
-          "Electricity"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Electricity": 690
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 1.8
       },
       {
-        "ChargeTime": 1.192,
         "CritChance": 0.16,
+        "BodyPunchThrough": true,
+        "MaxActive": 1,
+        "Range": 40,
+        "FireRate": 0.833,
+        "HomingRange": 24,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "ShotType": "Thrown",
+        "CritMultiplier": 2,
+        "ChargeTime": 1.192,
+        "HomingAngle": 30,
+        "ShotSpeed": 35,
+        "Bounces": 3,
+        "IsSilent": true,
+        "PunchThrough": 1,
         "StatusChance": 0.38,
         "ForcedProcs": [
           "Electricity"
         ],
-        "Range": 40,
-        "FireRate": 0.833,
-        "ShotSpeed": 35,
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "PunchThrough": 1,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 20,
           "Electricity": 200,
           "Slash": 230,
           "Impact": 56
-        },
-        "CritMultiplier": 2
+        }
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.16,
+        "StatusChance": 0.38,
         "AttackParentIndex": 5,
         "Range": 6,
         "FireRate": 0.833,
-        "StatusChance": 0.38,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -25655,24 +26263,28 @@
         "ChargeTime": 1.192,
         "CritChance": 0.16,
         "StatusChance": 0.38,
+        "Damage": {
+          "Electricity": 1380
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 5,
         "Range": 6,
         "FireRate": 0.833,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Electricity"
+        ],
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "ForcedProcs": [
-          "Electricity"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Electricity": 1380
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2
       },
       {
@@ -25729,8 +26341,9 @@
     "FollowThrough": 0.7
   },
   "Galariak Prime": {
-    "Users": {},
+    "StancePolarity": "Zenurik",
     "SlideAttack": 468,
+    "Users": {},
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Scythe",
@@ -25748,7 +26361,9 @@
     ],
     "Name": "Galariak Prime",
     "InternalName": "/Lotus/Weapons/Grineer/Melee/Scythe/GrnDrillScythe/GrnDrillScythe",
-    "StancePolarity": "Zenurik",
+    "UniqueTrait": {
+      "Description": "Gain 10% Final Critical Chance for each unique Status Effect on the target"
+    },
     "Slot": "Melee",
     "WindUp": 1,
     "_RetiredDisposition": 0.9,
@@ -25828,19 +26443,7 @@
     "FollowThrough": 0.6
   },
   "Whipclaw": {
-    "SlideAttack": 200,
-    "HeavySlamAttack": 300,
-    "_IgnoreInMasteryCount": true,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Exalted Weapon",
-    "HeavyAttack": 450,
-    "Users": [
-      "Khora"
-    ],
-    "Traits": [
-      "Tenno"
-    ],
+    "MaxRank": 30,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 90,
     "Introduced": "38.5",
@@ -25848,15 +26451,33 @@
       "Madurai",
       "Vazarin"
     ],
-    "Name": "Whipclaw",
     "InternalName": "/Lotus/Powersuits/Khora/KhoraWhipclawWeapon",
-    "StancePolarity": "Zenurik",
-    "Slot": "Melee",
-    "WindUp": 0.4,
-    "HeavySlamRadius": 0,
+    "UniqueTrait": {
+      "Description": "Send enemies reeling with a deafening whipcrack. Stats are boosted by the equipped mods on Whipclaw.",
+      "Name": "Whipclaw"
+    },
     "Link": "Whipclaw (Weapon)",
-    "SlamAttack": 300,
     "SweepRadius": 0.25,
+    "ComboDur": 5,
+    "Family": "Whipclaw",
+    "DefaultUpgrades": [
+      "Whipclaw"
+    ],
+    "HeavySlamAttack": 300,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Exalted Weapon",
+    "HeavyAttack": 450,
+    "Image": "Whipclaw130xWhite.png",
+    "Users": [
+      "Khora"
+    ],
+    "StancePolarity": "Zenurik",
+    "WindUp": 0.4,
+    "Traits": [
+      "Tenno"
+    ],
+    "_IgnoreInMasteryCount": true,
     "CompatibilityTags": [
       "POWER_WEAPON",
       "POWER_WEAPON_LITE",
@@ -25864,7 +26485,7 @@
       "NO_SLIDE",
       "NO_ATTACK_SPEED"
     ],
-    "MeleeRange": 10,
+    "Slot": "Melee",
     "Attacks": [
       {
         "CritChance": 0.25,
@@ -25882,21 +26503,20 @@
         "CritMultiplier": 2
       }
     ],
-    "MaxRank": 30,
-    "ComboDur": 5,
-    "Image": "Whipclaw130xWhite.png",
-    "Family": "Whipclaw",
+    "SlideAttack": 200,
+    "Name": "Whipclaw",
+    "MeleeRange": 10,
+    "SlamAttack": 300,
     "SlamRadius": 0,
-    "FollowThrough": 0.5,
-    "DefaultUpgrades": [
-      "Whipclaw"
-    ]
+    "HeavySlamRadius": 0,
+    "FollowThrough": 0.5
   },
   "Exalted Prime Blade": {
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Exalted Weapon",
     "HeavyAttack": 1250,
+    "_IgnoreInMasteryCount": true,
     "GripType": "MELEE_ONE_HAND",
     "BlockAngle": 60,
     "Introduced": "23.0",
@@ -25905,11 +26525,14 @@
       "Madurai",
       "Naramon"
     ],
-    "_IgnoreInMasteryCount": true,
-    "InternalName": "/Lotus/Powersuits/Excalibur/DoomSwordPrime",
     "Traits": [
       "Tenno"
     ],
+    "InternalName": "/Lotus/Powersuits/Excalibur/DoomSwordPrime",
+    "UniqueTrait": {
+      "Description": "Summon a sword of pure light and immense power.",
+      "Name": "Exalted Blade"
+    },
     "Users": [
       "Excalibur Prime"
     ],
@@ -26265,33 +26888,36 @@
       },
       {
         "CritChance": 0.19,
-        "Range": 34,
-        "FireRate": 1,
+        "MaxActive": 1,
         "StatusChance": 0.33,
-        "IsSilent": true,
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "ShotSpeed": 35,
-        "ShotType": "Thrown",
+        "Range": 26,
+        "FireRate": 1,
         "Damage": {
           "Puncture": 39,
           "Toxin": 77,
           "Slash": 52,
           "Impact": 33
         },
+        "ShotSpeed": 35,
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "IsSilent": true,
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.1
       },
       {
         "CritChance": 0.19,
+        "StatusChance": 0.3,
         "AttackParentIndex": 2,
         "Range": 4.8,
         "FireRate": 1,
-        "StatusChance": 0.3,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 3,
         "AttackName": "Throw Bounce Explosion",
         "IsSilent": true,
@@ -26304,63 +26930,70 @@
       {
         "CritChance": 0.19,
         "StatusChance": 0.3,
+        "Damage": {
+          "Toxin": 666
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 4.8,
         "FireRate": 1,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Toxin",
+          "Impact"
+        ],
+        "AttackIndex": 4,
+        "AttackName": "Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 4,
-        "AttackName": "Throw Recall Explosion",
-        "ForcedProcs": [
-          "Toxin",
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Toxin": 666
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.1
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
         "StatusChance": 0.34,
-        "ForcedProcs": [
-          "Toxin",
-          "Impact"
-        ],
-        "Range": 34,
-        "FireRate": 0.833,
-        "ShotSpeed": 45,
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "PunchThrough": 1,
-        "ShotType": "Thrown",
+        "MaxActive": 1,
         "Damage": {
           "Puncture": 80,
           "Toxin": 162,
           "Slash": 114,
           "Impact": 46
         },
+        "ShotSpeed": 45,
+        "Range": 34,
+        "FireRate": 0.833,
+        "ForcedProcs": [
+          "Toxin",
+          "Impact"
+        ],
+        "IsSilent": true,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "PunchThrough": 1,
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.3
       },
       {
         "ChargeTime": 1.192,
         "CritChance": 0.21,
+        "StatusChance": 0.3,
         "AttackParentIndex": 5,
         "Range": 4.8,
         "FireRate": 0.833,
-        "StatusChance": 0.3,
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackIndex": 6,
         "AttackName": "Charged Throw Bounce Explosion",
         "IsSilent": true,
@@ -26374,25 +27007,29 @@
         "ChargeTime": 1.192,
         "CritChance": 0.21,
         "StatusChance": 0.3,
+        "Damage": {
+          "Toxin": 1318
+        },
+        "SelfStagger": true,
         "AttackParentIndex": 5,
         "Range": 4.8,
         "FireRate": 0.833,
+        "IsSilent": true,
+        "ForcedProcs": [
+          "Toxin",
+          "Impact"
+        ],
+        "AttackIndex": 7,
+        "AttackName": "Charged Throw Recall Explosion",
         "Falloff": {
           "EndRange": 4.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "IsSilent": true,
-        "AttackIndex": 7,
-        "AttackName": "Charged Throw Recall Explosion",
-        "ForcedProcs": [
-          "Toxin",
-          "Impact"
-        ],
         "ShotType": "AoE",
-        "Damage": {
-          "Toxin": 1318
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2.3
       },
       {
@@ -26743,6 +27380,7 @@
       "Technocyte Coda"
     ],
     "SellPrice": 5000,
+    "Slot": "Melee",
     "Conclave": false,
     "_TooltipAttackDisplay": 7,
     "Class": "Glaive",
@@ -26758,7 +27396,9 @@
     ],
     "StancePolarity": "Naramon",
     "InternalName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaPathocyst/CodaPathocyst",
-    "Slot": "Melee",
+    "UniqueTrait": {
+      "Description": "Attacks spawn allied Miasmites that last for 7 seconds, that will explode in a larger area than the normal Pathocyst"
+    },
     "SlideAttack": 540,
     "WindUp": 1.2,
     "_RetiredDisposition": 0.65,
@@ -26787,20 +27427,21 @@
       },
       {
         "CritChance": 0.22,
+        "StatusChance": 0.36,
         "Range": 30,
         "FireRate": 0.667,
-        "StatusChance": 0.36,
-        "IsSilent": true,
-        "AttackIndex": 2,
-        "AttackName": "Throw",
-        "ShotSpeed": 30,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 45,
           "Viral": 123,
           "Slash": 80,
           "Impact": 49
         },
+        "ShotSpeed": 30,
+        "AttackIndex": 2,
+        "AttackName": "Throw",
+        "IsSilent": true,
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.4
       },
       {
@@ -26824,16 +27465,17 @@
         "CritMultiplier": 2.4
       },
       {
-        "CritChance": 0.12,
+        "CritChance": 0.22,
         "StatusChance": 0.36,
-        "AttackParentIndex": 2,
-        "Range": 4.9,
-        "FireRate": 0.667,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
+        "AttackParentIndex": 2,
+        "Range": 4.9,
+        "FireRate": 0.667,
+        "SelfStagger": true,
         "IsSilent": true,
         "AttackIndex": 4,
         "AttackName": "Throw Recall Explosion",
@@ -26850,20 +27492,21 @@
       {
         "ChargeTime": 1.192,
         "CritChance": 0.24,
+        "StatusChance": 0.38,
         "Range": 30,
         "FireRate": 0.833,
-        "StatusChance": 0.38,
-        "IsSilent": true,
-        "AttackIndex": 5,
-        "AttackName": "Charged Throw",
-        "ShotSpeed": 30,
-        "ShotType": "Thrown",
         "Damage": {
           "Puncture": 125,
           "Viral": 201,
           "Slash": 137,
           "Impact": 131
         },
+        "ShotSpeed": 30,
+        "AttackIndex": 5,
+        "AttackName": "Charged Throw",
+        "IsSilent": true,
+        "ShotType": "Thrown",
+        "Bounces": 3,
         "CritMultiplier": 2.5
       },
       {
@@ -26891,14 +27534,15 @@
         "ChargeTime": 1.192,
         "CritChance": 0.24,
         "StatusChance": 0.38,
-        "AttackParentIndex": 5,
-        "Range": 4.9,
-        "FireRate": 0.833,
         "Falloff": {
           "EndRange": 4.9,
           "Reduction": 0,
           "StartRange": 0
         },
+        "AttackParentIndex": 5,
+        "Range": 4.9,
+        "FireRate": 0.833,
+        "SelfStagger": true,
         "IsSilent": true,
         "AttackIndex": 7,
         "AttackName": "Charged Throw Recall Explosion",

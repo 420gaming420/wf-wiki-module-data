@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-30T09:06:12.550Z"
+    "converted_at": "2027-01-02T08:54:04.811Z"
   },
   "_comments": "\t\t\t\t--Range = 50,",
   "Castanas": {
@@ -44,6 +44,7 @@
     "Attacks": [
       {
         "CritChance": 0.08,
+        "MaxActive": 6,
         "Falloff": {
           "EndRange": 3.6,
           "Reduction": 0.4,
@@ -56,13 +57,18 @@
         "AttackName": "Mid-Flight Detonation",
         "ShotType": "Projectile",
         "CritMultiplier": 1.5,
+        "IsSilent": true,
+        "Ignores": [
+          "ConditionOverload"
+        ],
         "AmmoCost": 1,
-        "MaxSpread": 0,
         "ShotSpeed": 60,
+        "Lifetime": 8,
+        "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.22,
-        "IsSilent": true,
+        "Gravity": true,
         "Damage": {
           "Electricity": 160
         }
@@ -80,7 +86,11 @@
         "AttackIndex": 2,
         "AttackName": "Embedded Detonation",
         "ShotType": "AoE",
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 1.5,
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "IsSilent": true,
         "MaxSpread": 0,
@@ -194,11 +204,12 @@
     "Name": "Kunai",
     "Attacks": [
       {
-        "CritChance": 0.08,
         "StatusChance": 0.08,
+        "CritChance": 0.08,
         "FireRate": 3.33,
         "ShotSpeed": 70,
         "IsSilent": true,
+        "Gravity": true,
         "MinSpread": 0,
         "AmmoCost": 1,
         "Multishot": 1,
@@ -221,6 +232,9 @@
         "AttackIndex": 2,
         "AttackName": "Incarnon Form",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2,
         "Accuracy": 10,
         "AmmoCost": 1,
@@ -275,12 +289,17 @@
     "Name": "Seer",
     "Attacks": [
       {
-        "CritChance": 0.05,
         "StatusChance": 0.13,
+        "CritChance": 0.05,
         "FireRate": 2,
         "ShotSpeed": 200,
         "IsSilent": false,
         "MinSpread": 0.5,
+        "Damage": {
+          "Puncture": 33.67,
+          "Slash": 33.67,
+          "Impact": 33.67
+        },
         "AmmoCost": 1,
         "Multishot": 1,
         "MaxSpread": 12,
@@ -288,11 +307,9 @@
         "AttackName": "Normal Attack",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Puncture": 33.67,
-          "Slash": 33.67,
-          "Impact": 33.67
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.5
       }
     ],
@@ -302,26 +319,29 @@
     "AmmoType": "Secondary"
   },
   "Euphona Prime": {
+    "Mastery": 14,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Shotgun Sidearm",
     "MaxRank": 30,
-    "Mastery": 14,
     "Traits": [
       "Prime",
       "Vaulted"
     ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 2,
+    "GripType": "GUN_ONE_HAND",
+    "Slot": "Secondary",
     "Introduced": "19.11.5",
     "Polarities": [
       "Madurai",
       "Madurai",
       "Madurai"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/AllNew1hSG/AllNew1hSG",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/AllNew1hSG/AllNew1hSG",
+    "UniqueTrait": {
+      "Description": "Alternate Fire shoots a widespread buckshot"
+    },
     "Magazine": 5,
     "Image": "EuphonaPrime.png",
     "_RetiredDisposition": 0.95,
@@ -339,11 +359,12 @@
     "Name": "Euphona Prime",
     "Attacks": [
       {
-        "CritChance": 0.3,
         "StatusChance": 0.02,
+        "CritChance": 0.3,
         "FireRate": 1.5,
         "ShotSpeed": 500,
         "IsSilent": false,
+        "Gravity": true,
         "MinSpread": 0,
         "AmmoCost": 1,
         "Multishot": 1,
@@ -506,23 +527,27 @@
     "AmmoType": "Secondary"
   },
   "Catabolyst": {
+    "Traits": [
+      "Infested"
+    ],
+    "Magazine": 31,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Magazine": 31,
-    "Traits": [
-      "Infested"
-    ],
-    "GripType": "GUN_ONE_HAND",
     "Slot": "Secondary",
+    "SellPrice": 5000,
+    "GripType": "GUN_ONE_HAND",
+    "ReloadEmpty": 2.125,
     "Introduced": "29.5",
     "Polarities": [
       "Madurai"
     ],
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Infested/Pistols/InfBeamPistol/InfBeamPistol",
     "Link": "Catabolyst",
+    "InternalName": "/Lotus/Weapons/Infested/Pistols/InfBeamPistol/InfBeamPistol",
+    "UniqueTrait": {
+      "Description": "Throws a Corrosive grenade when reloading. Reloading from an empty magazine throws a larger grenade with increased Damage, Critical Chance and Status Chance"
+    },
     "AmmoType": "Secondary",
     "Mastery": 11,
     "_RetiredDisposition": 1.2,
@@ -569,6 +594,9 @@
         "IsSilent": false,
         "ShotSpeed": 0,
         "MaxSpread": 23,
+        "Damage": {
+          "Impact": 11
+        },
         "FireRate": 12,
         "Multishot": 1,
         "MinSpread": 9,
@@ -576,9 +604,9 @@
         "AttackName": "Partial Reload Impact",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Impact": 11
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.9
       },
       {
@@ -589,6 +617,7 @@
           "Reduction": 0.5,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 5,
         "FireRate": 12,
@@ -604,12 +633,15 @@
         "CritMultiplier": 2.9
       },
       {
-        "CritChance": 0.31,
         "StatusChance": 0.59,
+        "CritChance": 0.31,
         "IsSilent": false,
         "ShotSpeed": 0,
         "Reload": 2.1,
         "MaxSpread": 23,
+        "Damage": {
+          "Impact": 11
+        },
         "FireRate": 12,
         "Multishot": 1,
         "MinSpread": 9,
@@ -617,9 +649,9 @@
         "AttackName": "Reload From Empty Impact",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Impact": 11
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.9
       },
       {
@@ -630,6 +662,7 @@
           "Reduction": 0.5,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 4,
         "Range": 7,
         "FireRate": 12,
@@ -770,11 +803,12 @@
     "Name": "Spira",
     "Attacks": [
       {
-        "CritChance": 0.3,
         "StatusChance": 0.08,
+        "CritChance": 0.3,
         "FireRate": 2.5,
         "ShotSpeed": 70,
         "IsSilent": true,
+        "Gravity": true,
         "MinSpread": 0,
         "AmmoCost": 1,
         "Multishot": 1,
@@ -829,15 +863,16 @@
     "Name": "Staticor",
     "Attacks": [
       {
-        "CritChance": 0.14,
         "StatusChance": 0.28,
+        "CritChance": 0.14,
         "FireRate": 3.5,
         "ShotSpeed": 60,
         "IsSilent": false,
+        "MaxSpread": 12,
         "MinSpread": 0,
         "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 12,
+        "Lifetime": 3,
         "AttackIndex": 1,
         "AttackName": "Uncharged Projectile",
         "PunchThrough": 0,
@@ -855,6 +890,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 2.4,
         "FireRate": 3.5,
@@ -875,9 +911,10 @@
         "StatusChance": 0.28,
         "FireRate": 3.5,
         "ShotSpeed": 40,
+        "IsSilent": false,
         "AmmoCost": 5,
         "Multishot": 1,
-        "IsSilent": false,
+        "Lifetime": 3,
         "AttackIndex": 3,
         "AttackName": "Fully Charged Projectile",
         "PunchThrough": 0,
@@ -896,6 +933,7 @@
           "Reduction": 0.9,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 3,
         "Range": 9.6,
         "FireRate": 3.5,
@@ -1109,7 +1147,7 @@
         "IsSilent": false,
         "Falloff": {
           "EndRange": 14,
-          "Reduction": 0.75,
+          "Reduction": 0.7619,
           "StartRange": 7
         },
         "Range": 300,
@@ -1161,25 +1199,28 @@
     "AmmoType": "Secondary"
   },
   "Pyrana Prime": {
+    "Mastery": 13,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Shotgun Sidearm",
     "MaxRank": 30,
-    "Mastery": 13,
     "Traits": [
       "Prime",
       "Vaulted"
     ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 2,
+    "GripType": "GUN_ONE_HAND",
+    "Slot": "Secondary",
     "Introduced": "23.0.3",
     "Polarities": [
       "Madurai",
       "Madurai"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimePyrana/PrimePyranaPistol",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimePyrana/PrimePyranaPistol",
+    "UniqueTrait": {
+      "Description": "Three kills within 2 seconds will summon a second Pyrana Prime for 6 seconds, granting doubled Magazine Size and +40% Fire Rate"
+    },
     "Magazine": 12,
     "Image": "PyranaPrime.png",
     "_RetiredDisposition": 0.65,
@@ -1229,6 +1270,7 @@
   "Akarius Prime": {
     "Magazine": 8,
     "Slot": "Secondary",
+    "Link": "Akarius Prime",
     "Conclave": false,
     "_TooltipAttackDisplay": 2,
     "Class": "Dual Pistols",
@@ -1248,7 +1290,9 @@
     ],
     "SellPrice": 5000,
     "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeAkarius/PrimeAkariusWeapon",
-    "Link": "Akarius Prime",
+    "UniqueTrait": {
+      "Description": "+50% Reload Speed while Sprinting. Bonus doubled when wielded by Gauss"
+    },
     "AmmoType": "Secondary",
     "Mastery": 14,
     "_RetiredDisposition": 0.65,
@@ -1271,6 +1315,9 @@
         "AttackIndex": 1,
         "AttackName": "Rocket Impact",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2,
         "BurstDelay": 0.12,
         "AmmoCost": 1,
@@ -1285,28 +1332,29 @@
         }
       },
       {
-        "StatusChance": 0.34,
         "CritChance": 0.18,
+        "BurstCount": 2,
         "Falloff": {
           "EndRange": 7.8,
           "Reduction": 0.7,
           "StartRange": 0
         },
         "Range": 7.8,
-        "BurstCount": 2,
-        "AttackParentIndex": 1,
-        "BurstDelay": 0.12,
         "FireRate": 3.667,
         "Multishot": 1,
-        "IsSilent": false,
         "AttackIndex": 2,
         "AttackName": "Rocket Detonation",
-        "PunchThrough": 0,
         "ShotType": "AoE",
+        "CritMultiplier": 2,
+        "SelfStagger": true,
+        "AttackParentIndex": 1,
+        "BurstDelay": 0.12,
+        "PunchThrough": 0,
+        "StatusChance": 0.34,
+        "IsSilent": false,
         "Damage": {
           "Blast": 509
-        },
-        "CritMultiplier": 2
+        }
       }
     ],
     "Family": "Akarius",
@@ -1446,23 +1494,26 @@
       {
         "CritChance": 0.26,
         "StatusChance": 0.4,
+        "Damage": {
+          "Heat": 700
+        },
         "AttackParentIndex": 2,
         "Range": 6,
         "FireRate": 1,
         "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 3,
+        "AttackName": "Incarnon Form Radial Attack",
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.6,
           "StartRange": 0
         },
-        "AttackIndex": 3,
-        "AttackName": "Incarnon Form Radial Attack",
-        "IsSilent": false,
         "ShotType": "AoE",
-        "Damage": {
-          "Heat": 700
-        },
-        "CritMultiplier": 2.4
+        "CritMultiplier": 2.4,
+        "BonusShare": {
+          "ConditionOverload": 1
+        }
       }
     ],
     "Family": "Zylok",
@@ -1475,13 +1526,16 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "GripType": "GUN_ONE_HAND",
     "Magazine": 72,
-    "Introduced": "25.4.0",
+    "GripType": "GUN_ONE_HAND",
     "Slot": "Secondary",
+    "Introduced": "25.4.0",
     "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Grineer/Pistols/GrnAmphisPistol/GrnAmphisPistol",
     "Link": "Quatz",
+    "InternalName": "/Lotus/Weapons/Grineer/Pistols/GrnAmphisPistol/GrnAmphisPistol",
+    "UniqueTrait": {
+      "Description": "Uses Auto firing mode when hip-firing, and Burst firing mode when aiming. Reloading from empty deals an Electricity Status Effect to nearby enemies"
+    },
     "AmmoType": "Secondary",
     "Mastery": 9,
     "_RetiredDisposition": 1.2,
@@ -1614,21 +1668,24 @@
     "AmmoType": "Secondary"
   },
   "Sepulcrum": {
+    "Magazine": 90,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Magazine": 90,
     "Traits": [
       "Entrati"
     ],
-    "GripType": "GUN_ONE_HAND",
     "Slot": "Secondary",
+    "GripType": "GUN_ONE_HAND",
+    "SellPrice": 5000,
     "Introduced": "29",
     "Polarities": {},
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Thanotech/ThanoPistol/ThanotechPistol",
     "Link": "Sepulcrum",
+    "InternalName": "/Lotus/Weapons/Thanotech/ThanoPistol/ThanotechPistol",
+    "UniqueTrait": {
+      "Description": "Kills with Primary Fire charge up Alternate Fire, which targets up to 5 enemies with the reticle. Fire after lock-on to deploy homing explosive projectiles"
+    },
     "AmmoType": "Secondary",
     "Mastery": 14,
     "_RetiredDisposition": 1.1,
@@ -1651,6 +1708,9 @@
         "AttackIndex": 1,
         "AttackName": "Primary-Fire",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.2,
         "BurstDelay": 0,
         "AmmoCost": 1,
@@ -1667,41 +1727,50 @@
         }
       },
       {
-        "StatusChance": 0.14,
         "CritChance": 0.3,
+        "BurstCount": 2,
         "Falloff": {
           "EndRange": 1.6,
           "Reduction": 0.2,
           "StartRange": 0
         },
         "Range": 1.6,
-        "BurstCount": 2,
-        "AttackParentIndex": 1,
-        "BurstDelay": 0,
         "FireRate": 1.83,
         "Multishot": 1,
-        "IsSilent": false,
         "AttackIndex": 2,
         "AttackName": "Radial Attack",
-        "PunchThrough": 0,
         "ShotType": "AoE",
+        "CritMultiplier": 2.2,
+        "SelfStagger": true,
+        "AttackParentIndex": 1,
+        "BurstDelay": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.14,
+        "IsSilent": false,
         "Damage": {
           "Heat": 46
-        },
-        "CritMultiplier": 2.2
+        }
       },
       {
         "CritChance": 0.38,
+        "MaxTargets": 5,
+        "AltFireCharges": {
+          "Kills": 5
+        },
         "FireRate": 1,
         "Multishot": 1,
         "AttackIndex": 3,
         "AttackName": "Lock-On Mode",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 3,
         "Accuracy": 1.8,
-        "AmmoCost": 0,
         "IsSilent": false,
+        "AmmoCost": 0,
         "ShotSpeed": 60,
+        "LockOnRange": 80,
         "MaxSpread": 60,
         "MinSpread": 50,
         "PunchThrough": 0,
@@ -1723,6 +1792,7 @@
           "Reduction": 0.2,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 3,
         "Range": 3,
         "FireRate": 1,
@@ -1932,15 +2002,18 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "GripType": "GUN_ONE_HAND",
     "Mastery": 7,
-    "Introduced": "8.0",
+    "GripType": "GUN_ONE_HAND",
     "Traits": [
       "Grineer"
     ],
+    "Introduced": "8.0",
     "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/ClanTech/Bio/AcidDartPistol",
     "SellPrice": 2500,
+    "InternalName": "/Lotus/Weapons/ClanTech/Bio/AcidDartPistol",
+    "UniqueTrait": {
+      "Description": "Shots apply a guaranteed Toxin Status Effect"
+    },
     "Magazine": 15,
     "Image": "Acrid.png",
     "_RetiredDisposition": 1.33,
@@ -1984,24 +2057,28 @@
     "AmmoType": "Secondary"
   },
   "Pandero Prime": {
+    "Mastery": 14,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Mastery": 14,
     "Traits": [
       "Prime",
       "Vaulted"
     ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 2,
+    "GripType": "GUN_ONE_HAND",
+    "Slot": "Secondary",
     "Introduced": "29.9",
     "Polarities": [
       "Madurai"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimePandero/PanderoPrimeWeapon",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimePandero/PanderoPrimeWeapon",
+    "UniqueTrait": {
+      "Description": "Alternate Fire rapidly expends Magazine in single burst. Killing an enemy with Alternate Fire headshot increases speed of next Reload when wielded by Octavia",
+      "Name": "Vivace"
+    },
     "Link": "Pandero Prime",
     "AmmoType": "Secondary",
     "_RetiredDisposition": 1.1,
@@ -2070,6 +2147,7 @@
   "Telos Akbolto": {
     "Mastery": 11,
     "SyndicateEffect": "Truth",
+    "SellPrice": 5000,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Dual Pistols",
@@ -2090,7 +2168,10 @@
     ],
     "Slot": "Secondary",
     "InternalName": "/Lotus/Weapons/Syndicates/ArbitersOfHexis/Pistols/AHAkbolto",
-    "SellPrice": 5000,
+    "UniqueTrait": {
+      "Description": "Gain Affinity to fill the Arbiters of Hexis meter and trigger a 25m Gas explosion, restoring 25% Health and increasing Parkour Velocity by +25% for 30 seconds",
+      "Name": "Truth"
+    },
     "Magazine": 30,
     "Image": "TelosAkbolto.png",
     "_RetiredDisposition": 1.25,
@@ -2146,6 +2227,10 @@
       "Omni"
     ],
     "InternalName": "/Lotus/Powersuits/Brysko/BryskoRevolver",
+    "UniqueTrait": {
+      "Description": "Alternate Fire rapidly shoots all projectiles in the chamber in a fan pattern with high Status Chance.",
+      "Name": "Fan the Hammer"
+    },
     "_IgnoreInMasteryCount": true,
     "Slot": "Secondary",
     "Traits": [
@@ -2190,11 +2275,15 @@
       },
       {
         "CritChance": 0.2,
+        "Range": 60,
         "FireRate": 4.1667,
         "BurstReloadDelay": 1,
         "AttackIndex": 2,
         "AttackName": "Alt-Fire",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.8,
         "Trigger": "Mag Burst",
         "BurstDelay": 0.1,
@@ -2226,6 +2315,7 @@
         "AttackName": "Alt-Fire Radial Attack",
         "ShotType": "AoE",
         "CritMultiplier": 1.8,
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "AmmoCost": 0,
         "MaxSpread": 0.5,
@@ -2243,32 +2333,36 @@
     "AmmoType": "Secondary"
   },
   "Tenet Diplos": {
-    "Magazine": 92,
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Dual Pistols",
-    "MaxRank": 40,
+    "Tradable": 3,
+    "Link": "Tenet Diplos",
     "Traits": [
       "Corpus",
       "Tenet"
     ],
-    "Tradable": 3,
-    "GripType": "DUAL_GUN_GUN",
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Dual Pistols",
+    "MaxRank": 40,
     "Slot": "Secondary",
+    "SellPrice": 5000,
+    "GripType": "DUAL_GUN_GUN",
+    "InternalName": "/Lotus/Weapons/Corpus/Pistols/CrpBriefcaseAkimbo/CrpBriefcaseAkimboPistol",
     "Introduced": "30.5",
     "Polarities": [
       "Madurai"
     ],
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Corpus/Pistols/CrpBriefcaseAkimbo/CrpBriefcaseAkimboPistol",
-    "IsLichWeapon": true,
     "AmmoType": "Secondary",
+    "HolsterReloadRate": 0.1,
+    "UniqueTrait": {
+      "Description": "Target up to 8 enemies by aiming, then fire to release 2 shots at each target. Reloads 10% of Magazine per second while holstered"
+    },
     "Mastery": 16,
+    "Magazine": 92,
     "_RetiredDisposition": 0.75,
     "Accuracy": 100,
     "Trigger": "Auto / Burst",
     "ExilusPolarity": "Madurai",
-    "Link": "Tenet Diplos",
+    "IsLichWeapon": true,
     "Reload": 2.8,
     "AmmoPickup": 40,
     "Image": "TenetDiplos.png",
@@ -2298,19 +2392,24 @@
       },
       {
         "CritChance": 0.36,
+        "MaxTargets": 8,
         "Range": 60,
         "FireRate": 1,
         "BurstReloadDelay": 0.1,
         "AttackIndex": 2,
         "AttackName": "Lock-on Mode",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.2,
         "Accuracy": 62.5,
         "Trigger": "Burst",
+        "LockOnRange": 60,
         "BurstDelay": 0.06,
         "AmmoCost": 2,
-        "MaxSpread": 2,
         "ShotSpeed": 200,
+        "MaxSpread": 2,
         "Multishot": 1,
         "MinSpread": 1.2,
         "PunchThrough": 0,
@@ -2332,25 +2431,28 @@
     ]
   },
   "Onos": {
+    "Traits": [
+      "Entrati",
+      "Incarnon"
+    ],
     "Magazine": 20,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "IncarnonChargeGain": 30,
-    "Traits": [
-      "Entrati",
-      "Incarnon"
-    ],
     "Slot": "Secondary",
-    "GripType": "GUN_ONE_HAND",
     "SellPrice": 5000,
+    "GripType": "GUN_ONE_HAND",
+    "Link": "Onos",
     "Introduced": "35.5",
     "Polarities": [
       "Madurai"
     ],
-    "Link": "Onos",
-    "InternalName": "/Lotus/Weapons/Thanotech/EntratiWristGun/EntratiWristGunWeapon",
     "AmmoType": "Secondary",
+    "InternalName": "/Lotus/Weapons/Thanotech/EntratiWristGun/EntratiWristGunWeapon",
+    "UniqueTrait": {
+      "Description": "Headshots charge Incarnon Form. Alternate Fire transforms weapon into Incarnon Form of an arm cannon."
+    },
     "MaxRank": 30,
     "Mastery": 14,
     "_RetiredDisposition": 0.85,
@@ -2367,12 +2469,15 @@
     "Name": "Onos",
     "Attacks": [
       {
-        "CritChance": 0.26,
-        "FireRate": 1.4,
-        "StatusChance": 0.22,
-        "Trigger": "Auto",
         "ShotSpeed": 100,
+        "CritChance": 0.26,
+        "StatusChance": 0.22,
+        "FireRate": 1.4,
+        "Trigger": "Auto",
         "MinSpread": 0,
+        "Damage": {
+          "Puncture": 220
+        },
         "AmmoCost": 1,
         "Multishot": 1,
         "MaxSpread": 5,
@@ -2380,9 +2485,9 @@
         "AttackName": "Normal Attack",
         "IsSilent": false,
         "ShotType": "Projectile",
-        "Damage": {
-          "Puncture": 220
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.4
       },
       {
@@ -2394,6 +2499,7 @@
         "ShotType": "Projectile",
         "CritMultiplier": 1.6,
         "Trigger": "Held",
+        "RampStart": 1,
         "AmmoCost": 1,
         "IsSilent": false,
         "ShotSpeed": 40,
@@ -2407,8 +2513,9 @@
         }
       },
       {
-        "CritChance": 0.38,
         "FireRate": 0.25,
+        "CritChance": 0.38,
+        "BodyPunchThrough": true,
         "StatusChance": 0.26,
         "Trigger": "Charge",
         "MaxSpread": 0,
@@ -2429,17 +2536,18 @@
       },
       {
         "CritChance": 0.38,
+        "Falloff": {
+          "EndRange": 3,
+          "Reduction": 0.3,
+          "StartRange": 0
+        },
         "StatusChance": 0.26,
         "Trigger": "Charge",
         "AttackParentIndex": 3,
         "Range": 3,
         "FireRate": 0.25,
         "Multishot": 1,
-        "Falloff": {
-          "EndRange": 3,
-          "Reduction": 0.3,
-          "StartRange": 0
-        },
+        "SelfStagger": true,
         "AttackIndex": 4,
         "AttackName": "Incarnon Form Charge Radial Attack",
         "IsSilent": false,
@@ -2523,7 +2631,7 @@
     ],
     "Slot": "Secondary",
     "GripType": "GUN_ONE_HAND",
-    "SellPrice": 5000,
+    "SellPrice": 2500,
     "Introduced": "16.5",
     "Polarities": [
       "Vazarin"
@@ -2547,18 +2655,21 @@
     "Attacks": [
       {
         "CritChance": 0.15,
-        "StatusChance": 0.21,
-        "FireRate": 8,
-        "MinSpread": 8,
-        "IsSilent": false,
+        "ChainDamage": 0.75,
         "Range": 15,
-        "AmmoCost": 1,
+        "FireRate": 8,
         "Multishot": 1,
-        "MaxSpread": 8,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
+        "ChainRange": 7,
+        "AmmoCost": 1,
+        "StatusChance": 0.21,
+        "IsSilent": false,
+        "MaxSpread": 8,
+        "MinSpread": 8,
+        "PunchThrough": 0,
+        "ChainTargets": 3,
         "Damage": {
           "Heat": 29
         },
@@ -2719,7 +2830,7 @@
     "ExilusPolarity": "Naramon",
     "Mastery": 11,
     "Reload": 3.2,
-    "AmmoPickup": 40,
+    "AmmoPickup": 20,
     "Link": "Zymos",
     "Name": "Zymos",
     "Attacks": [
@@ -2755,6 +2866,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 3.3,
         "FireRate": 1.33,
@@ -2770,40 +2882,44 @@
         "CritMultiplier": 2.3
       },
       {
-        "StatusChance": 0.5,
         "CritChance": 0.05,
-        "ShotType": "AoE",
-        "IsSilent": false,
         "Falloff": {
           "EndRange": 3.3,
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "AttackParentIndex": 1,
         "Range": 3.3,
         "FireRate": 1.33,
         "Multishot": 1,
+        "AttackIndex": 3,
+        "AttackName": "Headshot Explosion",
+        "ShotType": "AoE",
+        "Detonation": [
+          "Timer"
+        ],
+        "CritMultiplier": 2.3,
+        "AttackParentIndex": 1,
+        "StatusChance": 0.5,
+        "IsSilent": false,
+        "PunchThrough": 0,
+        "ExplosionDelay": 1.1,
         "ForcedProcs": [
           "Knockdown"
         ],
-        "AttackIndex": 3,
-        "AttackName": "Headshot Explosion",
-        "PunchThrough": 0,
-        "ExplosionDelay": 1.1,
         "Damage": {
           "Toxin": 953
-        },
-        "CritMultiplier": 2.3
+        }
       },
       {
         "CritChance": 0.05,
-        "StatusChance": 0.3,
+        "StatusChance": 0,
         "ForcedProcs": [
           "Impact"
         ],
+        "IsSilent": false,
         "FireRate": 1.33,
         "Multishot": 6,
-        "IsSilent": false,
+        "HomingRange": 20,
         "AttackIndex": 4,
         "AttackName": "Homing Spore Contact",
         "PunchThrough": 0,
@@ -2822,8 +2938,11 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
-        "AttackParentIndex": 4,
         "Range": 3.3,
+        "AttackParentIndex": 4,
+        "Ignores": [
+          "BaseDamage"
+        ],
         "FireRate": 1.33,
         "Multishot": 6,
         "IsSilent": false,
@@ -2843,13 +2962,14 @@
     "AmmoType": "Secondary"
   },
   "EFV-8 Mars": {
+    "Traits": [
+      "Scaldra"
+    ],
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Traits": [
-      "Scaldra"
-    ],
+    "SellPrice": 2500,
     "Mastery": 14,
     "GripType": "GUN_ONE_HAND",
     "Users": [
@@ -2862,7 +2982,9 @@
     ],
     "Slot": "Secondary",
     "InternalName": "/Lotus/Weapons/Lasria/LasGooPistol/LasGooPistolPlayerWeapon",
-    "SellPrice": 2500,
+    "UniqueTrait": {
+      "Description": "Alternate Fire charges up a glob of explosive Efervon gel which Staggers and Corrodes enemies"
+    },
     "Magazine": 15,
     "Image": "EFV-8Mars.png",
     "_RetiredDisposition": 1.05,
@@ -2899,48 +3021,52 @@
         "CritMultiplier": 2.1
       },
       {
-        "ShotSpeed": 22,
         "CritChance": 0.27,
-        "StatusChance": 0.33,
+        "Gravity": true,
         "FireRate": 1.5,
-        "Trigger": "Charge",
-        "IsSilent": false,
-        "MinSpread": 5,
-        "AmmoCost": 3,
         "Multishot": 1,
-        "MaxSpread": 15,
         "AttackIndex": 2,
         "AttackName": "Alt-Fire",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2.1,
+        "Trigger": "Charge",
+        "AmmoCost": 3,
+        "MaxSpread": 15,
+        "ShotSpeed": 22,
+        "MinSpread": 5,
+        "PunchThrough": 0,
+        "StatusChance": 0.33,
+        "IsSilent": false,
         "Damage": {
           "Corrosive": 35
-        },
-        "CritMultiplier": 2.1
+        }
       },
       {
-        "StatusChance": 0.33,
         "CritChance": 0.27,
         "Falloff": {
           "EndRange": 3,
           "Reduction": 0.8,
           "StartRange": 0
         },
-        "MinSpread": 5,
-        "IsSilent": false,
-        "AttackParentIndex": 2,
         "Range": 3,
         "FireRate": 6.5,
         "Multishot": 1,
-        "MaxSpread": 15,
         "AttackIndex": 3,
         "AttackName": "Alt-Fire AoE",
-        "PunchThrough": 0,
         "ShotType": "AoE",
+        "CritMultiplier": 2.1,
+        "AttackParentIndex": 2,
+        "IsSilent": false,
+        "MaxSpread": 15,
+        "MinSpread": 5,
+        "PunchThrough": 0,
+        "StatusChance": 0.33,
+        "ForcedProcs": [
+          "Corrosive"
+        ],
         "Damage": {
           "Corrosive": 313
-        },
-        "CritMultiplier": 2.1
+        }
       }
     ],
     "Family": "EFV-8 Mars",
@@ -3272,11 +3398,12 @@
     "Name": "Spira Prime",
     "Attacks": [
       {
-        "CritChance": 0.3,
         "StatusChance": 0.14,
+        "CritChance": 0.3,
         "FireRate": 3.33,
         "ShotSpeed": 70,
         "IsSilent": true,
+        "Gravity": true,
         "MinSpread": 0,
         "AmmoCost": 1,
         "Multishot": 1,
@@ -3395,7 +3522,7 @@
         "IsSilent": false,
         "Falloff": {
           "EndRange": 18,
-          "Reduction": 0.75,
+          "Reduction": 0.74,
           "StartRange": 9
         },
         "Range": 300,
@@ -3456,21 +3583,25 @@
     "Attacks": [
       {
         "CritChance": 0.07,
-        "StatusChance": 0.5,
-        "FireRate": 10,
-        "MinSpread": 0,
-        "IsSilent": false,
+        "ChainDamage": 0.5,
         "Range": 29,
-        "AmmoCost": 0.5,
+        "FireRate": 10,
         "Multishot": 1,
-        "MaxSpread": 0,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
+        "ChainRange": 9,
+        "StatusChance": 0.5,
+        "AmmoCost": 0.5,
         "Damage": {
           "Radiation": 21
         },
+        "IsSilent": false,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "ChainTargets": 2,
+        "ChainsFromFirst": true,
         "CritMultiplier": 5
       }
     ],
@@ -3536,13 +3667,14 @@
     "AmmoType": "Secondary"
   },
   "Kulstar": {
+    "Traits": [
+      "Grineer"
+    ],
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Traits": [
-      "Grineer"
-    ],
+    "SellPrice": 5000,
     "Mastery": 5,
     "GripType": "GUN_ONE_HAND",
     "Users": [
@@ -3554,7 +3686,9 @@
     ],
     "Slot": "Secondary",
     "InternalName": "/Lotus/Weapons/Grineer/Pistols/GrnTorpedoPistol/GrnTorpedoPistol",
-    "SellPrice": 5000,
+    "UniqueTrait": {
+      "Description": "Alternate Fire manually detonates torpedoes in mid-air"
+    },
     "Magazine": 3,
     "Image": "Kulstar.png",
     "_RetiredDisposition": 1.3,
@@ -3593,8 +3727,12 @@
         "CritMultiplier": 2.3
       },
       {
-        "CritChance": 0.17,
         "StatusChance": 0.19,
+        "CritChance": 0.17,
+        "Damage": {
+          "Blast": 300
+        },
+        "SelfStagger": true,
         "Falloff": {
           "EndRange": 3.9,
           "Reduction": 0.4,
@@ -3609,27 +3747,33 @@
         "AttackName": "Rocket Explosion",
         "PunchThrough": 0,
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 300
-        },
+        "Detonation": [
+          "Impact",
+          "Remote"
+        ],
         "CritMultiplier": 2.3
       },
       {
-        "CritChance": 0.17,
         "StatusChance": 0.19,
+        "CritChance": 0.17,
+        "Damage": {
+          "Impact": 75
+        },
+        "ShotSpeed": 8,
+        "Gravity": true,
         "AttackParentIndex": 2,
-        "IsSilent": false,
+        "Lifetime": 5,
         "FireRate": 2,
         "Multishot": 3,
-        "ShotSpeed": 8,
+        "IsSilent": false,
         "AttackIndex": 3,
         "AttackName": "Cluster Bombs",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Impact": 75
-        },
-        "CritMultiplier": 2.3
+        "CritMultiplier": 2.3,
+        "BonusShare": {
+          "ConditionOverload": 2.6667
+        }
       },
       {
         "CritChance": 0.17,
@@ -3639,6 +3783,7 @@
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 3,
         "Range": 3.9,
         "FireRate": 2,
@@ -3664,15 +3809,19 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "GripType": "GUN_ONE_HAND",
     "Mastery": 8,
-    "Introduced": "20",
+    "GripType": "GUN_ONE_HAND",
     "Traits": [
       "Tenno"
     ],
+    "Introduced": "20",
     "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnBardPistol/TnBardPistolGun",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnBardPistol/TnBardPistolGun",
+    "UniqueTrait": {
+      "Description": "Alternate Fire rapidly expends Magazine in single burst. Killing an enemy with Alternate Fire headshot increases speed of next Reload when wielded by Octavia",
+      "Name": "Vivace"
+    },
     "Link": "Pandero",
     "AmmoType": "Secondary",
     "_RetiredDisposition": 1.2,
@@ -3777,11 +3926,12 @@
     "Name": "Hikou Prime",
     "Attacks": [
       {
-        "CritChance": 0.06,
         "StatusChance": 0.28,
+        "CritChance": 0.06,
         "FireRate": 5.83,
         "ShotSpeed": 70,
         "IsSilent": true,
+        "Gravity": true,
         "MinSpread": 0,
         "AmmoCost": 1,
         "Multishot": 1,
@@ -3842,7 +3992,7 @@
         "IsSilent": false,
         "Falloff": {
           "EndRange": 14,
-          "Reduction": 0.75,
+          "Reduction": 0.7619,
           "StartRange": 7
         },
         "Range": 300,
@@ -3872,19 +4022,23 @@
     "Class": "Dual Pistols",
     "MaxRank": 30,
     "Image": "AkmagnusPrime.png",
-    "GripType": "DUAL_GUN_GUN",
     "Traits": [
       "Prime",
       "Baro"
     ],
+    "GripType": "DUAL_GUN_GUN",
+    "Tradable": 2,
     "Introduced": "36.0.7",
     "Polarities": [
       "Madurai",
       "Vazarin"
     ],
-    "Tradable": 2,
-    "InternalName": "/Lotus/Weapons/Tenno/Akimbo/DualMagnusPrime",
     "Slot": "Secondary",
+    "InternalName": "/Lotus/Weapons/Tenno/Akimbo/DualMagnusPrime",
+    "UniqueTrait": {
+      "Description": "Hits have a 4% chance to grant Infinite Ammo for 4s",
+      "Name": "Chamber Cascade"
+    },
     "SellPrice": 5000,
     "Magazine": 16,
     "_RetiredDisposition": 1.1,
@@ -3925,24 +4079,27 @@
     "AmmoType": "Secondary"
   },
   "Hystrix Prime": {
+    "Mastery": 12,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Mastery": 12,
     "Traits": [
       "Prime"
     ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 2,
+    "GripType": "GUN_ONE_HAND",
+    "Slot": "Secondary",
     "Introduced": "31.7",
     "Polarities": [
       "Madurai",
       "Madurai"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeHystrix/PrimeHystrixWeapon",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeHystrix/PrimeHystrixWeapon",
+    "UniqueTrait": {
+      "Description": "Alternate Fire switches between Toxin, Heat, Electricity and Cold Status Effects that scale based on Weapon Damage. Headshots have an 8% chance to instantly refill Magazine when wielded by Khora"
+    },
     "Link": "Hystrix Prime",
     "AmmoType": "Secondary",
     "_RetiredDisposition": 1.05,
@@ -4064,15 +4221,18 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "GripType": "GUN_ONE_HAND",
     "Mastery": 8,
-    "Introduced": "24",
+    "GripType": "GUN_ONE_HAND",
     "Traits": [
       "Corpus"
     ],
+    "Introduced": "24",
     "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Corpus/Pistols/CrpSentExperimentPistol/CrpSentExperimentPistol",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Corpus/Pistols/CrpSentExperimentPistol/CrpSentExperimentPistol",
+    "UniqueTrait": {
+      "Description": "Kills generate up to 4 energy tendrils that lock onto enemies near reticle. Tendrils reset on Reload."
+    },
     "Magazine": 60,
     "Image": "Ocucor.png",
     "_RetiredDisposition": 1.2,
@@ -4120,17 +4280,20 @@
     "Class": "Dual Pistols",
     "MaxRank": 30,
     "AmmoType": "Secondary",
-    "GripType": "DUAL_GUN_GUN",
     "Traits": [
       "Tenno"
     ],
+    "GripType": "DUAL_GUN_GUN",
+    "Slot": "Secondary",
     "Introduced": "44.0",
     "Polarities": [
       "Vazarin"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/DuelistPistols/DuelistPistols",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/DuelistPistols/DuelistPistols",
+    "UniqueTrait": {
+      "Description": "Reloading creates a chilling pulse that inflicts Cold Status Effect. Each round replaced inflicts an additional stack while increasing the pulse's radius by 1m."
+    },
     "Magazine": 8,
     "Image": "Aksondol.png",
     "_RetiredDisposition": 0.5,
@@ -4217,24 +4380,25 @@
     "Name": "Angstrum",
     "Attacks": [
       {
-        "ChargeTime": 0.5,
         "CritChance": 0.16,
-        "StatusChance": 0.22,
         "FireRate": 2,
-        "ShotSpeed": 150,
-        "IsSilent": false,
-        "MinSpread": 2.5,
-        "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 5,
         "AttackIndex": 1,
         "AttackName": "Single Rocket Impact",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2,
+        "ChargeTime": 0.5,
+        "AmmoCost": 1,
+        "IsSilent": false,
+        "ShotSpeed": 150,
+        "MaxSpread": 5,
+        "MinSpread": 2.5,
+        "PunchThrough": 0,
+        "StatusChance": 0.22,
         "Damage": {
           "Blast": 200
         },
-        "CritMultiplier": 2
+        "ChargeHoldLimit": 0
       },
       {
         "ChargeTime": 0.5,
@@ -4245,6 +4409,7 @@
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 3.6,
         "FireRate": 2,
@@ -4266,13 +4431,17 @@
         "AttackIndex": 3,
         "AttackName": "Incarnon Form",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.8,
         "Accuracy": 100,
         "Trigger": "Auto",
-        "AmmoCost": 1,
         "IsSilent": false,
+        "AmmoCost": 1,
         "ShotSpeed": 80,
         "MaxSpread": 0,
+        "Bounces": 2,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.18,
@@ -4288,43 +4457,51 @@
     "AmmoType": "Secondary"
   },
   "Secura Dual Cestra": {
-    "Traits": [
-      "Syndicate",
-      "Perrin Sequence"
-    ],
-    "Spool": 5,
-    "Mastery": 10,
-    "Conclave": true,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Dual Pistols",
     "MaxRank": 30,
-    "Tradable": 1,
-    "SyndicateEffect": "Sequence",
     "GripType": "DUAL_GUN_GUN",
-    "Users": [
-      "The Perrin Sequence Operatives"
-    ],
     "Introduced": "15.5",
     "Polarities": [
       "Madurai",
       "Naramon"
     ],
-    "Slot": "Secondary",
     "InternalName": "/Lotus/Weapons/Syndicates/PerrinSequence/Pistols/PSDualCestra",
-    "SellPrice": 5000,
-    "Magazine": 120,
-    "Image": "SecuraDualCestra.png",
+    "UniqueTrait": {
+      "Description": "Gain Affinity to fill the Perrin Sequence meter and trigger a 25m Radiation explosion, restoring 25% Shields and increasing Max Shield Capacity by +50% for 30 seconds",
+      "Name": "Sequence"
+    },
     "_RetiredDisposition": 1.3,
     "Accuracy": 20,
-    "Trigger": "Auto-Spool",
     "ExilusPolarity": "Naramon",
+    "Family": "Dual Cestra",
+    "AmmoMax": 480,
+    "Disposition": 1.2,
+    "Conclave": true,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Dual Pistols",
+    "Image": "SecuraDualCestra.png",
+    "Users": [
+      "The Perrin Sequence Operatives"
+    ],
+    "Spool": 5,
+    "Link": "Secura Dual Cestra",
+    "Tradable": 1,
+    "SyndicateEffect": "Sequence",
+    "Traits": [
+      "Syndicate",
+      "Perrin Sequence"
+    ],
+    "Trigger": "Auto-Spool",
+    "Slot": "Secondary",
     "CompatibilityTags": [
       "PROJECTILE"
     ],
     "Reload": 3.5,
     "AmmoPickup": 40,
-    "Link": "Secura Dual Cestra",
+    "SellPrice": 5000,
     "Name": "Secura Dual Cestra",
+    "Magazine": 120,
+    "Mastery": 10,
+    "SpoolStartFireRate": 0.6,
     "Attacks": [
       {
         "CritChance": 0.16,
@@ -4347,29 +4524,30 @@
         "CritMultiplier": 1.6
       }
     ],
-    "Family": "Dual Cestra",
-    "AmmoMax": 480,
-    "Disposition": 1.2,
     "AmmoType": "Secondary"
   },
   "Athodai": {
+    "Mastery": 10,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Mastery": 10,
     "Traits": [
       "Tenno"
     ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 2,
+    "GripType": "GUN_ONE_HAND",
+    "Slot": "Secondary",
     "Introduced": "28.2.1",
     "Polarities": [
       "Madurai"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnJetTurbine/TnJetTurbinePistolWeapon",
     "SellPrice": 2500,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnJetTurbine/TnJetTurbinePistolWeapon",
+    "UniqueTrait": {
+      "Description": "Weak Point kills remove Recoil and increase Fire Rate and give Infinite Ammo for 8 seconds. Alternate Fire rapidly expends Magazine in single burst",
+      "Name": "Overdrive"
+    },
     "Magazine": 24,
     "Image": "Athodai.png",
     "_RetiredDisposition": 1.05,
@@ -4408,7 +4586,7 @@
       },
       {
         "CritChance": 0.18,
-        "Range": 13,
+        "Range": 12,
         "FireRate": 12,
         "Multishot": 1,
         "AttackIndex": 2,
@@ -4558,24 +4736,25 @@
     "Name": "Prisma Angstrum",
     "Attacks": [
       {
-        "ChargeTime": 0.2,
         "CritChance": 0.18,
-        "StatusChance": 0.26,
         "FireRate": 2,
-        "ShotSpeed": 150,
-        "IsSilent": false,
-        "MinSpread": 2.5,
-        "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 5,
         "AttackIndex": 1,
         "AttackName": "Single Rocket Impact",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2.2,
+        "ChargeTime": 0.2,
+        "AmmoCost": 1,
+        "IsSilent": false,
+        "ShotSpeed": 150,
+        "MaxSpread": 5,
+        "MinSpread": 2.5,
+        "PunchThrough": 0,
+        "StatusChance": 0.26,
         "Damage": {
           "Blast": 200
         },
-        "CritMultiplier": 2.2
+        "ChargeHoldLimit": 0
       },
       {
         "ChargeTime": 0.2,
@@ -4586,6 +4765,7 @@
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 3.6,
         "FireRate": 2,
@@ -4607,13 +4787,17 @@
         "AttackIndex": 3,
         "AttackName": "Incarnon Form",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.2,
         "Accuracy": 100,
         "Trigger": "Auto",
-        "AmmoCost": 1,
         "IsSilent": false,
+        "AmmoCost": 1,
         "ShotSpeed": 80,
         "MaxSpread": 0,
+        "Bounces": 2,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.2,
@@ -4665,11 +4849,12 @@
     "Name": "Hikou",
     "Attacks": [
       {
-        "CritChance": 0.04,
         "StatusChance": 0.1,
+        "CritChance": 0.04,
         "FireRate": 6.67,
         "ShotSpeed": 70,
         "IsSilent": true,
+        "Gravity": true,
         "MinSpread": 0,
         "AmmoCost": 1,
         "Multishot": 1,
@@ -4747,28 +4932,31 @@
     "AmmoType": "Secondary"
   },
   "Ballistica Prime": {
+    "Tradable": 2,
+    "Mastery": 14,
     "Traits": [
       "Prime",
       "Vaulted"
     ],
-    "Mastery": 14,
     "Conclave": true,
     "_TooltipAttackDisplay": 2,
     "Class": "Crossbow",
     "IncarnonChargeGain": 1.5,
-    "Tradable": 2,
     "Slot": "Secondary",
-    "GripType": "GUN_ONE_HAND",
     "SellPrice": 5000,
+    "GripType": "GUN_ONE_HAND",
+    "Magazine": 32,
     "Introduced": "21.6",
     "Polarities": [
       "Naramon",
       "Madurai",
       "Madurai"
     ],
-    "Magazine": 32,
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeBallistica/PrimeBallistica",
     "Image": "BallisticaPrime.png",
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeBallistica/PrimeBallistica",
+    "UniqueTrait": {
+      "Description": "Enemies killed by Charged Shots become spectral allies for 7 seconds"
+    },
     "MaxRank": 30,
     "IncarnonImage": "BallisticaPrimeIncarnon.png",
     "_RetiredDisposition": 1.2,
@@ -4828,12 +5016,16 @@
       },
       {
         "CritChance": 0.3,
+        "BodyPunchThrough": true,
         "Range": 80,
         "FireRate": 3.33,
         "Multishot": 1,
         "AttackIndex": 3,
         "AttackName": "Incarnon Form",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.5,
         "ChargeTime": 0.4,
         "Trigger": "Charge",
@@ -4861,18 +5053,22 @@
     "Class": "Thrown",
     "MaxRank": 30,
     "Mastery": 10,
-    "GripType": "DUAL_GUN_GUN",
     "Traits": [
       "Tenno"
     ],
+    "GripType": "DUAL_GUN_GUN",
+    "Slot": "Secondary",
     "Introduced": "36",
     "Polarities": [
       "Madurai",
       "Madurai"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/ThrowingWeapons/TnChoirframeKunai/TnChoirframeKunai",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/ThrowingWeapons/TnChoirframeKunai/TnChoirframeKunai",
+    "UniqueTrait": {
+      "Description": "Cantare's blades have a 300% Critical Chance when they return upon reload. Strike enemies with returning blades to activate Cantare Chorale, a buff that increases Reload Speed by 20% for allies.",
+      "Name": "Cantare Chorale"
+    },
     "Magazine": 6,
     "Image": "Cantare.png",
     "_RetiredDisposition": 1.05,
@@ -5047,16 +5243,19 @@
     "Class": "Tome",
     "MaxRank": 30,
     "GripType": "BOOK",
+    "Link": "Grimoire",
     "Introduced": "35",
     "Polarities": [
       "Madurai",
       "Naramon"
     ],
-    "Link": "Grimoire",
-    "InternalName": "/Lotus/Weapons/Tenno/Grimoire/TnGrimoire",
     "Traits": [
       "Entrati"
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Grimoire/TnGrimoire",
+    "UniqueTrait": {
+      "Description": "Alternate Fire releases a voltaic orb that travels slowly then explodes after 6 seconds, shocking an enemy every second within 6m. Shock will chain to 2 additional enemies within 6m."
+    },
     "Slot": "Secondary",
     "Mastery": 10,
     "_RetiredDisposition": 0.6,
@@ -5117,25 +5316,30 @@
         "CritMultiplier": 2
       },
       {
-        "ShotSpeed": 6,
         "CritChance": 0.2,
-        "StatusChance": 0.26,
-        "ForcedProcs": [
-          "Electricity"
-        ],
-        "Trigger": "Semi-Auto",
-        "MinSpread": 0,
+        "BodyPunchThrough": true,
+        "MaxTargets": 1,
         "Range": 6,
         "FireRate": 1,
         "Multishot": 1,
-        "MaxSpread": 0,
         "AttackIndex": 3,
         "AttackName": "Active Attack",
-        "IsSilent": false,
         "ShotType": "Projectile",
+        "ChainRange": 6,
+        "Trigger": "Semi-Auto",
         "Damage": {
           "Electricity": 350
         },
+        "StatusChance": 0.26,
+        "ShotSpeed": 6,
+        "IsSilent": false,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "ForcedProcs": [
+          "Electricity"
+        ],
+        "ChainTargets": 2,
+        "TickInterval": 1,
         "CritMultiplier": 2
       },
       {
@@ -5166,24 +5370,28 @@
     ]
   },
   "Velox": {
+    "Traits": [
+      "Tenno"
+    ],
+    "Mastery": 8,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Mastery": 8,
-    "Traits": [
-      "Tenno"
-    ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 2,
+    "Slot": "Secondary",
+    "GripType": "GUN_ONE_HAND",
+    "SellPrice": 5000,
     "Introduced": "28",
     "Polarities": [
       "Madurai",
       "Madurai"
     ],
-    "Slot": "Secondary",
+    "ReloadEmpty": 1.733,
     "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnOdaliskSmg/TnOdaliskSmgPistol",
-    "SellPrice": 5000,
+    "UniqueTrait": {
+      "Description": "+50% Reload Speed when Magazine is emptied. Innate 20% Ammo Efficiency. Gains an additional +20% Ammo Efficiency when wielded by Protea"
+    },
     "Link": "Velox",
     "AmmoType": "Secondary",
     "_RetiredDisposition": 1.25,
@@ -5273,8 +5481,8 @@
         "ShotSpeed": 150,
         "IsSilent": false,
         "Falloff": {
-          "EndRange": 22,
-          "Reduction": 0.6231,
+          "EndRange": 26,
+          "Reduction": 0.65,
           "StartRange": 13
         },
         "MinSpread": 12,
@@ -5507,7 +5715,7 @@
     ],
     "InternalName": "/Lotus/Weapons/Tenno/Pistols/TennoUzi/TennoUzi",
     "Slot": "Secondary",
-    "SellPrice": 5000,
+    "SellPrice": 2500,
     "Magazine": 28,
     "_RetiredDisposition": 0.95,
     "Accuracy": 23.5,
@@ -5555,6 +5763,10 @@
       "Naramon"
     ],
     "InternalName": "/Lotus/Weapons/Syndicates/CephalonSuda/Pistols/CSSynoidGammacor",
+    "UniqueTrait": {
+      "Description": "Gain Affinity to fill the Cephalon Suda meter and trigger a 25m Magnetic explosion, restoring 25% Energy and increasing Energy Max by +25% for 30 seconds",
+      "Name": "Entropy"
+    },
     "_RetiredDisposition": 1.1,
     "Accuracy": 100,
     "ExilusPolarity": "Madurai",
@@ -5663,25 +5875,29 @@
     "AmmoType": "Secondary"
   },
   "Velox Prime": {
+    "Traits": [
+      "Tenno"
+    ],
+    "Mastery": 13,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Mastery": 13,
-    "Traits": [
-      "Tenno"
-    ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 2,
+    "Slot": "Secondary",
+    "GripType": "GUN_ONE_HAND",
+    "SellPrice": 5000,
     "Introduced": "35.5.9",
     "Polarities": [
       "Madurai",
       "Madurai",
       "Naramon"
     ],
-    "Slot": "Secondary",
+    "ReloadEmpty": 1.733,
     "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeVelox/PrimeVeloxPistol",
-    "SellPrice": 5000,
+    "UniqueTrait": {
+      "Description": "+50% Reload Speed when Magazine is emptied. Innate 20% Ammo Efficiency. Gains an additional +20% Ammo Efficiency when wielded by Protea"
+    },
     "Link": "Velox Prime",
     "AmmoType": "Secondary",
     "_RetiredDisposition": 0.85,
@@ -5727,15 +5943,16 @@
     ]
   },
   "Kohmak": {
+    "Mastery": 5,
     "Spool": 4,
     "Conclave": true,
     "_TooltipAttackDisplay": 2,
     "Class": "Shotgun Sidearm",
     "MaxRank": 30,
-    "Mastery": 5,
     "Traits": [
       "Grineer"
     ],
+    "SpoolStartFireRate": 0.2,
     "GripType": "GUN_ONE_HAND",
     "Users": [
       "Tusk Heavy Gunner"
@@ -5805,7 +6022,7 @@
         "MaxSpread": 20,
         "AttackIndex": 2,
         "AttackName": "Fully Spooled",
-        "PunchThrough": 0,
+        "PunchThrough": 1.5,
         "ShotType": "Hit-Scan",
         "Damage": {
           "Puncture": 6,
@@ -5821,6 +6038,7 @@
     "AmmoType": "Secondary"
   },
   "Akarius": {
+    "Link": "Akarius",
     "Slot": "Secondary",
     "Conclave": false,
     "_TooltipAttackDisplay": 2,
@@ -5839,7 +6057,9 @@
     ],
     "SellPrice": 5000,
     "InternalName": "/Lotus/Weapons/Tenno/Pistols/SapientPistol/SapientPistol",
-    "Link": "Akarius",
+    "UniqueTrait": {
+      "Description": "+50% Reload Speed while Sprinting. Bonus doubled when wielded by Gauss"
+    },
     "AmmoType": "Secondary",
     "Mastery": 8,
     "_RetiredDisposition": 1.05,
@@ -5862,6 +6082,9 @@
         "AttackIndex": 1,
         "AttackName": "Rocket Impact",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.8,
         "BurstDelay": 0.12,
         "AmmoCost": 1,
@@ -5876,28 +6099,29 @@
         }
       },
       {
-        "StatusChance": 0.28,
         "CritChance": 0.06,
+        "BurstCount": 2,
         "Falloff": {
           "EndRange": 7.2,
           "Reduction": 0.7,
           "StartRange": 0
         },
         "Range": 7.2,
-        "BurstCount": 2,
-        "AttackParentIndex": 1,
-        "BurstDelay": 0.12,
         "FireRate": 4.33,
         "Multishot": 1,
-        "IsSilent": false,
         "AttackIndex": 2,
         "AttackName": "Rocket Detonation",
-        "PunchThrough": 0,
         "ShotType": "AoE",
+        "CritMultiplier": 1.8,
+        "SelfStagger": true,
+        "AttackParentIndex": 1,
+        "BurstDelay": 0.12,
+        "PunchThrough": 0,
+        "StatusChance": 0.1,
+        "IsSilent": false,
         "Damage": {
           "Blast": 419
-        },
-        "CritMultiplier": 1.8
+        }
       }
     ],
     "Family": "Akarius",
@@ -6264,11 +6488,12 @@
     "Name": "Mk1-Kunai",
     "Attacks": [
       {
-        "CritChance": 0.05,
         "StatusChance": 0.025,
+        "CritChance": 0.05,
         "FireRate": 3.33,
         "ShotSpeed": 70,
         "IsSilent": true,
+        "Gravity": true,
         "MinSpread": 0,
         "AmmoCost": 1,
         "Multishot": 1,
@@ -6291,6 +6516,9 @@
         "AttackIndex": 2,
         "AttackName": "Incarnon Form",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2,
         "Accuracy": 10,
         "AmmoCost": 1,
@@ -6314,22 +6542,21 @@
     "AmmoType": "Secondary"
   },
   "Epitaph Prime": {
+    "Tradable": 2,
     "Link": "Epitaph Prime",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Tradable": 2,
     "Slot": "Secondary",
-    "GripType": "GUN_ONE_HAND",
     "SellPrice": 5000,
+    "GripType": "GUN_ONE_HAND",
+    "Image": "EpitaphPrime.png",
     "Introduced": "36.1",
     "Polarities": [
       "Madurai",
       "Madurai"
     ],
-    "Image": "EpitaphPrime.png",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeEpitaph/PrimeEpitaphSidearmWeapon",
     "Attacks": [
       {
         "CritChance": 0.5,
@@ -6338,6 +6565,9 @@
         "AttackIndex": 1,
         "AttackName": "Charged Shot",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 3,
         "ChargeTime": 0.36,
         "Accuracy": 100,
@@ -6359,11 +6589,15 @@
       },
       {
         "CritChance": 0.04,
+        "Gravity": true,
         "FireRate": 1.75,
         "Multishot": 1,
         "AttackIndex": 2,
         "AttackName": "Uncharged Direct Hit",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.8,
         "Accuracy": 80,
         "Trigger": "Semi-Auto",
@@ -6384,13 +6618,14 @@
         }
       },
       {
-        "CritChance": 0.04,
         "StatusChance": 0.5,
+        "CritChance": 0.04,
         "Falloff": {
           "EndRange": 10,
           "Reduction": 0.8,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "ForcedProcs": [
           "Cold"
         ],
@@ -6409,6 +6644,10 @@
         "CritMultiplier": 1.8
       }
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeEpitaph/PrimeEpitaphSidearmWeapon",
+    "UniqueTrait": {
+      "Description": "+20% Headshot Damage when wielded by Sevagoth"
+    },
     "Mastery": 14,
     "Magazine": 1,
     "_RetiredDisposition": 0.55,
@@ -6433,17 +6672,18 @@
     ]
   },
   "Twin Kohmak": {
+    "Mastery": 10,
     "Conclave": true,
     "_TooltipAttackDisplay": 2,
     "Class": "Dual Shotguns",
     "MaxRank": 30,
-    "Mastery": 10,
     "Traits": [
       "Grineer"
     ],
+    "SpoolStartFireRate": 0.2,
     "GripType": "GUN_ONE_HAND",
     "Spool": 11,
-    "Introduced": "16.0",
+    "Introduced": "18.10",
     "Polarities": [
       "Vazarin"
     ],
@@ -6640,22 +6880,25 @@
     "AmmoType": "Secondary"
   },
   "Kuva Kraken": {
+    "Magazine": 21,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 40,
-    "Magazine": 21,
     "Traits": [
       "Grineer",
       "Kuva Lich"
     ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 3,
-    "Introduced": "26",
+    "GripType": "GUN_ONE_HAND",
     "Slot": "Secondary",
+    "Introduced": "26",
     "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Kraken/KuvaKraken",
     "IsLichWeapon": true,
+    "InternalName": "/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Kraken/KuvaKraken",
+    "UniqueTrait": {
+      "Description": "Alternate Fire rapidly expends Magazine in single burst"
+    },
     "AmmoType": "Secondary",
     "Mastery": 15,
     "_RetiredDisposition": 1.1,
@@ -6727,26 +6970,30 @@
     ]
   },
   "Laetum": {
+    "Tradable": 2,
+    "Magazine": 12,
     "Traits": [
       "Zariman",
       "Incarnon"
     ],
-    "Magazine": 12,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "IncarnonChargeGain": 18,
-    "Tradable": 2,
     "Slot": "Secondary",
-    "GripType": "GUN_ONE_HAND",
     "SellPrice": 5000,
+    "GripType": "GUN_ONE_HAND",
+    "Link": "Laetum",
     "Introduced": "31.5",
     "Polarities": [
       "Madurai"
     ],
-    "Link": "Laetum",
-    "InternalName": "/Lotus/Weapons/Tenno/Zariman/Pistols/HeavyPistol/ZarimanHeavyPistol",
     "AmmoType": "Secondary",
+    "InternalName": "/Lotus/Weapons/Tenno/Zariman/Pistols/HeavyPistol/ZarimanHeavyPistol",
+    "UniqueTrait": {
+      "Description": "Headshots charge Incarnon Form. Alternate Fire transforms weapon into Incarnon Form of automatic rifle that shoots explosives",
+      "Name": "Incarnon Form"
+    },
     "MaxRank": 30,
     "Mastery": 14,
     "_RetiredDisposition": 0.5,
@@ -6807,15 +7054,16 @@
       {
         "CritChance": 0.22,
         "StatusChance": 0.22,
-        "AttackParentIndex": 2,
-        "Range": 2,
-        "FireRate": 6.67,
-        "Multishot": 1,
         "Falloff": {
           "EndRange": 2,
           "Reduction": 0.2,
           "StartRange": 0
         },
+        "AttackParentIndex": 2,
+        "Range": 2,
+        "FireRate": 6.67,
+        "Multishot": 1,
+        "SelfStagger": true,
         "AttackIndex": 3,
         "AttackName": "Auto Radial Attack",
         "IsSilent": false,
@@ -6948,26 +7196,30 @@
       },
       {
         "CritChance": 0.06,
-        "StatusChance": 0.3,
-        "ShotType": "AoE",
         "Falloff": {
           "EndRange": 2.4,
           "Reduction": 0.2,
           "StartRange": 0
         },
-        "AttackParentIndex": 1,
         "Range": 2.4,
         "FireRate": 3.33,
         "Multishot": 4,
-        "IsSilent": false,
         "AttackIndex": 2,
         "AttackName": "Explosion",
+        "ShotType": "AoE",
+        "Detonation": [
+          "Timer"
+        ],
+        "CritMultiplier": 1.8,
+        "SelfStagger": true,
+        "AttackParentIndex": 1,
+        "StatusChance": 0.3,
         "PunchThrough": 0,
         "ExplosionDelay": 0.6,
+        "IsSilent": false,
         "Damage": {
           "Viral": 42
-        },
-        "CritMultiplier": 1.8
+        }
       }
     ],
     "Family": "Kompressa",
@@ -7067,15 +7319,18 @@
     "Class": "Thrown",
     "MaxRank": 30,
     "Mastery": 12,
-    "GripType": "DUAL_GUN_GUN",
     "Tradable": 0,
+    "GripType": "DUAL_GUN_GUN",
+    "Slot": "Secondary",
     "Introduced": "39",
     "Polarities": [
       "Naramon"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/ThrowingWeapons/TnOraxiaFlechette/TnOraxiaFlechette",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/ThrowingWeapons/TnOraxiaFlechette/TnOraxiaFlechette",
+    "UniqueTrait": {
+      "Description": "Alternate Fire lobs a webbed snare that damages, paralyzes, and groups up to 8 enemies within 15m. The number of enemies afflicted is multiplied with Multishot."
+    },
     "Magazine": 40,
     "Image": "Scyotid.png",
     "_RetiredDisposition": 0.75,
@@ -7211,23 +7466,26 @@
       {
         "CritChance": 0.2,
         "StatusChance": 0.4,
+        "Damage": {
+          "Heat": 600
+        },
         "AttackParentIndex": 2,
         "Range": 6,
         "FireRate": 1,
         "Multishot": 1,
+        "IsSilent": false,
+        "AttackIndex": 3,
+        "AttackName": "Incarnon Form Radial Attack",
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.6,
           "StartRange": 0
         },
-        "AttackIndex": 3,
-        "AttackName": "Incarnon Form Radial Attack",
-        "IsSilent": false,
         "ShotType": "AoE",
-        "Damage": {
-          "Heat": 600
-        },
-        "CritMultiplier": 2
+        "CritMultiplier": 2,
+        "BonusShare": {
+          "ConditionOverload": 1
+        }
       }
     ],
     "Family": "Zylok",
@@ -7283,9 +7541,10 @@
         "AttackName": "Projectile Impact",
         "ShotType": "Projectile",
         "CritMultiplier": 1,
-        "AmmoCost": 1,
         "IsSilent": false,
+        "AmmoCost": 1,
         "ShotSpeed": 80,
+        "Lifetime": 0.3,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
@@ -7304,6 +7563,7 @@
           "Impact",
           "Ragdoll"
         ],
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 5,
         "FireRate": 1.25,
@@ -7380,26 +7640,30 @@
       },
       {
         "CritChance": 0.16,
-        "StatusChance": 0.36,
-        "ShotType": "AoE",
         "Falloff": {
           "EndRange": 2.8,
           "Reduction": 0.2,
           "StartRange": 0
         },
-        "AttackParentIndex": 1,
         "Range": 2.8,
         "FireRate": 3.33,
         "Multishot": 4,
-        "IsSilent": false,
         "AttackIndex": 2,
         "AttackName": "Explosion",
+        "ShotType": "AoE",
+        "Detonation": [
+          "Timer"
+        ],
+        "CritMultiplier": 1.8,
+        "SelfStagger": true,
+        "AttackParentIndex": 1,
+        "StatusChance": 0.36,
         "PunchThrough": 0,
         "ExplosionDelay": 0.6,
+        "IsSilent": false,
         "Damage": {
           "Viral": 46
-        },
-        "CritMultiplier": 1.8
+        }
       }
     ],
     "Family": "Kompressa",
@@ -7425,7 +7689,7 @@
     ],
     "Slot": "Secondary",
     "InternalName": "/Lotus/Weapons/Infested/Pistols/InfestedPistol",
-    "SellPrice": 5000,
+    "SellPrice": 7500,
     "Magazine": 33,
     "Image": "Embolist.png",
     "_RetiredDisposition": 1.4,
@@ -7442,11 +7706,12 @@
     "Name": "Embolist",
     "Attacks": [
       {
-        "CritChance": 0.03,
         "StatusChance": 0.41,
+        "CritChance": 0.03,
         "FireRate": 8,
         "MinSpread": 0,
         "IsSilent": false,
+        "RampStart": 0.3,
         "Range": 9,
         "AmmoCost": 0.5,
         "Multishot": 1,
@@ -7467,25 +7732,28 @@
     "AmmoType": "Secondary"
   },
   "Zakti Prime": {
+    "Mastery": 14,
     "Conclave": false,
     "_TooltipAttackDisplay": 2,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Mastery": 14,
     "Traits": [
       "Prime"
     ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 2,
+    "GripType": "GUN_ONE_HAND",
+    "Slot": "Secondary",
     "Introduced": "29.3",
     "Polarities": [
       "Naramon",
       "Naramon",
       "Madurai"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeZakti/PrimeZaktiPistol",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeZakti/PrimeZaktiPistol",
+    "UniqueTrait": {
+      "Description": "Gas clouds stagger enemies, making them vulnerable to Finishers"
+    },
     "Magazine": 8,
     "Image": "ZaktiPrime.png",
     "_RetiredDisposition": 1.1,
@@ -7508,6 +7776,9 @@
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.8,
         "Trigger": "Semi-Auto",
         "AmmoCost": 1,
@@ -7527,26 +7798,30 @@
       },
       {
         "CritChance": 0.08,
-        "StatusChance": 0.42,
-        "ShotType": "AoE",
         "Falloff": {
           "EndRange": 3.8,
           "Reduction": 0,
           "StartRange": 0
         },
-        "AttackParentIndex": 1,
         "Range": 3.8,
         "FireRate": 5,
         "Multishot": 1,
-        "IsSilent": false,
         "AttackIndex": 2,
         "AttackName": "Gas Cloud",
+        "ShotType": "AoE",
+        "Detonation": [
+          "Timer"
+        ],
+        "CritMultiplier": 1.8,
+        "SelfStagger": true,
+        "AttackParentIndex": 1,
+        "StatusChance": 0.42,
         "PunchThrough": 0,
         "ExplosionDelay": 1,
+        "IsSilent": false,
         "Damage": {
           "Gas": 100
-        },
-        "CritMultiplier": 1.8
+        }
       }
     ],
     "Family": "Zakti",
@@ -7560,18 +7835,21 @@
     "Class": "Pistol",
     "MaxRank": 30,
     "Mastery": 10,
-    "GripType": "GUN_ONE_HAND",
     "Traits": [
       "Tenno"
     ],
+    "GripType": "GUN_ONE_HAND",
+    "Slot": "Secondary",
     "Introduced": "21.1",
     "Polarities": [
       "Naramon",
       "Naramon"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnGuandoPistol/TnGuandoPistolGun",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnGuandoPistol/TnGuandoPistolGun",
+    "UniqueTrait": {
+      "Description": "Gas clouds stagger enemies, making them vulnerable to Finishers"
+    },
     "Magazine": 3,
     "Image": "Zakti.png",
     "_RetiredDisposition": 1.25,
@@ -7589,50 +7867,57 @@
     "Name": "Zakti",
     "Attacks": [
       {
-        "StatusChance": 0.2,
         "CritChance": 0.02,
         "FireRate": 5,
+        "Multishot": 1,
+        "AttackIndex": 1,
+        "AttackName": "Dart Impact",
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
+        "CritMultiplier": 1.5,
+        "AmmoCost": 1,
+        "IsSilent": false,
         "ShotSpeed": 80,
+        "MaxSpread": 5,
+        "MinSpread": 2.5,
+        "PunchThrough": 0,
+        "StatusChance": 0.2,
         "ForcedProcs": [
           "Impact"
         ],
-        "MaxSpread": 5,
-        "MinSpread": 2.5,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Dart Impact",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Puncture": 18,
           "Impact": 12
-        },
-        "CritMultiplier": 1.5
+        }
       },
       {
         "CritChance": 0.02,
-        "StatusChance": 0.2,
-        "ShotType": "AoE",
         "Falloff": {
           "EndRange": 3.5,
           "Reduction": 0,
           "StartRange": 0
         },
-        "AttackParentIndex": 1,
         "Range": 3.5,
         "FireRate": 5,
         "Multishot": 1,
-        "IsSilent": false,
         "AttackIndex": 2,
         "AttackName": "Gas Cloud",
+        "ShotType": "AoE",
+        "Detonation": [
+          "Timer"
+        ],
+        "CritMultiplier": 1.5,
+        "SelfStagger": true,
+        "AttackParentIndex": 1,
+        "StatusChance": 0.2,
         "PunchThrough": 0,
         "ExplosionDelay": 1,
+        "IsSilent": false,
         "Damage": {
           "Gas": 80
-        },
-        "CritMultiplier": 1.5
+        }
       }
     ],
     "Family": "Zakti",
@@ -7660,7 +7945,7 @@
     ],
     "InternalName": "/Lotus/Weapons/Grineer/GrineerPistol/GrineerLightPistol",
     "Slot": "Secondary",
-    "SellPrice": 5000,
+    "SellPrice": 2500,
     "Magazine": 14,
     "_RetiredDisposition": 1.45,
     "Accuracy": 15.4,
@@ -7705,17 +7990,20 @@
     "Class": "Pistol",
     "MaxRank": 30,
     "Mastery": 7,
-    "GripType": "GUN_ONE_HAND",
     "Traits": [
       "Tenno"
     ],
+    "GripType": "GUN_ONE_HAND",
+    "Slot": "Secondary",
     "Introduced": "22.18",
     "Polarities": [
       "Madurai"
     ],
-    "Slot": "Secondary",
+    "SellPrice": 2500,
     "InternalName": "/Lotus/Weapons/Tenno/Pistols/QuillDartgun/QuillDartGunWeapon",
-    "SellPrice": 5000,
+    "UniqueTrait": {
+      "Description": "Alternate Fire switches between Toxin, Heat, Electricity and Cold Status Effects that scale based on Weapon Damage. Headshots have an 8% chance to instantly refill Magazine when wielded by Khora"
+    },
     "Link": "Hystrix",
     "AmmoType": "Secondary",
     "_RetiredDisposition": 1.2,
@@ -7833,11 +8121,12 @@
     ]
   },
   "Vesper 77": {
+    "Traits": {},
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Traits": {},
+    "Slot": "Secondary",
     "Image": "Vesper77.png",
     "GripType": "GUN_ONE_HAND",
     "Users": [
@@ -7851,7 +8140,9 @@
     ],
     "Tradable": 4,
     "InternalName": "/Lotus/Weapons/Lasria/LasSilencedPistol/LasSilencedPistolWeapon",
-    "Slot": "Secondary",
+    "UniqueTrait": {
+      "Description": "Aiming activates a laser sight that highlights enemy Weak Points and grants +40% Critical Damage."
+    },
     "SellPrice": 5000,
     "Magazine": 8,
     "_RetiredDisposition": 0.8,
@@ -7891,6 +8182,7 @@
     "AmmoType": "Secondary"
   },
   "Vaykor Marelok": {
+    "Slot": "Secondary",
     "Tradable": 1,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
@@ -7912,7 +8204,10 @@
     ],
     "SyndicateEffect": "Justice",
     "InternalName": "/Lotus/Weapons/Syndicates/SteelMeridian/Pistols/SMMarelok",
-    "Slot": "Secondary",
+    "UniqueTrait": {
+      "Description": "Gain Affinity to fill the Steel Meridian meter and trigger a 25m Blast explosion, restoring 25% Health and increasing Armor by +15% for 30 seconds",
+      "Name": "Justice"
+    },
     "SellPrice": 5000,
     "Magazine": 10,
     "_RetiredDisposition": 1.1,
@@ -8025,23 +8320,26 @@
     "AmmoType": "Secondary"
   },
   "Fusilai": {
+    "Magazine": 6,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Thrown",
     "MaxRank": 30,
-    "Magazine": 6,
     "Traits": [
       "Tenno"
     ],
-    "GripType": "DUAL_GUN_GUN",
     "Slot": "Secondary",
+    "GripType": "DUAL_GUN_GUN",
+    "SellPrice": 5000,
     "Introduced": "22",
     "Polarities": [
       "Madurai"
     ],
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/ThrowingWeapons/GlassKunai/GlassKunaiWeapon",
     "Link": "Fusilai",
+    "InternalName": "/Lotus/Weapons/Tenno/ThrowingWeapons/GlassKunai/GlassKunaiWeapon",
+    "UniqueTrait": {
+      "Description": "Knives gain +50% Projectile Speed when wielded by Gara"
+    },
     "AmmoType": "Secondary",
     "Mastery": 7,
     "_RetiredDisposition": 1.35,
@@ -8058,46 +8356,48 @@
     "Name": "Fusilai",
     "Attacks": [
       {
-        "ShotSpeed": 50,
         "CritChance": 0.23,
-        "StatusChance": 0.29,
+        "Gravity": true,
         "FireRate": 2.83,
-        "Trigger": "Auto",
-        "IsSilent": true,
-        "MinSpread": 0,
-        "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 0,
         "AttackIndex": 1,
         "AttackName": "Full Auto Mode",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 1.7,
+        "Trigger": "Auto",
+        "AmmoCost": 1,
+        "MaxSpread": 0,
+        "ShotSpeed": 50,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.29,
+        "IsSilent": true,
         "Damage": {
           "Puncture": 30.8,
           "Slash": 46.2
-        },
-        "CritMultiplier": 1.7
+        }
       },
       {
-        "ShotSpeed": 50,
         "CritChance": 0.03,
-        "StatusChance": 0.123,
+        "Gravity": true,
         "FireRate": 1.5,
-        "Trigger": "Semi-Auto",
-        "IsSilent": false,
-        "MinSpread": 0,
-        "AmmoCost": 3,
         "Multishot": 3,
-        "MaxSpread": 0,
         "AttackIndex": 2,
         "AttackName": "Semi-Auto Mode",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 1.5,
+        "Trigger": "Semi-Auto",
+        "AmmoCost": 3,
+        "MaxSpread": 0,
+        "ShotSpeed": 50,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.123,
+        "IsSilent": false,
         "Damage": {
           "Puncture": 30.8,
           "Slash": 46.2
-        },
-        "CritMultiplier": 1.5
+        }
       }
     ],
     "Family": "Fusilai",
@@ -8167,25 +8467,29 @@
     "CodexSecret": true
   },
   "Dual Toxocyst": {
+    "Traits": [
+      "Infested"
+    ],
     "Mastery": 11,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Dual Pistols",
     "IncarnonChargeGain": 30,
-    "Traits": [
-      "Infested"
-    ],
     "Slot": "Secondary",
+    "SellPrice": 7500,
     "GripType": "DUAL_GUN_GUN",
-    "SellPrice": 5000,
+    "Link": "Dual Toxocyst",
     "Introduced": "18.5",
     "Polarities": [
       "Madurai",
       "Naramon"
     ],
-    "Link": "Dual Toxocyst",
-    "InternalName": "/Lotus/Weapons/Infested/Pistols/InfVomitGun/InfVomitGunWep",
     "AmmoType": "Secondary",
+    "InternalName": "/Lotus/Weapons/Infested/Pistols/InfVomitGun/InfVomitGunWep",
+    "UniqueTrait": {
+      "Description": "Headshot grants +150% Fire Rate, Infinite Ammo and +100% Toxin Damage for 3 seconds. Toxin will combine with Mods.",
+      "Name": "Frenzy"
+    },
     "MaxRank": 30,
     "IncarnonImage": "DualToxocystIncarnon.png",
     "_RetiredDisposition": 1.35,
@@ -8579,6 +8883,10 @@
       "Madurai"
     ],
     "InternalName": "/Lotus/Weapons/Syndicates/RedVeil/Pistols/RVBallistica",
+    "UniqueTrait": {
+      "Description": "Gain Affinity to fill the Red Veil meter and trigger a 25m Viral explosion, restoring 25% Energy and increasing Movement Speed by +10% for 30 seconds",
+      "Name": "Blight"
+    },
     "_RetiredDisposition": 1.2,
     "Accuracy": 4,
     "ExilusPolarity": "Naramon",
@@ -8616,6 +8924,7 @@
       {
         "CritChance": 0.05,
         "BurstCount": 4,
+        "Gravity": false,
         "FireRate": 6.67,
         "Multishot": 1,
         "AttackIndex": 1,
@@ -8649,20 +8958,24 @@
         "ChargeTime": 1,
         "Trigger": "Charge",
         "AmmoCost": 1,
-        "MaxSpread": 50,
+        "IsSilent": true,
         "ShotSpeed": 100,
+        "MaxSpread": 50,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.1,
-        "IsSilent": true,
         "Damage": {
           "Puncture": 270,
           "Slash": 15,
           "Impact": 15
+        },
+        "BonusShare": {
+          "ConditionOverload": 0.25
         }
       },
       {
         "CritChance": 0.25,
+        "BodyPunchThrough": true,
         "Range": 80,
         "FireRate": 3.33,
         "Multishot": 1,
@@ -8821,7 +9134,7 @@
     "Polarities": [
       "Madurai"
     ],
-    "SellPrice": 5000,
+    "SellPrice": 2500,
     "InternalName": "/Lotus/Weapons/Tenno/Pistol/LatoVandal",
     "Magazine": 15,
     "Image": "LatoVandal.png",
@@ -8895,6 +9208,9 @@
       "Madurai"
     ],
     "InternalName": "/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBEPlinx/CrpBEPlinxWeapon",
+    "UniqueTrait": {
+      "Description": "Alternate Fire charges a shot that pulls in enemies within 6m before exploding"
+    },
     "_RetiredDisposition": 0.8,
     "Accuracy": 50,
     "ExilusPolarity": "Madurai",
@@ -8961,73 +9277,89 @@
         "AttackIndex": 2,
         "AttackName": "Alt-Fire",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload",
+          "Magazine"
+        ],
         "CritMultiplier": 3,
         "ChargeTime": 0.8,
+        "ForcedProcs": [
+          "Impact"
+        ],
         "Accuracy": 100,
         "Trigger": "Charge",
-        "IsSilent": false,
         "ShotSpeed": 100,
-        "AmmoCost": 10,
         "ReloadDelay": 2,
+        "AmmoCost": 10,
         "Reload": 2.5,
+        "IsSilent": false,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.2,
-        "ForcedProcs": [
-          "Impact"
-        ],
         "Damage": {
           "Impact": 100
-        }
+        },
+        "ChargeHoldLimit": 0
       },
       {
         "CritChance": 0.4,
-        "StatusChance": 0.5,
-        "ShotType": "AoE",
-        "IsSilent": false,
-        "AttackParentIndex": 2,
-        "Range": 6,
-        "FireRate": 1,
-        "Multishot": 1,
-        "ForcedProcs": [
-          "Ragdoll"
-        ],
-        "AttackIndex": 3,
-        "AttackName": "Alt-Fire AoE",
+        "PullRadius": 6,
         "Falloff": {
           "EndRange": 6,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "Range": 6,
+        "FireRate": 1,
+        "Multishot": 1,
+        "AttackIndex": 3,
+        "AttackName": "Alt-Fire AoE",
+        "ShotType": "AoE",
+        "Detonation": [
+          "Timer"
+        ],
+        "CritMultiplier": 3,
+        "SelfStagger": true,
+        "AttackParentIndex": 2,
+        "StatusChance": 0.5,
+        "Multiplicative": [
+          "Magazine"
+        ],
+        "IsSilent": false,
         "ExplosionDelay": 0.8,
+        "ForcedProcs": [
+          "Ragdoll"
+        ],
         "Damage": {
           "Radiation": 100
-        },
-        "CritMultiplier": 3
+        }
       }
     ],
     "AmmoType": "None"
   },
   "Tenet Detron": {
+    "Tradable": 3,
+    "Link": "Tenet Detron",
     "Traits": [
       "Corpus",
       "Tenet"
     ],
-    "Link": "Tenet Detron",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Shotgun Sidearm",
     "MaxRank": 40,
-    "Tradable": 3,
     "Slot": "Secondary",
-    "GripType": "GUN_ONE_HAND",
     "SellPrice": 5000,
+    "GripType": "GUN_ONE_HAND",
+    "IsLichWeapon": true,
     "Introduced": "30.5",
     "Polarities": {},
-    "IsLichWeapon": true,
-    "InternalName": "/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBEDetron/CrpBEDetron",
     "AmmoType": "Secondary",
+    "InternalName": "/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBEDetron/CrpBEDetron",
+    "UniqueTrait": {
+      "Description": "Alternate Fire rapidly expends Magazine in single burst"
+    },
     "Mastery": 16,
     "Magazine": 6,
     "_RetiredDisposition": 1,
@@ -9148,22 +9480,25 @@
     "Attacks": [
       {
         "CritChance": 0.2,
-        "StatusChance": 0.4,
-        "FireRate": 12,
-        "MinSpread": 0,
-        "IsSilent": false,
+        "ChainDamage": 0.6,
         "Range": 28,
-        "AmmoCost": 0.5,
+        "FireRate": 12,
         "Multishot": 1,
-        "MaxSpread": 0,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 1,
         "ShotType": "Hit-Scan",
+        "CritMultiplier": 1.8,
+        "AmmoCost": 0.5,
+        "StatusChance": 0.4,
+        "IsSilent": false,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 1,
+        "ChainTargets": 2,
+        "ChainsFromFirst": true,
         "Damage": {
           "Heat": 22
-        },
-        "CritMultiplier": 1.8
+        }
       }
     ],
     "AmmoType": "None"
@@ -9288,18 +9623,21 @@
     "Class": "Dual Pistols",
     "MaxRank": 40,
     "Mastery": 17,
-    "GripType": "DUAL_GUN_GUN",
     "Traits": [
       "Infested",
       "Technocyte Coda"
     ],
+    "GripType": "DUAL_GUN_GUN",
+    "Slot": "Secondary",
     "Introduced": "38.5",
     "Polarities": [
       "Naramon"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Infested/InfestedLich/Pistols/1999InfSporePistol/1999InfSporePistolWeapon",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Infested/InfestedLich/Pistols/1999InfSporePistol/1999InfSporePistolWeapon",
+    "UniqueTrait": {
+      "Description": "Enemies damaged by the Coda Dual Torxica spread three spores on death, which will inflict Cold Status Chance. Additional shots to infected enemies inflict x1.5 damage."
+    },
     "Link": "Dual Coda Torxica",
     "Image": "DualCodaTorxica.png",
     "_RetiredDisposition": 0.55,
@@ -9340,6 +9678,7 @@
   "Sancti Castanas": {
     "Mastery": 10,
     "SyndicateEffect": "Purity",
+    "SellPrice": 5000,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Thrown",
@@ -9361,7 +9700,10 @@
     ],
     "Slot": "Secondary",
     "InternalName": "/Lotus/Weapons/Syndicates/NewLoka/Pistols/NLCastanas",
-    "SellPrice": 5000,
+    "UniqueTrait": {
+      "Description": "Gain Affinity to fill the New Loka meter and trigger a 25m Corrosive explosion, restoring 25% Health and increasing Max Health by +25% for 30 seconds",
+      "Name": "Purity"
+    },
     "Magazine": 2,
     "Image": "SanctiCastanas.png",
     "_RetiredDisposition": 1.35,
@@ -9381,6 +9723,7 @@
     "Attacks": [
       {
         "CritChance": 0.24,
+        "MaxActive": 6,
         "Falloff": {
           "EndRange": 3.6,
           "Reduction": 0.4,
@@ -9393,13 +9736,18 @@
         "AttackName": "Mid-Flight Detonation",
         "ShotType": "Projectile",
         "CritMultiplier": 2,
+        "IsSilent": true,
+        "Ignores": [
+          "ConditionOverload"
+        ],
         "AmmoCost": 1,
-        "MaxSpread": 0,
         "ShotSpeed": 60,
+        "Lifetime": 8,
+        "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.34,
-        "IsSilent": true,
+        "Gravity": true,
         "Damage": {
           "Electricity": 300
         }
@@ -9417,7 +9765,11 @@
         "AttackIndex": 2,
         "AttackName": "Embedded Detonation",
         "ShotType": "AoE",
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2,
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "IsSilent": true,
         "MaxSpread": 0,
@@ -9529,6 +9881,7 @@
     "Attacks": [
       {
         "CritChance": 0.22,
+        "MaxActive": 8,
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.5,
@@ -9540,14 +9893,19 @@
         "AttackIndex": 1,
         "AttackName": "Mid-Flight Detonation",
         "ShotType": "AoE",
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2,
+        "SelfStagger": true,
         "AmmoCost": 1,
-        "MaxSpread": 0,
+        "Lifetime": 8,
         "ShotSpeed": 60,
+        "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.26,
-        "IsSilent": false,
+        "IsSilent": true,
         "Damage": {
           "Blast": 120
         }
@@ -9565,9 +9923,13 @@
         "AttackIndex": 2,
         "AttackName": "Embedded Detonation",
         "ShotType": "AoE",
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2,
+        "SelfStagger": true,
         "AmmoCost": 1,
-        "IsSilent": false,
+        "IsSilent": true,
         "ShotSpeed": 60,
         "MaxSpread": 0,
         "MinSpread": 0,
@@ -9593,18 +9955,21 @@
     "Class": "Pistol",
     "MaxRank": 30,
     "Image": "Riot-848.png",
-    "GripType": "GUN_ONE_HAND",
     "Traits": [
       "Tenno",
       "Entrati"
     ],
+    "GripType": "GUN_ONE_HAND",
+    "Tradable": 0,
     "Introduced": "38.5",
     "Polarities": [
       "Madurai"
     ],
-    "Tradable": 0,
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/1999EntHybridPistolWeapon/1999EntHybridPistolWeapon",
     "Slot": "Secondary",
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/1999EntHybridPistolWeapon/1999EntHybridPistolWeapon",
+    "UniqueTrait": {
+      "Description": "Reloading warps the Riot-848's bullets back into the pistol, causing a small explosion at their points of origin."
+    },
     "SellPrice": 5000,
     "Magazine": 16,
     "_RetiredDisposition": 1,
@@ -9696,12 +10061,17 @@
     "Name": "Kuva Seer",
     "Attacks": [
       {
-        "CritChance": 0.21,
         "StatusChance": 0.33,
+        "CritChance": 0.21,
         "FireRate": 2.5,
         "ShotSpeed": 200,
         "IsSilent": false,
         "MinSpread": 0.5,
+        "Damage": {
+          "Puncture": 68.12,
+          "Slash": 36.68,
+          "Impact": 26.2
+        },
         "AmmoCost": 1,
         "Multishot": 1,
         "MaxSpread": 12,
@@ -9709,11 +10079,9 @@
         "AttackName": "Projectile Impact",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Puncture": 68.12,
-          "Slash": 36.68,
-          "Impact": 26.2
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.9
       },
       {
@@ -9724,6 +10092,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 2.3,
         "FireRate": 2.5,
@@ -9747,6 +10116,7 @@
     ]
   },
   "Stug": {
+    "Magazine": 20,
     "Slot": "Secondary",
     "Conclave": true,
     "_TooltipAttackDisplay": 2,
@@ -9766,7 +10136,9 @@
     ],
     "SellPrice": 5000,
     "InternalName": "/Lotus/Weapons/Grineer/Pistols/GrineerCrossbow/GrineerGooGun",
-    "Magazine": 20,
+    "UniqueTrait": {
+      "Description": "Primary Fire shoots blobs that can combine up to 10 times, increasing damage and exploding. Alternate Fire charges a larger blob, consuming up to 10 ammo.\nAlternate Fire activates Incarnon Form if the Incarnon Genesis is installed."
+    },
     "Image": "Stug.png",
     "IncarnonImage": "StugIncarnon.png",
     "_RetiredDisposition": 1.48,
@@ -9796,38 +10168,43 @@
         "AttackName": "Blob Embed",
         "ShotType": "AoE",
         "CritMultiplier": 1.5,
+        "IsSilent": false,
         "AmmoCost": 1,
-        "MaxSpread": 0,
         "ShotSpeed": 35,
+        "Lifetime": 8,
+        "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.1,
-        "IsSilent": false,
+        "Gravity": true,
         "Damage": {
           "Corrosive": 4
         }
       },
       {
-        "CritChance": 0.05,
         "StatusChance": 0.1,
+        "CritChance": 0.05,
         "ShotType": "AoE",
-        "Falloff": {
-          "EndRange": 0.3,
-          "Reduction": 0.3,
-          "StartRange": 0
+        "IsSilent": false,
+        "Damage": {
+          "Corrosive": 75
         },
         "AttackParentIndex": 1,
         "Range": 0.3,
         "FireRate": 4,
         "Multishot": 1,
-        "IsSilent": false,
+        "Falloff": {
+          "EndRange": 0.3,
+          "Reduction": 0.3,
+          "StartRange": 0
+        },
         "AttackIndex": 2,
         "AttackName": "Blob Explosion",
         "PunchThrough": 0,
         "ExplosionDelay": 1.5,
-        "Damage": {
-          "Corrosive": 75
-        },
+        "Detonation": [
+          "Timer"
+        ],
         "CritMultiplier": 1.5
       },
       {
@@ -9912,7 +10289,7 @@
     "Class": "Pistol",
     "MaxRank": 30,
     "GripType": "GUN_ONE_HAND",
-    "Introduced": "22",
+    "Introduced": "22.8",
     "Image": "Stubba.png",
     "Traits": [
       "Grineer"
@@ -10129,27 +10506,31 @@
     "AmmoType": "Secondary"
   },
   "Tenet Spirex": {
+    "Tradable": 3,
+    "Link": "Tenet Spirex",
     "Traits": [
       "Corpus",
       "Tenet"
     ],
-    "Link": "Tenet Spirex",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 40,
-    "Tradable": 3,
     "Slot": "Secondary",
-    "GripType": "GUN_ONE_HAND",
     "SellPrice": 5000,
+    "GripType": "GUN_ONE_HAND",
+    "IsLichWeapon": true,
     "Introduced": "30.5",
     "Polarities": [
       "Madurai",
       "Madurai"
     ],
-    "IsLichWeapon": true,
-    "InternalName": "/Lotus/Weapons/Corpus/Pistols/CrpIgniterPistol/CrpIgniterPistol",
     "AmmoType": "Secondary",
+    "InternalName": "/Lotus/Weapons/Corpus/Pistols/CrpIgniterPistol/CrpIgniterPistol",
+    "UniqueTrait": {
+      "Description": "Landing a headshot increases Reload Speed by +25% for 4 seconds. Stacks up to 2 times",
+      "Name": "Bullseye Reload"
+    },
     "Mastery": 14,
     "Magazine": 8,
     "_RetiredDisposition": 1.05,
@@ -10166,28 +10547,31 @@
     "Name": "Tenet Spirex",
     "Attacks": [
       {
-        "StatusChance": 0.4,
         "CritChance": 0.26,
         "FireRate": 2.33,
+        "Multishot": 1,
+        "AttackIndex": 1,
+        "AttackName": "Slug Impact",
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
+        "CritMultiplier": 2.4,
+        "AmmoCost": 1,
+        "IsSilent": false,
         "ShotSpeed": 260,
+        "MaxSpread": 9,
+        "MinSpread": 7,
+        "PunchThrough": 0,
+        "StatusChance": 0.4,
         "ForcedProcs": [
           "Impact"
         ],
-        "MaxSpread": 9,
-        "MinSpread": 7,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Slug Impact",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Puncture": 20,
           "Heat": 60,
           "Impact": 40
-        },
-        "CritMultiplier": 2.4
+        }
       },
       {
         "CritChance": 0.26,
@@ -10197,6 +10581,7 @@
           "Reduction": 0.2,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 2,
         "FireRate": 2.33,
@@ -10235,6 +10620,9 @@
       "Madurai"
     ],
     "InternalName": "/Lotus/Powersuits/Pagemaster/ExaltedBook",
+    "UniqueTrait": {
+      "Description": "There is no restriction on the number of Tome Mods you can equip on Noctua."
+    },
     "_IgnoreInMasteryCount": true,
     "Accuracy": 100,
     "Trigger": "Auto",
@@ -10255,47 +10643,55 @@
     "Image": "Noctua.png",
     "Attacks": [
       {
+        "ShotSpeed": 80,
         "CritChance": 0.3,
         "StatusChance": 0.25,
-        "Trigger": "Auto",
-        "IsSilent": false,
-        "ShotSpeed": 80,
-        "FireRate": 1.5,
-        "Multishot": 1,
-        "MinSpread": 0,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "MaxSpread": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Slash": 250
         },
-        "CritMultiplier": 2
+        "Trigger": "Auto",
+        "Gravity": false,
+        "MinSpread": 0,
+        "FireRate": 1.5,
+        "Multishot": 1,
+        "MaxSpread": 0,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "IsSilent": false,
+        "ShotType": "Projectile",
+        "CritMultiplier": 2,
+        "BonusShare": {
+          "ConditionOverload": 0.8
+        }
       },
       {
-        "ShotSpeed": 35,
         "CritChance": 0.45,
-        "StatusChance": 0.45,
-        "IsSilent": false,
-        "Trigger": "Semi-Auto",
+        "BodyPunchThrough": true,
         "Falloff": {
           "EndRange": 20,
           "Reduction": 0.8618,
           "StartRange": 10
         },
-        "MaxSpread": 0,
         "FireRate": 1,
         "Multishot": 1,
-        "MinSpread": 0,
         "AttackIndex": 2,
         "AttackName": "Active Attack",
-        "PunchThrough": 1.4,
         "ShotType": "Projectile",
+        "CritMultiplier": 3,
+        "Trigger": "Semi-Auto",
+        "IsSilent": false,
+        "ShotSpeed": 35,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 1.4,
+        "StatusChance": 0.45,
         "Damage": {
           "Radiation": 1650,
           "Impact": 1100
         },
-        "CritMultiplier": 3
+        "BonusShare": {
+          "ConditionOverload": 0.9091
+        }
       }
     ]
   },
@@ -10360,14 +10756,15 @@
     "AmmoType": "Secondary"
   },
   "Cyanex": {
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Pistol",
-    "MaxRank": 30,
     "Traits": [
       "Corpus",
       "Sentient"
     ],
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Pistol",
+    "MaxRank": 30,
+    "SellPrice": 5000,
     "Mastery": 8,
     "GripType": "GUN_ONE_HAND",
     "Users": [
@@ -10377,7 +10774,9 @@
     "Polarities": {},
     "Slot": "Secondary",
     "InternalName": "/Lotus/Weapons/Corpus/Pistols/CrpSentAmalgPistol/CrpSentAmalgPistol",
-    "SellPrice": 5000,
+    "UniqueTrait": {
+      "Description": "Alternate Fire rapidly expends Magazine in a single accurate burst with no ricochet or homing"
+    },
     "Magazine": 11,
     "Image": "Cyanex.png",
     "_RetiredDisposition": 1,
@@ -10393,24 +10792,28 @@
     "Name": "Cyanex",
     "Attacks": [
       {
-        "ShotSpeed": 24,
         "CritChance": 0.08,
-        "StatusChance": 0.32,
         "FireRate": 4.67,
-        "Trigger": "Auto",
-        "IsSilent": false,
-        "MinSpread": 50,
-        "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 60,
         "AttackIndex": 1,
         "AttackName": "Projectile Impact",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
+        "CritMultiplier": 1.4,
+        "Trigger": "Auto",
+        "AmmoCost": 1,
+        "MaxSpread": 60,
+        "ShotSpeed": 24,
+        "Bounces": 1,
+        "MinSpread": 50,
+        "PunchThrough": 0,
+        "StatusChance": 0.32,
+        "IsSilent": false,
         "Damage": {
           "Impact": 50
-        },
-        "CritMultiplier": 1.4
+        }
       },
       {
         "CritChance": 0.08,
@@ -10420,6 +10823,7 @@
           "Reduction": 0.2,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 0.7,
         "FireRate": 4.67,
@@ -10436,11 +10840,15 @@
       },
       {
         "CritChance": 0.08,
+        "BodyPunchThrough": true,
         "FireRate": 4.67,
         "BurstReloadDelay": 0.21,
         "AttackIndex": 3,
         "AttackName": "Burst Mode",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.4,
         "Accuracy": 80,
         "Trigger": "Mag Burst",
@@ -10501,45 +10909,50 @@
     "Attacks": [
       {
         "CritChance": 0.01,
-        "StatusChance": 0.35,
+        "Gravity": true,
         "FireRate": 2.08,
-        "ShotSpeed": 30,
-        "IsSilent": true,
-        "MinSpread": 0,
-        "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 0,
         "AttackIndex": 1,
         "AttackName": "Spore Impact",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2,
+        "AmmoCost": 1,
+        "Lifetime": 8,
+        "ShotSpeed": 30,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.35,
+        "IsSilent": true,
         "Damage": {
           "Toxin": 50
-        },
-        "CritMultiplier": 2
+        }
       },
       {
-        "CritChance": 0.01,
         "StatusChance": 0.35,
+        "CritChance": 0.01,
+        "Damage": {
+          "Toxin": 20
+        },
+        "IsSilent": false,
         "Falloff": {
           "EndRange": 2.5,
           "Reduction": 0,
           "StartRange": 0
         },
-        "FireRate": 1,
         "AttackParentIndex": 1,
         "Range": 2.5,
         "EffectDuration": 5,
         "Multishot": 1,
-        "IsSilent": false,
+        "FireRate": 1,
         "AttackIndex": 2,
         "AttackName": "Poison Cloud",
         "PunchThrough": 0,
         "ShotType": "AoE",
-        "Damage": {
-          "Toxin": 20
-        },
-        "CritMultiplier": 2
+        "CritMultiplier": 2,
+        "BonusShare": {
+          "ConditionOverload": 2.5
+        }
       }
     ],
     "Family": "Pox",
@@ -10690,16 +11103,19 @@
     "Class": "Pistol",
     "MaxRank": 30,
     "GripType": "GUN_ONE_HAND",
+    "Image": "Azima.png",
     "Introduced": "18.5",
     "Polarities": [
       "Naramon",
       "Madurai"
     ],
-    "Image": "Azima.png",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/SundialGun/SundialPistol",
     "Traits": [
       "Tenno"
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/SundialGun/SundialPistol",
+    "UniqueTrait": {
+      "Description": "Alternate Fire launches Magazine as an automated turret, shooting nearby enemies"
+    },
     "Slot": "Secondary",
     "Magazine": 75,
     "_RetiredDisposition": 1.25,
@@ -10735,6 +11151,7 @@
       },
       {
         "CritChance": 0.16,
+        "Gravity": true,
         "FireRate": 10,
         "AmmoCost": 75,
         "Multishot": 1,
@@ -10813,25 +11230,29 @@
     "AmmoType": "Secondary"
   },
   "Coda Catabolyst": {
+    "Slot": "Secondary",
     "Link": "Coda Catabolyst",
-    "Conclave": false,
-    "_TooltipAttackDisplay": 1,
-    "Class": "Pistol",
-    "MaxRank": 40,
     "Traits": [
       "Infested",
       "Technocyte Coda"
     ],
-    "Slot": "Secondary",
-    "GripType": "GUN_ONE_HAND",
+    "Conclave": false,
+    "_TooltipAttackDisplay": 1,
+    "Class": "Pistol",
+    "MaxRank": 40,
     "SellPrice": 5000,
+    "ReloadEmpty": 2.125,
+    "GripType": "GUN_ONE_HAND",
+    "IsLichWeapon": true,
     "Introduced": "38.5",
     "Polarities": [
       "Madurai"
     ],
-    "IsLichWeapon": true,
-    "InternalName": "/Lotus/Weapons/Infested/InfestedLich/Pistols/CodaCatabolyst",
     "AmmoType": "Secondary",
+    "InternalName": "/Lotus/Weapons/Infested/InfestedLich/Pistols/CodaCatabolyst",
+    "UniqueTrait": {
+      "Description": "Throws a Corrosive grenade when reloading. Reloading from an empty magazine throws a larger grenade with increased Damage, Critical Chance and Status Chance"
+    },
     "Mastery": 17,
     "Magazine": 37,
     "_RetiredDisposition": 0.7,
@@ -10878,6 +11299,9 @@
         "IsSilent": false,
         "ShotSpeed": 0,
         "MaxSpread": 23,
+        "Damage": {
+          "Impact": 11
+        },
         "FireRate": 12,
         "Multishot": 3,
         "MinSpread": 9,
@@ -10885,9 +11309,9 @@
         "AttackName": "Partial Reload Impact",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Impact": 11
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.9
       },
       {
@@ -10898,6 +11322,7 @@
           "Reduction": 0.5,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 3,
         "FireRate": 12,
@@ -10913,12 +11338,15 @@
         "CritMultiplier": 2.9
       },
       {
-        "CritChance": 0.31,
         "StatusChance": 0.59,
+        "CritChance": 0.31,
         "IsSilent": false,
         "ShotSpeed": 0,
         "Reload": 2.1,
         "MaxSpread": 23,
+        "Damage": {
+          "Impact": 11
+        },
         "FireRate": 12,
         "Multishot": 3,
         "MinSpread": 9,
@@ -10926,9 +11354,9 @@
         "AttackName": "Reload From Empty Impact",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Impact": 11
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.9
       },
       {
@@ -10939,6 +11367,7 @@
           "Reduction": 0.5,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 4,
         "Range": 5,
         "FireRate": 12,
@@ -11059,7 +11488,7 @@
         "ShotSpeed": 150,
         "IsSilent": false,
         "Falloff": {
-          "EndRange": 30,
+          "EndRange": 32,
           "Reduction": 0.625,
           "StartRange": 16
         },
@@ -11088,10 +11517,11 @@
     "Class": "Dual Pistols",
     "MaxRank": 30,
     "Image": "Aksomati.png",
-    "GripType": "DUAL_GUN_GUN",
     "Traits": [
       "Tenno"
     ],
+    "GripType": "DUAL_GUN_GUN",
+    "SpoolStartFireRate": 0.25,
     "Introduced": "16.3",
     "Polarities": [
       "Naramon"
@@ -11139,23 +11569,27 @@
     "AmmoType": "Secondary"
   },
   "Magnus Prime": {
+    "Mastery": 14,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Mastery": 14,
     "Traits": [
       "Prime"
     ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 2,
+    "GripType": "GUN_ONE_HAND",
+    "Slot": "Secondary",
     "Introduced": "30.7",
     "Polarities": [
       "Madurai"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeMagnus/PrimeMagnusWeapon",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeMagnus/PrimeMagnusWeapon",
+    "UniqueTrait": {
+      "Description": "Hits have a 4% chance to grant Infinite Ammo for 4s",
+      "Name": "Chamber Cascade"
+    },
     "Link": "Magnus Prime",
     "AmmoType": "Secondary",
     "_RetiredDisposition": 1.25,
@@ -11252,12 +11686,13 @@
       },
       {
         "CritChance": 0.35,
+        "BodyPunchThrough": true,
         "Falloff": {
           "EndRange": 18,
           "Reduction": 0.3333,
           "StartRange": 10
         },
-        "Range": 28,
+        "ExtraHeadshotDmg": -2,
         "FireRate": 0.67,
         "Multishot": 1,
         "AttackIndex": 2,
@@ -11267,8 +11702,9 @@
         "Accuracy": 16,
         "Trigger": "Semi-Auto",
         "IncarnonCharges": 20,
-        "AmmoCost": 1,
         "ShotSpeed": 110,
+        "AmmoCost": 1,
+        "Range": 28,
         "IsSilent": false,
         "MaxSpread": 12,
         "MinSpread": 0.5,
@@ -11344,6 +11780,8 @@
       },
       {
         "CritChance": 0.3,
+        "BodyPunchThrough": true,
+        "ExtraHeadshotDmg": -2,
         "FireRate": 0.67,
         "Multishot": 1,
         "AttackIndex": 2,
@@ -11373,11 +11811,12 @@
   },
   "Arca Scisco": {
     "_TooltipAttackDisplay": 1,
+    "AmmoType": "Secondary",
     "Conclave": true,
     "SniperComboReset": 2,
     "Class": "Pistol",
     "MaxRank": 30,
-    "AmmoType": "Secondary",
+    "SellPrice": 5000,
     "Mastery": 10,
     "GripType": "GUN_ONE_HAND",
     "Traits": [
@@ -11390,7 +11829,10 @@
     ],
     "Slot": "Secondary",
     "InternalName": "/Lotus/Weapons/Corpus/Pistols/SniperPistol/CrpScopeGun",
-    "SellPrice": 5000,
+    "UniqueTrait": {
+      "Description": "Hits increase Critical Chance and Status Chance by 4% for 2 seconds. Stacks up to 5x",
+      "Name": "Target Analysis"
+    },
     "Link": "Arca Scisco",
     "Zoom": [
       "2.0x",
@@ -11471,28 +11913,38 @@
     "Attacks": [
       {
         "CritChance": 0.37,
-        "StatusChance": 0.19,
+        "MaxActive": 4,
+        "Gravity": true,
         "FireRate": 2,
-        "ShotSpeed": 30,
-        "IsSilent": true,
-        "MinSpread": 0,
-        "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 0,
         "AttackIndex": 1,
         "AttackName": "Direct Hit",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
+        "CritMultiplier": 1.9,
+        "AmmoCost": 1,
+        "Lifetime": 9,
+        "ShotSpeed": 30,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.19,
+        "IsSilent": true,
         "Damage": {
           "Puncture": 1.8,
           "Slash": 2.7,
           "Impact": 4.5
-        },
-        "CritMultiplier": 1.9
+        }
       },
       {
-        "CritChance": 0.37,
         "StatusChance": 0.19,
+        "CritChance": 0.37,
+        "Damage": {
+          "Blast": 797
+        },
+        "SelfStagger": true,
         "Falloff": {
           "EndRange": 9,
           "Reduction": 0.7,
@@ -11507,9 +11959,9 @@
         "AttackName": "Detonation",
         "PunchThrough": 0,
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 797
-        },
+        "Detonation": [
+          "Remote"
+        ],
         "CritMultiplier": 2
       }
     ],
@@ -11577,26 +12029,30 @@
     "AmmoType": "None"
   },
   "Athodai Prime": {
+    "Mastery": 14,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Mastery": 14,
     "Traits": [
       "Tenno",
       "Prime"
     ],
-    "GripType": "GUN_ONE_HAND",
     "Tradable": 2,
+    "GripType": "GUN_ONE_HAND",
+    "Slot": "Secondary",
     "Introduced": "43",
     "Polarities": [
       "Madurai",
       "Madurai",
       "Madurai"
     ],
-    "Slot": "Secondary",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeAthodai/PrimeAthodaiPistolWeapon",
     "SellPrice": 2500,
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeAthodai/PrimeAthodaiPistolWeapon",
+    "UniqueTrait": {
+      "Description": "Weak Point kills remove Recoil and increase Fire Rate and give Infinite Ammo for 12 seconds. Alternate Fire rapidly expends Magazine in single burst",
+      "Name": "Overdrive"
+    },
     "Magazine": 24,
     "Image": "AthodaiPrime.png",
     "_RetiredDisposition": 0.65,
@@ -11771,11 +12227,12 @@
     "Name": "Despair",
     "Attacks": [
       {
-        "CritChance": 0.16,
         "StatusChance": 0.16,
+        "CritChance": 0.16,
         "FireRate": 3.33,
         "ShotSpeed": 70,
         "IsSilent": true,
+        "Gravity": true,
         "MinSpread": 0,
         "AmmoCost": 1,
         "Multishot": 1,
@@ -11844,26 +12301,30 @@
     "AmmoType": "Secondary"
   },
   "Knell Prime": {
+    "Traits": [
+      "Tenno",
+      "Prime"
+    ],
     "Magazine": 1,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Traits": [
-      "Tenno",
-      "Prime"
-    ],
     "Tradable": 2,
-    "GripType": "GUN_ONE_HAND",
     "Slot": "Secondary",
+    "GripType": "GUN_ONE_HAND",
+    "SellPrice": 5000,
     "Introduced": "31",
     "Polarities": [
       "Madurai",
       "Madurai"
     ],
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeKnell/PrimeKnellWeapon",
     "Link": "Knell Prime",
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/PrimeKnell/PrimeKnellWeapon",
+    "UniqueTrait": {
+      "Description": "Headshots grant Infinite Ammo for 2 seconds, as well as 0.5x Critical Damage and 20% Status Chance that stacks up to 3 times. Doubled Magazine size when wielded by Harrow",
+      "Name": "Death Knell"
+    },
     "AmmoType": "Secondary",
     "Mastery": 14,
     "_RetiredDisposition": 0.85,
@@ -11910,14 +12371,15 @@
     ]
   },
   "Cestra": {
+    "Traits": [
+      "Corpus"
+    ],
     "Mastery": 4,
     "Conclave": true,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "IncarnonChargeGain": 10,
-    "Traits": [
-      "Corpus"
-    ],
+    "SpoolStartFireRate": 0.6,
     "Spool": 6,
     "GripType": "GUN_ONE_HAND",
     "Slot": "Secondary",
@@ -11988,21 +12450,25 @@
     "AmmoType": "Secondary"
   },
   "Knell": {
+    "_TooltipAttackDisplay": 1,
     "Conclave": true,
     "SniperComboReset": 2,
     "Class": "Pistol",
     "MaxRank": 30,
-    "_TooltipAttackDisplay": 1,
     "Magazine": 1,
-    "GripType": "GUN_ONE_HAND",
     "Traits": [
       "Tenno"
     ],
-    "Introduced": "21.0",
+    "GripType": "GUN_ONE_HAND",
     "Slot": "Secondary",
+    "Introduced": "21.0",
     "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnPriestPistolScope/TnPriestPistolWeapon",
     "Link": "Knell",
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnPriestPistolScope/TnPriestPistolWeapon",
+    "UniqueTrait": {
+      "Description": "Headshots grant Infinite Ammo for 2 seconds, as well as 0.5x Critical Damage and 20% Status Chance that stacks up to 3 times. Doubled Magazine size when wielded by Harrow",
+      "Name": "Death Knell"
+    },
     "AmmoType": "Secondary",
     "Mastery": 10,
     "_RetiredDisposition": 1.25,
@@ -12337,6 +12803,7 @@
       {
         "CritChance": 0.025,
         "BurstCount": 4,
+        "Gravity": false,
         "FireRate": 6.67,
         "Multishot": 1,
         "AttackIndex": 1,
@@ -12370,20 +12837,24 @@
         "ChargeTime": 1,
         "Trigger": "Charge",
         "AmmoCost": 1,
-        "MaxSpread": 50,
+        "IsSilent": true,
         "ShotSpeed": 100,
+        "MaxSpread": 50,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.1,
-        "IsSilent": true,
         "Damage": {
           "Puncture": 80,
           "Slash": 10,
           "Impact": 10
+        },
+        "BonusShare": {
+          "ConditionOverload": 0.25
         }
       },
       {
         "CritChance": 0.2,
+        "BodyPunchThrough": true,
         "Range": 80,
         "FireRate": 3.33,
         "Multishot": 1,
@@ -12412,22 +12883,21 @@
     "AmmoType": "Secondary"
   },
   "Epitaph": {
+    "Tradable": 2,
     "Link": "Epitaph",
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Pistol",
     "MaxRank": 30,
-    "Tradable": 2,
     "Slot": "Secondary",
-    "GripType": "GUN_ONE_HAND",
     "SellPrice": 5000,
+    "GripType": "GUN_ONE_HAND",
+    "Image": "Epitaph.png",
     "Introduced": "30",
     "Polarities": [
       "Madurai",
       "Madurai"
     ],
-    "Image": "Epitaph.png",
-    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnWraitheSidearm/TnWraitheSidearmWeapon",
     "Attacks": [
       {
         "CritChance": 0.48,
@@ -12436,6 +12906,9 @@
         "AttackIndex": 1,
         "AttackName": "Charged Shot",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.6,
         "ChargeTime": 0.36,
         "Accuracy": 100,
@@ -12456,11 +12929,15 @@
       },
       {
         "CritChance": 0.02,
+        "Gravity": true,
         "FireRate": 1.5,
         "Multishot": 1,
         "AttackIndex": 2,
         "AttackName": "Uncharged Direct Hit",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.2,
         "Accuracy": 80,
         "Trigger": "Semi-Auto",
@@ -12481,13 +12958,14 @@
         }
       },
       {
-        "CritChance": 0.02,
         "StatusChance": 0.5,
+        "CritChance": 0.02,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.8,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "ForcedProcs": [
           "Cold"
         ],
@@ -12506,6 +12984,10 @@
         "CritMultiplier": 1.2
       }
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Pistols/TnWraitheSidearm/TnWraitheSidearmWeapon",
+    "UniqueTrait": {
+      "Description": "+20% Headshot Damage when wielded by Sevagoth"
+    },
     "Mastery": 8,
     "Magazine": 1,
     "_RetiredDisposition": 0.6,

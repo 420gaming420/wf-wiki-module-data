@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-30T09:06:04.615Z"
+    "converted_at": "2027-01-02T08:53:51.475Z"
   },
   "_comments": "\t------------------------------------Robotic-------------------------------------\n\t------------------------------------Hound---------------------------------------\n\t------------------------------------Beasts---------------------------------------",
   "Sunika Claws": {
@@ -73,19 +73,23 @@
     "Attacks": [
       {
         "CritChance": 0.35,
+        "BodyPunchThrough": true,
         "StatusChance": 0.25,
         "FireRate": 0.15,
         "ShotSpeed": 100,
+        "IsSilent": false,
         "AmmoCost": 1,
         "Multishot": 1,
-        "IsSilent": false,
+        "Damage": {
+          "Electricity": 175
+        },
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "PunchThrough": 1.5,
         "ShotType": "Projectile",
-        "Damage": {
-          "Electricity": 175
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.5
       }
     ],
@@ -292,25 +296,28 @@
     "Reload": 2,
     "Attacks": [
       {
-        "Trigger": "Burst",
         "CritChance": 0.05,
-        "StatusChance": 0.3,
-        "FireRate": 0.25,
         "BurstCount": 4,
-        "ShotSpeed": 10,
-        "BurstDelay": 0.1,
-        "AmmoCost": 1,
+        "FireRate": 0.25,
         "Multishot": 1,
-        "IsSilent": false,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
+        "CritMultiplier": 1.5,
+        "Trigger": "Burst",
+        "BurstDelay": 0.1,
+        "AmmoCost": 1,
+        "ShotSpeed": 10,
+        "PunchThrough": 0,
+        "StatusChance": 0.3,
+        "IsSilent": false,
         "Damage": {
           "Puncture": 4.05,
           "Impact": 4.95
-        },
-        "CritMultiplier": 1.5
+        }
       },
       {
         "CritChance": 0.05,
@@ -368,18 +375,21 @@
         "StatusChance": 0.075,
         "FireRate": 5,
         "ShotSpeed": 40,
+        "IsSilent": false,
         "AmmoCost": 1,
         "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Puncture": 36,
           "Slash": 4.5,
           "Impact": 4.5
         },
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.75
       }
     ],
@@ -422,18 +432,21 @@
         "StatusChance": 0.1,
         "FireRate": 5,
         "ShotSpeed": 40,
+        "IsSilent": false,
         "AmmoCost": 1,
         "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Puncture": 38.5,
           "Slash": 11,
           "Impact": 5.5
         },
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2
       }
     ],
@@ -467,24 +480,27 @@
     "Reload": 0.01,
     "Attacks": [
       {
-        "CritChance": 0.15,
         "StatusChance": 0.1,
+        "CritChance": 0.15,
         "FireRate": 1.5,
-        "BurstCount": 3,
         "ShotSpeed": 40,
+        "BurstCount": 3,
+        "IsSilent": false,
         "BurstDelay": 0.4,
         "AmmoCost": 1,
         "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Puncture": 17,
           "Slash": 1,
           "Impact": 2
         },
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2
       }
     ],
@@ -616,24 +632,27 @@
     "Reload": 0.01,
     "Attacks": [
       {
-        "CritChance": 0.2,
         "StatusChance": 0.15,
+        "CritChance": 0.2,
         "FireRate": 1.5,
-        "BurstCount": 5,
         "ShotSpeed": 40,
+        "BurstCount": 5,
+        "IsSilent": false,
         "BurstDelay": 0.2,
         "AmmoCost": 1,
         "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Puncture": 21.25,
           "Slash": 1.25,
           "Impact": 2.5
         },
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.3
       }
     ],
@@ -673,26 +692,29 @@
     "Reload": 5,
     "Attacks": [
       {
-        "StatusChance": 0.1,
         "CritChance": 0.1,
         "FireRate": 0.667,
+        "Multishot": 1,
+        "AttackIndex": 1,
+        "AttackName": "Direct Hit",
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
+        "CritMultiplier": 1.75,
+        "AmmoCost": 1,
+        "IsSilent": false,
         "ShotSpeed": 20,
+        "MaxSpread": 40,
+        "MinSpread": 40,
+        "PunchThrough": 0,
+        "StatusChance": 0.1,
         "ForcedProcs": [
           "Cold"
         ],
-        "MaxSpread": 40,
-        "MinSpread": 40,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Direct Hit",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Impact": 10
-        },
-        "CritMultiplier": 1.75
+        }
       },
       {
         "CritChance": 0.1,
@@ -732,10 +754,14 @@
     "Image": "Artax.png",
     "Introduced": "19.10",
     "Mastery": 0,
-    "InternalName": "/Lotus/Types/Sentinels/SentinelWeapons/Gremlin",
     "Traits": [
       "Tenno"
     ],
+    "InternalName": "/Lotus/Types/Sentinels/SentinelWeapons/Gremlin",
+    "UniqueTrait": {
+      "Description": "Innate +20% Cold Damage, independent from any other Elemental Damage types.",
+      "Name": "Chill Reactor"
+    },
     "Slot": "Robotic",
     "SellPrice": 1250,
     "_RetiredDisposition": 1,
@@ -1122,6 +1148,7 @@
         "CritMultiplier": 1.5
       },
       {
+        "TickCount": 3,
         "CritChance": 0.025,
         "AttackParentIndex": 1,
         "EffectDuration": 3,
@@ -1340,19 +1367,22 @@
       {
         "CritChance": 0.15,
         "StatusChance": 0.22,
-        "BurstCount": 3,
         "FireRate": 2.5,
+        "BurstCount": 3,
+        "ShotSpeed": 40,
         "BurstDelay": 0.4,
         "AmmoCost": 1,
         "Multishot": 1,
-        "ShotSpeed": 40,
+        "Damage": {
+          "Puncture": 10
+        },
         "AttackIndex": 1,
         "AttackName": "Projectile Impact",
         "IsSilent": false,
         "ShotType": "Projectile",
-        "Damage": {
-          "Puncture": 10
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2
       },
       {
@@ -1982,18 +2012,21 @@
     "Attacks": [
       {
         "CritChance": 0.05,
-        "StatusChance": 0.25,
-        "FireRate": 12,
-        "MinSpread": 0,
-        "IsSilent": false,
+        "ChainDamage": 0.5,
         "Range": 20,
-        "AmmoCost": 0.5,
+        "FireRate": 12,
         "Multishot": 1,
-        "MaxSpread": 0,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
+        "ChainRange": 5,
+        "AmmoCost": 0.5,
+        "StatusChance": 0.25,
+        "IsSilent": false,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "ChainTargets": 3,
         "Damage": {
           "Electricity": 5
         },
@@ -2080,6 +2113,10 @@
     "_IgnoreInMasteryCount": true,
     "Introduced": "37",
     "InternalName": "/Lotus/Types/Friendly/Pets/BeastWeapons/HelminthPetWeapon",
+    "UniqueTrait": {
+      "Description": "Innate +25% Toxic Damage, independent from any other elemental damage types.",
+      "Name": "Toxic Injection"
+    },
     "Link": "Helminth Charger",
     "CompatibilityTags": [
       "BEAST_WEAPON",
@@ -2140,24 +2177,27 @@
     "Reload": 0.01,
     "Attacks": [
       {
-        "CritChance": 0.18,
         "StatusChance": 0.1,
+        "CritChance": 0.18,
         "FireRate": 1.5,
-        "BurstCount": 4,
         "ShotSpeed": 40,
+        "BurstCount": 4,
+        "IsSilent": false,
         "BurstDelay": 0.3,
         "AmmoCost": 1,
         "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Puncture": 18.7,
           "Slash": 1.1,
           "Impact": 2.2
         },
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "PunchThrough": 0,
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.15
       }
     ],

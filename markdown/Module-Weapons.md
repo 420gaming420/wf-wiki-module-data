@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons"
-wiki_timestamp: "2026-12-08T15:46:28Z"
+wiki_timestamp: "2027-01-01T19:24:58Z"
 ---
 
 **Weapons** contains all of [WARFRAME](/w/WARFRAME "WARFRAME")'s [weapon](/w/Weapons "Weapons") data.
@@ -214,7 +214,7 @@ Quick navigation to submodules:
 
 `weapons.buildDamageTypeTable(frame)` (function)
 :   Builds a table that lists out all weapons with a certain damage type
-:   **Parameter**: `frame` Frame object (table)
+:   **Parameter**: `frame` Frame object: the damage type, then which weapons it lists: those whose first attack deals it (nothing), mostly deals it ('mostly'), or every attack that deals it or forces its status effect ('all') (table)
 :   **Returns**: Wikitext of resultant wikitable (string)
 
 `weapons._shortLinkList(Weapon, tooltip)` (function)
@@ -318,7 +318,7 @@ Quick navigation to submodules:
 | [Drop Tables](/w/Drop_Tables "Drop Tables") | [M:Acquisition](/w/Module:Acquisition "Module:Acquisition") ([/data](/w/Module:Acquisition/data "Module:Acquisition/data")) • [M:DropTables](/w/Module:DropTables "Module:DropTables") ([/data](/w/Module:DropTables/data "Module:DropTables/data")) • [M:Void](/w/Module:Void "Module:Void") ([/data](/w/Module:Void/data "Module:Void/data")) |
 | Vendors | [M:Baro](/w/Module:Baro "Module:Baro") ([/data](/w/Module:Baro/data "Module:Baro/data")) • [M:Vendors](/w/Module:Vendors "Module:Vendors") ([/data](/w/Module:Vendors/data "Module:Vendors/data")) |
 | Crafting | [M:Blueprints/data](/w/Module:Blueprints/data "Module:Blueprints/data") • [M:Cost](/w/Module:Cost "Module:Cost") • [M:Research](/w/Module:Research?action=edit&redlink=1 "Module:Research (page does not exist)") ([/data](/w/Module:Research/data "Module:Research/data")) • [M:Resources](/w/Module:Resources "Module:Resources") ([/data](/w/Module:Resources/data "Module:Resources/data")) |
-| Cosmetics | [M:Cosmetics](/w/Module:Cosmetics "Module:Cosmetics") ([/data](/w/Module:Cosmetics/data "Module:Cosmetics/data")) • [M:Decorations](/w/Module:Decorations "Module:Decorations") ([/data](/w/Module:Decorations/data "Module:Decorations/data")) • [M:Glyphs](/w/Module:Glyphs?action=edit&redlink=1 "Module:Glyphs (page does not exist)") ([/data](/w/Module:Glyphs/data "Module:Glyphs/data")) • [M:Honorias](/w/Module:Honorias "Module:Honorias") ([/data](/w/Module:Honorias/data "Module:Honorias/data")) • [M:Sigils/data](/w/Module:Sigils/data "Module:Sigils/data") • [M:TennoGen](/w/Module:TennoGen "Module:TennoGen") ([/data](/w/Module:TennoGen/data "Module:TennoGen/data")) |
+| Cosmetics | [M:Cosmetics](/w/Module:Cosmetics "Module:Cosmetics") ([/data](/w/Module:Cosmetics/data "Module:Cosmetics/data")) • [M:Decorations](/w/Module:Decorations "Module:Decorations") ([/data](/w/Module:Decorations/data "Module:Decorations/data")) • [M:Glyphs](/w/Module:Glyphs "Module:Glyphs") ([/data](/w/Module:Glyphs/data "Module:Glyphs/data")) • [M:Honorias](/w/Module:Honorias "Module:Honorias") ([/data](/w/Module:Honorias/data "Module:Honorias/data")) • [M:Sigils/data](/w/Module:Sigils/data "Module:Sigils/data") • [M:TennoGen](/w/Module:TennoGen "Module:TennoGen") ([/data](/w/Module:TennoGen/data "Module:TennoGen/data")) |
 | Infoboxes | [M:Animal/infobox](/w/Module:Animal/infobox "Module:Animal/infobox") • [M:Arcane/infobox](/w/Module:Arcane/infobox "Module:Arcane/infobox") • [M:ArchModBox](/w/Module:ArchModBox "Module:ArchModBox") • [Module:Companions/infobox](/w/Module:Companions/infobox "Module:Companions/infobox") • [M:Conservation/infobox](/w/Module:Conservation/infobox "Module:Conservation/infobox") • [M:Cosmetics/infobox](/w/Module:Cosmetics/infobox "Module:Cosmetics/infobox") • [M:Enemies/infobox](/w/Module:Enemies/infobox "Module:Enemies/infobox") • [M:Missions/infobox](/w/Module:Missions/infobox "Module:Missions/infobox") • [M:Mods/infobox](/w/Module:Mods/infobox "Module:Mods/infobox") • [M:Resources/infobox](/w/Module:Resources/infobox "Module:Resources/infobox") • [M:Vehicles/infobox](/w/Module:Vehicles/infobox "Module:Vehicles/infobox") • [M:Void/page](/w/Module:Void/page "Module:Void/page") • [M:Warframes/infobox](/w/Module:Warframes/infobox "Module:Warframes/infobox") • [M:Weapons/infobox](/w/Module:Weapons/infobox "Module:Weapons/infobox") | |
 | Wiki | [Dev Wiki](https://dev.fandom.com/wiki/Fandom_Developers_Wiki) Fork | [M:Common](/w/Module:Common "Module:Common") ([/i18n](/w/Module:Common/i18n "Module:Common/i18n")) • [M:Docbunto](/w/Module:Docbunto "Module:Docbunto") ([/cli](/w/Module:Docbunto/cli "Module:Docbunto/cli"), [/i18n](/w/Module:Docbunto/i18n "Module:Docbunto/i18n")) • [M:Entrypoint](/w/Module:Entrypoint "Module:Entrypoint") • [M:I18n](/w/Module:I18n "Module:I18n") • [M:Infobox](/w/Module:Infobox "Module:Infobox") ([/i18n](/w/Module:Infobox/i18n "Module:Infobox/i18n")) • [M:LanguageList](/w/Module:LanguageList "Module:LanguageList") • [M:Mbox](/w/Module:Mbox "Module:Mbox") ([/i18n](/w/Module:Mbox/i18n "Module:Mbox/i18n")) • [M:ModuleTest](/w/Module:ModuleTest "Module:ModuleTest") • [M:Reference](/w/Module:Reference "Module:Reference") • [M:ReleaseStatus](/w/Module:ReleaseStatus "Module:ReleaseStatus") ([/i18n](/w/Module:ReleaseStatus/i18n "Module:ReleaseStatus/i18n")) • [M:TestHarness](/w/Module:TestHarness "Module:TestHarness") ([/i18n](/w/Module:TestHarness/i18n "Module:TestHarness/i18n")) • [M:WDSButton](/w/Module:WDSButton "Module:WDSButton") ([/data](/w/Module:WDSButton/data "Module:WDSButton/data")) |
 | [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia "wikipedia:Wikipedia") Fork | [M:Arguments](/w/Module:Arguments "Module:Arguments") ([/i18n](/w/Module:Arguments/i18n "Module:Arguments/i18n")) • [M:FallbackList](/w/Module:FallbackList "Module:FallbackList") • [M:Yesno](/w/Module:Yesno "Module:Yesno") |
@@ -437,6 +437,27 @@ end
 -- StatName = { function(self) return ... end, function(self, returnValue1, returnValue2, ...) return tostring(returnValue) end } - > Define custom getter and format functions
 -- (Note that format function will pass in return value(s) from getter as well as object self)
 
+-- Formats of the keys that only some attacks or weapons have, see [[Module:Weapons/data/doc]]
+local function yesNo(self, value) return value and 'Yes' or 'No' end
+local function share(self, value) return ('%.0f%%'):format(value * 100) end
+local function window(self, span) return ('%.0f%% to %.0f%%'):format(span.Start * 100, span.End * 100) end
+local function words(name) return (name:gsub('(%l)(%u)', '%1 %2')) end
+-- The entries of a list, each as it is or by a function. In a loop, as table.concat and table.unpack see nothing in data from mw.loadData
+local function lists(separator, each)
+	return function(self, list)
+		local result = {}
+		for _, value in ipairs(list or {}) do table.insert(result, each and each(value) or value) end
+		return table.concat(result, separator)
+	end
+end
+local names = lists(', ', words)
+local function shares(self, map)
+	local result = {}
+	for name, value in pairs(map) do table.insert(result, ('%s %.0f%%'):format(words(name), value * 100)) end
+	table.sort(result)
+	return table.concat(result, ', ')
+end
+
 -- TODO: Put StatObject keys in alphabetical order for navigation
 StatObject.default = {
 AttackName = 'Normal Attack',
@@ -490,7 +511,7 @@ end, passes(Math.formatnum)
 },
 ChargeTime = { 0, '%.2f s' },
 ExplosionDelay = { 0, '%.2f s' },
-ExtraHeadshotDmg = { 0, percents('+%.2f%%') },
+ExtraHeadshotDmg = { 0, function(self, value) return value == -2 and 'None (1x)' or ('%+d%%'):format(value * 100) end },
 Falloff = {
 	function(weapAtk)
 		local fo = weapAtk['Falloff'] or {}
@@ -574,7 +595,7 @@ ForcedProcsPlainText = { {}, function(s, procs)
 	return table.concat(procs, '; ')	-- Delimited with semicolon for compatibility with CSV
 end
 },
-Radius = { 0, '%.1f m' },
+Radius = { 0, '%s m' },
 StatusChance = { 0, percent },
 Disposition = {
 	function(weap)
@@ -628,7 +649,58 @@ IncarnonDuration = { 0, '%s s' },
 InternalName = '',
 NameLink = { function(weap) return weap.Link, weap.Name end, '[[%s|%s]]' },
 Polarities = { nil, passes(Polarity._pols) },
-Traits = { unpacks('Traits'), { sep = ', ' } },
+Traits = { nil, lists(', ') },
+-- Keys that only some attacks or weapons have, see [[Module:Weapons/data/doc]]
+CompatibilityTags = { nil, lists(', ') },
+AltFireCharges = { nil, function(self, charges) return charges.Kills and charges.Kills..' kills' or charges.Hits..' hits' end },
+AppliedTwice = { nil, names },
+ArmingDistance = { nil, '%s m' },
+BodyPunchThrough = { nil, function(self, value) return value and 'Infinite' or 'No' end },
+BonusShare = { nil, shares },
+Bounces = { nil, '%s' },
+ChainDamage = { nil, share },
+ChainRange = { nil, '%s m' },
+ChainTargets = {
+	function(weapAtk) return weapAtk.ChainTargets, weapAtk.ChainsFromFirst end,
+	function(self, targets, fromFirst) return targets..(fromFirst and ' (all from the first enemy)' or '') end
+},
+ChargeHoldLimit = { nil, function(self, value) return value == 0 and 'Fires when charged' or value..' s' end },
+ComboCap = { nil, '%sx' },
+ComboGain = { nil, function(self, value) return value == 0 and 'None' or tostring(value) end },
+ComboStep = { nil, '%s' },
+CountsAsHeavy = { nil, yesNo },
+Detonation = { nil, names },
+EffectDuration = { nil, '%s s' },
+ExtraStatusDuration = { nil, '+%s s' },
+ForcedProcRange = { nil, '%s m' },
+ForcedProcStacks = { nil, '%s' },
+Gravity = { nil, yesNo },
+HolsterReloadRate = { nil, function(self, value) return ('%.0f%% of the magazine/sec'):format(value * 100) end },
+HomingAngle = { nil, '%s°' },
+HomingRange = { nil, '%s m' },
+Ignores = { nil, names },
+InitialCombo = { nil, '%s' },
+Lifetime = { nil, '%s s' },
+LineOfSightBeyond = { nil, function(self, distance) return distance == 0 and 'Needed' or ('Needed beyond %s m'):format(distance) end },
+LockOnAngle = { nil, '%s°' },
+LockOnRange = { nil, '%s m' },
+MaxActive = { nil, '%s' },
+MaxTargets = { nil, '%s' },
+MinCharge = { nil, share },
+ModeSwitchTime = { nil, '%s s' },
+MovementSpeed = { nil, function(self, value) return ('%+d%%'):format(value * 100) end },
+Multiplicative = { nil, names },
+PerfectCharge = { nil, window },
+PerfectReload = { nil, window },
+PullRadius = { nil, '%s m' },
+RampStart = { nil, share },
+RampTime = { nil, '%s s' },
+ReloadEmpty = { nil, '%.2f s' },
+ReloadEnd = { nil, '%s s' },
+ReloadStart = { nil, '%s s' },
+SelfStagger = { nil, yesNo },
+TickCount = { nil, '%s' },
+TickInterval = { nil, '%s s' },
 UniqueTrait = {
 	function(weap)
 		local trait = weap.UniqueTrait
@@ -645,7 +717,7 @@ UniqueTrait = {
 | %s |
 
 %s]=])
-			:format('[[File:'..(image or 'PassiveAbility.png')..'|32xpx]]', name or '', description)
+			:format('[[File:'..(image or 'PassiveAbility.png')..'|32xpx]]', name or '', ((description or ''):gsub('%%', '%%%%')))
 	end
 },
 -- Default nil b/c some attacks don't have an associated accuracy/spread value (like AoE explosions)
@@ -739,7 +811,7 @@ end, function(str, reloadSpeed)
 end },
 ReloadStyle = 'Magazine',
 Spool = { 0, '%d rounds' },
-SpoolStartFireRate = { 0, '%.1fx' },	-- scalar that is applied to fire rate stat for auto-spool weapons
+SpoolStartFireRate = { 0, '%sx' },	-- scalar that is applied to fire rate stat for auto-spool weapons
 AvgSpread = { function(weapAtk)
 	local minSpread = statRead(weapAtk, 'MinSpread')
 	local maxSpread = statRead(weapAtk, 'MaxSpread')
@@ -1348,8 +1420,8 @@ Users = { nil, function(self, usersArr)
 	return table.concat(result, '\n')
 end
 },
-Zoom = { unpacks('Zoom'), { sep = '  
-' } },
+Zoom = { nil, lists('  
+') },
 Slot = nil,
 }
 -- Loops for adding to StatObject.default table
@@ -1631,43 +1703,58 @@ end
 
 ---	Builds a table that lists out all weapons with a certain damage type
 --	@function		p.buildDamageTypeTable
---	@param			{table} frame Frame object
+--	@param			{table} frame Frame object: the damage type, then which weapons it lists: those whose first attack deals it
+--							(nothing), mostly deals it ('mostly'), or every attack that deals it or forces its status effect ('all')
 --	@returns		{string} Wikitext of resultant wikitable
 function p.buildDamageTypeTable(frame)
 	local damageType = frame.args and frame.args[1] or frame
-	local mostly = frame.args and (frame.args[2] or '') ~= ''
+	local which = frame.args and frame.args[2] or ''
+	local all = which == 'all'
+	local mostly = which ~= '' and not all
 
 	local content = {}
-	for k,weap in pairs(WeaponData) do
-		local weapAtk = getWeaponAttack(weap)--could add a loop here
+	local function add(weapAtk)
+		local forced = false
+		for _, proc in ipairs(all and weapAtk.ForcedProcs or {}) do forced = forced or proc == damageType end
 		local portion, biastype, damage = statRead(weapAtk, 'DamageBias')
 		local typeDmg = statRead(weapAtk, damageType)
-		if damage == 0 then typeDmg = weapAtk[damageType] and 1 or 0 end--modular pieces
+		local deals = typeDmg > 0 or damage == 0 and weapAtk.Damage[damageType]--modular pieces have 0 of each
 		--Filter for
-		--a. any of the damage type in any attack - former 'not mostly'
+		--a. any of the damage type in any attack, or its forced proc - 'all', a row for each attack
 		--b. at least one majority damage type - former 'mostly'
 		--c. a majority of the damage type in the display attack - 'mostly'
 		--d. any of the damage type in the display attack - 'not mostly'
-		if biastype == damageType or not mostly and typeDmg > 0 then
+		if biastype == damageType or not mostly and deals or forced then
 			table.insert(content, ('| %s || %s || %s || %s || %s || data-sort-value="%s" | %s'):format(
 				statFormat(weapAtk, 'Name'),
 				statRead(weapAtk, 'Slot'),
 				statRead(weapAtk, 'Class'),
 				statRead(weapAtk, 'AttackName'),
 				typeDmg,
-				portion, statFormat(weapAtk, 'DamageBias')
-			))
+				damage > 0 and portion or 0, damage > 0 and statFormat(weapAtk, 'DamageBias') or 'N/A'
+			)..(all and (' || %s'):format(forced and 'Yes' or '') or ''))
+		end
+	end
+	for _, weap in pairs(WeaponData) do
+		if all then
+			for index in ipairs(weap.Attacks) do add(getWeaponAttack(weap, index)) end
+		else
+			add(getWeaponAttack(weap))
 		end
 	end
 	table.sort(content)--will sort by tooltip span key
 
 	return ([[
 {| class = "wikitable sortable mw-collapsible"
-|+ '''Weapons with innate %s%s damage'''
+|+ '''%s'''
 |-
-! Name !! Slot !! Class !! Attack Name !! data-sort-type="number" | %s !! data-sort-type="number" | Highest %% Damage Type
+! Name !! Slot !! Class !! Attack Name !! data-sort-type="number" | %s !! data-sort-type="number" | Highest %% Damage Type%s
 |-
-]]):format(mostly and 'mostly ' or '', damageType, Tooltip.full(damageType, 'DamageTypes'))
+]]):format(
+		(all and 'Attacks with innate %s damage, or with its forced proc' or mostly and 'Weapons with innate mostly %s damage' or 'Weapons with innate %s damage'):format(damageType),
+		Tooltip.full(damageType, 'DamageTypes'),
+		all and ' !! [[Status Effect|Forced Proc]]' or ''
+	)
 	..table.concat(content, '\n|-\n')..'\n|}'
 end
 

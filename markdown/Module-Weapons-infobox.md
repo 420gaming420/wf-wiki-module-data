@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons/infobox"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons/infobox"
-wiki_timestamp: "2026-12-08T23:36:49Z"
+wiki_timestamp: "2027-01-01T19:25:29Z"
 ---
 
 **Weapons/infobox** builds the infobox on weapon pages and adds the appropriate category pages.
@@ -41,7 +41,7 @@ wiki_timestamp: "2026-12-08T23:36:49Z"
 | [Drop Tables](/w/Drop_Tables "Drop Tables") | [M:Acquisition](/w/Module:Acquisition "Module:Acquisition") ([/data](/w/Module:Acquisition/data "Module:Acquisition/data")) • [M:DropTables](/w/Module:DropTables "Module:DropTables") ([/data](/w/Module:DropTables/data "Module:DropTables/data")) • [M:Void](/w/Module:Void "Module:Void") ([/data](/w/Module:Void/data "Module:Void/data")) |
 | Vendors | [M:Baro](/w/Module:Baro "Module:Baro") ([/data](/w/Module:Baro/data "Module:Baro/data")) • [M:Vendors](/w/Module:Vendors "Module:Vendors") ([/data](/w/Module:Vendors/data "Module:Vendors/data")) |
 | Crafting | [M:Blueprints/data](/w/Module:Blueprints/data "Module:Blueprints/data") • [M:Cost](/w/Module:Cost "Module:Cost") • [M:Research](/w/Module:Research?action=edit&redlink=1 "Module:Research (page does not exist)") ([/data](/w/Module:Research/data "Module:Research/data")) • [M:Resources](/w/Module:Resources "Module:Resources") ([/data](/w/Module:Resources/data "Module:Resources/data")) |
-| Cosmetics | [M:Cosmetics](/w/Module:Cosmetics "Module:Cosmetics") ([/data](/w/Module:Cosmetics/data "Module:Cosmetics/data")) • [M:Decorations](/w/Module:Decorations "Module:Decorations") ([/data](/w/Module:Decorations/data "Module:Decorations/data")) • [M:Glyphs](/w/Module:Glyphs?action=edit&redlink=1 "Module:Glyphs (page does not exist)") ([/data](/w/Module:Glyphs/data "Module:Glyphs/data")) • [M:Honorias](/w/Module:Honorias "Module:Honorias") ([/data](/w/Module:Honorias/data "Module:Honorias/data")) • [M:Sigils/data](/w/Module:Sigils/data "Module:Sigils/data") • [M:TennoGen](/w/Module:TennoGen "Module:TennoGen") ([/data](/w/Module:TennoGen/data "Module:TennoGen/data")) |
+| Cosmetics | [M:Cosmetics](/w/Module:Cosmetics "Module:Cosmetics") ([/data](/w/Module:Cosmetics/data "Module:Cosmetics/data")) • [M:Decorations](/w/Module:Decorations "Module:Decorations") ([/data](/w/Module:Decorations/data "Module:Decorations/data")) • [M:Glyphs](/w/Module:Glyphs "Module:Glyphs") ([/data](/w/Module:Glyphs/data "Module:Glyphs/data")) • [M:Honorias](/w/Module:Honorias "Module:Honorias") ([/data](/w/Module:Honorias/data "Module:Honorias/data")) • [M:Sigils/data](/w/Module:Sigils/data "Module:Sigils/data") • [M:TennoGen](/w/Module:TennoGen "Module:TennoGen") ([/data](/w/Module:TennoGen/data "Module:TennoGen/data")) |
 | Infoboxes | [M:Animal/infobox](/w/Module:Animal/infobox "Module:Animal/infobox") • [M:Arcane/infobox](/w/Module:Arcane/infobox "Module:Arcane/infobox") • [M:ArchModBox](/w/Module:ArchModBox "Module:ArchModBox") • [Module:Companions/infobox](/w/Module:Companions/infobox "Module:Companions/infobox") • [M:Conservation/infobox](/w/Module:Conservation/infobox "Module:Conservation/infobox") • [M:Cosmetics/infobox](/w/Module:Cosmetics/infobox "Module:Cosmetics/infobox") • [M:Enemies/infobox](/w/Module:Enemies/infobox "Module:Enemies/infobox") • [M:Missions/infobox](/w/Module:Missions/infobox "Module:Missions/infobox") • [M:Mods/infobox](/w/Module:Mods/infobox "Module:Mods/infobox") • [M:Resources/infobox](/w/Module:Resources/infobox "Module:Resources/infobox") • [M:Vehicles/infobox](/w/Module:Vehicles/infobox "Module:Vehicles/infobox") • [M:Void/page](/w/Module:Void/page "Module:Void/page") • [M:Warframes/infobox](/w/Module:Warframes/infobox "Module:Warframes/infobox") • M:Weapons/infobox | |
 | Wiki | [Dev Wiki](https://dev.fandom.com/wiki/Fandom_Developers_Wiki) Fork | [M:Common](/w/Module:Common "Module:Common") ([/i18n](/w/Module:Common/i18n "Module:Common/i18n")) • [M:Docbunto](/w/Module:Docbunto "Module:Docbunto") ([/cli](/w/Module:Docbunto/cli "Module:Docbunto/cli"), [/i18n](/w/Module:Docbunto/i18n "Module:Docbunto/i18n")) • [M:Entrypoint](/w/Module:Entrypoint "Module:Entrypoint") • [M:I18n](/w/Module:I18n "Module:I18n") • [M:Infobox](/w/Module:Infobox "Module:Infobox") ([/i18n](/w/Module:Infobox/i18n "Module:Infobox/i18n")) • [M:LanguageList](/w/Module:LanguageList "Module:LanguageList") • [M:Mbox](/w/Module:Mbox "Module:Mbox") ([/i18n](/w/Module:Mbox/i18n "Module:Mbox/i18n")) • [M:ModuleTest](/w/Module:ModuleTest "Module:ModuleTest") • [M:Reference](/w/Module:Reference "Module:Reference") • [M:ReleaseStatus](/w/Module:ReleaseStatus "Module:ReleaseStatus") ([/i18n](/w/Module:ReleaseStatus/i18n "Module:ReleaseStatus/i18n")) • [M:TestHarness](/w/Module:TestHarness "Module:TestHarness") ([/i18n](/w/Module:TestHarness/i18n "Module:TestHarness/i18n")) • [M:WDSButton](/w/Module:WDSButton "Module:WDSButton") ([/data](/w/Module:WDSButton/data "Module:WDSButton/data")) |
 | [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia "wikipedia:Wikipedia") Fork | [M:Arguments](/w/Module:Arguments "Module:Arguments") ([/i18n](/w/Module:Arguments/i18n "Module:Arguments/i18n")) • [M:FallbackList](/w/Module:FallbackList "Module:FallbackList") • [M:Yesno](/w/Module:Yesno "Module:Yesno") |
@@ -87,6 +87,74 @@ local Tooltips = require([[Module:Tooltips]])
 local Vendor = require([[Module:Vendors]])
 local Baro = require([[Module:Baro]])
 local InfoboxBuilder = require([[Module:InfoboxBuilder]])
+
+-- What only some weapons or attacks have, see [[Module:Weapons/data/doc]]: the key, and its label with a link.
+-- The label's text is in L10n/weapons.json by the key's name, e.g. "chain-targets" for ChainTargets
+local WEAPON_ROWS = {
+	{ 'ComboCap', '[[Melee Combo|%s]]' },
+	{ 'ComboStep', '[[Melee Combo|%s]]' },
+	{ 'HolsterReloadRate', '[[Reload|%s]]' },
+	{ 'IncarnonChargeGain', '[[Incarnon|%s]]' },
+	{ 'IncarnonDuration', '[[Incarnon|%s]]' },
+	{ 'InitialCombo', '[[Melee Combo|%s]]' },
+	{ 'ModeSwitchTime', '[[Alternate Fire|%s]]' },
+	{ 'MovementSpeed', '[[Movement Speed|%s]]' },
+	{ 'PerfectReload', '[[Reload|%s]]' },
+	{ 'ReloadDelayEmpty', '[[Reload|%s]]' },
+	{ 'ReloadEmpty', '[[Reload|%s]]' },
+	{ 'ReloadEnd', '[[Reload|%s]]' },
+	{ 'ReloadStart', '[[Reload|%s]]' },
+	{ 'SpoolStartFireRate', '[[Fire Rate#Auto-Spool Weapons|%s]]' },
+}
+local ATTACK_ROWS = {
+	{ 'AltFireCharges', '[[Alternate Fire|%s]]' },
+	{ 'AppliedTwice', '[[Module:Weapons/data/doc#Bonuses|%s]]' },
+	{ 'ArmingDistance', '%s' },
+	{ 'BodyPunchThrough', '[[Punch Through#Infinite Body Punch Through|%s]]' },
+	{ 'BonusShare', '[[Module:Weapons/data/doc#Bonuses|%s]]' },
+	{ 'Bounces', '[[Bounce|%s]]' },
+	{ 'ChainDamage', '%s' },
+	{ 'ChainRange', '%s' },
+	{ 'ChainTargets', '%s' },
+	{ 'ChargeHoldLimit', '[[Trigger Type#Charge Trigger Subtypes|%s]]' },
+	{ 'ComboGain', '[[Melee Combo|%s]]' },
+	{ 'CountsAsHeavy', '[[Melee#Heavy Attack|%s]]' },
+	{ 'Detonation', '%s' },
+	{ 'EffectDuration', '%s' },
+	{ 'ExtraHeadshotDmg', '[[Enemy Body Parts|%s]]' },
+	{ 'ExtraStatusDuration', '[[Status Effect|%s]]' },
+	{ 'ForcedProcRange', '[[Status Effect|%s]]' },
+	{ 'ForcedProcStacks', '[[Status Effect|%s]]' },
+	{ 'Gravity', '%s' },
+	{ 'HomingAngle', '[[Homing|%s]]' },
+	{ 'HomingRange', '[[Homing|%s]]' },
+	{ 'Ignores', '[[Module:Weapons/data/doc#Bonuses|%s]]' },
+	{ 'Lifetime', '[[Range#Max Life|%s]]' },
+	{ 'LineOfSightBeyond', '[[Line of Sight|%s]]' },
+	{ 'LockOnAngle', '%s' },
+	{ 'LockOnRange', '%s' },
+	{ 'MaxActive', '%s' },
+	{ 'MaxTargets', '%s' },
+	{ 'MinCharge', '[[Trigger Type#Charge Trigger Subtypes|%s]]' },
+	{ 'Multiplicative', '[[Module:Weapons/data/doc#Bonuses|%s]]' },
+	{ 'PerfectCharge', '%s' },
+	{ 'PullRadius', '%s' },
+	{ 'Radius', '%s' },
+	{ 'RampStart', '[[Continuous Weapon|%s]]' },
+	{ 'RampTime', '[[Continuous Weapon|%s]]' },
+	{ 'SelfStagger', '[[Stagger|%s]]' },
+	{ 'TickCount', '%s' },
+	{ 'TickInterval', '%s' },
+}
+
+-- Adds a row for each of these keys that the weapon or the attack has
+local function addRows(Infobox, rows, entry, formatted, prefix)
+	for _, row in ipairs(rows) do
+		local key, label = row[1], row[2]
+		Infobox = Infobox:row(prefix..key, label, entry[key] ~= nil and formatted(key), (key:gsub('(%l)(%u)', '%1-%2'):lower()))
+	end
+	return Infobox
+end
 
 return {
 --- Builds the weapon infobox.
@@ -148,7 +216,6 @@ buildInfobox = function(frame)
 		-- :row('Disposition', '[[Riven_Mods#Disposition|%s]]', formatted('Disposition'), 'disposition')
 		:row('FireRate', '[[Fire Rate|%s]]', (not isMelee) and weapon.FireRate and formatted('FireRate') or nil, 'fire-rate')
 		:row('FollowThrough', '[[Melee#Follow_Through|%s]]', weapon.FollowThrough and formatted('FollowThrough'), 'follow-through')
-		-- :row('IncarnonChargeGain', '[[Incarnon Mode|%s]]', weapon.IncarnonChargeGain and atk_formatted('IncarnonChargeGain'), 'incarnon-charge-gain')
 		:row('MeleeRange', '[[Melee#Range|%s]]', weapon.MeleeRange and formatted('MeleeRange'), 'range')
 		:row('NoiseLevel', '[[Noise Level|%s]]', weapon.IsSilent and formatted('NoiseLevel'), 'noise-level')
 		:row('Magazine', '[[Ammo#Magazine Capacity|%s]]', weapon.Magazine and formatted('Magazine'), 'magazine-size')
@@ -167,7 +234,7 @@ buildInfobox = function(frame)
 		:row('SweepRadius', '[[Sweep Radius|%s]]', weapon.SweepRadius and formatted('SweepRadius'), 'sweep-radius')
 		:row('Spool', '[[Fire Rate#Auto-Spool Weapons|%s]]', weapon.Spool and formatted('Spool'), 'spool-up-rate')
 		:row('Zoom', '[[Zoom|%s]]', weapon.Zoom and formatted('Zoom'), 'zoom')
-	:done()
+	Infobox = addRows(Infobox, WEAPON_ROWS, weapon, formatted, ''):done()
 	
 	-- Weapons attack sections
 	local horiz, elems, attack
@@ -229,7 +296,6 @@ buildInfobox = function(frame)
 			:row(attack..'CritChance', '[[Critical Hit|%s]]', atk_formatted('CritChance'), 'crit-chance')
 			:row(attack..'CritMultiplier', '[[Critical Hit|%s]]', atk_formatted('CritMultiplier'), 'crit-multiplier')
 			:row(attack..'Falloff', '[[Damage Falloff|%s]]', attackEntry.Falloff and atk_formatted('Falloff'), 'damage-falloff')
-			:row(attack..'EffectDuration', '%s', attackEntry.Duration and atk_formatted('Duration'), 'effect-duration')
 			:row(attack..'ExplosionDelay', '%s', attackEntry.ExplosionDelay and atk_formatted('ExplosionDelay'), 'explosion-delay')
 			-- A melee weapon's index 1 attack should always be a normal melee sweep so don't show this attack as
 			-- having a Fire Rate; additional attacks that are not Heavy/Slam/Slide attacks should display it as Fire Rate
@@ -254,7 +320,7 @@ buildInfobox = function(frame)
 			:row(attack..'ShotSpeed', '[[Projectile Speed|%s]]', attackEntry.ShotSpeed and atk_formatted('ShotSpeed'), 'projectile-speed')
 			:row(attack..'ShotType', '%s', attackEntry.ShotType and atk_formatted('ShotType'), 'projectile-type')
 			:row(attack..'Trigger', '[[Trigger Type|%s]]', attackEntry.Trigger and atk_formatted('Trigger'), 'trigger-type')
-		:done()
+		Infobox = addRows(Infobox, ATTACK_ROWS, attackEntry, atk_formatted, attack):done()
 	end
 	
 	-- Adding additional melee-only rows; not including Archmelees
@@ -271,7 +337,7 @@ buildInfobox = function(frame)
 	
 	Infobox:group():header('%s', 'miscellaneous')
 		:row('Augment', '[[Weapons Augments|%s]]', weapon.Augment, 'augments')	-- TODO: Rename key to Augments b/c some weapons have multiple augments; also hook getter to M:Weapons
-		:row('CompatibilityTags', '[[Compatibility Tag|%s]]', weapon.CompatibilityTags and table.concat(weapon.CompatibilityTags, ', '), 'compatibility-tags')
+		:row('CompatibilityTags', '[[Compatibility Tag|%s]]', weapon.CompatibilityTags and formatted('CompatibilityTags'), 'compatibility-tags')
 		:row('RivenFamily', '[[Riven Mods|%s]]', formatted('Family'), 'riven-family')
 		:row('ExilusPolarity', '[[Exilus Weapon Adapter|%s]]', weapon.ExilusPolarity and formatted('ExilusPolarity'), 'exilus-polarity')
 		:row('Introduced', '%s', weapon.Introduced and formatted('Introduced'), 'introduced')

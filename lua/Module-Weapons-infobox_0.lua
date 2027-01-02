@@ -29,6 +29,74 @@ local Vendor = require([[Module:Vendors]])
 local Baro = require([[Module:Baro]])
 local InfoboxBuilder = require([[Module:InfoboxBuilder]])
 
+-- What only some weapons or attacks have, see [[Module:Weapons/data/doc]]: the key, and its label with a link.
+-- The label's text is in L10n/weapons.json by the key's name, e.g. "chain-targets" for ChainTargets
+local WEAPON_ROWS = {
+	{ 'ComboCap', '[[Melee Combo|%s]]' },
+	{ 'ComboStep', '[[Melee Combo|%s]]' },
+	{ 'HolsterReloadRate', '[[Reload|%s]]' },
+	{ 'IncarnonChargeGain', '[[Incarnon|%s]]' },
+	{ 'IncarnonDuration', '[[Incarnon|%s]]' },
+	{ 'InitialCombo', '[[Melee Combo|%s]]' },
+	{ 'ModeSwitchTime', '[[Alternate Fire|%s]]' },
+	{ 'MovementSpeed', '[[Movement Speed|%s]]' },
+	{ 'PerfectReload', '[[Reload|%s]]' },
+	{ 'ReloadDelayEmpty', '[[Reload|%s]]' },
+	{ 'ReloadEmpty', '[[Reload|%s]]' },
+	{ 'ReloadEnd', '[[Reload|%s]]' },
+	{ 'ReloadStart', '[[Reload|%s]]' },
+	{ 'SpoolStartFireRate', '[[Fire Rate#Auto-Spool Weapons|%s]]' },
+}
+local ATTACK_ROWS = {
+	{ 'AltFireCharges', '[[Alternate Fire|%s]]' },
+	{ 'AppliedTwice', '[[Module:Weapons/data/doc#Bonuses|%s]]' },
+	{ 'ArmingDistance', '%s' },
+	{ 'BodyPunchThrough', '[[Punch Through#Infinite Body Punch Through|%s]]' },
+	{ 'BonusShare', '[[Module:Weapons/data/doc#Bonuses|%s]]' },
+	{ 'Bounces', '[[Bounce|%s]]' },
+	{ 'ChainDamage', '%s' },
+	{ 'ChainRange', '%s' },
+	{ 'ChainTargets', '%s' },
+	{ 'ChargeHoldLimit', '[[Trigger Type#Charge Trigger Subtypes|%s]]' },
+	{ 'ComboGain', '[[Melee Combo|%s]]' },
+	{ 'CountsAsHeavy', '[[Melee#Heavy Attack|%s]]' },
+	{ 'Detonation', '%s' },
+	{ 'EffectDuration', '%s' },
+	{ 'ExtraHeadshotDmg', '[[Enemy Body Parts|%s]]' },
+	{ 'ExtraStatusDuration', '[[Status Effect|%s]]' },
+	{ 'ForcedProcRange', '[[Status Effect|%s]]' },
+	{ 'ForcedProcStacks', '[[Status Effect|%s]]' },
+	{ 'Gravity', '%s' },
+	{ 'HomingAngle', '[[Homing|%s]]' },
+	{ 'HomingRange', '[[Homing|%s]]' },
+	{ 'Ignores', '[[Module:Weapons/data/doc#Bonuses|%s]]' },
+	{ 'Lifetime', '[[Range#Max Life|%s]]' },
+	{ 'LineOfSightBeyond', '[[Line of Sight|%s]]' },
+	{ 'LockOnAngle', '%s' },
+	{ 'LockOnRange', '%s' },
+	{ 'MaxActive', '%s' },
+	{ 'MaxTargets', '%s' },
+	{ 'MinCharge', '[[Trigger Type#Charge Trigger Subtypes|%s]]' },
+	{ 'Multiplicative', '[[Module:Weapons/data/doc#Bonuses|%s]]' },
+	{ 'PerfectCharge', '%s' },
+	{ 'PullRadius', '%s' },
+	{ 'Radius', '%s' },
+	{ 'RampStart', '[[Continuous Weapon|%s]]' },
+	{ 'RampTime', '[[Continuous Weapon|%s]]' },
+	{ 'SelfStagger', '[[Stagger|%s]]' },
+	{ 'TickCount', '%s' },
+	{ 'TickInterval', '%s' },
+}
+
+-- Adds a row for each of these keys that the weapon or the attack has
+local function addRows(Infobox, rows, entry, formatted, prefix)
+	for _, row in ipairs(rows) do
+		local key, label = row[1], row[2]
+		Infobox = Infobox:row(prefix..key, label, entry[key] ~= nil and formatted(key), (key:gsub('(%l)(%u)', '%1-%2'):lower()))
+	end
+	return Infobox
+end
+
 return {
 --- Builds the weapon infobox.
 --	@function	p.buildInfobox
@@ -88,7 +156,6 @@ buildInfobox = function(frame)
 		-- :row('Disposition', '[[Riven_Mods#Disposition|%s]]', formatted('Disposition'), 'disposition')
 		:row('FireRate', '[[Fire Rate|%s]]', (not isMelee) and weapon.FireRate and formatted('FireRate') or nil, 'fire-rate')
 		:row('FollowThrough', '[[Melee#Follow_Through|%s]]', weapon.FollowThrough and formatted('FollowThrough'), 'follow-through')
-		-- :row('IncarnonChargeGain', '[[Incarnon Mode|%s]]', weapon.IncarnonChargeGain and atk_formatted('IncarnonChargeGain'), 'incarnon-charge-gain')
 		:row('MeleeRange', '[[Melee#Range|%s]]', weapon.MeleeRange and formatted('MeleeRange'), 'range')
 		:row('NoiseLevel', '[[Noise Level|%s]]', weapon.IsSilent and formatted('NoiseLevel'), 'noise-level')
 		:row('Magazine', '[[Ammo#Magazine Capacity|%s]]', weapon.Magazine and formatted('Magazine'), 'magazine-size')
@@ -107,7 +174,7 @@ buildInfobox = function(frame)
 		:row('SweepRadius', '[[Sweep Radius|%s]]', weapon.SweepRadius and formatted('SweepRadius'), 'sweep-radius')
 		:row('Spool', '[[Fire Rate#Auto-Spool Weapons|%s]]', weapon.Spool and formatted('Spool'), 'spool-up-rate')
 		:row('Zoom', '[[Zoom|%s]]', weapon.Zoom and formatted('Zoom'), 'zoom')
-	:done()
+	Infobox = addRows(Infobox, WEAPON_ROWS, weapon, formatted, ''):done()
 	
 	-- Weapons attack sections
 	local horiz, elems, attack
@@ -168,7 +235,6 @@ buildInfobox = function(frame)
 			:row(attack..'CritChance', '[[Critical Hit|%s]]', atk_formatted('CritChance'), 'crit-chance')
 			:row(attack..'CritMultiplier', '[[Critical Hit|%s]]', atk_formatted('CritMultiplier'), 'crit-multiplier')
 			:row(attack..'Falloff', '[[Damage Falloff|%s]]', attackEntry.Falloff and atk_formatted('Falloff'), 'damage-falloff')
-			:row(attack..'EffectDuration', '%s', attackEntry.Duration and atk_formatted('Duration'), 'effect-duration')
 			:row(attack..'ExplosionDelay', '%s', attackEntry.ExplosionDelay and atk_formatted('ExplosionDelay'), 'explosion-delay')
 			-- A melee weapon's index 1 attack should always be a normal melee sweep so don't show this attack as
 			-- having a Fire Rate; additional attacks that are not Heavy/Slam/Slide attacks should display it as Fire Rate
@@ -193,7 +259,7 @@ buildInfobox = function(frame)
 			:row(attack..'ShotSpeed', '[[Projectile Speed|%s]]', attackEntry.ShotSpeed and atk_formatted('ShotSpeed'), 'projectile-speed')
 			:row(attack..'ShotType', '%s', attackEntry.ShotType and atk_formatted('ShotType'), 'projectile-type')
 			:row(attack..'Trigger', '[[Trigger Type|%s]]', attackEntry.Trigger and atk_formatted('Trigger'), 'trigger-type')
-		:done()
+		Infobox = addRows(Infobox, ATTACK_ROWS, attackEntry, atk_formatted, attack):done()
 	end
 	
 	-- Adding additional melee-only rows; not including Archmelees
@@ -210,7 +276,7 @@ buildInfobox = function(frame)
 	
 	Infobox:group():header('%s', 'miscellaneous')
 		:row('Augment', '[[Weapons Augments|%s]]', weapon.Augment, 'augments')	-- TODO: Rename key to Augments b/c some weapons have multiple augments; also hook getter to M:Weapons
-		:row('CompatibilityTags', '[[Compatibility Tag|%s]]', weapon.CompatibilityTags and table.concat(weapon.CompatibilityTags, ', '), 'compatibility-tags')
+		:row('CompatibilityTags', '[[Compatibility Tag|%s]]', weapon.CompatibilityTags and formatted('CompatibilityTags'), 'compatibility-tags')
 		:row('RivenFamily', '[[Riven Mods|%s]]', formatted('Family'), 'riven-family')
 		:row('ExilusPolarity', '[[Exilus Weapon Adapter|%s]]', weapon.ExilusPolarity and formatted('ExilusPolarity'), 'exilus-polarity')
 		:row('Introduced', '%s', weapon.Introduced and formatted('Introduced'), 'introduced')

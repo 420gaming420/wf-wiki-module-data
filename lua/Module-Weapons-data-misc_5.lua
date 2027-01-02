@@ -539,7 +539,7 @@ return {
 				IsSilent = false,
 				Multishot = 1,
 				PunchThrough = 0,
-				StatusChance = 0,
+				StatusChance = 0.1,
 			},
 		},
 		Class = "Unique",

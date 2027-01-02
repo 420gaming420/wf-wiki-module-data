@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-30T09:06:01.979Z"
+    "converted_at": "2027-01-02T08:53:48.835Z"
   },
   "_comments": "\t----------------------------------Arch-Gun--------------------------------------\n\t\t\t\t--ShotSpeed = ,\n\t----------------------------------Archmelee------------------------------------",
   "Centaur": {
@@ -48,25 +48,28 @@
     "Image": "Centaur.png"
   },
   "Arbucep": {
+    "Link": "Arbucep",
     "ReloadRate": 50,
     "Conclave": false,
     "_TooltipAttackDisplay": 2,
     "Class": "Archgun",
     "MaxRank": 30,
-    "Link": "Arbucep",
     "Traits": [
       "Tenno"
     ],
-    "GripType": "",
     "Slot": "Archgun",
+    "GripType": "",
+    "SellPrice": 5000,
     "Introduced": "40",
     "Polarities": [
       "Madurai",
       "Naramon"
     ],
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/NokkoArchGun/NokkoArchGun",
     "ReloadStyle": "Regenerate",
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/NokkoArchGun/NokkoArchGun",
+    "UniqueTrait": {
+      "Description": "Fires 6 missiles, each inflicting one of the secondary elemental damage types. Striking Nokko's mushrooms increases their pulse rate. Multishot is converted to damage instead of more projectiles."
+    },
     "ReloadDelay": 1,
     "Attacks": [
       {
@@ -401,12 +404,16 @@
     "Attacks": [
       {
         "CritChance": 0.44,
+        "BodyPunchThrough": true,
         "Range": 60,
         "FireRate": 2,
         "Multishot": 1,
         "AttackIndex": 1,
         "AttackName": "Uncharged Shot",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 3,
         "AmmoCost": 1,
         "IsSilent": false,
@@ -425,6 +432,7 @@
       },
       {
         "CritChance": 0.56,
+        "BodyPunchThrough": true,
         "Falloff": {
           "EndRange": 200,
           "Reduction": 0.5,
@@ -436,6 +444,9 @@
         "AttackIndex": 2,
         "AttackName": "Charged Shot",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 3,
         "ChargeTime": 0.5,
         "AmmoCost": 1,
@@ -558,17 +569,20 @@
     "_TooltipAttackDisplay": 2,
     "Class": "Archgun",
     "MaxRank": 30,
-    "GripType": "",
     "ReloadStyle": "Regenerate",
+    "GripType": "",
+    "Traits": [
+      "Entrati"
+    ],
     "Introduced": "29.5",
     "Polarities": [
       "Madurai"
     ],
-    "Traits": [
-      "Entrati"
-    ],
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechGrenadeLaunch/ThanoTechGrenadeLauncher",
     "Tradable": 4,
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechGrenadeLaunch/ThanoTechGrenadeLauncher",
+    "UniqueTrait": {
+      "Description": "Kills with Primary Fire charge up Alternate Fire, which shoots a bouncing projectile that explodes after traveling 14m"
+    },
     "Slot": "Archgun",
     "SellPrice": 5000,
     "_RetiredDisposition": 1,
@@ -609,6 +623,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 3,
         "FireRate": 3,
@@ -624,12 +639,15 @@
         "CritMultiplier": 2.2
       },
       {
-        "CritChance": 0.4,
-        "FireRate": 0.833,
-        "StatusChance": 0.5,
-        "Trigger": "Semi-Auto",
         "IsSilent": false,
+        "CritChance": 0.4,
+        "StatusChance": 0.5,
+        "FireRate": 0.833,
+        "Trigger": "Semi-Auto",
         "MinSpread": 0,
+        "AltFireCharges": {
+          "Kills": 5
+        },
         "AmmoCost": 0,
         "Multishot": 1,
         "MaxSpread": 0,
@@ -643,13 +661,14 @@
         "CritMultiplier": 3
       },
       {
+        "SelfStagger": true,
         "CritChance": 0.4,
+        "StatusChance": 0.5,
         "Falloff": {
           "EndRange": 20,
           "Reduction": 0.6,
           "StartRange": 0
         },
-        "StatusChance": 0.5,
         "Trigger": "Semi-Auto",
         "AttackParentIndex": 3,
         "Range": 20,
@@ -706,29 +725,31 @@
     "Reload": 4,
     "Attacks": [
       {
-        "StatusChance": 0.25,
         "CritChance": 0.25,
-        "FireRate": 6.25,
-        "ShotSpeed": 250,
-        "IsSilent": false,
+        "BodyPunchThrough": true,
         "Falloff": {
           "StartRange": 1000,
           "EndRange": 2000
         },
-        "MinSpread": 5,
-        "AmmoCost": 1,
+        "FireRate": 6.25,
         "Multishot": 1,
-        "MaxSpread": 7,
         "AttackIndex": 1,
         "AttackName": "Projectile Impact",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2,
+        "AmmoCost": 1,
+        "Lifetime": 0.9,
+        "ShotSpeed": 250,
+        "MaxSpread": 7,
+        "MinSpread": 5,
+        "PunchThrough": 0,
+        "StatusChance": 0.25,
+        "IsSilent": false,
         "Damage": {
           "Puncture": 120,
           "Slash": 15,
           "Impact": 15
-        },
-        "CritMultiplier": 2
+        }
       },
       {
         "CritChance": 0.25,
@@ -738,6 +759,7 @@
           "Reduction": 0.7,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 9,
         "FireRate": 6.25,
@@ -991,9 +1013,10 @@
         "AttackName": "Normal Attack",
         "ShotType": "Projectile",
         "CritMultiplier": 2,
-        "AmmoCost": 1,
         "IsSilent": false,
+        "AmmoCost": 1,
         "ShotSpeed": 300,
+        "Lifetime": 1.1,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": null,
@@ -1017,17 +1040,18 @@
     "Image": "Fluctus.png"
   },
   "Imperator Vandal": {
+    "Traits": [
+      "Tenno",
+      "Vandal"
+    ],
     "ReloadDelay": 0.15,
     "ReloadDelayEmpty": 0.25,
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Archgun",
     "MaxRank": 30,
-    "Traits": [
-      "Tenno",
-      "Vandal"
-    ],
     "Tradable": 2,
+    "SpoolStartFireRate": 0.5333,
     "GripType": "",
     "Spool": 16,
     "Introduced": "15.8",
@@ -1117,29 +1141,31 @@
     "Reload": 4,
     "Attacks": [
       {
-        "StatusChance": 0.27,
         "CritChance": 0.27,
-        "FireRate": 5.55,
-        "ShotSpeed": 250,
-        "IsSilent": false,
+        "BodyPunchThrough": true,
         "Falloff": {
           "StartRange": 1000,
           "EndRange": 2000
         },
-        "MinSpread": 5,
-        "AmmoCost": 1,
+        "FireRate": 5.55,
         "Multishot": 1,
-        "MaxSpread": 7,
         "AttackIndex": 1,
         "AttackName": "Projectile Impact",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2.1,
+        "AmmoCost": 1,
+        "Lifetime": 0.9,
+        "ShotSpeed": 250,
+        "MaxSpread": 7,
+        "MinSpread": 5,
+        "PunchThrough": 0,
+        "StatusChance": 0.27,
+        "IsSilent": false,
         "Damage": {
           "Puncture": 75.2,
           "Slash": 9.4,
           "Impact": 9.4
-        },
-        "CritMultiplier": 2.1
+        }
       },
       {
         "CritChance": 0.27,
@@ -1149,6 +1175,7 @@
           "Reduction": 0.7,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 9,
         "FireRate": 5.55,
@@ -1238,15 +1265,16 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Rifle",
     "MaxRank": 30,
-    "Mastery": 5,
-    "GripType": "",
-    "_IgnoreInMasteryCount": true,
-    "Introduced": "24.2",
     "Traits": [
       "Tenno",
       "Vandal"
     ],
+    "Mastery": 5,
+    "GripType": "",
+    "_IgnoreInMasteryCount": true,
+    "Introduced": "24.2",
     "Tradable": 2,
+    "SpoolStartFireRate": 0.5333,
     "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/FoldingMachineGun/ArchMachineGunVandal",
     "Spool": 16,
     "Slot": "Archgun (Atmosphere)",
@@ -1359,53 +1387,55 @@
     "Reload": 8,
     "Attacks": [
       {
-        "StatusChance": 0.13,
         "CritChance": 0.4,
         "FireRate": 2,
+        "Multishot": 1,
+        "AttackIndex": 1,
+        "AttackName": "Uncharged Shot",
+        "ShotType": "Projectile",
+        "CritMultiplier": 2.6,
+        "IsSilent": false,
+        "AmmoCost": 1,
         "ShotSpeed": 400,
+        "Lifetime": 0.5,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.13,
         "ForcedProcs": [
           "Impact"
         ],
-        "MaxSpread": 0,
-        "MinSpread": 0,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Uncharged Shot",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Impact": 200,
           "Heat": 240
-        },
-        "CritMultiplier": 2.6
+        }
       },
       {
-        "ChargeTime": 0.5,
         "CritChance": 0.4,
-        "StatusChance": 0.13,
-        "FireRate": 2,
-        "ShotSpeed": 400,
         "Falloff": {
           "StartRange": 600,
           "EndRange": 1200
         },
+        "FireRate": 2,
+        "Multishot": 1,
+        "AttackIndex": 2,
+        "AttackName": "Charged Shot",
+        "ShotType": "Projectile",
+        "CritMultiplier": 3,
+        "ChargeTime": 0.5,
+        "AmmoCost": 1,
+        "IsSilent": false,
+        "ShotSpeed": 400,
+        "Lifetime": 0.5,
+        "PunchThrough": 0,
+        "StatusChance": 0.13,
         "ForcedProcs": [
           "Impact"
         ],
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 2,
-        "AttackName": "Charged Shot",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Impact": 400,
           "Heat": 480
-        },
-        "CritMultiplier": 3
+        }
       }
     ],
     "ReloadDelay": 3,
@@ -1449,10 +1479,15 @@
     "Disposition": 1.2,
     "Attacks": [
       {
-        "CritChance": 0.25,
         "StatusChance": 0.25,
+        "CritChance": 0.25,
         "FireRate": 6.25,
         "ShotSpeed": 250,
+        "Damage": {
+          "Puncture": 180,
+          "Slash": 22.5,
+          "Impact": 22.5
+        },
         "MinSpread": 5,
         "Range": 225,
         "AmmoCost": 1,
@@ -1462,25 +1497,24 @@
         "AttackName": "Projectile Impact",
         "IsSilent": false,
         "ShotType": "Projectile",
-        "Damage": {
-          "Puncture": 180,
-          "Slash": 22.5,
-          "Impact": 22.5
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2
       },
       {
         "CritChance": 0.25,
         "StatusChance": 0.25,
-        "AttackParentIndex": 1,
-        "Range": 9,
-        "FireRate": 6.25,
-        "Multishot": 1,
         "Falloff": {
           "EndRange": 9,
           "Reduction": 0.7,
           "StartRange": 0
         },
+        "AttackParentIndex": 1,
+        "Range": 9,
+        "FireRate": 6.25,
+        "Multishot": 1,
+        "SelfStagger": true,
         "AttackIndex": 2,
         "AttackName": "Explosion",
         "IsSilent": false,
@@ -1594,9 +1628,10 @@
         "AttackName": "Uncharged Shot",
         "ShotType": "Projectile",
         "CritMultiplier": 3,
-        "AmmoCost": 1,
         "IsSilent": false,
+        "AmmoCost": 1,
         "ShotSpeed": 400,
+        "Lifetime": 0.5,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
@@ -1627,6 +1662,7 @@
         "AmmoCost": 1,
         "IsSilent": false,
         "ShotSpeed": 400,
+        "Lifetime": 0.5,
         "PunchThrough": 0,
         "StatusChance": 0.3,
         "ForcedProcs": [
@@ -1678,56 +1714,63 @@
     "Disposition": 1.2,
     "Attacks": [
       {
-        "StatusChance": 0.013,
         "CritChance": 0.4,
-        "FireRate": 2,
-        "MinSpread": 6,
-        "ForcedProcs": [
-          "Impact"
-        ],
-        "MaxSpread": 16,
-        "Range": 300,
-        "AmmoCost": 1,
-        "Multishot": 11,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Uncharged Shot",
-        "PunchThrough": 2.4,
-        "ShotType": "Hit-Scan",
-        "Damage": {
-          "Puncture": 8,
-          "Slash": 8,
-          "Impact": 64
-        },
-        "CritMultiplier": 3
-      },
-      {
-        "ChargeTime": 0.5,
-        "CritChance": 0.4,
-        "StatusChance": 0.013,
-        "FireRate": 2,
-        "ForcedProcs": [
-          "Impact"
-        ],
+        "BodyPunchThrough": true,
         "Falloff": {
           "EndRange": 120,
           "Reduction": 0.5,
           "StartRange": 60
         },
         "Range": 300,
-        "AmmoCost": 1,
+        "FireRate": 2,
         "Multishot": 11,
+        "AttackIndex": 1,
+        "AttackName": "Uncharged Shot",
+        "ShotType": "Hit-Scan",
+        "CritMultiplier": 3,
+        "AmmoCost": 1,
         "IsSilent": false,
+        "MaxSpread": 16,
+        "MinSpread": 6,
+        "PunchThrough": 2.4,
+        "StatusChance": 0.013,
+        "ForcedProcs": [
+          "Impact"
+        ],
+        "Damage": {
+          "Puncture": 8,
+          "Slash": 8,
+          "Impact": 64
+        }
+      },
+      {
+        "CritChance": 0.4,
+        "BodyPunchThrough": true,
+        "Falloff": {
+          "EndRange": 120,
+          "Reduction": 0.5,
+          "StartRange": 60
+        },
+        "Range": 300,
+        "FireRate": 2,
+        "Multishot": 11,
         "AttackIndex": 2,
         "AttackName": "Charged Shot",
-        "PunchThrough": 2.4,
         "ShotType": "Hit-Scan",
+        "CritMultiplier": 3,
+        "ChargeTime": 0.5,
+        "AmmoCost": 1,
+        "IsSilent": false,
+        "PunchThrough": 2.4,
+        "StatusChance": 0.013,
+        "ForcedProcs": [
+          "Impact"
+        ],
         "Damage": {
           "Puncture": 16,
           "Slash": 16,
           "Impact": 128
-        },
-        "CritMultiplier": 3
+        }
       }
     ]
   },
@@ -1971,22 +2014,26 @@
     "Attacks": [
       {
         "CritChance": 0.35,
-        "StatusChance": 0.2,
+        "Gravity": true,
         "FireRate": 4.58,
-        "ShotSpeed": 55,
-        "IsSilent": false,
-        "MinSpread": 4,
-        "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 4,
         "AttackIndex": 1,
         "AttackName": "Grenade Impact",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
+        "CritMultiplier": 2,
+        "AmmoCost": 1,
+        "MaxSpread": 4,
+        "ShotSpeed": 55,
+        "MinSpread": 4,
+        "PunchThrough": 0,
+        "StatusChance": 0.2,
+        "IsSilent": false,
         "Damage": {
           "Impact": 130
-        },
-        "CritMultiplier": 2
+        }
       },
       {
         "CritChance": 0.35,
@@ -1996,6 +2043,7 @@
           "Reduction": 0.5,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 6,
         "FireRate": 4.58,
@@ -2096,35 +2144,39 @@
     "Attacks": [
       {
         "CritChance": 0.3,
-        "StatusChance": 0.25,
+        "BodyPunchThrough": true,
         "FireRate": 5,
-        "ShotSpeed": 500,
-        "IsSilent": false,
-        "MinSpread": 0,
-        "AmmoCost": 1,
         "Multishot": 1,
-        "MaxSpread": 7,
         "AttackIndex": 1,
         "AttackName": "Uncharged Shot",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2,
+        "AmmoCost": 1,
+        "Lifetime": 3,
+        "ShotSpeed": 500,
+        "MaxSpread": 7,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.25,
+        "IsSilent": false,
         "Damage": {
           "Puncture": 150,
           "Slash": 150,
           "Magnetic": 150,
           "Impact": 150
-        },
-        "CritMultiplier": 2
+        }
       },
       {
         "ChargeTime": 1,
         "CritChance": 0.6,
+        "BodyPunchThrough": true,
         "StatusChance": 0.25,
         "FireRate": 5,
         "ShotSpeed": 500,
+        "IsSilent": false,
         "AmmoCost": 1,
         "Multishot": 1,
-        "IsSilent": false,
+        "Lifetime": 3,
         "AttackIndex": 2,
         "AttackName": "Charged Shot",
         "PunchThrough": 5,
@@ -2153,15 +2205,18 @@
     "Class": "Archgun",
     "MaxRank": 30,
     "GripType": "",
+    "ReloadStyle": "Regenerate",
     "Introduced": "29",
     "Polarities": [
       "Madurai"
     ],
-    "ReloadStyle": "Regenerate",
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechArchLongGun/ThanoTechLongGun",
     "Traits": [
       "Entrati"
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechArchLongGun/ThanoTechLongGun",
+    "UniqueTrait": {
+      "Description": "Kills with Primary Fire charge up Alternate Fire, which shoots a charged explosion that damages and Lifts enemies"
+    },
     "Slot": "Archgun",
     "SellPrice": 5000,
     "_RetiredDisposition": 0.5,
@@ -2211,6 +2266,7 @@
           "Reduction": 0.1,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 1.8,
         "FireRate": 8.33,
@@ -2227,7 +2283,9 @@
       },
       {
         "CritChance": 0.5,
-        "Range": 300,
+        "AltFireCharges": {
+          "Kills": 5
+        },
         "FireRate": 0.5,
         "Multishot": 1,
         "AttackIndex": 3,
@@ -2238,6 +2296,7 @@
         "Trigger": "Charge",
         "AmmoCost": 0,
         "IsSilent": false,
+        "Range": 300,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
@@ -2259,6 +2318,7 @@
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 3,
         "Range": 8,
         "FireRate": 0.5,
@@ -2314,27 +2374,29 @@
     "Reload": 1.2,
     "Attacks": [
       {
-        "StatusChance": 0.2,
         "CritChance": 0.35,
-        "FireRate": 4.58,
-        "ShotSpeed": 300,
-        "IsSilent": false,
         "Falloff": {
           "StartRange": 1200,
           "EndRange": 2400
         },
-        "MinSpread": 4,
-        "AmmoCost": 1,
+        "FireRate": 4.58,
         "Multishot": 1,
-        "MaxSpread": 4,
         "AttackIndex": 1,
         "AttackName": "Grenade Impact",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2,
+        "IsSilent": false,
+        "AmmoCost": 1,
+        "ShotSpeed": 300,
+        "Lifetime": 1.4,
+        "MaxSpread": 4,
+        "MinSpread": 4,
+        "PunchThrough": 0,
+        "StatusChance": 0.2,
+        "Gravity": true,
         "Damage": {
           "Impact": 87
-        },
-        "CritMultiplier": 2
+        }
       },
       {
         "CritChance": 0.35,
@@ -2344,6 +2406,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 9,
         "FireRate": 4.58,
@@ -2398,12 +2461,18 @@
     "Disposition": 1.2,
     "Attacks": [
       {
-        "CritChance": 0.3,
         "StatusChance": 0.25,
+        "CritChance": 0.3,
         "FireRate": 5,
         "ShotSpeed": 125,
         "IsSilent": false,
         "MinSpread": 0,
+        "Damage": {
+          "Puncture": 300,
+          "Slash": 300,
+          "Magnetic": 300,
+          "Impact": 300
+        },
         "AmmoCost": 1,
         "Multishot": 1,
         "MaxSpread": 7,
@@ -2411,12 +2480,9 @@
         "AttackName": "Uncharged Shot",
         "PunchThrough": 5,
         "ShotType": "Projectile",
-        "Damage": {
-          "Puncture": 300,
-          "Slash": 300,
-          "Magnetic": 300,
-          "Impact": 300
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2
       },
       {
@@ -2428,6 +2494,12 @@
         "ForcedProcs": [
           "Impact"
         ],
+        "Damage": {
+          "Puncture": 800,
+          "Slash": 800,
+          "Magnetic": 800,
+          "Impact": 800
+        },
         "AmmoCost": 1,
         "Multishot": 1,
         "IsSilent": false,
@@ -2435,12 +2507,9 @@
         "AttackName": "Charged Shot",
         "PunchThrough": 5,
         "ShotType": "Projectile",
-        "Damage": {
-          "Puncture": 800,
-          "Slash": 800,
-          "Magnetic": 800,
-          "Impact": 800
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 3.6
       }
     ]
@@ -2450,24 +2519,20 @@
     "_TooltipAttackDisplay": 2,
     "Class": "Launcher",
     "MaxRank": 30,
-    "GripType": "",
-    "_IgnoreInMasteryCount": true,
-    "Introduced": "40",
-    "Polarities": [
-      "Madurai",
-      "Naramon"
-    ],
     "Attacks": [
       {
         "CritChance": 0.1,
         "StatusChance": 0.349,
         "IsSilent": false,
+        "MaxSpread": 9,
         "Falloff": {
           "EndRange": 270,
           "Reduction": 1,
           "StartRange": 200
         },
-        "MaxSpread": 9,
+        "Damage": {
+          "Blast": 32
+        },
         "FireRate": 1.5,
         "Multishot": 1,
         "MinSpread": 7,
@@ -2475,9 +2540,9 @@
         "AttackName": "1st Attack",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Blast": 32
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.9
       },
       {
@@ -2508,12 +2573,15 @@
         "CritChance": 0.1,
         "StatusChance": 0.349,
         "IsSilent": false,
+        "MaxSpread": 9,
         "Falloff": {
           "EndRange": 270,
           "Reduction": 1,
           "StartRange": 200
         },
-        "MaxSpread": 9,
+        "Damage": {
+          "Corrosive": 32
+        },
         "FireRate": 1.5,
         "Multishot": 1,
         "MinSpread": 7,
@@ -2521,9 +2589,9 @@
         "AttackName": "2nd Attack",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Corrosive": 32
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.9
       },
       {
@@ -2554,12 +2622,15 @@
         "CritChance": 0.1,
         "StatusChance": 0.349,
         "IsSilent": false,
+        "MaxSpread": 9,
         "Falloff": {
           "EndRange": 270,
           "Reduction": 1,
           "StartRange": 200
         },
-        "MaxSpread": 9,
+        "Damage": {
+          "Gas": 32
+        },
         "FireRate": 1.5,
         "Multishot": 1,
         "MinSpread": 7,
@@ -2567,9 +2638,9 @@
         "AttackName": "3rd Attack",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Gas": 32
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.9
       },
       {
@@ -2600,12 +2671,15 @@
         "CritChance": 0.1,
         "StatusChance": 0.349,
         "IsSilent": false,
+        "MaxSpread": 9,
         "Falloff": {
           "EndRange": 270,
           "Reduction": 1,
           "StartRange": 200
         },
-        "MaxSpread": 9,
+        "Damage": {
+          "Magnetic": 32
+        },
         "FireRate": 1.5,
         "Multishot": 1,
         "MinSpread": 7,
@@ -2613,9 +2687,9 @@
         "AttackName": "4th Attack",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Magnetic": 32
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.9
       },
       {
@@ -2646,12 +2720,15 @@
         "CritChance": 0.1,
         "StatusChance": 0.349,
         "IsSilent": false,
+        "MaxSpread": 9,
         "Falloff": {
           "EndRange": 270,
           "Reduction": 1,
           "StartRange": 200
         },
-        "MaxSpread": 9,
+        "Damage": {
+          "Radiation": 32
+        },
         "FireRate": 1.5,
         "Multishot": 1,
         "MinSpread": 7,
@@ -2659,9 +2736,9 @@
         "AttackName": "5th Attack",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Radiation": 32
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.9
       },
       {
@@ -2692,12 +2769,15 @@
         "CritChance": 0.1,
         "StatusChance": 0.349,
         "IsSilent": false,
+        "MaxSpread": 9,
         "Falloff": {
           "EndRange": 270,
           "Reduction": 1,
           "StartRange": 200
         },
-        "MaxSpread": 9,
+        "Damage": {
+          "Viral": 32
+        },
         "FireRate": 1.5,
         "Multishot": 1,
         "MinSpread": 7,
@@ -2705,9 +2785,9 @@
         "AttackName": "6th Attack",
         "PunchThrough": 0,
         "ShotType": "Projectile",
-        "Damage": {
-          "Viral": 32
-        },
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.9
       },
       {
@@ -2735,10 +2815,20 @@
         "CritMultiplier": 2.9
       }
     ],
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/NokkoArchGun/NokkoArchGun",
+    "GripType": "",
+    "_IgnoreInMasteryCount": true,
+    "Introduced": "40",
+    "Polarities": [
+      "Madurai",
+      "Naramon"
+    ],
     "Traits": [
       "Tenno"
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/NokkoArchGun/NokkoArchGun",
+    "UniqueTrait": {
+      "Description": "Fires 6 missiles, each inflicting one of the secondary elemental damage types. Striking Nokko's mushrooms increases their pulse rate. Multishot is converted to damage instead of more projectiles."
+    },
     "Slot": "Archgun (Atmosphere)",
     "SellPrice": 5000,
     "_RetiredDisposition": 0.7,
@@ -2818,17 +2908,20 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Shotgun",
     "MaxRank": 30,
+    "Traits": [
+      "Entrati"
+    ],
     "GripType": "",
     "_IgnoreInMasteryCount": true,
     "Introduced": "35",
     "Polarities": [
       "Madurai"
     ],
-    "Traits": [
-      "Entrati"
-    ],
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/TnConcreteArchgun/TnConcreteArchgunWeapon",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/TnConcreteArchgun/TnConcreteArchgunWeapon",
+    "UniqueTrait": {
+      "Description": "Mandonel's beams charge Qorvex's Chyrinka Pillars. Fully charged shots dissolve into a radiation field. Projectiles that pass through the field gain 2x Damage, 2x Status Chance, +10% Critical Chance, +50% Critical Damage, +2 Bounce, +1m Punch Through, and increased Projectile Speed."
+    },
     "Tradable": 2,
     "Slot": "Archgun (Atmosphere)",
     "_RetiredDisposition": 1.1,
@@ -2847,17 +2940,21 @@
     "Attacks": [
       {
         "CritChance": 0.25,
+        "BodyPunchThrough": true,
         "ShotSpeed": 125,
         "ShotType": "Projectile",
+        "MaxSpread": 80,
         "MinSpread": 60,
         "AmmoCost": 1,
         "Multishot": 8,
-        "MaxSpread": 80,
+        "FireRate": 3,
         "AttackIndex": 1,
         "AttackName": "Horizontal Spread",
-        "FireRate": 3,
-        "StatusChance": 0.15,
         "CritMultiplier": 2,
+        "StatusChance": 0.15,
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "Damage": {
           "Puncture": 30,
           "Radiation": 80,
@@ -2868,6 +2965,7 @@
       {
         "ChargeTime": 1.5,
         "CritChance": 0.3,
+        "BodyPunchThrough": true,
         "Trigger": "Charge",
         "ShotType": "Hit-Scan",
         "FireRate": 3,
@@ -2893,15 +2991,16 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Archgun",
     "MaxRank": 30,
-    "GripType": "",
     "ReloadStyle": "Regenerate",
+    "GripType": "",
+    "Traits": [
+      "Tenno"
+    ],
     "Introduced": "17.5",
     "Polarities": [
       "Madurai"
     ],
-    "Traits": [
-      "Tenno"
-    ],
+    "SpoolStartFireRate": 0.5,
     "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ArchLongRifle/ArchLongRifle",
     "Spool": 11,
     "Slot": "Archgun",
@@ -2961,8 +3060,11 @@
     "Polarities": [
       "Madurai"
     ],
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechArchLongGun/ThanoTechLongGun",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechArchLongGun/ThanoTechLongGun",
+    "UniqueTrait": {
+      "Description": "Kills with Primary Fire charge up Alternate Fire, which shoots a charged explosion that damages and Lifts enemies"
+    },
     "Traits": [
       "Entrati"
     ],
@@ -3004,8 +3106,12 @@
         "CritMultiplier": 2.2
       },
       {
-        "CritChance": 0.3,
         "StatusChance": 0.26,
+        "CritChance": 0.3,
+        "Damage": {
+          "Heat": 72
+        },
+        "SelfStagger": true,
         "Falloff": {
           "EndRange": 1.8,
           "Reduction": 0.2,
@@ -3020,14 +3126,16 @@
         "AttackName": "Auto Radial Attack",
         "PunchThrough": 0,
         "ShotType": "AoE",
-        "Damage": {
-          "Heat": 72
-        },
-        "CritMultiplier": 2.2
+        "CritMultiplier": 2.2,
+        "BonusShare": {
+          "ConditionOverload": 2.5
+        }
       },
       {
         "CritChance": 0.5,
-        "Range": 300,
+        "AltFireCharges": {
+          "Kills": 5
+        },
         "FireRate": 0.5,
         "Multishot": 1,
         "AttackIndex": 3,
@@ -3038,6 +3146,7 @@
         "Trigger": "Charge",
         "AmmoCost": 0,
         "IsSilent": false,
+        "Range": 300,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
@@ -3053,21 +3162,30 @@
       },
       {
         "CritChance": 0.5,
-        "StatusChance": 0.5,
-        "Trigger": "Semi-Auto",
-        "AttackParentIndex": 3,
+        "Falloff": {
+          "EndRange": 8,
+          "Reduction": 0.4,
+          "StartRange": 0
+        },
         "Range": 8,
         "FireRate": 0.5,
         "Multishot": 1,
-        "IsSilent": false,
         "AttackIndex": 4,
         "AttackName": "Charged Shot Explosion",
-        "PunchThrough": 0,
         "ShotType": "AoE",
+        "CritMultiplier": 3.5,
+        "SelfStagger": true,
+        "Trigger": "Semi-Auto",
+        "AttackParentIndex": 3,
+        "IsSilent": false,
+        "PunchThrough": 0,
+        "StatusChance": 0.5,
         "Damage": {
           "Heat": 4500
         },
-        "CritMultiplier": 3.5
+        "BonusShare": {
+          "ConditionOverload": 0.3333
+        }
       }
     ]
   },
@@ -3076,17 +3194,20 @@
     "_TooltipAttackDisplay": 2,
     "Class": "Launcher",
     "MaxRank": 30,
+    "SellPrice": 5000,
     "GripType": "",
     "_IgnoreInMasteryCount": true,
     "Introduced": "29.5",
     "Polarities": [
       "Madurai"
     ],
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechGrenadeLaunch/ThanoTechGrenadeLauncher",
     "Traits": [
       "Entrati"
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechGrenadeLaunch/ThanoTechGrenadeLauncher",
+    "UniqueTrait": {
+      "Description": "Kills with Primary Fire charge up Alternate Fire, which shoots a bouncing projectile that explodes after traveling 14m"
+    },
     "Tradable": 4,
     "Slot": "Archgun (Atmosphere)",
     "_RetiredDisposition": 1,
@@ -3132,6 +3253,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 3,
         "FireRate": 3,
@@ -3147,12 +3269,15 @@
         "CritMultiplier": 2.2
       },
       {
-        "CritChance": 0.4,
-        "FireRate": 0.833,
-        "StatusChance": 0.5,
-        "Trigger": "Semi-Auto",
         "IsSilent": false,
+        "CritChance": 0.4,
+        "StatusChance": 0.5,
+        "FireRate": 0.833,
+        "Trigger": "Semi-Auto",
         "MinSpread": 0,
+        "AltFireCharges": {
+          "Kills": 5
+        },
         "AmmoCost": 0,
         "Multishot": 1,
         "MaxSpread": 0,
@@ -3166,13 +3291,14 @@
         "CritMultiplier": 3
       },
       {
+        "SelfStagger": true,
         "CritChance": 0.4,
+        "StatusChance": 0.5,
         "Falloff": {
           "EndRange": 12,
           "Reduction": 0.6,
           "StartRange": 0
         },
-        "StatusChance": 0.5,
         "Trigger": "Semi-Auto",
         "AttackParentIndex": 3,
         "Range": 12,
@@ -3198,17 +3324,18 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Rifle",
     "MaxRank": 30,
+    "SellPrice": 5000,
     "GripType": "",
     "_IgnoreInMasteryCount": true,
     "Introduced": "24.2",
     "Polarities": [
       "Madurai"
     ],
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ArchLongRifle/ArchLongRifle",
     "Traits": [
       "Tenno"
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ArchLongRifle/ArchLongRifle",
+    "SpoolStartFireRate": 0.5,
     "Spool": 11,
     "Slot": "Archgun (Atmosphere)",
     "_RetiredDisposition": 1.25,
@@ -3323,17 +3450,20 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Rifle",
     "MaxRank": 30,
+    "Mastery": 8,
     "GripType": "",
     "_IgnoreInMasteryCount": true,
     "Introduced": "24.4",
     "Polarities": [
       "Madurai"
     ],
-    "Mastery": 8,
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/TnShieldframeArchGun/TnShieldFrameArchGun",
     "Traits": [
       "Tenno"
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/TnShieldframeArchGun/TnShieldFrameArchGun",
+    "UniqueTrait": {
+      "Description": "Alternate Fire switches between a Held chaining beam and a Charge explosive that pierces enemies and explodes on surfaces. +300 Ammo Maximum when wielded by Hildryn"
+    },
     "Slot": "Archgun (Atmosphere)",
     "SellPrice": 5000,
     "_RetiredDisposition": 1.05,
@@ -3348,18 +3478,23 @@
     "Attacks": [
       {
         "CritChance": 0.1,
-        "StatusChance": 0.5,
-        "FireRate": 12,
-        "MinSpread": 10,
-        "IsSilent": false,
+        "ChainDamage": 0.8,
         "Range": 40,
-        "AmmoCost": 0.5,
+        "FireRate": 12,
         "Multishot": 1,
-        "MaxSpread": 14,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
+        "ChainRange": 6,
+        "StatusChance": 0.5,
+        "IsSilent": false,
+        "AmmoCost": 0.5,
+        "LockOnAngle": 15,
+        "MaxSpread": 14,
+        "LockOnRange": 20,
+        "MinSpread": 10,
+        "PunchThrough": 0,
+        "ChainTargets": 3,
         "Damage": {
           "Radiation": 160,
           "Impact": 20
@@ -3368,6 +3503,7 @@
       },
       {
         "CritChance": 0.26,
+        "BodyPunchThrough": true,
         "Range": 100,
         "FireRate": 1,
         "Multishot": 1,
@@ -3377,17 +3513,18 @@
         "CritMultiplier": 2.2,
         "ChargeTime": 0.5,
         "AmmoCost": 10,
-        "MaxSpread": 0,
+        "IsSilent": false,
         "ShotSpeed": 100,
+        "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.34,
-        "IsSilent": false,
         "Damage": {
           "Blast": 360,
           "Radiation": 200,
           "Impact": 280
-        }
+        },
+        "ChargeHoldLimit": 3
       },
       {
         "CritChance": 0.26,
@@ -3397,6 +3534,7 @@
           "Reduction": 0.6,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 9.6,
         "FireRate": 1,
@@ -3426,17 +3564,20 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Archgun",
     "MaxRank": 30,
-    "GripType": "",
     "Traits": [
       "Entrati"
     ],
+    "GripType": "",
+    "ReloadStyle": "Regenerate",
     "Introduced": "35",
     "Polarities": [
       "Madurai"
     ],
-    "ReloadStyle": "Regenerate",
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/TnConcreteArchgun/TnConcreteArchgunWeapon",
     "Tradable": 2,
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/TnConcreteArchgun/TnConcreteArchgunWeapon",
+    "UniqueTrait": {
+      "Description": "Mandonel's beams charge Qorvex's Chyrinka Pillars. Fully charged shots dissolve into a radiation field. Projectiles that pass through the field gain 2x Damage, 2x Status Chance, +10% Critical Chance, +50% Critical Damage, +2 Bounce, +1m Punch Through, and increased Projectile Speed."
+    },
     "Slot": "Archgun",
     "SellPrice": 5000,
     "_RetiredDisposition": 1.1,
@@ -3450,6 +3591,7 @@
     "Attacks": [
       {
         "CritChance": 0.25,
+        "BodyPunchThrough": true,
         "ShotSpeed": 125,
         "ShotType": "Projectile",
         "MinSpread": 60,
@@ -3471,6 +3613,7 @@
       {
         "ChargeTime": 1.5,
         "CritChance": 0.3,
+        "BodyPunchThrough": true,
         "Trigger": "Charge",
         "ShotType": "Hit-Scan",
         "FireRate": 3,
@@ -3504,19 +3647,22 @@
     "Class": "Archgun",
     "MaxRank": 30,
     "Tradable": 2,
-    "GripType": "",
     "Traits": [
       "Tenno"
     ],
+    "GripType": "",
+    "Slot": "Archgun",
     "Introduced": "32.3.6",
     "Polarities": [
       "Madurai",
       "Madurai",
       "Madurai"
     ],
-    "Slot": "Archgun",
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/PrimeLarkspur/PrimeLarkspurWeapon",
     "SellPrice": 5000,
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/PrimeLarkspur/PrimeLarkspurWeapon",
+    "UniqueTrait": {
+      "Description": "Alternate Fire switches between a Held chaining beam and a Charge explosive that pierces enemies and explodes on surfaces. +300 Ammo Maximum when wielded by Hildryn"
+    },
     "ReloadStyle": "Regenerate",
     "ReloadDelay": 2.5,
     "_RetiredDisposition": 0.8,
@@ -3530,18 +3676,22 @@
     "Attacks": [
       {
         "CritChance": 0.14,
-        "StatusChance": 0.5,
-        "FireRate": 12,
-        "MinSpread": 10,
-        "IsSilent": false,
+        "ChainDamage": 0.8,
         "Range": 180,
-        "AmmoCost": 0.5,
+        "FireRate": 12,
         "Multishot": 1,
-        "MaxSpread": 14,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
+        "ChainRange": 30,
+        "StatusChance": 0.5,
+        "AmmoCost": 0.5,
+        "IsSilent": false,
+        "LockOnAngle": 20,
+        "MaxSpread": 14,
+        "MinSpread": 10,
+        "PunchThrough": 0,
+        "ChainTargets": 3,
         "Damage": {
           "Radiation": 80,
           "Impact": 10
@@ -3550,6 +3700,7 @@
       },
       {
         "CritChance": 0.28,
+        "BodyPunchThrough": true,
         "FireRate": 2,
         "Multishot": 1,
         "AttackIndex": 2,
@@ -3557,21 +3708,22 @@
         "ShotType": "Projectile",
         "CritMultiplier": 2.2,
         "ChargeTime": 0.5,
+        "ForcedProcs": [
+          "Knockdown"
+        ],
         "AmmoCost": 10,
-        "IsSilent": false,
         "ShotSpeed": 100,
+        "IsSilent": false,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.38,
-        "ForcedProcs": [
-          "Knockdown"
-        ],
         "Damage": {
           "Blast": 180,
           "Radiation": 100,
           "Impact": 140
-        }
+        },
+        "ChargeHoldLimit": 3
       },
       {
         "CritChance": 0.28,
@@ -3581,6 +3733,7 @@
           "Reduction": 0.6,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 9.6,
         "FireRate": 2,
@@ -3613,17 +3766,20 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Archgun",
     "MaxRank": 30,
-    "GripType": "",
     "ReloadDelay": 2.5,
+    "GripType": "",
+    "Traits": [
+      "Tenno"
+    ],
     "Introduced": "24.4",
     "Polarities": [
       "Madurai"
     ],
-    "Traits": [
-      "Tenno"
-    ],
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/TnShieldframeArchGun/TnShieldFrameArchGun",
     "Slot": "Archgun",
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/TnShieldframeArchGun/TnShieldFrameArchGun",
+    "UniqueTrait": {
+      "Description": "Alternate Fire switches between a Held chaining beam and a Charge explosive that pierces enemies and explodes on surfaces. +300 Ammo Maximum when wielded by Hildryn"
+    },
     "SellPrice": 5000,
     "ReloadStyle": "Regenerate",
     "_RetiredDisposition": 1.05,
@@ -3637,18 +3793,22 @@
     "Attacks": [
       {
         "CritChance": 0.1,
-        "StatusChance": 0.5,
-        "FireRate": 12,
-        "MinSpread": 10,
-        "IsSilent": false,
+        "ChainDamage": 0.8,
         "Range": 160,
-        "AmmoCost": 0.5,
+        "FireRate": 12,
         "Multishot": 1,
-        "MaxSpread": 14,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
+        "ChainRange": 30,
+        "StatusChance": 0.5,
+        "AmmoCost": 0.5,
+        "IsSilent": false,
+        "LockOnAngle": 15,
+        "MaxSpread": 14,
+        "MinSpread": 10,
+        "PunchThrough": 0,
+        "ChainTargets": 3,
         "Damage": {
           "Radiation": 80,
           "Impact": 10
@@ -3657,6 +3817,8 @@
       },
       {
         "CritChance": 0.26,
+        "BodyPunchThrough": true,
+        "MinCharge": 1,
         "FireRate": 1,
         "Multishot": 1,
         "AttackIndex": 2,
@@ -3664,21 +3826,23 @@
         "ShotType": "Projectile",
         "CritMultiplier": 2.2,
         "ChargeTime": 0.5,
+        "ForcedProcs": [
+          "Knockdown"
+        ],
+        "ShotSpeed": 100,
         "AmmoCost": 10,
         "IsSilent": false,
-        "ShotSpeed": 100,
+        "Lifetime": 1,
         "MaxSpread": 0,
         "MinSpread": 0,
         "PunchThrough": 0,
         "StatusChance": 0.34,
-        "ForcedProcs": [
-          "Knockdown"
-        ],
         "Damage": {
           "Blast": 180,
           "Radiation": 100,
           "Impact": 140
-        }
+        },
+        "ChargeHoldLimit": 3
       },
       {
         "CritChance": 0.26,
@@ -3688,6 +3852,7 @@
           "Reduction": 0.6,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 2,
         "Range": 9.6,
         "FireRate": 1,
@@ -3720,15 +3885,20 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Archgun",
     "MaxRank": 30,
-    "GripType": "",
     "ReloadStyle": "Regenerate",
-    "Introduced": "29",
-    "Polarities": {},
+    "GripType": "",
     "Traits": [
       "Entrati"
     ],
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechArchGun/ThanoTechArchGun",
+    "Introduced": "29",
+    "Polarities": [
+      "Madurai"
+    ],
     "Tradable": 4,
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechArchGun/ThanoTechArchGun",
+    "UniqueTrait": {
+      "Description": "Kills with Primary Fire charge up Alternate Fire, which shoots three grenades that explode upon impact or manual detonation. Blast explosion leaves Heat Damage area for 11 seconds"
+    },
     "Slot": "Archgun",
     "SellPrice": 5000,
     "_RetiredDisposition": 1,
@@ -3759,14 +3929,16 @@
         "CritMultiplier": 1.9
       },
       {
+        "MaxSpread": 0,
         "CritChance": 0.3,
         "FireRate": 0.25,
-        "Trigger": "Active",
         "IsSilent": false,
+        "Trigger": "Active",
+        "Gravity": true,
         "MinSpread": 0,
         "AmmoCost": 0,
         "Multishot": 3,
-        "MaxSpread": 0,
+        "Lifetime": 3,
         "AttackIndex": 2,
         "AttackName": "Grenade Impact",
         "PunchThrough": 0,
@@ -3779,6 +3951,9 @@
       {
         "CritChance": 0.3,
         "StatusChance": 0.167,
+        "Damage": {
+          "Blast": 1000
+        },
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.3,
@@ -3793,9 +3968,10 @@
         "AttackName": "Radial Attack",
         "PunchThrough": 0,
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 1000
-        },
+        "Detonation": [
+          "Impact",
+          "Remote"
+        ],
         "CritMultiplier": 2.4
       }
     ],
@@ -3812,6 +3988,9 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Rifle",
     "MaxRank": 30,
+    "Traits": [
+      "Tenno"
+    ],
     "Tradable": 2,
     "GripType": "",
     "_IgnoreInMasteryCount": true,
@@ -3821,11 +4000,11 @@
       "Madurai",
       "Madurai"
     ],
-    "Traits": [
-      "Tenno"
-    ],
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/PrimeLarkspur/PrimeLarkspurWeapon",
     "Slot": "Archgun (Atmosphere)",
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/PrimeLarkspur/PrimeLarkspurWeapon",
+    "UniqueTrait": {
+      "Description": "Alternate Fire switches between a Held chaining beam and a Charge explosive that pierces enemies and explodes on surfaces. +300 Ammo Maximum when wielded by Hildryn"
+    },
     "SellPrice": 5000,
     "Mastery": 8,
     "_RetiredDisposition": 0.8,
@@ -3840,18 +4019,23 @@
     "Attacks": [
       {
         "CritChance": 0.14,
-        "StatusChance": 0.5,
-        "FireRate": 12,
-        "MinSpread": 10,
-        "IsSilent": false,
+        "ChainDamage": 0.8,
         "Range": 50,
-        "AmmoCost": 0.5,
+        "FireRate": 12,
         "Multishot": 1,
-        "MaxSpread": 14,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Hit-Scan",
+        "ChainRange": 6,
+        "StatusChance": 0.5,
+        "IsSilent": false,
+        "AmmoCost": 0.5,
+        "LockOnAngle": 20,
+        "MaxSpread": 14,
+        "LockOnRange": 30,
+        "MinSpread": 10,
+        "PunchThrough": 0,
+        "ChainTargets": 3,
         "Damage": {
           "Radiation": 160,
           "Impact": 20
@@ -3860,39 +4044,45 @@
       },
       {
         "CritChance": 0.28,
+        "BodyPunchThrough": true,
         "Range": 100,
         "FireRate": 2,
         "Multishot": 1,
         "AttackIndex": 2,
         "AttackName": "Alt-Fire Projectile Impact",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2.2,
         "ChargeTime": 0.5,
-        "AmmoCost": 10,
-        "IsSilent": false,
-        "ShotSpeed": 100,
-        "MaxSpread": 0,
-        "MinSpread": 0,
-        "PunchThrough": 0,
-        "StatusChance": 0.38,
         "ForcedProcs": [
           "Impact",
           "Knockdown"
         ],
+        "AmmoCost": 10,
+        "ShotSpeed": 100,
+        "IsSilent": false,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 0,
+        "StatusChance": 0.38,
         "Damage": {
           "Blast": 360,
           "Radiation": 200,
           "Impact": 280
-        }
+        },
+        "ChargeHoldLimit": 3
       },
       {
-        "CritChance": 0.28,
         "StatusChance": 0.38,
+        "CritChance": 0.28,
         "Falloff": {
           "EndRange": 9.6,
           "Reduction": 0.6,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "ForcedProcs": [
           "Ragdoll"
         ],
@@ -3953,26 +4143,27 @@
     "Name": "Kuva Grattler (Atmosphere)",
     "Attacks": [
       {
-        "StatusChance": 0.27,
         "CritChance": 0.27,
-        "FireRate": 5.55,
-        "ShotSpeed": 250,
-        "MinSpread": 5,
-        "IsSilent": false,
+        "BodyPunchThrough": true,
         "Range": 225,
-        "AmmoCost": 1,
+        "FireRate": 5.55,
         "Multishot": 1,
-        "MaxSpread": 7,
         "AttackIndex": 1,
         "AttackName": "Projectile Impact",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 2,
+        "AmmoCost": 1,
+        "MaxSpread": 7,
+        "ShotSpeed": 250,
+        "MinSpread": 5,
+        "PunchThrough": 0,
+        "StatusChance": 0.27,
+        "IsSilent": false,
         "Damage": {
           "Puncture": 112,
           "Slash": 14,
           "Impact": 14
-        },
-        "CritMultiplier": 2
+        }
       },
       {
         "CritChance": 0.27,
@@ -3982,6 +4173,7 @@
           "Reduction": 0.7,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 9,
         "FireRate": 5.55,
@@ -4009,15 +4201,18 @@
     "_TooltipAttackDisplay": 1,
     "Class": "Rifle",
     "MaxRank": 30,
+    "SellPrice": 5000,
     "GripType": "",
     "_IgnoreInMasteryCount": true,
     "Introduced": "29",
     "Polarities": {},
-    "SellPrice": 5000,
-    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechArchGun/ThanoTechArchGun",
     "Traits": [
       "Entrati"
     ],
+    "InternalName": "/Lotus/Weapons/Tenno/Archwing/Primary/ThanoTechArchGun/ThanoTechArchGun",
+    "UniqueTrait": {
+      "Description": "Kills with Primary Fire charge up Alternate Fire, which shoots three grenades that explode upon impact or manual detonation. Blast explosion leaves Heat Damage area for 11 seconds"
+    },
     "Tradable": 4,
     "Slot": "Archgun (Atmosphere)",
     "_RetiredDisposition": 1,
@@ -4055,9 +4250,10 @@
       },
       {
         "CritChance": 0.3,
+        "IsSilent": false,
         "FireRate": 0.25,
         "Trigger": "Active",
-        "IsSilent": false,
+        "Gravity": true,
         "MinSpread": 0,
         "AmmoCost": 0,
         "Multishot": 3,
@@ -4074,6 +4270,9 @@
       {
         "CritChance": 0.3,
         "StatusChance": 0.167,
+        "Damage": {
+          "Blast": 2000
+        },
         "Falloff": {
           "EndRange": 4,
           "Reduction": 0.3,
@@ -4088,9 +4287,10 @@
         "AttackName": "Radial Attack",
         "PunchThrough": 0,
         "ShotType": "AoE",
-        "Damage": {
-          "Blast": 2000
-        },
+        "Detonation": [
+          "Impact",
+          "Remote"
+        ],
         "CritMultiplier": 2.4
       }
     ]

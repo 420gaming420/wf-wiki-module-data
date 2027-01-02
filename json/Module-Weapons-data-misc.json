@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-27T08:28:58.168Z"
+    "converted_at": "2027-01-02T08:53:56.835Z"
   },
   "_comments": "\t---------------------------------Emplacements-----------------------------------\n\t-------------------------------------Gear---------------------------------------\n\t-----------------------------------Nech-Melee-----------------------------------\n\t------------------------------------Unique--------------------------------------\n\t---------------------------------Vehicles---------------------------------------",
   "Lob Blobs": {
@@ -623,7 +623,7 @@
         "IsSilent": false,
         "AttackName": "Normal Attack",
         "PunchThrough": 0,
-        "StatusChance": 0,
+        "StatusChance": 0.1,
         "Damage": {
           "Slash": 80
         },

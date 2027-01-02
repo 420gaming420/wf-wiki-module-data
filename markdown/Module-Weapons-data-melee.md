@@ -1,7 +1,7 @@
 ---
 title: "Module:Weapons/data/melee"
 wiki_url: "https://wiki.warframe.com/w/Module/Weapons/data/melee"
-wiki_timestamp: "2026-12-29T10:55:33Z"
+wiki_timestamp: "2027-01-02T04:22:50Z"
 ---
 
 Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [melee](/w/Melee "Melee") [weapons](/w/Weapons "Weapons").
@@ -13,7 +13,6 @@ Database of [WARFRAME](/w/WARFRAME "WARFRAME")'s [melee](/w/Melee "Melee") [weap
 **This page is actively being worked on** and may not be completely correct. Please assist in making this page accurate by [adding more info](https://wiki.warframe.com/w/Module:Weapons/data/melee?action=edit). For guidance on performing research, see [WARFRAME Wiki:Research](/w/WARFRAME_Wiki:Research "WARFRAME Wiki:Research").
 
 Update ExplosionDelay key to store a 2-tuple value (2-element table) for minimum delay and maximum delay.
-Add a new Radius key that is distinct from Range. This is to account for projectiles with a radius. (e.g. [![](/images/thumb/Miter.png/32px-Miter.png?23f64)](/w/Miter "Miter") [Miter](/w/Miter "Miter") w/ 0.2m)
 
 Hey! You! Here to update something that's out of date? Follow these easy steps:
 
@@ -36,6 +35,7 @@ Thanks, you're awesome!
 
 * [1 Horizontal Partitions (and where to update data)](#Horizontal_Partitions_(and_where_to_update_data))
 * [2 Attack Data Schema](#Attack_Data_Schema)
+  + [2.1 Bonuses](#Bonuses)
 * [3 Gun Entry Schema](#Gun_Entry_Schema)
 * [4 Melee Entry Schema](#Melee_Entry_Schema)
 * [5 For Module Use](#For_Module_Use)
@@ -52,7 +52,7 @@ Thanks, you're awesome!
 * [11 Weapon Data](#Weapon_Data)
 * [12 References](#References)
 
-:   *Last updated: Tue, 29 Dec 2026 10:55:33 +0000 (UTC) by [User:Niconator666](/w/User:Niconator666?action=edit&redlink=1 "User:Niconator666 (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/melee?diff=0))*
+:   *Last updated: Sat, 02 Jan 2027 04:22:50 +0000 (UTC) by [User:WendyPillows](/w/User:WendyPillows?action=edit&redlink=1 "User:WendyPillows (page does not exist)") ([change log](https://wiki.warframe.com/w/Module:Weapons/data/melee?diff=0))*
 
 ## Horizontal Partitions (and where to update data)
 
@@ -99,40 +99,106 @@ Attack Data Schema")]
 
 | Key/Column Name | [Arsenal](/w/Arsenal "Arsenal") EN L10n | [Public Export](/w/Public_Export "Public Export") Equivalent | Internal Equivalent | Data Type | Required? | Explanation/Description | Example(s) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| `AltFireCharges` | N/A | N/A | N/A | Table (map of integers) | ❌ | For alternate fires that have to be charged up by `Kills` or `Hits`, how many of these they need | `{ Kills = 5 }` |
+| `AppliedTwice` | N/A | N/A | N/A | Table (array of strings) | ❌ | Bonuses that count twice for this attack, one on top of the other: (1 + bonus)² instead of 1 + bonus; see <#Bonuses> for their names. Not for what every weapon applies twice, such as [Faction Damage Bonuses](/w/Faction_Damage_Bonus "Faction Damage Bonus") on [damage over time](/w/Damage_over_Time "Damage over Time") | `{ "CritMultiplier", "FlatCritChance" }` |
+| `ArmingDistance` | N/A | N/A | N/A | Number (float) | ❌ | For projectiles that explode, the distance in meters that they have to travel before they can | `7` |
 | `AttackIndex` | N/A | N/A | N/A | Number (integer) | ✔️ | Entry number for the attack | 1 |
 | `AttackName` | Varies | N/A | N/A | String | ❌ | Name of attack; defaults to "Normal Attack" | `"Normal Attack"` or `"AoE Explosion"` |
 | `AttackParentIndex` | N/A | N/A | N/A | Number (integer) | ❌ | Entry number for the parent attack, usually applies to AoE component of attacks | 1 |
 | `AmmoCost` | N/A | N/A | `ammoRequirement` | Number (float) | ✔️ | Ammo consumed on a single attack input; defaults to nil | `0.5` or `10` |
 | `AmmoType` | N/A | N/A | `ammoType` | String | ❌ | Type of ammo pickups that replenishes ammo reserves; "None" for battery weapons and "Energy" for those that use Warframe energy | `"Primary"` |
+| `BodyPunchThrough` | N/A | N/A | N/A | Boolean | ❌ | Whether or not the attack passes through any number of enemies ([infinite body punch through](/w/Punch_Through#Infinite_Body_Punch_Through "Punch Through")), regardless of its `PunchThrough`, which is a depth in meters and counts for surfaces, too | `true` |
+| `BonusShare` | N/A | N/A | N/A | Table (map of floats) | ❌ | Bonuses that count for this attack by another share than usual, as a decimal: 0.5 if only half of it counts, 2 if it counts double, 1 if it counts in full although it usually doesn't; see <#Bonuses> for their names | `{ FireRate = 0.5 }` |
+| `Bounces` | N/A | N/A | N/A | Number (integer) | ❌ | Number of times that the projectile bounces off surfaces before it ends, explodes for good, or returns; defaults to 0 | `3` |
 | `BurstCount` | N/A | N/A | `NumShots` | Number (integer) | ❌ | For burst-fire weapons, the number of shots per burst; omit for attacks that shoot bursts that scale off magazine size (e.g  [Pandero](/w/Pandero "Pandero")) | `4` |
 | `BurstDelay` | N/A | N/A | `BurstDelay` | Number (float) | ❌ | For burst-fire weapons, the time in seconds between shooting each individual shot in a burst. | `0.061` |
 | `BurstReloadDelay` | N/A | N/A | N/A | Number (float) | ❌ | Only for burst-fire attacks that scale off magazine size (e.g  [Pandero](/w/Pandero "Pandero")), the time after a burst before an automatic reload commences. This value is derived from the inverse of internal fire rates of burst attacks (1 ÷ fireRate). | `0.2` |
+| `ChainDamage` | N/A | N/A | N/A | Number (float) | ❌ | For attacks that chain or ricochet to other enemies, the damage of a chain as a share of the previous one's, or of the first enemy's if all chains start from there (see `ChainsFromFirst`) | `0.5` |
+| `ChainRange` | N/A | N/A | N/A | Number (float) | ❌ | For attacks that chain or ricochet to other enemies, how far one of these jumps reaches in meters | `10` |
+| `ChainsFromFirst` | N/A | N/A | N/A | Boolean | ❌ | For attacks that chain to other enemies, whether or not all chains start from the first enemy hit, instead of each from the previous one; defaults to false | `true` |
+| `ChainTargets` | N/A | N/A | N/A | Number (integer) | ❌ | For attacks that chain or ricochet to other enemies, the number of enemies hit after the first one; defaults to 0 | `3` |
+| `ChargeHoldLimit` | N/A | N/A | N/A | Number (float) | ❌ | For charged attacks, the time in seconds that a full charge can be held until it fires by itself, or, for  [Lenz](/w/Lenz "Lenz"), is lost; 0 if it fires as soon as it is charged. Left out if there is no limit | `2` |
+| `ComboGain` | N/A | N/A | N/A | Number (integer) | ❌ | Number of [Melee Combo](/w/Melee_Combo "Melee Combo") points per enemy hit, no matter how many pellets hit it, if this attack has a number of its own; 0 if it does not build combo | `5` |
+| `CountsAsHeavy` | N/A | N/A | N/A | Boolean | ❌ | For projectiles and explosions of melee weapons, whether or not they count as a [heavy attack](/w/Melee#Heavy_Attack "Melee"), i.e. benefit from heavy attack bonuses and the [Melee Combo](/w/Melee_Combo "Melee Combo") multiplier | `true` |
 | `Damage` | Damage | `damagePerShot` and `totalDamage` | `AttackData` | Table (map of floats) | ✔️ | Table of [damage](/w/Damage "Damage") types that the weapon deals and their individual damage values. Possible keys: Impact, Puncture, Slash, Cold, Electricity, Heat, Toxin, Blast, Corrosive, Gas, Magnetic, Radiation, Viral, Void, and MinProgenitorBonus (random element for Kuva/Tenet weapons) | `{ Impact = 100, Puncture = 25, Slash = 30 }` |
 | `ChargeTime` | Charge Rate | N/A | `ChargeTime` | Number (float) | ❌ | For charged attacks, the base charge time for a fully charged attack | `0.5` |
 | `CritChance` | Critical Chance | `criticalChance` | `CriticalChance` or `criticalHitChance` | Number (float) | ✔️ | Attack's base [critical chance](/w/Critical_Hit "Critical Hit") as a decimal | `0.25` |
 | `CritMultiplier` | Critical Multiplier | `criticalMultiplier` | `CriticalMultiplier` or `criticalHitDamageMultiplier` | Number (float) | ✔️ | Attack's base [critical hit multiplier](/w/Critical_Hit "Critical Hit") as a scalar | `2.2` |
+| `Detonation` | N/A | N/A | N/A | Table (array of strings) | ❌ | For AoE attacks, what sets off the explosion if it isn't just the impact: "Impact", "Timer" (see `ExplosionDelay`), "Remote" (by the player), "Proximity", or "Reload" | `{ "Remote", "Timer" }` |
 | `EffectDuration` | N/A | N/A | N/A | Number (float) | ❌ | For special attacks, the time in seconds that a special effect lasts for (e.g.  [Pox](/w/Pox "Pox")'s toxin clouds or  [Zenistar](/w/Zenistar "Zenistar")'s disc) | `5` |
 | `ExplosionDelay` | Embed Delay | N/A | `EmbedTime` | Number (float) | ❌ | For AoE attacks, the time in seconds between initial shot and explosion; the same as "Embed Delay" stat in-game | `0.5` |
-| `ExtraHeadshotDmg` | N/A | N/A | N/A | Number (float) | ❌ | Additional bonus damage on headshots for weapons such as  [Cernos Prime](/w/Cernos_Prime "Cernos Prime") | `0.5` |
+| `ExtraHeadshotDmg` | N/A | N/A | N/A | Number (float) | ❌ | Additional bonus damage on headshots for weapons such as  [Cernos Prime](/w/Cernos_Prime "Cernos Prime"); `-2` if headshots deal no more than body shots, as for  [Arca Plasmor](/w/Arca_Plasmor "Arca Plasmor") | `0.5` |
+| `ExtraStatusDuration` | N/A | N/A | N/A | Number (float) | ❌ | Time in seconds that the [Status Effects](/w/Status_Effect "Status Effect") of this attack last longer than usual, added before bonuses to status duration | `9` |
 | `Falloff` | Falloff | N/A | `damageFallOff` and `damageFallOffMinDamage` or `ExplosionFallOff` and `DamageRadius` | Table (map of floats) | ❌ | Attack's base [Damage Falloff](/w/Damage_Falloff "Damage Falloff") stats; includes starting distance in meters when falloff multiplier comes into play, ending distance in meters when falloff multipler is at max reduction, and the maximum damage reduction as a decimal | `{ StartRange = 0, EndRange = 5, Reduction = 0.5 }` |
 | `FireRate` | Fire Rate | `fireRate` | `fireRate` (stored as a whole number representing number shots per minute, have to divide by 60s to get arsenal Fire Rate) | Number (float) | ✔️ | Attack's base [Fire Rate](/w/Fire_Rate "Fire Rate") or [Attack Speed](/w/Attack_Speed "Attack Speed") multiplier | `6.5` |
+| `ForcedProcRange` | N/A | N/A | N/A | Number (float) | ❌ | Distance in meters up to which the attack applies its `ForcedProcs`, if they are limited to one | `14` |
 | `ForcedProcs` | N/A | N/A | `ForcedProcs` | Table (array of strings) | ❌ | Attack's forced procs, if any | `{ "Impact", "Slash" }` |
+| `ForcedProcStacks` | N/A | N/A | N/A | Number (integer) | ❌ | Number of stacks that the attack applies of its `ForcedProcs`; defaults to 1 | `7` |
+| `Gravity` | N/A | N/A | N/A | Boolean | ❌ | Whether or not the projectile drops as it travels | `true` |
+| `HomingAngle` | N/A | N/A | N/A | Number (float) | ❌ | For projectiles that home in on enemies, the angle in degrees within which they do | `30` |
+| `HomingRange` | N/A | N/A | N/A | Number (float) | ❌ | For projectiles that home in on enemies, the distance in meters within which they do | `24` |
+| `Ignores` | N/A | N/A | N/A | Table (array of strings) | ❌ | Bonuses that have no effect on this attack, though they usually have on attacks of its kind; see <#Bonuses> for their names | `{ "Multishot" }` |
 | `IncarnonCharges` | N/A | N/A | N/A | Number (integer) | ❌ | For guns, the number of available shots while in [Incarnon Mode](/w/Incarnon_Mode "Incarnon Mode") | 160 |
 | `IsSilent` | Noise | `noise` | `IsSilenced` or `SilentProjectile` | Boolean | ❌ | Whether or not an attack has a silent [Noise Level](/w/Noise_Level "Noise Level"); defaults to false | `true` |
+| `Lifetime` | N/A | N/A | N/A | Number (float) | ❌ | Time in seconds after which the projectile disappears or explodes if it hits nothing; for what remains after a hit see `EffectDuration` | `2` |
+| `LineOfSightBeyond` | N/A | N/A | N/A | Number (float) | ❌ | For AoE attacks that check for [Line of Sight](/w/Line_of_Sight "Line of Sight"), the distance in meters from their center beyond which they do; 0 if they always do. AoE attacks without this key hit enemies behind cover and through walls | `4` |
+| `LockOnAngle` | N/A | N/A | N/A | Number (float) | ❌ | For attacks that lock on to enemies, the largest angle in degrees between the reticle and an enemy at which they do | `40` |
+| `LockOnRange` | N/A | N/A | N/A | Number (float) | ❌ | For attacks that lock on to enemies, the distance in meters within which they do | `10` |
+| `MaxActive` | N/A | N/A | N/A | Number (integer) | ❌ | Number of projectiles of this attack that can be out at the same time, e.g. grenades, mines, or a thrown glaive | `5` |
 | `MaxSpread` | Max Deviation | N/A | `AIMED_ACCURACY.Spread.SHOOTING.range[1]` | Number (float) | ❌ | Attack's maximum spread range. Arsenal accuracy is calculated as the inverse of the average spread multiplied by 100. | `16` |
+| `MaxTargets` | N/A | N/A | N/A | Number (integer) | ❌ | Number of enemies that a single shot can hit, if limited by something other than punch through or chains | `4` |
+| `MinCharge` | N/A | N/A | N/A | Number (float) | ❌ | For charged attacks, the share of a full charge that is needed to fire; 1 if it only fires fully charged | `0.25` |
 | `MinSpread` | Deviation With Aim | N/A | `AIMED_ACCURACY.Spread.SHOOTING.range[0]` | Number (float) | ❌ | Attack's minimum spread range. Arsenal accuracy is calculated as the inverse of the average spread multiplied by 100. | `6` |
+| `Multiplicative` | N/A | N/A | N/A | Table (array of strings) | ❌ | Bonuses that multiply the damage of this attack with all others, although they usually add to those of their kind, or do not raise damage at all: `Multishot` if it does so instead of adding projectiles, `Magazine` if a larger magazine means more damage; see <#Bonuses> for their names | `{ "ConditionOverload" }` |
 | `Multishot` | Multishot | `multishot` | `fireIterations` | Number (integer) | ❌ | Attack's base [Multishot](/w/Multishot "Multishot") value; defaults to 1. For an attack that another one causes (see `AttackParentIndex`), how many of it a single shot makes in total, e.g. 3 for  [Kulstar](/w/Kulstar "Kulstar")'s cluster bombs and also 3 for their explosions | `10` |
+| `PerfectCharge` | N/A | N/A | N/A | Table (map of floats) | ❌ | For perfect shots, the part of the charge in which they have to be released, as decimals | `{ Start = 0.7, End = 0.9 }` |
+| `PullRadius` | N/A | N/A | N/A | Number (float) | ❌ | For attacks that pull enemies in, the radius in meters within which they do | `10` |
 | `PunchThrough` | Punch Through | N/A | `PunctureDepth` or `tracePunctureDepth` | Number (float) | ❌ | Attack's base [Punch Through](/w/Punch_Through "Punch Through") value in meters; defaults to 0 | `1.5` |
+| `Radius` | N/A | N/A | N/A | Number (float) | ❌ | Radius of the projectile or beam itself in meters, i.e. half its width; for the radius of an explosion see `Range` | `2.2` |
+| `RampStart` | N/A | N/A | N/A | Number (float) | ❌ | For [Continuous Weapons](/w/Continuous_Weapon "Continuous Weapon"), the share of its damage that the beam starts with; defaults to 0.2. The first hit already deals more, since the damage has ramped up until then | `0.6` |
+| `RampTime` | N/A | N/A | N/A | Number (float) | ❌ | For [Continuous Weapons](/w/Continuous_Weapon "Continuous Weapon"), the time in seconds until the beam deals its full damage; defaults to 0.6 | `0.5` |
 | `Range` | Range | N/A | `traceDistance` or `DamageRadius` | Number (float) | ❌ | For maximum range of a particular attack in meters. For AoE attacks, the base radius of area of effect in meters. | `40` |
+| `SelfStagger` | N/A | N/A | N/A | Boolean | ❌ | For AoE attacks, whether or not the explosion can inflict [self-stagger](/w/Stagger "Stagger") | `true` |
 | `ShotType` | N/A | N/A | `HitType` | String | ✔️ | Attack's shot type (e.g. "Hit-Scan", "Projectile", and "AoE" for area of effects) | `Projectile` |
 | `ShotSpeed` | N/A | N/A | `KinematicMaxSpeed` or `ForwardVel` | Number (integer) | ❌ | For projectile attacks, the attack's maximum [projectile speed](/w/Projectile_Speed "Projectile Speed") in meters per second (not initial or minimum speed) | `50` |
 | `StatusChance` | Status | `procChance` | `ProcChance` | Number (float) | ✔️ | Attack's base [status chance](/w/Status_Effect "Status Effect") as a decimal | `0.2` |
 | `SyndicateEffect` | N/A | N/A | N/A | String | ❌ | For [Syndicate](/w/Syndicate "Syndicate") weapons, the [Syndicate Radial Effect](/w/Syndicate_Radial_Effects "Syndicate Radial Effects") that it has | `"Entropy"` |
+| `TickCount` | N/A | N/A | N/A | Number (integer) | ❌ | For attacks that deal damage over time, the number of ticks | `3` |
+| `TickInterval` | N/A | N/A | N/A | Number (float) | ❌ | For attacks that deal damage over time, the time in seconds between two ticks | `2` |
 | `Trigger` | Trigger | `trigger` | `FireModes` | String | ❌ | For weapons with multiple [Trigger Types](/w/Trigger_Type "Trigger Type"), attack's trigger type | `"Semi-Auto"` |
+
+### Bonuses
+
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-3 "Edit Section using Source Editor:
+Bonuses")]
+
+Names of the bonuses in `AppliedTwice`, `BonusShare`, `Ignores`, and `Multiplicative`:
+
+* `BaseDamage`: base damage, e.g. [![](/images/thumb/SerrationMod.png/22px-SerrationMod.png?0b8ff)](/w/Serration "Serration") [Serration](/w/Serration "Serration")
+* `ConditionOverload`: bonuses per status effect on the enemy, e.g. [![](/images/thumb/ConditionOverloadMod.png/22px-ConditionOverloadMod.png?44763)](/w/Condition_Overload "Condition Overload") [Condition Overload](/w/Condition_Overload "Condition Overload") or [![](/images/thumb/GalvanizedAptitudeMod.png/25px-GalvanizedAptitudeMod.png?27a65)](/w/Galvanized_Aptitude "Galvanized Aptitude") [Galvanized Aptitude](/w/Galvanized_Aptitude "Galvanized Aptitude"), see [Condition Overload (Mechanic)](/w/Condition_Overload_(Mechanic) "Condition Overload (Mechanic)"). They usually add to base damage bonuses, and have no effect on attacks with a `ShotType` of `AoE`, slams among them. Such an attack with a share in `BonusShare` gets them for the enemy that its shot hits directly
+* `Physical`: [![](/images/thumb/DmgImpactSmall64.png/32px-DmgImpactSmall64.png?27a4e)](/w/Damage/Impact_Damage "Damage/Impact Damage") [Impact](/w/Damage/Impact_Damage "Damage/Impact Damage"), [![](/images/thumb/DmgPunctureSmall64.png/32px-DmgPunctureSmall64.png?59103)](/w/Damage/Puncture_Damage "Damage/Puncture Damage") [Puncture](/w/Damage/Puncture_Damage "Damage/Puncture Damage"), and [![](/images/thumb/DmgSlashSmall64.png/32px-DmgSlashSmall64.png?bab47)](/w/Damage/Slash_Damage "Damage/Slash Damage") [Slash](/w/Damage/Slash_Damage "Damage/Slash Damage"), e.g. [![](/images/thumb/PiercingCaliberMod.png/22px-PiercingCaliberMod.png?cea74)](/w/Piercing_Caliber "Piercing Caliber") [Piercing Caliber](/w/Piercing_Caliber "Piercing Caliber")
+* `Elements`: elemental damage, e.g. [![](/images/thumb/HellfireMod.png/22px-HellfireMod.png?fdeac)](/w/Hellfire "Hellfire") [Hellfire](/w/Hellfire "Hellfire")
+* `Faction`: [Faction Damage Bonus](/w/Faction_Damage_Bonus "Faction Damage Bonus"), e.g. [![](/images/thumb/BaneofGrineerMod.png/22px-BaneofGrineerMod.png?e027b)](/w/Bane_of_Grineer "Bane of Grineer") [Bane of Grineer](/w/Bane_of_Grineer "Bane of Grineer")
+* `CritChance`: critical chance, e.g. [![](/images/thumb/PointStrikeMod.png/22px-PointStrikeMod.png?a7647)](/w/Point_Strike "Point Strike") [Point Strike](/w/Point_Strike "Point Strike")
+* `FlatCritChance`: critical chance added after all others, e.g. [![](/images/thumb/ArcaneAvenger.png/44px-ArcaneAvenger.png?95298)](/w/Arcane_Avenger "Arcane Avenger") [Arcane Avenger](/w/Arcane_Avenger "Arcane Avenger")
+* `CritMultiplier`: critical damage, e.g. [![](/images/thumb/VitalSenseMod.png/22px-VitalSenseMod.png?b8493)](/w/Vital_Sense "Vital Sense") [Vital Sense](/w/Vital_Sense "Vital Sense")
+* `StatusChance`: status chance, e.g. [![](/images/thumb/RifleAptitudeMod.png/22px-RifleAptitudeMod.png?5be43)](/w/Rifle_Aptitude "Rifle Aptitude") [Rifle Aptitude](/w/Rifle_Aptitude "Rifle Aptitude")
+* `StatusDuration`: status duration, e.g. [![](/images/thumb/ContinuousMiseryMod.png/22px-ContinuousMiseryMod.png?9e6e0)](/w/Continuous_Misery "Continuous Misery") [Continuous Misery](/w/Continuous_Misery "Continuous Misery")
+* `Multishot`: multishot, e.g. [![](/images/thumb/SplitChamberMod.png/22px-SplitChamberMod.png?32e76)](/w/Split_Chamber "Split Chamber") [Split Chamber](/w/Split_Chamber "Split Chamber")
+* `FireRate`: fire rate or attack speed, e.g. [![](/images/thumb/SpeedTriggerMod.png/22px-SpeedTriggerMod.png?a9c65)](/w/Speed_Trigger "Speed Trigger") [Speed Trigger](/w/Speed_Trigger "Speed Trigger")
+* `ChargeTime`: fire rate where it shortens the charge
+* `Reload`: reload speed, e.g. [![](/images/thumb/FastHandsMod.png/22px-FastHandsMod.png?3414c)](/w/Fast_Hands "Fast Hands") [Fast Hands](/w/Fast_Hands "Fast Hands")
+* `Magazine`: magazine capacity, e.g. [![](/images/thumb/MagazineWarpMod.png/22px-MagazineWarpMod.png?1733e)](/w/Magazine_Warp "Magazine Warp") [Magazine Warp](/w/Magazine_Warp "Magazine Warp")
+* `PunchThrough`: punch through, e.g. [![](/images/thumb/MetalAugerMod.png/22px-MetalAugerMod.png?a8f4c)](/w/Metal_Auger "Metal Auger") [Metal Auger](/w/Metal_Auger "Metal Auger")
+* `Range`: range, e.g. [![](/images/thumb/SinisterReachMod.png/22px-SinisterReachMod.png?13dff)](/w/Sinister_Reach "Sinister Reach") [Sinister Reach](/w/Sinister_Reach "Sinister Reach"), [![](/images/thumb/FirestormMod.png/22px-FirestormMod.png?2ea5a)](/w/Firestorm "Firestorm") [Firestorm](/w/Firestorm "Firestorm"), or [![](/images/thumb/ReachMod.png/22px-ReachMod.png?3bb77)](/w/Reach "Reach") [Reach](/w/Reach "Reach")
+* `ShotSpeed`: projectile speed, e.g. [![](/images/thumb/TerminalVelocityMod.png/22px-TerminalVelocityMod.png?e98c0)](/w/Terminal_Velocity "Terminal Velocity") [Terminal Velocity](/w/Terminal_Velocity "Terminal Velocity")
+* `Headshot`: weak point damage
+* `Combo`: the [Melee Combo](/w/Melee_Combo "Melee Combo") multiplier
+* `Aiming`: anything that needs to aim
 
 ## Gun Entry Schema
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-3 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-4 "Edit Section using Source Editor:
 Gun Entry Schema")]
 
 ```lua
@@ -207,6 +273,7 @@ Gun Entry Schema")]
 | `Disposition` | Riven Disposition | `omegaAttenuation` | `OmegaAttenuation` | Number (float) | ✔️ | [Riven Disposition](/w/Riven_Disposition "Riven Disposition") value | `1.2` |
 | `ExilusPolarity` | N/A | N/A | `ArtifactSlots` | String | ❌ | Polarity on Exilus slot | `"Madurai"` |
 | `Family` | N/A | N/A | N/A | String | ❌ | Weapon family that it belongs to, corresponding to the [Riven Mod](/w/Riven_Mods "Riven Mods") compatibility | `"Latron"` |
+| `HolsterReloadRate` | N/A | N/A | N/A | Number (float) | ❌ | Share of the magazine that is reloaded per second while the weapon is holstered | `0.33` |
 | `IncarnonChargeGain` | N/A | N/A | N/A | Number (integer) | ❌ | For guns, the number of Incarnon shots gained by hitting a [Weak Point](/w/Weak_Point "Weak Point") | 10 |
 | `IncarnonImage` | N/A | N/A | N/A | String | ❌ | Image file name of the weapon in its [Incarnon](/w/Incarnon "Incarnon") Form as uploaded to the wiki | `"Ack&BruntIncarnon.png"` |
 | `Image` | N/A | `textureLocation` | `Icon` | String | ✔️ | Image file name of the weapon as uploaded to the wiki | `"CrpBFG.png"` |
@@ -217,27 +284,34 @@ Gun Entry Schema")]
 | `Magazine` | Magazine | `magazineSize` | `AmmoClipSize` | Number (integer) | ✔️ | Gun's base magazine size | `45` or `0` (no magazine) |
 | `Mastery` | N/A | `masteryReq` | `RequiredLevel` | Number (integer) | ✔️ | [Mastery Rank](/w/Mastery_Rank "Mastery Rank") requirement | `5` |
 | `MaxRank` | N/A | N/A | `LevelCap` | Number (integer) | ❌ | Weapon's maximum rank | `30` |
+| `ModeSwitchTime` | N/A | N/A | N/A | Number (float) | ❌ | Time in seconds that switching between the weapon's firing modes takes | `1` |
 | `Name` | N/A | `name` | `LocalizeTag` | String | ✔️ | Weapon's name | `"Primary Vermisplicer Chamber"` |
+| `PerfectReload` | N/A | N/A | N/A | Table (map of floats) | ❌ | For weapons with a perfect reload, the part of the reload in which the button has to be pressed again, as decimals | `{ Start = 0.44, End = 0.56 }` |
 | `Polarities` | N/A | N/A | `ArtifactSlots` | Table (array of strings) | ✔️ | Full names of the weapon's non-Universal [polarities](/w/Polarity "Polarity") | `{ "Naramon", "Madurai" }` |
 | `Reload` | Reload | `reloadTime` | `reloadTime` or `reloadEndTime`, `reloadLoopTime`, `reloadStartTime` for by shell reloads | Number (float) | ✔️ | Gun's base [reload](/w/Reload "Reload") time in seconds | `3.5` |
 | `ReloadDelay` | N/A | N/A | `HeavyBatteryRegenDelay` | Number (float) | ❌ | For rechargeable/battery weapons, the time in seconds after firing before magazine 'recharges' or is replenished. For non-battery weapons, use 0 to indicate a weapon with no delay before reloading on its final shot (such as the  [Vectis](/w/Vectis "Vectis") and  [Exergis](/w/Exergis "Exergis")). | `0.5` |
 | `ReloadDelayEmpty` | N/A | N/A | `HeavyBatteryRegenDelayFromEmpty` | Number (float) | ❌ | For rechargeable/battery weapons, the time in seconds after fully depleting magazine before magazine 'recharges' or is replenished | `1` |
+| `ReloadEmpty` | N/A | N/A | N/A | Number (float) | ❌ | Reload time in seconds from an empty magazine, if it is not `Reload`; for rechargeable/battery weapons see `ReloadDelayEmpty` | `2.125` |
+| `ReloadEnd` | N/A | N/A | N/A | Number (float) | ❌ | For by shell reloads, the time in seconds that the reload takes after the last shell | `0.5` |
 | `ReloadRate` | N/A | N/A | `HeavyBatteryRegenRate` | Number (float) | ❌ | For rechargeable/battery weapons, the rate at which magazine 'recharges' or is replenished per second | `40` |
+| `ReloadStart` | N/A | N/A | N/A | Number (float) | ❌ | For by shell reloads, the time in seconds that the reload takes before the first shell | `0.8` |
 | `ReloadStyle` | N/A | N/A | N/A | String | ❌ | Gun's unique reload type for weapons like  [Cycron](/w/Cycron "Cycron") or  [Corinth](/w/Corinth "Corinth") | `"Regenerate"` or `"ByRound"` |
 | `SellPrice` | N/A | N/A | `SellingPrice` | Number (integer) | ❌ | For sellable weapons, the sell price in [Credits](/w/Credits "Credits") when removed from the player's inventory | `25000` |
 | `Slot` | N/A | `slot` | `InventorySlot` | String | ✔️ | The weapon slot that the weapon can be equipped on; in the case of [Exalted Weapons](/w/Exalted_Weapon "Exalted Weapon"), it is just their modding class | `"Primary"` |
 | `SniperComboMin` | N/A | N/A | `HitReqNextTierOperator` | Number (integer) | ❌ | For sniper rifles, the minimum number of hits to gain combo bonus | `1` |
 | `SniperComboReset` | N/A | N/A | `TimeBetweenHits` | Number (integer) | ❌ | For sniper rifles, the number of seconds after last hit before combo number goes down | `3` |
 | `Spool` | N/A | N/A | `ContinuousMaxShots` | Number (integer) | ❌ | For auto-spool weapons, number of shots until weapon reaches max [fire rate](/w/Fire_Rate "Fire Rate") | `5` |
+| `SpoolStartFireRate` | N/A | N/A | N/A | Number (float) | ❌ | For auto-spool weapons, the share of `FireRate` that they start with | `0.2` |
 | `Tradable` | N/A | N/A | `TradeCapability` | Number (integer, enum) | ❌ | Whether or not a weapon is [tradable](/w/Trading "Trading") to other players.  * 0 or nil = not tradable * 1 = weapon itself is tradable only if it is unranked with no Forma and Orokin Catalyst installed * 2 = tradable parts and/or blueprint(s) but weapon itself is not tradable * 3 = indirectly tradable through trading Kuva Liches/Sisters of Parvos ([Adversary System](/w/Adversary_System "Adversary System") in general) * 4 = only fully built components are tradable, not blueprints * 5 = for Robotic weapons that are indirectly tradable if parent companion is tradable | `2` |
 | `Trigger` | Trigger | `trigger` | `FireModes` | String | ✔️ | Gun's [Trigger Type](/w/Trigger_Type "Trigger Type") | `"Auto"` or `"Auto / Burst"` |
 | `Traits` | N/A | N/A | N/A | Table (array of strings) | ❌ | Gun's categorical traits | `{ "Grineer", "Wraith" }` |
+| `UniqueTrait` | N/A | N/A | N/A | Table (map of strings) | ❌ | The weapon's Unique Trait as shown on its Upgrade screen in the [Arsenal](/w/Arsenal "Arsenal"), word for word: its `Description`, its `Name` if it has one, and optionally an `Image`; shown in the infobox | `{ Name = "Suda Specter", Description = "Fatal strikes with this weapon perform a Codex Scan." }` |
 | `Users` | N/A | N/A | N/A | Table (array of strings) | ❌ | Name of NPCs that use this weapon | `{ "Stalker", "Shadow Stalker" }` |
 | `Zoom` | N/A | N/A | `ZoomLevels` | Table (array of strings) | ❌ | The levels of zoom that the gun offers | `{ "2.0x", "4.5x" }` |
 
 ## Melee Entry Schema
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-4 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-5 "Edit Section using Source Editor:
 Melee Entry Schema")]
 
 ```lua
@@ -317,7 +391,9 @@ Melee Entry Schema")]
 | `BlockAngle` | Blocking Angle | `blockingAngle` | `ParryAngle` | Number (integer) | ✔️ | Melee's base blocking angle in degrees | `90` |
 | `Class` | N/A | `productCategory` | `parent`, `parents`, or `MeleeStyle` | String | ✔️ | Weapon class for modding or a subclass of the weapon in its equip slot; in the case of [Exalted Weapons](/w/Exalted_Weapon "Exalted Weapon"), it is just "Exalted Weapon" | `"Nikana"` |
 | `CodexSecret` | N/A | `codexSecret` | `CodexSecret` | Boolean | ❌ | Whether or not the weapon has an entry in the [Codex](/w/Codex "Codex") before the player acquires it; defaults to false | `false` |
+| `ComboCap` | N/A | N/A | N/A | Number (integer) | ❌ | Highest [Melee Combo](/w/Melee_Combo "Melee Combo") multiplier; defaults to 12 | `13` |
 | `ComboDur` | Combo Duration | `comboDuration` | `TimeBetweenHits` | Number (integer) | ❌ | Melee's base [combo](/w/Combo "Combo") duration in seconds | `5` |
+| `ComboStep` | N/A | N/A | N/A | Number (integer) | ❌ | Number of [Melee Combo](/w/Melee_Combo "Melee Combo") points per multiplier; defaults to 20 | `11` |
 | `CompatibilityTags` | N/A | N/A | `CompatibilityTags` | Table (array of strings) | ❌ | Tags that denote item compatibility. In other words, items with these tags can/cannot have a particular mod installed with the same tag. | `{ "POWER_WEAPON" }` |
 | `Conclave` | N/A | N/A | `AvailableOnPvp` | Boolean | ❌ | Whether or not the weapon can be used in [Conclave](/w/Conclave "Conclave") | `false` |
 | `DefaultUpgrades` | N/A | N/A | `DefaultUpgrades` | Table (array of strings) | ❌ | Additional upgrades that are innate to the weapon | `{ "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod" }` |
@@ -328,6 +404,7 @@ Melee Entry Schema")]
 | `IncarnonDuration` | N/A | N/A | N/A | Number (integer) | ❌ | For melees, the duration of Incarnon Mode in seconds | 180 |
 | `IncarnonImage` | N/A | N/A | N/A | String | ❌ | Image file name of the weapon in its [Incarnon](/w/Incarnon "Incarnon") Form as uploaded to the wiki | `"Ack&BruntIncarnon.png"` |
 | `Image` | N/A | `textureLocation` | `Icon` | String | ✔️ | Image file name of the weapon as uploaded to the wiki | `"Ankyros.png"` |
+| `InitialCombo` | N/A | N/A | N/A | Number (integer) | ❌ | Number of [Melee Combo](/w/Melee_Combo "Melee Combo") points that the weapon starts with, without mods | `30` |
 | `InternalName` | N/A | `uniqueName` | `TypeName` | String | ✔️ | The full unique name of a weapon formatted as a file path | `"/Lotus/Weapons/MK1Series/MK1Furis"` |
 | `Introduced` | N/A | N/A | N/A | String | ✔️ | The game version in which the weapon was first introduced in the global build of [WARFRAME](/w/WARFRAME "WARFRAME") | `"30.5"` or `"Specters of the Rail"` |
 | `IsLichWeapon` | N/A | N/A | `IsKuva` | Boolean | ❌ | Denotes whether or not a weapon is a [Kuva](/w/Category:Kuva_Lich_Weapons "Category:Kuva Lich Weapons") or [Tenet](/w/Category:Tenet_Weapons "Category:Tenet Weapons") weapon | `true` |
@@ -335,6 +412,7 @@ Melee Entry Schema")]
 | `Mastery` | N/A | `masteryReq` | `RequiredLevel` | Number (integer) | ✔️ | [Mastery Rank](/w/Mastery_Rank "Mastery Rank") requirement | `5` |
 | `MaxRank` | N/A | N/A | `LevelCap` | Number (integer) | ❌ | Weapon's maximum rank | `30` |
 | `MeleeRange` | Range | `range` | N/A | Number (float) | ✔️ | Melee's base attack range in meters | `2` |
+| `MovementSpeed` | N/A | N/A | N/A | Number (float) | ❌ | Bonus to [Movement Speed](/w/Movement_Speed "Movement Speed") while the weapon is held, as a decimal | `0.1` |
 | `Name` | N/A | `name` | `LocalizeTag` | String | ✔️ | Weapon's name | `"Galatine Prime"` |
 | `Polarities` | N/A | N/A | `ArtifactSlots` | Table (array of strings) | ✔️ | Full names of the weapon's non-Universal [polarities](/w/Polarity "Polarity") | `{ "Naramon", "Madurai" }` |
 | `SellPrice` | N/A | N/A | `SellingPrice` | Number (integer) | ❌ | For sellable weapons, the sell price in [Credits](/w/Credits "Credits") when removed from the player's inventory | `25000` |
@@ -345,12 +423,13 @@ Melee Entry Schema")]
 | `SweepRadius` | N/A | N/A | `SweepRadius` | Number (float) | ✔️ | Melee's sweep attack's (i.e. normal and heavy attacks) base hitbox radius in meters | `0.25` |
 | `Tradable` | N/A | N/A | `TradeCapability` | Number (integer, enum) | ❌ | Whether or not a weapon is [tradable](/w/Trading "Trading") to other players.  * 0 or nil = not tradable * 1 = weapon itself is tradable only if it is unranked with no Forma and Orokin Catalyst installed * 2 = tradable parts and blueprint(s) but weapon itself is not tradable * 3 = indirectly tradable through trading Kuva Liches/Sisters of Parvos ([Adversary System](/w/Adversary_System "Adversary System") in general) * 4 = only fully built components are tradable, not blueprints | `2` |
 | `Traits` | N/A | N/A | N/A | Table (array of strings) | ❌ | Gun's categorical traits | `{ "Grineer", "Wraith" }` |
+| `UniqueTrait` | N/A | N/A | N/A | Table (map of strings) | ❌ | The weapon's Unique Trait as shown on its Upgrade screen in the [Arsenal](/w/Arsenal "Arsenal"), word for word: its `Description`, its `Name` if it has one, and optionally an `Image`; shown in the infobox | `{ Name = "Suda Specter", Description = "Fatal strikes with this weapon perform a Codex Scan." }` |
 | `Users` | N/A | N/A | N/A | Table (array of strings) | ❌ | Name of NPCs that use this weapon | `{ "Stalker", "Shadow Stalker" }` |
 | `WindUp` | Wind Up | `windUp` | N/A | Number (float) | ✔️ | Heavy attack wind-up time in seconds | `0.5` |
 
 ## For Module Use
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-5 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-6 "Edit Section using Source Editor:
 For Module Use")]
 
 | Key/Column Name | Data Type | Required? | Explanation/Description | Example(s) |
@@ -362,14 +441,14 @@ For Module Use")]
 
 ## Preprocessed Data
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-6 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-7 "Edit Section using Source Editor:
 Preprocessed Data")]
 
 If you want data on the relative stat rankings (percentile-based) of each weapon for each weapon stat, see [Module:Weapons/ppdata](/w/Module:Weapons/ppdata "Module:Weapons/ppdata").
 
 ## Export Data
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-7 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-8 "Edit Section using Source Editor:
 Export Data")]
 
 [![](/images/thumb/CephalonSimaris.jpg/60px-CephalonSimaris.jpg?4a8c5)](/w/Cephalon_Simaris "Cephalon Simaris")
@@ -409,7 +488,7 @@ Alternatively, you can use [MediaWiki's Action API](https://www.mediawiki.org/wi
 
 ## Weapon Edge Cases
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-8 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-9 "Edit Section using Source Editor:
 Weapon Edge Cases")]
 
 Some weapons have complicated mechanics or behaviors that are not currently compatible with the wiki's weapon entry schema:
@@ -418,7 +497,7 @@ Some weapons have complicated mechanics or behaviors that are not currently comp
 
 ## Where To Source Weapon Data
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-9 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-10 "Edit Section using Source Editor:
 Where To Source Weapon Data")]
 
 Some notes on where editors can source weapon data:
@@ -434,7 +513,7 @@ Some notes on where editors can source weapon data:
 
 ### Where To Find Weapon Metadata
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-10 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-11 "Edit Section using Source Editor:
 Where To Find Weapon Metadata")]
 
 The in-game UI does not thoroughly present all the data and interactions that is provided from a weapon. Here are some methods and sources to get more insight on the internal mechanics on weapons:
@@ -665,19 +744,19 @@ The in-game UI does not thoroughly present all the data and interactions that is
 
 ## Data Validation
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-11 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-12 "Edit Section using Source Editor:
 Data Validation")]
 
 ### Validate data types of key-value pairs
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-12 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-13 "Edit Section using Source Editor:
 Validate data types of key-value pairs")]
 
 **p.validateDataTypes(frame): There are a total of 0 key-value errors**
 
 ### Checking missing keys
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-13 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-14 "Edit Section using Source Editor:
 Checking missing keys")]
 
 **p.checkForMissingData(frame): There are a total of 1 key-value errors**
@@ -686,717 +765,33 @@ Checking missing keys")]
 
 ### Validate `Attack` tables
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-14 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-15 "Edit Section using Source Editor:
 Validate Attack tables")]
 
-**p.validateAttacks(frame): There are a total of 0 key-value errors**
+**p.validateAttacks(frame): There are a total of 1 key-value errors**
+
+1. "[Arcata](/w/Arcata "Arcata")" `Attack1`: Missing status chance or status chance must be between 0 and 1 inclusive
 
 ### Validate required weapon table keys
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-15 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-16 "Edit Section using Source Editor:
 Validate required weapon table keys")]
 
-**p.validateRequiredKeys(frame): There are a total of 690 key-value errors**
+**p.validateRequiredKeys(frame): There are a total of 4 key-value errors**
 
-1. "[Adarza Claws](/w/Adarza_Claws?action=edit&redlink=1 "Adarza Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-2. "[Adarza Claws](/w/Adarza_Claws?action=edit&redlink=1 "Adarza Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-3. "[Adarza Claws](/w/Adarza_Claws?action=edit&redlink=1 "Adarza Claws (page does not exist)")" Missing GripType
-4. "[Adarza Claws](/w/Adarza_Claws?action=edit&redlink=1 "Adarza Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-5. "[Adarza Claws](/w/Adarza_Claws?action=edit&redlink=1 "Adarza Claws (page does not exist)")" Magazine must be a value above 0
-6. "[Adarza Claws](/w/Adarza_Claws?action=edit&redlink=1 "Adarza Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-7. "[Adarza Claws](/w/Adarza_Claws?action=edit&redlink=1 "Adarza Claws (page does not exist)")" Missing trigger type of weapon
-8. "[Apoc](/w/Apoc "Apoc")" Missing GripType
-9. "[Apoc](/w/Apoc "Apoc")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-10. "[Apoc Mk I](/w/Apoc_Mk_I "Apoc Mk I")" Missing GripType
-11. "[Apoc Mk I](/w/Apoc_Mk_I "Apoc Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-12. "[Apoc Mk II](/w/Apoc_Mk_II "Apoc Mk II")" Missing GripType
-13. "[Apoc Mk II](/w/Apoc_Mk_II "Apoc Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-14. "[Apoc Mk III](/w/Apoc_Mk_III "Apoc Mk III")" Missing GripType
-15. "[Apoc Mk III](/w/Apoc_Mk_III "Apoc Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-16. "[Arbucep (Atmosphere)](/w/Arbucep_(Atmosphere)?action=edit&redlink=1 "Arbucep (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Arbucep.png
-17. "[Arcata](/w/Arcata "Arcata")" Block angle must be a value between 0 exclusive and 100 inclusive
-18. "[Arcata](/w/Arcata "Arcata")" Disposition must be between 0.5-1.55; default should be 0.5
-19. "[Arcata](/w/Arcata "Arcata")" Follow through must be a value between 0 exclusive and 1 exclusive
-20. "[Arcata](/w/Arcata "Arcata")" Missing GripType
-21. "[Arcata](/w/Arcata "Arcata")" Heavy attack must be greater than 0
-22. "[Arcata](/w/Arcata "Arcata")" Missing InternalName
-23. "[Arcata](/w/Arcata "Arcata")" Missing mastery rank unlock
-24. "[Arcata](/w/Arcata "Arcata")" Melee range must be a value above 0
-25. "[Arcata](/w/Arcata "Arcata")" Slide attack must be greater than 0
-26. "[Arcata](/w/Arcata "Arcata")" Missing Stance Polarity
-27. "[Arcata](/w/Arcata "Arcata")" Heavy wind-up time must be above 0
-28. "[Artax](/w/Artax "Artax")" AmmoPickup must be a value greater than or equal to 0
-29. "[Artax](/w/Artax "Artax")" Missing GripType
-30. "[Burst Laser](/w/Burst_Laser "Burst Laser")" AmmoPickup must be a value greater than or equal to 0
-31. "[Burst Laser](/w/Burst_Laser "Burst Laser")" Missing GripType
-32. "[Burst Laser Prime](/w/Burst_Laser_Prime "Burst Laser Prime")" AmmoPickup must be a value greater than or equal to 0
-33. "[Burst Laser Prime](/w/Burst_Laser_Prime "Burst Laser Prime")" Missing GripType
-34. "[Cantic Prism](/w/Cantic_Prism "Cantic Prism")" AmmoPickup must be a value greater than or equal to 0
-35. "[Cantic Prism](/w/Cantic_Prism "Cantic Prism")" Missing GripType
-36. "[Carcinnox](/w/Carcinnox "Carcinnox")" Missing GripType
-37. "[Carcinnox](/w/Carcinnox "Carcinnox")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-38. "[Carcinnox Mk I](/w/Carcinnox_Mk_I "Carcinnox Mk I")" Missing GripType
-39. "[Carcinnox Mk I](/w/Carcinnox_Mk_I "Carcinnox Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-40. "[Carcinnox Mk II](/w/Carcinnox_Mk_II "Carcinnox Mk II")" Missing GripType
-41. "[Carcinnox Mk II](/w/Carcinnox_Mk_II "Carcinnox Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-42. "[Carcinnox Mk III](/w/Carcinnox_Mk_III "Carcinnox Mk III")" Missing GripType
-43. "[Carcinnox Mk III](/w/Carcinnox_Mk_III "Carcinnox Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-44. "[Catchmoon (Primary)](/w/Catchmoon_(Primary) "Catchmoon (Primary)")" Missing GripType
-45. "[Catchmoon (Primary)](/w/Catchmoon_(Primary) "Catchmoon (Primary)")" Image should be in the form of "WeaponName.png"; current value: Catchmoon.png
-46. "[Catchmoon (Primary)](/w/Catchmoon_(Primary) "Catchmoon (Primary)")" Magazine must be a value above 0
-47. "[Catchmoon (Primary)](/w/Catchmoon_(Primary) "Catchmoon (Primary)")" Missing reload time or reload time has to be above 0
-48. "[Catchmoon (Secondary)](/w/Catchmoon_(Secondary) "Catchmoon (Secondary)")" Missing GripType
-49. "[Catchmoon (Secondary)](/w/Catchmoon_(Secondary) "Catchmoon (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Catchmoon.png
-50. "[Catchmoon (Secondary)](/w/Catchmoon_(Secondary) "Catchmoon (Secondary)")" Magazine must be a value above 0
-51. "[Catchmoon (Secondary)](/w/Catchmoon_(Secondary) "Catchmoon (Secondary)")" Missing reload time or reload time has to be above 0
-52. "[Cerata](/w/Cerata "Cerata")" Heavy attack must be greater than 0
-53. "[Chesa Claws](/w/Chesa_Claws?action=edit&redlink=1 "Chesa Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-54. "[Chesa Claws](/w/Chesa_Claws?action=edit&redlink=1 "Chesa Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-55. "[Chesa Claws](/w/Chesa_Claws?action=edit&redlink=1 "Chesa Claws (page does not exist)")" Missing GripType
-56. "[Chesa Claws](/w/Chesa_Claws?action=edit&redlink=1 "Chesa Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-57. "[Chesa Claws](/w/Chesa_Claws?action=edit&redlink=1 "Chesa Claws (page does not exist)")" Magazine must be a value above 0
-58. "[Chesa Claws](/w/Chesa_Claws?action=edit&redlink=1 "Chesa Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-59. "[Chesa Claws](/w/Chesa_Claws?action=edit&redlink=1 "Chesa Claws (page does not exist)")" Missing trigger type of weapon
-60. "[Coda Pathocyst](/w/Coda_Pathocyst "Coda Pathocyst")" Heavy attack must be greater than 0
-61. "[Cortege](/w/Cortege "Cortege")" AmmoPickup must be a value greater than or equal to 0
-62. "[Cortege (Atmosphere)](/w/Cortege_(Atmosphere)?action=edit&redlink=1 "Cortege (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Cortege.png
-63. "[Corvas](/w/Corvas "Corvas")" AmmoPickup must be a value greater than or equal to 0
-64. "[Corvas (Atmosphere)](/w/Corvas_(Atmosphere)?action=edit&redlink=1 "Corvas (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Corvas.png
-65. "[Corvas Prime](/w/Corvas_Prime "Corvas Prime")" AmmoPickup must be a value greater than or equal to 0
-66. "[Corvas Prime (Atmosphere)](/w/Corvas_Prime_(Atmosphere)?action=edit&redlink=1 "Corvas Prime (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: CorvasPrime.png
-67. "[Crescent Claws](/w/Crescent_Claws?action=edit&redlink=1 "Crescent Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-68. "[Crescent Claws](/w/Crescent_Claws?action=edit&redlink=1 "Crescent Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-69. "[Crescent Claws](/w/Crescent_Claws?action=edit&redlink=1 "Crescent Claws (page does not exist)")" Missing GripType
-70. "[Crescent Claws](/w/Crescent_Claws?action=edit&redlink=1 "Crescent Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-71. "[Crescent Claws](/w/Crescent_Claws?action=edit&redlink=1 "Crescent Claws (page does not exist)")" Magazine must be a value above 0
-72. "[Crescent Claws](/w/Crescent_Claws?action=edit&redlink=1 "Crescent Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-73. "[Crescent Claws](/w/Crescent_Claws?action=edit&redlink=1 "Crescent Claws (page does not exist)")" Missing trigger type of weapon
-74. "[Cryophon](/w/Cryophon "Cryophon")" Missing GripType
-75. "[Cryophon](/w/Cryophon "Cryophon")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-76. "[Cryophon Mk I](/w/Cryophon_Mk_I "Cryophon Mk I")" Missing GripType
-77. "[Cryophon Mk I](/w/Cryophon_Mk_I "Cryophon Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-78. "[Cryophon Mk II](/w/Cryophon_Mk_II "Cryophon Mk II")" Missing GripType
-79. "[Cryophon Mk II](/w/Cryophon_Mk_II "Cryophon Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-80. "[Cryophon Mk III](/w/Cryophon_Mk_III "Cryophon Mk III")" Missing GripType
-81. "[Cryophon Mk III](/w/Cryophon_Mk_III "Cryophon Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-82. "[Cryotra](/w/Cryotra "Cryotra")" AmmoPickup must be a value greater than or equal to 0
-83. "[Cryotra](/w/Cryotra "Cryotra")" Missing GripType
-84. "[Cyngas](/w/Cyngas "Cyngas")" AmmoPickup must be a value greater than or equal to 0
-85. "[Cyngas (Atmosphere)](/w/Cyngas_(Atmosphere)?action=edit&redlink=1 "Cyngas (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Cyngas.png
-86. "[Dabormu](/w/Dabormu "Dabormu")" Missing Stance Polarity
-87. "[Dargyn](/w/Dargyn "Dargyn")" AmmoPickup must be a value greater than or equal to 0
-88. "[Dargyn](/w/Dargyn "Dargyn")" Disposition must be between 0.5-1.55; default should be 0.5
-89. "[Dargyn](/w/Dargyn "Dargyn")" Missing GripType
-90. "[Dargyn](/w/Dargyn "Dargyn")" Image should be in the form of "WeaponName.png"; current value: GrnSkiffMissile.png
-91. "[Dargyn](/w/Dargyn "Dargyn")" Missing InternalName
-92. "[Dargyn](/w/Dargyn "Dargyn")" Missing mastery rank unlock and mastery has to between 0 and 17 inclusive
-93. "[Deconstructor](/w/Deconstructor "Deconstructor")" AmmoPickup must be a value greater than or equal to 0
-94. "[Deconstructor](/w/Deconstructor "Deconstructor")" Missing GripType
-95. "[Deconstructor Prime](/w/Deconstructor_Prime "Deconstructor Prime")" AmmoPickup must be a value greater than or equal to 0
-96. "[Deconstructor Prime](/w/Deconstructor_Prime "Deconstructor Prime")" Missing GripType
-97. "[Deth Machine Rifle](/w/Deth_Machine_Rifle "Deth Machine Rifle")" AmmoPickup must be a value greater than or equal to 0
-98. "[Deth Machine Rifle](/w/Deth_Machine_Rifle "Deth Machine Rifle")" Missing GripType
-99. "[Deth Machine Rifle Prime](/w/Deth_Machine_Rifle_Prime "Deth Machine Rifle Prime")" AmmoPickup must be a value greater than or equal to 0
-100. "[Deth Machine Rifle Prime](/w/Deth_Machine_Rifle_Prime "Deth Machine Rifle Prime")" Missing GripType
-101. "[Dissic Scaffold](/w/Dissic_Scaffold "Dissic Scaffold")" AmmoPickup must be a value greater than or equal to 0
-102. "[Dissic Scaffold](/w/Dissic_Scaffold "Dissic Scaffold")" Missing GripType
-103. "[Dual Decurion](/w/Dual_Decurion "Dual Decurion")" AmmoPickup must be a value greater than or equal to 0
-104. "[Dual Decurion (Atmosphere)](/w/Dual_Decurion_(Atmosphere)?action=edit&redlink=1 "Dual Decurion (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: DualDecurion.png
-105. "[Exard Scaffold](/w/Exard_Scaffold "Exard Scaffold")" AmmoPickup must be a value greater than or equal to 0
-106. "[Exard Scaffold](/w/Exard_Scaffold "Exard Scaffold")" Missing GripType
-107. "[Falcor](/w/Falcor "Falcor")" Heavy attack must be greater than 0
-108. "[Fluctus](/w/Fluctus "Fluctus")" AmmoPickup must be a value greater than or equal to 0
-109. "[Fluctus (Atmosphere)](/w/Fluctus_(Atmosphere)?action=edit&redlink=1 "Fluctus (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Fluctus.png
-110. "[Galvarc](/w/Galvarc "Galvarc")" Missing GripType
-111. "[Galvarc](/w/Galvarc "Galvarc")" Image should be in the form of "WeaponName.png"; current value: OrdnanceGalvarc.png
-112. "[Galvarc Mk I](/w/Galvarc_Mk_I "Galvarc Mk I")" Missing GripType
-113. "[Galvarc Mk I](/w/Galvarc_Mk_I "Galvarc Mk I")" Image should be in the form of "WeaponName.png"; current value: OrdnanceGalvarc.png
-114. "[Galvarc Mk II](/w/Galvarc_Mk_II "Galvarc Mk II")" Missing GripType
-115. "[Galvarc Mk II](/w/Galvarc_Mk_II "Galvarc Mk II")" Image should be in the form of "WeaponName.png"; current value: OrdnanceGalvarc.png
-116. "[Galvarc Mk III](/w/Galvarc_Mk_III "Galvarc Mk III")" Missing GripType
-117. "[Galvarc Mk III](/w/Galvarc_Mk_III "Galvarc Mk III")" Image should be in the form of "WeaponName.png"; current value: OrdnanceGalvarc.png
-118. "[Garuda Prime Talons](/w/Garuda_Prime_Talons "Garuda Prime Talons")" Missing GripType
-119. "[Garuda Talons](/w/Garuda_Talons "Garuda Talons")" Missing GripType
-120. "[Gaze (Primary)](/w/Gaze_(Primary) "Gaze (Primary)")" Missing GripType
-121. "[Gaze (Primary)](/w/Gaze_(Primary) "Gaze (Primary)")" Image should be in the form of "WeaponName.png"; current value: Gaze.png
-122. "[Gaze (Primary)](/w/Gaze_(Primary) "Gaze (Primary)")" Magazine must be a value above 0
-123. "[Gaze (Primary)](/w/Gaze_(Primary) "Gaze (Primary)")" Missing reload time or reload time has to be above 0
-124. "[Gaze (Secondary)](/w/Gaze_(Secondary) "Gaze (Secondary)")" Missing GripType
-125. "[Gaze (Secondary)](/w/Gaze_(Secondary) "Gaze (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Gaze.png
-126. "[Gaze (Secondary)](/w/Gaze_(Secondary) "Gaze (Secondary)")" Magazine must be a value above 0
-127. "[Gaze (Secondary)](/w/Gaze_(Secondary) "Gaze (Secondary)")" Missing reload time or reload time has to be above 0
-128. "[Glaive](/w/Glaive "Glaive")" Heavy attack must be greater than 0
-129. "[Glaive Prime](/w/Glaive_Prime "Glaive Prime")" Heavy attack must be greater than 0
-130. "[Glazio](/w/Glazio "Glazio")" Missing GripType
-131. "[Glazio](/w/Glazio "Glazio")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-132. "[Glazio Mk I](/w/Glazio_Mk_I "Glazio Mk I")" Missing GripType
-133. "[Glazio Mk I](/w/Glazio_Mk_I "Glazio Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-134. "[Glazio Mk II](/w/Glazio_Mk_II "Glazio Mk II")" Missing GripType
-135. "[Glazio Mk II](/w/Glazio_Mk_II "Glazio Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-136. "[Glazio Mk III](/w/Glazio_Mk_III "Glazio Mk III")" Missing GripType
-137. "[Glazio Mk III](/w/Glazio_Mk_III "Glazio Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-138. "[Granmu Prism](/w/Granmu_Prism "Granmu Prism")" AmmoPickup must be a value greater than or equal to 0
-139. "[Granmu Prism](/w/Granmu_Prism "Granmu Prism")" Missing GripType
-140. "[Grattler](/w/Grattler "Grattler")" AmmoPickup must be a value greater than or equal to 0
-141. "[Grattler (Atmosphere)](/w/Grattler_(Atmosphere)?action=edit&redlink=1 "Grattler (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Grattler.png
-142. "[Grimoire](/w/Grimoire "Grimoire")" Magazine must be a value above 0
-143. "[Grimoire](/w/Grimoire "Grimoire")" Missing reload time or reload time has to be above 0
-144. "[Halikar](/w/Halikar "Halikar")" Heavy attack must be greater than 0
-145. "[Halikar Wraith](/w/Halikar_Wraith "Halikar Wraith")" Heavy attack must be greater than 0
-146. "[Hand Grenade](/w/Hand_Grenade "Hand Grenade")" AmmoMax must be a value greater than or equal to 0
-147. "[Hand Grenade](/w/Hand_Grenade "Hand Grenade")" AmmoPickup must be a value greater than or equal to 0
-148. "[Hand Grenade](/w/Hand_Grenade "Hand Grenade")" Missing GripType
-149. "[Hand Grenade](/w/Hand_Grenade "Hand Grenade")" Magazine must be a value above 0
-150. "[Hand Grenade](/w/Hand_Grenade "Hand Grenade")" Missing reload time or reload time has to be above 0
-151. "[Hand Grenade](/w/Hand_Grenade "Hand Grenade")" Missing trigger type of weapon
-152. "[Helminth Claws](/w/Helminth_Claws "Helminth Claws")" AmmoMax must be a value greater than or equal to 0
-153. "[Helminth Claws](/w/Helminth_Claws "Helminth Claws")" AmmoPickup must be a value greater than or equal to 0
-154. "[Helminth Claws](/w/Helminth_Claws "Helminth Claws")" Missing GripType
-155. "[Helminth Claws](/w/Helminth_Claws "Helminth Claws")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-156. "[Helminth Claws](/w/Helminth_Claws "Helminth Claws")" Magazine must be a value above 0
-157. "[Helminth Claws](/w/Helminth_Claws "Helminth Claws")" Missing reload time or reload time has to be above 0
-158. "[Helminth Claws](/w/Helminth_Claws "Helminth Claws")" Missing trigger type of weapon
-159. "[Helstrum](/w/Helstrum "Helstrum")" AmmoPickup must be a value greater than or equal to 0
-160. "[Helstrum](/w/Helstrum "Helstrum")" Missing GripType
-161. "[Huras Claws](/w/Huras_Claws?action=edit&redlink=1 "Huras Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-162. "[Huras Claws](/w/Huras_Claws?action=edit&redlink=1 "Huras Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-163. "[Huras Claws](/w/Huras_Claws?action=edit&redlink=1 "Huras Claws (page does not exist)")" Missing GripType
-164. "[Huras Claws](/w/Huras_Claws?action=edit&redlink=1 "Huras Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-165. "[Huras Claws](/w/Huras_Claws?action=edit&redlink=1 "Huras Claws (page does not exist)")" Magazine must be a value above 0
-166. "[Huras Claws](/w/Huras_Claws?action=edit&redlink=1 "Huras Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-167. "[Huras Claws](/w/Huras_Claws?action=edit&redlink=1 "Huras Claws (page does not exist)")" Missing trigger type of weapon
-168. "[Imperator](/w/Imperator "Imperator")" AmmoPickup must be a value greater than or equal to 0
-169. "[Imperator (Atmosphere)](/w/Imperator_(Atmosphere)?action=edit&redlink=1 "Imperator (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Imperator.png
-170. "[Imperator Vandal](/w/Imperator_Vandal "Imperator Vandal")" AmmoPickup must be a value greater than or equal to 0
-171. "[Imperator Vandal (Atmosphere)](/w/Imperator_Vandal_(Atmosphere)?action=edit&redlink=1 "Imperator Vandal (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: ImperatorVandal.png
-172. "[Kestrel](/w/Kestrel "Kestrel")" Heavy attack must be greater than 0
-173. "[Kestrel Prime](/w/Kestrel_Prime "Kestrel Prime")" Heavy attack must be greater than 0
-174. "[Klamora Prism](/w/Klamora_Prism "Klamora Prism")" AmmoPickup must be a value greater than or equal to 0
-175. "[Klamora Prism](/w/Klamora_Prism "Klamora Prism")" Missing GripType
-176. "[Klebrik Scaffold](/w/Klebrik_Scaffold "Klebrik Scaffold")" AmmoPickup must be a value greater than or equal to 0
-177. "[Klebrik Scaffold](/w/Klebrik_Scaffold "Klebrik Scaffold")" Missing GripType
-178. "[Kuva Ayanga](/w/Kuva_Ayanga "Kuva Ayanga")" AmmoPickup must be a value greater than or equal to 0
-179. "[Kuva Ayanga (Atmosphere)](/w/Kuva_Ayanga_(Atmosphere)?action=edit&redlink=1 "Kuva Ayanga (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: KuvaAyanga.png
-180. "[Kuva Grattler](/w/Kuva_Grattler "Kuva Grattler")" AmmoPickup must be a value greater than or equal to 0
-181. "[Kuva Grattler (Atmosphere)](/w/Kuva_Grattler_(Atmosphere)?action=edit&redlink=1 "Kuva Grattler (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: KuvaGrattler.png
-182. "[Laith](/w/Laith "Laith")" Missing GripType
-183. "[Laith](/w/Laith "Laith")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-184. "[Laith Mk I](/w/Laith_Mk_I "Laith Mk I")" Missing GripType
-185. "[Laith Mk I](/w/Laith_Mk_I "Laith Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-186. "[Laith Mk II](/w/Laith_Mk_II "Laith Mk II")" Missing GripType
-187. "[Laith Mk II](/w/Laith_Mk_II "Laith Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-188. "[Laith Mk III](/w/Laith_Mk_III "Laith Mk III")" Missing GripType
-189. "[Laith Mk III](/w/Laith_Mk_III "Laith Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-190. "[Larkspur](/w/Larkspur "Larkspur")" AmmoPickup must be a value greater than or equal to 0
-191. "[Larkspur (Atmosphere)](/w/Larkspur_(Atmosphere)?action=edit&redlink=1 "Larkspur (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Larkspur.png
-192. "[Larkspur Prime](/w/Larkspur_Prime "Larkspur Prime")" AmmoPickup must be a value greater than or equal to 0
-193. "[Larkspur Prime (Atmosphere)](/w/Larkspur_Prime_(Atmosphere)?action=edit&redlink=1 "Larkspur Prime (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: LarkspurPrime.png
-194. "[Laser Rifle](/w/Laser_Rifle "Laser Rifle")" AmmoPickup must be a value greater than or equal to 0
-195. "[Laser Rifle](/w/Laser_Rifle "Laser Rifle")" Missing GripType
-196. "[Lavan Apoc Mk I](/w/Lavan_Apoc_Mk_I "Lavan Apoc Mk I")" Missing GripType
-197. "[Lavan Apoc Mk I](/w/Lavan_Apoc_Mk_I "Lavan Apoc Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-198. "[Lavan Apoc Mk II](/w/Lavan_Apoc_Mk_II "Lavan Apoc Mk II")" Missing GripType
-199. "[Lavan Apoc Mk II](/w/Lavan_Apoc_Mk_II "Lavan Apoc Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-200. "[Lavan Apoc Mk III](/w/Lavan_Apoc_Mk_III "Lavan Apoc Mk III")" Missing GripType
-201. "[Lavan Apoc Mk III](/w/Lavan_Apoc_Mk_III "Lavan Apoc Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-202. "[Lavan Apoc Mk IV](/w/Lavan_Apoc_Mk_IV?action=edit&redlink=1 "Lavan Apoc Mk IV (page does not exist)")" Missing GripType
-203. "[Lavan Apoc Mk IV](/w/Lavan_Apoc_Mk_IV?action=edit&redlink=1 "Lavan Apoc Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-204. "[Lavan Carcinnox Mk I](/w/Lavan_Carcinnox_Mk_I "Lavan Carcinnox Mk I")" Missing GripType
-205. "[Lavan Carcinnox Mk I](/w/Lavan_Carcinnox_Mk_I "Lavan Carcinnox Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-206. "[Lavan Carcinnox Mk II](/w/Lavan_Carcinnox_Mk_II "Lavan Carcinnox Mk II")" Missing GripType
-207. "[Lavan Carcinnox Mk II](/w/Lavan_Carcinnox_Mk_II "Lavan Carcinnox Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-208. "[Lavan Carcinnox Mk III](/w/Lavan_Carcinnox_Mk_III "Lavan Carcinnox Mk III")" Missing GripType
-209. "[Lavan Carcinnox Mk III](/w/Lavan_Carcinnox_Mk_III "Lavan Carcinnox Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-210. "[Lavan Carcinnox Mk IV](/w/Lavan_Carcinnox_Mk_IV?action=edit&redlink=1 "Lavan Carcinnox Mk IV (page does not exist)")" Missing GripType
-211. "[Lavan Carcinnox Mk IV](/w/Lavan_Carcinnox_Mk_IV?action=edit&redlink=1 "Lavan Carcinnox Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-212. "[Lavan Cryophon Mk I](/w/Lavan_Cryophon_Mk_I "Lavan Cryophon Mk I")" Missing GripType
-213. "[Lavan Cryophon Mk I](/w/Lavan_Cryophon_Mk_I "Lavan Cryophon Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-214. "[Lavan Cryophon Mk II](/w/Lavan_Cryophon_Mk_II "Lavan Cryophon Mk II")" Missing GripType
-215. "[Lavan Cryophon Mk II](/w/Lavan_Cryophon_Mk_II "Lavan Cryophon Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-216. "[Lavan Cryophon Mk III](/w/Lavan_Cryophon_Mk_III "Lavan Cryophon Mk III")" Missing GripType
-217. "[Lavan Cryophon Mk III](/w/Lavan_Cryophon_Mk_III "Lavan Cryophon Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-218. "[Lavan Cryophon Mk IV](/w/Lavan_Cryophon_Mk_IV?action=edit&redlink=1 "Lavan Cryophon Mk IV (page does not exist)")" Missing GripType
-219. "[Lavan Cryophon Mk IV](/w/Lavan_Cryophon_Mk_IV?action=edit&redlink=1 "Lavan Cryophon Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-220. "[Lavan Glazio Mk I](/w/Lavan_Glazio_Mk_I "Lavan Glazio Mk I")" Missing GripType
-221. "[Lavan Glazio Mk I](/w/Lavan_Glazio_Mk_I "Lavan Glazio Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-222. "[Lavan Glazio Mk II](/w/Lavan_Glazio_Mk_II "Lavan Glazio Mk II")" Missing GripType
-223. "[Lavan Glazio Mk II](/w/Lavan_Glazio_Mk_II "Lavan Glazio Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-224. "[Lavan Glazio Mk III](/w/Lavan_Glazio_Mk_III "Lavan Glazio Mk III")" Missing GripType
-225. "[Lavan Glazio Mk III](/w/Lavan_Glazio_Mk_III "Lavan Glazio Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-226. "[Lavan Glazio Mk IV](/w/Lavan_Glazio_Mk_IV?action=edit&redlink=1 "Lavan Glazio Mk IV (page does not exist)")" Missing GripType
-227. "[Lavan Glazio Mk IV](/w/Lavan_Glazio_Mk_IV?action=edit&redlink=1 "Lavan Glazio Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-228. "[Lavan Laith Mk I](/w/Lavan_Laith_Mk_I "Lavan Laith Mk I")" Missing GripType
-229. "[Lavan Laith Mk I](/w/Lavan_Laith_Mk_I "Lavan Laith Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-230. "[Lavan Laith Mk II](/w/Lavan_Laith_Mk_II "Lavan Laith Mk II")" Missing GripType
-231. "[Lavan Laith Mk II](/w/Lavan_Laith_Mk_II "Lavan Laith Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-232. "[Lavan Laith Mk III](/w/Lavan_Laith_Mk_III "Lavan Laith Mk III")" Missing GripType
-233. "[Lavan Laith Mk III](/w/Lavan_Laith_Mk_III "Lavan Laith Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-234. "[Lavan Laith Mk IV](/w/Lavan_Laith_Mk_IV?action=edit&redlink=1 "Lavan Laith Mk IV (page does not exist)")" Missing GripType
-235. "[Lavan Laith Mk IV](/w/Lavan_Laith_Mk_IV?action=edit&redlink=1 "Lavan Laith Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-236. "[Lavan Photor Mk I](/w/Lavan_Photor_Mk_I "Lavan Photor Mk I")" Missing GripType
-237. "[Lavan Photor Mk I](/w/Lavan_Photor_Mk_I "Lavan Photor Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-238. "[Lavan Photor Mk II](/w/Lavan_Photor_Mk_II "Lavan Photor Mk II")" Missing GripType
-239. "[Lavan Photor Mk II](/w/Lavan_Photor_Mk_II "Lavan Photor Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-240. "[Lavan Photor Mk III](/w/Lavan_Photor_Mk_III "Lavan Photor Mk III")" Missing GripType
-241. "[Lavan Photor Mk III](/w/Lavan_Photor_Mk_III "Lavan Photor Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-242. "[Lavan Photor Mk IV](/w/Lavan_Photor_Mk_IV?action=edit&redlink=1 "Lavan Photor Mk IV (page does not exist)")" Missing GripType
-243. "[Lavan Photor Mk IV](/w/Lavan_Photor_Mk_IV?action=edit&redlink=1 "Lavan Photor Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-244. "[Lavan Pulsar Mk I](/w/Lavan_Pulsar_Mk_I "Lavan Pulsar Mk I")" Missing GripType
-245. "[Lavan Pulsar Mk I](/w/Lavan_Pulsar_Mk_I "Lavan Pulsar Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-246. "[Lavan Pulsar Mk II](/w/Lavan_Pulsar_Mk_II "Lavan Pulsar Mk II")" Missing GripType
-247. "[Lavan Pulsar Mk II](/w/Lavan_Pulsar_Mk_II "Lavan Pulsar Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-248. "[Lavan Pulsar Mk III](/w/Lavan_Pulsar_Mk_III "Lavan Pulsar Mk III")" Missing GripType
-249. "[Lavan Pulsar Mk III](/w/Lavan_Pulsar_Mk_III "Lavan Pulsar Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-250. "[Lavan Pulsar Mk IV](/w/Lavan_Pulsar_Mk_IV?action=edit&redlink=1 "Lavan Pulsar Mk IV (page does not exist)")" Missing GripType
-251. "[Lavan Pulsar Mk IV](/w/Lavan_Pulsar_Mk_IV?action=edit&redlink=1 "Lavan Pulsar Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-252. "[Lavan Talyn Mk I](/w/Lavan_Talyn_Mk_I "Lavan Talyn Mk I")" Missing GripType
-253. "[Lavan Talyn Mk I](/w/Lavan_Talyn_Mk_I "Lavan Talyn Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-254. "[Lavan Talyn Mk II](/w/Lavan_Talyn_Mk_II "Lavan Talyn Mk II")" Missing GripType
-255. "[Lavan Talyn Mk II](/w/Lavan_Talyn_Mk_II "Lavan Talyn Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-256. "[Lavan Talyn Mk III](/w/Lavan_Talyn_Mk_III "Lavan Talyn Mk III")" Missing GripType
-257. "[Lavan Talyn Mk III](/w/Lavan_Talyn_Mk_III "Lavan Talyn Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-258. "[Lavan Talyn Mk IV](/w/Lavan_Talyn_Mk_IV?action=edit&redlink=1 "Lavan Talyn Mk IV (page does not exist)")" Missing GripType
-259. "[Lavan Talyn Mk IV](/w/Lavan_Talyn_Mk_IV?action=edit&redlink=1 "Lavan Talyn Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-260. "[Lavan Vort Mk I](/w/Lavan_Vort_Mk_I "Lavan Vort Mk I")" Missing GripType
-261. "[Lavan Vort Mk I](/w/Lavan_Vort_Mk_I "Lavan Vort Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-262. "[Lavan Vort Mk II](/w/Lavan_Vort_Mk_II "Lavan Vort Mk II")" Missing GripType
-263. "[Lavan Vort Mk II](/w/Lavan_Vort_Mk_II "Lavan Vort Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-264. "[Lavan Vort Mk III](/w/Lavan_Vort_Mk_III "Lavan Vort Mk III")" Missing GripType
-265. "[Lavan Vort Mk III](/w/Lavan_Vort_Mk_III "Lavan Vort Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-266. "[Lavan Vort Mk IV](/w/Lavan_Vort_Mk_IV?action=edit&redlink=1 "Lavan Vort Mk IV (page does not exist)")" Missing GripType
-267. "[Lavan Vort Mk IV](/w/Lavan_Vort_Mk_IV?action=edit&redlink=1 "Lavan Vort Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-268. "[Lega Prism](/w/Lega_Prism "Lega Prism")" AmmoPickup must be a value greater than or equal to 0
-269. "[Lega Prism](/w/Lega_Prism "Lega Prism")" Missing GripType
-270. "[Lob Blobs](/w/Lob_Blobs "Lob Blobs")" AmmoPickup must be a value greater than or equal to 0
-271. "[Lob Blobs](/w/Lob_Blobs "Lob Blobs")" Missing GripType
-272. "[Lob Blobs](/w/Lob_Blobs "Lob Blobs")" Missing InternalName
-273. "[Lob Blobs](/w/Lob_Blobs "Lob Blobs")" Missing reload time or reload time has to be above 0
-274. "[Mandonel](/w/Mandonel "Mandonel")" AmmoPickup must be a value greater than or equal to 0
-275. "[Mandonel (Atmosphere)](/w/Mandonel_(Atmosphere)?action=edit&redlink=1 "Mandonel (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Mandonel.png
-276. "[Mausolon](/w/Mausolon "Mausolon")" AmmoPickup must be a value greater than or equal to 0
-277. "[Mausolon (Atmosphere)](/w/Mausolon_(Atmosphere)?action=edit&redlink=1 "Mausolon (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Mausolon.png
-278. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-279. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-280. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Missing GripType
-281. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-282. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Magazine must be a value above 0
-283. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-284. "[Medjay Claws](/w/Medjay_Claws?action=edit&redlink=1 "Medjay Claws (page does not exist)")" Missing trigger type of weapon
-285. "[Milati](/w/Milati "Milati")" Missing GripType
-286. "[Milati](/w/Milati "Milati")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
-287. "[Milati Mk I](/w/Milati_Mk_I "Milati Mk I")" Missing GripType
-288. "[Milati Mk I](/w/Milati_Mk_I "Milati Mk I")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
-289. "[Milati Mk II](/w/Milati_Mk_II "Milati Mk II")" Missing GripType
-290. "[Milati Mk II](/w/Milati_Mk_II "Milati Mk II")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
-291. "[Milati Mk III](/w/Milati_Mk_III "Milati Mk III")" Missing GripType
-292. "[Milati Mk III](/w/Milati_Mk_III "Milati Mk III")" Image should be in the form of "WeaponName.png"; current value: OrdnanceMilati.png
-293. "[Mk1-Braton](/w/Mk1-Braton "Mk1-Braton")" Image should be in the form of "WeaponName.png"; current value: Braton.png
-294. "[Mk1-Furis](/w/Mk1-Furis "Mk1-Furis")" Image should be in the form of "WeaponName.png"; current value: Furis.png
-295. "[Mk1-Kunai](/w/Mk1-Kunai "Mk1-Kunai")" Image should be in the form of "WeaponName.png"; current value: Kunai.png
-296. "[Mk1-Paris](/w/Mk1-Paris "Mk1-Paris")" Image should be in the form of "WeaponName.png"; current value: Paris.png
-297. "[Mk1-Strun](/w/Mk1-Strun "Mk1-Strun")" Image should be in the form of "WeaponName.png"; current value: Strun.png
-298. "[Morgha](/w/Morgha "Morgha")" AmmoPickup must be a value greater than or equal to 0
-299. "[Morgha (Atmosphere)](/w/Morgha_(Atmosphere)?action=edit&redlink=1 "Morgha (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Morgha.png
-300. "[Mote Amp](/w/Mote_Amp "Mote Amp")" AmmoPickup must be a value greater than or equal to 0
-301. "[Mote Amp](/w/Mote_Amp "Mote Amp")" Missing GripType
-302. "[Multron](/w/Multron "Multron")" AmmoPickup must be a value greater than or equal to 0
-303. "[Multron](/w/Multron "Multron")" Missing GripType
-304. "[Noodletron](/w/Noodletron "Noodletron")" AmmoPickup must be a value greater than or equal to 0
-305. "[Noodletron](/w/Noodletron "Noodletron")" Missing GripType
-306. "[Noodletron](/w/Noodletron "Noodletron")" Missing InternalName
-307. "[Noodletron](/w/Noodletron "Noodletron")" Magazine must be a value above 0
-308. "[Noodletron](/w/Noodletron "Noodletron")" Missing reload time or reload time has to be above 0
-309. "[Orvius](/w/Orvius "Orvius")" Heavy attack must be greater than 0
-310. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-311. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-312. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Missing GripType
-313. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-314. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Magazine must be a value above 0
-315. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-316. "[Panzer Claws](/w/Panzer_Claws?action=edit&redlink=1 "Panzer Claws (page does not exist)")" Missing trigger type of weapon
-317. "[Parazon](/w/Parazon "Parazon")" AmmoMax must be a value greater than or equal to 0
-318. "[Parazon](/w/Parazon "Parazon")" AmmoPickup must be a value greater than or equal to 0
-319. "[Parazon](/w/Parazon "Parazon")" Missing GripType
-320. "[Parazon](/w/Parazon "Parazon")" Magazine must be a value above 0
-321. "[Parazon](/w/Parazon "Parazon")" Missing reload time or reload time has to be above 0
-322. "[Parazon](/w/Parazon "Parazon")" Missing trigger type of weapon
-323. "[Pathocyst](/w/Pathocyst "Pathocyst")" Heavy attack must be greater than 0
-324. "[Pencha Scaffold](/w/Pencha_Scaffold "Pencha Scaffold")" AmmoPickup must be a value greater than or equal to 0
-325. "[Pencha Scaffold](/w/Pencha_Scaffold "Pencha Scaffold")" Missing GripType
-326. "[Phaedra](/w/Phaedra "Phaedra")" AmmoPickup must be a value greater than or equal to 0
-327. "[Phaedra (Atmosphere)](/w/Phaedra_(Atmosphere)?action=edit&redlink=1 "Phaedra (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Phaedra.png
-328. "[Phahd Scaffold](/w/Phahd_Scaffold "Phahd Scaffold")" AmmoPickup must be a value greater than or equal to 0
-329. "[Phahd Scaffold](/w/Phahd_Scaffold "Phahd Scaffold")" Missing GripType
-330. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-331. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-332. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Missing GripType
-333. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-334. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Magazine must be a value above 0
-335. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-336. "[Pharaoh Claws](/w/Pharaoh_Claws?action=edit&redlink=1 "Pharaoh Claws (page does not exist)")" Missing trigger type of weapon
-337. "[Photor](/w/Photor "Photor")" Missing GripType
-338. "[Photor](/w/Photor "Photor")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-339. "[Photor Mk I](/w/Photor_Mk_I "Photor Mk I")" Missing GripType
-340. "[Photor Mk I](/w/Photor_Mk_I "Photor Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-341. "[Photor Mk II](/w/Photor_Mk_II "Photor Mk II")" Missing GripType
-342. "[Photor Mk II](/w/Photor_Mk_II "Photor Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-343. "[Photor Mk III](/w/Photor_Mk_III "Photor Mk III")" Missing GripType
-344. "[Photor Mk III](/w/Photor_Mk_III "Photor Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-345. "[Prime Laser Rifle](/w/Prime_Laser_Rifle "Prime Laser Rifle")" AmmoPickup must be a value greater than or equal to 0
-346. "[Prime Laser Rifle](/w/Prime_Laser_Rifle "Prime Laser Rifle")" Missing GripType
-347. "[Prisma Burst Laser](/w/Prisma_Burst_Laser "Prisma Burst Laser")" AmmoPickup must be a value greater than or equal to 0
-348. "[Prisma Burst Laser](/w/Prisma_Burst_Laser "Prisma Burst Laser")" Missing GripType
-349. "[Prisma Dual Decurions](/w/Prisma_Dual_Decurions "Prisma Dual Decurions")" AmmoPickup must be a value greater than or equal to 0
-350. "[Prisma Dual Decurions (Atmosphere)](/w/Prisma_Dual_Decurions_(Atmosphere)?action=edit&redlink=1 "Prisma Dual Decurions (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: PrismaDualDecurions.png
-351. "[Propa Scaffold](/w/Propa_Scaffold "Propa Scaffold")" AmmoPickup must be a value greater than or equal to 0
-352. "[Propa Scaffold](/w/Propa_Scaffold "Propa Scaffold")" Missing GripType
-353. "[Pugil](/w/Pugil "Pugil")" AmmoMax must be a value greater than or equal to 0
-354. "[Pugil](/w/Pugil "Pugil")" AmmoPickup must be a value greater than or equal to 0
-355. "[Pugil](/w/Pugil "Pugil")" Missing GripType
-356. "[Pugil](/w/Pugil "Pugil")" Missing InternalName
-357. "[Pugil](/w/Pugil "Pugil")" Magazine must be a value above 0
-358. "[Pugil](/w/Pugil "Pugil")" Missing reload time or reload time has to be above 0
-359. "[Pugil](/w/Pugil "Pugil")" Missing trigger type of weapon
-360. "[Pulsar](/w/Pulsar "Pulsar")" Missing GripType
-361. "[Pulsar](/w/Pulsar "Pulsar")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-362. "[Pulsar Mk I](/w/Pulsar_Mk_I "Pulsar Mk I")" Missing GripType
-363. "[Pulsar Mk I](/w/Pulsar_Mk_I "Pulsar Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-364. "[Pulsar Mk II](/w/Pulsar_Mk_II "Pulsar Mk II")" Missing GripType
-365. "[Pulsar Mk II](/w/Pulsar_Mk_II "Pulsar Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-366. "[Pulsar Mk III](/w/Pulsar_Mk_III "Pulsar Mk III")" Missing GripType
-367. "[Pulsar Mk III](/w/Pulsar_Mk_III "Pulsar Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-368. "[Rahn Prism](/w/Rahn_Prism "Rahn Prism")" AmmoPickup must be a value greater than or equal to 0
-369. "[Rahn Prism](/w/Rahn_Prism "Rahn Prism")" Missing GripType
-370. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-371. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-372. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Missing GripType
-373. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-374. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Magazine must be a value above 0
-375. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-376. "[Raksa Claws](/w/Raksa_Claws?action=edit&redlink=1 "Raksa Claws (page does not exist)")" Missing trigger type of weapon
-377. "[Rampart](/w/Rampart "Rampart")" AmmoPickup must be a value greater than or equal to 0
-378. "[Rampart](/w/Rampart "Rampart")" Disposition must be between 0.5-1.55; default should be 0.5
-379. "[Rampart](/w/Rampart "Rampart")" Missing GripType
-380. "[Rampart](/w/Rampart "Rampart")" Missing InternalName
-381. "[Rampart](/w/Rampart "Rampart")" Missing mastery rank unlock and mastery has to between 0 and 17 inclusive
-382. "[Raplak Prism](/w/Raplak_Prism "Raplak Prism")" AmmoPickup must be a value greater than or equal to 0
-383. "[Raplak Prism](/w/Raplak_Prism "Raplak Prism")" Missing GripType
-384. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Missing GripType
-385. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Image should be in the form of "WeaponName.png"; current value: Rattleguts.png
-386. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Magazine must be a value above 0
-387. "[Rattleguts (Primary)](/w/Rattleguts_(Primary) "Rattleguts (Primary)")" Missing reload time or reload time has to be above 0
-388. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Missing GripType
-389. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Rattleguts.png
-390. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Magazine must be a value above 0
-391. "[Rattleguts (Secondary)](/w/Rattleguts_(Secondary) "Rattleguts (Secondary)")" Missing reload time or reload time has to be above 0
-392. "[Razorflies](/w/Razorflies "Razorflies")" AmmoMax must be a value greater than or equal to 0
-393. "[Razorflies](/w/Razorflies "Razorflies")" AmmoPickup must be a value greater than or equal to 0
-394. "[Razorflies](/w/Razorflies "Razorflies")" Missing GripType
-395. "[Razorflies](/w/Razorflies "Razorflies")" Image should be in the form of "WeaponName.png"; current value: Razorfly.png
-396. "[Razorflies](/w/Razorflies "Razorflies")" Magazine must be a value above 0
-397. "[Razorflies](/w/Razorflies "Razorflies")" Missing reload time or reload time has to be above 0
-398. "[Razorflies](/w/Razorflies "Razorflies")" Missing trigger type of weapon
-399. "[Sagek Prime](/w/Sagek_Prime "Sagek Prime")" Missing GripType
-400. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-401. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-402. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Missing GripType
-403. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-404. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Magazine must be a value above 0
-405. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-406. "[Sahasa Claws](/w/Sahasa_Claws?action=edit&redlink=1 "Sahasa Claws (page does not exist)")" Missing trigger type of weapon
-407. "[Shraksun Scaffold](/w/Shraksun_Scaffold "Shraksun Scaffold")" AmmoPickup must be a value greater than or equal to 0
-408. "[Shraksun Scaffold](/w/Shraksun_Scaffold "Shraksun Scaffold")" Missing GripType
-409. "[Shwaak Prism](/w/Shwaak_Prism "Shwaak Prism")" AmmoPickup must be a value greater than or equal to 0
-410. "[Shwaak Prism](/w/Shwaak_Prism "Shwaak Prism")" Missing GripType
-411. "[Sirocco](/w/Sirocco "Sirocco")" AmmoPickup must be a value greater than or equal to 0
-412. "[Sirocco](/w/Sirocco "Sirocco")" Missing GripType
-413. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-414. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-415. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Missing GripType
-416. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-417. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Magazine must be a value above 0
-418. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-419. "[Sly Claws](/w/Sly_Claws?action=edit&redlink=1 "Sly Claws (page does not exist)")" Missing trigger type of weapon
-420. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" AmmoMax must be a value greater than or equal to 0
-421. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" AmmoPickup must be a value greater than or equal to 0
-422. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Missing GripType
-423. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-424. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Magazine must be a value above 0
-425. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Missing reload time or reload time has to be above 0
-426. "[Smeeta Claws](/w/Smeeta_Claws "Smeeta Claws")" Missing trigger type of weapon
-427. "[Soaktron](/w/Soaktron "Soaktron")" AmmoPickup must be a value greater than or equal to 0
-428. "[Soaktron](/w/Soaktron "Soaktron")" Missing GripType
-429. "[Soaktron](/w/Soaktron "Soaktron")" Missing InternalName
-430. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Missing GripType
-431. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Image should be in the form of "WeaponName.png"; current value: Sporelacer.png
-432. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Magazine must be a value above 0
-433. "[Sporelacer (Primary)](/w/Sporelacer_(Primary) "Sporelacer (Primary)")" Missing reload time or reload time has to be above 0
-434. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Missing GripType
-435. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Sporelacer.png
-436. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Magazine must be a value above 0
-437. "[Sporelacer (Secondary)](/w/Sporelacer_(Secondary) "Sporelacer (Secondary)")" Missing reload time or reload time has to be above 0
-438. "[Stinger](/w/Stinger "Stinger")" AmmoPickup must be a value greater than or equal to 0
-439. "[Stinger](/w/Stinger "Stinger")" Missing GripType
-440. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-441. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-442. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Missing GripType
-443. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-444. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Magazine must be a value above 0
-445. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-446. "[Sunika Claws](/w/Sunika_Claws?action=edit&redlink=1 "Sunika Claws (page does not exist)")" Missing trigger type of weapon
-447. "[Sweeper](/w/Sweeper "Sweeper")" AmmoPickup must be a value greater than or equal to 0
-448. "[Sweeper](/w/Sweeper "Sweeper")" Missing GripType
-449. "[Sweeper Prime](/w/Sweeper_Prime "Sweeper Prime")" AmmoPickup must be a value greater than or equal to 0
-450. "[Sweeper Prime](/w/Sweeper_Prime "Sweeper Prime")" Missing GripType
-451. "[Talyn](/w/Talyn "Talyn")" Missing GripType
-452. "[Talyn](/w/Talyn "Talyn")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-453. "[Talyn Mk I](/w/Talyn_Mk_I "Talyn Mk I")" Missing GripType
-454. "[Talyn Mk I](/w/Talyn_Mk_I "Talyn Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-455. "[Talyn Mk II](/w/Talyn_Mk_II "Talyn Mk II")" Missing GripType
-456. "[Talyn Mk II](/w/Talyn_Mk_II "Talyn Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-457. "[Talyn Mk III](/w/Talyn_Mk_III "Talyn Mk III")" Missing GripType
-458. "[Talyn Mk III](/w/Talyn_Mk_III "Talyn Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-459. "[Tazicor](/w/Tazicor "Tazicor")" AmmoPickup must be a value greater than or equal to 0
-460. "[Tazicor](/w/Tazicor "Tazicor")" Missing GripType
-461. "[Thermian RPG](/w/Thermian_RPG "Thermian RPG")" Disposition must be between 0.5-1.55; default should be 0.5
-462. "[Thermian RPG](/w/Thermian_RPG "Thermian RPG")" Missing GripType
-463. "[Thermian RPG](/w/Thermian_RPG "Thermian RPG")" Missing mastery rank unlock and mastery has to between 0 and 17 inclusive
-464. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Missing GripType
-465. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Image should be in the form of "WeaponName.png"; current value: Tombfinger.png
-466. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Magazine must be a value above 0
-467. "[Tombfinger (Primary)](/w/Tombfinger_(Primary) "Tombfinger (Primary)")" Missing reload time or reload time has to be above 0
-468. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Missing GripType
-469. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Tombfinger.png
-470. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Magazine must be a value above 0
-471. "[Tombfinger (Secondary)](/w/Tombfinger_(Secondary) "Tombfinger (Secondary)")" Missing reload time or reload time has to be above 0
-472. "[Tunguska Cannon](/w/Tunguska_Cannon "Tunguska Cannon")" Missing GripType
-473. "[Tycho Seeker](/w/Tycho_Seeker "Tycho Seeker")" Missing GripType
-474. "[Tycho Seeker](/w/Tycho_Seeker "Tycho Seeker")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
-475. "[Tycho Seeker Mk I](/w/Tycho_Seeker_Mk_I "Tycho Seeker Mk I")" Missing GripType
-476. "[Tycho Seeker Mk I](/w/Tycho_Seeker_Mk_I "Tycho Seeker Mk I")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
-477. "[Tycho Seeker Mk II](/w/Tycho_Seeker_Mk_II "Tycho Seeker Mk II")" Missing GripType
-478. "[Tycho Seeker Mk II](/w/Tycho_Seeker_Mk_II "Tycho Seeker Mk II")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
-479. "[Tycho Seeker Mk III](/w/Tycho_Seeker_Mk_III "Tycho Seeker Mk III")" Missing GripType
-480. "[Tycho Seeker Mk III](/w/Tycho_Seeker_Mk_III "Tycho Seeker Mk III")" Image should be in the form of "WeaponName.png"; current value: OrdnanceTychoSeeker.png
-481. "[Unarmed](/w/Unarmed "Unarmed")" AmmoMax must be a value greater than or equal to 0
-482. "[Unarmed](/w/Unarmed "Unarmed")" AmmoPickup must be a value greater than or equal to 0
-483. "[Unarmed](/w/Unarmed "Unarmed")" Missing GripType
-484. "[Unarmed](/w/Unarmed "Unarmed")" Image should be in the form of "WeaponName.png"; current value: Blank.png
-485. "[Unarmed](/w/Unarmed "Unarmed")" Missing InternalName
-486. "[Unarmed](/w/Unarmed "Unarmed")" Magazine must be a value above 0
-487. "[Unarmed](/w/Unarmed "Unarmed")" Missing reload time or reload time has to be above 0
-488. "[Unarmed](/w/Unarmed "Unarmed")" Missing trigger type of weapon
-489. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-490. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-491. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Missing GripType
-492. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-493. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Magazine must be a value above 0
-494. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-495. "[Vasca Claws](/w/Vasca_Claws?action=edit&redlink=1 "Vasca Claws (page does not exist)")" Missing trigger type of weapon
-496. "[Velocitus](/w/Velocitus "Velocitus")" AmmoPickup must be a value greater than or equal to 0
-497. "[Velocitus (Atmosphere)](/w/Velocitus_(Atmosphere)?action=edit&redlink=1 "Velocitus (Atmosphere) (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: Velocitus.png
-498. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-499. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-500. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Missing GripType
-501. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-502. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Magazine must be a value above 0
-503. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-504. "[Venari Claws](/w/Venari_Claws?action=edit&redlink=1 "Venari Claws (page does not exist)")" Missing trigger type of weapon
-505. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-506. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-507. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Missing GripType
-508. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-509. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Magazine must be a value above 0
-510. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-511. "[Venari Prime Claws](/w/Venari_Prime_Claws?action=edit&redlink=1 "Venari Prime Claws (page does not exist)")" Missing trigger type of weapon
-512. "[Verglas](/w/Verglas "Verglas")" AmmoPickup must be a value greater than or equal to 0
-513. "[Verglas](/w/Verglas "Verglas")" Missing GripType
-514. "[Verglas Prime](/w/Verglas_Prime "Verglas Prime")" AmmoPickup must be a value greater than or equal to 0
-515. "[Verglas Prime](/w/Verglas_Prime "Verglas Prime")" Missing GripType
-516. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Missing GripType
-517. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Image should be in the form of "WeaponName.png"; current value: Vermisplicer.png
-518. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Magazine must be a value above 0
-519. "[Vermisplicer (Primary)](/w/Vermisplicer_(Primary) "Vermisplicer (Primary)")" Missing reload time or reload time has to be above 0
-520. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Missing GripType
-521. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Image should be in the form of "WeaponName.png"; current value: Vermisplicer.png
-522. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Magazine must be a value above 0
-523. "[Vermisplicer (Secondary)](/w/Vermisplicer_(Secondary) "Vermisplicer (Secondary)")" Missing reload time or reload time has to be above 0
-524. "[Vidar Apoc Mk I](/w/Vidar_Apoc_Mk_I "Vidar Apoc Mk I")" Missing GripType
-525. "[Vidar Apoc Mk I](/w/Vidar_Apoc_Mk_I "Vidar Apoc Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-526. "[Vidar Apoc Mk II](/w/Vidar_Apoc_Mk_II "Vidar Apoc Mk II")" Missing GripType
-527. "[Vidar Apoc Mk II](/w/Vidar_Apoc_Mk_II "Vidar Apoc Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-528. "[Vidar Apoc Mk III](/w/Vidar_Apoc_Mk_III "Vidar Apoc Mk III")" Missing GripType
-529. "[Vidar Apoc Mk III](/w/Vidar_Apoc_Mk_III "Vidar Apoc Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-530. "[Vidar Apoc Mk IV](/w/Vidar_Apoc_Mk_IV?action=edit&redlink=1 "Vidar Apoc Mk IV (page does not exist)")" Missing GripType
-531. "[Vidar Apoc Mk IV](/w/Vidar_Apoc_Mk_IV?action=edit&redlink=1 "Vidar Apoc Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-532. "[Vidar Carcinnox Mk I](/w/Vidar_Carcinnox_Mk_I "Vidar Carcinnox Mk I")" Missing GripType
-533. "[Vidar Carcinnox Mk I](/w/Vidar_Carcinnox_Mk_I "Vidar Carcinnox Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-534. "[Vidar Carcinnox Mk II](/w/Vidar_Carcinnox_Mk_II "Vidar Carcinnox Mk II")" Missing GripType
-535. "[Vidar Carcinnox Mk II](/w/Vidar_Carcinnox_Mk_II "Vidar Carcinnox Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-536. "[Vidar Carcinnox Mk III](/w/Vidar_Carcinnox_Mk_III "Vidar Carcinnox Mk III")" Missing GripType
-537. "[Vidar Carcinnox Mk III](/w/Vidar_Carcinnox_Mk_III "Vidar Carcinnox Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-538. "[Vidar Carcinnox Mk IV](/w/Vidar_Carcinnox_Mk_IV?action=edit&redlink=1 "Vidar Carcinnox Mk IV (page does not exist)")" Missing GripType
-539. "[Vidar Carcinnox Mk IV](/w/Vidar_Carcinnox_Mk_IV?action=edit&redlink=1 "Vidar Carcinnox Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-540. "[Vidar Cryophon Mk I](/w/Vidar_Cryophon_Mk_I "Vidar Cryophon Mk I")" Missing GripType
-541. "[Vidar Cryophon Mk I](/w/Vidar_Cryophon_Mk_I "Vidar Cryophon Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-542. "[Vidar Cryophon Mk II](/w/Vidar_Cryophon_Mk_II "Vidar Cryophon Mk II")" Missing GripType
-543. "[Vidar Cryophon Mk II](/w/Vidar_Cryophon_Mk_II "Vidar Cryophon Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-544. "[Vidar Cryophon Mk III](/w/Vidar_Cryophon_Mk_III "Vidar Cryophon Mk III")" Missing GripType
-545. "[Vidar Cryophon Mk III](/w/Vidar_Cryophon_Mk_III "Vidar Cryophon Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-546. "[Vidar Cryophon Mk IV](/w/Vidar_Cryophon_Mk_IV?action=edit&redlink=1 "Vidar Cryophon Mk IV (page does not exist)")" Missing GripType
-547. "[Vidar Cryophon Mk IV](/w/Vidar_Cryophon_Mk_IV?action=edit&redlink=1 "Vidar Cryophon Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-548. "[Vidar Glazio Mk I](/w/Vidar_Glazio_Mk_I "Vidar Glazio Mk I")" Missing GripType
-549. "[Vidar Glazio Mk I](/w/Vidar_Glazio_Mk_I "Vidar Glazio Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-550. "[Vidar Glazio Mk II](/w/Vidar_Glazio_Mk_II "Vidar Glazio Mk II")" Missing GripType
-551. "[Vidar Glazio Mk II](/w/Vidar_Glazio_Mk_II "Vidar Glazio Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-552. "[Vidar Glazio Mk III](/w/Vidar_Glazio_Mk_III "Vidar Glazio Mk III")" Missing GripType
-553. "[Vidar Glazio Mk III](/w/Vidar_Glazio_Mk_III "Vidar Glazio Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-554. "[Vidar Glazio Mk IV](/w/Vidar_Glazio_Mk_IV?action=edit&redlink=1 "Vidar Glazio Mk IV (page does not exist)")" Missing GripType
-555. "[Vidar Glazio Mk IV](/w/Vidar_Glazio_Mk_IV?action=edit&redlink=1 "Vidar Glazio Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-556. "[Vidar Laith Mk I](/w/Vidar_Laith_Mk_I "Vidar Laith Mk I")" Missing GripType
-557. "[Vidar Laith Mk I](/w/Vidar_Laith_Mk_I "Vidar Laith Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-558. "[Vidar Laith Mk II](/w/Vidar_Laith_Mk_II "Vidar Laith Mk II")" Missing GripType
-559. "[Vidar Laith Mk II](/w/Vidar_Laith_Mk_II "Vidar Laith Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-560. "[Vidar Laith Mk III](/w/Vidar_Laith_Mk_III "Vidar Laith Mk III")" Missing GripType
-561. "[Vidar Laith Mk III](/w/Vidar_Laith_Mk_III "Vidar Laith Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-562. "[Vidar Laith Mk IV](/w/Vidar_Laith_Mk_IV?action=edit&redlink=1 "Vidar Laith Mk IV (page does not exist)")" Missing GripType
-563. "[Vidar Laith Mk IV](/w/Vidar_Laith_Mk_IV?action=edit&redlink=1 "Vidar Laith Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-564. "[Vidar Photor Mk I](/w/Vidar_Photor_Mk_I "Vidar Photor Mk I")" Missing GripType
-565. "[Vidar Photor Mk I](/w/Vidar_Photor_Mk_I "Vidar Photor Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-566. "[Vidar Photor Mk II](/w/Vidar_Photor_Mk_II "Vidar Photor Mk II")" Missing GripType
-567. "[Vidar Photor Mk II](/w/Vidar_Photor_Mk_II "Vidar Photor Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-568. "[Vidar Photor Mk III](/w/Vidar_Photor_Mk_III "Vidar Photor Mk III")" Missing GripType
-569. "[Vidar Photor Mk III](/w/Vidar_Photor_Mk_III "Vidar Photor Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-570. "[Vidar Photor Mk IV](/w/Vidar_Photor_Mk_IV?action=edit&redlink=1 "Vidar Photor Mk IV (page does not exist)")" Missing GripType
-571. "[Vidar Photor Mk IV](/w/Vidar_Photor_Mk_IV?action=edit&redlink=1 "Vidar Photor Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-572. "[Vidar Pulsar Mk I](/w/Vidar_Pulsar_Mk_I "Vidar Pulsar Mk I")" Missing GripType
-573. "[Vidar Pulsar Mk I](/w/Vidar_Pulsar_Mk_I "Vidar Pulsar Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-574. "[Vidar Pulsar Mk II](/w/Vidar_Pulsar_Mk_II "Vidar Pulsar Mk II")" Missing GripType
-575. "[Vidar Pulsar Mk II](/w/Vidar_Pulsar_Mk_II "Vidar Pulsar Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-576. "[Vidar Pulsar Mk III](/w/Vidar_Pulsar_Mk_III "Vidar Pulsar Mk III")" Missing GripType
-577. "[Vidar Pulsar Mk III](/w/Vidar_Pulsar_Mk_III "Vidar Pulsar Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-578. "[Vidar Pulsar Mk IV](/w/Vidar_Pulsar_Mk_IV?action=edit&redlink=1 "Vidar Pulsar Mk IV (page does not exist)")" Missing GripType
-579. "[Vidar Pulsar Mk IV](/w/Vidar_Pulsar_Mk_IV?action=edit&redlink=1 "Vidar Pulsar Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-580. "[Vidar Talyn Mk I](/w/Vidar_Talyn_Mk_I "Vidar Talyn Mk I")" Missing GripType
-581. "[Vidar Talyn Mk I](/w/Vidar_Talyn_Mk_I "Vidar Talyn Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-582. "[Vidar Talyn Mk II](/w/Vidar_Talyn_Mk_II "Vidar Talyn Mk II")" Missing GripType
-583. "[Vidar Talyn Mk II](/w/Vidar_Talyn_Mk_II "Vidar Talyn Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-584. "[Vidar Talyn Mk III](/w/Vidar_Talyn_Mk_III "Vidar Talyn Mk III")" Missing GripType
-585. "[Vidar Talyn Mk III](/w/Vidar_Talyn_Mk_III "Vidar Talyn Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-586. "[Vidar Talyn Mk IV](/w/Vidar_Talyn_Mk_IV?action=edit&redlink=1 "Vidar Talyn Mk IV (page does not exist)")" Missing GripType
-587. "[Vidar Talyn Mk IV](/w/Vidar_Talyn_Mk_IV?action=edit&redlink=1 "Vidar Talyn Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-588. "[Vidar Vort Mk I](/w/Vidar_Vort_Mk_I "Vidar Vort Mk I")" Missing GripType
-589. "[Vidar Vort Mk I](/w/Vidar_Vort_Mk_I "Vidar Vort Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-590. "[Vidar Vort Mk II](/w/Vidar_Vort_Mk_II "Vidar Vort Mk II")" Missing GripType
-591. "[Vidar Vort Mk II](/w/Vidar_Vort_Mk_II "Vidar Vort Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-592. "[Vidar Vort Mk III](/w/Vidar_Vort_Mk_III "Vidar Vort Mk III")" Missing GripType
-593. "[Vidar Vort Mk III](/w/Vidar_Vort_Mk_III "Vidar Vort Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-594. "[Vidar Vort Mk IV](/w/Vidar_Vort_Mk_IV?action=edit&redlink=1 "Vidar Vort Mk IV (page does not exist)")" Missing GripType
-595. "[Vidar Vort Mk IV](/w/Vidar_Vort_Mk_IV?action=edit&redlink=1 "Vidar Vort Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-596. "[Vinquibus (Melee)](/w/Vinquibus_(Melee) "Vinquibus (Melee)")" Block angle must be a value between 0 exclusive and 100 inclusive
-597. "[Vinquibus (Primary)](/w/Vinquibus_(Primary) "Vinquibus (Primary)")" Image should be in the form of "WeaponName.png"; current value: Vinquibus.png
-598. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" AmmoMax must be a value greater than or equal to 0
-599. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" AmmoPickup must be a value greater than or equal to 0
-600. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Missing GripType
-601. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: BeastClaws.png
-602. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Magazine must be a value above 0
-603. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Missing reload time or reload time has to be above 0
-604. "[Vizier Claws](/w/Vizier_Claws?action=edit&redlink=1 "Vizier Claws (page does not exist)")" Missing trigger type of weapon
-605. "[Vondar](/w/Vondar "Vondar")" Missing GripType
-606. "[Vort](/w/Vort "Vort")" Missing GripType
-607. "[Vort](/w/Vort "Vort")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-608. "[Vort Mk I](/w/Vort_Mk_I "Vort Mk I")" Missing GripType
-609. "[Vort Mk I](/w/Vort_Mk_I "Vort Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-610. "[Vort Mk II](/w/Vort_Mk_II "Vort Mk II")" Missing GripType
-611. "[Vort Mk II](/w/Vort_Mk_II "Vort Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-612. "[Vort Mk III](/w/Vort_Mk_III "Vort Mk III")" Missing GripType
-613. "[Vort Mk III](/w/Vort_Mk_III "Vort Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-614. "[Vulcax](/w/Vulcax "Vulcax")" AmmoPickup must be a value greater than or equal to 0
-615. "[Vulcax](/w/Vulcax "Vulcax")" Missing GripType
-616. "[Vulklok](/w/Vulklok "Vulklok")" AmmoPickup must be a value greater than or equal to 0
-617. "[Vulklok](/w/Vulklok "Vulklok")" Missing GripType
-618. "[Xoris](/w/Xoris "Xoris")" Heavy attack must be greater than 0
-619. "[Zetki Apoc Mk I](/w/Zetki_Apoc_Mk_I "Zetki Apoc Mk I")" Missing GripType
-620. "[Zetki Apoc Mk I](/w/Zetki_Apoc_Mk_I "Zetki Apoc Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-621. "[Zetki Apoc Mk II](/w/Zetki_Apoc_Mk_II "Zetki Apoc Mk II")" Missing GripType
-622. "[Zetki Apoc Mk II](/w/Zetki_Apoc_Mk_II "Zetki Apoc Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-623. "[Zetki Apoc Mk III](/w/Zetki_Apoc_Mk_III "Zetki Apoc Mk III")" Missing GripType
-624. "[Zetki Apoc Mk III](/w/Zetki_Apoc_Mk_III "Zetki Apoc Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-625. "[Zetki Apoc Mk IV](/w/Zetki_Apoc_Mk_IV?action=edit&redlink=1 "Zetki Apoc Mk IV (page does not exist)")" Missing GripType
-626. "[Zetki Apoc Mk IV](/w/Zetki_Apoc_Mk_IV?action=edit&redlink=1 "Zetki Apoc Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretApoc.png
-627. "[Zetki Carcinnox Mk I](/w/Zetki_Carcinnox_Mk_I "Zetki Carcinnox Mk I")" Missing GripType
-628. "[Zetki Carcinnox Mk I](/w/Zetki_Carcinnox_Mk_I "Zetki Carcinnox Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-629. "[Zetki Carcinnox Mk II](/w/Zetki_Carcinnox_Mk_II "Zetki Carcinnox Mk II")" Missing GripType
-630. "[Zetki Carcinnox Mk II](/w/Zetki_Carcinnox_Mk_II "Zetki Carcinnox Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-631. "[Zetki Carcinnox Mk III](/w/Zetki_Carcinnox_Mk_III "Zetki Carcinnox Mk III")" Missing GripType
-632. "[Zetki Carcinnox Mk III](/w/Zetki_Carcinnox_Mk_III "Zetki Carcinnox Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-633. "[Zetki Carcinnox Mk IV](/w/Zetki_Carcinnox_Mk_IV?action=edit&redlink=1 "Zetki Carcinnox Mk IV (page does not exist)")" Missing GripType
-634. "[Zetki Carcinnox Mk IV](/w/Zetki_Carcinnox_Mk_IV?action=edit&redlink=1 "Zetki Carcinnox Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCarcinnox.png
-635. "[Zetki Cryophon Mk I](/w/Zetki_Cryophon_Mk_I "Zetki Cryophon Mk I")" Missing GripType
-636. "[Zetki Cryophon Mk I](/w/Zetki_Cryophon_Mk_I "Zetki Cryophon Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-637. "[Zetki Cryophon Mk II](/w/Zetki_Cryophon_Mk_II "Zetki Cryophon Mk II")" Missing GripType
-638. "[Zetki Cryophon Mk II](/w/Zetki_Cryophon_Mk_II "Zetki Cryophon Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-639. "[Zetki Cryophon Mk III](/w/Zetki_Cryophon_Mk_III "Zetki Cryophon Mk III")" Missing GripType
-640. "[Zetki Cryophon Mk III](/w/Zetki_Cryophon_Mk_III "Zetki Cryophon Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-641. "[Zetki Cryophon Mk IV](/w/Zetki_Cryophon_Mk_IV?action=edit&redlink=1 "Zetki Cryophon Mk IV (page does not exist)")" Missing GripType
-642. "[Zetki Cryophon Mk IV](/w/Zetki_Cryophon_Mk_IV?action=edit&redlink=1 "Zetki Cryophon Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretCryophon.png
-643. "[Zetki Glazio Mk I](/w/Zetki_Glazio_Mk_I "Zetki Glazio Mk I")" Missing GripType
-644. "[Zetki Glazio Mk I](/w/Zetki_Glazio_Mk_I "Zetki Glazio Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-645. "[Zetki Glazio Mk II](/w/Zetki_Glazio_Mk_II "Zetki Glazio Mk II")" Missing GripType
-646. "[Zetki Glazio Mk II](/w/Zetki_Glazio_Mk_II "Zetki Glazio Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-647. "[Zetki Glazio Mk III](/w/Zetki_Glazio_Mk_III "Zetki Glazio Mk III")" Missing GripType
-648. "[Zetki Glazio Mk III](/w/Zetki_Glazio_Mk_III "Zetki Glazio Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-649. "[Zetki Glazio Mk IV](/w/Zetki_Glazio_Mk_IV?action=edit&redlink=1 "Zetki Glazio Mk IV (page does not exist)")" Missing GripType
-650. "[Zetki Glazio Mk IV](/w/Zetki_Glazio_Mk_IV?action=edit&redlink=1 "Zetki Glazio Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretGlazio.png
-651. "[Zetki Laith Mk I](/w/Zetki_Laith_Mk_I "Zetki Laith Mk I")" Missing GripType
-652. "[Zetki Laith Mk I](/w/Zetki_Laith_Mk_I "Zetki Laith Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-653. "[Zetki Laith Mk II](/w/Zetki_Laith_Mk_II "Zetki Laith Mk II")" Missing GripType
-654. "[Zetki Laith Mk II](/w/Zetki_Laith_Mk_II "Zetki Laith Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-655. "[Zetki Laith Mk III](/w/Zetki_Laith_Mk_III "Zetki Laith Mk III")" Missing GripType
-656. "[Zetki Laith Mk III](/w/Zetki_Laith_Mk_III "Zetki Laith Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-657. "[Zetki Laith Mk IV](/w/Zetki_Laith_Mk_IV?action=edit&redlink=1 "Zetki Laith Mk IV (page does not exist)")" Missing GripType
-658. "[Zetki Laith Mk IV](/w/Zetki_Laith_Mk_IV?action=edit&redlink=1 "Zetki Laith Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretLaith.png
-659. "[Zetki Photor Mk I](/w/Zetki_Photor_Mk_I "Zetki Photor Mk I")" Missing GripType
-660. "[Zetki Photor Mk I](/w/Zetki_Photor_Mk_I "Zetki Photor Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-661. "[Zetki Photor Mk II](/w/Zetki_Photor_Mk_II "Zetki Photor Mk II")" Missing GripType
-662. "[Zetki Photor Mk II](/w/Zetki_Photor_Mk_II "Zetki Photor Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-663. "[Zetki Photor Mk III](/w/Zetki_Photor_Mk_III "Zetki Photor Mk III")" Missing GripType
-664. "[Zetki Photor Mk III](/w/Zetki_Photor_Mk_III "Zetki Photor Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-665. "[Zetki Photor Mk IV](/w/Zetki_Photor_Mk_IV?action=edit&redlink=1 "Zetki Photor Mk IV (page does not exist)")" Missing GripType
-666. "[Zetki Photor Mk IV](/w/Zetki_Photor_Mk_IV?action=edit&redlink=1 "Zetki Photor Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPhotor.png
-667. "[Zetki Pulsar Mk I](/w/Zetki_Pulsar_Mk_I "Zetki Pulsar Mk I")" Missing GripType
-668. "[Zetki Pulsar Mk I](/w/Zetki_Pulsar_Mk_I "Zetki Pulsar Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-669. "[Zetki Pulsar Mk II](/w/Zetki_Pulsar_Mk_II "Zetki Pulsar Mk II")" Missing GripType
-670. "[Zetki Pulsar Mk II](/w/Zetki_Pulsar_Mk_II "Zetki Pulsar Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-671. "[Zetki Pulsar Mk III](/w/Zetki_Pulsar_Mk_III "Zetki Pulsar Mk III")" Missing GripType
-672. "[Zetki Pulsar Mk III](/w/Zetki_Pulsar_Mk_III "Zetki Pulsar Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-673. "[Zetki Pulsar Mk IV](/w/Zetki_Pulsar_Mk_IV?action=edit&redlink=1 "Zetki Pulsar Mk IV (page does not exist)")" Missing GripType
-674. "[Zetki Pulsar Mk IV](/w/Zetki_Pulsar_Mk_IV?action=edit&redlink=1 "Zetki Pulsar Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretPulsar.png
-675. "[Zetki Talyn Mk I](/w/Zetki_Talyn_Mk_I "Zetki Talyn Mk I")" Missing GripType
-676. "[Zetki Talyn Mk I](/w/Zetki_Talyn_Mk_I "Zetki Talyn Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-677. "[Zetki Talyn Mk II](/w/Zetki_Talyn_Mk_II "Zetki Talyn Mk II")" Missing GripType
-678. "[Zetki Talyn Mk II](/w/Zetki_Talyn_Mk_II "Zetki Talyn Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-679. "[Zetki Talyn Mk III](/w/Zetki_Talyn_Mk_III "Zetki Talyn Mk III")" Missing GripType
-680. "[Zetki Talyn Mk III](/w/Zetki_Talyn_Mk_III "Zetki Talyn Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-681. "[Zetki Talyn Mk IV](/w/Zetki_Talyn_Mk_IV?action=edit&redlink=1 "Zetki Talyn Mk IV (page does not exist)")" Missing GripType
-682. "[Zetki Talyn Mk IV](/w/Zetki_Talyn_Mk_IV?action=edit&redlink=1 "Zetki Talyn Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretTalyn.png
-683. "[Zetki Vort Mk I](/w/Zetki_Vort_Mk_I "Zetki Vort Mk I")" Missing GripType
-684. "[Zetki Vort Mk I](/w/Zetki_Vort_Mk_I "Zetki Vort Mk I")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-685. "[Zetki Vort Mk II](/w/Zetki_Vort_Mk_II "Zetki Vort Mk II")" Missing GripType
-686. "[Zetki Vort Mk II](/w/Zetki_Vort_Mk_II "Zetki Vort Mk II")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-687. "[Zetki Vort Mk III](/w/Zetki_Vort_Mk_III "Zetki Vort Mk III")" Missing GripType
-688. "[Zetki Vort Mk III](/w/Zetki_Vort_Mk_III "Zetki Vort Mk III")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
-689. "[Zetki Vort Mk IV](/w/Zetki_Vort_Mk_IV?action=edit&redlink=1 "Zetki Vort Mk IV (page does not exist)")" Missing GripType
-690. "[Zetki Vort Mk IV](/w/Zetki_Vort_Mk_IV?action=edit&redlink=1 "Zetki Vort Mk IV (page does not exist)")" Image should be in the form of "WeaponName.png"; current value: TurretVort.png
+1. "[Dabormu](/w/Dabormu "Dabormu")" Missing Stance Polarity
+2. "[Sagek Prime](/w/Sagek_Prime "Sagek Prime")" Missing GripType
+3. "[Vinquibus (Melee)](/w/Vinquibus_(Melee) "Vinquibus (Melee)")" Block angle must be a value between 0 exclusive and 100 inclusive
+4. "[Vondar](/w/Vondar "Vondar")" Missing GripType
 
 ## Weapon Data
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-16 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-17 "Edit Section using Source Editor:
 Weapon Data")]
 
 ## References
 
-[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-17 "Edit Section using Source Editor:
+[[edit](/w/Module:Weapons/data/doc?action=edit&section=T-18 "Edit Section using Source Editor:
 References")]
 
 1. [↑](#cite_ref-1) As of [Hotfix 32.0.12](/w/Update_32#Hotfix_32.0.12 "Update 32") (2022-10-12), this may not be accurate (last checked 2022-11-01 and first noticed a weapon data schema change ~2 months ago). This key is absent on most weapons and if it is present, then equivalent data is under `UpgradeType` key like for [![](/images/thumb/TatsuPrime.png/32px-TatsuPrime.png?7a830)](/w/Tatsu_Prime "Tatsu Prime") [Tatsu Prime](/w/Tatsu_Prime "Tatsu Prime") (see script tag with id "\_\_NEXT\_DATA\_\_" under HTML source on <https://overframe.gg/build/new/5979/tatsu-prime/>). Treat this information as speculation however.
@@ -1502,6 +897,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Grineer" },
+		UniqueTrait = { Description = "Blocking absorbs up to 4 hits of Elemental Damage, and applies 17.5% of that Damage to the next attack" },
 		Users = { "Tyl Regor", "Gorth" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
@@ -1933,6 +1329,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.15,
 		Traits = { "Corpus" },
+		UniqueTrait = { Description = "Melee Kills grant the next Slam Attack +250% Damage and +2m Range, stacking up to 5x. Slam Attacks apply Electricity Status Effect.", Name = "Slam Capacitor" },
 		Users = { "Amalgam Arca Heqet" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 1 
@@ -1952,9 +1349,11 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Heavy Attack Glaive",
+				BonusShare = { ConditionOverload = 0.3333 },
+				CountsAsHeavy = true,
 				CritChance = 0.32,
 				CritMultiplier = 2.4,
-				Damage = { Impact = 40, Slash = 160 },
+				Damage = { Impact = 120, Slash = 480 },
 				FireRate = 0.8,
 				IsSilent = true,
 				ShotSpeed = 75,
@@ -1967,7 +1366,7 @@ return {
 				AttackParentIndex = 2,
 				CritChance = 0.32,
 				CritMultiplier = 2.4,
-				Damage = { Impact = 20, Slash = 80 },
+				Damage = { Impact = 60, Slash = 240 },
 				Falloff = { EndRange = 3, Reduction = 0.4, StartRange = 0 },
 				FireRate = 0.8,
 				IsSilent = true,
@@ -2030,6 +1429,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Duviri" },
+		UniqueTrait = { Description = "Heavy Attack shoots a glaive that ricochets once" },
 		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -2049,11 +1449,13 @@ return {
 				AttackIndex = 2,
 				AttackName = "First Heavy Attack - Toxic Spines",
 				ChargeTime = 0.49,
+				CountsAsHeavy = true,
 				CritChance = 0.09,
 				CritMultiplier = 1.7,
 				Damage = { Impact = 17.5, Puncture = 27.5, Slash = 57.5, Toxin = 72.5 },
 				FireRate = 2,
 				IsSilent = true,
+				Lifetime = 1.5,
 				Multishot = 18,
 				PunchThrough = 1.3,
 				Range = 35,
@@ -2066,11 +1468,13 @@ return {
 				AttackIndex = 3,
 				AttackName = "Second Heavy Attack - Toxic Spines",
 				ChargeTime = 0.49,
+				CountsAsHeavy = true,
 				CritChance = 0.09,
 				CritMultiplier = 1.7,
 				Damage = { Impact = 35, Puncture = 55, Slash = 115, Toxin = 145 },
 				FireRate = 2,
 				IsSilent = true,
+				Lifetime = 1.5,
 				Multishot = 9,
 				PunchThrough = 1.3,
 				Range = 35,
@@ -2135,6 +1539,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Infested" },
+		UniqueTrait = { Description = "Heavy Attack launches projectiles dealing Toxin Damage" },
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
 	},
@@ -2273,6 +1678,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Duviri" },
+		UniqueTrait = { Description = "Melee attacks while Blocking release a shockwave dealing 85 Heat Damage in a 10m radius, staggering enemies" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -2557,6 +1963,7 @@ return {
 		Slot = "Melee",
 		StancePolarity = "Unairu",
 		SweepRadius = 0.25,
+		UniqueTrait = { Description = "Interact with fallen enemies to extract a Health Orb from organic enemies, or Energy Orb from robotic enemies" },
 		Users = { "Grineer Queens" },
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
@@ -2871,6 +2278,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.2,
 		Traits = { "Infested" },
+		UniqueTrait = { Description = "Heavy attacks throw a wave of bile that applies Corrosive Damage." },
 		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -2962,6 +2370,7 @@ return {
 		Mastery = 3,
 		MaxRank = 30,
 		MeleeRange = 1.8,
+		MovementSpeed = 0.1,
 		Name = "Ceramic Dagger",
 		Polarities = { "Madurai" },
 		SellPrice = 5000,
@@ -2988,12 +2397,14 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 3,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Impact = 33, Puncture = 39, Slash = 52, Toxin = 77 },
 				FireRate = 1,
 				IsSilent = true,
-				Range = 34,
+				MaxActive = 1,
+				Range = 26,
 				ShotSpeed = 35,
 				ShotType = "Thrown",
 				StatusChance = 0.33 
@@ -3009,6 +2420,7 @@ return {
 				FireRate = 1,
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.3 
 			},
@@ -3019,17 +2431,20 @@ return {
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Toxin = 666 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 4.8, Reduction = 0, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Toxin", "Impact" },
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.3 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				Bounces = 3,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
@@ -3037,6 +2452,7 @@ return {
 				FireRate = 0.833,
 				ForcedProcs = { "Toxin", "Impact" },
 				IsSilent = true,
+				MaxActive = 1,
 				PunchThrough = 1,
 				Range = 34,
 				ShotSpeed = 45,
@@ -3055,6 +2471,7 @@ return {
 				FireRate = 0.833,
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.3 
 			},
@@ -3066,11 +2483,13 @@ return {
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
 				Damage = { Toxin = 1318 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 4.8, Reduction = 0, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = { "Toxin", "Impact" },
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.3 
 			},
@@ -3268,6 +2687,7 @@ return {
 		Slot = "Melee",
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
+		UniqueTrait = { Description = "Aerial attacks throw shield, knocking down enemies. Sword's first strike causes enemies to sleep for 2 seconds when wielded by Baruuk" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -3339,6 +2759,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Prime" },
+		UniqueTrait = { Description = "Aerial attacks throw shield, knocking down enemies. Sword's first strike causes enemies to sleep for 2 seconds when wielded by Baruuk" },
 		Users = {  },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
@@ -3443,6 +2864,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.2,
 		Traits = { "Infested", "Technocyte Coda" },
+		UniqueTrait = { Description = "Heavy attacks throw a wave of bile that applies Corrosive Damage, faster than the standard Caustacyst." },
 		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -3509,6 +2931,7 @@ return {
 		Mastery = 17,
 		MaxRank = 40,
 		MeleeRange = 1.25,
+		MovementSpeed = 0.05,
 		Name = "Coda Hirudo",
 		Polarities = { "Madurai" },
 		SellPrice = 5000,
@@ -3517,6 +2940,7 @@ return {
 		StancePolarity = "Naramon",
 		SweepRadius = 0.25,
 		Traits = { "Infested", "Technocyte Coda" },
+		UniqueTrait = { Description = "Critical Hits have 5% Life Steal and increases maximum Health by 5% for 15s. Stacks up to 25%", Name = "Invigorated" },
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
 	},
@@ -3588,6 +3012,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Infested", "Technocyte Coda" },
+		UniqueTrait = { Description = "Slam Attacks apply Toxin Status Effect." },
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1 
 	},
@@ -3660,6 +3085,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,
 		Traits = { "Infested", "Technocyte Coda" },
+		UniqueTrait = { Description = "Receives 6x physical damage from mods and a different bonus based on the prevalent physical damage type. Impact has +40% Attack Speed, Puncture has +1.5m Range, and Slash has +100% Status Chance." },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 1 
 	},
@@ -3678,6 +3104,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 3,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
 				Damage = { Impact = 49, Puncture = 45, Slash = 80, Viral = 123 },
@@ -3706,7 +3133,7 @@ return {
 				AttackIndex = 4,
 				AttackName = "Throw Recall Explosion",
 				AttackParentIndex = 2,
-				CritChance = 0.12,
+				CritChance = 0.22,
 				CritMultiplier = 2.4,
 				Damage = { Viral = 810 },
 				Falloff = { EndRange = 4.9, Reduction = 0, StartRange = 0 },
@@ -3714,12 +3141,14 @@ return {
 				ForcedProcs = { "Impact", "Viral" },
 				IsSilent = true,
 				Range = 4.9,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.36 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				Bounces = 3,
 				ChargeTime = 1.192,
 				CritChance = 0.24,
 				CritMultiplier = 2.5,
@@ -3759,6 +3188,7 @@ return {
 				ForcedProcs = { "Impact", "Viral" },
 				IsSilent = true,
 				Range = 4.9,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.38 
 			},
@@ -3819,6 +3249,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Infested", "Technocyte Coda" },
+		UniqueTrait = { Description = "Attacks spawn allied Miasmites that last for 7 seconds, that will explode in a larger area than the normal Pathocyst" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 7 
 	},
@@ -3837,12 +3268,15 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Charged Projectile",
+				BodyPunchThrough = true,
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
 				Damage = { Heat = 600 },
 				Falloff = { EndRange = 30, Reduction = 0.5, StartRange = 15 },
 				FireRate = 0.833,
 				IsSilent = false,
+				Lifetime = 0.68,
+				Multiplicative = { "ConditionOverload" },
 				ShotSpeed = 40,
 				ShotType = "Projectile",
 				StatusChance = 0.14,
@@ -3904,6 +3338,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Heavy Attacks launches projectiles that deals Heat Damage. Heavy Attack speed increased by 20% when wielded by Citrine" },
 		WindUp = 1.3,
 		_TooltipAttackDisplay = 1 
 	},
@@ -3922,6 +3357,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Charged Projectile",
+				BodyPunchThrough = true,
 				CritChance = 0.30,
 				CritMultiplier = 2.5,
 				Damage = { Heat = 650 },
@@ -3989,6 +3425,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Tenno", "Prime" },
+		UniqueTrait = { Description = "Heavy Attacks launches projectiles that deals Heat Damage. Heavy Attack speed increased by 20% when wielded by Citrine" },
 		WindUp = 1.3,
 		_TooltipAttackDisplay = 1 
 	},
@@ -4123,6 +3560,7 @@ return {
 		SlideAttack = 430,
 		Slot = "Melee",
 		Tradable = 0,
+		UniqueTrait = { Description = "Slide Attacks launch orbs that apply heavy Tau Status Effect and knockdown enemies on contact. Orb beams apply reduced Tau Status Effect." },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1
 	},
@@ -4268,6 +3706,7 @@ return {
 		Mastery = 2,
 		MaxRank = 30,
 		MeleeRange = 1.75,
+		MovementSpeed = 0.1,
 		Name = "Dark Dagger",
 		SellPrice = 5000,
 		SlamAttack = 308,
@@ -4341,6 +3780,7 @@ return {
 		Mastery = 5,
 		MaxRank = 30,
 		MeleeRange = 2.4,
+		MovementSpeed = 0.05,
 		Name = "Dark Split-Sword (Dual Swords)",
 		Polarities = { "Madurai" },
 		SellPrice = 5000,
@@ -4561,6 +4001,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "With his Restraint eroded, Baruuk commands the Desert Wind to deliver powerful radial strikes with his fists and feet. Each moment commanding the storm restores his Restraint.", Name = "Serene Storm" },
 		Users = { "Baruuk" },
 		WindUp = 0.5,
 		_IgnoreInMasteryCount = true,
@@ -4629,6 +4070,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "With his Restraint eroded, Baruuk commands the Desert Wind to deliver powerful radial strikes with his fists and feet. Each moment commanding the storm restores his Restraint.", Name = "Serene Storm" },
 		Users = { "Baruuk Prime" },
 		WindUp = 0.5,
 		_IgnoreInMasteryCount = true,
@@ -4697,7 +4139,7 @@ return {
 		MeleeRange = 2.5,
 		Name = "Destreza",
 		Polarities = { "Madurai" },
-		SellPrice = 5000,
+		SellPrice = 7500,
 		SlideAttack = 158,
 		Slot = "Melee",
 		StancePolarity = "Naramon",
@@ -4895,7 +4337,9 @@ return {
 		BlockAngle = 55,
 		Class = "Nikana",
 		CodexSecret = false,
+		ComboCap = 11,
 		ComboDur = 5,
+		ComboStep = 11,
 		CompatibilityTags = { "NIKANAS_STANCE" },
 		Conclave = false,
 		Disposition = 1.2,
@@ -4919,6 +4363,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Melee Combo Multiplier increases for every 11 hits. Max Combo Multiplier is 11x" },
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
 	},
@@ -5069,6 +4514,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Dagath", "Tenno" },
+		UniqueTrait = { Description = "After 10 kills, gains +50% Follow Through and +100% Status Chance for the next 10 attacks. Gain 6 health per active Status Effect on struck enemies when wielded by Dagath", Name = "Rising Vendetta" },
 		WindUp = 0.4,
 		_TooltipAttackDisplay = 1 
 	},
@@ -5631,6 +5077,7 @@ return {
 		Slot = "Melee",
 		StancePolarity = "Naramon",
 		SweepRadius = 0.25,
+		UniqueTrait = { Description = "+20% Heavy Attack Efficiency when wielded by Khora" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -5703,6 +5150,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Prime" },
+		UniqueTrait = { Description = "+20% Heavy Attack Efficiency when wielded by Khora" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -5906,6 +5354,7 @@ return {
 		MaxRank = 30,
 		MeleeRange = 2.4,
 		Name = "Dual Viciss",
+		Polarities = { "Madurai" },
 		SellPrice = 5000,
 		SlideAttack = 510,
 		Slot = "Melee",
@@ -6054,6 +5503,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Airborne Melee Slide Attack will boost movement speed, landing cancels the effect" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -6071,11 +5521,13 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Polearm Throw",
+				BonusShare = { ConditionOverload = 0.25 },
 				CritChance = 0.3,
 				CritMultiplier = 2.6,
 				Damage = { Impact = 144, Puncture = 192, Slash = 144 },
 				FireRate = 1,
 				ForcedProcs = { "Impact" },
+				Gravity = true,
 				IsSilent = true,
 				ShotSpeed = 50,
 				ShotType = "Projectile",
@@ -6088,6 +5540,7 @@ return {
 				CritChance = 0.3,
 				CritMultiplier = 2.6,
 				Damage = { Blast = 400 },
+				Detonation = { "Timer" },
 				ExplosionDelay = 0.8,
 				Falloff = { EndRange = 4, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1,
@@ -6160,6 +5613,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Duviri" },
+		UniqueTrait = { Description = "Heavy Attack throws weapon, striking enemies and exploding with Blast Damage in a 5m radius" },
 		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -6229,6 +5683,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,
 		Traits = { "Entrati" },
+		UniqueTrait = { Description = "Heavy Attacks grants +80% Damage and +20% Attack Speed for 8s", Name = "Heavy Insight" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 1 
 	},
@@ -6293,7 +5748,7 @@ return {
 		MeleeRange = 2.5,
 		Name = "Endura",
 		Polarities = { "Madurai" },
-		SellPrice = 5000,
+		SellPrice = 7500,
 		SlideAttack = 200,
 		Slot = "Melee",
 		StancePolarity = "Naramon",
@@ -6361,6 +5816,7 @@ return {
 		Mastery = 6,
 		MaxRank = 30,
 		MeleeRange = 1.75,
+		MovementSpeed = 0.05,
 		Name = "Ether Daggers",
 		Polarities = { "Vazarin" },
 		SellPrice = 5000,
@@ -6369,6 +5825,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Stealth Damage multiplier increased to 900%" },
 		Users = { "Nova Specter" },
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
@@ -6578,6 +6035,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Summon a sword of pure light and immense power.", Name = "Exalted Blade" },
 		Users = { "Excalibur" },
 		WindUp = 0.6,
 		_IgnoreInMasteryCount = true,
@@ -6648,6 +6106,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Summon a sword of pure light and immense power.", Name = "Exalted Blade" },
 		Users = { "Excalibur Prime" },
 		WindUp = 0.6,
 		_IgnoreInMasteryCount = true,
@@ -6718,6 +6177,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Summon a sword of pure light and immense power.", Name = "Exalted Blade" },
 		Users = { "Excalibur Umbra" },
 		WindUp = 0.6,
 		_IgnoreInMasteryCount = true,
@@ -6738,12 +6198,15 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 3,
 				CritChance = 0.14,
 				CritMultiplier = 1.8,
 				Damage = { Electricity = 110, Impact = 20, Puncture = 40, Slash = 80 },
 				FireRate = 0.833,
 				ForcedProcs = { "Impact" },
+				HomingAngle = 30,
 				IsSilent = true,
+				MaxActive = 1,
 				Range = 40,
 				ShotSpeed = 25,
 				ShotType = "Thrown",
@@ -6760,6 +6223,7 @@ return {
 				FireRate = 0.833,
 				IsSilent = true,
 				Range = 6,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.36 
 			},
@@ -6770,24 +6234,31 @@ return {
 				CritChance = 0.14,
 				CritMultiplier = 1.8,
 				Damage = { Electricity = 690 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 6, Reduction = 0, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = { "Electricity" },
 				IsSilent = true,
 				Range = 6,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.36 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				BodyPunchThrough = true,
+				Bounces = 3,
 				ChargeTime = 1.192,
 				CritChance = 0.16,
 				CritMultiplier = 2,
 				Damage = { Electricity = 200, Impact = 56, Puncture = 20, Slash = 230 },
 				FireRate = 0.833,
 				ForcedProcs = { "Electricity" },
+				HomingAngle = 30,
+				HomingRange = 24,
 				IsSilent = true,
+				MaxActive = 1,
 				PunchThrough = 1,
 				Range = 40,
 				ShotSpeed = 35,
@@ -6806,6 +6277,7 @@ return {
 				FireRate = 0.833,
 				IsSilent = true,
 				Range = 6,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.38 
 			},
@@ -6817,11 +6289,13 @@ return {
 				CritChance = 0.16,
 				CritMultiplier = 2,
 				Damage = { Electricity = 1380 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 6, Reduction = 0, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = { "Electricity" },
 				IsSilent = true,
 				Range = 6,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.38 
 			},
@@ -6941,6 +6415,7 @@ return {
 		Mastery = 0,
 		MaxRank = 30,
 		MeleeRange = 1.65,
+		MovementSpeed = 0.05,
 		Name = "Fang",
 		Polarities = { "Vazarin" },
 		SellPrice = 5000,
@@ -7011,6 +6486,7 @@ return {
 		Mastery = 10,
 		MaxRank = 30,
 		MeleeRange = 1.75,
+		MovementSpeed = 0.05,
 		Name = "Fang Prime",
 		Polarities = { "Vazarin" },
 		SellPrice = 5000,
@@ -7146,6 +6622,7 @@ return {
 		FollowThrough = 0.4,
 		HeavyAttack = 1620,
 		Image = "FragorPrime.png",
+		InitialCombo = 30,
 		InternalName = "/Lotus/Weapons/Tenno/Melee/PrimeFragor/PrimeFragor",
 		Introduced = "18.12",
 		Link = "Fragor Prime",
@@ -7161,6 +6638,7 @@ return {
 		SweepRadius = 0.2,
 		Tradable = 2,
 		Traits = { "Prime" },
+		UniqueTrait = { Description = "+30 Initial Combo Count" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 1 
 	},
@@ -7291,6 +6769,7 @@ return {
 		Image = "FuraxWraith.png",
 		IncarnonDuration = 180,
 		IncarnonImage = "FuraxWraithIncarnon.png",
+		InitialCombo = 20,
 		InternalName = "/Lotus/Weapons/Tenno/Melee/Fist/FuraxWraith",
 		Introduced = "18.10",
 		Link = "Furax Wraith",
@@ -7304,6 +6783,7 @@ return {
 		StancePolarity = "Vazarin",
 		SweepRadius = 0.25,
 		Tradable = 2,
+		UniqueTrait = { Description = "+20 Initial Combo Count" },
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1 
 	},
@@ -7375,6 +6855,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 0,
 		Traits = { "Prime" },
+		UniqueTrait = { Description = "Gain 10% Final Critical Chance for each unique Status Effect on the target" },
 		Users = {  },
 		WindUp = 1,
 		_TooltipAttackDisplay = 1 
@@ -7638,6 +7119,7 @@ return {
 		_RetiredDisposition = 0,
 		Family = "Garuda Talons",
 		FollowThrough = 0.8,
+		GripType = "MELEE_ONE_HAND",
 		HeavyAttack = 1400,
 		Image = "GarudaPrimeTalons.png",
 		InternalName = "/Lotus/Powersuits/Garuda/GarudaPrimeClaws",
@@ -7708,6 +7190,7 @@ return {
 		_RetiredDisposition = 0,
 		Family = "Garuda Talons",
 		FollowThrough = 0.8,
+		GripType = "MELEE_ONE_HAND",
 		HeavyAttack = 1240,
 		Image = "GarudaTalons.png",
 		InternalName = "/Lotus/Powersuits/Garuda/GarudaClaws",
@@ -7795,6 +7278,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Kills adds 50 Corrosive Damage to the next cast of Fatal Attraction by a Djinn Sentinel, up to 500 Damage. On Fatal Attraction activation, gains +25% Corrosive Damage for 30 seconds" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -7884,11 +7368,13 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 3,
 				CritChance = 0.14,
 				CritMultiplier = 2.1,
 				Damage = { Impact = 17.4, Puncture = 17.4, Slash = 81.2 },
 				FireRate = 1,
 				IsSilent = true,
+				MaxActive = 1,
 				Range = 30,
 				ShotSpeed = 20,
 				ShotType = "Thrown",
@@ -7905,6 +7391,7 @@ return {
 				FireRate = 1,
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.14 
 			},
@@ -7915,17 +7402,21 @@ return {
 				CritChance = 0.14,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 380 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 4.8, Reduction = 0, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.14 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				BodyPunchThrough = true,
+				Bounces = 3,
 				ChargeTime = 1.192,
 				CritChance = 0.16,
 				CritMultiplier = 2.2,
@@ -7933,6 +7424,7 @@ return {
 				FireRate = 0.833,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
+				MaxActive = 1,
 				PunchThrough = 1,
 				Range = 30,
 				ShotSpeed = 35,
@@ -7951,6 +7443,7 @@ return {
 				FireRate = 0.833,
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.16 
 			},
@@ -7962,11 +7455,13 @@ return {
 				CritChance = 0.16,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 756 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 4.8, Reduction = 0, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.16 
 			},
@@ -8043,13 +7538,15 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 3,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
 				Damage = { Impact = 27, Puncture = 27, Slash = 126 },
 				FireRate = 1.25,
 				ForcedProcs = { "Impact", "Slash" },
 				IsSilent = true,
-				Range = 50,
+				MaxActive = 1,
+				Range = 30,
 				ShotSpeed = 40,
 				ShotType = "Thrown",
 				StatusChance = 0.32 
@@ -8066,6 +7563,7 @@ return {
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.32 
 			},
@@ -8076,17 +7574,20 @@ return {
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 592 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 4.8, Reduction = 0, StartRange = 0 },
 				FireRate = 1.25,
 				ForcedProcs = { "Impact", "Slash" },
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.32 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				Bounces = 3,
 				ChargeTime = 1.192,
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
@@ -8094,6 +7595,7 @@ return {
 				FireRate = 0.833,
 				ForcedProcs = { "Impact", "Slash" },
 				IsSilent = true,
+				MaxActive = 1,
 				PunchThrough = 1,
 				Range = 50,
 				ShotSpeed = 55,
@@ -8112,6 +7614,7 @@ return {
 				FireRate = 1.25,
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.34 
 			},
@@ -8123,11 +7626,13 @@ return {
 				CritChance = 0.26,
 				CritMultiplier = 2.4,
 				Damage = { Blast = 1184 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 4.8, Reduction = 0, StartRange = 0 },
 				FireRate = 1.25,
 				ForcedProcs = { "Impact", "Slash" },
 				IsSilent = true,
 				Range = 4.8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.34 
 			},
@@ -8525,7 +8030,7 @@ return {
 		HeavyAttack = 640,
 		Image = "Gunsen.png",
 		InternalName = "/Lotus/Weapons/Tenno/Melee/Warfan/WarfanWeapon",
-		Introduced = "22",
+		Introduced = "22.8",
 		Link = "Gunsen",
 		Mastery = 8,
 		MaxRank = 30,
@@ -8627,13 +8132,15 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 3,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Impact = 16.3, Puncture = 130.4, Slash = 16.3 },
 				FireRate = 1.17,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
-				Range = 30,
+				MaxActive = 1,
+				Range = 23,
 				ShotSpeed = 30,
 				ShotType = "Thrown",
 				StatusChance = 0.31 
@@ -8649,6 +8156,7 @@ return {
 				FireRate = 1.17,
 				IsSilent = true,
 				Range = 4.9,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.31 
 			},
@@ -8659,17 +8167,20 @@ return {
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 450 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 4.9, Reduction = 0, StartRange = 0 },
 				FireRate = 1.17,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
 				Range = 4.9,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.31 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				Bounces = 3,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
@@ -8677,6 +8188,7 @@ return {
 				FireRate = 0.833,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
+				MaxActive = 1,
 				PunchThrough = 1,
 				Range = 30,
 				ShotSpeed = 40,
@@ -8695,6 +8207,7 @@ return {
 				FireRate = 0.833,
 				IsSilent = true,
 				Range = 4.9,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.33 
 			},
@@ -8706,11 +8219,13 @@ return {
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
 				Damage = { Blast = 894 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 4.9, Reduction = 0, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
 				Range = 4.9,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.33 
 			},
@@ -8769,6 +8284,7 @@ return {
 		StancePolarity = "Naramon",
 		SweepRadius = 0.25,
 		Traits = { "Grineer" },
+		UniqueTrait = { Description = "50% chance to disarm enemies when thrown" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 7 
 	},
@@ -8787,12 +8303,14 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 3,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
 				Damage = { Impact = 26.3, Puncture = 210.4, Slash = 26.3 },
 				FireRate = 1.17,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
+				MaxActive = 1,
 				Range = 30,
 				ShotSpeed = 30,
 				ShotType = "Thrown",
@@ -8809,6 +8327,7 @@ return {
 				FireRate = 1.17,
 				IsSilent = true,
 				Range = 5.1,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.39 
 			},
@@ -8819,17 +8338,20 @@ return {
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
 				Damage = { Blast = 658 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 5.1, Reduction = 0, StartRange = 0 },
 				FireRate = 1.17,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
 				Range = 5.1,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.39 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				Bounces = 3,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.5,
@@ -8837,6 +8359,7 @@ return {
 				FireRate = 0.833,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
+				MaxActive = 1,
 				PunchThrough = 1,
 				Range = 30,
 				ShotSpeed = 40,
@@ -8855,6 +8378,7 @@ return {
 				FireRate = 0.833,
 				IsSilent = true,
 				Range = 5.1,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.41 
 			},
@@ -8866,11 +8390,13 @@ return {
 				CritChance = 0.21,
 				CritMultiplier = 2.5,
 				Damage = { Blast = 1314 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 5.1, Reduction = 0, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
 				Range = 5.1,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.41 
 			},
@@ -8930,6 +8456,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 1,
 		Traits = { "Grineer", "Wraith", "Baro" },
+		UniqueTrait = { Description = "50% chance to disarm enemies when thrown" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 7 
 	},
@@ -9000,6 +8527,7 @@ return {
 		StancePolarity = "Naramon",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Heavy Attacks condense all Status Effects that deal damage over time into a single instance. Heavy Attack kills activate Harmonic Resonance, a buff that increases Status Duration by 30% for allies.", Name = "Harmonic Resonance" },
 		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -9161,6 +8689,7 @@ return {
 		Mastery = 3,
 		MaxRank = 30,
 		MeleeRange = 1.75,
+		MovementSpeed = 0.1,
 		Name = "Heat Dagger",
 		Polarities = { "Naramon" },
 		SellPrice = 5000,
@@ -9310,6 +8839,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,
 		Traits = { "Cephalon Simaris" },
+		UniqueTrait = { Description = "Kills with this weapon perform a Codex Scan on the target. Scans require an equipped Codex Scanner and an available charge" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 1 
 	},
@@ -9447,6 +8977,7 @@ return {
 		Mastery = 7,
 		MaxRank = 30,
 		MeleeRange = 1.25,
+		MovementSpeed = 0.05,
 		Name = "Hirudo",
 		Polarities = { "Madurai" },
 		SellPrice = 5000,
@@ -9455,6 +8986,7 @@ return {
 		StancePolarity = "Naramon",
 		SweepRadius = 0.25,
 		Traits = { "Infested" },
+		UniqueTrait = { Description = "Critical Hits have 5% Life Steal and increases maximum Health by 5% for 15s. Stacks up to 25%", Name = "Invigorated" },
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
 	},
@@ -9473,6 +9005,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Dagger Projectile",
+				BodyPunchThrough = true,
 				CritChance = 0.22,
 				CritMultiplier = 2,
 				Damage = { Radiation = 360 },
@@ -9537,6 +9070,7 @@ return {
 		Mastery = 14,
 		MaxRank = 30,
 		MeleeRange = 1.8,
+		MovementSpeed = 0.1,
 		Name = "Innodem",
 		Polarities = { "Madurai", "Madurai" },
 		SellPrice = 5000,
@@ -9546,6 +9080,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Zariman", "Incarnon" },
+		UniqueTrait = { Description = "Heavy Attack with 5x or more Combo Multiplier to transform weapon into Incarnon Form, increasing Range and Attack Speed. In Incarnon Form, Aerial Attacks while Aim Gliding launch Radiation Damage projectiles, and Finishers increase Damage Reduction by 10% up to 4 times", Name = "Incarnon Resilience" },
 		WindUp = 0.4 
 	},
 	["Iron Staff"] = {
@@ -9612,6 +9147,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.1,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Summon the iron staff and unleash fury.", Name = "Primal Fury" },
 		Users = { "Wukong", "Wukong Prime" },
 		WindUp = 0.5,
 		_IgnoreInMasteryCount = true,
@@ -9681,6 +9217,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.1,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Summon the iron staff and unleash fury.", Name = "Primal Fury" },
 		Users = { "Wukong Prime" },
 		WindUp = 0.5,
 		_IgnoreInMasteryCount = true,
@@ -9753,6 +9290,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,
 		Traits = { "Grineer" },
+		UniqueTrait = { Description = "Slam attacks deal Blast Damage and launch enemies" },
 		Users = { "Bailiff", "Vay Molta" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 1 
@@ -10026,6 +9564,7 @@ return {
 		Mastery = 6,
 		MaxRank = 30,
 		MeleeRange = 1.75,
+		MovementSpeed = 0.1,
 		Name = "Karyst",
 		Polarities = { "Naramon" },
 		SellPrice = 5000,
@@ -10097,6 +9636,7 @@ return {
 		Mastery = 12,
 		MaxRank = 30,
 		MeleeRange = 2.2,
+		MovementSpeed = 0.1,
 		Name = "Karyst Prime",
 		Polarities = { "Madurai", "Naramon" },
 		SellPrice = 5000,
@@ -10176,6 +9716,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,
 		Traits = { "Infested" },
+		UniqueTrait = { Description = "Heavy Attack with 12x Combo Multiplier to grant +2.8m Range to all Melee attacks for 180 seconds" },
 		WindUp = 0.8,
 		_TooltipAttackDisplay = 1 
 	},
@@ -10265,13 +9806,15 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 3,
 				CritChance = 0.12,
 				CritMultiplier = 2.1,
 				Damage = { Impact = 73.6, Puncture = 9.2, Slash = 9.2 },
 				FireRate = 1.08,
 				ForcedProcs = { "Ragdoll" },
 				IsSilent = true,
-				Range = 30,
+				MaxActive = 1,
+				Range = 23,
 				ShotSpeed = 30,
 				ShotType = "Thrown",
 				StatusChance = 0.12 
@@ -10287,6 +9830,7 @@ return {
 				FireRate = 1.08,
 				IsSilent = true,
 				Range = 3.6,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.12 
 			},
@@ -10297,17 +9841,20 @@ return {
 				CritChance = 0.12,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 252 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 3.6, Reduction = 0, StartRange = 0 },
 				FireRate = 1.08,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
 				Range = 3.6,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.12 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				Bounces = 3,
 				ChargeTime = 1.192,
 				CritChance = 0.14,
 				CritMultiplier = 2.2,
@@ -10315,6 +9862,7 @@ return {
 				FireRate = 0.833,
 				ForcedProcs = { "Ragdoll" },
 				IsSilent = true,
+				MaxActive = 1,
 				PunchThrough = 1,
 				Range = 30,
 				ShotSpeed = 40,
@@ -10333,6 +9881,7 @@ return {
 				FireRate = 0.833,
 				IsSilent = true,
 				Range = 4,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.14 
 			},
@@ -10344,11 +9893,13 @@ return {
 				CritChance = 0.14,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 504 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 4, Reduction = 0, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
 				Range = 4,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.14 
 			},
@@ -10425,12 +9976,14 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 8,
 				CritChance = 0.22,
 				CritMultiplier = 2.1,
 				Damage = { Impact = 184, Puncture = 23, Slash = 23 },
 				FireRate = 1,
 				ForcedProcs = { "Ragdoll" },
 				IsSilent = true,
+				MaxActive = 1,
 				Range = 30,
 				ShotSpeed = 30,
 				ShotType = "Thrown",
@@ -10447,6 +10000,7 @@ return {
 				FireRate = 1,
 				IsSilent = true,
 				Range = 3.6,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.4 
 			},
@@ -10457,17 +10011,20 @@ return {
 				CritChance = 0.12,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 630 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 3.6, Reduction = 0, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
 				Range = 3.6,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.4 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				Bounces = 8,
 				ChargeTime = 1.192,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
@@ -10475,6 +10032,7 @@ return {
 				FireRate = 1,
 				ForcedProcs = { "Ragdoll" },
 				IsSilent = true,
+				MaxActive = 1,
 				PunchThrough = 1,
 				Range = 30,
 				ShotSpeed = 40,
@@ -10493,6 +10051,7 @@ return {
 				FireRate = 1,
 				IsSilent = true,
 				Range = 4,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.4 
 			},
@@ -10504,11 +10063,13 @@ return {
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 1260 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 4, Reduction = 0, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
 				Range = 4,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.4 
 			},
@@ -10529,8 +10090,8 @@ return {
 			{
 				AttackIndex = 9,
 				AttackName = "Heavy Slam Attack",
-				CritChance = 0.1,
-				CritMultiplier = 2,
+				CritChance = 0.2,
+				CritMultiplier = 2.2,
 				Damage = { Magnetic = 630 },
 				Falloff = { EndRange = 6, Reduction = 0.3, StartRange = 0 },
 				FireRate = 1.25,
@@ -10560,7 +10121,7 @@ return {
 		MaxRank = 30,
 		MeleeRange = 1.2,
 		Name = "Kestrel Prime",
-		Polarities = { "Madurai", "Naramon" },
+		Polarities = { "Madurai", "Madurai", "Naramon" },
 		SellPrice = 5000,
 		SlideAttack = 420,
 		Slot = "Melee",
@@ -10568,6 +10129,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Tenno", "Prime" },
+		UniqueTrait = { Description = "Can bounce up to 8 times." },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 7 
 	},
@@ -10630,6 +10192,7 @@ return {
 		Mastery = 2,
 		MaxRank = 30,
 		MeleeRange = 1.25,
+		MovementSpeed = 0.05,
 		Name = "Kogake",
 		SellPrice = 5000,
 		SlideAttack = 240,
@@ -10699,6 +10262,7 @@ return {
 		Mastery = 10,
 		MaxRank = 30,
 		MeleeRange = 1.25,
+		MovementSpeed = 0.05,
 		Name = "Kogake Prime",
 		Polarities = { "Madurai", "Madurai", "Madurai" },
 		SellPrice = 5000,
@@ -10770,6 +10334,7 @@ return {
 		Mastery = 9,
 		MaxRank = 30,
 		MeleeRange = 1.25,
+		MovementSpeed = 0.05,
 		Name = "Korrudo",
 		Polarities = { "Madurai" },
 		SellPrice = 5000,
@@ -11143,6 +10708,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Prime", "Vaulted" },
+		UniqueTrait = { Description = "+10% Parkour Velocity when wielding this weapon" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -11411,6 +10977,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Bash enemies with an explosive sliding punch, repeat up to three times for a combo attack. Each hit in the three-punch combo increases the radius of the attack. Energy cost is reduced with each hit of Landslide. Install mods on the Landslide Fists to boost stats.", Name = "Landslide" },
 		Users = { "Atlas" },
 		WindUp = 0.4,
 		_IgnoreInMasteryCount = true,
@@ -11462,6 +11029,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno", "Prime" },
+		UniqueTrait = { Description = "Bash enemies with an explosive sliding punch, repeat up to three times for a combo attack. Each hit in the three-punch combo increases the radius of the attack. Energy cost is reduced with each hit of Landslide. Install mods on the Landslide Fists to boost stats.", Name = "Landslide" },
 		Users = { "Atlas Prime" },
 		WindUp = 0.4,
 		_IgnoreInMasteryCount = true,
@@ -11603,7 +11171,7 @@ return {
 		MeleeRange = 2.7,
 		Name = "Lesion",
 		Polarities = { "Madurai" },
-		SellPrice = 5000,
+		SellPrice = 6000,
 		SlamAttack = 474,
 		SlamElement = "Impact",
 		SlamForcedProcs = { "Impact" },
@@ -11613,6 +11181,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Infested" },
+		UniqueTrait = { Description = "Melee Status Effects grant +15% Attack Speed and +100% Toxin Damage for 6 seconds. Toxin will combine with Mods.", Name = "Frenzy" },
 		WindUp = 0.9,
 		_TooltipAttackDisplay = 1 
 	},
@@ -11896,6 +11465,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Immune to crowd control effects during Heavy Attacks when wielded by Grendel" },
 		WindUp = 1.1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -11968,6 +11538,7 @@ return {
 		SweepRadius = 0.2,
 		Tradable = 2,
 		Traits = { "Prime", "Tenno" },
+		UniqueTrait = { Description = "Immune to crowd control effects during Heavy Attacks when wielded by Grendel" },
 		WindUp = 1.1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -12107,6 +11678,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Infested" },
+		UniqueTrait = { Description = "Slam Attacks apply Toxin Status Effect." },
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1 
 	},
@@ -12480,11 +12052,14 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Fireballs",
+				BodyPunchThrough = true,
 				CritChance = 0.21,
 				CritMultiplier = 2.3,
 				Damage = { Heat = 131 },
 				FireRate = 1,
 				IsSilent = false,
+				Lifetime = 0.2,
+				Multiplicative = { "ConditionOverload" },
 				Multishot = 1,
 				Range = 20,
 				ShotSpeed = 100,
@@ -12538,6 +12113,7 @@ return {
 		Mastery = 13,
 		MaxRank = 30,
 		MeleeRange = 1.9,
+		MovementSpeed = 0.05,
 		Name = "Nepheri",
 		Polarities = { "Madurai" },
 		SellPrice = 5000,
@@ -12892,6 +12468,7 @@ return {
 		Mastery = 4,
 		MaxRank = 30,
 		MeleeRange = 1.25,
+		MovementSpeed = 0.05,
 		Name = "Obex",
 		SellPrice = 5000,
 		SlideAttack = 240,
@@ -13062,6 +12639,7 @@ return {
 		Mastery = 5,
 		MaxRank = 30,
 		MeleeRange = 1.7,
+		MovementSpeed = 0.05,
 		Name = "Okina",
 		Polarities = { "Madurai" },
 		SellPrice = 5000,
@@ -13161,6 +12739,7 @@ return {
 		Mastery = 12,
 		MaxRank = 30,
 		MeleeRange = 1.7,
+		MovementSpeed = 0.05,
 		Name = "Okina Prime",
 		Polarities = { "Madurai", "Madurai" },
 		SellPrice = 5000,
@@ -13332,6 +12911,7 @@ return {
 				Damage = { Impact = 43, Puncture = 10.75, Slash = 161.25 },
 				FireRate = 0.75,
 				IsSilent = true,
+				MaxActive = 1,
 				Range = 30,
 				ShotSpeed = 35,
 				ShotType = "Thrown",
@@ -13343,11 +12923,12 @@ return {
 				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2.2,
-				Damage = { Blast = 293 },
+				Damage = { Cold = 293 },
 				Falloff = { EndRange = 4, Reduction = 0.4, StartRange = 0 },
 				FireRate = 0.75,
 				IsSilent = true,
 				Range = 4,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.2 
 			},
@@ -13357,18 +12938,21 @@ return {
 				AttackParentIndex = 2,
 				CritChance = 0.2,
 				CritMultiplier = 2.2,
-				Damage = { Blast = 586 },
+				Damage = { Cold = 586 },
+				Detonation = { "Remote", "Timer" },
 				Falloff = { EndRange = 4, Reduction = 0, StartRange = 0 },
 				FireRate = 0.75,
 				ForcedProcs = { "Cold" },
 				IsSilent = true,
 				Range = 4,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.2 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				Bounces = 3,
 				ChargeTime = 1.192,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
@@ -13376,6 +12960,7 @@ return {
 				FireRate = 0.833,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
+				MaxActive = 1,
 				Range = 30,
 				ShotSpeed = 35,
 				ShotType = "Thrown",
@@ -13393,6 +12978,7 @@ return {
 				FireRate = 0.833,
 				IsSilent = true,
 				Range = 4,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.22 
 			},
@@ -13404,11 +12990,13 @@ return {
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
 				Damage = { Cold = 1170 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 4, Reduction = 0, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = { "Cold" },
 				IsSilent = true,
 				Range = 4,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.22 
 			},
@@ -13421,7 +13009,8 @@ return {
 				EffectDuration = 3,
 				FireRate = 0.75,
 				IsSilent = true,
-				StatusChance = 0.6 
+				StatusChance = 0.6,
+				TickCount = 3
 			},
 			{
 				AttackIndex = 9,
@@ -13478,6 +13067,7 @@ return {
 		StancePolarity = "Naramon",
 		SweepRadius = 0.25,
 		Tradable = 2,
+		UniqueTrait = { Description = "Hold Melee Throw briefly to suspend enemy in mid-air for 3 seconds before exploding, inflicting damage and a Cold Status Effect" },
 		Users = { "Teshin" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 7 
@@ -13550,6 +13140,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Prime", "Tenno" },
+		UniqueTrait = { Description = "Melee Slam inflicts a Slash Status Effect" },
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1 
 	},
@@ -13620,6 +13211,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Melee Slam inflicts a Slash Status Effect" },
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1 
 	},
@@ -13708,6 +13300,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 3,
 				CritChance = 0.17,
 				CritMultiplier = 2.3,
 				Damage = { Impact = 49, Puncture = 43, Slash = 78, Viral = 118 },
@@ -13744,12 +13337,14 @@ return {
 				ForcedProcs = { "Impact", "Viral" },
 				IsSilent = true,
 				Range = 4.9,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.33 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				Bounces = 3,
 				ChargeTime = 1.192,
 				CritChance = 0.21,
 				CritMultiplier = 2.5,
@@ -13789,6 +13384,7 @@ return {
 				ForcedProcs = { "Impact", "Viral" },
 				IsSilent = true,
 				Range = 4.9,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.35 
 			},
@@ -13848,6 +13444,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Infested" },
+		UniqueTrait = { Description = "Attacks spawn allied Maggots that last for 7 seconds" },
 		Users = { "Zealoid Prelate" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 7 
@@ -13923,6 +13520,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Heavy Attack kills grant +50% Attack Speed for up to 46 seconds, scaling with Combo Count", Name = "Pennant" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -14068,6 +13666,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Zariman", "Incarnon" },
+		UniqueTrait = { Description = "Heavy Attack with 5x or more Combo Multiplier to transform weapon into Incarnon Form, increasing Range and Attack Speed", Name = "Incarnon Form" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -14346,6 +13945,7 @@ return {
 		Mastery = 10,
 		MaxRank = 30,
 		MeleeRange = 1.25,
+		MovementSpeed = 0.05,
 		Name = "Prisma Obex",
 		SellPrice = 5000,
 		SlideAttack = 300,
@@ -14707,6 +14307,7 @@ return {
 		StancePolarity = "Vazarin",
 		SweepRadius = 0.2,
 		Traits = { "Infested" },
+		UniqueTrait = { Description = "Innate 9 second Combo Duration" },
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
 	},
@@ -14796,12 +14397,15 @@ return {
 				AttackIndex = 2,
 				AttackName = "First Heavy Attack - Ethereal Daggers",
 				ChargeTime = 0.49,
+				CountsAsHeavy = true,
 				CritChance = 0.3,
 				CritMultiplier = 2,
 				Damage = { Puncture = 76, Slash = 114 },
 				FireRate = 2,
 				ForcedProcs = { "Slash" },
+				Gravity = true,
 				IsSilent = true,
+				Lifetime = 0.8,
 				Multishot = 12,
 				PunchThrough = 2,
 				Range = 35,
@@ -14814,12 +14418,15 @@ return {
 				AttackIndex = 3,
 				AttackName = "Second Heavy Attack - Ethereal Daggers",
 				ChargeTime = 0.49,
+				CountsAsHeavy = true,
 				CritChance = 0.3,
 				CritMultiplier = 2,
 				Damage = { Puncture = 152, Slash = 228 },
 				FireRate = 2,
 				ForcedProcs = { "Slash" },
+				Gravity = true,
 				IsSilent = true,
+				Lifetime = 0.8,
 				Multishot = 6,
 				PunchThrough = 2,
 				Range = 35,
@@ -14886,6 +14493,7 @@ return {
 		StancePolarity = "Naramon",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Heavy Attack throws daggers that deal guaranteed Slash Status Effect. The daggers are more accurate when wielded by Xaku" },
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
 	},
@@ -14904,12 +14512,15 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "First Heavy Attack - Ethereal Daggers",
+				BonusShare = { ConditionOverload = 0.4 },
 				ChargeTime = 0.49,
+				CountsAsHeavy = true,
 				CritChance = 0.35,
 				CritMultiplier = 2.5,
 				Damage = { Puncture = 76, Slash = 114 },
 				FireRate = 2,
 				ForcedProcs = { "Slash" },
+				Gravity = true,
 				IsSilent = true,
 				Multishot = 18,
 				PunchThrough = 2,
@@ -14922,12 +14533,15 @@ return {
 			{
 				AttackIndex = 3,
 				AttackName = "Second Heavy Attack - Ethereal Daggers",
+				BonusShare = { ConditionOverload = 0.2 },
 				ChargeTime = 0.49,
+				CountsAsHeavy = true,
 				CritChance = 0.35,
 				CritMultiplier = 2.5,
 				Damage = { Puncture = 152, Slash = 228 },
 				FireRate = 2,
 				ForcedProcs = { "Slash" },
+				Gravity = true,
 				IsSilent = true,
 				Multishot = 9,
 				PunchThrough = 2,
@@ -14996,6 +14610,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Prime" },
+		UniqueTrait = { Description = "Heavy Attack throws daggers that deal guaranteed Slash Status Effect. The daggers are more accurate when wielded by Xaku" },
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
 	},
@@ -15062,6 +14677,7 @@ return {
 		Slot = "Melee",
 		StancePolarity = "Vazarin",
 		Tradable = 0,
+		UniqueTrait = { Description = "If three or more enemies are nearby gain +150% Finisher Damage and a 20% chance for Neutral Combos to open enemies up to Finishers.", Name = "Sunshower" },
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1
 	},
@@ -15134,6 +14750,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 1,
 		Traits = { "Syndicate", "Red Veil" },
+		UniqueTrait = { Description = "When equipped, reduces enemy detection range by 25% for 30 seconds. Damage to enemies affected by Radiation Status Effect leeches 5% of the damage as shields", Name = "Mind Haze" },
 		WindUp = 0.4,
 		_TooltipAttackDisplay = 1 
 	},
@@ -15317,6 +14934,7 @@ return {
 				AttackIndex = 2,
 				AttackName = "Ranged Attack",
 				ChargeTime = 0.39,
+				ComboGain = 5,
 				CritChance = 0.24,
 				CritMultiplier = 2.2,
 				Damage = { Blast = 80 },
@@ -15522,7 +15140,9 @@ return {
 		Mastery = 8,
 		MaxRank = 30,
 		MeleeRange = 1.8,
+		MovementSpeed = 0.1,
 		Name = "Rumblejack",
+		Polarities = { "Madurai", "Madurai" },
 		SellPrice = 5000,
 		SlideAttack = 600,
 		Slot = "Melee",
@@ -15604,6 +15224,7 @@ return {
 		StancePolarity = "Vazarin",
 		SweepRadius = 0.25,
 		Traits = { "Incarnon", "Entrati" },
+		UniqueTrait = { Description = "Heavy Attack with 6x or more Combo Multiplier to transform weapon into Incarnon Form. Increases Range and converts all Impact Damage to Puncture at the cost of Max Attack Speed. In Incarnon Form, Heavy Slam attacks impale nearby enemies for 1s per Combo Multiplier." },
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1 
 	},
@@ -15673,6 +15294,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Duviri" },
+		UniqueTrait = { Description = "Slam Attacks release eight explosions in a 40m line. Heavy Slam Attack release four explosions in a wide forward angle" },
 		WindUp = 1.4,
 		_TooltipAttackDisplay = 1 
 	},
@@ -15747,6 +15369,7 @@ return {
 		SweepRadius = 0.2,
 		Tradable = 1,
 		Traits = { "New Loka", "Syndicate" },
+		UniqueTrait = { Description = "Heavy Attack heals self and Allies within 15m for 5% of the damage done. Grants 20% Status Effect resistance while equipped" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 1 
 	},
@@ -15818,6 +15441,7 @@ return {
 		SweepRadius = 0.2,
 		Tradable = 2,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Heavy Slam Attack with Combo Multiplier of 8x or more to create a vortex that pulls in Lifted enemies. Only 5x Combo Multiplier needed when wielded by Voruna" },
 		WindUp = 1.1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -15889,6 +15513,7 @@ return {
 		SweepRadius = 0.2,
 		Tradable = 2,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Heavy Slam Attack with Combo Multiplier of 8x or more to create a vortex that pulls in Lifted enemies. Only 5x Combo Multiplier needed when wielded by Voruna" },
 		WindUp = 1.1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -16189,6 +15814,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Infested" },
+		UniqueTrait = { Description = "Slam Attacks deal Toxin Damage" },
 		WindUp = 0.4,
 		_TooltipAttackDisplay = 1 
 	},
@@ -16260,6 +15886,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 1,
 		Traits = { "Syndicate", "Perrin Sequence" },
+		UniqueTrait = { Description = "Enemies killed drop up to 4x more Credits, scaling with Mastery Rank" },
 		WindUp = 0.4,
 		_TooltipAttackDisplay = 1 
 	},
@@ -16396,6 +16023,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.6,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "When the Death Well fills, Sevagoth's Shadow form is ready to be released. Tear the enemy asunder with a collection of melee-focused abilities.", Name = "Ravenous Wraith" },
 		Users = { "Sevagoth's Shadow" },
 		WindUp = 0.9,
 		_IgnoreInMasteryCount = true,
@@ -16465,6 +16093,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.6,
 		Traits = { "Tenno", "Prime" },
+		UniqueTrait = { Description = "When the Death Well fills, Sevagoth's Shadow form is ready to be released. Tear the enemy asunder with a collection of melee-focused abilities.", Name = "Ravenous Wraith" },
 		Users = { "Sevagoth's Shadow Prime" },
 		WindUp = 0.9,
 		_IgnoreInMasteryCount = true,
@@ -16510,6 +16139,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Project fierce Shadow Clones of Ash upon groups of distant enemies. Join the fray using Teleport. The Shadow Clones can be upgraded with mods.", Name = "Blade Storm" },
 		Users = { "Ash" },
 		WindUp = 0.4,
 		_IgnoreInMasteryCount = true,
@@ -16555,6 +16185,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno", "Prime" },
+		UniqueTrait = { Description = "Project fierce Shadow Clones of Ash upon groups of distant enemies. Join the fray using Teleport. The Shadow Clones can be upgraded with mods.", Name = "Blade Storm" },
 		Users = { "Ash Prime" },
 		WindUp = 0.4,
 		_IgnoreInMasteryCount = true,
@@ -16687,6 +16318,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Lash out with stream of shattered glass, or hold for an arcing strike. Stats are boosted by the equipped mods on Shattered Lash.", Name = "Shattered Lash" },
 		Users = { "Gara" },
 		WindUp = 0.4,
 		_IgnoreInMasteryCount = true,
@@ -16749,6 +16381,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno", "Prime" },
+		UniqueTrait = { Description = "Lash out with stream of shattered glass, or hold for an arcing strike. Stats are boosted by the equipped mods on Shattered Lash.", Name = "Shattered Lash" },
 		Users = { "Gara Prime" },
 		WindUp = 0.4,
 		_IgnoreInMasteryCount = true,
@@ -16896,6 +16529,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Heavy Attack grants +50% Status Chance for 4 seconds" },
 		Users = { "Frost Specter" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 1 
@@ -16993,6 +16627,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Aerial attacks throw shield, making enemies vulnerable to Finishers" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -17062,6 +16697,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Blocking absorbs a charge that increase Critical Chance and Status Chance of next hit by +15%. Stacks up to 4 times" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -17134,6 +16770,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Prime", "Vaulted" },
+		UniqueTrait = { Description = "Blocking absorbs a charge that increase Critical Chance and Status Chance of next hit by +15%. Stacks up to 4 times" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -17349,6 +16986,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Finishers turn the wielder invisible for 5 seconds" },
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
 	},
@@ -17420,6 +17058,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Grineer" },
+		UniqueTrait = { Description = "Slash Status Effects inflicted by Melee have +100% Status Duration" },
 		Users = { "Kahl-175" },
 		WindUp = 0.7 
 	},
@@ -17489,6 +17128,7 @@ return {
 		Slot = "Melee",
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
+		UniqueTrait = { Description = "On death, enemies have a 10% chance to burst for each stack of Toxin Status Effect applied to them, spreading Toxin Damage." },
 		WindUp = 0.4,
 		_TooltipAttackDisplay = 1 
 	},
@@ -17508,13 +17148,17 @@ return {
 				Accuracy = 100,
 				AttackIndex = 2,
 				AttackName = "Ranged Attack",
+				BodyPunchThrough = true,
 				ChargeTime = 0.39,
+				ComboGain = 4,
 				CritChance = 0.3,
 				CritMultiplier = 2.4,
 				Damage = { Impact = 700 },
+				ExtraHeadshotDmg = -2,
 				Falloff = { EndRange = 12, Reduction = 0.9857, StartRange = 6 },
 				FireRate = 1,
 				IsSilent = false,
+				Lifetime = 0.14,
 				Range = 17,
 				ShotSpeed = 120,
 				ShotType = "Projectile",
@@ -17664,23 +17308,27 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "First Shockwave",
+				BodyPunchThrough = true,
 				CritChance = 0.22,
 				CritMultiplier = 2,
 				Damage = { Heat = 500 },
 				FireRate = 1,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
+				Multiplicative = { "ConditionOverload" },
 				ShotType = "Projectile",
 				StatusChance = 0.34 
 			},
 			{
 				AttackIndex = 3,
 				AttackName = "Second Shockwave",
+				BodyPunchThrough = true,
 				CritChance = 0.22,
 				CritMultiplier = 2,
 				Damage = { Heat = 1500 },
 				FireRate = 1,
 				IsSilent = true,
+				Multiplicative = { "ConditionOverload" },
 				ShotType = "Projectile",
 				StatusChance = 0.34 
 			},
@@ -17739,6 +17387,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Duviri" },
+		UniqueTrait = { Description = "Heavy Attack launches shockwaves dealing Heat Damage in a straight line" },
 		WindUp = 0.5,
 		_TooltipAttackDisplay = 1 
 	},
@@ -17866,6 +17515,7 @@ return {
 		FollowThrough = 0.4,
 		HeavyAttack = 1680,
 		Image = "SynoidHeliocor.png",
+		InitialCombo = 20,
 		InternalName = "/Lotus/Weapons/Syndicates/CephalonSuda/Melee/CSHeliocor",
 		Introduced = "Update: The Silver Grove 2.0",
 		Link = "Synoid Heliocor",
@@ -17955,6 +17605,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Grineer" },
+		UniqueTrait = { Description = "Heavy Attack hits in a wide area, inflicting Blast Status Effect" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -17979,6 +17630,7 @@ return {
 				FireRate = 1,
 				ForcedProcs = { "Stun" },
 				IsSilent = true,
+				Multiplicative = { "ConditionOverload" },
 				ShotSpeed = 20,
 				ShotType = "Projectile",
 				StatusChance = 0.23 
@@ -18041,6 +17693,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Melee kills produce up to 5 charges that release on slide attack, homing and stunning enemies with Radiation Damage. Can store up to 9 charges when wielded by Revenant", Name = "Soul Swarm" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -18065,6 +17718,7 @@ return {
 				FireRate = 1.17,
 				ForcedProcs = { "Stun" },
 				IsSilent = true,
+				Multiplicative = { "ConditionOverload" },
 				ShotSpeed = 20,
 				ShotType = "Projectile",
 				StatusChance = 0.23 
@@ -18128,6 +17782,7 @@ return {
 		SweepRadius = 0.2,
 		Tradable = 2,
 		Traits = { "Prime" },
+		UniqueTrait = { Description = "Melee kills produce up to 5 charges that release on slide attack, homing and stunning enemies with Radiation Damage. Can store up to 9 charges when wielded by Revenant", Name = "Soul Swarm" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -18201,6 +17856,7 @@ return {
 		StancePolarity = "Vazarin",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "+6% Status Chance when wielded by Atlas" },
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1 
 	},
@@ -18273,6 +17929,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Prime" },
+		UniqueTrait = { Description = "+6% Status Chance when wielded by Atlas" },
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1 
 	},
@@ -18356,6 +18013,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 1,
 		Traits = { "Syndicate", "Arbiters of Hexis" },
+		UniqueTrait = { Description = "+20% Parkour Velocity while equipped. Slide Attacks pull and stagger nearby enemies within 14m, and the next Slide Attack will Lift nearby enemies" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -18374,6 +18032,7 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Energy Disk",
+				BodyPunchThrough = true,
 				ChargeTime = 0.995,
 				CritChance = 0.24,
 				CritMultiplier = 2,
@@ -18381,6 +18040,7 @@ return {
 				Falloff = { EndRange = 20, Reduction = 0.9305, StartRange = 10 },
 				FireRate = 1,
 				IsSilent = true,
+				Lifetime = 0.5,
 				Range = 40,
 				ShotSpeed = 80,
 				ShotType = "Projectile",
@@ -18444,6 +18104,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Corpus", "Tenet" },
+		UniqueTrait = { Description = "Heavy Attack shoots a projectile that travels 40m through enemies" },
 		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -18516,6 +18177,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,
 		Traits = { "Corpus", "Tenet" },
+		UniqueTrait = { Description = "Slam Attacks release three explosions in a 15m line. Heavy Slam Attacks release three explosions in a wide forward angle" },
 		WindUp = 1.1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -18534,12 +18196,14 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Energy Disk",
+				BodyPunchThrough = true,
 				ChargeTime = 1,
 				CritChance = 0.24,
 				CritMultiplier = 1.6,
 				Damage = { Impact = 1360, Puncture = 1360, Slash = 1360 },
 				FireRate = 1,
 				IsSilent = true,
+				Multiplicative = { "ConditionOverload" },
 				Range = 10,
 				ShotSpeed = 1,
 				ShotType = "Projectile",
@@ -18603,6 +18267,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.2,
 		Traits = { "Corpus", "Tenet" },
+		UniqueTrait = { Description = "Heavy Slide Attack releases an energy disk that ricochets and travels further based on Combo Multiplier. Combo Duration paused while holstered" },
 		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -18678,6 +18343,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.25,
 		Traits = { "Corpus", "Tenet" },
+		UniqueTrait = { Description = "Blocking enemy attack has a 20% chance to increase block angle by 5 degrees. Stacks up to 5 times. Combo Duration paused while holstered" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -18743,7 +18409,7 @@ return {
 		MaxRank = 30,
 		MeleeRange = 2.8,
 		Name = "Thalys",
-		Polarities = {  },
+		Polarities = { "Madurai" },
 		SellPrice = 5000,
 		SlideAttack = 600,
 		Slot = "Melee",
@@ -18751,6 +18417,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 0,
 		Traits = { "Duviri", "Incarnon" },
+		UniqueTrait = { Description = "Heavy Attack with 6x or more Combo Multiplier to transform weapon into Incarnon Form. Attacks embed Void shards in enemies. Each time a new shard is created, existing shards deal 75% of weapon damage to embedded foes." },
 		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -19034,6 +18701,7 @@ return {
 		StancePolarity = "Naramon",
 		SweepRadius = 0.25,
 		Traits = { "Grineer" },
+		UniqueTrait = { Description = "Increasing Combo Multiplier grants +4% Heat Damage for 15s. Stacks up to 30 times" },
 		WindUp = 0.7,
 		_TooltipAttackDisplay = 1 
 	},
@@ -19242,6 +18910,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Valkyr is imbued with energy and becomes a ball of vicious rage, capable of unleashing a torrent of deadly claw attacks on unsuspecting foes.", Name = "Hysteria" },
 		Users = { "Valkyr Prime" },
 		WindUp = 0.5,
 		_IgnoreInMasteryCount = true,
@@ -19311,6 +18980,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Valkyr is imbued with energy and becomes a ball of vicious rage, capable of unleashing a torrent of deadly claw attacks on unsuspecting foes.", Name = "Hysteria" },
 		Users = { "Valkyr" },
 		WindUp = 0.5,
 		_IgnoreInMasteryCount = true,
@@ -19334,10 +19004,11 @@ return {
 				AttackIndex = 2,
 				AttackName = "Ranged Attack",
 				ChargeTime = 0.39,
+				ComboGain = 5,
 				CritChance = 0.19,
 				CritMultiplier = 1.7,
 				Damage = { Impact = 8.97, Puncture = 10.35, Slash = 49.68 },
-				Falloff = { EndRange = 49, Reduction = 0.9565, StartRange = 24 },
+				Falloff = { EndRange = 49, Reduction = 0.9565, StartRange = 23 },
 				FireRate = 1,
 				IsSilent = false,
 				MaxSpread = 20,
@@ -19476,6 +19147,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 1,
 		Traits = { "Syndicate", "Steel Meridian" },
+		UniqueTrait = { Description = "Block attacks to store Blind Charges. At 15 charges, a Heavy Attack while blocking will blind nearby enemies. +50% knockdown resistance while equipped", Name = "Blind Charges" },
 		WindUp = 0.9,
 		_TooltipAttackDisplay = 1 
 	},
@@ -19547,6 +19219,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.2,
 		Traits = { "Tenno", "Sentient" },
+		UniqueTrait = { Description = "+50% Additional Combo Count Chance when wielded by Caliban" },
 		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -19622,6 +19295,7 @@ return {
 		SweepRadius = 0.2,
 		Tradable = 2,
 		Traits = { "Tenno", "Sentient", "Prime" },
+		UniqueTrait = { Description = "On Status Effect: Inflict Tau Status Effect. +50% Additional Combo Count Chance when wielded by Caliban" },
 		WindUp = 1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -19738,6 +19412,7 @@ return {
 		},
 		BlockAngle = 55,
 		Class = "Claws",
+		ComboCap = 13,
 		ComboDur = 5,
 		CompatibilityTags = { "CLAWS_STANCE_STANCE" },
 		Conclave = true,
@@ -19763,6 +19438,7 @@ return {
 		SweepRadius = 0.25,
 		Tradable = 2,
 		Traits = { "Prime", "Never Vaulted" },
+		UniqueTrait = { Description = "Innate 13x Maximum Combo Multiplier" },
 		WindUp = 0.6,
 		_TooltipAttackDisplay = 1 
 	},
@@ -19786,6 +19462,8 @@ return {
 				Damage = { Toxin = 213 },
 				FireRate = 1,
 				IsSilent = false,
+				Lifetime = 1.3,
+				Multiplicative = { "ConditionOverload" },
 				Range = 35,
 				StatusChance = 0.21 
 			},
@@ -20035,6 +19713,7 @@ return {
 		StancePolarity = "Aura",
 		SweepRadius = 0.25,
 		Traits = { "" },
+		UniqueTrait = { Description = "Polarization, Exilus Unlock and Lens Installation are reflected on the Melee Slot as well.\nHeadshots grant +250% Melee Damage for next 2 Melee Attacks, stacking up to 16x.", Name = "Vinquibus Precision" },
 		WindUp = 1,
 		_IgnoreInMasteryCount = true,
 		_TooltipAttackDisplay = 1 
@@ -20083,7 +19762,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.23,
 				CritMultiplier = 2.3,
-				Damage = { Impact = 999 },
+				Damage = { Blast = 999 },
 				Falloff = { EndRange = 4, Reduction = 0.3, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = {  },
@@ -20119,6 +19798,7 @@ return {
 		StancePolarity = "Vazarin",
 		SweepRadius = 0.2,
 		Traits = { "Orokin" },
+		UniqueTrait = { Description = "Aerial Attack during Aim Glide launches projectile that glasses enemies for 7 seconds. Slam Attacks fires projectile that shatters glassed enemies. Innate 10 second Combo Duration" },
 		WindUp = 1.1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -20166,7 +19846,7 @@ return {
 				AttackName = "Heavy Slam Attack",
 				CritChance = 0.23,
 				CritMultiplier = 3.0,
-				Damage = { Impact = 1089 },
+				Damage = { Blast = 1089 },
 				Falloff = { EndRange = 9, Reduction = 0.3, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = {  },
@@ -20201,6 +19881,7 @@ return {
 		StancePolarity = "Vazarin",
 		SweepRadius = 0.2,
 		Traits = { "Orokin", "Prime" },
+		UniqueTrait = { Description = "Aerial Attack during Aim Glide launches projectile that glasses enemies for 7 seconds. Slam Attacks fires projectile that shatters glassed enemies. Innate 10 second Combo Duration" },
 		WindUp = 1.1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -20272,6 +19953,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "+100% radial Slam Attack damage when wielded by Gara" },
 		WindUp = 1.1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -20344,6 +20026,7 @@ return {
 		SweepRadius = 0.2,
 		Tradable = 2,
 		Traits = { "Prime" },
+		UniqueTrait = { Description = "+100% radial Slam Attack damage when wielded by Gara" },
 		WindUp = 1.1,
 		_TooltipAttackDisplay = 1 
 	},
@@ -20539,6 +20222,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Send enemies reeling with a deafening whipcrack. Stats are boosted by the equipped mods on Whipclaw.", Name = "Whipclaw" },
 		Users = { "Khora" },
 		WindUp = 0.4,
 		_IgnoreInMasteryCount = true,
@@ -20591,6 +20275,7 @@ return {
 		StancePolarity = "Zenurik",
 		SweepRadius = 0.25,
 		Traits = { "Tenno", "Prime" },
+		UniqueTrait = { Description = "Send enemies reeling with a deafening whipcrack. Stats are boosted by the equipped mods on Whipclaw.", Name = "Whipclaw" },
 		Users = { "Khora Prime" },
 		WindUp = 0.4,
 		_IgnoreInMasteryCount = true,
@@ -20611,6 +20296,9 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 0,
+				ChainRange = 20,
+				ChainTargets = 1,
 				ChargeTime = 0.75,
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
@@ -20618,6 +20306,7 @@ return {
 				FireRate = 1,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
+				MaxActive = 1,
 				Range = 40,
 				ShotType = "Thrown",
 				StatusChance = 0.35 
@@ -20633,6 +20322,7 @@ return {
 				FireRate = 1,
 				IsSilent = true,
 				Range = 5,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.5 
 			},
@@ -20643,11 +20333,13 @@ return {
 				CritChance = 0.19,
 				CritMultiplier = 2.1,
 				Damage = { Blast = 1554 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 5, Reduction = 0, StartRange = 0 },
 				FireRate = 1,
 				ForcedProcs = { "Ragdoll" },
 				IsSilent = true,
 				Range = 5,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.5 
 			},
@@ -20796,12 +20488,14 @@ return {
 			{
 				AttackIndex = 2,
 				AttackName = "Throw",
+				Bounces = 3,
 				CritChance = 0.2,
 				CritMultiplier = 2.4,
 				Damage = { Impact = 24, Puncture = 40.8, Slash = 55.2 },
 				FireRate = 1.17,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
+				MaxActive = 1,
 				Range = 22,
 				ShotSpeed = 25,
 				ShotType = "Thrown",
@@ -20818,6 +20512,7 @@ return {
 				FireRate = 1.17,
 				IsSilent = true,
 				Range = 8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.18 
 			},
@@ -20828,17 +20523,20 @@ return {
 				CritChance = 0.2,
 				CritMultiplier = 2.4,
 				Damage = { Electricity = 500 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 8, Reduction = 0, StartRange = 0 },
 				FireRate = 1.17,
 				ForcedProcs = { "Impact", "Electricity" },
 				IsSilent = true,
 				Range = 8,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.18 
 			},
 			{
 				AttackIndex = 5,
 				AttackName = "Charged Throw",
+				Bounces = 3,
 				ChargeTime = 1.192,
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
@@ -20846,6 +20544,7 @@ return {
 				FireRate = 0.833,
 				ForcedProcs = { "Impact" },
 				IsSilent = true,
+				MaxActive = 1,
 				Range = 22,
 				ShotSpeed = 25,
 				ShotType = "Thrown",
@@ -20863,6 +20562,7 @@ return {
 				FireRate = 0.833,
 				IsSilent = true,
 				Range = 9,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.2 
 			},
@@ -20874,11 +20574,13 @@ return {
 				CritChance = 0.22,
 				CritMultiplier = 2.4,
 				Damage = { Electricity = 1000 },
+				Detonation = { "Remote" },
 				Falloff = { EndRange = 9, Reduction = 0, StartRange = 0 },
 				FireRate = 0.833,
 				ForcedProcs = { "Impact", "Electricity" },
 				IsSilent = true,
 				Range = 9,
+				SelfStagger = true,
 				ShotType = "AoE",
 				StatusChance = 0.2 
 			},
@@ -20945,6 +20647,7 @@ return {
 		StancePolarity = "Naramon",
 		SweepRadius = 0.25,
 		Traits = { "Corpus" },
+		UniqueTrait = { Description = "Infinite Combo Duration. In the Granum Void, Charged Throw explosions convert Errant Specters into Specter Particle charges. Detonating with three charges increases explosion size, freeing prisoners and increasing Void timer" },
 		WindUp = 1.2,
 		_TooltipAttackDisplay = 7 
 	},
@@ -21064,6 +20767,7 @@ return {
 		StancePolarity = "Madurai",
 		SweepRadius = 0.2,
 		Traits = { "Tenno" },
+		UniqueTrait = { Description = "Heavy Attack shoots a floating disk, dealing Heat Damage in a 4m radius. Disk lasts for 10 seconds, increased by Combo Multiplier", Name = "Zenistar" },
 		WindUp = 1.1,
 		_TooltipAttackDisplay = 1 
 	} 

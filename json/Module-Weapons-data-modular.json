@@ -4,7 +4,7 @@
     "license": "CC BY-NC-SA 3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "converter_repo": "https://github.com/420gaming420/wf-wiki-module-scripts",
-    "converted_at": "2026-12-27T08:29:00.793Z"
+    "converted_at": "2027-01-02T08:53:59.512Z"
   },
   "_comments": "\t------------------------------------Amps----------------------------------------\n\t------------------------------------Kitguns-------------------------------------\n\t---------------------------------Zaws-------------------------------------------",
   "Pencha Scaffold": {
@@ -28,24 +28,25 @@
     "Reload": 5.33,
     "Attacks": [
       {
-        "ChargeTime": 0.8,
         "CritChance": 0.14,
-        "StatusChance": 0.18,
-        "FireRate": 2,
-        "MinSpread": 0,
-        "IsSilent": false,
         "Range": 40,
-        "AmmoCost": 10,
+        "FireRate": 2,
         "Multishot": 1,
-        "MaxSpread": 0,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 2,
         "ShotType": "Hit-Scan",
+        "CritMultiplier": 1.6,
+        "ChargeTime": 0.8,
+        "AmmoCost": 10,
+        "IsSilent": false,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 2,
+        "StatusChance": 0.18,
         "Damage": {
           "Void": 9000
         },
-        "CritMultiplier": 1.6
+        "ChargeHoldLimit": 0
       }
     ],
     "ReloadStyle": "Regenerate",
@@ -116,6 +117,7 @@
         "StatusChance": 0.37,
         "FireRate": 1,
         "IsSilent": false,
+        "Gravity": true,
         "MinSpread": 0,
         "AmmoCost": 50,
         "Multishot": 1,
@@ -137,6 +139,7 @@
           "Reduction": 0.6,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 7,
         "FireRate": 1,
@@ -275,18 +278,21 @@
     "Attacks": [
       {
         "CritChance": 0,
-        "StatusChance": 0,
-        "FireRate": 0,
-        "MinSpread": 0,
-        "IsSilent": false,
+        "ChainDamage": 0.2,
         "Range": 0,
-        "AmmoCost": 0.5,
+        "FireRate": 0,
         "Multishot": 1,
-        "MaxSpread": 0,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 1,
         "ShotType": "Hit-Scan",
+        "ChainRange": 5,
+        "AmmoCost": 0.5,
+        "StatusChance": 0,
+        "IsSilent": false,
+        "MaxSpread": 0,
+        "MinSpread": 0,
+        "PunchThrough": 1,
+        "ChainTargets": 2,
         "Damage": {
           "Puncture": 0,
           "Radiation": 0
@@ -321,12 +327,16 @@
     "Attacks": [
       {
         "CritChance": 0.2,
+        "BodyPunchThrough": true,
         "Range": 9,
         "FireRate": 1.33,
         "Multishot": 1,
         "AttackIndex": 1,
         "AttackName": "Direct Hit",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 2,
         "AmmoCost": 10,
         "IsSilent": false,
@@ -343,13 +353,14 @@
         }
       },
       {
-        "CritChance": 0.2,
         "StatusChance": 0.3,
+        "CritChance": 0.2,
         "Falloff": {
           "EndRange": 5,
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "ForcedProcs": [
           "Impact"
         ],
@@ -407,28 +418,35 @@
     "Name": "Sporelacer (Primary)",
     "Attacks": [
       {
-        "StatusChance": 0,
         "CritChance": 0,
-        "FireRate": 0,
-        "ShotSpeed": 50,
-        "IsSilent": false,
         "Falloff": {
           "EndRange": 16,
           "Reduction": 0,
           "StartRange": 8
         },
-        "MinSpread": 12,
-        "AmmoCost": 1,
+        "ExtraHeadshotDmg": -2,
+        "FireRate": 0,
         "Multishot": 1,
-        "MaxSpread": 22,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
+        "CritMultiplier": 0,
+        "IsSilent": false,
+        "ShotSpeed": 50,
+        "AmmoCost": 1,
+        "Lifetime": 3.7,
+        "MaxSpread": 22,
+        "Bounces": 2,
+        "MinSpread": 12,
+        "PunchThrough": 0,
+        "StatusChance": 0,
+        "Gravity": true,
         "Damage": {
           "Impact": 0
-        },
-        "CritMultiplier": 0
+        }
       },
       {
         "CritChance": 0,
@@ -438,6 +456,7 @@
           "Reduction": 0.2,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 2.1,
         "FireRate": 0,
@@ -612,6 +631,7 @@
     "Attacks": [
       {
         "CritChance": 0.1,
+        "BodyPunchThrough": true,
         "Falloff": {
           "EndRange": 30,
           "Reduction": 0.5357,
@@ -623,6 +643,9 @@
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 1.6,
         "AmmoCost": 10,
         "IsSilent": true,
@@ -754,6 +777,7 @@
       {
         "CritChance": 0.26,
         "BurstCount": 3,
+        "Gravity": true,
         "FireRate": 1,
         "Multishot": 1,
         "AttackIndex": 1,
@@ -780,6 +804,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 3.5,
         "FireRate": 1,
@@ -830,28 +855,31 @@
     "Name": "Tombfinger (Secondary)",
     "Attacks": [
       {
-        "StatusChance": 0,
         "CritChance": 0,
         "FireRate": 0,
+        "Multishot": 1,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
+        "CritMultiplier": 0,
+        "AmmoCost": 1,
+        "IsSilent": false,
         "ShotSpeed": 180,
+        "MaxSpread": 3,
+        "MinSpread": 1,
+        "PunchThrough": 0,
+        "StatusChance": 0,
         "ForcedProcs": [
           "Impact"
         ],
-        "MaxSpread": 3,
-        "MinSpread": 1,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Puncture": 0,
           "Radiation": 0,
           "Impact": 0
-        },
-        "CritMultiplier": 0
+        }
       },
       {
         "CritChance": 0,
@@ -861,6 +889,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 1.9,
         "FireRate": 0,
@@ -937,10 +966,11 @@
     "Reload": 5.33,
     "Attacks": [
       {
-        "CritChance": 0.38,
         "StatusChance": 0.1,
+        "CritChance": 0.38,
         "FireRate": 12,
         "MinSpread": 0,
+        "Radius": 1,
         "IsSilent": false,
         "Range": 14,
         "AmmoCost": 2.5,
@@ -1023,28 +1053,30 @@
     "Reload": 5.33,
     "Attacks": [
       {
-        "StatusChance": 0,
         "CritChance": 0.3,
-        "FireRate": 2,
-        "MinSpread": 6,
-        "IsSilent": false,
         "Falloff": {
           "EndRange": 8,
           "Reduction": 0.7,
           "StartRange": 0
         },
         "Range": 8,
-        "AmmoCost": 40,
+        "FireRate": 2,
         "Multishot": 1,
-        "MaxSpread": 16,
         "AttackIndex": 1,
         "AttackName": "Explosion",
-        "PunchThrough": 0,
         "ShotType": "AoE",
+        "CritMultiplier": 2,
+        "SelfStagger": true,
+        "AmmoCost": 40,
+        "Lifetime": 1.617,
+        "MaxSpread": 16,
+        "MinSpread": 6,
+        "PunchThrough": 0,
+        "StatusChance": 0,
+        "IsSilent": false,
         "Damage": {
           "Void": 9000
-        },
-        "CritMultiplier": 2
+        }
       }
     ],
     "ReloadStyle": "Regenerate",
@@ -1085,28 +1117,31 @@
     "Name": "Sporelacer (Secondary)",
     "Attacks": [
       {
-        "StatusChance": 0,
         "CritChance": 0,
-        "FireRate": 0,
-        "ShotSpeed": 57,
-        "IsSilent": false,
         "Falloff": {
           "EndRange": 26,
           "Reduction": 0,
           "StartRange": 13
         },
-        "MinSpread": 12,
-        "AmmoCost": 1,
+        "ExtraHeadshotDmg": -2,
+        "FireRate": 0,
         "Multishot": 1,
-        "MaxSpread": 22,
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "CritMultiplier": 0,
+        "IsSilent": false,
+        "AmmoCost": 1,
+        "ShotSpeed": 57,
+        "Lifetime": 5,
+        "MaxSpread": 22,
+        "MinSpread": 12,
+        "PunchThrough": 0,
+        "StatusChance": 0,
+        "Gravity": true,
         "Damage": {
           "Impact": 0
-        },
-        "CritMultiplier": 0
+        }
       },
       {
         "CritChance": 0,
@@ -1116,6 +1151,7 @@
           "Reduction": 0.5,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 4.7,
         "FireRate": 0,
@@ -1133,11 +1169,12 @@
       {
         "CritChance": 0,
         "StatusChance": 0,
-        "AttackParentIndex": 2,
         "IsSilent": false,
+        "AttackParentIndex": 2,
+        "ShotSpeed": 3,
         "FireRate": 0,
         "Multishot": 1,
-        "ShotSpeed": 3,
+        "Lifetime": 2,
         "AttackIndex": 3,
         "AttackName": "Bomblet Impact",
         "PunchThrough": 0,
@@ -1155,6 +1192,7 @@
           "Reduction": 0.8,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 3,
         "Range": 2.1,
         "FireRate": 0,
@@ -1556,6 +1594,13 @@
       {
         "CritChance": 0,
         "StatusChance": 0,
+        "ShotType": "Hit-Scan",
+        "Damage": {
+          "Puncture": 0,
+          "Toxin": 0,
+          "Slash": 0,
+          "Impact": 0
+        },
         "AttackParentIndex": 1,
         "Range": 6,
         "FireRate": 0,
@@ -1564,13 +1609,8 @@
         "AttackIndex": 2,
         "AttackName": "Tendril",
         "PunchThrough": 0,
-        "ShotType": "Hit-Scan",
-        "Damage": {
-          "Puncture": 0,
-          "Toxin": 0,
-          "Slash": 0,
-          "Impact": 0
-        },
+        "ChainTargets": 3,
+        "ChainsFromFirst": true,
         "CritMultiplier": 0
       }
     ],
@@ -1643,27 +1683,30 @@
     "Name": "Tombfinger (Primary)",
     "Attacks": [
       {
-        "StatusChance": 0,
         "CritChance": 0,
         "FireRate": 0,
+        "Multishot": 1,
+        "AttackIndex": 1,
+        "AttackName": "Normal Attack",
+        "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
+        "CritMultiplier": 0,
+        "AmmoCost": 1,
+        "IsSilent": false,
         "ShotSpeed": 90,
+        "MaxSpread": 3,
+        "MinSpread": 1,
+        "PunchThrough": 0,
+        "StatusChance": 0,
         "ForcedProcs": [
           "Impact"
         ],
-        "MaxSpread": 3,
-        "MinSpread": 1,
-        "AmmoCost": 1,
-        "Multishot": 1,
-        "IsSilent": false,
-        "AttackIndex": 1,
-        "AttackName": "Normal Attack",
-        "PunchThrough": 0,
-        "ShotType": "Projectile",
         "Damage": {
           "Radiation": 0,
           "Impact": 0
-        },
-        "CritMultiplier": 0
+        }
       },
       {
         "CritChance": 0,
@@ -1673,6 +1716,7 @@
           "Reduction": 0.25,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 1.7,
         "FireRate": 0,
@@ -1695,6 +1739,7 @@
           "Reduction": 0.7,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 6.2,
         "FireRate": 0,
@@ -1722,7 +1767,7 @@
     "Class": "Amp",
     "MaxRank": 30,
     "Image": "RahnPrism.png",
-    "Introduced": "22",
+    "Introduced": "23.4",
     "Polarities": {},
     "InternalName": "/Lotus/Weapons/Sentients/OperatorAmplifiers/Set2/Barrel/SentAmpSet2BarrelPartA",
     "Traits": [
@@ -1762,6 +1807,10 @@
     "AmmoType": "Energy"
   },
   "Sirocco": {
+    "PerfectReload": {
+      "Start": 0.44,
+      "End": 0.56
+    },
     "Conclave": false,
     "_TooltipAttackDisplay": 1,
     "Class": "Amp",
@@ -1845,6 +1894,7 @@
     "Attacks": [
       {
         "CritChance": 0,
+        "BodyPunchThrough": true,
         "Falloff": {
           "EndRange": 40,
           "Reduction": 0.9416,
@@ -1856,11 +1906,15 @@
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 0,
         "IsSilent": false,
-        "AmmoCost": 1,
         "ShotSpeed": 100,
+        "AmmoCost": 1,
         "Range": 42,
+        "Lifetime": 0.42,
         "MaxSpread": 6,
         "MinSpread": 3,
         "PunchThrough": 0,
@@ -1905,6 +1959,7 @@
     "Attacks": [
       {
         "CritChance": 0,
+        "BodyPunchThrough": true,
         "Falloff": {
           "EndRange": 16,
           "Reduction": 0.9375,
@@ -1916,11 +1971,15 @@
         "AttackIndex": 1,
         "AttackName": "Normal Attack",
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
         "CritMultiplier": 0,
         "IsSilent": false,
-        "AmmoCost": 1,
         "ShotSpeed": 100,
+        "AmmoCost": 1,
         "Range": 20,
+        "Lifetime": 0.2,
         "MaxSpread": 22,
         "MinSpread": 12,
         "PunchThrough": 0,
@@ -1961,22 +2020,26 @@
     "Attacks": [
       {
         "CritChance": 0.34,
-        "StatusChance": 0.12,
-        "FireRate": 1.67,
-        "MinSpread": 6,
-        "IsSilent": false,
         "Range": 300,
-        "AmmoCost": 20,
+        "FireRate": 1.67,
         "Multishot": 1,
-        "MaxSpread": 16,
         "AttackIndex": 1,
         "AttackName": "Direct Hit",
-        "PunchThrough": 0,
         "ShotType": "Projectile",
+        "Multiplicative": [
+          "ConditionOverload"
+        ],
+        "CritMultiplier": 2.6,
+        "AmmoCost": 20,
+        "MaxSpread": 16,
+        "Bounces": 10,
+        "MinSpread": 6,
+        "PunchThrough": 0,
+        "StatusChance": 0.12,
+        "IsSilent": false,
         "Damage": {
           "Void": 3000
-        },
-        "CritMultiplier": 2.6
+        }
       },
       {
         "CritChance": 0.34,
@@ -1986,6 +2049,7 @@
           "Reduction": 0.4,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 5,
         "FireRate": 1.67,
@@ -2162,6 +2226,7 @@
           "Reduction": 0.3,
           "StartRange": 0
         },
+        "SelfStagger": true,
         "AttackParentIndex": 1,
         "Range": 2.5,
         "FireRate": 1,

@@ -24,8 +24,10 @@ p._REQUIRED_MELEE_STATS = {
 	['GripType'] = function(v, entry)
 		return (v ~= nil), (v ~= nil and entry.Slot == 'Melee') and 'Valid GripType' or 'Missing GripType'
 	end,
-	['HeavyAttack'] = function(v)
-		return (v ~= nil and v > 0), (v ~= nil and v > 0) and 'Valid HeavyAttack' or 'Heavy attack must be greater than 0'
+	['HeavyAttack'] = function(v, entry)
+		-- A Glaive's heavy attack is its throw, which has entries of its own in Attacks
+		local pass = v ~= nil and (v > 0 or entry.Class == 'Glaive')
+		return pass, pass and 'Valid HeavyAttack' or 'Heavy attack must be greater than 0'
 	end,
 	-- ['HeavySlamAttack'] = function(v)
 	-- 	return (v ~= nil and v > 0), (v ~= nil and v > 0) and 'Valid HeavySlamAttack' or 'Heavy slam damage must be greater than 0'
@@ -78,8 +80,11 @@ p._REQUIRED_GUN_STATS = {
 	['AmmoMax'] = function(v)
 		return (v ~= nil and v >= 0), (v ~= nil and v >= 0) and 'Valid AmmoMax' or 'AmmoMax must be a value greater than or equal to 0'
 	end,
-	['AmmoPickup'] = function(v)
-		return (v ~= nil and v >= 0), (v ~= nil and v >= 0) and 'Valid AmmoPickup' or 'AmmoPickup must be a value greater than or equal to 0'
+	['AmmoPickup'] = function(v, entry)
+		-- Only these slots can pick up ammo
+		local required = entry.Slot == 'Primary' or entry.Slot == 'Secondary' or entry.Slot == 'Archgun (Atmosphere)'
+		local pass = (v == nil and not required) or (v ~= nil and v >= 0)
+		return pass, pass and 'Valid AmmoPickup' or 'AmmoPickup must be a value greater than or equal to 0'
 	end,
 	['Attacks'] = function(v)
 		return (v ~= nil), (v ~= nil) and 'Valid Attacks' or 'Missing Attacks table'
@@ -92,12 +97,12 @@ p._REQUIRED_GUN_STATS = {
 	-- 	return (v ~= nil), (v ~= nil) and 'Valid ExilusPolarity' or 'Missing Exilus Polarity'
 	-- end,
 	['GripType'] = function(v, entry)
-		return (v ~= nil), (v ~= nil and (entry.Slot == 'Primary' or entry.Slot == 'Secondary')) and 'Valid GripType' or 'Missing GripType'
+		-- Only primaries and secondaries have one, but not Kitgun chambers (Magazine 0)
+		local pass = v ~= nil or (entry.Slot ~= 'Primary' and entry.Slot ~= 'Secondary') or entry.Magazine == 0
+		return pass, pass and 'Valid GripType' or 'Missing GripType'
 	end,
-	['Image'] = function(v, entry)
-		local pass = (v ~= nil and v == (entry.Name:gsub('%s', ''))..'.png')
-		return pass, pass and 'Valid Image' or
-				'Image should be in the form of "WeaponName.png"; current value: '..tostring(v)
+	['Image'] = function(v)
+		return (v ~= nil), (v ~= nil) and 'Valid Image' or 'Missing image'
 	end,
 	['IsSilent'] = function(v)
 		return (type(v) == 'boolean' or v == nil), (type(v) == 'boolean' or v == nil) and 'Valid IsSilent' or 'IsSilent should be a boolean value or nil'
@@ -112,7 +117,7 @@ p._REQUIRED_GUN_STATS = {
 		return (v ~= nil), (v ~= nil) and 'Valid Link' or 'Missing article link of weapon'
 	end,
 	['Magazine'] = function(v)
-		return (v ~= nil and v > 0), (v ~= nil and v > 0) and 'Valid Magazine' or 'Magazine must be a value above 0'
+		return (v ~= nil and v >= 0), (v ~= nil and v >= 0) and 'Valid Magazine' or 'Magazine must be a value greater than or equal to 0'
 	end,
 	['Mastery'] = function(v)
 		return (v ~= nil and v >= 0 and v <= 17), (v ~= nil and v >= 0 and v <= 17) and 'Valid Mastery' or 'Missing mastery rank unlock and mastery has to between 0 and 17 inclusive'
@@ -120,8 +125,9 @@ p._REQUIRED_GUN_STATS = {
 	['Name'] = function(v)
 		return (v ~= nil), (v ~= nil) and 'Valid Name' or 'Missing weapon name'
 	end,
-	['Reload'] = function(v)
-		return (v ~= nil and v > 0), (v ~= nil and v > 0) and 'Valid Reload' or 'Missing reload time or reload time has to be above 0'
+	['Reload'] = function(v, entry)
+		local pass = (v ~= nil and v > 0) or entry.Magazine == 0
+		return pass, pass and 'Valid Reload' or 'Missing reload time or reload time has to be above 0'
 	end,
 	['Trigger'] = function(v)
 		return (v ~= nil), (v ~= nil) and 'Valid Trigger' or 'Missing trigger type of weapon'
@@ -141,8 +147,8 @@ p._REQUIRED_ATTACK_STATS = {
 	end,
 ]]--
 	['CritChance'] = function(attack)
-		local result = (attack['CritChance'] ~= nil and attack['CritChance'] >= 0 and attack['CritChance'] <= 1)
-		return result, result and 'Valid CritChance' or 'Missing critical chance or crit chance must be between 0 and 1 inclusive'
+		local result = (attack['CritChance'] ~= nil and attack['CritChance'] >= 0 and attack['CritChance'] <= 3)
+		return result, result and 'Valid CritChance' or 'Missing critical chance or crit chance must be between 0 and 3 inclusive'
 	end,
 	['CritMultiplier'] = function(attack)
 		local result = (attack['CritMultiplier'] ~= nil and attack['CritMultiplier'] >= 0)
@@ -329,6 +335,67 @@ local DATA_TYPE_MAP = {
 	Tradable = 'number',
 	UniqueTrait = 'table',
 	Description = 'string',
+	Gravity = 'boolean',
+	BodyPunchThrough = 'boolean',
+	Bounces = 'number',
+	MaxActive = 'number',
+	Lifetime = 'number',
+	Detonation = 'table',
+	ArmingDistance = 'number',
+	ChainTargets = 'number',
+	ChainRange = 'number',
+	ChainDamage = 'number',
+	ChainsFromFirst = 'boolean',
+	RampStart = 'number',
+	RampTime = 'number',
+	HomingAngle = 'number',
+	HomingRange = 'number',
+	LockOnAngle = 'number',
+	LockOnRange = 'number',
+	MaxTargets = 'number',
+	SelfStagger = 'boolean',
+	LineOfSightBeyond = 'number',
+	TickInterval = 'number',
+	TickCount = 'number',
+	PullRadius = 'number',
+	ForcedProcRange = 'number',
+	ForcedProcStacks = 'number',
+	ExtraStatusDuration = 'number',
+	ComboGain = 'number',
+	ComboCap = 'number',
+	ComboStep = 'number',
+	InitialCombo = 'number',
+	CountsAsHeavy = 'boolean',
+	MovementSpeed = 'number',
+	HolsterReloadRate = 'number',
+	ReloadStart = 'number',
+	ReloadEnd = 'number',
+	ReloadEmpty = 'number',
+	PerfectReload = 'table',
+	MinCharge = 'number',
+	ChargeHoldLimit = 'number',
+	PerfectCharge = 'table',
+	AltFireCharges = 'table',
+	ModeSwitchTime = 'number',
+	SpoolStartFireRate = 'number',
+	Ignores = 'table',
+	AppliedTwice = 'table',
+	BonusShare = 'table',
+	Multiplicative = 'table',
+	Start = 'number',
+	End = 'number',
+	Kills = 'number',
+	Hits = 'number',
+	BaseDamage = 'number',
+	ConditionOverload = 'number',
+	Physical = 'number',
+	Elements = 'number',
+	Faction = 'number',
+	FlatCritChance = 'number',
+	StatusDuration = 'number',
+	Headshot = 'number',
+	Combo = 'number',
+	Aiming = 'number',
 }
 
 local TYPE_ERROR_MSG = '# "[[%s]]" contains a %s type instead of a %s type for <code>%s</code>'
@@ -417,10 +484,11 @@ end
 function p.validateAttacks(frame)
 	local weaponErrors = { '<strong class="error">p.validateAttacks(frame): There are a total of %d key-value errors</strong>' }
 	for weaponName, weapon in Table.skpairs(WeaponData) do
-		for _, attack in pairs(weapon.Attacks) do
-			for key, validateFunction in pairs(p._REQUIRED_ATTACK_STATS) do
-				local pass, message = pcall(validateFunction, attack)
-				if (not pass) then
+		for i, attack in ipairs(weapon.Attacks) do
+			for key, validateFunction in Table.skpairs(p._REQUIRED_ATTACK_STATS) do
+				local success, pass, message = pcall(validateFunction, attack)
+				if (not success) then message = pass end
+				if (not success or not pass) then
 					table.insert(weaponErrors, '# "[['..weaponName..']]" <code>Attack'..i..'</code>: '..message)
 				end
 			end
@@ -437,7 +505,8 @@ function p.validateRequiredKeys(frame)
 		
 		if (weapon['Slot'] == 'Archmelee' or weapon['Class']:find('Zaw') ~= nil or 
 				weapon['Slot'] == 'Hound' or weapon['Class']:find('Kitgun') ~= nil or 
-				weapon['Slot'] == 'Gear' or weapon['Class'] == 'Exalted Weapon') then
+				weapon['Slot'] == 'Gear' or weapon['Slot'] == 'Beast' or weapon['Slot'] == 'Nech-Melee' or
+				weapon['Slot'] == 'Unique' or weapon['Class'] == 'Unique' or weapon['Class'] == 'Exalted Weapon') then
 			validationFunctions = {}
 		elseif (weapon['Slot'] == 'Melee') then
 			validationFunctions = p._REQUIRED_MELEE_STATS

@@ -101,6 +101,27 @@ end
 -- StatName = { function(self) return ... end, function(self, returnValue1, returnValue2, ...) return tostring(returnValue) end } - > Define custom getter and format functions
 -- (Note that format function will pass in return value(s) from getter as well as object self)
 
+-- Formats of the keys that only some attacks or weapons have, see [[Module:Weapons/data/doc]]
+local function yesNo(self, value) return value and 'Yes' or 'No' end
+local function share(self, value) return ('%.0f%%'):format(value * 100) end
+local function window(self, span) return ('%.0f%% to %.0f%%'):format(span.Start * 100, span.End * 100) end
+local function words(name) return (name:gsub('(%l)(%u)', '%1 %2')) end
+-- The entries of a list, each as it is or by a function. In a loop, as table.concat and table.unpack see nothing in data from mw.loadData
+local function lists(separator, each)
+	return function(self, list)
+		local result = {}
+		for _, value in ipairs(list or {}) do table.insert(result, each and each(value) or value) end
+		return table.concat(result, separator)
+	end
+end
+local names = lists(', ', words)
+local function shares(self, map)
+	local result = {}
+	for name, value in pairs(map) do table.insert(result, ('%s %.0f%%'):format(words(name), value * 100)) end
+	table.sort(result)
+	return table.concat(result, ', ')
+end
+
 -- TODO: Put StatObject keys in alphabetical order for navigation
 StatObject.default = {
 AttackName = 'Normal Attack',
@@ -154,7 +175,7 @@ end, passes(Math.formatnum)
 },
 ChargeTime = { 0, '%.2f s' },
 ExplosionDelay = { 0, '%.2f s' },
-ExtraHeadshotDmg = { 0, percents('+%.2f%%') },
+ExtraHeadshotDmg = { 0, function(self, value) return value == -2 and 'None (1x)' or ('%+d%%'):format(value * 100) end },
 Falloff = {
 	function(weapAtk)
 		local fo = weapAtk['Falloff'] or {}
@@ -236,7 +257,7 @@ ForcedProcsPlainText = { {}, function(s, procs)
 	return table.concat(procs, '; ')	-- Delimited with semicolon for compatibility with CSV
 end
 },
-Radius = { 0, '%.1f m' },
+Radius = { 0, '%s m' },
 StatusChance = { 0, percent },
 Disposition = {
 	function(weap)
@@ -290,7 +311,58 @@ IncarnonDuration = { 0, '%s s' },
 InternalName = '',
 NameLink = { function(weap) return weap.Link, weap.Name end, '[[%s|%s]]' },
 Polarities = { nil, passes(Polarity._pols) },
-Traits = { unpacks('Traits'), { sep = ', ' } },
+Traits = { nil, lists(', ') },
+-- Keys that only some attacks or weapons have, see [[Module:Weapons/data/doc]]
+CompatibilityTags = { nil, lists(', ') },
+AltFireCharges = { nil, function(self, charges) return charges.Kills and charges.Kills..' kills' or charges.Hits..' hits' end },
+AppliedTwice = { nil, names },
+ArmingDistance = { nil, '%s m' },
+BodyPunchThrough = { nil, function(self, value) return value and 'Infinite' or 'No' end },
+BonusShare = { nil, shares },
+Bounces = { nil, '%s' },
+ChainDamage = { nil, share },
+ChainRange = { nil, '%s m' },
+ChainTargets = {
+	function(weapAtk) return weapAtk.ChainTargets, weapAtk.ChainsFromFirst end,
+	function(self, targets, fromFirst) return targets..(fromFirst and ' (all from the first enemy)' or '') end
+},
+ChargeHoldLimit = { nil, function(self, value) return value == 0 and 'Fires when charged' or value..' s' end },
+ComboCap = { nil, '%sx' },
+ComboGain = { nil, function(self, value) return value == 0 and 'None' or tostring(value) end },
+ComboStep = { nil, '%s' },
+CountsAsHeavy = { nil, yesNo },
+Detonation = { nil, names },
+EffectDuration = { nil, '%s s' },
+ExtraStatusDuration = { nil, '+%s s' },
+ForcedProcRange = { nil, '%s m' },
+ForcedProcStacks = { nil, '%s' },
+Gravity = { nil, yesNo },
+HolsterReloadRate = { nil, function(self, value) return ('%.0f%% of the magazine/sec'):format(value * 100) end },
+HomingAngle = { nil, '%s°' },
+HomingRange = { nil, '%s m' },
+Ignores = { nil, names },
+InitialCombo = { nil, '%s' },
+Lifetime = { nil, '%s s' },
+LineOfSightBeyond = { nil, function(self, distance) return distance == 0 and 'Needed' or ('Needed beyond %s m'):format(distance) end },
+LockOnAngle = { nil, '%s°' },
+LockOnRange = { nil, '%s m' },
+MaxActive = { nil, '%s' },
+MaxTargets = { nil, '%s' },
+MinCharge = { nil, share },
+ModeSwitchTime = { nil, '%s s' },
+MovementSpeed = { nil, function(self, value) return ('%+d%%'):format(value * 100) end },
+Multiplicative = { nil, names },
+PerfectCharge = { nil, window },
+PerfectReload = { nil, window },
+PullRadius = { nil, '%s m' },
+RampStart = { nil, share },
+RampTime = { nil, '%s s' },
+ReloadEmpty = { nil, '%.2f s' },
+ReloadEnd = { nil, '%s s' },
+ReloadStart = { nil, '%s s' },
+SelfStagger = { nil, yesNo },
+TickCount = { nil, '%s' },
+TickInterval = { nil, '%s s' },
 UniqueTrait = {
 	function(weap)
 		local trait = weap.UniqueTrait
@@ -300,7 +372,7 @@ UniqueTrait = {
 	function(self, image, name, description)
 		if not image and not name and not description then return '' end
 		return ([=[<table style="width: 100%%%%;"><tr><td rowspan="2" style="width: 40%%%%; text-align: right;">%s</td><td style="text-align: left;">Unique Trait</td></tr><tr><td style="text-align: left;">%s</td></tr></table>%s]=])
-			:format('[[File:'..(image or 'PassiveAbility.png')..'|32xpx]]', name or '', description)
+			:format('[[File:'..(image or 'PassiveAbility.png')..'|32xpx]]', name or '', ((description or ''):gsub('%%', '%%%%')))
 	end
 },
 -- Default nil b/c some attacks don't have an associated accuracy/spread value (like AoE explosions)
@@ -394,7 +466,7 @@ end, function(str, reloadSpeed)
 end },
 ReloadStyle = 'Magazine',
 Spool = { 0, '%d rounds' },
-SpoolStartFireRate = { 0, '%.1fx' },	-- scalar that is applied to fire rate stat for auto-spool weapons
+SpoolStartFireRate = { 0, '%sx' },	-- scalar that is applied to fire rate stat for auto-spool weapons
 AvgSpread = { function(weapAtk)
 	local minSpread = statRead(weapAtk, 'MinSpread')
 	local maxSpread = statRead(weapAtk, 'MaxSpread')
@@ -1000,7 +1072,7 @@ Users = { nil, function(self, usersArr)
 	return table.concat(result, '\n')
 end
 },
-Zoom = { unpacks('Zoom'), { sep = '<br />' } },
+Zoom = { nil, lists('<br />') },
 Slot = nil,
 }
 -- Loops for adding to StatObject.default table
@@ -1282,43 +1354,58 @@ end
 
 ---	Builds a table that lists out all weapons with a certain damage type
 --	@function		p.buildDamageTypeTable
---	@param			{table} frame Frame object
+--	@param			{table} frame Frame object: the damage type, then which weapons it lists: those whose first attack deals it
+--							(nothing), mostly deals it ('mostly'), or every attack that deals it or forces its status effect ('all')
 --	@returns		{string} Wikitext of resultant wikitable
 function p.buildDamageTypeTable(frame)
 	local damageType = frame.args and frame.args[1] or frame
-	local mostly = frame.args and (frame.args[2] or '') ~= ''
+	local which = frame.args and frame.args[2] or ''
+	local all = which == 'all'
+	local mostly = which ~= '' and not all
 
 	local content = {}
-	for k,weap in pairs(WeaponData) do
-		local weapAtk = getWeaponAttack(weap)--could add a loop here
+	local function add(weapAtk)
+		local forced = false
+		for _, proc in ipairs(all and weapAtk.ForcedProcs or {}) do forced = forced or proc == damageType end
 		local portion, biastype, damage = statRead(weapAtk, 'DamageBias')
 		local typeDmg = statRead(weapAtk, damageType)
-		if damage == 0 then typeDmg = weapAtk[damageType] and 1 or 0 end--modular pieces
+		local deals = typeDmg > 0 or damage == 0 and weapAtk.Damage[damageType]--modular pieces have 0 of each
 		--Filter for
-		--a. any of the damage type in any attack - former 'not mostly'
+		--a. any of the damage type in any attack, or its forced proc - 'all', a row for each attack
 		--b. at least one majority damage type - former 'mostly'
 		--c. a majority of the damage type in the display attack - 'mostly'
 		--d. any of the damage type in the display attack - 'not mostly'
-		if biastype == damageType or not mostly and typeDmg > 0 then
+		if biastype == damageType or not mostly and deals or forced then
 			table.insert(content, ('| %s || %s || %s || %s || %s || data-sort-value="%s" | %s'):format(
 				statFormat(weapAtk, 'Name'),
 				statRead(weapAtk, 'Slot'),
 				statRead(weapAtk, 'Class'),
 				statRead(weapAtk, 'AttackName'),
 				typeDmg,
-				portion, statFormat(weapAtk, 'DamageBias')
-			))
+				damage > 0 and portion or 0, damage > 0 and statFormat(weapAtk, 'DamageBias') or 'N/A'
+			)..(all and (' || %s'):format(forced and 'Yes' or '') or ''))
+		end
+	end
+	for _, weap in pairs(WeaponData) do
+		if all then
+			for index in ipairs(weap.Attacks) do add(getWeaponAttack(weap, index)) end
+		else
+			add(getWeaponAttack(weap))
 		end
 	end
 	table.sort(content)--will sort by tooltip span key
 
 	return ([[
 {| class = "wikitable sortable mw-collapsible"
-|+ '''Weapons with innate %s%s damage'''
+|+ '''%s'''
 |-
-! Name !! Slot !! Class !! Attack Name !! data-sort-type="number" | %s !! data-sort-type="number" | Highest %% Damage Type
+! Name !! Slot !! Class !! Attack Name !! data-sort-type="number" | %s !! data-sort-type="number" | Highest %% Damage Type%s
 |-
-]]):format(mostly and 'mostly ' or '', damageType, Tooltip.full(damageType, 'DamageTypes'))
+]]):format(
+		(all and 'Attacks with innate %s damage, or with its forced proc' or mostly and 'Weapons with innate mostly %s damage' or 'Weapons with innate %s damage'):format(damageType),
+		Tooltip.full(damageType, 'DamageTypes'),
+		all and ' !! [[Status Effect|Forced Proc]]' or ''
+	)
 	..table.concat(content, '\n|-\n')..'\n|}'
 end
 
